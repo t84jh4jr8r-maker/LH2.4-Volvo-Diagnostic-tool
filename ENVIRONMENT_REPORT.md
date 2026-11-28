@@ -20,3 +20,26 @@
 ## 체크포인트 검증
 
 서로 다른 CLI 프로세스에서 상태 저장, 작업별 최신 상태, 작업 이력, 한글 메모, 다음 작업을 확인했다. 잘못된 상태와 빈 작업 이름을 거부하고 이력에 추가하지 않는 것도 확인했다.
+
+## 1단계 재개 검증
+
+| 항목 | 재검증 결과 |
+| --- | --- |
+| JDK | Temurin 25.0.5.1을 `.local/tools/jdk25`에 설치했다. 공개 SHA-256과 일치하며, `javac`으로 자체 제작 클래스 컴파일 후 실행에 성공했다. |
+| Ghidra | 12.2를 `.local/tools/ghidra_12.2_PUBLIC`에 설치하고 릴리스 SHA-256을 확인했다. JDK 21은 시작 시 거부됐으며, 릴리스 설정의 최소 버전인 JDK 25로 전환했다. |
+| Ghidra headless | 자체 제작 Java 클래스 가져오기, 자동 분석, 프로젝트 저장이 모두 성공했다. Ghidra의 프로젝트 경로에는 점으로 시작하는 디렉터리 이름을 넣을 수 없어 검증 프로젝트는 `/tmp` 아래에 생성했다. 실행 로그는 `.local/tools/ghidra-phase1-smoke.log`에 보관했다. |
+| SQLite CLI | `.local/tools/sqlite/sqlite3` 3.53.1로 메모리 SQL 실행 및 체크포인트 DB의 `PRAGMA integrity_check` 통과. |
+| 회귀 테스트 | 기존 트립 확장 프로토타입 120개와 체크포인트 테스트 2개를 다시 실행해 모두 통과했다. |
+| 참고 저장소 | 기존 전체 복제본의 HEAD 및 non-shallow 상태를 확인하고 `git fsck --full`을 다시 통과했다. |
+| GitHub | 원격 읽기 성공. 연결 API의 `push: true`와 별개로 터미널 `git push --dry-run`은 HTTP 403을 반환했다. Cloud 권한 확인 결과로는 원인을 더 좁히지 못했다. |
+| 공식 인수인계 | `volvo940_codex_handoff.zip` 수신 대기. 공식 manifest 및 지침 검증은 체크포인트에 대기 상태로 남겼다. |
+
+로컬 설치 경로에서 Ghidra를 실행할 때는 저장소 루트에서 다음과 같이 JDK를 지정한다. 프로젝트 디렉터리는 점으로 시작하는 경로 구성 요소가 없는 쓰기 가능한 위치를 사용한다.
+
+```sh
+export JAVA_HOME="$PWD/.local/tools/jdk25"
+export PATH="$JAVA_HOME/bin:$PATH"
+.local/tools/ghidra_12.2_PUBLIC/support/analyzeHeadless
+```
+
+설치 출처는 [Ghidra 12.2 릴리스](https://github.com/NationalSecurityAgency/ghidra/releases/tag/Ghidra_12.2_build), [Eclipse Adoptium](https://adoptium.net/), [SQLite](https://www.sqlite.org/download.html)다.
