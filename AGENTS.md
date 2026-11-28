@@ -1,9 +1,8 @@
-# Volvo 940 진단기
+# Volvo 940 diagnostic project — binding development rules
+Target: 1994 Volvo 940 GL B230FB, AW automatic, LH2.4 Bosch 0280000935, EZ116K Bosch 0227400175 / Volvo 3531648 (owner-confirmed). Owner-use non-invasive diagnosis only. No tuning, ROM modification, actuator commands, ECU writes or unverified transmission. Virtual VST and Digital Breakout Box are separate subsystems until verified. FT/FK remain empty profiles.
 
-- 대상 차량은 1994 Volvo 940 GL B230FB / AW다.
-- 연료 분사 ECU는 LH2.4 Bosch 0280000935, 점화 ECU는 EZ116K Bosch 0227400175다.
-- 최종 목표는 Virtual VST와 Digital Breakout Box의 통합이다. ECU 튜닝, ROM 수정, 차량 제어는 범위에서 제외한다.
-- 1단계는 개발 도구 확인, 작업 구조, 영구 체크포인트 및 실행 검증까지만 다룬다.
-- 제3자 ROM 및 저작권 자료를 공개 저장소에 올리지 않는다. 참고 저장소는 별도로 복제하고, 원자료와 로컬 분석 결과는 Git 추적 범위 밖에 둔다.
-- 향후 기술 기록에는 대상 ECU 번호, 근거 출처와 검증 여부를 남긴다. 테스트에는 자체 제작한 데이터만 사용한다.
-- 작업 재개 시 체크포인트를 확인하고 작업 상태, 검증 결과와 다음 할 일을 갱신한다. 검사 결과는 ENVIRONMENT_REPORT.md에 기록한다.
+Use exact 1994 Volvo wiring and service evidence first. TP31361/1 is historical 240 B230F reference, not 935-specific. Saab 9000 LH2.4 is general test-principle reference only. Distinguish CONFIRMED, CALCULATED, SIMULATED, BENCH_VERIFIED, VEHICLE_VERIFIED, UNVERIFIED; record source revision, address/page, applicability and conflicts. Host tests never imply vehicle verification. No physical units inferred from XDF labels alone.
+
+Keep original source files immutable and private unless redistribution permission is established. Do not commit third-party ROMs, manuals or extracted proprietary tables to public GitHub. Review prototype rom935_data.py before publication. Do not overwrite newer code with historical archives. Maintain manifest, evidence SQLite, unresolved items, checkpoint and reproducible test logs. Work in bounded resumable batches; execute rather than merely plan. Record blockers and continue independent tasks. Never claim background execution after session ends.
+
+Before vehicle hookup: exact wiring, channel voltage/transient limits, minimum input impedance, maximum leakage, capacitance, accuracy, bandwidth, unpowered and fault behavior, ground/shield topology, USB isolation, FMEA, simulation and bench tests must be approved. D1 EZK17→LH1 candidate only; raw VR D0 DNP until verified. No vehicle connection currently approved.

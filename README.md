@@ -37,3 +37,15 @@ python3 checkpoint.py history trip-extension-import
 ```
 
 기존 프로토타입 테스트 120개와 체크포인트 테스트 2개를 통과했다. 예제 입력으로 오프라인 진단 JSON 출력도 확인했다.
+
+## 공식 인수인계와 원본 감사
+
+공식 패키지에서 채택한 [개발 지침](AGENTS.md)과 [14단계 로드맵](ROADMAP.md)을 따른다. 원본 ZIP과 파일은 `.local/codex_handoff.zip`, `.local/codex_handoff/`에 보존했다. 연구 원문은 그 안의 `RESEARCH_HANDOFF.md`, 현재 검증 상태와 미해결 항목은 [인수인계 검증 기록](docs/HANDOFF_STATUS.md)에 있다.
+
+```sh
+(cd .local/codex_handoff/prototype && PYTHONDONTWRITEBYTECODE=1 ../../../.venv/bin/python -m pytest -q -p no:cacheprovider)
+python3 checkpoint.py list
+python3 source_audit.py .local/references/lh-jetronic 18cd59919784a22df038236d8d6df50f1b328944
+```
+
+원본 감사는 커밋과 경로를 키로 SQLite에 누적한다. 같은 커밋으로 명령을 다시 실행하면 이전에 기록한 경로를 건너뛴다. 근거 DB와 SHA-256 인벤토리는 `.local/evidence.sqlite3`, `.local/lh-jetronic-manifest.json`에 있다.

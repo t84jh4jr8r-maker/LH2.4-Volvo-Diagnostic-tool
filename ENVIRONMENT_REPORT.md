@@ -43,3 +43,9 @@ export PATH="$JAVA_HOME/bin:$PATH"
 ```
 
 설치 출처는 [Ghidra 12.2 릴리스](https://github.com/NationalSecurityAgency/ghidra/releases/tag/Ghidra_12.2_build), [Eclipse Adoptium](https://adoptium.net/), [SQLite](https://www.sqlite.org/download.html)다.
+
+## 공식 인수인계 검증
+
+패키지 manifest의 SHA-256 34개를 검증했다. `prototype/` 파일 30개는 이전 트립 확장판과 바이트 단위로 일치하며, 패키지에서 pytest 120개가 통과했다. 원본 ZIP, 소스, 연구 문서와 재실행 로그는 `.local/`에 보관했다.
+
+Ghidra 12.2에 포함된 `8051:BE:16:default`로 자체 제작 4바이트 샘플을 가져와 분석 및 저장을 확인했다. 실제 ECU의 MCU 파생 모델 식별은 후속 연구 항목이다. 기존 터미널 GitHub 쓰기 검사의 HTTP 403은 대기 상태로 유지한다.
