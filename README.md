@@ -25,3 +25,15 @@ python3 -m venv .venv
 .venv/bin/python -m pip install -r requirements-dev.txt
 .venv/bin/python -m pytest -q
 ```
+
+## 기존 오프라인 진단 프로토타입
+
+`volvo940_trip_extension.zip`을 `.local/volvo940_trip_extension/`에 풀어 사용한다. 현재 작업 공간에는 원본 ZIP과 30개 파일이 보존되어 있다. 매뉴얼 참조와 ROM 추출 데이터가 포함되어 있어 이 디렉터리와 ZIP은 Git 추적에서 제외된다. 새 작업 공간에서는 같은 경로에 ZIP을 풀면 된다.
+
+```sh
+(cd .local/volvo940_trip_extension && python3 -m unittest discover -q)
+(cd .local/volvo940_trip_extension && python3 offline_extensions.py example.json)
+python3 checkpoint.py history trip-extension-import
+```
+
+기존 프로토타입 테스트 120개와 체크포인트 테스트 2개를 통과했다. 예제 입력으로 오프라인 진단 JSON 출력도 확인했다.
