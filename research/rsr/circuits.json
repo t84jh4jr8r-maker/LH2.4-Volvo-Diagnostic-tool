@@ -1,0 +1,90 @@
+{
+  "revision": "rsr-document-1.0",
+  "live_enabled": false,
+  "target": {
+    "model_year": 1994, "model": "940 GL", "engine": "B230FB", "gearbox": "AW",
+    "lh_bosch": "0280000935", "ezk_bosch": "0227400175", "ezk_volvo": "3531648",
+    "market": null, "identity_evidence": "owner report", "harness_verified": false,
+    "thresholds": null
+  },
+  "graphs": [
+    {
+      "id": "TP3904202-NA-22-34",
+      "enabled": false,
+      "claims": ["RSR-02", "RSR-03", "RSR-04"],
+      "scope": "1994 B230F/FB/FD/G diagram; only FB target identity",
+      "edges": [
+        ["B+", "2/12:2", "coil supply"],
+        ["B+", "2/12:4", "contact supply"],
+        ["2/12:2", "2/12:1", "coil"],
+        ["2/12:1", "LH21", "R-SB, low-side path"],
+        ["2/12:4", "2/12:3", "normally open contact"],
+        ["2/12:3", "NA_SHARED", "GN-R output path"],
+        ["NA_SHARED", "LH9", "BL-Y via C3:9"],
+        ["NA_SHARED", "7/17:5", "AMM supply"],
+        ["NA_SHARED", "8/5:1", "IAC supply"],
+        ["NA_SHARED", "INJECTOR_HIGH", "8/6 through 8/9"],
+        ["INJECTOR_HIGH", "LH18", "four parallel injector branches, GR common low side via C55:7"],
+        ["NA_SHARED", "2/23:2", "pump relay coil supply"],
+        ["2/23:4", "LH20", "Y-SB via C3:14"],
+        ["B+", "2/23:1", "via fuse 11/1 circuit"],
+        ["2/23:1", "2/23:3", "normally open contact"],
+        ["2/23:3", "PUMP_FEED", "P, before pump loads"],
+        ["3/1:15R", "20/1:15", "NA ignition coil feed via C3:6"]
+      ]
+    },
+    {
+      "id": "TP3904202-FT-24-36",
+      "enabled": false,
+      "claims": ["RSR-03", "RSR-05"],
+      "scope": "1994 B230FT/GT diagram comparison",
+      "edges": [
+        ["B+", "2/13:30", "dual relay fused feed"],
+        ["LH21", "2/13:86/1", "main relay low-side control"],
+        ["2/13:87/1", "LH9", "BL-Y main output"],
+        ["2/13:87/1", "7/17:5", "AMM supply"],
+        ["2/13:87/1", "8/5:1", "IAC supply via C54:3"],
+        ["2/13:87/1", "2/12:2", "RSR coil supply"],
+        ["2/12:1", "31/2", "RSR coil ground"],
+        ["B+", "2/12:4", "separate contact feed"],
+        ["2/12:4", "2/12:3", "normally open contact"],
+        ["2/12:3", "20/15:2", "GR ballast bank common feed"],
+        ["20/15:2", "LH18", "four ballast and injector branches with common GR low side"],
+        ["2/12:3", "20/1:15", "ignition coil positive via C132:5"],
+        ["LH20", "2/13:86/2", "pump relay low-side control"],
+        ["2/13:87/2", "PUMP_FEED", "P, before pump loads"]
+      ],
+      "rsr_lh18_inference_enabled": false
+    },
+    {
+      "id": "TP3908202-1995-46-48-56-58",
+      "enabled": false,
+      "claims": ["RSR-06"],
+      "scope": "separate year comparison, NA FB/FD/G and turbo FK/FT",
+      "edges": [
+        ["13/36", "2/12:4", "battery branch, both diagrams"],
+        ["13/36", "2/12:2", "battery branch, NA only"],
+        ["2/12:3", "13/41", "NA switched feed split, LH9 and AMM"],
+        ["2/12:3", "13/43", "NA injector and IAC feed split"],
+        ["13/44", "LH18", "injector return junction, both diagrams"],
+        ["2/12:3", "13/49", "turbo split to coil and ballast"],
+        ["3/1:15", "13/52", "ignition switch BL-R branch, both diagrams"]
+      ]
+    }
+  ],
+  "connector_observations": {
+    "lh4": "LH 4, permanent feed at ECU; proxy only",
+    "lh9": "LH 9, NA shared system feed or turbo main output",
+    "lh18": "LH 18, common low-side terminal voltage",
+    "lh20": "LH 20, pump control terminal voltage",
+    "lh21": "LH 21, NA 2/12 coil return or turbo 2/13 main control",
+    "lh35": "LH 35, ignition switched feed",
+    "lh17": "LH 17 relative to LH 5 in simulation; grounding hardware unverified",
+    "d1": "LH 1 and EZK 17, one circuit; RPM signal, independent physical rotation unobserved",
+    "ezk5": "permanent feed",
+    "ezk6": "switched feed",
+    "ezk20": "EZK reference ground",
+    "ezk16": "power stage input via pin 5",
+    "ezk10_23": "CPS pair; no measurement channel enabled"
+  }
+}

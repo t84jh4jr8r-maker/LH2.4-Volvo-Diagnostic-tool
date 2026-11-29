@@ -1,0 +1,14 @@
+channel,connector,role,analysis_use,measurement_requirements,fixture_supported,live_enabled
+lh4,LH4,ECU constant feed,Common supply comparison,Independently establish transient range and offset relative to LH5,true,false
+lh9,LH9,NA shared supply or turbo system supply,Compare with LH4 and LH21,Matched calibration and group delay with LH4 plus switch transient protection,true,false
+lh18,LH18,Injector common low side,Pulse window boundaries,Verify flyback amplitude and clamp loading plus edge bandwidth and unpowered behavior,true,false
+lh20,LH20,Pump control voltage,Control-side observation,Verify differential levels and bias with and without relay coil feed,true,false
+lh21,LH21,NA RSR or turbo main relay control,Compare with LH9,Verify low-side driver behavior and loading. Voltage alone measures no coil current,true,false
+lh35,LH35,Ignition switched feed,Qualify operating window,Verify low voltage and transient tolerance through crank. Key intent unobserved,true,false
+lh17,LH17 relative to LH5,Power ground differential,Reject shifted reference,Verify common-mode range and galvanic topology. Keep return paths independent,true,false
+d1,EZK17 to LH1,Single RPM signal path,Verify synthetic rotation proxy,Qualify polarity and pulses per rev. Measure alias and filter delay,true,false
+ezk5,EZK5,EZK permanent feed,Future independent channel,Verify allowable load and reference to EZK20,false,false
+ezk6,EZK6,EZK switched feed,Future independent channel,Verify allowable load across crank and dropout,false,false
+ezk20,EZK20,EZK reference,Future reference,Verify isolation from USB and other references,false,false
+ezk16,EZK16,Ignition power-stage command,Future independent channel,Verify transient protection and timing. Output spark requires separate truth,false,false
+d0,EZK10 and EZK23,Raw CPS pair,Unpopulated input,Verify signed differential amplitude and common-mode range plus loading and shielding,false,false

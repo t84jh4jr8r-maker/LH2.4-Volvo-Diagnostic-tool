@@ -1,0 +1,20 @@
+id,status,revision,locator,applicability,observation
+RSR-01,CONFIRMED,TP3904202,"p6,7,20,22,24,34,36,40,42,130",MY94 factory diagrams,Factory archive hash and relevant diagrams verified.
+RSR-02,CONFIRMED,TP3904202,"p22, Mitchell pdf 14–15",NA F/FB/FD/G diagrams,"2/12 output shared by LH9, injector bank, IAC, AMM and 2/23 coil. LH21 low-side coil path."
+RSR-03,CONFIRMED,TP3904202,"p22,24,34,36,42",MY94 LH/EZK diagram,"LH18 common low side. LH4 constant, LH35 switched, LH5/17 reference roles. EZK17→LH1. LH30 is START request."
+RSR-04,CONFIRMED,TP3904202,"p34,36",MY94 NA and turbo,NA ignition coil follows 15R; turbo coil terminal 15 is fed by 2/12 contact output.
+RSR-05,CONFIRMED,TP3904202,"p24,36, Mitchell pdf 18,2",MY94 turbo comparison only,Dual relay 2/13 supplies LH9 and RSR coil. Separate contact supplies ballast and ignition coil.
+RSR-06,CONFIRMED,TP3908202,"p46,48,56,58; branch register",MY95 comparison only,"NA and turbo feed roles corroborated. Factory DIN 86(2),85(1) conflict with E01 label."
+RSR-07,CONFIRMED,RA General and TP32053-1,MY94 RA B230FT and MY92 printed p15–53,VST documentation,"Repeated sampling, secondary event priority and RPM-related outputs documented. Target protocol unverified."
+RSR-08,CONFIRMED,RSR research ZIP E01–06 and R05,scope figure and owner report,external 740 context,"Pulse-correlated sag is qualitative. Time, absolute voltages and ECU/CPS/AMM identity unavailable."
+RSR-09,UNVERIFIED,RSR research and ipdown,Bosch 0280000935 LH18,target circuit,"Exact output driver, bias, clamp, input loading, protection and unpowered paths not verified."
+RSR-10,CALCULATED,TP3904202 and fixture v1,p22,NA circuit under adequate acquisition,"LH9 low with LH21 low narrows supply path candidates, not component."
+RSR-11,SIMULATED,ngspice 44.2,witnesses.json,NA fixture,"1.5 ohms relocated to contact, socket and wire yielded identical 5088 ADC samples per pair."
+RSR-12,SIMULATED,ngspice 44.2,"witnesses.json, analog-examples.json",turbo comparison fixture,Common-open pairs share ADC data. LH18 off level strongly depends on bias with open RSR.
+RSR-13,CALCULATED,TP3904202 and fixture v1,"p22,24,36",LH20 node,"LH20 provides only control-side visibility; pump feed, flow and pressure not direct observations."
+RSR-14,CALCULATED,RA and fixture v1,raw capture qualification,NA and turbo circuits,Rotation proxy does not prove mechanical rotation. No causal precedence when time bounds overlap.
+RSR-15,SIMULATED,ngspice 44.2,synthetic differential sag,NA fixture,Some common supply variation canceled by differential and recovery features.
+RSR-16,SIMULATED,"frozen fixture v1, seed 714253",held/summary.json,600 synthetic trials,"186 assessed windows, 414 abstentions including locked turbo."
+RSR-17,SIMULATED,"frozen fixture v1, seed 714253","held/scores.csv, duration.csv",NA fixture metric and supplemental sweep,"55 TP, 19 FN, 33 TN, zero FP, one negative abstention in sag scoring subset."
+RSR-18,SOFTWARE_TESTED,unittest,research/rsr/test_research.py,local synthetic input,"12 research test methods, original v0.1 tests and source counterexamples reproduced."
+RSR-19,UNVERIFIED,fixture v1 limitations,docs/RSR_RESEARCH.md,bench and vehicle,"Internal ECU and protection behavior, hardware acquisition, VST transport, exact harness unidentified; all live deployment locked."
