@@ -5,6 +5,7 @@
 | 경로 | 용도 |
 | --- | --- |
 | `checkpoint.py` | 진행 상태 및 변경 이력 관리 |
+| `sensor_reference.py --vst-report` | [연구보고서 01](docs/VST_REPORT_01.md)의 VST 채널·진단 소켓·점멸 조작 기준을 오프라인 조회 |
 | `tests/` | 자체 생성 데이터 기반 테스트 |
 | `docs/` | 프로젝트 기술 기록 |
 | `data/` | Git에서 제외되는 로컬 자료 |

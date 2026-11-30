@@ -1,0 +1,69 @@
+{
+  "report": "01",
+  "date": "2026-11-30",
+  "target": {
+    "vehicle": "1994 Volvo 940 GL B230FB/AW",
+    "lh24_bosch": "0280000935",
+    "ez116k_bosch": "0227400175",
+    "identification_source": "owner",
+    "vehicle_connection_approved": false,
+    "active_commands_enabled": false,
+    "dtc_clear_enabled": false,
+    "electrical_validation_required": true
+  },
+  "monitor": {
+    "path": "VST ECU adapters and distribution box",
+    "tool_kit": "9813100-6",
+    "document_status": "CONFIRMED",
+    "applicability": "Volvo 200 LH 2.4 Monitor Test. The 1990 bulletin describes seven numeric displays and three equipment or switch states.",
+    "source": "SM 200-2-23-211 p.1",
+    "target_acquisition_status": "UNVERIFIED",
+    "channels": [
+      {"id": "engine_rpm", "unit": "rpm", "tp32134_page": 235, "note": "Display uses LH when both modules are connected, EZ116K when only that module is connected."},
+      {"id": "coolant_temperature", "unit": "°C", "tp32134_page": 234, "note": "Target voltage-to-temperature calibration is unverified."},
+      {"id": "oxygen_sensor_mv", "unit": "mV", "tp32134_page": 234, "note": "SM display unit. TP32134 describes the same voltage in V."},
+      {"id": "injector_duration_ms", "unit": "ms", "tp32134_page": 233, "note": "Electrical injection pulse duration. Injector supply and fuel delivery are separate observations."},
+      {"id": "battery_voltage", "unit": "V", "tp32134_page": 234, "note": "LH terminal 35 for LH or both modules. EZ116K terminal 6 for EZK alone (p.235)."},
+      {"id": "maf_voltage", "unit": "V", "tp32134_page": 234, "note": "LH terminal 7 relative to ground. LH 25 carries the separate load signal to EZK."},
+      {"id": "iac_percent", "unit": "%", "tp32134_page": 233, "note": "Displayed opening. Mapping from the control waveform to the display and mechanical position is unverified."},
+      {"id": "throttle_state", "unit": null, "tp32134_page": 235, "note": "Idle and full-load contacts. EZK alone displays the idle contact."},
+      {"id": "ac_compressor_state", "unit": null, "tp32134_page": 235, "condition": "A/C equipped", "note": "1990 bulletin describes compressor activation. TP32134 describes pressure switch indication. Mechanical engagement is unobserved."},
+      {"id": "egr_status", "unit": null, "tp32134_page": 235, "condition": "electrically controlled EGR equipped", "note": "Control activity indication. Target equipment and mechanical valve travel unverified."}
+    ]
+  },
+  "dlc": {
+    "path": "Volvo Scan Tool and engine-compartment diagnostic socket A",
+    "family_document_status": "CONFIRMED",
+    "family_revision": "Volvo Diagnostics I, first version, 900-series LH 2.4 and EZ116K",
+    "source": "Volvo Scan Tool printed pp.117–120. 1994 Volvo 940 wiring printed pp.22,34.",
+    "modules": {
+      "lh24": {"socket": "A2", "ecu_terminal": 12, "dtm1": "read and erase DTCs", "dtm2": "input confirmation", "dtm3": "cyclic actuator test, equipment dependent"},
+      "ez116k": {"socket": "A6", "ecu_terminal": 1, "dtm1": "read and erase DTCs", "dtm2": "RPM and idle contact confirmation", "dtm3": "cyclic EGR controller test on equipped variants"}
+    },
+    "target_support": {
+      "exact_revision": "UNVERIFIED", "high_speed": "UNVERIFIED",
+      "dtm4": "UNVERIFIED", "dtm5": "UNVERIFIED", "dtm6": "UNVERIFIED",
+      "numeric_monitor_stream": "UNVERIFIED"
+    }
+  },
+  "flash_reference": {
+    "source": "TP31361/1 printed pp.24,26,28,29,31",
+    "applicability": "240 LH 2.4 fuel socket 2, operator and visible LED sequence",
+    "dtm_entry_press_counts": {"dtm1": 1, "dtm2": 2, "dtm3": 3},
+    "button_duration_ms": {"min_inclusive": 1000, "max_inclusive": 3000},
+    "digits_per_code": 3,
+    "inter_digit_gap_nominal_ms": 3000,
+    "erase_reference": {"holds": 2, "each_hold_ms_greater_than": 5000, "lamp_lights_after_first_release_ms": 3000, "second_hold_while_lit": true},
+    "alternate_wording": "TP32134/1 pp.41–42 gives about 1 s for a read and about 5 s for each erase hold.",
+    "target_electrical_interface": "UNVERIFIED",
+    "pulse_width_ms": null, "polarity": null, "thresholds_v": null, "timing_tolerance_ms": null
+  },
+  "sources": {
+    "sm23_211": {"scope": "1990-06 Volvo 200, pp.1–4", "url": "https://www.240.se/litteratur/sm23-211.pdf", "sha256": "5e912832b4f19c750ff9fbd37e725b595fce7906d365224512537dc7d5568a49"},
+    "tp32134_1": {"scope": "Volvo 240 LH 2.4/3.1 and EZ116K, printed pp.26,38–43,168–183,233–235", "url": "https://www.240.se/litteratur/tp32134.pdf", "sha256": "50dc6a4c7252839cea6616069361975aeda96ba9e744fdef25802cd4cd379bfa"},
+    "tp31361_1": {"scope": "Volvo 240 LH 2.4, printed pp.24–31", "url": "https://github.com/redblockpowered/lh-jetronic/blob/18cd59919784a22df038236d8d6df50f1b328944/oddities/LH2.4%20Fault%20Tracing.pdf", "sha256": "66133310b0ad7088740dddfd3f4ddb76a60c9a91f8327bd9edb701ba7126e6f3"},
+    "scan_tool": {"scope": "900 series, manual edition unverified, printed pp.117–120", "local_evidence_ids": ["owner-volvo-scan-tool-04","owner-volvo-scan-tool-06","owner-volvo-scan-tool-07","owner-volvo-scan-tool-09"]},
+    "wiring_1994": {"scope": "940 LH 4/23 p.22 and EZ116K 4/10 p.34", "local_evidence_ids": ["owner-volvo940-1994-lh24-p22","owner-volvo940-ez116k-p34"]},
+    "sb28_111": {"scope": "1993-02 US/Canada OBD DTC cassette. The tool selects the higher rate where supported. High-speed support is unverified on both target modules.", "url": "https://charm.li/Volvo/1991/240%20L4-2.3L%20SOHC%20VIN%2088%20B230F/Repair%20and%20Diagnosis/Technical%20Service%20Bulletins/All%20Technical%20Service%20Bulletins/Scan%20Tool%20-%20Usage%20During%20Trouble%20Code%20Diagnostics/Overview/"}
+  }
+}

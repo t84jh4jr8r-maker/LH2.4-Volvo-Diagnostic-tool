@@ -1,4 +1,4 @@
-"""Read offline sensor observations and their source metadata from SQLite."""
+"""Read offline sensor observations or the documented VST research profile."""
 
 import argparse
 from contextlib import closing
@@ -7,13 +7,23 @@ from pathlib import Path
 import sqlite3
 
 DEFAULT_DB = Path(__file__).resolve().parent / ".local" / "evidence.sqlite3"
+VST_REPORT = Path(__file__).resolve().parent / "research" / "vst" / "report01.json"
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--db", type=Path, default=DEFAULT_DB)
-    parser.add_argument("--signal", help="Filter by signal name, such as rpm or ect")
+    view = parser.add_mutually_exclusive_group()
+    view.add_argument("--signal", help="Filter by signal name, such as rpm or ect")
+    view.add_argument("--vst-report", action="store_true",
+                      help="Show the sourced VST reference, including target validation status")
     args = parser.parse_args()
+    if args.vst_report:
+        try:
+            print(VST_REPORT.read_text(encoding="utf-8"), end="")
+        except OSError as error:
+            parser.exit(1, f"VST reference: {error}\n")
+        return
     try:
         with closing(sqlite3.connect(args.db.resolve().as_uri() + "?mode=ro", uri=True)) as db:
             db.row_factory = sqlite3.Row
