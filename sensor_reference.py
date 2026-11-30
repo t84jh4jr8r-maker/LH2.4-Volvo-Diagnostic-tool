@@ -30,7 +30,8 @@ def main():
             rows = db.execute("""
                 SELECT m.signal, m.module, m.pin, m.operating_condition,
                        m.reference_point, m.observation, m.target_status,
-                       m.source_id, e.revision AS source_sha256, e.locator AS source_image,
+                       m.source_id, e.applicability AS source_applicability,
+                       e.revision AS source_sha256, e.locator AS source_image,
                        m.note
                 FROM sensor_reference_observations AS m
                 JOIN research_evidence AS e ON m.source_id = e.id

@@ -58,7 +58,17 @@
     "target_electrical_interface": "UNVERIFIED",
     "pulse_width_ms": null, "polarity": null, "thresholds_v": null, "timing_tolerance_ms": null
   },
+  "ignition_led_reference": {
+    "source": "SM 2-28-201, revised printed p.2",
+    "scope": "1988 bulletin, 240 B230F EZ116K, socket 6, visible diagnostic LED",
+    "document_status": "CONFIRMED",
+    "on_approx_ms": 500,
+    "off_within_digit_approx_ms": 500,
+    "between_digits_ms": [2500, 3000],
+    "target_175_electrical_timing": "UNVERIFIED"
+  },
   "sources": {
+    "sm28_201": {"scope": "240 B230F EZ116K, August 1988 bulletin, amended p.2", "url": "https://www.240.se/litteratur/sm28-201.pdf#page=2"},
     "sm23_211": {"scope": "1990-06 Volvo 200, pp.1–4", "url": "https://www.240.se/litteratur/sm23-211.pdf", "sha256": "5e912832b4f19c750ff9fbd37e725b595fce7906d365224512537dc7d5568a49"},
     "tp32134_1": {"scope": "Volvo 240 LH 2.4/3.1 and EZ116K, printed pp.26,38–43,168–183,233–235", "url": "https://www.240.se/litteratur/tp32134.pdf", "sha256": "50dc6a4c7252839cea6616069361975aeda96ba9e744fdef25802cd4cd379bfa"},
     "tp31361_1": {"scope": "Volvo 240 LH 2.4, printed pp.24–31", "url": "https://github.com/redblockpowered/lh-jetronic/blob/18cd59919784a22df038236d8d6df50f1b328944/oddities/LH2.4%20Fault%20Tracing.pdf", "sha256": "66133310b0ad7088740dddfd3f4ddb76a60c9a91f8327bd9edb701ba7126e6f3"},

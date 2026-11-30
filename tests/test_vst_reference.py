@@ -26,5 +26,9 @@ def test_report_is_available_without_a_private_database(tmp_path):
     assert report["dlc"]["target_support"]["numeric_monitor_stream"] == "UNVERIFIED"
     assert report["flash_reference"]["inter_digit_gap_nominal_ms"] == 3000
     assert report["flash_reference"]["pulse_width_ms"] is None
+    led = report["ignition_led_reference"]
+    assert (led["on_approx_ms"], led["off_within_digit_approx_ms"]) == (500, 500)
+    assert led["between_digits_ms"] == [2500, 3000]
+    assert led["target_175_electrical_timing"] == "UNVERIFIED"
     for flag in ("vehicle_connection_approved", "active_commands_enabled", "dtc_clear_enabled"):
         assert report["target"][flag] is False
