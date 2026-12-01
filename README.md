@@ -6,6 +6,7 @@
 | --- | --- |
 | `checkpoint.py` | 진행 상태 및 변경 이력 관리 |
 | `sensor_reference.py --vst-report` | [연구보고서 01](docs/VST_REPORT_01.md)의 VST 채널·진단 소켓·점멸 조작 기준을 오프라인 조회 |
+| `stall_trace.py` | 시동 꺼짐 회로 후보 조회 및 기록된 CPS 파형의 차동·공통 모드 전압 분석 |
 | `tests/` | 자체 생성 데이터 기반 테스트 |
 | `docs/` | 프로젝트 기술 기록 |
 | `data/` | Git에서 제외되는 로컬 자료 |
@@ -50,3 +51,5 @@ python3 source_audit.py .local/references/lh-jetronic 18cd59919784a22df038236d8d
 ```
 
 원본 감사는 커밋과 경로를 키로 SQLite에 누적한다. 같은 커밋으로 명령을 다시 실행하면 이전에 기록한 경로를 건너뛴다. 근거 DB와 SHA-256 인벤토리는 `.local/evidence.sqlite3`, `.local/lh-jetronic-manifest.json`에 있다.
+
+시동 꺼짐 직전 관측의 JSON은 `python3 stall_trace.py capture.json`으로 분석할 수 있다. 필요한 캡처 조건과 합성 예제는 [시동 꺼짐 회로 판정](docs/DIAGNOSTIC_SOURCE_REVIEW.md#시동이-꺼지기-직전의-회로-판정)에 있다.
