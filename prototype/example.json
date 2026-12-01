@@ -1,0 +1,20 @@
+{
+  "dtc": [{"socket": "A6", "code": "214"}],
+  "manual_edge_decodes": [{
+    "edges": [[0, 1], [100, 0], [3100, 1], [3200, 0], [6300, 1], [6400, 0]],
+    "pulse_min_us": 90, "pulse_max_us": 110,
+    "intra_min_us": 90, "intra_max_us": 110,
+    "group_min_us": 2900, "group_max_us": 3100,
+    "continuity": true, "complete": true
+  }],
+  "meta": {
+    "history_complete": true,
+    "status_history": [{"dropped_crank_edges": 0, "dropped_samples": 0, "tx_overruns": 0}],
+    "status_last": {"dropped_crank_edges": 0, "dropped_samples": 0, "tx_overruns": 0}
+  },
+  "trip_capture": {
+    "start_us": 0, "end_us": 100000, "complete": true, "initial_inactive": true,
+    "injector_edges": [[10000, 0], [12000, 1], [20000, 0], [22000, 1]],
+    "vss_rising_edges": [30000, 80000]
+  }
+}

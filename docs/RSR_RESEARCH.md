@@ -60,6 +60,14 @@
 
 ## 재현과 파일
 
+NumPy와 ngspice 공유 라이브러리가 설치된 환경에서는 합성 기록 6건을 생성해 화면 출력을 확인할 수 있다.
+
+```sh
+demo=$(mktemp -d)
+python3 -m research.rsr.experiment generate "$demo" --per-stratum 1 --workers 1
+python3 -m research.rsr.inspect_capture "$demo/captures/2ac87cb9c4ba3839.json.gz"
+```
+
 환경은 Python 3.12.14, NumPy 2.3.5, ngspice 공유 라이브러리 44.2, 그래프용 Matplotlib 3.10.8을 사용했다. 다음 명령은 프로젝트 루트에서 새 결과 디렉터리에 실행한다.
 
 ```sh

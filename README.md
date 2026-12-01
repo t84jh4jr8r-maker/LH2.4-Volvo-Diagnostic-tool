@@ -5,12 +5,18 @@
 | 경로 | 용도 |
 | --- | --- |
 | `checkpoint.py` | 진행 상태 및 변경 이력 관리 |
+| `sensor_reference.py --signal crank` | 출처와 측정 조건이 붙은 센서 관측 조회 |
 | `sensor_reference.py --vst-report` | [연구보고서 01](docs/VST_REPORT_01.md)의 VST 채널·진단 소켓·점멸 조작 기준을 오프라인 조회 |
+| [RSR 회로 연구](docs/RSR_RESEARCH.md) | 1994 순정 회로 대조와 합성 파형 SIL 결과 |
 | `stall_trace.py` | 시동 꺼짐 회로 후보 조회 및 기록된 CPS 파형의 차동·공통 모드 전압 분석 |
+| [오프라인 호스트 프로토타입](prototype/README.md) | 기록된 점멸코드·타이밍·분사·차속 분석과 Virtual ELM 응답 |
+| [수집 펌웨어 연구](firmware/README.md) | D0 에지 캡처, STM32 스타터, Nano 로거와 v0.5 오프라인 CSV 처리 |
+| [Motronic VST 구조 검사](research/vst/m18/README.md) | 별도로 확보한 M18 카트리지의 메뉴·콜백 참조 집계 |
+| `archive_manifest_audit.py` | 제공된 분할 ZIP의 파일 목록·크기·SHA-256 대조 |
 | `tests/` | 자체 생성 데이터 기반 테스트 |
 | `docs/` | 프로젝트 기술 기록 |
-| `data/` | Git에서 제외되는 로컬 자료 |
-| `.local/` | Git에서 제외되는 로컬 체크포인트 DB |
+| `data/sensor_reference.json` | 새 복제본에서 조회할 수 있는 센서 관측 53건 |
+| `.local/` | 원본 자료, 근거 SQLite, 검증 로그와 체크포인트 DB의 보관 위치 |
 
 Python 3.10 이상과 표준 라이브러리 SQLite로 체크포인트를 사용할 수 있다.
 
@@ -25,31 +31,34 @@ python3 checkpoint.py history phase-1
 ```sh
 python3 -m venv .venv
 .venv/bin/python -m pip install -r requirements-dev.txt
-.venv/bin/python -m pytest -q
+.venv/bin/python -m pytest -q tests
+python3 -m unittest discover -s prototype -p 'test_*.py'
 ```
 
-## 기존 오프라인 진단 프로토타입
-
-`volvo940_trip_extension.zip`을 `.local/volvo940_trip_extension/`에 풀어 사용한다. 현재 작업 공간에는 원본 ZIP과 30개 파일이 보존되어 있다. 매뉴얼 참조와 ROM 추출 데이터가 포함되어 있어 이 디렉터리와 ZIP은 Git 추적에서 제외된다. 새 작업 공간에서는 같은 경로에 ZIP을 풀면 된다.
+## 오프라인 분석
 
 ```sh
-(cd .local/volvo940_trip_extension && python3 -m unittest discover -q)
-(cd .local/volvo940_trip_extension && python3 offline_extensions.py example.json)
-python3 checkpoint.py history trip-extension-import
+python3 sensor_reference.py --signal crank
+python3 sensor_reference.py --vst-report
+python3 prototype/offline_extensions.py prototype/example.json
 ```
 
-기존 프로토타입 테스트 120개와 체크포인트 테스트 2개를 통과했다. 예제 입력으로 오프라인 진단 JSON 출력도 확인했다.
+센서 조회는 기본 근거 SQLite가 있으면 그 파일을 읽기 전용으로 연다. 없으면 15개 신호의 출처 있는 관측 53건을 사용한다. 다른 SQLite를 조회할 때는 `--db`로 경로를 지정한다. 53건은 모두 대상 차량 검증 전의 문헌·도면 관측이다. 출처가 충분히 식별되지 않은 표의 17건은 로컬 근거에만 보관한다.
+
+시동 꺼짐 직전 관측의 JSON은 `python3 stall_trace.py capture.json`으로 분석한다. 필요한 캡처 조건과 CPS 합성 예제는 [시동 꺼짐 회로 판정](docs/DIAGNOSTIC_SOURCE_REVIEW.md#시동이-꺼지기-직전의-회로-판정)에 있다. RSR 파형을 생성하려면 NumPy와 ngspice 공유 라이브러리가 필요하다. [합성 파형 재현](docs/RSR_RESEARCH.md#재현과-파일)
+
+대상 차량에 연결하기 전의 검증 상태와 입력 회로 범위는 [전기 설계 검토](docs/BREAKOUT_ELECTRICAL_REVIEW.md)에 있다.
 
 ## 공식 인수인계와 원본 감사
 
 공식 패키지에서 채택한 [개발 지침](AGENTS.md)과 [14단계 로드맵](ROADMAP.md)을 따른다. 원본 ZIP과 파일은 `.local/codex_handoff.zip`, `.local/codex_handoff/`에 보존했다. 연구 원문은 그 안의 `RESEARCH_HANDOFF.md`, 현재 검증 상태와 미해결 항목은 [인수인계 검증 기록](docs/HANDOFF_STATUS.md)에 있다.
 
 ```sh
-(cd .local/codex_handoff/prototype && PYTHONDONTWRITEBYTECODE=1 ../../../.venv/bin/python -m pytest -q -p no:cacheprovider)
 python3 checkpoint.py list
 python3 source_audit.py .local/references/lh-jetronic 18cd59919784a22df038236d8d6df50f1b328944
+python3 archive_manifest_audit.py /path/to/00_manifest.json /path/to/01_LH24_EZ116K_core.zip
 ```
 
-원본 감사는 커밋과 경로를 키로 SQLite에 누적한다. 같은 커밋으로 명령을 다시 실행하면 이전에 기록한 경로를 건너뛴다. 근거 DB와 SHA-256 인벤토리는 `.local/evidence.sqlite3`, `.local/lh-jetronic-manifest.json`에 있다.
+Git 원본 감사는 커밋과 경로를 키로 SQLite에 누적한다. 분할 ZIP 감사에는 받은 매니페스트와 검사할 ZIP 경로를 넘긴다. 제시된 파일의 내용과 목록을 대조하고, 제공되지 않은 묶음은 `NOT_SUPPLIED`로 표시한다. 근거 DB와 해시 인벤토리는 `.local/`에 있다.
 
-시동 꺼짐 직전 관측의 JSON은 `python3 stall_trace.py capture.json`으로 분석할 수 있다. 필요한 캡처 조건과 합성 예제는 [시동 꺼짐 회로 판정](docs/DIAGNOSTIC_SOURCE_REVIEW.md#시동이-꺼지기-직전의-회로-판정)에 있다.
+원본 ROM·매뉴얼·OCR·추출 맵은 재배포 권한을 확인한 경우에만 추가한다. 그런 파일을 입력으로 받는 도구의 사용 문서에는 필요한 파일과 검증 범위를 설명한다. 초기 스냅샷, 이전 실험 로그, 로컬 DB의 원본도 인수인계 기록에서 찾을 수 있다. [인수인계 기록](docs/HANDOFF_STATUS.md)

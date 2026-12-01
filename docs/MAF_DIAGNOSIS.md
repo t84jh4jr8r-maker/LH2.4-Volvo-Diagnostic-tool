@@ -15,3 +15,9 @@
 Bosch 적용표 D154는 1991.06–1995.08 940 **B230F** 항목에 ECU 935와 MAF 016을 함께 기재한다. 해당 B230FB 차량에 장착된 센서의 각인은 미확인이다. 016/021 시험표의 예로, **독립 기준 유량 60 kg/h에서 목표 출력은 3.0091 V**이고 0 km 허용 범위는 2.9871–3.0305 V, 사용 수명 16만 km까지의 허용 범위는 2.9758–3.0411 V다. 전압을 비교하려면 센서 품번과 기준 유량을 알아야 한다. 공회전 RPM만으로는 그 유량을 알 수 없다. [Bosch 시험표, 부록 A](https://github.com/redblockpowered/lh-jetronic/blob/18cd59919784a22df038236d8d6df50f1b328944/hardware/MAF%20info/bosch_hlm_amm_0280000016_021_table.pdf) · [Bosch 적용표 D154](https://vaglinks.com/Docs/Catalogues/Bosch.com_Vehicle_Component_Applications.pdf)
 
 첨부 ODS의 Sheet2 B13:B268(561 원시 표)과 기존 935 ROM 두 판본의 대응 영역은 각 256바이트가 모두 일치했다. 이 결과는 오프라인 디코더의 표 대조에 쓸 수 있다. Sheet1의 입력 전압 변환식은 937 회로에 근거하며 935의 전압→유량 보정은 미검증이다. [ODS 원본](https://github.com/redblockpowered/lh-jetronic/blob/18cd59919784a22df038236d8d6df50f1b328944/hardware/MAF%20info/LH_tables_and_bosch_amm_012_016_curves.ods)
+
+```sh
+python3 -m research.maf_reference /path/to/workbook.ods /path/to/935.bin
+```
+
+로컬 ODS와 ROM 경로를 넘기면 비교한 256바이트 중 일치한 개수와 SHA-256을 JSON으로 확인할 수 있다. 대상 보드 식별과 실제 유량 검증에는 추가 근거가 필요하다.
