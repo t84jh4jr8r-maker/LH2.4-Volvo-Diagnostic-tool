@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "record_id": "TP3904202-P030-R0",
+  "record_id": "TP3904202-P030-R1",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -235,6 +235,24 @@
     {
       "id": "P030-C02",
       "description": "p19 C7:3 W-SB vs p31 C7:3 GR-OR on illustrated upstream side; p30 unnumbered connector and C7 transition drawn. C7:6 p19 P bridge label vs p30 P-SB output; retain side-specific observations."
+    }
+  ],
+  "deferred_reaudit": [
+    {
+      "id": "P030-D01",
+      "source_page": 42,
+      "source_revision": "TP3904202-P042-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "Dedicated p42 confirms C166:6→3/40→C166:5 automatic start path; p30 C7:5/6 cruise branch not depicted here. Do not infer absence or merge brake/P-shift circuits.",
+      "evidence_locator": "ST07–ST20"
+    },
+    {
+      "id": "P030-D01",
+      "source_page": 43,
+      "source_revision": "TP3904202-P043-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "Physical selector switch and C166 leads corroborated. Brake dual-input timing and P-shift lock remain separate.",
+      "evidence_locator": "3/40/C166 panel"
     }
   ]
 }
