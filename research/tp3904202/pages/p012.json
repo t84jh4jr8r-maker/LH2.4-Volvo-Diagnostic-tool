@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "record_id": "TP3904202-P012-R4",
+  "record_id": "TP3904202-P012-R5",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -1052,6 +1052,58 @@
       "outcome": "PARTIAL_EVIDENCE",
       "finding": "HO2S pre-heating listed at 31/1; no connection to C3:8 or heater current confirmed by ground list alone.",
       "evidence_locator": "p20 31/1 box"
+    },
+    {
+      "id": "P012-D01",
+      "source_page": 22,
+      "source_revision": "TP3904202-P022-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "Direct conflict: C3:9 connects 2/23:2 fuel pump relay; RSR2 and 4 are fed B+ by red wiring. C3:7 is BN B+ to F1, not a proven RSR2 pin-to-pin conductor. Block old merged topology.",
+      "evidence_locator": "N01–N03"
+    },
+    {
+      "id": "P012-D02",
+      "source_page": 22,
+      "source_revision": "TP3904202-P022-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "NA LH12 via C3:24 and C2:25 to A2; LH30 via C3:5 P-W start request. C3:6 not drawn on LH page, compare EZK p34.",
+      "evidence_locator": "N11,N12"
+    },
+    {
+      "id": "P012-D03",
+      "source_page": 22,
+      "source_revision": "TP3904202-P022-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "C3:12 W to fuse1 output in NA diagram; BN alternative not established. C3:30 and market options remain open.",
+      "evidence_locator": "N01"
+    },
+    {
+      "id": "P012-D05",
+      "source_page": 22,
+      "source_revision": "TP3904202-P022-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "LH9/MAF5 and C3:9 relay coil supply branch share RSR3 switched supply; IAC and injector branch shown at C55:6 GN-R. HO2S heater via F11 C3:8. C54:3 table link remains unresolved.",
+      "evidence_locator": "N02,N04,N05,N08"
+    },
+    {
+      "id": "P012-D03",
+      "source_page": 23,
+      "source_revision": "TP3904202-P023-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "C3:12 W and :15 W-SB illustrated; heading conflict prevents independent profile confirmation.",
+      "evidence_locator": "C3 lead illustration"
+    }
+  ],
+  "source_conflicts": [
+    {
+      "id": "P022-C01",
+      "status": "CONFLICT",
+      "pins": [
+        7,
+        9
+      ],
+      "runtime_enabled": false,
+      "description": "P12 printed RSR2 labels conflict with p22 2/23:2; use p22 as page-specific NA schematic observation, not a silent edit of original table."
     }
   ]
 }
