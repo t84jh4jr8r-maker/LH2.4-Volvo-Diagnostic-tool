@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "record_id": "TP3904202-P022-R0",
+  "record_id": "TP3904202-P022-R1",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -936,5 +936,39 @@
     "printed_page": 23
   },
   "runtime_changes": false,
-  "vehicle_connection_approved": false
+  "vehicle_connection_approved": false,
+  "deferred_reaudit": [
+    {
+      "id": "P022-D04",
+      "source_page": 24,
+      "source_revision": "TP3904202-P024-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "Turbo F11 heater differs: P heater branch directly from 2/13:5; NA p22 F11 lower 3. Do not apply cross-variant fuse association.",
+      "evidence_locator": "T05"
+    },
+    {
+      "id": "P022-D06",
+      "source_page": 24,
+      "source_revision": "TP3904202-P024-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "Turbo RSR1 ground31/2, RSR2 via 2/13:6/C2:33, RSR4 B+, RSR3 ballast/coil feed. NA direct LH21 RSR driver differs. Timing/rating unverified.",
+      "evidence_locator": "T02,T03"
+    },
+    {
+      "id": "P022-D08",
+      "source_page": 24,
+      "source_revision": "TP3904202-P024-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "Turbo LH21 to 2/13:4, LH12/30 variant connector differences, LH3 not drawn, LH23 B230GT only. No signal semantics inferred.",
+      "evidence_locator": "T02,T06,T08,T09"
+    },
+    {
+      "id": "P022-D02",
+      "source_page": 25,
+      "source_revision": "TP3904202-P025-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "C300 illustrated same three labeled leads each side and BN marking; dashed variant mapping unresolved.",
+      "evidence_locator": "C300 panel"
+    }
+  ]
 }
