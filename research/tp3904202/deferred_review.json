@@ -1,0 +1,820 @@
+{
+  "schema_version": 1,
+  "source": "TP3904202 printed pages (PDF offset +2)",
+  "policy": "A later source page is a trigger for review, not automatic confirmation. Review explicit page matches and newly encountered shared identifiers/keywords, regardless of prelisted page. Record a result for each due item, even no evidence. Reopen originating page when new evidence changes/contradicts it. Physical-only or quantitative claims never promoted solely from wiring.",
+  "status_values": [
+    "OPEN",
+    "PARTIAL",
+    "RESOLVED_DOCUMENT",
+    "RESOLVED_PHYSICAL",
+    "CONFLICT"
+  ],
+  "review_outcomes": [
+    "NO_NEW_EVIDENCE",
+    "PARTIAL_EVIDENCE",
+    "RESOLVED_DOCUMENT",
+    "RESOLVED_PHYSICAL",
+    "CONFLICT"
+  ],
+  "entries": [
+    {
+      "id": "P001-D01",
+      "origin_page": 1,
+      "issue": "End matter foldout completeness",
+      "trigger_pages": [],
+      "external_triggers": [
+        "FINAL_DOCUMENT"
+      ],
+      "watch_terms": [
+        "component list",
+        "alphabetical index"
+      ],
+      "requirement": "Document completeness",
+      "status": "OPEN",
+      "reviews": []
+    },
+    {
+      "id": "P001-D02",
+      "origin_page": 1,
+      "issue": "Installed market/equipment variants",
+      "trigger_pages": [],
+      "external_triggers": [
+        "VEHICLE",
+        "SERVICE_BULLETIN"
+      ],
+      "watch_terms": [
+        "market",
+        "variant",
+        "equipment"
+      ],
+      "requirement": "Target fitment",
+      "status": "OPEN",
+      "reviews": []
+    },
+    {
+      "id": "P001-D03",
+      "origin_page": 1,
+      "issue": "Changes after September 1993",
+      "trigger_pages": [],
+      "external_triggers": [
+        "SERVICE_BULLETIN"
+      ],
+      "watch_terms": [
+        "revision",
+        "service bulletin"
+      ],
+      "requirement": "Later revisions",
+      "status": "OPEN",
+      "reviews": []
+    },
+    {
+      "id": "P002-D01",
+      "origin_page": 2,
+      "issue": "Legend does not establish numeric voltage limits",
+      "trigger_pages": [],
+      "external_triggers": [
+        "SERVICE_SPEC",
+        "BENCH"
+      ],
+      "watch_terms": [
+        "voltage",
+        "system voltage"
+      ],
+      "requirement": "Quantitative specification",
+      "status": "OPEN",
+      "reviews": []
+    },
+    {
+      "id": "P002-D02",
+      "origin_page": 2,
+      "issue": "Central locking example full circuit",
+      "trigger_pages": [
+        138
+      ],
+      "external_triggers": [],
+      "watch_terms": [
+        "central locking"
+      ],
+      "requirement": "Diagram cross-reference",
+      "status": "OPEN",
+      "reviews": []
+    },
+    {
+      "id": "P002-D03",
+      "origin_page": 2,
+      "issue": "Shield terminations and grounding",
+      "trigger_pages": [
+        14,
+        17,
+        20,
+        21,
+        22,
+        34
+      ],
+      "external_triggers": [
+        "BENCH"
+      ],
+      "watch_terms": [
+        "shield",
+        "screened",
+        "ground"
+      ],
+      "requirement": "Circuit-specific topology",
+      "status": "OPEN",
+      "reviews": []
+    },
+    {
+      "id": "P003-D01",
+      "origin_page": 3,
+      "issue": "Central locking physical example",
+      "trigger_pages": [
+        139
+      ],
+      "external_triggers": [],
+      "watch_terms": [
+        "central locking"
+      ],
+      "requirement": "Physical diagram cross-reference",
+      "status": "OPEN",
+      "reviews": []
+    },
+    {
+      "id": "P003-D02",
+      "origin_page": 3,
+      "issue": "Full component identity dictionary",
+      "trigger_pages": [],
+      "external_triggers": [
+        "FINAL_DOCUMENT"
+      ],
+      "watch_terms": [
+        "component list",
+        "foldout"
+      ],
+      "requirement": "Component list",
+      "status": "OPEN",
+      "reviews": []
+    },
+    {
+      "id": "P003-D03",
+      "origin_page": 3,
+      "issue": "Target harness routing and equipment",
+      "trigger_pages": [],
+      "external_triggers": [
+        "VEHICLE"
+      ],
+      "watch_terms": [
+        "harness",
+        "equipment"
+      ],
+      "requirement": "Actual fitment",
+      "status": "OPEN",
+      "reviews": []
+    },
+    {
+      "id": "P004-D01",
+      "origin_page": 4,
+      "issue": "15/2 physical pin continuity and resistance",
+      "trigger_pages": [
+        46,
+        48,
+        84,
+        136
+      ],
+      "external_triggers": [
+        "BENCH"
+      ],
+      "watch_terms": [
+        "15/2"
+      ],
+      "requirement": "Separate document topology from physical continuity",
+      "status": "OPEN",
+      "reviews": []
+    },
+    {
+      "id": "P004-D02",
+      "origin_page": 4,
+      "issue": "3/2 market-specific switch state matrices and target fitment",
+      "trigger_pages": [
+        46,
+        48,
+        50,
+        52,
+        54,
+        56,
+        60,
+        62,
+        78,
+        80,
+        82,
+        84
+      ],
+      "external_triggers": [
+        "VEHICLE"
+      ],
+      "watch_terms": [
+        "3/2",
+        "light switch"
+      ],
+      "requirement": "Variant-specific matrices and target selection",
+      "status": "OPEN",
+      "reviews": []
+    },
+    {
+      "id": "P004-D03",
+      "origin_page": 4,
+      "issue": "Japan fuse 25 route",
+      "trigger_pages": [
+        80,
+        82,
+        84
+      ],
+      "external_triggers": [],
+      "watch_terms": [
+        "11/25",
+        "Japan"
+      ],
+      "requirement": "Japan-specific diagram",
+      "status": "OPEN",
+      "reviews": []
+    },
+    {
+      "id": "P004-D04",
+      "origin_page": 4,
+      "issue": "2/6 actual continuity and transients",
+      "trigger_pages": [
+        136,
+        148,
+        150
+      ],
+      "external_triggers": [
+        "BENCH",
+        "VEHICLE"
+      ],
+      "watch_terms": [
+        "2/6",
+        "15I"
+      ],
+      "requirement": "Document comparison and measured behavior",
+      "status": "OPEN",
+      "reviews": []
+    },
+    {
+      "id": "P004-D05",
+      "origin_page": 4,
+      "issue": "Independent exhaustive segment-to-image coverage",
+      "trigger_pages": [],
+      "external_triggers": [
+        "FINAL_TOPOLOGY"
+      ],
+      "watch_terms": [
+        "netlist",
+        "coverage"
+      ],
+      "requirement": "Line-by-line evidence",
+      "status": "OPEN",
+      "reviews": []
+    },
+    {
+      "id": "P005-D01",
+      "origin_page": 5,
+      "issue": "Installed fuse values and equipment",
+      "trigger_pages": [],
+      "external_triggers": [
+        "VEHICLE"
+      ],
+      "watch_terms": [
+        "fuse",
+        "equipment"
+      ],
+      "requirement": "Actual fitment",
+      "status": "OPEN",
+      "reviews": []
+    },
+    {
+      "id": "P005-D02",
+      "origin_page": 5,
+      "issue": "Fuse-load association vs paths and current",
+      "trigger_pages": [
+        22,
+        24,
+        28,
+        34,
+        40,
+        42,
+        134,
+        136,
+        142,
+        148,
+        156,
+        158,
+        160
+      ],
+      "external_triggers": [
+        "BENCH",
+        "VEHICLE"
+      ],
+      "watch_terms": [
+        "fuse",
+        "load"
+      ],
+      "requirement": "Dedicated circuit and measurements",
+      "status": "OPEN",
+      "reviews": []
+    },
+    {
+      "id": "P005-D03",
+      "origin_page": 5,
+      "issue": "Engine cooling fan protection and branch",
+      "trigger_pages": [
+        28,
+        29
+      ],
+      "external_triggers": [],
+      "watch_terms": [
+        "2/11",
+        "6/29"
+      ],
+      "requirement": "Fan schematic",
+      "status": "OPEN",
+      "reviews": []
+    },
+    {
+      "id": "P006-D01",
+      "origin_page": 6,
+      "issue": "Switch contact resistance, thresholds and crank transients",
+      "trigger_pages": [
+        40,
+        42
+      ],
+      "external_triggers": [
+        "BENCH",
+        "VEHICLE"
+      ],
+      "watch_terms": [
+        "3/1",
+        "15R",
+        "15I",
+        "50"
+      ],
+      "requirement": "Separate static and dynamic properties",
+      "status": "OPEN",
+      "reviews": []
+    },
+    {
+      "id": "P006-D02",
+      "origin_page": 6,
+      "issue": "Engine bay relay pinout, part number and electrical behavior",
+      "trigger_pages": [
+        22,
+        23,
+        24,
+        25,
+        28,
+        29,
+        34,
+        35,
+        44,
+        45
+      ],
+      "external_triggers": [
+        "SERVICE_SPEC",
+        "BENCH"
+      ],
+      "watch_terms": [
+        "2/11",
+        "2/12",
+        "2/14",
+        "2/38"
+      ],
+      "requirement": "Relay schematic and specifications",
+      "status": "OPEN",
+      "reviews": []
+    },
+    {
+      "id": "P006-D03",
+      "origin_page": 6,
+      "issue": "Installed equipment and orientation",
+      "trigger_pages": [],
+      "external_triggers": [
+        "VEHICLE"
+      ],
+      "watch_terms": [
+        "relay",
+        "orientation"
+      ],
+      "requirement": "Vehicle confirmation",
+      "status": "OPEN",
+      "reviews": []
+    },
+    {
+      "id": "P006-D04",
+      "origin_page": 6,
+      "issue": "Safe measurement and runtime validation",
+      "trigger_pages": [],
+      "external_triggers": [
+        "BENCH",
+        "VEHICLE"
+      ],
+      "watch_terms": [
+        "input safety"
+      ],
+      "requirement": "Electrical safety approval",
+      "status": "OPEN",
+      "reviews": []
+    },
+    {
+      "id": "P006-D05",
+      "origin_page": 6,
+      "issue": "AW starter inhibitor and start request vs rotation",
+      "trigger_pages": [
+        42,
+        43
+      ],
+      "external_triggers": [],
+      "watch_terms": [
+        "3/40",
+        "starter"
+      ],
+      "requirement": "AW schematic",
+      "status": "OPEN",
+      "reviews": []
+    },
+    {
+      "id": "P007-D01",
+      "origin_page": 7,
+      "issue": "Installed relay part numbers and socket pins",
+      "trigger_pages": [
+        22,
+        24,
+        28,
+        46,
+        128,
+        130,
+        136,
+        148
+      ],
+      "external_triggers": [
+        "SERVICE_SPEC",
+        "VEHICLE"
+      ],
+      "watch_terms": [
+        "relay"
+      ],
+      "requirement": "Circuit and actual hardware",
+      "status": "OPEN",
+      "reviews": []
+    },
+    {
+      "id": "P007-D02",
+      "origin_page": 7,
+      "issue": "Relay coil/contact topology and rating",
+      "trigger_pages": [
+        22,
+        24,
+        46,
+        130,
+        136,
+        148,
+        150
+      ],
+      "external_triggers": [
+        "SERVICE_SPEC",
+        "BENCH"
+      ],
+      "watch_terms": [
+        "2/6",
+        "2/23",
+        "2/13",
+        "2/37",
+        "2/8"
+      ],
+      "requirement": "Circuit and measured/spec behavior",
+      "status": "OPEN",
+      "reviews": []
+    },
+    {
+      "id": "P007-D03",
+      "origin_page": 7,
+      "issue": "Dash-marked relay slots and optional equipment",
+      "trigger_pages": [],
+      "external_triggers": [
+        "VEHICLE"
+      ],
+      "watch_terms": [
+        "relay slot"
+      ],
+      "requirement": "Actual fitment",
+      "status": "OPEN",
+      "reviews": []
+    },
+    {
+      "id": "P007-D04",
+      "origin_page": 7,
+      "issue": "Market configuration",
+      "trigger_pages": [
+        110,
+        112
+      ],
+      "external_triggers": [
+        "VEHICLE"
+      ],
+      "watch_terms": [
+        "2/5",
+        "Korea"
+      ],
+      "requirement": "Market evidence",
+      "status": "OPEN",
+      "reviews": []
+    },
+    {
+      "id": "P007-D05",
+      "origin_page": 7,
+      "issue": "Fuel relay alternatives 2/13 and 2/23",
+      "trigger_pages": [
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        36,
+        37
+      ],
+      "external_triggers": [],
+      "watch_terms": [
+        "2/13",
+        "2/23"
+      ],
+      "requirement": "Variant-specific paths",
+      "status": "OPEN",
+      "reviews": []
+    },
+    {
+      "id": "P007-D06",
+      "origin_page": 7,
+      "issue": "AW vs M46 overdrive relay",
+      "trigger_pages": [
+        128,
+        130,
+        131
+      ],
+      "external_triggers": [],
+      "watch_terms": [
+        "2/8"
+      ],
+      "requirement": "Transmission-specific path",
+      "status": "OPEN",
+      "reviews": []
+    },
+    {
+      "id": "P008-D01",
+      "origin_page": 8,
+      "issue": "Target body and market harness",
+      "trigger_pages": [],
+      "external_triggers": [
+        "VEHICLE"
+      ],
+      "watch_terms": [
+        "harness",
+        "body"
+      ],
+      "requirement": "Actual fitment",
+      "status": "OPEN",
+      "reviews": []
+    },
+    {
+      "id": "P008-D02",
+      "origin_page": 8,
+      "issue": "Cable bundle, connectors, wire gauge and shielding",
+      "trigger_pages": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "external_triggers": [
+        "SERVICE_SPEC",
+        "VEHICLE"
+      ],
+      "watch_terms": [
+        "connector",
+        "harness",
+        "shield"
+      ],
+      "requirement": "Separate connector records from actual harness",
+      "status": "OPEN",
+      "reviews": []
+    },
+    {
+      "id": "P008-D03",
+      "origin_page": 8,
+      "issue": "Two ABS callouts and installed position",
+      "trigger_pages": [
+        134,
+        135
+      ],
+      "external_triggers": [
+        "VEHICLE"
+      ],
+      "watch_terms": [
+        "ABS"
+      ],
+      "requirement": "ABS diagram",
+      "status": "OPEN",
+      "reviews": []
+    },
+    {
+      "id": "P008-D04",
+      "origin_page": 8,
+      "issue": "No electrical connection or threshold approval",
+      "trigger_pages": [],
+      "external_triggers": [
+        "BENCH",
+        "VEHICLE"
+      ],
+      "watch_terms": [
+        "input safety"
+      ],
+      "requirement": "Physical verification",
+      "status": "OPEN",
+      "reviews": []
+    },
+    {
+      "id": "P009-D01",
+      "origin_page": 9,
+      "issue": "C1 actual fitment, viewing orientation and continuity",
+      "trigger_pages": [
+        18,
+        19
+      ],
+      "external_triggers": [
+        "VEHICLE"
+      ],
+      "watch_terms": [
+        "C1"
+      ],
+      "requirement": "Connector orientation and actual fitment",
+      "status": "OPEN",
+      "reviews": []
+    },
+    {
+      "id": "P009-D02",
+      "origin_page": 9,
+      "issue": "C1 dash rows not proof of vacant cavities",
+      "trigger_pages": [],
+      "external_triggers": [
+        "VEHICLE"
+      ],
+      "watch_terms": [
+        "C1"
+      ],
+      "requirement": "Actual cavity population",
+      "status": "OPEN",
+      "reviews": []
+    },
+    {
+      "id": "P009-D03",
+      "origin_page": 9,
+      "issue": "C1 fuel sender/primer pump pins 9,16,17",
+      "trigger_pages": [
+        22,
+        23,
+        26,
+        27,
+        114,
+        115
+      ],
+      "external_triggers": [],
+      "watch_terms": [
+        "C1",
+        "fuel pump",
+        "fuel gauge"
+      ],
+      "requirement": "Identify each endpoint separately",
+      "status": "OPEN",
+      "reviews": []
+    },
+    {
+      "id": "P009-D04",
+      "origin_page": 9,
+      "issue": "C1 speedometer sensor pins 11,12",
+      "trigger_pages": [
+        114,
+        115,
+        116,
+        117
+      ],
+      "external_triggers": [
+        "SERVICE_SPEC",
+        "BENCH"
+      ],
+      "watch_terms": [
+        "C1",
+        "speedometer"
+      ],
+      "requirement": "Polarity and wiring distinct from physical waveform",
+      "status": "OPEN",
+      "reviews": []
+    },
+    {
+      "id": "P009-D05",
+      "origin_page": 9,
+      "issue": "C1 pin 24 ground",
+      "trigger_pages": [
+        20,
+        21
+      ],
+      "external_triggers": [
+        "BENCH"
+      ],
+      "watch_terms": [
+        "C1",
+        "ground"
+      ],
+      "requirement": "Ground ID and continuity",
+      "status": "OPEN",
+      "reviews": []
+    },
+    {
+      "id": "P009-D06",
+      "origin_page": 9,
+      "issue": "C1 rear heater/window load pins 10,50,51,53",
+      "trigger_pages": [
+        136,
+        137,
+        142,
+        143,
+        144,
+        145
+      ],
+      "external_triggers": [
+        "BENCH"
+      ],
+      "watch_terms": [
+        "C1",
+        "heater",
+        "window"
+      ],
+      "requirement": "Topology and actual current",
+      "status": "OPEN",
+      "reviews": []
+    },
+    {
+      "id": "P009-D07",
+      "origin_page": 9,
+      "issue": "C1 multiple functions pins 29,35,36,38,41",
+      "trigger_pages": [
+        72,
+        73,
+        74,
+        75,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127,
+        138,
+        139
+      ],
+      "external_triggers": [
+        "VEHICLE"
+      ],
+      "watch_terms": [
+        "C1",
+        "central locking",
+        "speaker"
+      ],
+      "requirement": "Preserve body/market alternatives",
+      "status": "OPEN",
+      "reviews": []
+    },
+    {
+      "id": "P009-D08",
+      "origin_page": 9,
+      "issue": "Remaining C1 endpoints, voltage and loading",
+      "trigger_pages": [],
+      "external_triggers": [
+        "FINAL_TOPOLOGY",
+        "BENCH"
+      ],
+      "watch_terms": [
+        "C1"
+      ],
+      "requirement": "Review any later explicit C1 occurrence and physical requirements",
+      "status": "OPEN",
+      "reviews": []
+    }
+  ]
+}
