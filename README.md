@@ -62,3 +62,7 @@ python3 archive_manifest_audit.py /path/to/00_manifest.json /path/to/01_LH24_EZ1
 Git 원본 감사는 커밋과 경로를 키로 SQLite에 누적한다. 분할 ZIP 감사에는 받은 매니페스트와 검사할 ZIP 경로를 넘긴다. 제시된 파일의 내용과 목록을 대조하고, 제공되지 않은 묶음은 `NOT_SUPPLIED`로 표시한다. 근거 DB와 해시 인벤토리는 `.local/`에 있다.
 
 원본 ROM·매뉴얼·OCR·추출 맵은 재배포 권한을 확인한 경우에만 추가한다. 그런 파일을 입력으로 받는 도구의 사용 문서에는 필요한 파일과 검증 범위를 설명한다. 초기 스냅샷, 이전 실험 로그, 로컬 DB의 원본도 인수인계 기록에서 찾을 수 있다. [인수인계 기록](docs/HANDOFF_STATUS.md)
+
+## 센서 개별 및 복합 진단 연구
+
+[연구 색인](docs/RESEARCH_INDEX.md)에서 개별 센서 및 CPS·노크 연계 연구를 확인한다. 연구 근거는 실차 검증 및 연결 승인을 의미하지 않는다.

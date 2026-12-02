@@ -1,0 +1,126 @@
+{
+  "schema_version": 1,
+  "target": {
+    "engine": "B230FB",
+    "year": 1994,
+    "transmission": "AW",
+    "lh": "0280000935",
+    "ezk": "0227400175"
+  },
+  "sensor": {
+    "bosch_candidate": "0261231046",
+    "volvo_candidate": "1367644",
+    "target_status": "UNVERIFIED",
+    "capacitance_observation_pf": 1000,
+    "capacitance_scope": "one same-number Elektor sample; prior report; not tolerance",
+    "torque_candidate_nm": 20,
+    "maximum_output_v": null,
+    "sensitivity_mv_g": null
+  },
+  "family_reference": {
+    "source": "S1",
+    "center_hz_candidate": 7500,
+    "angle_start_deg_candidate": -15,
+    "angle_end_deg_candidate": 55,
+    "delay_ignition_pulses_candidate": 3,
+    "target_status": "UNVERIFIED",
+    "runtime_use": false
+  },
+  "channels": {
+    "knock": {
+      "signal": 13,
+      "return": 12,
+      "status": "UNVERIFIED"
+    },
+    "cps": {
+      "pair": [
+        10,
+        23
+      ],
+      "shield": 11,
+      "status": "UNVERIFIED"
+    },
+    "rpm": {
+      "ezk": 17,
+      "lh": 1,
+      "status": "UNVERIFIED"
+    },
+    "ignition": {
+      "ezk": 16,
+      "status": "UNVERIFIED"
+    },
+    "enrichment": {
+      "ezk": 4,
+      "lh": 28,
+      "status": "UNVERIFIED"
+    }
+  },
+  "hardware_candidate": {
+    "status": "CALCULATED",
+    "input_resistance_ohm": 10000000,
+    "additional_input_capacitance_pf": 10,
+    "sample_rate_candidate_sps": 100000,
+    "voltage_range_v": null,
+    "max_leakage_a": null,
+    "filter_bandwidth_hz": null,
+    "vehicle_connection_approved": false
+  },
+  "diagnostic_policy": {
+    "confirm_knock_enabled": false,
+    "cylinder_identification_enabled": false,
+    "enrichment_fault_enabled": false,
+    "require_phase_verification": true,
+    "require_capture_integrity": true,
+    "offline_only": true
+  },
+  "sources": {
+    "S1": {
+      "title": "Volvo TP31397/1 Group 28 Ignition Systems",
+      "url": "https://samraeng.com/IGNITION/Volvo%20TP%2031397-1%20Ignition-OCR.pdf",
+      "locator": "printed pp.30–33, prior OCR reading; original page alignment not revalidated",
+      "scope": "historical EZ-K family"
+    },
+    "S2": {
+      "title": "Volvo 700/900 Data Sheet 1991–94 Group 28",
+      "url": "https://www.volvoclub.org.uk/tech/data/700-900DataSheet91_94-Sec2a.pdf#page=24",
+      "locator": "PDF p.24, prior research",
+      "scope": "model-year family, not as-built car"
+    },
+    "S3": {
+      "title": "Volvo TP32134/1",
+      "url": "https://www.240.se/litteratur/tp32134.pdf",
+      "locator": "printed pp.19,44,94–95,178; prior research",
+      "scope": "historical 240 B230F"
+    },
+    "S4": {
+      "title": "1994 Volvo 940 wiring",
+      "url": "https://ozvolvo.org/archive/?book=908864f399",
+      "locator": "printed pp.22,34; existing project wiring evidence",
+      "scope": "B230FB diagram, not as-built verification"
+    },
+    "S5": {
+      "title": "Elektor March/April 2015",
+      "url": "https://sti.passtek.net/revues/Elektor_EN/2015/EN201503.pdf#page=98",
+      "locator": "printed pp.98–99; prior same-part experiment",
+      "scope": "one 0261231046 sample"
+    },
+    "S6": {
+      "title": "Pinned upstream reverse-engineering archive",
+      "url": "https://github.com/redblockpowered/lh-jetronic/tree/18cd59919784a22df038236d8d6df50f1b328944",
+      "locator": "ez116k/ and hardware/",
+      "scope": "public community artifact, not Bosch validation"
+    },
+    "S7": {
+      "title": "Volvo 940 1991 workshop signal description",
+      "url": "https://workshop-manuals.com/volvo/940_1991_factory/2_engine_with_mountings_and_equipment/28_ignition_and_control_systems/specifications_electrical_electronic/signal_description_control_module/",
+      "locator": "signal description, prior research; exact subpage and wording pending",
+      "scope": "940 family"
+    },
+    "S8": {
+      "title": "Existing project electrical and wiring review",
+      "url": "https://github.com/t84jh4jr8r-maker/LH2.4-Volvo-Diagnostic-tool/blob/fb2e5863bade9f346e35fea832c9a964504a74a7/docs/BREAKOUT_ELECTRICAL_REVIEW.md",
+      "locator": "D0/D1 and safety gates",
+      "scope": "project baseline"
+    }
+  }
+}

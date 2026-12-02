@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "status": "research requirements only; not implemented",
+  "target": "1994_B230FB_935_175",
+  "required_capture_metadata": [
+    "session_id",
+    "monotonic_clock",
+    "sample_sequence",
+    "channel_ids",
+    "calibration_verified",
+    "reference_verified",
+    "capture_integrity_verified",
+    "common_timebase",
+    "timing_uncertainty",
+    "clipping_flags",
+    "drop_counters",
+    "anti_aliasing_verified",
+    "channel_skew"
+  ],
+  "angle_window_requires": [
+    "verified_crank_geometry",
+    "verified_TDC_offset",
+    "valid_crank_sync",
+    "valid_capture"
+  ],
+  "cylinder_attribution_additional_requires": [
+    "verified_720_degree_phase",
+    "verified_cylinder_reference"
+  ],
+  "invalidators": [
+    "missing_samples",
+    "clipping",
+    "reset",
+    "overflow",
+    "lost_sync",
+    "unverified_calibration",
+    "asynchronous_capture"
+  ],
+  "candidate_outputs": [
+    "vibration_elevated",
+    "timing_changed",
+    "path_mismatch",
+    "not_evaluable"
+  ],
+  "disabled_outputs": [
+    "confirmed_knock",
+    "confirmed_sensor_failure",
+    "confirmed_ECU_failure",
+    "unverified_cylinder_id",
+    "unverified_retard_angle"
+  ],
+  "vehicle_connection_approved": false,
+  "implementation_status": "UNVERIFIED",
+  "host_tests_run": false
+}

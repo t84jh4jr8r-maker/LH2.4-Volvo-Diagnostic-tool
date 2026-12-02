@@ -1,0 +1,96 @@
+{
+  "source_commit": "18cd59919784a22df038236d8d6df50f1b328944",
+  "source_repo": "https://github.com/redblockpowered/lh-jetronic",
+  "evidence_status": "CONFIRMED prior file observations only; UNVERIFIED semantics, authenticity and target application",
+  "rom_size": 32768,
+  "total_bytes": 262144,
+  "roms": [
+    {
+      "suffix": 140,
+      "sha": "573864f8911c54848ffb1ad071b4df736fc1eacf",
+      "layout": "B",
+      "unique_8k_blocks": 2,
+      "all_ff_windows_per_candidate": 2
+    },
+    {
+      "suffix": 146,
+      "sha": "d84785a3aef3eb6fbb7aed62e23e587bbe8fc5ca",
+      "layout": "B",
+      "unique_8k_blocks": 2,
+      "all_ff_windows_per_candidate": 2
+    },
+    {
+      "suffix": 147,
+      "sha": "019206c009960215e773af7b78d5e5e55cf7c835",
+      "layout": "A",
+      "unique_8k_blocks": 1
+    },
+    {
+      "suffix": 148,
+      "sha": "3521ee2a019234a315ee30c1a122043cd41429aa",
+      "layout": null,
+      "unique_8k_blocks": 1
+    },
+    {
+      "suffix": 169,
+      "sha": "bf1911a854495ba3240ad04ae23cc50fa618db43",
+      "layout": "B",
+      "unique_8k_blocks": 1
+    },
+    {
+      "suffix": 207,
+      "sha": "993f084d566ead09316c6c8f13fe8a51929ed900",
+      "layout": "A",
+      "unique_8k_blocks": 1
+    },
+    {
+      "suffix": 208,
+      "sha": "f5560847cdcacbdb374db8509d329327224828cd",
+      "layout": "B",
+      "unique_8k_blocks": 1
+    },
+    {
+      "suffix": 219,
+      "sha": "11503ec68cb2ff814b509c635ec25f9e6c4863da",
+      "layout": "A",
+      "unique_8k_blocks": 1
+    }
+  ],
+  "layouts": {
+    "A": {
+      "xdf": "ez116k/EZK 219_207_175_147 Basic A.xdf",
+      "sha": "e95fa1da64bd29a0ec762a66c6033b6a59fb11cc",
+      "candidate_offsets": {
+        "threshold": "0x1E6B",
+        "recovery": "0x1EBB",
+        "retard1": "0x1EC3",
+        "retard2": "0x1ECB"
+      },
+      "second_recovery_title": "0x3EBB",
+      "embedded": "0x1EBB"
+    },
+    "B": {
+      "xdf": "ez116k/EZK 208_177_169_146_140 Basic B.xdf",
+      "sha": "31c2d6bfb87ece116d3273cded17836b551e8c03",
+      "candidate_offsets": {
+        "threshold": "0x1F10",
+        "recovery": "0x1F18",
+        "retard1": "0x1DB0",
+        "retard2": "0x1DB8"
+      },
+      "second_recovery_title": "0x3F18",
+      "embedded": "0x1F18"
+    }
+  },
+  "window_length_bytes": 8,
+  "nominal_block_stride_bytes": 8192,
+  "target175": {
+    "rom_present_in_pinned_tree": false,
+    "xdf_candidate": "A",
+    "pcb_path": "hardware/LH and EZK PCB Pictures/EZ116K 175.jpg",
+    "pcb_blob_sha": "495fe8e1d872d6b9a1433e4277c02ad3735756b8",
+    "verified": false
+  },
+  "raw_tables_distributed": false,
+  "vehicle_verified": false
+}
