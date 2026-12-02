@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "record_id": "TP3904202-P009-R0",
+  "record_id": "TP3904202-P009-R1",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -869,5 +869,55 @@
       52
     ],
     "all_cavity_rows_match": true
-  }
+  },
+  "deferred_reaudit": [
+    {
+      "id": "P009-D06",
+      "source_page": 18,
+      "source_revision": "TP3904202-P018-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "C144:17/18/19 GN/GR/P correspond by function and color to rear-window paths; C144:20 supply Y-R and :21 ground SB. No direct C1 continuity established.",
+      "evidence_locator": "p18 C144 rows 17–21"
+    },
+    {
+      "id": "P009-D03",
+      "source_page": 20,
+      "source_revision": "TP3904202-P020-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "LH2.4 primer pump listed at 31/11 in rear estate illustration; individual C1:9/16/17 assignments remain open.",
+      "evidence_locator": "p20 31/11 box"
+    },
+    {
+      "id": "P009-D04",
+      "source_page": 20,
+      "source_revision": "TP3904202-P020-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "Speedometer listed under 31/6; C1 differential sensor pair remains distinct; no claim that either sensor conductor directly grounds there.",
+      "evidence_locator": "p20 31/6 box"
+    },
+    {
+      "id": "P009-D06",
+      "source_page": 20,
+      "source_revision": "TP3904202-P020-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "Heated rear window listed at 31/5; no direct C1:10 continuity or current established.",
+      "evidence_locator": "p20 31/5 box"
+    },
+    {
+      "id": "P009-D03",
+      "source_page": 21,
+      "source_revision": "TP3904202-P021-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "31/13 lists LH primer pump; 31/10 lists LH main fuel pump and fuel gauge. Separate pump grounds, body variant and individual C1 rows pending.",
+      "evidence_locator": "p21 31/13 and 31/10 boxes"
+    },
+    {
+      "id": "P009-D06",
+      "source_page": 21,
+      "source_revision": "TP3904202-P021-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "31/10 lists power windows and 31/9 heated seats; no C1 path or current quantified.",
+      "evidence_locator": "p21 31/9 and 31/10 boxes"
+    }
+  ]
 }
