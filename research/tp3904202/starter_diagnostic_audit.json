@@ -1,0 +1,176 @@
+{
+  "schema_version": 1,
+  "id": "TP3904202-STARTER-DIAGNOSTIC-R0",
+  "source": {
+    "record": "TP3904202-P042-R0",
+    "blob": "b2b39a80baae98268d48ba36463de362b83b2a51",
+    "corroboration": "TP3904202-P043-R0",
+    "cross_refs": [
+      "p22 N12",
+      "p24 T09",
+      "p30 CR07",
+      "p40 CH01–CH07"
+    ]
+  },
+  "status": "CALCULATED",
+  "runtime_enabled": false,
+  "scope": "Ideal Boolean command continuity model for automatic branch only; no analog voltage or actual starter rotation inferred.",
+  "cases": [
+    {
+      "request": false,
+      "supply": false,
+      "inhibitor_closed": false,
+      "service_request": false,
+      "starter_50_command": false,
+      "cranking": "NOT_ESTABLISHED"
+    },
+    {
+      "request": false,
+      "supply": true,
+      "inhibitor_closed": false,
+      "service_request": false,
+      "starter_50_command": false,
+      "cranking": "NOT_ESTABLISHED"
+    },
+    {
+      "request": false,
+      "supply": false,
+      "inhibitor_closed": true,
+      "service_request": false,
+      "starter_50_command": false,
+      "cranking": "NOT_ESTABLISHED"
+    },
+    {
+      "request": false,
+      "supply": true,
+      "inhibitor_closed": true,
+      "service_request": false,
+      "starter_50_command": false,
+      "cranking": "NOT_ESTABLISHED"
+    },
+    {
+      "request": true,
+      "supply": false,
+      "inhibitor_closed": false,
+      "service_request": false,
+      "starter_50_command": false,
+      "cranking": "NOT_ESTABLISHED"
+    },
+    {
+      "request": true,
+      "supply": true,
+      "inhibitor_closed": false,
+      "service_request": true,
+      "starter_50_command": false,
+      "cranking": "NOT_ESTABLISHED"
+    },
+    {
+      "request": true,
+      "supply": false,
+      "inhibitor_closed": true,
+      "service_request": false,
+      "starter_50_command": false,
+      "cranking": "NOT_ESTABLISHED"
+    },
+    {
+      "request": true,
+      "supply": true,
+      "inhibitor_closed": true,
+      "service_request": true,
+      "starter_50_command": true,
+      "cranking": "NOT_ESTABLISHED"
+    }
+  ],
+  "checks": {
+    "case_count": 8,
+    "open_inhibitor_blocks": true,
+    "no_request_no_command": true,
+    "no_supply_no_command": true,
+    "upstream_independent_of_inhibitor": true,
+    "no_rotation_inference": true
+  },
+  "observations": [
+    {
+      "signal": "Upstream start request (3/1:50, C2:24, 17/1:1; LH30 cross-reference)",
+      "purpose": "Start request exists before 3/40; no proof of cranking or authorization."
+    },
+    {
+      "signal": "Downstream terminal50 (C166:5, C2:1, C51:5)",
+      "purpose": "Determine command-path delivery independently of upstream request; no physical threshold specified."
+    },
+    {
+      "signal": "Battery posts and starter30 relative to respective reference",
+      "purpose": "Separate upstream battery sag and local positive cable drop."
+    },
+    {
+      "signal": "Starter case relative to battery negative",
+      "purpose": "Assess return-path voltage difference; exact ground bond not assumed."
+    },
+    {
+      "signal": "Starter current and independent CPS-derived crank motion",
+      "purpose": "Separate solenoid actuation, motor operation and actual crankshaft rotation. CPS loss is not proof of no rotation; independent motion evidence needed if CPS absent."
+    }
+  ],
+  "hypotheses": [
+    {
+      "pattern": "Upstream request absent",
+      "candidates": [
+        "ignition supply",
+        "ignition switch",
+        "request wiring",
+        "measurement/reference fault"
+      ],
+      "not_proven": "exact fault"
+    },
+    {
+      "pattern": "Upstream request present; downstream command absent",
+      "candidates": [
+        "inhibitor normally open",
+        "inhibitor switch or adjustment fault",
+        "connector/wiring issue",
+        "measurement error"
+      ],
+      "not_proven": "inhibitor failure without actual gear/switch state"
+    },
+    {
+      "pattern": "Downstream command present; no verified starter current",
+      "candidates": [
+        "terminal50 delivery under load",
+        "solenoid winding/contact problem",
+        "main feed/return problem"
+      ],
+      "not_proven": "starter failure from voltage alone"
+    },
+    {
+      "pattern": "Starter current present; no verified engine rotation",
+      "candidates": [
+        "mechanical engagement problem",
+        "motor fault or mechanical load",
+        "CPS acquisition or motion measurement issue"
+      ],
+      "not_proven": "single root cause"
+    },
+    {
+      "pattern": "Engine rotation verified; no combustion",
+      "candidates": [
+        "ignition/fuel/injection/engine condition"
+      ],
+      "not_proven": "start command path fault solely from no-start"
+    },
+    {
+      "pattern": "Cranking-associated ECU supply disturbance",
+      "candidates": [
+        "battery impedance",
+        "positive or return path drop",
+        "starter load",
+        "local ECU supply"
+      ],
+      "not_proven": "starter failure or numerical voltage threshold"
+    }
+  ],
+  "gates": [
+    "No bypassing or driving 3/40 or 17/1; non-automatic connector alternative is documentation only.",
+    "Actual P/N switch matrix, electrical thresholds, current, timing and input protection are unverified.",
+    "No runtime changes or vehicle connection approval."
+  ]
+}
