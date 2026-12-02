@@ -42,7 +42,14 @@
         "status": "CONFIRMED",
         "target_status": "UNVERIFIED"
       },
-      "note": "문헌상 약 8 Ω이다. 장착 밸브 품번·시험 온도별 허용 범위와 실제 움직임은 별도 근거가 필요하다."
+      "note": "문헌상 약 8 Ω이다. 장착 밸브 품번·시험 온도별 허용 범위와 실제 움직임은 별도 근거가 필요하다.",
+      "r9_claim_ids": [
+        "IAC_R"
+      ],
+      "r9_component": "iac",
+      "r9_disposition": "EXISTING",
+      "r9_source_id": "LH_MANUAL",
+      "r9_source_retrieval": "EXISTING_CODE"
     },
     {
       "id": "iac_historical_dtc_open_current_condition",
@@ -64,7 +71,14 @@
         "status": "CONFIRMED",
         "target_status": "UNVERIFIED"
       },
-      "note": "역사 ECU가 회로 단선으로 보는 전류 조건이다. 측정창과 935에서의 적용성은 미확인이다."
+      "note": "역사 ECU가 회로 단선으로 보는 전류 조건이다. 측정창과 935에서의 적용성은 미확인이다.",
+      "r9_claim_ids": [
+        "IAC_DTC223"
+      ],
+      "r9_component": "iac",
+      "r9_disposition": "ALREADY_IN_PRIOR_RESEARCH",
+      "r9_source_id": "VOLVO_DTC223",
+      "r9_source_retrieval": "PRIOR_RESEARCH"
     },
     {
       "id": "iac_duty_to_actual_opening",
@@ -115,6 +129,661 @@
         "display_value": "38–41% indicated CIS opening"
       },
       "note": "pp.1, 2, 4. Displayed opening must not be equated to measured pin duty."
+    },
+    {
+      "id": "iac_r9_iac_common",
+      "value": [
+        "B230F",
+        "B230FB",
+        "B230FT",
+        "B230FK"
+      ],
+      "unit": "engine",
+      "conditions": {
+        "applicability": "R9 reference scope only; installed B230FB part and applicability unverified",
+        "operating_state": "Historical comparison or open research condition; use within the stated source scope"
+      },
+      "source": {
+        "title": "Owner-reported comparison",
+        "locator": "B230F/FB/FT/FK LH2.4 IAC common, target ECU IDs; not proof of every vehicle fitment"
+      },
+      "verification": {
+        "status": "UNVERIFIED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "Same part physical reference, ECU PWM calibration not assumed equal",
+      "r9_claim_ids": [
+        "IAC_COMMON"
+      ],
+      "r9_component": "iac",
+      "r9_disposition": "OWNER_CONFIRMED",
+      "r9_source_id": "OWNER",
+      "r9_source_retrieval": "OWNER_REPORTED"
+    },
+    {
+      "id": "iac_r9_iac_id",
+      "value": {
+        "mass_kg": 0.4,
+        "approval": "1986-12",
+        "catalog": "1987-03",
+        "first_application": "Opel Motronic/Jetronic",
+        "parent": [
+          "0280140510",
+          "0280140511"
+        ],
+        "single_winding": true,
+        "port_angle_deg": 90,
+        "connector_pins": 2,
+        "connector_color": "gray"
+      },
+      "unit": "mixed",
+      "conditions": {
+        "applicability": "R9 reference scope only; installed B230FB part and applicability unverified",
+        "operating_state": "1987 Bosch part identification only; indexed by the supplied R9 handoff"
+      },
+      "source": {
+        "title": "Bosch Kennlisten, idle air valves",
+        "locator": "1987-03 PDF p22 image inspected, rows 510–516",
+        "url": "https://www.240.se/litteratur/Bosch0280140.pdf#page=22"
+      },
+      "verification": {
+        "status": "UNVERIFIED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "Physical construction, not safe electrical rating",
+      "r9_claim_ids": [
+        "IAC_ID"
+      ],
+      "r9_component": "iac",
+      "r9_disposition": "NEW_DOCUMENT",
+      "r9_source_id": "BOSCH_IAC",
+      "r9_source_retrieval": "PAGE_IMAGE_CHECKED"
+    },
+    {
+      "id": "iac_r9_iac_parent_flow",
+      "value": {
+        "part": "0280140510",
+        "flow_gt_m3_h": 34,
+        "pressure_mbar": 130
+      },
+      "unit": "mixed",
+      "conditions": {
+        "applicability": "Excluded hardware or variant, retained only as a comparison source",
+        "operating_state": "Historical comparison or open research condition; use within the stated source scope"
+      },
+      "source": {
+        "title": "Bosch Kennlisten, idle air valves",
+        "locator": "1987-03 PDF p22 image inspected, rows 510–516",
+        "url": "https://www.240.se/litteratur/Bosch0280140.pdf#page=22"
+      },
+      "verification": {
+        "status": "UNVERIFIED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "Parent only, no transfer to 516 Do not apply this older valve specification to the 516.",
+      "r9_claim_ids": [
+        "IAC_PARENT_FLOW"
+      ],
+      "r9_component": "iac",
+      "r9_disposition": "EXCLUDED_FROM_TARGET",
+      "r9_source_id": "BOSCH_IAC",
+      "r9_source_retrieval": "PAGE_IMAGE_CHECKED"
+    },
+    {
+      "id": "iac_r9_iac_saab_r",
+      "value": {
+        "nominal": 7,
+        "tolerance": 5,
+        "temp_c": 20
+      },
+      "unit": "ohm",
+      "conditions": {
+        "applicability": "R9 reference scope only; installed B230FB part and applicability unverified",
+        "operating_state": "Historical comparison or open research condition; use within the stated source scope"
+      },
+      "source": {
+        "title": "Saab 9000 technical data cross-reference",
+        "locator": "printed 022-38 ECT; 022-43 IAC in earlier record",
+        "url": "https://drop.ceux.org/saab/9000_Manuals/0_Technical_Data/9000_0_2_Technical_Data_M1985-96_363911ENG.pdf#page=54"
+      },
+      "verification": {
+        "status": "UNVERIFIED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "Historical Saab condition; not Volvo pass/fail",
+      "r9_claim_ids": [
+        "IAC_SAAB_R"
+      ],
+      "r9_component": "iac",
+      "r9_disposition": "ALREADY_IN_PRIOR_RESEARCH",
+      "r9_source_id": "SAAB_ECT",
+      "r9_source_retrieval": "PRIOR_RESEARCH"
+    },
+    {
+      "id": "iac_r9_iac_vems",
+      "value": {
+        "length_mm": 124,
+        "dc_test_v": [
+          1,
+          9
+        ],
+        "observed_a_at_9v": 1,
+        "unpowered_report": "closed spring loaded"
+      },
+      "unit": "mixed",
+      "conditions": {
+        "applicability": "External 516 comparison; installed LH935 behavior and duty convention unverified",
+        "operating_state": "Historical comparison or open research condition; use within the stated source scope"
+      },
+      "source": {
+        "title": "VEMS 0280140516 report",
+        "locator": "2004 Dave Brul 516 entry",
+        "url": "https://www.vems.hu/wiki/index.php?page=IdleControl/HardwareFaq"
+      },
+      "verification": {
+        "status": "UNVERIFIED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "Reported closed conflicts with emergency bypass description; not actual airtight closure",
+      "r9_claim_ids": [
+        "IAC_VEMS"
+      ],
+      "r9_component": "iac",
+      "r9_disposition": "ALREADY_IN_PRIOR_RESEARCH",
+      "r9_source_id": "VEMS516",
+      "r9_source_retrieval": "TEXT_CHECKED"
+    },
+    {
+      "id": "iac_r9_iac_duty_regions",
+      "value": {
+        "emergency": [
+          1,
+          25
+        ],
+        "closing": [
+          26,
+          31
+        ],
+        "closed": [
+          32,
+          36
+        ],
+        "reopens": 37,
+        "emergency_equivalent": 42,
+        "half_open": 52,
+        "full_open": 71,
+        "supply_v": 12
+      },
+      "unit": "percent",
+      "conditions": {
+        "applicability": "External 516 comparison; installed LH935 behavior and duty convention unverified",
+        "operating_state": "One published 12 V external bench report, duty convention requires independent verification"
+      },
+      "source": {
+        "title": "MotorKontrolle 0280140516 bench report",
+        "locator": "2015-04-10 experiment and 2015-04-13 author confirms part 516",
+        "url": "https://motorkontrolle.de/msforum/viewtopic.php?t=5133"
+      },
+      "verification": {
+        "status": "UNVERIFIED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "One external sample, no calibrated angle or airflow; do not tune or use as target map",
+      "r9_claim_ids": [
+        "IAC_DUTY_REGIONS"
+      ],
+      "r9_component": "iac",
+      "r9_disposition": "ALREADY_IN_PRIOR_RESEARCH",
+      "r9_source_id": "GERMAN_IAC",
+      "r9_source_retrieval": "TEXT_CHECKED"
+    },
+    {
+      "id": "iac_r9_iac_duty_voltage",
+      "value": [
+        [
+          11.5,
+          44
+        ],
+        [
+          12,
+          42
+        ],
+        [
+          12.5,
+          41
+        ],
+        [
+          13,
+          39
+        ]
+      ],
+      "unit": "V,percent",
+      "conditions": {
+        "applicability": "External 516 comparison; installed LH935 behavior and duty convention unverified",
+        "operating_state": "Historical comparison or open research condition; use within the stated source scope"
+      },
+      "source": {
+        "title": "MotorKontrolle 0280140516 bench report",
+        "locator": "2015-04-10 experiment and 2015-04-13 author confirms part 516",
+        "url": "https://motorkontrolle.de/msforum/viewtopic.php?t=5133"
+      },
+      "verification": {
+        "status": "UNVERIFIED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "Same opening region, not OEM compensation",
+      "r9_claim_ids": [
+        "IAC_DUTY_VOLTAGE"
+      ],
+      "r9_component": "iac",
+      "r9_disposition": "ALREADY_IN_PRIOR_RESEARCH",
+      "r9_source_id": "GERMAN_IAC",
+      "r9_source_retrieval": "TEXT_CHECKED"
+    },
+    {
+      "id": "iac_r9_iac_ext_freq",
+      "value": {
+        "31": "strong vibration",
+        "62": "noise",
+        "92": "light vibration",
+        "124": "okay",
+        "153": "okay"
+      },
+      "unit": "Hz",
+      "conditions": {
+        "applicability": "External 516 comparison; installed LH935 behavior and duty convention unverified",
+        "operating_state": "Historical comparison or open research condition; use within the stated source scope"
+      },
+      "source": {
+        "title": "MotorKontrolle 0280140516 bench report",
+        "locator": "2015-04-10 experiment and 2015-04-13 author confirms part 516",
+        "url": "https://motorkontrolle.de/msforum/viewtopic.php?t=5133"
+      },
+      "verification": {
+        "status": "UNVERIFIED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "External bench",
+      "r9_claim_ids": [
+        "IAC_EXT_FREQ"
+      ],
+      "r9_component": "iac",
+      "r9_disposition": "ALREADY_IN_PRIOR_RESEARCH",
+      "r9_source_id": "GERMAN_IAC",
+      "r9_source_retrieval": "TEXT_CHECKED"
+    },
+    {
+      "id": "iac_r9_iac_99",
+      "value": {
+        "hz": 99,
+        "reported_duty": [
+          30,
+          100
+        ]
+      },
+      "unit": "mixed",
+      "conditions": {
+        "applicability": "R9 reference scope only; installed B230FB part and applicability unverified",
+        "operating_state": "Historical comparison or open research condition; use within the stated source scope"
+      },
+      "source": {
+        "title": "External ECU issue report",
+        "locator": "external ECU test; not OEM",
+        "url": "https://github.com/ackoujens/tunerstudio-valor-740-super-turbo/issues/17"
+      },
+      "verification": {
+        "status": "UNVERIFIED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "External ECU case, not factory",
+      "r9_claim_ids": [
+        "IAC_99"
+      ],
+      "r9_component": "iac",
+      "r9_disposition": "RESEARCH_ONLY",
+      "r9_source_id": "GITHUB99",
+      "r9_source_retrieval": "PRIOR_RESEARCH"
+    },
+    {
+      "id": "iac_r9_iac_9766",
+      "value": {
+        "hz": 97.66,
+        "duty_pct": 32.4
+      },
+      "unit": "mixed",
+      "conditions": {
+        "applicability": "R9 reference scope only; installed B230FB part and applicability unverified",
+        "operating_state": "Historical comparison or open research condition; use within the stated source scope"
+      },
+      "source": {
+        "title": "MegaSquirt forum search extract",
+        "locator": "97.66 Hz and 32.4% search extract; original timeout, ECU identity unknown",
+        "url": "https://www.msextra.com/forums/viewtopic.php?t=11001"
+      },
+      "verification": {
+        "status": "UNVERIFIED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "Search result only; exact ECU and vehicle identity unverified",
+      "r9_claim_ids": [
+        "IAC_9766"
+      ],
+      "r9_component": "iac",
+      "r9_disposition": "NEW_CANDIDATE",
+      "r9_source_id": "MS9766",
+      "r9_source_retrieval": "SEARCH_EXTRACT_ONLY"
+    },
+    {
+      "id": "iac_r9_iac_timer",
+      "value": {
+        "rom_vector": "0x000B",
+        "routine": "0x04E4",
+        "counter": 20,
+        "reload_add": "0xFE07",
+        "ticks": 505,
+        "assumed_dead_cycles": 7,
+        "assumed_clock_hz": 12000000,
+        "assumed_divider": 12,
+        "candidate_hz": 97.65625
+      },
+      "unit": "mixed",
+      "conditions": {
+        "applicability": "two known 32 KiB research ROMs, target ECU not verified",
+        "operating_state": "explicit oscillator, divider and stopped-cycle assumptions; calculate timing only"
+      },
+      "source": {
+        "title": "R9 and pinned LH 935 ROM analysis",
+        "locator": "R9 IAC_TIMER; docs/HANDOFF_STATUS.md LH 935 ROM recheck; ROM vector 0x000B → 0x04E4"
+      },
+      "verification": {
+        "status": "CALCULATED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "Timer assumptions, actual IAC output and oscillator not proved",
+      "r9_claim_ids": [
+        "IAC_TIMER"
+      ],
+      "r9_component": "iac",
+      "r9_disposition": "CALCULATION_REFINEMENT",
+      "r9_source_id": "ROM_R8",
+      "r9_source_retrieval": "LIBRARY_RESEARCH_RECORD"
+    },
+    {
+      "id": "iac_r9_iac_mcu",
+      "value": {
+        "CCEN": "0xC1",
+        "CCL2": "0xC4",
+        "CCH2": "0xC5",
+        "P1.2_bit": "0x92",
+        "TL0": "0x8A",
+        "TH0": "0x8C",
+        "TR0_bit": "0x8C"
+      },
+      "unit": "register",
+      "conditions": {
+        "applicability": "R9 reference scope only; installed B230FB part and applicability unverified",
+        "operating_state": "Historical comparison or open research condition; use within the stated source scope"
+      },
+      "source": {
+        "title": "Siemens 80C535 data sheet",
+        "locator": "80C535 datasheet, prior discussion pages 9/18/24",
+        "url": "https://www.infineon.com/assets/row/public/documents/10/57/infineon-d80515-ds-v02-96-en.pdf"
+      },
+      "verification": {
+        "status": "UNVERIFIED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "Need full control flow, pin direction and clock check",
+      "r9_claim_ids": [
+        "IAC_MCU"
+      ],
+      "r9_component": "iac",
+      "r9_disposition": "RESEARCH_ONLY",
+      "r9_source_id": "SIEMENS",
+      "r9_source_retrieval": "PRIOR_RESEARCH"
+    },
+    {
+      "id": "iac_r9_iac_hyb",
+      "value": {
+        "ecu": "0280000937",
+        "HYB17": "LH33 sensed 0–12V PWM",
+        "HYB32": "T301 base ~0.7V peak at 800+rpm",
+        "HYB22": "P4.0 inverted",
+        "HYB33": "P1.2 same polarity; reported pulse width relation changes at 0rpm"
+      },
+      "unit": "mapping",
+      "conditions": {
+        "applicability": "R9 reference scope only; installed B230FB part and applicability unverified",
+        "operating_state": "Historical comparison or open research condition; use within the stated source scope"
+      },
+      "source": {
+        "title": "Pinned LH 937 hybrid bench analysis",
+        "locator": "937 12V bench 2022, IAC block",
+        "url": "https://github.com/redblockpowered/lh-jetronic/blob/18cd59919784a22df038236d8d6df50f1b328944/hardware/lh2.4_hybrid.txt"
+      },
+      "verification": {
+        "status": "UNVERIFIED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "937 only; no confirmed command/feedback direction of P1.2, clamp not given",
+      "r9_claim_ids": [
+        "IAC_HYB"
+      ],
+      "r9_component": "iac",
+      "r9_disposition": "ALREADY_IN_PRIOR_RESEARCH",
+      "r9_source_id": "HYBRID937",
+      "r9_source_retrieval": "TEXT_CHECKED"
+    },
+    {
+      "id": "iac_r9_iac_dmm",
+      "value": {
+        "idle_v": [
+          7,
+          10
+        ],
+        "key_on_engine_off": "battery voltage",
+        "disconnected_lh33_to_lh5": "open"
+      },
+      "unit": "mixed",
+      "conditions": {
+        "applicability": "Volvo 940 B230FT historical DTC procedure",
+        "operating_state": "meter indication, warm idle and reference LH 33 to LH 5"
+      },
+      "source": {
+        "title": "Volvo 1995 B230FT service DTC 223",
+        "locator": "DTC223 test, LH 33 relative to LH 5 during idle",
+        "url": "https://charm.li/Volvo/1995/940%20L4-2320cc%202.3L%20SOHC%20Turbo%20VIN%2087%20B230FT/Repair%20and%20Diagnosis/A%20L%20L%20%20Diagnostic%20Trouble%20Codes%20%28%20DTC%20%29/Testing%20and%20Inspection/Manufacturer%20Code%20Charts/EFI%20%2F%20DTC%20Codes%20%28Engine%20Control%20System%29/DTC%202-2-3/"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "Meter observation not instantaneous amplitude",
+      "r9_claim_ids": [
+        "IAC_DMM"
+      ],
+      "r9_component": "iac",
+      "r9_disposition": "ALREADY_IN_PRIOR_RESEARCH",
+      "r9_source_id": "VOLVO_DTC223",
+      "r9_source_retrieval": "PRIOR_RESEARCH"
+    },
+    {
+      "id": "iac_r9_iac_vst",
+      "value": {
+        "low_pulse_v": 2.5,
+        "window_ms": 300,
+        "documented_relation": "continuous_below",
+        "archive_condition_conflict": true
+      },
+      "unit": "mixed",
+      "conditions": {
+        "applicability": "historic VST Running Test on Volvo applications in the references",
+        "operating_state": "low voltage sustained below 2.5 V for 300 ms in the documented procedure"
+      },
+      "source": {
+        "title": "Volvo TP32134/1 TR and TP32053/1 EP",
+        "locator": "printed p. 216 / PDF 218; TP32053/1 printed p. 37 / PDF 24",
+        "url": "https://www.240.se/litteratur/tp32134.pdf#page=218"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "R9 reverses this condition as absence of a low pulse. The manual describes a sustained voltage below 2.5 V. Sample counts do not establish continuity, a real DTC or target equivalence.",
+      "r9_claim_ids": [
+        "IAC_VST"
+      ],
+      "r9_component": "iac",
+      "r9_disposition": "CONFLICT",
+      "r9_source_id": "VST_IAC",
+      "r9_source_retrieval": "PRIOR_RESEARCH"
+    },
+    {
+      "id": "iac_r9_iac_dtm",
+      "value": 1,
+      "unit": "Hz",
+      "conditions": {
+        "applicability": "R9 reference scope only; installed B230FB part and applicability unverified",
+        "operating_state": "Historical comparison or open research condition; use within the stated source scope"
+      },
+      "source": {
+        "title": "Saab 9000 LH injection service manual",
+        "locator": "LH 2.4 valve structure, do not mix 3-pin LH2.2",
+        "url": "https://drop.ceux.org/saab/9000_Manuals/2_Engine/2_3_Fuel_and_Air/9000_2_3_LH_Fuel_Injection_system_M1985-93_359323ENG.pdf#page=45"
+      },
+      "verification": {
+        "status": "UNVERIFIED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "Component exercise frequency, not running carrier. Read-only project does not implement exercise.",
+      "r9_claim_ids": [
+        "IAC_DTM"
+      ],
+      "r9_component": "iac",
+      "r9_disposition": "ALREADY_IN_PRIOR_RESEARCH",
+      "r9_source_id": "SAAB_LH",
+      "r9_source_retrieval": "PRIOR_RESEARCH"
+    },
+    {
+      "id": "iac_r9_iac_vst_open",
+      "value": {
+        "other_prior_range": [
+          30,
+          45
+        ]
+      },
+      "unit": "percent",
+      "conditions": {
+        "applicability": "R9 reference scope only; installed B230FB part and applicability unverified",
+        "operating_state": "Historical comparison or open research condition; use within the stated source scope"
+      },
+      "source": {
+        "title": "Repository historical sensor observations",
+        "locator": "existing 53 records",
+        "url": "https://github.com/t84jh4jr8r-maker/LH2.4-Volvo-Diagnostic-tool/blob/fb2e5863bade9f346e35fea832c9a964504a74a7/data/sensor_reference.json"
+      },
+      "verification": {
+        "status": "UNVERIFIED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "Displayed CIS opening is not necessarily PWM duty The existing 38–41% warm observation is iac_observation_01; broader recalled values remain separate.",
+      "r9_claim_ids": [
+        "IAC_VST_OPEN"
+      ],
+      "r9_component": "iac",
+      "r9_disposition": "EXISTING",
+      "r9_source_id": "EXISTING",
+      "r9_source_retrieval": "EXISTING_REPOSITORY_EVIDENCE"
+    },
+    {
+      "id": "iac_r9_iac_control_context",
+      "value": [
+        "rpm",
+        "ect",
+        "maf",
+        "tps",
+        "vss",
+        "AW gear",
+        "AC",
+        "fan",
+        "adaptation"
+      ],
+      "unit": "inputs",
+      "conditions": {
+        "applicability": "R9 reference scope only; installed B230FB part and applicability unverified",
+        "operating_state": "Historical comparison or open research condition; use within the stated source scope"
+      },
+      "source": {
+        "title": "Volvo turbo idle-speed dip bulletin",
+        "locator": "1995-03 B230FT LH2.4.4; mechanism reference, not 935 applicability",
+        "url": "https://charm.li/Volvo/1994/940%20L4-2320cc%202.3L%20SOHC%20Turbo%20VIN%2086%20B230FT/Repair%20and%20Diagnosis/Technical%20Service%20Bulletins/All%20Technical%20Service%20Bulletins/Engine%20Performance%20-%20Idle%20Speed%20Dip/"
+      },
+      "verification": {
+        "status": "UNVERIFIED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "Operating-context research, no assertion all 935 strategies are confirmed",
+      "r9_claim_ids": [
+        "IAC_CONTROL_CONTEXT"
+      ],
+      "r9_component": "iac",
+      "r9_disposition": "RESEARCH_ONLY",
+      "r9_source_id": "FAN_TSB",
+      "r9_source_retrieval": "PRIOR_RESEARCH"
+    },
+    {
+      "id": "iac_r9_iac_fan",
+      "value": {
+        "condition": "fan on",
+        "observed_effect": "supply and RPM dip"
+      },
+      "unit": "observation",
+      "conditions": {
+        "applicability": "R9 reference scope only; installed B230FB part and applicability unverified",
+        "operating_state": "Historical comparison or open research condition; use within the stated source scope"
+      },
+      "source": {
+        "title": "Volvo turbo idle-speed dip bulletin",
+        "locator": "1995-03 B230FT LH2.4.4; mechanism reference, not 935 applicability",
+        "url": "https://charm.li/Volvo/1994/940%20L4-2320cc%202.3L%20SOHC%20Turbo%20VIN%2086%20B230FT/Repair%20and%20Diagnosis/Technical%20Service%20Bulletins/All%20Technical%20Service%20Bulletins/Engine%20Performance%20-%20Idle%20Speed%20Dip/"
+      },
+      "verification": {
+        "status": "UNVERIFIED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "Turbo TSB, correlation only",
+      "r9_claim_ids": [
+        "IAC_FAN"
+      ],
+      "r9_component": "iac",
+      "r9_disposition": "NEW_CANDIDATE",
+      "r9_source_id": "FAN_TSB",
+      "r9_source_retrieval": "PRIOR_RESEARCH"
+    },
+    {
+      "id": "iac_r9_iac_unknown",
+      "value": null,
+      "unit": "n/a",
+      "conditions": {
+        "applicability": "R9 reference scope only; installed B230FB part and applicability unverified",
+        "operating_state": "Historical comparison or open research condition; use within the stated source scope"
+      },
+      "source": {
+        "title": "R8 research handoff",
+        "locator": "section E; two 935 ROM Git blob IDs and ISR signature; actual binaries not included"
+      },
+      "verification": {
+        "status": "UNVERIFIED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "Inductance, clamp voltage, max transient, safe load, true carrier tolerance, response, hysteresis, airflow",
+      "r9_claim_ids": [
+        "IAC_UNKNOWN"
+      ],
+      "r9_component": "iac",
+      "r9_disposition": "UNRESOLVED",
+      "r9_source_id": "ROM_R8",
+      "r9_source_retrieval": "LIBRARY_RESEARCH_RECORD"
     }
   ]
 }

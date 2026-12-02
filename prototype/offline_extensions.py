@@ -34,6 +34,9 @@ def analyze_session(data, *, specs=None, rom=None, rom_offsets=None):
     out["manual_reference"]=analyze_manual(data)
     from trip_diagnostics import analyze as analyze_trip
     out["trip_diagnostics"]=analyze_trip(data,history_verified(data.get("meta")))
+    if "component_research" in data:
+        from component_research import analyze as analyze_components
+        out["component_research"] = analyze_components(data["component_research"], rom)
     return out
 
 def synthetic_edges(revs=6,tooth_us=1000):

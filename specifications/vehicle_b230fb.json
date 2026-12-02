@@ -91,6 +91,201 @@
         "target_status": "UNVERIFIED"
       },
       "note": "B230FT and B230FK have no validated target calibration in this project."
+    },
+    {
+      "id": "vehicle_b230fb_r9_part_families",
+      "value": [
+        {
+          "component": "cps",
+          "bosch": [
+            "0986280401"
+          ],
+          "volvo": [
+            "271949",
+            "1389399",
+            "3547847"
+          ],
+          "cross_reference": [],
+          "cross_reference_status": "CANDIDATE_UNLESS_INDIVIDUALLY_VERIFIED"
+        },
+        {
+          "component": "ect",
+          "bosch": [
+            "0280130032"
+          ],
+          "volvo": [
+            "1346030",
+            "13460308"
+          ],
+          "cross_reference": [
+            "8788200"
+          ],
+          "cross_reference_status": "CANDIDATE_UNLESS_INDIVIDUALLY_VERIFIED"
+        },
+        {
+          "component": "iac",
+          "bosch": [
+            "0280140516"
+          ],
+          "volvo": [
+            "1389618",
+            "13896188"
+          ],
+          "cross_reference": [
+            "7586019",
+            "90271799",
+            "837101",
+            "60813370",
+            "7766481"
+          ],
+          "cross_reference_status": "CANDIDATE_UNLESS_INDIVIDUALLY_VERIFIED"
+        },
+        {
+          "component": "powerstage",
+          "bosch": [
+            "0227100124",
+            "0227100145"
+          ],
+          "volvo": [
+            "3501921",
+            "1332584"
+          ],
+          "cross_reference": [],
+          "cross_reference_status": "CANDIDATE_UNLESS_INDIVIDUALLY_VERIFIED"
+        },
+        {
+          "component": "maf",
+          "bosch": [
+            "0280212016"
+          ],
+          "volvo": [
+            "3517020"
+          ],
+          "cross_reference": [],
+          "cross_reference_status": "CANDIDATE_UNLESS_INDIVIDUALLY_VERIFIED"
+        },
+        {
+          "component": "tps",
+          "bosch": [
+            "0280120325"
+          ],
+          "volvo": [],
+          "cross_reference": [],
+          "cross_reference_status": "CANDIDATE_UNLESS_INDIVIDUALLY_VERIFIED"
+        },
+        {
+          "component": "o2",
+          "bosch": [
+            "0258003034"
+          ],
+          "volvo": [],
+          "cross_reference": [],
+          "cross_reference_status": "CANDIDATE_UNLESS_INDIVIDUALLY_VERIFIED"
+        },
+        {
+          "component": "injector",
+          "bosch": [
+            "0280150762"
+          ],
+          "volvo": [],
+          "cross_reference": [],
+          "cross_reference_status": "CANDIDATE_UNLESS_INDIVIDUALLY_VERIFIED"
+        },
+        {
+          "component": "regulator",
+          "bosch": [
+            "0280160294"
+          ],
+          "volvo": [],
+          "cross_reference": [],
+          "cross_reference_status": "CANDIDATE_UNLESS_INDIVIDUALLY_VERIFIED"
+        },
+        {
+          "component": "nonstock_tps",
+          "bosch": [
+            "0280122001"
+          ],
+          "volvo": [
+            "1336385"
+          ],
+          "cross_reference": [],
+          "cross_reference_status": "CANDIDATE_UNLESS_INDIVIDUALLY_VERIFIED"
+        },
+        {
+          "component": "nonstock_o2",
+          "bosch": [
+            "0258017025"
+          ],
+          "volvo": [],
+          "cross_reference": [],
+          "cross_reference_status": "CANDIDATE_UNLESS_INDIVIDUALLY_VERIFIED"
+        },
+        {
+          "component": "nonstock_iat",
+          "bosch": [
+            "0280130039"
+          ],
+          "volvo": [],
+          "cross_reference": [],
+          "cross_reference_status": "CANDIDATE_UNLESS_INDIVIDUALLY_VERIFIED"
+        },
+        {
+          "component": "turbo_injector",
+          "bosch": [
+            "0280150804"
+          ],
+          "volvo": [
+            "3517283"
+          ],
+          "cross_reference": [],
+          "cross_reference_status": "CANDIDATE_UNLESS_INDIVIDUALLY_VERIFIED"
+        }
+      ],
+      "unit": null,
+      "conditions": {
+        "applicability": "R9 Volvo 940 part research, including explicitly excluded alternatives",
+        "operating_state": "offline part-number lookup, comparison or source follow-up only"
+      },
+      "source": {
+        "title": "Volvo 940 Component Research R9",
+        "locator": "data/component_research.json, parts; see linked claim records and archived source registry",
+        "revision": "3f5963e2ab1ecab4bc909dfc66b7c3e75f909a3603518d1cbb780cdac82d22a0"
+      },
+      "verification": {
+        "status": "UNVERIFIED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "Part-number appearance does not verify the installed part or interchangeability; the turbo and nonstock families are outside the target profile."
+    },
+    {
+      "id": "vehicle_b230fb_master_bosch_d154_lead",
+      "value": {
+        "historical_engine": "B230F",
+        "listed_range": [
+          "1991-06",
+          "1995-08"
+        ],
+        "existing_comparison": [
+          "0280000935",
+          "0280212016"
+        ],
+        "additional_fitment_verified": null
+      },
+      "unit": null,
+      "conditions": {
+        "applicability": "Bosch D154 publication lead for Volvo 940 B230F",
+        "operating_state": "historical applicability only; B230FB installed parts need separate verification"
+      },
+      "source": {
+        "title": "Bosch Vehicle Component Applications",
+        "locator": "D154, earlier repository MAF source review; Codex Master S10 remaining part references",
+        "url": "https://vaglinks.com/Docs/Catalogues/Bosch.com_Vehicle_Component_Applications.pdf"
+      },
+      "verification": {
+        "status": "UNVERIFIED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "The earlier MAF review records the ECU/MAF pair. The rest of the D154 rows were not reverified in this batch."
     }
   ]
 }

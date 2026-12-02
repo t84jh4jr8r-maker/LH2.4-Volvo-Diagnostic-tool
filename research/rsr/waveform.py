@@ -93,10 +93,16 @@ def features(t,v):
 
 
 def event_order(first_us,second_us):
-    """Order two sampled edges with the fixture timing bound; ties stay unresolved."""
-    if first_us+UNCERTAINTY_US < second_us-UNCERTAINTY_US:
+    """Order closed time intervals, using the fixture timing bound for scalar edges."""
+    first_start, first_end = (first_us if isinstance(first_us, (tuple, list)) else
+                              (first_us - UNCERTAINTY_US, first_us + UNCERTAINTY_US))
+    second_start, second_end = (second_us if isinstance(second_us, (tuple, list)) else
+                                 (second_us - UNCERTAINTY_US, second_us + UNCERTAINTY_US))
+    if first_start > first_end or second_start > second_end:
+        raise ValueError("event interval begins after it ends")
+    if first_end < second_start:
         return "first_before_second"
-    if second_us+UNCERTAINTY_US < first_us-UNCERTAINTY_US:
+    if second_end < first_start:
         return "second_before_first"
     return "overlap"
 

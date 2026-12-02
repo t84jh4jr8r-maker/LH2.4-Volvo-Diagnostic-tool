@@ -77,6 +77,46 @@ def test_loader_rejects_a_source_without_locator_and_a_claim_of_verified_unknown
         load_domain("cps", tmp_path)
 
 
+def test_vst_capabilities_keep_target_transport_and_commands_disabled(checkout):
+    result = query(checkout, "--capabilities")
+    assert result.returncode == 0
+    report = json.loads(result.stdout)
+    assert [(module["ecu_part_number"], module["socket"]) for module in report["modules"]] == [
+        ("0280000935", "A2"), ("0227400175", "A6"),
+    ]
+    for module in report["modules"]:
+        operations = {operation["operation"]: operation for operation in module["operations"]}
+        assert {"read_dtc", "clear_dtc", "cycle_actuators", "high_speed"} <= operations.keys()
+        for operation in operations.values():
+            assert operation["target_support"] == "UNKNOWN"
+            assert operation["live_implementation"] == "UNSUPPORTED"
+            assert operation["enabled"] is False
+    assert report["offline"]["decode_recorded_flash"] == "SUPPORTED"
+    assert {key for key, value in report["safety"].items() if value} == {"electrical_validation_required"}
+    vst = load_domain("vst")
+    by_id = {record["id"]: record for record in vst["records"]}
+    for key in ("vst_lh_flash_historical_static_voltage", "vst_lh_flash_reference_button_duration",
+                "vst_running_test_b230fd_low_speed_limits"):
+        assert by_id[key]["verification"] == {"status": "CONFIRMED", "target_status": "UNVERIFIED"}
+    assert all(value is None for value in by_id["vst_dlc_target_electrical_timing"]["value"].values())
+
+
+def test_channel_safety_reports_pin_evidence_with_unknown_electrical_limits(checkout):
+    result = query(checkout, "--channel-safety")
+    assert result.returncode == 0
+    report = json.loads(result.stdout)
+    assert report["vehicle_connection_approved"] is False
+    channels = {channel["channel_id"]: channel for channel in report["channels"]}
+    assert len(channels) == len(report["channels"]) == 31
+    assert channels["cps"]["target_connector_pin"] == ["EZK 10", "EZK 23"]
+    assert channels["ac_request_compressor"]["target_connector_pin"] is None
+    assert "powerstage_terminal_roles" in channels["coil_primary_switching"]["evidence_ids"]
+    for channel in channels.values():
+        assert channel["status"] == "UNVERIFIED"
+        assert channel["nominal_voltage_range"] is channel["transient_voltage_range"] is None
+        assert channel["min_input_impedance"] is channel["filter_transfer_function"] is None
+
+
 def test_existing_default_db_is_used_and_missing_explicit_db_still_errors(checkout):
     db_path = checkout / ".local" / "evidence.sqlite3"
     db_path.parent.mkdir()

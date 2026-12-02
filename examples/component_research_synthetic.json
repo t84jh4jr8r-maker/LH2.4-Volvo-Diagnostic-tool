@@ -1,0 +1,46 @@
+{
+  "provenance": "synthetic",
+  "profile": {
+    "model_year": 1994,
+    "vehicle": "Volvo 940 GL",
+    "engine": "B230FB",
+    "transmission": "AW",
+    "lh": "0280000935",
+    "ezk": "0227400175"
+  },
+  "parts": ["0280140516", "0280130032", "0280150804"],
+  "rom_timer": {},
+  "ect": {
+    "part": "0280130032",
+    "temp_c": 20,
+    "isolated": true,
+    "temperature_equilibrated": true,
+    "instrument_verified": true,
+    "reference_point": "each_pin_to_housing",
+    "uncertainty_ohm": 20,
+    "temperature_uncertainty_c": 0,
+    "legs_ohm": {"lh": 2550, "ezk": 2600}
+  },
+  "iac": {
+    "part": "0280140516",
+    "isolated": true,
+    "resistance_ohm": 8,
+    "current_a": 0.11,
+    "rl_model": {
+      "resistance_ohm": 8,
+      "assumed_inductance_h": 0.04,
+      "applied_v": 12,
+      "elapsed_us": 4000
+    }
+  },
+  "maf": {
+    "part": "0280212016",
+    "independent_flow_verified": true,
+    "conditions_verified": true,
+    "flow_kg_h": 60,
+    "flow_uncertainty_kg_h": 0,
+    "service_band": "new",
+    "voltage_v": 3.01,
+    "uncertainty_v": 0.002
+  }
+}

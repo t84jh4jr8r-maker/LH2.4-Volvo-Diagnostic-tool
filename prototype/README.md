@@ -14,7 +14,10 @@ python3 -m unittest discover -s prototype -p 'test_*.py'
 | `manual_edge_decodes`, `manual_voltage_decodes` | 단일 응답의 시작·끝을 구분한 기록과 계측기의 타이밍 범위를 입력한다. 논리 에지는 활성 상태를 1로 정규화한다. 전압 샘플에는 극성, 히스테리시스 기준과 최대 간격을 지정한다. |
 | `edges`, `meta`, `tick_us`, `ppr`, `pattern_verified` | 크랭크 간격 모델은 한 종류의 누락 치형 간격을 가정한다. 회전수 추정에는 패턴 확인과 완전한 무손실 상태 이력이 필요하다. |
 | `trip_capture` | 마이크로초 시각, 분사 신호의 활성 로우 에지와 VSS 상승 에지를 입력한다. 유량과 거리 보정은 별도의 확인 플래그가 필요하다. |
-| `manual_codes`, `manual_workflows`, `manual_branches` | TP31361/1의 240 B230F 진단 절과 도구의 관측 해석을 오프라인으로 조회한다. 940의 935·175 적용성은 미확인이다. |
+| `manual_codes`, `manual_workflows`, `manual_branches` | TP31361/1의 240 B230F 진단 절과 도구의 관측 해석을 오프라인으로 조회한다. `manual_codes`의 `mode`는 기본값 1이며, `mode: 2`로 입력한 항목은 `input_confirmations`에 표시된다. |
+| `manual_dtc_scans` | 각 DTM1 조회에서 판독한 코드 문자열을 한 배열에 넣는다. 예를 들어 `[["213", "121", "213"]]`은 첫 코드가 다시 나온 한 회차를 뜻한다. |
+
+`manual_edge_decodes`와 `manual_voltage_decodes`는 모드별 코드 뜻과 출처를 제공한다. 선언한 모드에서 대응표가 없는 코드의 상태는 `DECODED_UNMAPPED`다. 전압 디코더는 최대 샘플 간격만큼의 시간 오차를 적용한 결과가 입력 타이밍 범위 안에 들어와야 코드를 반환한다. `124`는 A2 DTM2의 자동변속기 공회전 보상 입력 확인에 해당한다. 940의 935·175에서 같은 응답을 받는지와 신호의 전기적 한계는 미확인이다. [Volvo TP31361/1 인쇄 26–31쪽](https://github.com/redblockpowered/lh-jetronic/blob/18cd59919784a22df038236d8d6df50f1b328944/oddities/LH2.4%20Fault%20Tracing.pdf)
 
 `virtual_elm.py`는 직접 입력한 값에 응답하는 읽기 전용 ELM 형식 파서다. 통신 포트와 실차 장치 연결은 구현 범위 밖이다. [전기 검토와 시동 꺼짐 분석](../docs/DIAGNOSTIC_SOURCE_REVIEW.md#시동이-꺼지기-직전의-회로-판정)
 

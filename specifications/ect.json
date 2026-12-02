@@ -214,6 +214,181 @@
         "source_id": "owner-volvo940-1994-lh24-p22"
       },
       "note": "Other sensor lead runs separately to EZK 4/10:2."
+    },
+    {
+      "id": "ect_r9_ect_volvo_r",
+      "value": {
+        "-10": [
+          8260,
+          10560
+        ],
+        "20": [
+          2280,
+          2720
+        ],
+        "80": [
+          290,
+          364
+        ]
+      },
+      "unit": "ohm",
+      "conditions": {
+        "applicability": "Volvo 240 B230F LH 2.4, Bosch 0280130032",
+        "operating_state": "isolated temperature-equilibrated element, each pin to sensor housing at listed temperature"
+      },
+      "source": {
+        "title": "Volvo TP31361/1",
+        "locator": "printed p. 4, component specifications (E14 at printed p. 44 is a separate harness procedure)",
+        "url": "https://github.com/redblockpowered/lh-jetronic/blob/18cd59919784a22df038236d8d6df50f1b328944/oddities/LH2.4%20Fault%20Tracing.pdf"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "E14, historical reference; not independent target calibration",
+      "r9_claim_ids": [
+        "ECT_VOLVO_R"
+      ],
+      "r9_component": "ect",
+      "r9_disposition": "EXISTING",
+      "r9_source_id": "LH_MANUAL",
+      "r9_source_retrieval": "EXISTING_CODE"
+    },
+    {
+      "id": "ect_r9_ect_model",
+      "value": {
+        "r25_ohm": 2000,
+        "beta_k": 3510,
+        "ntc_count": 2,
+        "housing_ground": true,
+        "thread": "M12x1.5"
+      },
+      "unit": "mixed",
+      "conditions": {
+        "applicability": "R9 reference scope only; installed B230FB part and applicability unverified",
+        "operating_state": "Historical comparison or open research condition; use within the stated source scope"
+      },
+      "source": {
+        "title": "B230FT standalone ECU project, pinned README",
+        "locator": "README, exact part numbers, author warns of incompleteness",
+        "url": "https://github.com/paperweightfactory/Volvo_B230FT_sensors_and_actuators_for_use_with_a_stand-alone_ECU",
+        "revision": "ffa790e1606cf7b2cd0e0b41353270f30e396f94"
+      },
+      "verification": {
+        "status": "UNVERIFIED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "Model approximate, not fault threshold",
+      "r9_claim_ids": [
+        "ECT_MODEL"
+      ],
+      "r9_component": "ect",
+      "r9_disposition": "NEW_CANDIDATE",
+      "r9_source_id": "PAPER",
+      "r9_source_retrieval": "README_CHECKED"
+    },
+    {
+      "id": "ect_r9_ect_saab_r",
+      "value": {
+        "0": [
+          5220,
+          6380
+        ],
+        "20": [
+          2418,
+          2782
+        ],
+        "80": [
+          304,
+          336
+        ]
+      },
+      "unit": "ohm",
+      "conditions": {
+        "applicability": "Saab 9000 TCS, Bosch 0280130032 cross-reference only",
+        "operating_state": "isolated resistance of each sensor circuit at listed temperature"
+      },
+      "source": {
+        "title": "Saab 9000 359323ENG, LH fuel injection",
+        "locator": "Technical Data printed p. 1 (value ranges calculated from 5800 Ω ±10%, 2600 Ω ±7%, 320 Ω ±5%)",
+        "url": "https://drop.ceux.org/saab/9000_Manuals/2_Engine/2_3_Fuel_and_Air/9000_2_3_LH_Fuel_Injection_system_M1985-93_359323ENG.pdf"
+      },
+      "verification": {
+        "status": "CALCULATED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "Separate reference curve; do not intersect tolerances into one OEM range",
+      "r9_claim_ids": [
+        "ECT_SAAB_R"
+      ],
+      "r9_component": "ect",
+      "r9_disposition": "CROSS_REFERENCE",
+      "r9_source_id": "SAAB_ECT",
+      "r9_source_retrieval": "PRIOR_RESEARCH"
+    },
+    {
+      "id": "ect_r9_ect_bosch_id",
+      "value": {
+        "approved": "1982-07",
+        "first_application": "Opel"
+      },
+      "unit": "identity",
+      "conditions": {
+        "applicability": "R9 reference scope only; installed B230FB part and applicability unverified",
+        "operating_state": "Historical comparison or open research condition; use within the stated source scope"
+      },
+      "source": {
+        "title": "Bosch Kennlisten, temperature sensors",
+        "locator": "Bosch Kennlisten p4, prior discussion",
+        "url": "https://www.240.se/litteratur/Bosch0280130.pdf#page=4"
+      },
+      "verification": {
+        "status": "UNVERIFIED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "Prior discussion, recheck scan before treating as confirmed",
+      "r9_claim_ids": [
+        "ECT_BOSCH_ID"
+      ],
+      "r9_component": "ect",
+      "r9_disposition": "RESEARCH_ONLY",
+      "r9_source_id": "BOSCH_ECT",
+      "r9_source_retrieval": "PRIOR_RESEARCH"
+    },
+    {
+      "id": "ect_r9_iat_nonstock",
+      "value": {
+        "r25_ohm": 2000,
+        "beta_k": 3531,
+        "reported_points": {
+          "-10": 15462,
+          "20": 2500,
+          "80": 323
+        }
+      },
+      "unit": "mixed",
+      "conditions": {
+        "applicability": "Excluded hardware or variant, retained only as a comparison source",
+        "operating_state": "Historical comparison or open research condition; use within the stated source scope"
+      },
+      "source": {
+        "title": "B230FT standalone ECU project, pinned README",
+        "locator": "README, exact part numbers, author warns of incompleteness",
+        "url": "https://github.com/paperweightfactory/Volvo_B230FT_sensors_and_actuators_for_use_with_a_stand-alone_ECU",
+        "revision": "ffa790e1606cf7b2cd0e0b41353270f30e396f94"
+      },
+      "verification": {
+        "status": "UNVERIFIED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "Reported points may conflict with B approximation",
+      "r9_claim_ids": [
+        "IAT_NONSTOCK"
+      ],
+      "r9_component": "nonstock_iat",
+      "r9_disposition": "EXCLUDED_FROM_TARGET",
+      "r9_source_id": "PAPER",
+      "r9_source_retrieval": "README_CHECKED"
     }
   ]
 }

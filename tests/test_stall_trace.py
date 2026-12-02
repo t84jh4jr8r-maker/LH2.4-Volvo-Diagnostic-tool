@@ -177,3 +177,165 @@ def test_cps_boolean_voltage_is_rejected():
     record = {"cps_capture": cps_capture([{"t_us": 0, "v10": True, "v23": 0}])}
     with pytest.raises(ValueError, match="voltages must be numbers or null"):
         analyze_stall(record)
+
+
+def loss(earliest, latest=None, **overrides):
+    timing = ({"t_us": earliest, "uncertainty_us": 5} if latest is None
+              else {"interval_us": [earliest, latest]})
+    return {"valid": True, "clipped": False, "gap_free": True, **timing, **overrides}
+
+
+def timed(events, observations=None, **overrides):
+    return {**capture({"key_in_run": True, **(observations or {})}, **overrides), "events": events}
+
+
+def test_switched_power_leads_ignition_and_injection_while_rotation_persists():
+    record = timed({
+        "lh18_pulses_ok": loss(1050, 1060),
+        "coil_primary_current_ok": loss(1021),
+        "lh35_ok": loss(1000, 1010),
+        "ezk6_ok": loss(1005, 1015),
+    }, {"battery_supply_ok": True, "injection_expected": True})
+    original = json.loads(json.dumps(record))
+    result = analyze_stall(record)
+    assert circuits(result) == ["switched_supply"]
+    assert result["chronology"]["status"] == "LEAD_OBSERVED"
+    assert result["chronology"]["event_intervals_us"]["coil_primary_current_ok"] == [1016, 1026]
+    assert result["candidates"][0]["lead_events"] == ["ezk6_ok", "lh35_ok"]
+    assert result["candidates"][0]["following_events"] == ["coil_primary_current_ok", "lh18_pulses_ok"]
+    assert record == original
+
+
+def test_battery_feed_can_lead_both_switched_rails():
+    result = analyze_stall(timed({
+        "lh35_ok": loss(1200, 1250),
+        "ezk6_ok": loss(1205, 1255),
+        "battery_supply_ok": loss(1000, 1100),
+        "coil_primary_current_ok": loss(1300, 1350),
+    }))
+    assert circuits(result) == ["battery_supply"]
+
+
+def test_ground_failure_before_cps_loss_takes_precedence_from_timing():
+    result = analyze_stall(timed({
+        "ecu_ground_ok": loss(1000, 1100),
+        "cps_at_ezk_ok": loss(1300, 1350),
+        "ezk17_ok": loss(1400, 1450),
+    }, {"ezk_power_ok": True, "cps_at_ezk_ok": False}))
+    assert circuits(result) == ["ecu_ground"]
+    assert result["candidates"][0]["following_events"] == ["cps_at_ezk_ok", "ezk17_ok"]
+
+
+def test_cps_requires_manual_signal_annotation_and_can_lead_a_later_ground_loss():
+    record = timed({
+        "ecu_ground_ok": loss(1400, 1450),
+        "ezk17_ok": loss(1200, 1250),
+        "cps_at_ezk_ok": loss(1000, 1100),
+    }, {"ezk_power_ok": True, "ecu_ground_ok": False})
+    assert circuits(analyze_stall(record)) == []
+    record["observations"]["cps_at_ezk_ok"] = False
+    result = analyze_stall(record)
+    assert circuits(result) == ["crank_input"]
+    assert result["candidates"][0]["observations"]["ecu_ground_ok"] is True
+
+
+@pytest.mark.parametrize(("output", "effect", "circuit", "supply", "command"), [
+    ("rsr_output_ok", "lh9_ok", "lh_relay_supply", "rsr_input_supply_ok", "lh21_system_command_ok"),
+    ("pump_relay_output_ok", "pump_current_ok", "fuel_pump_feed",
+     "pump_relay_input_supply_ok", "lh20_pump_command_ok"),
+])
+def test_relay_output_lead_preserves_input_and_command_observation(output, effect, circuit, supply, command):
+    record = timed({output: loss(1000, 1100), effect: loss(1200, 1250)}, {supply: True})
+    result = analyze_stall(record)
+    assert circuits(result) == [circuit]
+    assert result["candidates"][0]["observations"][supply] is True
+    assert result["candidates"][0]["observations"][command] is None
+    assert "릴레이 접점·코일·제어" in result["candidates"][0]["limitation"]
+    record["observations"][command] = True
+    assert analyze_stall(record)["candidates"][0]["observations"][command] is True
+
+
+def test_proved_key_off_is_its_own_result_without_a_persistent_rotation_requirement():
+    result = analyze_stall(timed({
+        "key_in_run": loss(1000, 1100),
+        "ezk6_ok": loss(1200, 1250),
+    }, {"key_in_run": False}, independent_rotation_through_us=None))
+    assert result["status"] == result["chronology"]["status"] == "KEY_OFF"
+    assert result["chronology"]["context"]["key_in_run"] is False
+    assert circuits(result) == []
+
+
+def test_later_key_off_does_not_hide_an_earlier_qualified_event():
+    result = analyze_stall(timed({
+        "ecu_ground_ok": loss(1000, 1100),
+        "cps_at_ezk_ok": loss(1300, 1350),
+        "key_in_run": loss(1500, 1550),
+    }, {"key_in_run": False}))
+    assert circuits(result) == ["ecu_ground"]
+    assert result["chronology"]["context"]["key_in_run"] is True
+
+
+def test_signal_loss_after_key_off_cannot_qualify_as_an_effect_of_an_earlier_event():
+    result = analyze_stall(timed({
+        "ecu_ground_ok": loss(1000, 1100),
+        "key_in_run": loss(1200, 1250),
+        "cps_at_ezk_ok": loss(1300, 1350),
+    }))
+    assert result["chronology"]["status"] == "INDETERMINATE"
+    assert circuits(result) == []
+
+
+@pytest.mark.parametrize("second", ["key_in_run", "ecu_ground_ok"])
+def test_touching_intervals_do_not_tie_break_with_factory_order(second):
+    result = analyze_stall(timed({
+        "cps_at_ezk_ok": loss(1000, 1100),
+        second: loss(1100, 1150),
+        "ezk17_ok": loss(1400, 1450),
+    }, {"ezk_power_ok": True, "cps_at_ezk_ok": False}))
+    assert circuits(result) == []
+    assert result["chronology"]["status"] == "INDETERMINATE"
+    assert result["chronology"]["issues"] == ["OVERLAPPING_LEAD_EVENTS"]
+
+
+@pytest.mark.parametrize(("overrides", "issue"), [
+    ({"valid": False}, "VALIDITY_UNVERIFIED"),
+    ({"clipped": True}, "CLIPPED_OR_UNVERIFIED"),
+    ({"gap_free": False}, "GAP_OR_UNVERIFIED"),
+    ({"interval_us": [1100, 1000]}, "INVALID_TIMING_BOUNDS"),
+    ({"interval_us": [False, 1000]}, "INVALID_TIMING_BOUNDS"),
+    ({"interval_us": [4000, 4100]}, "OUTSIDE_OBSERVATION_WINDOW"),
+])
+def test_invalid_timed_events_never_fall_back_to_static_candidates(overrides, issue):
+    record = timed({
+        "cps_at_ezk_ok": loss(1000, 1100, **overrides),
+        "ezk17_ok": loss(1200, 1250),
+    }, {"cps_at_ezk_ok": False, "ezk_power_ok": True, "ecu_ground_ok": True})
+    result = analyze_stall(record)
+    assert result["chronology"]["status"] == "INDETERMINATE"
+    assert result["chronology"]["event_issues"] == {"cps_at_ezk_ok": [issue]}
+    assert circuits(result) == []
+
+
+@pytest.mark.parametrize(("overrides", "issue"), [
+    ({"history_complete": False}, "CAPTURE_HISTORY_UNVERIFIED"),
+    ({"common_timebase": False}, "TIMEBASE_UNVERIFIED"),
+    ({"independent_rotation_through_us": None}, "OBSERVATION_TIMING_UNVERIFIED"),
+    ({"independent_rotation_through_us": 4100}, "ROTATION_NOT_ESTABLISHED_PAST_OBSERVATION"),
+])
+def test_unqualified_capture_has_no_timed_candidates(overrides, issue):
+    result = analyze_stall(timed({"ecu_ground_ok": loss(1000, 1100), "ezk17_ok": loss(1200, 1250)}, **overrides))
+    assert result["status"] == "NOT_TESTED"
+    assert result["chronology"]["status"] == "INDETERMINATE"
+    assert issue in result["chronology"]["issues"]
+    assert circuits(result) == []
+
+
+def test_expected_fuel_cut_does_not_lead_or_count_as_an_injection_fault():
+    result = analyze_stall(timed({
+        "lh18_pulses_ok": loss(1000, 1100),
+        "ecu_ground_ok": loss(1200, 1250),
+        "ezk17_ok": loss(1300, 1350),
+    }, {"injection_expected": False}))
+    assert circuits(result) == ["ecu_ground"]
+    assert result["chronology"]["context"]["injection_expected"] is False
+    assert result["candidates"][0]["following_events"] == ["ezk17_ok"]

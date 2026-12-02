@@ -251,6 +251,93 @@
         "source_id": "owner-volvo940-1994-lh24-p22"
       },
       "note": "GR control leg is separate from GN supply."
+    },
+    {
+      "id": "injectors_r9_reg_300",
+      "value": 300,
+      "unit": "kPa",
+      "conditions": {
+        "applicability": "R9 reference scope only; installed B230FB part and applicability unverified",
+        "operating_state": "Historical comparison or open research condition; use within the stated source scope"
+      },
+      "source": {
+        "title": "Volvo 200 data sheets, section 2c",
+        "locator": "PDF 14–16, prior discussion; confirm exact part and conditions",
+        "url": "https://sergvolvo.com/spravochnic/200/200DataSheetSection2c.pdf"
+      },
+      "verification": {
+        "status": "UNVERIFIED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "Differential pressure; application verify",
+      "r9_claim_ids": [
+        "REG_300"
+      ],
+      "r9_component": "regulator",
+      "r9_disposition": "ALREADY_IN_PRIOR_RESEARCH",
+      "r9_source_id": "VOLVO_DATA",
+      "r9_source_retrieval": "PRIOR_RESEARCH"
+    },
+    {
+      "id": "injectors_r9_inj_flow_conflict",
+      "value": [
+        185,
+        214
+      ],
+      "unit": "cc/min",
+      "conditions": {
+        "applicability": "R9 reference scope only; installed B230FB part and applicability unverified",
+        "operating_state": "Historical comparison or open research condition; use within the stated source scope"
+      },
+      "source": {
+        "title": "Volvo 200 data sheets, section 2c",
+        "locator": "PDF 14–16, prior discussion; confirm exact part and conditions",
+        "url": "https://sergvolvo.com/spravochnic/200/200DataSheetSection2c.pdf"
+      },
+      "verification": {
+        "status": "UNVERIFIED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "Different documents/conditions; no flow calculation",
+      "r9_claim_ids": [
+        "INJ_FLOW_CONFLICT"
+      ],
+      "r9_component": "injector",
+      "r9_disposition": "CONFLICT",
+      "r9_source_id": "VOLVO_DATA",
+      "r9_source_retrieval": "PRIOR_RESEARCH"
+    },
+    {
+      "id": "injectors_r9_turbo_inj",
+      "value": {
+        "flow_cc_min": 300,
+        "pressure_bar": 3,
+        "low_resistance": true,
+        "four_combined_a_approx": 4
+      },
+      "unit": "mixed",
+      "conditions": {
+        "applicability": "Excluded hardware or variant, retained only as a comparison source",
+        "operating_state": "Historical comparison or open research condition; use within the stated source scope"
+      },
+      "source": {
+        "title": "B230FT standalone ECU project, pinned README",
+        "locator": "README, exact part numbers, author warns of incompleteness",
+        "url": "https://github.com/paperweightfactory/Volvo_B230FT_sensors_and_actuators_for_use_with_a_stand-alone_ECU",
+        "revision": "ffa790e1606cf7b2cd0e0b41353270f30e396f94"
+      },
+      "verification": {
+        "status": "UNVERIFIED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "Turbo part, do not apply to B230FB",
+      "r9_claim_ids": [
+        "TURBO_INJ"
+      ],
+      "r9_component": "turbo_injector",
+      "r9_disposition": "EXCLUDED_FROM_TARGET",
+      "r9_source_id": "PAPER",
+      "r9_source_retrieval": "README_CHECKED"
     }
   ]
 }

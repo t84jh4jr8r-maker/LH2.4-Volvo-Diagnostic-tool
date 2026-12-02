@@ -76,7 +76,14 @@
         "status": "CONFIRMED",
         "target_status": "UNVERIFIED"
       },
-      "note": "수명 중 범위는 시험표의 160,000 km 범위다. 대상 차량의 센서 각인과 기준 유량 확인이 필요하다."
+      "note": "수명 중 범위는 시험표의 160,000 km 범위다. 대상 차량의 센서 각인과 기준 유량 확인이 필요하다.",
+      "r9_claim_ids": [
+        "MAF_FLOW_POINT"
+      ],
+      "r9_component": "maf",
+      "r9_disposition": "EXISTING",
+      "r9_source_id": "MAF_EXISTING",
+      "r9_source_retrieval": "EXISTING_REPOSITORY_EVIDENCE"
     },
     {
       "id": "amm_installed_part_number",
@@ -143,7 +150,14 @@
         "source_id": "owner-volvo-sb-200-2-23-211",
         "display_value": "2.3–2.5 V"
       },
-      "note": "p.4 B230F load display; p.2 associates air mass meter signal with LH 7."
+      "note": "p.4 B230F load display; p.2 associates air mass meter signal with LH 7.",
+      "r9_claim_ids": [
+        "MAF_V"
+      ],
+      "r9_component": "maf",
+      "r9_disposition": "EXISTING",
+      "r9_source_id": "EXISTING",
+      "r9_source_retrieval": "EXISTING_REPOSITORY_EVIDENCE"
     },
     {
       "id": "amm_observation_02",
@@ -171,7 +185,14 @@
         "source_id": "owner-tp32134-1",
         "display_value": "Approximately 2.3 V"
       },
-      "note": "Printed p.172 / PDF 174. Separate LH 3.1 specification."
+      "note": "Printed p.172 / PDF 174. Separate LH 3.1 specification.",
+      "r9_claim_ids": [
+        "MAF_V"
+      ],
+      "r9_component": "maf",
+      "r9_disposition": "EXISTING",
+      "r9_source_id": "EXISTING",
+      "r9_source_retrieval": "EXISTING_REPOSITORY_EVIDENCE"
     },
     {
       "id": "amm_observation_03",
@@ -199,7 +220,14 @@
         "source_id": "maf04-ec",
         "display_value": "Same as EC4 (1.4 V)"
       },
-      "note": "A difference with verified references points to the signal path. Application to B230FB not tested."
+      "note": "A difference with verified references points to the signal path. Application to B230FB not tested.",
+      "r9_claim_ids": [
+        "MAF_V"
+      ],
+      "r9_component": "maf",
+      "r9_disposition": "EXISTING",
+      "r9_source_id": "EXISTING",
+      "r9_source_retrieval": "EXISTING_REPOSITORY_EVIDENCE"
     },
     {
       "id": "amm_observation_04",
@@ -227,7 +255,73 @@
         "source_id": "maf04-ec",
         "display_value": "1.4 V"
       },
-      "note": "240 service reference. Compare in the same operating state with EC7 and account for reference-ground difference."
+      "note": "240 service reference. Compare in the same operating state with EC7 and account for reference-ground difference.",
+      "r9_claim_ids": [
+        "MAF_V"
+      ],
+      "r9_component": "maf",
+      "r9_disposition": "EXISTING",
+      "r9_source_id": "EXISTING",
+      "r9_source_retrieval": "EXISTING_REPOSITORY_EVIDENCE"
+    },
+    {
+      "id": "amm_r9_maf_r",
+      "value": [
+        2.5,
+        4
+      ],
+      "unit": "ohm",
+      "conditions": {
+        "applicability": "R9 reference scope only; installed B230FB part and applicability unverified",
+        "operating_state": "Historical comparison or open research condition; use within the stated source scope"
+      },
+      "source": {
+        "title": "Volvo TP31361/1",
+        "locator": "TP31361/1 E10 E14 E20 printed 42,44,46",
+        "url": "https://github.com/redblockpowered/lh-jetronic/blob/18cd59919784a22df038236d8d6df50f1b328944/oddities/LH2.4%20Fault%20Tracing.pdf"
+      },
+      "verification": {
+        "status": "UNVERIFIED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "240 procedure pins LH6–7, sensor-side 2–3; distinguish reference point",
+      "r9_claim_ids": [
+        "MAF_R"
+      ],
+      "r9_component": "maf",
+      "r9_disposition": "EXISTING",
+      "r9_source_id": "LH_MANUAL",
+      "r9_source_retrieval": "EXISTING_CODE"
+    },
+    {
+      "id": "amm_r9_maf_rom",
+      "value": {
+        "table_offset": "0x3A37",
+        "bytes": 256,
+        "rom_images": 2
+      },
+      "unit": "mixed",
+      "conditions": {
+        "applicability": "two known 32 KiB 935 images compared with the 561 raw reference",
+        "operating_state": "compare exact file bytes without calibration"
+      },
+      "source": {
+        "title": "Pinned LH2.4 ROM/workbook comparison",
+        "locator": "docs/MAF_DIAGNOSIS.md, Sheet2 B13:B268 and both 935 ROM revisions",
+        "url": "https://github.com/t84jh4jr8r-maker/LH2.4-Volvo-Diagnostic-tool/blob/fb2e5863bade9f346e35fea832c9a964504a74a7/docs/MAF_DIAGNOSIS.md"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "Existing ROM model is raw counts, physical units not confirmed",
+      "r9_claim_ids": [
+        "MAF_ROM"
+      ],
+      "r9_component": "maf",
+      "r9_disposition": "EXISTING",
+      "r9_source_id": "MAF_EXISTING",
+      "r9_source_retrieval": "EXISTING_REPOSITORY_EVIDENCE"
     }
   ]
 }

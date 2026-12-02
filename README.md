@@ -9,7 +9,9 @@
 | `sensor_reference.py --vst-report` | [연구보고서 01](docs/VST_REPORT_01.md)의 VST 채널·진단 소켓·점멸 조작 기준을 오프라인 조회 |
 | [RSR 회로 연구](docs/RSR_RESEARCH.md) | 1994 순정 회로 대조와 합성 파형 SIL 결과 |
 | `stall_trace.py` | 시동 꺼짐 회로 후보 조회 및 기록된 CPS 파형의 차동·공통 모드 전압 분석 |
+| `capture_replay.py` | 저장된 원신호·파생 신호의 사건 전후 재생과 품질 확인 |
 | [오프라인 호스트 프로토타입](prototype/README.md) | 기록된 점멸코드·타이밍·분사·차속 분석과 Virtual ELM 응답 |
+| [R9 부품 연구](docs/COMPONENT_RESEARCH_R9.md) | 부품 번호 및 CPS·ECT·IAC·점화·MAF 기록 분석 |
 | [수집 펌웨어 연구](firmware/README.md) | D0 에지 캡처, STM32 스타터, Nano 로거와 v0.5 오프라인 CSV 처리 |
 | [Motronic VST 구조 검사](research/vst/m18/README.md) | 별도로 확보한 M18 카트리지의 메뉴·콜백 참조 집계 |
 | `archive_manifest_audit.py` | 제공된 분할 ZIP의 파일 목록·크기·SHA-256 대조 |
@@ -40,6 +42,8 @@ python3 -m unittest discover -s prototype -p 'test_*.py'
 ```sh
 python3 sensor_reference.py --signal crank
 python3 sensor_reference.py --spec cps
+python3 sensor_reference.py --capabilities
+python3 sensor_reference.py --channel-safety
 python3 sensor_reference.py --vst-report
 python3 prototype/offline_extensions.py prototype/example.json
 ```
@@ -49,6 +53,8 @@ python3 prototype/offline_extensions.py prototype/example.json
 시동 꺼짐 직전 관측의 JSON은 `python3 stall_trace.py capture.json`으로 분석한다. 필요한 캡처 조건과 CPS 합성 예제는 [시동 꺼짐 회로 판정](docs/DIAGNOSTIC_SOURCE_REVIEW.md#시동이-꺼지기-직전의-회로-판정)에 있다. RSR 파형을 생성하려면 NumPy와 ngspice 공유 라이브러리가 필요하다. [합성 파형 재현](docs/RSR_RESEARCH.md#재현과-파일)
 
 대상 차량에 연결하기 전의 검증 상태와 입력 회로 범위는 [전기 설계 검토](docs/BREAKOUT_ELECTRICAL_REVIEW.md)에 있다.
+
+통합 연구 명세의 출처별 반영 내역과 시동 꺼짐 사건 순서·캡처 재생 입력은 [통합 연구 명세 반영 기록](docs/CODEX_MASTER_INTEGRATION.md)에 있다.
 
 ## 공식 인수인계와 원본 감사
 

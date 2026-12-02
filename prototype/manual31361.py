@@ -31,18 +31,44 @@ CHECKS={
 'E27':(50,'AMM 1–4','Warm >60 C, prior approximately 2100 rpm, delay approximately 4 s, duration approximately 1 s'),
 'E28':(50,'CO','Final CO check')}
 def reference(code,mode=1):
-    if type(mode) is not int or mode not in (1,2): raise ValueError('passive modes only')
-    return {'source':SOURCE,'profile':'240_B230F_556_561','target_applicability':'UNVERIFIED','mode':mode,'code':code,'description':(DTC if mode==1 else INPUT).get(code)}
+    if type(mode) is not int or mode not in (1, 2):
+        raise ValueError('passive modes only')
+    if not isinstance(code, str) or len(code) != 3 or any(digit not in '123456789' for digit in code):
+        raise ValueError('three nonzero flash digits required')
+    description = (DTC if mode == 1 else INPUT).get(code)
+    record = {
+        'source': SOURCE,
+        'source_locator': 'A3, printed p.27' if mode == 1 else 'A9–A13, printed pp.29–31',
+        'profile': '240_B230F_556_561',
+        'target_applicability': 'UNVERIFIED',
+        'socket': 'A2',
+        'mode': mode,
+        'namespace': 'dtm1_dtc' if mode == 1 else 'dtm2_input_confirmation',
+        'code': code,
+        'description': description,
+    }
+    if mode == 2 and code == '124':
+        record['scope_note'] = 'Historical response for automatic-transmission idle-speed compensation input.'
+    return record
 def decode_groups(groups,mode=1):
     if not isinstance(groups,list) or len(groups)!=3 or any(type(x) is not int or not 1<=x<=9 for x in groups): raise ValueError('three complete pulse groups required')
     return reference(''.join(map(str,groups)),mode)
 def scan_codes(codes):
-    seen=[]; complete=False
+    """Check already decoded DTM1 responses through the first complete historical read cycle."""
+    if isinstance(codes, (str, bytes, dict)) or not hasattr(codes, '__iter__'):
+        raise ValueError('a sequence of separate DTM1 responses is required')
+    seen = []
+    complete = False
     for c in codes:
-        if c not in DTC: return {'codes':seen,'status':'UNKNOWN_CODE'}
+        if not isinstance(c, str) or c not in DTC:
+            return {'codes': seen, 'status': 'UNKNOWN_CODE'}
         if c in seen:
-            complete=c==seen[0]; break
-        if (c=='111' and seen) or '111' in seen or len(seen)>=3: return {'codes':seen,'status':'INCONSISTENT'}
+            if c != seen[0]:
+                return {'codes': seen, 'status': 'INCONSISTENT'}
+            complete = True
+            break
+        if (c == '111' and seen) or '111' in seen or len(seen) >= 3:
+            return {'codes': seen, 'status': 'INCONSISTENT'}
         seen.append(c)
     return {'codes':seen,'status':'COMPLETE_REFERENCE' if complete else 'INCOMPLETE','memory_may_be_full':len(seen)==3,'vehicle_healthy':None}
 def injector_candidates(resistance,uncertainty,coil_min,coil_max,isolated=False):
@@ -61,4 +87,16 @@ def stall_order(events,continuity=False,uncertainty_us=None):
 def virtual_expectations(state):
     return {'source':SOURCE,'target_applicability':'UNVERIFIED','injections_per_rev':{'CRANKING':2,'NORMAL_DRIVING':1}.get(state),'pump_expected_off':True if state=='STALL' else None,'synthetic_only':True}
 def analyze_manual(data):
-    return {'reference_only':True,'dtc':[reference(**x) for x in data.get('manual_codes',[])],'input_groups':[decode_groups(x,2) for x in data.get('input_groups',[])],'checks':{k:CHECKS[k] for k in data.get('manual_checks',[]) if k in CHECKS},'injector':[injector_candidates(**x) for x in data.get('injector_tests',[])],'burnoff':[burnoff(**x) for x in data.get('burnoff_tests',[])],'stall':[stall_order(**x) for x in data.get('stall_tests',[])],'virtual':[virtual_expectations(x) for x in data.get('virtual_states',[])]}
+    references = [reference(**item) for item in data.get('manual_codes', [])]
+    return {
+        'reference_only': True,
+        'dtc': [item for item in references if item['mode'] == 1],
+        'dtc_scans': [scan_codes(codes) for codes in data.get('manual_dtc_scans', [])],
+        'input_confirmations': [item for item in references if item['mode'] == 2],
+        'input_groups': [decode_groups(groups, 2) for groups in data.get('input_groups', [])],
+        'checks': {key: CHECKS[key] for key in data.get('manual_checks', []) if key in CHECKS},
+        'injector': [injector_candidates(**item) for item in data.get('injector_tests', [])],
+        'burnoff': [burnoff(**item) for item in data.get('burnoff_tests', [])],
+        'stall': [stall_order(**item) for item in data.get('stall_tests', [])],
+        'virtual': [virtual_expectations(state) for state in data.get('virtual_states', [])],
+    }

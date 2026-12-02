@@ -262,7 +262,14 @@
         "source_id": "archive-tp32053-1",
         "display_value": "At least 500 mV AC"
       },
-      "note": "Printed p.48 / PDF p.35. Historical Volvo voltmeter check, no polarity or waveform limit."
+      "note": "Printed p.48 / PDF p.35. Historical Volvo voltmeter check, no polarity or waveform limit.",
+      "r9_claim_ids": [
+        "CPS_DMM"
+      ],
+      "r9_component": "cps",
+      "r9_disposition": "EXISTING",
+      "r9_source_id": "EXISTING",
+      "r9_source_retrieval": "EXISTING_REPOSITORY_EVIDENCE"
     },
     {
       "id": "cps_observation_07",
@@ -296,7 +303,14 @@
         "source_id": "owner-tp32134-1",
         "display_value": "1.6–2.3 V AC, approximately 770 Hz"
       },
-      "note": "Printed pp.178, 180 / PDF 180, 182. Historical single-terminal table reference; does not specify differential capture or polarity across the two CPS leads."
+      "note": "Printed pp.178, 180 / PDF 180, 182. Historical single-terminal table reference; does not specify differential capture or polarity across the two CPS leads.",
+      "r9_claim_ids": [
+        "CPS_DMM"
+      ],
+      "r9_component": "cps",
+      "r9_disposition": "EXISTING",
+      "r9_source_id": "EXISTING",
+      "r9_source_retrieval": "EXISTING_REPOSITORY_EVIDENCE"
     },
     {
       "id": "cps_observation_08",
@@ -324,6 +338,177 @@
         "source_id": "owner-volvo940-ez116k-p34"
       },
       "note": "Other lead of sensor pair. Exact polarity unverified."
+    },
+    {
+      "id": "cps_r9_cps_pins",
+      "value": {
+        "1": "VR+ to EZK10 red",
+        "2": "VR- to EZK23 blue",
+        "3": "shield to EZK11"
+      },
+      "unit": "mapping",
+      "conditions": {
+        "applicability": "R9 reference scope only; installed B230FB part and applicability unverified",
+        "operating_state": "Historical comparison or open research condition; use within the stated source scope"
+      },
+      "source": {
+        "title": "B230FT standalone ECU project, pinned README",
+        "locator": "README, exact part numbers, author warns of incompleteness",
+        "url": "https://github.com/paperweightfactory/Volvo_B230FT_sensors_and_actuators_for_use_with_a_stand-alone_ECU",
+        "revision": "ffa790e1606cf7b2cd0e0b41353270f30e396f94"
+      },
+      "verification": {
+        "status": "UNVERIFIED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "Existing routing, new polarity candidate; preserve legacy sign The 1994 wiring confirms the routes; the labels VR+ / VR− are a candidate sign convention only.",
+      "r9_claim_ids": [
+        "CPS_PINS"
+      ],
+      "r9_component": "cps",
+      "r9_disposition": "NEW_CANDIDATE",
+      "r9_source_id": "PAPER",
+      "r9_source_retrieval": "README_CHECKED"
+    },
+    {
+      "id": "cps_r9_cps_pattern",
+      "value": {
+        "nominal_teeth": 60,
+        "missing": 2,
+        "pitch_deg": 6,
+        "trigger_btdc_deg": 90,
+        "first_tooth_btdc_deg": 87
+      },
+      "unit": "mixed",
+      "conditions": {
+        "applicability": "R9 reference scope only; installed B230FB part and applicability unverified",
+        "operating_state": "Historical comparison or open research condition; use within the stated source scope"
+      },
+      "source": {
+        "title": "B230FT standalone ECU project, pinned README",
+        "locator": "README, exact part numbers, author warns of incompleteness",
+        "url": "https://github.com/paperweightfactory/Volvo_B230FT_sensors_and_actuators_for_use_with_a_stand-alone_ECU",
+        "revision": "ffa790e1606cf7b2cd0e0b41353270f30e396f94"
+      },
+      "verification": {
+        "status": "UNVERIFIED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "Absolute phase and edge definition unverified",
+      "r9_claim_ids": [
+        "CPS_PATTERN"
+      ],
+      "r9_component": "cps",
+      "r9_disposition": "ALREADY_IN_PRIOR_RESEARCH",
+      "r9_source_id": "PAPER",
+      "r9_source_retrieval": "README_CHECKED"
+    },
+    {
+      "id": "cps_r9_cps_r",
+      "value": {
+        "nominal": 170,
+        "tolerance": 30,
+        "temp_c": 20,
+        "warm_max_reported": 350,
+        "compatible_replacement_reported": [
+          170,
+          180
+        ]
+      },
+      "unit": "ohm",
+      "conditions": {
+        "applicability": "R9 reference scope only; installed B230FB part and applicability unverified",
+        "operating_state": "Historical comparison or open research condition; use within the stated source scope"
+      },
+      "source": {
+        "title": "Volvo 940 B230F crank sensor service reference",
+        "locator": "CPS generation-dependent resistance; verify exact sensor",
+        "url": "https://workshop-manuals.com/volvo/940/l4-2.3l_sohc_vin_88_b230f/powertrain_management/sensors_and_switches_powertrain_management/sensors_and_switches_ignition_system/crankshaft_position/engine_speed_sensor_-_crankshaft_position_sensor/component_information/testing_and_inspection/ignition_ecm/page_4874/"
+      },
+      "verification": {
+        "status": "UNVERIFIED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "Separate generation and manufacturer; warm/compatible values not same source condition",
+      "r9_claim_ids": [
+        "CPS_R"
+      ],
+      "r9_component": "cps",
+      "r9_disposition": "RESEARCH_ONLY",
+      "r9_source_id": "CPS_MANUAL",
+      "r9_source_retrieval": "PRIOR_RESEARCH"
+    },
+    {
+      "id": "cps_r9_cps_r8_generations",
+      "value": {
+        "later_20c": [
+          140,
+          200
+        ],
+        "later_125c": [
+          182,
+          242
+        ],
+        "later_inductance_mh_at_10khz": [
+          29,
+          59
+        ],
+        "older_20c": [
+          215,
+          265
+        ],
+        "older_125c": [
+          275,
+          325
+        ]
+      },
+      "unit": "mixed",
+      "conditions": {
+        "applicability": "R9 reference scope only; installed B230FB part and applicability unverified",
+        "operating_state": "Historical comparison or open research condition; use within the stated source scope"
+      },
+      "source": {
+        "title": "R8 research handoff",
+        "locator": "section E; two 935 ROM Git blob IDs and ISR signature; actual binaries not included"
+      },
+      "verification": {
+        "status": "UNVERIFIED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "R8 section B, do not merge generation data",
+      "r9_claim_ids": [
+        "CPS_R8_GENERATIONS"
+      ],
+      "r9_component": "cps",
+      "r9_disposition": "ALREADY_IN_PRIOR_RESEARCH",
+      "r9_source_id": "ROM_R8",
+      "r9_source_retrieval": "LIBRARY_RESEARCH_RECORD"
+    },
+    {
+      "id": "cps_r9_cps_gaps",
+      "value": null,
+      "unit": "n/a",
+      "conditions": {
+        "applicability": "R9 reference scope only; installed B230FB part and applicability unverified",
+        "operating_state": "Historical comparison or open research condition; use within the stated source scope"
+      },
+      "source": {
+        "title": "Volvo TP3904202, 1994 940 wiring diagrams",
+        "locator": "TP3904202 printed 22,34",
+        "url": "https://ozvolvo.org/archive/?book=908864f399"
+      },
+      "verification": {
+        "status": "UNVERIFIED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "input impedance, capacitance, hysteresis, source impedance, maximum VR output and actual phase",
+      "r9_claim_ids": [
+        "CPS_GAPS"
+      ],
+      "r9_component": "cps",
+      "r9_disposition": "UNRESOLVED",
+      "r9_source_id": "WIRING94",
+      "r9_source_retrieval": "EXISTING_REPOSITORY_EVIDENCE"
     }
   ]
 }

@@ -7,6 +7,7 @@ from pathlib import Path
 import sqlite3
 
 from specifications import DOMAINS, load_domain, sensor_observations
+from specifications.readiness import channel_requirements, vst_capabilities
 
 ROOT = Path(__file__).resolve().parent
 DEFAULT_DB = ROOT / ".local" / "evidence.sqlite3"
@@ -24,16 +25,24 @@ def main():
     view.add_argument("--signal", help="Filter by signal name, such as rpm or ect")
     view.add_argument("--spec", choices=DOMAINS, help="Show a technical specification domain")
     view.add_argument("--list-specs", action="store_true", help="List available specification domains")
+    view.add_argument("--capabilities", action="store_true", help="Show offline and live VST support status")
+    view.add_argument("--channel-safety", action="store_true", help="Show candidate channel requirements")
     view.add_argument("--vst-report", action="store_true",
                       help="Show the sourced VST reference, including target validation status")
     args = parser.parse_args()
     if args.list_specs:
         print(json.dumps(DOMAINS, indent=2))
         return
-    if args.spec is not None:
+    if args.spec is not None or args.capabilities or args.channel_safety:
         try:
-            print(json.dumps(load_domain(args.spec), ensure_ascii=False, indent=2))
-        except (OSError, ValueError) as error:
+            if args.capabilities:
+                report = vst_capabilities()
+            elif args.channel_safety:
+                report = channel_requirements()
+            else:
+                report = load_domain(args.spec)
+            print(json.dumps(report, ensure_ascii=False, indent=2))
+        except (OSError, ValueError, KeyError) as error:
             parser.exit(1, f"specifications: {error}\n")
         return
     if args.vst_report:

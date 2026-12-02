@@ -493,7 +493,7 @@
         "status": "UNVERIFIED",
         "target_status": "UNVERIFIED"
       },
-      "note": "The operator-button, visible LED and tool supply references have different measurement points."
+      "note": "The operator-button, visible LED and tool supply references have different measurement points. Inter-press timing, pull-up resistance, sink current and transient exposure remain unverified."
     },
     {
       "id": "vst_monitor_historical_acquisition",
@@ -518,7 +518,7 @@
         "status": "CONFIRMED",
         "target_status": "UNVERIFIED"
       },
-      "note": "This is the historical inline acquisition path. Numeric Monitor streaming at the target DLC remains unverified."
+      "note": "This is the historical inline acquisition path. Numeric Monitor streaming at the target DLC remains unverified. SM 23-211 p. 1 describes comparison with programmed references and storage of deviations in the workshop or during road testing. Its original inline adapter requires a de-energized ECU during connection or removal."
     },
     {
       "id": "vst_monitor_engine_rpm",
@@ -747,7 +747,13 @@
       "unit": null,
       "conditions": {
         "applicability": "Volvo 200/300 series diagnostic-tool application chart",
-        "operating_state": "Selecting the historical inline tool and comparison paths."
+        "operating_state": "Selecting the historical inline tool and comparison paths.",
+        "cross_reference": {
+          "title": "Volvo SB 28-914",
+          "locator": "700/900 bulletin text and adapter cautions",
+          "url": "https://charm.li/Volvo/1990/740%20L4-2.3L%20SOHC%20VIN%2088%20B230F/Repair%20and%20Diagnosis/Technical%20Service%20Bulletins/All%20Technical%20Service%20Bulletins/Electronic%20Management%20Systems%20-%20Guide%20To%20Fault%20Tracing/",
+          "revision": "November 1995"
+        }
       },
       "source": {
         "title": "Volvo SM 200-2-28-209",
@@ -759,7 +765,7 @@
         "status": "CONFIRMED",
         "target_status": "UNVERIFIED"
       },
-      "note": "Each target adapter pin assignment and filtering behavior needs a source or independent measurement."
+      "note": "Each target adapter pin assignment and filtering behavior needs a source or independent measurement. SB 28-914 also describes common power and ground positions on the tester side and warns that loss of ECU power may reset stored DTCs."
     },
     {
       "id": "vst_inline_measurement_loading_limits",
@@ -787,7 +793,11 @@
       "id": "vst_offline_legacy_prototype_scope",
       "value": {
         "flash_decoder_reference": "240 B230F LH 2.4 556/561",
-        "flash_decoder_inputs": ["grouped pulses", "segmented logical edges", "segmented voltage samples"],
+        "flash_decoder_inputs": [
+          "grouped pulses",
+          "segmented logical edges",
+          "segmented voltage samples"
+        ],
         "virtual_elm_inputs": "application-supplied values",
         "vehicle_io": false
       },
@@ -955,6 +965,432 @@
         "source_id": "owner-volvo940-1994-lh24-p22"
       },
       "note": "DLC path only. Protocol and electrical characteristics remain open."
+    },
+    {
+      "id": "vst_historical_diagnostic_generations",
+      "value": [
+        {
+          "introduced": "1988",
+          "family": "Volvo Diagnostics I, version 1",
+          "capability": "DTCs, input confirmation and cyclic component tests"
+        },
+        {
+          "introduced": "1991",
+          "family": "Volvo Diagnostics I, version 2",
+          "capability": "Eligible modules add rate selection, individualized output tests, signal reads and data entry"
+        },
+        {
+          "introduced": "1991–1992",
+          "family": "Supplier-specific serial protocols",
+          "examples": [
+            "Motronic 1.8",
+            "Fenix 5.2",
+            "Motronic 4.3",
+            "LH3.2/EZ129K"
+          ]
+        },
+        {
+          "introduced": "1996",
+          "family": "Volvo Diagnostics II, version 1",
+          "capability": "Common serial communication via diagnostic connector pin 7"
+        },
+        {
+          "introduced": "1999",
+          "family": "Volvo Diagnostics II, version 2",
+          "capability": "CAN-based communication"
+        }
+      ],
+      "unit": null,
+      "conditions": {
+        "applicability": "Volvo service retrospective of diagnostic generations",
+        "operating_state": "Historical model- and module-dependent introductions."
+      },
+      "source": {
+        "title": "Volvo service information, Diagnostic Versions and Communication Methods",
+        "locator": "Diagnostics I versions 1–2, Non-standardized serial communication, Diagnostics II versions 1–2",
+        "url": "https://charm.li/Volvo/2010/XC90%20AWD%20L6-3.2L%20VIN%2098%20B6324S/Repair%20and%20Diagnosis/Powertrain%20Management/Computers%20and%20Control%20Systems/Testing%20and%20Inspection/Initial%20Inspection%20and%20Diagnostic%20Overview/Diagnosis/Diagnostic%20Versions%20And%20Communication%20Methods/"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "The 1988 retrospective introduction and the Scan Tool manual’s model year 1989 OBD I label describe different milestones. Target LH 935/EZK 175 transport support requires separate verification. The AW examples are specific to the 960 and 850 modules listed in that source."
+    },
+    {
+      "id": "vst_obd_dtc_cassette_and_lead",
+      "value": {
+        "cassettes": {
+          "9511337-9": "English",
+          "9511338-7": "French"
+        },
+        "dlc_adapter_lead": "9511340-3"
+      },
+      "unit": null,
+      "conditions": {
+        "applicability": "North American Volvo SB 28-111 applications",
+        "operating_state": "Original OBD DTC display via the Scan Tool and diagnostic socket.",
+        "cross_reference": {
+          "title": "Volvo SB 28-111",
+          "locator": "Connection of VST, adapter lead",
+          "url": "https://charm.li/Volvo/1991/240%20L4-2.3L%20SOHC%20VIN%2088%20B230F/Repair%20and%20Diagnosis/Technical%20Service%20Bulletins/All%20Technical%20Service%20Bulletins/Scan%20Tool%20-%20Usage%20During%20Trouble%20Code%20Diagnostics/Connection%20of%20Vst/",
+          "revision": "February 1993"
+        }
+      },
+      "source": {
+        "title": "Volvo SB 28-111",
+        "locator": "Overview, cassette part numbers and language",
+        "url": "https://charm.li/Volvo/1991/240%20L4-2.3L%20SOHC%20VIN%2088%20B230F/Repair%20and%20Diagnosis/Technical%20Service%20Bulletins/All%20Technical%20Service%20Bulletins/Scan%20Tool%20-%20Usage%20During%20Trouble%20Code%20Diagnostics/Overview/",
+        "revision": "February 1993"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "These part numbers serve the OBD DTC workflow. See the separate No. 5 record for the inline VST application chart."
+    },
+    {
+      "id": "vst_obd_dtc_cassette_menu_reference",
+      "value": {
+        "normal_startup": [
+          "automatic PROM and hardware self-test",
+          "cassette identification",
+          "model selection",
+          "system selection",
+          "system subtype when applicable",
+          "diagnostic unit indication",
+          "system-dependent test mode menu"
+        ],
+        "optional_startup": "cassette program information"
+      },
+      "unit": null,
+      "conditions": {
+        "applicability": "Volvo SB 28-111 North American OBD DTC cassette",
+        "operating_state": "Documented menu structure for an offline user interface reference."
+      },
+      "source": {
+        "title": "Volvo SB 28-111",
+        "locator": "Scan Tool Display Information, A1–A3, B1, C1–C2, D1, E1",
+        "url": "https://charm.li/Volvo/1991/240%20L4-2.3L%20SOHC%20VIN%2088%20B230F/Repair%20and%20Diagnosis/Technical%20Service%20Bulletins/All%20Technical%20Service%20Bulletins/Scan%20Tool%20-%20Usage%20During%20Trouble%20Code%20Diagnostics/Scan%20Tool%20Display%20Information/",
+        "revision": "February 1993"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "The program information branch is optional. The subtype and mode list depend on the selected vehicle and system. Target transport commands remain unverified."
+    },
+    {
+      "id": "vst_inline_adapters_and_measurement_box_parts",
+      "value": {
+        "lh_2_4_or_3_1": {
+          "vst_adapter": "9510019-4",
+          "measurement_box_adapter": "9813192-3",
+          "measurement_box_connector_pins": 35
+        },
+        "ez116k": {
+          "vst_adapter": "9813055-2",
+          "measurement_box_adapter": "9813191-5",
+          "measurement_box_connector_pins": 25
+        },
+        "ignition_power_stage": {
+          "vst_adapter": "9813060-2",
+          "measurement_box_adapter": null
+        }
+      },
+      "unit": null,
+      "conditions": {
+        "applicability": "August 1993 Volvo 200-series LH 2.4/LH 3.1 and EZ116K application rows",
+        "operating_state": "Catalog comparison of inline VST and pin-order measurement-box adapters.",
+        "cross_reference": {
+          "title": "Volvo SB 28-914",
+          "locator": "700/900 application chart 1, LH 2.4/EZ 116K/Power stage",
+          "url": "https://charm.li/images/IMP68Q313/euro650/627557155/",
+          "revision": "November 1995"
+        }
+      },
+      "source": {
+        "title": "Volvo SM 200-2-28-209",
+        "locator": "printed p. 3, 200 series rows LH 2.4, LH 3.1, EZ 116K and Slutsteg",
+        "url": "https://www.240.se/litteratur/sm28-209.pdf#page=3",
+        "revision": "August 1993"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "The 1995 700/900 chart repeats these LH 2.4, EZ116K and power-stage part numbers for listed B230F/FD/FT and B234F models. Target B230FB fitment, internal connections and filter response are unverified."
+    },
+    {
+      "id": "vst_inline_cassette_family_5_languages",
+      "value": {
+        "cassette_family": 5,
+        "languages_by_part_number": {
+          "9510021-0": [
+            "Swedish",
+            "Finnish"
+          ],
+          "9510022-8": [
+            "English",
+            "Spanish"
+          ],
+          "9510023-6": [
+            "French",
+            "English"
+          ],
+          "9510024-4": [
+            "German",
+            "Italian"
+          ],
+          "9510025-1": [
+            "Dutch",
+            "French"
+          ],
+          "9510026-9": [
+            "Japanese",
+            "English"
+          ]
+        }
+      },
+      "unit": null,
+      "conditions": {
+        "applicability": "August 1993 Volvo 200-series LH 2.4/LH 3.1 and EZ116K application rows",
+        "operating_state": "Original inline VST memory-cassette selection.",
+        "cross_reference": {
+          "title": "Volvo SB 28-914",
+          "locator": "700/900 application chart 1, memory cassette no. 5",
+          "url": "https://charm.li/images/IMP68Q313/euro650/627557155/",
+          "revision": "November 1995"
+        }
+      },
+      "source": {
+        "title": "Volvo SM 200-2-28-209",
+        "locator": "printed p. 3, 200 series memory cassette 5 and language columns",
+        "url": "https://www.240.se/litteratur/sm28-209.pdf#page=3",
+        "revision": "August 1993"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "The 1995 700/900 chart labels 9510022-8 USA and 9510023-6 FR for listed applications. The Swedish chart expands them to bilingual pairs. Exact firmware version, calibration and target cassette compatibility remain unverified."
+    },
+    {
+      "id": "vst_historical_vst_kit_identifiers",
+      "value": {
+        "handheld_art_number": "600510-32",
+        "handheld_volvo_part_number": "9988686",
+        "comparison_cable_family_numbers": {
+          "regina": "9510010",
+          "lh_2_0_2_1_2_2": "9813057"
+        }
+      },
+      "unit": null,
+      "conditions": {
+        "applicability": "Samstag Sales historical listing for Volvo VST kit 981 3100",
+        "operating_state": "Identification from the archived listing and equipment photo.",
+        "cross_reference": {
+          "title": "Volvo TP32134/1",
+          "locator": "printed p. 5, special tools, handheld 998-8686",
+          "url": "https://www.240.se/litteratur/tp32134.pdf#page=7"
+        }
+      },
+      "source": {
+        "title": "Samstag Sales, Volvo System Tester",
+        "locator": "Volvo adapters and Hand Held Unit photographs and captions",
+        "url": "https://www.samstagsales.com/Volvo_System_Tester.htm"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "Volvo TP32134/1 confirms the handheld Volvo part number. The seller’s comparison cable family numbers omit Volvo suffixes and describe other systems."
+    },
+    {
+      "id": "vst_historical_vst_kit_guide_materials",
+      "value": {
+        "listing_identifies": [
+          "User’s Guide, Second Edition",
+          "Connection Chart",
+          "Software Selection Guide",
+          "Video Training"
+        ],
+        "complete_user_guide": null,
+        "video_contents": null
+      },
+      "unit": null,
+      "conditions": {
+        "applicability": "Samstag Sales historical Volvo System Tester kit listing",
+        "operating_state": "Listing captions, cover photograph and overview charts."
+      },
+      "source": {
+        "title": "Samstag Sales, Volvo System Tester",
+        "locator": "User’s Guide, Connection Chart, Software Selection Guide and Video Training captions",
+        "url": "https://www.samstagsales.com/Volvo_System_Tester.htm"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "The listing and visible images establish material titles. The complete guide and video were unavailable. The photographed B230F/FT selection row is LH 2.2/EZ117K."
+    },
+    {
+      "id": "vst_breakout_box_reference_guide",
+      "value": {
+        "publication": "SP 031412",
+        "earlier_citation_spelling": "SP 0314/2",
+        "original_guide_contents": null
+      },
+      "unit": null,
+      "conditions": {
+        "applicability": "Volvo 700/900 bulletin reference list",
+        "operating_state": "Bibliographic citation to the System Tester ST and Break-out Box Reference Guide.",
+        "cross_reference": {
+          "title": "Volvo SB 28-914",
+          "locator": "REFERENCE line",
+          "url": "https://charm.li/Volvo/1990/740%20L4-2.3L%20SOHC%20VIN%2088%20B230F/Repair%20and%20Diagnosis/Technical%20Service%20Bulletins/All%20Technical%20Service%20Bulletins/Fuel%20And%20Ignition%20Systems%20-%20Fault%20Tracing/",
+          "revision": "August 1994"
+        }
+      },
+      "source": {
+        "title": "Volvo SB 28-914",
+        "locator": "REFERENCE and bulletin supersession lines",
+        "url": "https://charm.li/Volvo/1990/740%20L4-2.3L%20SOHC%20VIN%2088%20B230F/Repair%20and%20Diagnosis/Technical%20Service%20Bulletins/All%20Technical%20Service%20Bulletins/Electronic%20Management%20Systems%20-%20Guide%20To%20Fault%20Tracing/",
+        "revision": "November 1995"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "The title and number are documented, with a slash in the 1994 transcription. The original guide and its contents remain unverified."
+    },
+    {
+      "id": "vst_diagnostic_key_service_section",
+      "value": {
+        "covered_modes": [
+          1,
+          2,
+          3
+        ],
+        "fuel_socket": "A2",
+        "ignition_socket": "A6",
+        "standalone_user_manual": null
+      },
+      "unit": null,
+      "conditions": {
+        "applicability": "1993 Volvo 940 B230FD LH 2.4 and EZ116K",
+        "operating_state": "Documented Diagnostic Key ST functions and service diagram context."
+      },
+      "source": {
+        "title": "Volvo 1993 940 B230FD service information",
+        "locator": "CA. Volvo Diagnostic Key Scan Tool, General and CA1–CA5",
+        "url": "https://lemon-manuals.org.ua/Volvo/1993/940%20L4-2320cc%202.3L%20SOHC%20VIN%2083%20B230FD/Repair%20and%20Diagnosis/Powertrain%20Management/Computers%20and%20Control%20Systems/Testing%20and%20Inspection/Reading%20and%20Clearing%20Diagnostic%20Trouble%20Codes/CA.%20Volvo%20Diagnostic%20Key%20Scan%20Tool/"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "Section CA supplies a service reference for the earlier application. Its separate user manual and the exact target Bosch responses remain unverified."
+    },
+    {
+      "id": "vst_tp32134_historical_fault_tracing_flow",
+      "value": [
+        "read and record LH and EZK fault codes",
+        "use the DTC or symptom branch",
+        "consider measurement-box signal evidence if symptoms persist"
+      ],
+      "unit": null,
+      "conditions": {
+        "applicability": "Volvo 240 LH 2.4/LH 3.1 and EZ116K",
+        "operating_state": "Original diagnostic fault-tracing overview adapted to offline interpretation."
+      },
+      "source": {
+        "title": "Volvo TP32134/1",
+        "locator": "printed p. 26 (PDF p. 28), section A",
+        "url": "https://www.240.se/litteratur/tp32134.pdf#page=28"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "The source provides Diagnostic Key and manual code-reading branches. Project interpretation uses recorded evidence and excludes live clearing."
+    },
+    {
+      "id": "vst_lh_flash_historical_static_voltage",
+      "value": {
+        "button_released": 12,
+        "button_pressed": 0,
+        "diagnostic_socket_supply": 12
+      },
+      "unit": "V",
+      "conditions": {
+        "applicability": "Volvo 240 LH 2.4 factory diagnostic box, fuel socket 2",
+        "operating_state": "Historical ignition-on static voltmeter observations for the original diagnostic box.",
+        "reference_point": "Ground, relative to the LH connector terminal or the separate diagnostic box supply lead",
+        "lh_ecu_terminal": 12
+      },
+      "source": {
+        "title": "Volvo TP31361/1",
+        "locator": "printed p. 39 (PDF p. 41), E4 items 2–4",
+        "url": "https://github.com/redblockpowered/lh-jetronic/blob/18cd59919784a22df038236d8d6df50f1b328944/oddities/LH2.4%20Fault%20Tracing.pdf"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "The ground-referenced socket supply observation is at the red/black lead. Target electrical levels, interface limits and logic thresholds remain unverified."
+    },
+    {
+      "id": "vst_lh_flash_historical_static_continuity",
+      "value": {
+        "ground_lead_ohm_approx": 0,
+        "button_released": "open circuit",
+        "button_pressed_ohm": 0
+      },
+      "unit": "Ω",
+      "conditions": {
+        "applicability": "Volvo 240 LH 2.4 factory diagnostic box, fuel socket 2",
+        "operating_state": "Historical diagnostic-box ground and button-contact observations. The manual describes the button-contact check with ignition off.",
+        "reference_point": "Ground lead relative to ground; selector cable relative to the selector button contact terminal"
+      },
+      "source": {
+        "title": "Volvo TP31361/1",
+        "locator": "printed p. 40 (PDF p. 42), E4 items 5–6",
+        "url": "https://github.com/redblockpowered/lh-jetronic/blob/18cd59919784a22df038236d8d6df50f1b328944/oddities/LH2.4%20Fault%20Tracing.pdf"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "The first value refers to the socket connector brown/black ground lead. The button values refer to a separate contact measurement in the diagnostic box."
+    },
+    {
+      "id": "vst_running_test_b230fd_low_speed_limits",
+      "value": {
+        "compared_ignition_supplies": {
+          "mfi": 35,
+          "di": 6,
+          "power_stage": 4
+        },
+        "rpm_cutoff": null,
+        "test_sampling": "repeated checks, partly parallel",
+        "lower_priority_faults_below_cutoff": "may be omitted",
+        "power_supply_fault_as_cause": "can be retained"
+      },
+      "unit": null,
+      "conditions": {
+        "applicability": "1993 Volvo 940 B230FD Running Test",
+        "operating_state": "Original ST classification as measured engine speed falls."
+      },
+      "source": {
+        "title": "Volvo 1993 940 B230FD service information",
+        "locator": "RA. General, Test description, Priority and Lower engine speed limit",
+        "url": "https://lemon-manuals.org.ua/Volvo/1993/940%20L4-2320cc%202.3L%20SOHC%20VIN%2083%20B230FD/Repair%20and%20Diagnosis/Powertrain%20Management/Computers%20and%20Control%20Systems/Testing%20and%20Inspection/Scan%20Tool%20Testing%20and%20Procedures/R.%20Running%20Test/RA.%20General/"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "A secondary fault may be detected first because sampling spans multiple signals. The documented ST treats loss of all three supplies as ignition off. In offline analysis the same observation can fit multiple causes, so keep timestamps and actual observations distinct from classification."
     }
   ]
 }

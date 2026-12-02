@@ -233,6 +233,473 @@
         "status": "CONFIRMED",
         "target_status": "UNVERIFIED"
       }
+    },
+    {
+      "id": "electrical_safety_channel_validation_template",
+      "value": {
+        "channel_id": null,
+        "target_connector_pin": null,
+        "evidence_ids": [],
+        "nominal_voltage_range": null,
+        "transient_voltage_range": null,
+        "min_input_impedance": null,
+        "max_leakage_current": null,
+        "max_input_capacitance": null,
+        "accuracy_budget": null,
+        "bandwidth": null,
+        "filter_transfer_function": null,
+        "unpowered_behavior": "UNVERIFIED",
+        "fault_behavior": "UNVERIFIED",
+        "ground_reference": null,
+        "shield_topology": null,
+        "usb_isolation": "UNVERIFIED",
+        "bench_test_procedure": null,
+        "status": "UNVERIFIED"
+      },
+      "unit": null,
+      "conditions": {
+        "applicability": "Digital Breakout Box input design",
+        "operating_state": "Electrical requirements before bench qualification"
+      },
+      "source": {
+        "title": "Volvo 940 project development rules and integration handoff",
+        "locator": "AGENTS.md, Before vehicle hookup; Volvo940_Codex.txt §8"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "Blank fields require channel-specific evidence. Historical operating readings and synthetic ADC settings are excluded from electrical limits."
+    },
+    {
+      "id": "electrical_safety_channel_candidates",
+      "value": [
+        {
+          "channel_id": "lh_permanent_power",
+          "target_connector_pin": [
+            "LH 4"
+          ],
+          "evidence_ids": [
+            "lh24_935_supply_roles"
+          ]
+        },
+        {
+          "channel_id": "lh_run_power",
+          "target_connector_pin": [
+            "LH 35"
+          ],
+          "evidence_ids": [
+            "lh24_935_supply_roles"
+          ]
+        },
+        {
+          "channel_id": "lh_system_supply",
+          "target_connector_pin": [
+            "LH 9"
+          ],
+          "evidence_ids": [
+            "lh24_935_supply_roles",
+            "relays_na_rsr_topology"
+          ]
+        },
+        {
+          "channel_id": "ezk_run_power",
+          "target_connector_pin": [
+            "EZK 6"
+          ],
+          "evidence_ids": [
+            "ez116k_175_supply_and_ground"
+          ]
+        },
+        {
+          "channel_id": "lh_signal_ground",
+          "target_connector_pin": [
+            "LH 5"
+          ],
+          "evidence_ids": [
+            "lh24_935_ground_roles",
+            "electrical_safety_reference_and_return_roles"
+          ]
+        },
+        {
+          "channel_id": "lh_output_ground",
+          "target_connector_pin": [
+            "LH 17"
+          ],
+          "evidence_ids": [
+            "lh24_935_ground_roles",
+            "electrical_safety_reference_and_return_roles"
+          ]
+        },
+        {
+          "channel_id": "ezk_ground",
+          "target_connector_pin": [
+            "EZK 20"
+          ],
+          "evidence_ids": [
+            "ez116k_175_supply_and_ground",
+            "electrical_safety_reference_and_return_roles"
+          ]
+        },
+        {
+          "channel_id": "cps",
+          "target_connector_pin": [
+            "EZK 10",
+            "EZK 23"
+          ],
+          "evidence_ids": [
+            "ez116k_175_raw_crank_interface",
+            "electrical_safety_d0_population_enabled"
+          ]
+        },
+        {
+          "channel_id": "ignition_trigger",
+          "target_connector_pin": [
+            "EZK 16",
+            "4/15:5"
+          ],
+          "evidence_ids": [
+            "ez116k_175_ignition_amplifier_trigger",
+            "powerstage_terminal_roles"
+          ]
+        },
+        {
+          "channel_id": "powerstage_supply_ground",
+          "target_connector_pin": [
+            "4/15:4",
+            "4/15:2"
+          ],
+          "evidence_ids": [
+            "powerstage_terminal_roles"
+          ]
+        },
+        {
+          "channel_id": "coil_primary_supply",
+          "target_connector_pin": [
+            "20/1:15"
+          ],
+          "evidence_ids": [
+            "wiring_1994_na_ignition_coil_supply"
+          ]
+        },
+        {
+          "channel_id": "coil_primary_switching",
+          "target_connector_pin": [
+            "4/15:1",
+            "20/1:1"
+          ],
+          "evidence_ids": [
+            "powerstage_terminal_roles"
+          ]
+        },
+        {
+          "channel_id": "injector_command",
+          "target_connector_pin": [
+            "LH 18"
+          ],
+          "evidence_ids": [
+            "injectors_common_driver_route",
+            "electrical_safety_lh18_population_enabled"
+          ]
+        },
+        {
+          "channel_id": "rsr_command",
+          "target_connector_pin": [
+            "LH 21"
+          ],
+          "evidence_ids": [
+            "relays_na_rsr_topology"
+          ]
+        },
+        {
+          "channel_id": "rsr_output",
+          "target_connector_pin": [
+            "2/12:3"
+          ],
+          "evidence_ids": [
+            "relays_na_rsr_topology"
+          ]
+        },
+        {
+          "channel_id": "pump_command",
+          "target_connector_pin": [
+            "LH 20"
+          ],
+          "evidence_ids": [
+            "relays_na_pump_relay_topology"
+          ]
+        },
+        {
+          "channel_id": "pump_output",
+          "target_connector_pin": [
+            "2/23:3"
+          ],
+          "evidence_ids": [
+            "relays_na_pump_relay_topology"
+          ]
+        },
+        {
+          "channel_id": "iac",
+          "target_connector_pin": [
+            "LH 33"
+          ],
+          "evidence_ids": [
+            "iac_na_supply_and_driver_path"
+          ]
+        },
+        {
+          "channel_id": "maf",
+          "target_connector_pin": [
+            "LH 7",
+            "LH 6"
+          ],
+          "evidence_ids": [
+            "amm_signal_and_return_topology"
+          ]
+        },
+        {
+          "channel_id": "ect_lh",
+          "target_connector_pin": [
+            "LH 13"
+          ],
+          "evidence_ids": [
+            "wiring_1994_dual_ect_routes"
+          ]
+        },
+        {
+          "channel_id": "ect_ezk",
+          "target_connector_pin": [
+            "EZK 2"
+          ],
+          "evidence_ids": [
+            "wiring_1994_dual_ect_routes"
+          ]
+        },
+        {
+          "channel_id": "tps_idle",
+          "target_connector_pin": [
+            "LH 2",
+            "EZK 7"
+          ],
+          "evidence_ids": [
+            "lh24_935_sensor_interfaces",
+            "tps_observation_01"
+          ]
+        },
+        {
+          "channel_id": "tps_wot",
+          "target_connector_pin": [
+            "LH 3"
+          ],
+          "evidence_ids": [
+            "lh24_935_sensor_interfaces"
+          ]
+        },
+        {
+          "channel_id": "oxygen_sensor",
+          "target_connector_pin": [
+            "LH 24"
+          ],
+          "evidence_ids": [
+            "lh24_935_sensor_interfaces",
+            "oxygen_sensor_target_switching_limits"
+          ]
+        },
+        {
+          "channel_id": "knock_sensor",
+          "target_connector_pin": [
+            "EZK 12",
+            "EZK 13"
+          ],
+          "evidence_ids": [
+            "ez116k_175_observation_01",
+            "ez116k_175_observation_02"
+          ]
+        },
+        {
+          "channel_id": "rpm_link",
+          "target_connector_pin": [
+            "EZK 17",
+            "LH 1"
+          ],
+          "evidence_ids": [
+            "wiring_1994_inter_ecu_links",
+            "electrical_safety_d1_vehicle_measurement_enabled"
+          ]
+        },
+        {
+          "channel_id": "load_link",
+          "target_connector_pin": [
+            "LH 25",
+            "EZK 8"
+          ],
+          "evidence_ids": [
+            "wiring_1994_inter_ecu_links"
+          ]
+        },
+        {
+          "channel_id": "aw_start_request",
+          "target_connector_pin": [
+            "LH 30"
+          ],
+          "evidence_ids": [
+            "aw_transmission_lh_start_request"
+          ]
+        },
+        {
+          "channel_id": "ac_request_compressor",
+          "target_connector_pin": null,
+          "evidence_ids": [
+            "vst_dlc_lh24_dtm2_inputs"
+          ]
+        },
+        {
+          "channel_id": "dlc_a2",
+          "target_connector_pin": [
+            "LH 12",
+            "17/11:A2"
+          ],
+          "evidence_ids": [
+            "wiring_1994_dlc_routes",
+            "lh24_935_dlc_physical_layer"
+          ]
+        },
+        {
+          "channel_id": "dlc_a6",
+          "target_connector_pin": [
+            "EZK 1",
+            "17/11:A6"
+          ],
+          "evidence_ids": [
+            "wiring_1994_dlc_routes",
+            "ez116k_175_platform_and_diagnostic_limits"
+          ]
+        }
+      ],
+      "unit": null,
+      "conditions": {
+        "applicability": "1994 Volvo 940 GL B230FB/AW, LH 0280000935 and EZK 0227400175",
+        "operating_state": "Draft observation plan from published schematics and unresolved target records"
+      },
+      "source": {
+        "title": "Volvo 940 technical specification catalog",
+        "locator": "Per-channel evidence_ids; TP3904202 printed pp. 22, 34 and Mitchell 1994, PDF pp. 14–15"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "The listed contacts are schematic references. Relay outputs and high-energy signals may lack an ECU connector observation point. No vehicle hookup, wiring addition or vehicle transmission is authorized."
+    },
+    {
+      "id": "electrical_safety_fmea_candidates",
+      "value": [
+        {
+          "hazard": "input_short",
+          "effect": "ECU 신호 또는 공급 저하",
+          "detection": "격리 벤치에서 단락 시 전류와 원 신호 비교",
+          "mitigation_to_validate": "접속부 및 입력의 단일 고장 전류 제한 검증",
+          "residual_risk": "UNVERIFIED"
+        },
+        {
+          "hazard": "input_open",
+          "effect": "센서 신호 소실과 열린 측정선의 혼동",
+          "detection": "분리 벤치에서 입력 개방과 원 신호 비교",
+          "mitigation_to_validate": "개방 표시 및 고장 후보 판정 보류",
+          "residual_risk": "UNVERIFIED"
+        },
+        {
+          "hazard": "reverse_polarity",
+          "effect": "보호 회로나 계측기 전원 손상",
+          "detection": "전류 제한 전원으로 극성 오류와 복귀 확인",
+          "mitigation_to_validate": "역극성 보호 소자와 퓨즈 조합 시험",
+          "residual_risk": "UNVERIFIED"
+        },
+        {
+          "hazard": "transient",
+          "effect": "클램프·ADC 또는 로거 손상",
+          "detection": "분리 벤치 과도 시험에서 전압·전류·복귀 계측",
+          "mitigation_to_validate": "채널별 보호 용량과 과도 규격 확정 후 시험",
+          "residual_risk": "UNVERIFIED"
+        },
+        {
+          "hazard": "protection_component_fault",
+          "effect": "클램프 단락·개방으로 원 신호 영향",
+          "detection": "단일 보호 소자 고장과 무전원 상태 평가",
+          "mitigation_to_validate": "단일 고장에서도 하네스 부하 제한 검증",
+          "residual_risk": "UNVERIFIED"
+        },
+        {
+          "hazard": "unpowered_backfeed",
+          "effect": "USB 또는 입력을 통해 ECU나 로거 레일에 역급전",
+          "detection": "USB만 켜거나 로거를 끄고 두 레일 및 입력 전류 비교",
+          "mitigation_to_validate": "무전원 전류 제한과 격리 경로 시험",
+          "residual_risk": "UNVERIFIED"
+        },
+        {
+          "hazard": "ground_loop",
+          "effect": "차동 오프셋과 거짓 에지",
+          "detection": "참조 접지 전위 차와 데이터 동시 기록",
+          "mitigation_to_validate": "신호 리턴과 전력·USB 접지 배치 검증",
+          "residual_risk": "UNVERIFIED"
+        },
+        {
+          "hazard": "shield_miswire",
+          "effect": "VR 귀선 오인, 신호 왜곡과 노이즈",
+          "detection": "하네스 분리 상태에서 실드와 각 신호선 연속성 대조",
+          "mitigation_to_validate": "실드와 신호핀 역할을 개별 표기하고 결선 시험",
+          "residual_risk": "UNVERIFIED"
+        },
+        {
+          "hazard": "usb_isolation_failure",
+          "effect": "PC 접지를 통한 우회 전류",
+          "detection": "격리 벤치의 절연 및 단일 고장 거동 시험",
+          "mitigation_to_validate": "절연 장벽의 조건과 부하 경로 검증",
+          "residual_risk": "UNVERIFIED"
+        },
+        {
+          "hazard": "connector_mismatch",
+          "effect": "전원을 신호 채널에 연결하거나 원차 회로 단락",
+          "detection": "키잉·핀 번호·연속성을 전원 인가 전 대조",
+          "mitigation_to_validate": "차종별 커넥터 확인과 오삽입 방지 시험",
+          "residual_risk": "UNVERIFIED"
+        },
+        {
+          "hazard": "input_loading",
+          "effect": "센서·ECU 신호의 진폭·에지 변화",
+          "detection": "입력 연결 전후 전압·에지 시간·누설 비교",
+          "mitigation_to_validate": "소스 임피던스, 입력 임피던스와 용량 한계 확인",
+          "residual_risk": "UNVERIFIED"
+        },
+        {
+          "hazard": "adc_saturation",
+          "effect": "파형 최대값, 교차점과 순서 오판",
+          "detection": "원시 카운트 및 채널 포화 플래그 확인",
+          "mitigation_to_validate": "포화 구간에서 진폭·순서 판정 보류",
+          "residual_risk": "UNVERIFIED"
+        },
+        {
+          "hazard": "timebase_error",
+          "effect": "동시 사건의 선행·후행 오판",
+          "detection": "공통 시간 기준 대조, 리셋·시퀀스·지터 검사",
+          "mitigation_to_validate": "시간 불확실성 기록, 겹치는 사건의 판정 보류",
+          "residual_risk": "UNVERIFIED"
+        }
+      ],
+      "unit": null,
+      "conditions": {
+        "applicability": "Digital Breakout Box channel candidates",
+        "operating_state": "Design-stage FMEA before simulation, isolated bench validation and hardware approval"
+      },
+      "source": {
+        "title": "Volvo 940 integration handoff and electrical design review",
+        "locator": "Volvo940_Codex.txt §8; docs/BREAKOUT_ELECTRICAL_REVIEW.md, 첫 벤치 시험 범위"
+      },
+      "verification": {
+        "status": "UNVERIFIED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "Risk candidates and proposed checks. Detection coverage and residual risk need channel-specific validation."
     }
   ]
 }

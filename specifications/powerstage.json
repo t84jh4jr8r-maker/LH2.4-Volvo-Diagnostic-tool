@@ -299,6 +299,155 @@
         "source_id": "coreps-tp32134-uc"
       },
       "note": "Compare with EZK 16 at the same time. RPM-to-window function unspecified."
+    },
+    {
+      "id": "powerstage_r9_ps124_pin",
+      "value": {
+        "1": "coil negative",
+        "2": "ground",
+        "3": "shield/ground",
+        "4": "supply",
+        "5": "trigger",
+        "6": "NC",
+        "7": "NC"
+      },
+      "unit": "mapping",
+      "conditions": {
+        "applicability": "R9 reference scope only; installed B230FB part and applicability unverified",
+        "operating_state": "Historical comparison or open research condition; use within the stated source scope"
+      },
+      "source": {
+        "title": "B230FT standalone ECU project, pinned README",
+        "locator": "README, exact part numbers, author warns of incompleteness",
+        "url": "https://github.com/paperweightfactory/Volvo_B230FT_sensors_and_actuators_for_use_with_a_stand-alone_ECU",
+        "revision": "ffa790e1606cf7b2cd0e0b41353270f30e396f94"
+      },
+      "verification": {
+        "status": "UNVERIFIED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "5V falling edge description; physical connector 6/7 discrepancy; verify exact variant See powerstage_terminal_roles for verified documentary roles 1–5; pins 6 and 7 cannot be used based on this lead.",
+      "r9_claim_ids": [
+        "PS124_PIN"
+      ],
+      "r9_component": "powerstage",
+      "r9_disposition": "NEW_CANDIDATE",
+      "r9_source_id": "PAPER",
+      "r9_source_retrieval": "README_CHECKED"
+    },
+    {
+      "id": "powerstage_r9_ps124_trigger",
+      "value": {
+        "reported_high_v": 5,
+        "spark_edge": "falling"
+      },
+      "unit": "mixed",
+      "conditions": {
+        "applicability": "R9 reference scope only; installed B230FB part and applicability unverified",
+        "operating_state": "Historical comparison or open research condition; use within the stated source scope"
+      },
+      "source": {
+        "title": "B230FT standalone ECU project, pinned README",
+        "locator": "README, exact part numbers, author warns of incompleteness",
+        "url": "https://github.com/paperweightfactory/Volvo_B230FT_sensors_and_actuators_for_use_with_a_stand-alone_ECU",
+        "revision": "ffa790e1606cf7b2cd0e0b41353270f30e396f94"
+      },
+      "verification": {
+        "status": "UNVERIFIED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "Trigger high width not validated dwell, no spark confirmation",
+      "r9_claim_ids": [
+        "PS124_TRIGGER"
+      ],
+      "r9_component": "powerstage",
+      "r9_disposition": "NEW_CANDIDATE",
+      "r9_source_id": "PAPER",
+      "r9_source_retrieval": "README_CHECKED"
+    },
+    {
+      "id": "powerstage_r9_ps124_current",
+      "value": [
+        8,
+        10
+      ],
+      "unit": "A",
+      "conditions": {
+        "applicability": "R9 reference scope only; installed B230FB part and applicability unverified",
+        "operating_state": "Historical comparison or open research condition; use within the stated source scope"
+      },
+      "source": {
+        "title": "Ignition module catalog lead",
+        "locator": "124/BIM027 attribution and 8–10 A not reverified; exact clamp unknown",
+        "url": "https://forum.vccn.no/dokumentasjon/contrib/Datablad-og-delekataloger/ignitionmodules.pdf"
+      },
+      "verification": {
+        "status": "UNVERIFIED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "Catalog attribution unverified, not confirmed limit",
+      "r9_claim_ids": [
+        "PS124_CURRENT"
+      ],
+      "r9_component": "powerstage",
+      "r9_disposition": "RESEARCH_ONLY",
+      "r9_source_id": "PS_CATALOG",
+      "r9_source_retrieval": "PRIOR_RESEARCH_UNVERIFIED"
+    },
+    {
+      "id": "powerstage_r9_ps145",
+      "value": {
+        "bosch": "0227100145",
+        "volvo": "3501921"
+      },
+      "unit": "identity",
+      "conditions": {
+        "applicability": "R9 reference scope only; installed B230FB part and applicability unverified",
+        "operating_state": "Historical comparison or open research condition; use within the stated source scope"
+      },
+      "source": {
+        "title": "Volvo 200 data sheets, section 2c",
+        "locator": "PDF 14–16, prior discussion; confirm exact part and conditions",
+        "url": "https://sergvolvo.com/spravochnic/200/200DataSheetSection2c.pdf"
+      },
+      "verification": {
+        "status": "UNVERIFIED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "Cross reference does not imply exact electrical equivalence",
+      "r9_claim_ids": [
+        "PS145"
+      ],
+      "r9_component": "powerstage",
+      "r9_disposition": "RESEARCH_ONLY",
+      "r9_source_id": "VOLVO_DATA",
+      "r9_source_retrieval": "PRIOR_RESEARCH"
+    },
+    {
+      "id": "powerstage_r9_ps_unknown",
+      "value": null,
+      "unit": "n/a",
+      "conditions": {
+        "applicability": "R9 reference scope only; installed B230FB part and applicability unverified",
+        "operating_state": "Historical comparison or open research condition; use within the stated source scope"
+      },
+      "source": {
+        "title": "Ignition module catalog lead",
+        "locator": "124/BIM027 attribution and 8–10 A not reverified; exact clamp unknown",
+        "url": "https://forum.vccn.no/dokumentasjon/contrib/Datablad-og-delekataloger/ignitionmodules.pdf"
+      },
+      "verification": {
+        "status": "UNVERIFIED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "Threshold, impedance, current limit, coil clamp, actual 124/145 installed; no power connection approval",
+      "r9_claim_ids": [
+        "PS_UNKNOWN"
+      ],
+      "r9_component": "powerstage",
+      "r9_disposition": "UNRESOLVED",
+      "r9_source_id": "PS_CATALOG",
+      "r9_source_retrieval": "PRIOR_RESEARCH_UNVERIFIED"
     }
   ]
 }

@@ -15,26 +15,55 @@ def workflow(code,mode=1,observations=None):
     if code not in routes: return {'status':'UNKNOWN_CODE','steps':[]}
     steps=list(dict.fromkeys(['B1','B2','B3','B4']+routes[code])) if routes[code] else []
     return {'status':'REFERENCE_ONLY','target_applicability':'UNVERIFIED','steps':[{'id':s,'description':PRECHECKS[s] if s in PRECHECKS else CHECKS[s][2],'observation':obs.get(s,'UNKNOWN'),'external_procedure':s in ACTIVE} for s in steps],'next_check':next((s for s in steps if obs.get(s)!='PASS'),None),'cause_confirmed':False,'vehicle_control_allowed':False}
-def decode_edges(edges,*,pulse_min_us,pulse_max_us,intra_min_us,intra_max_us,group_min_us,group_max_us,continuity=False,complete=False,mode=1):
-    """Decode a bounded, already segmented single response; timing windows caller-calibrated."""
-    bounds=(pulse_min_us,pulse_max_us,intra_min_us,intra_max_us,group_min_us,group_max_us)
-    bad={'status':'INCONCLUSIVE','code':None}
-    if continuity is not True or complete is not True or any(type(x) is not int or x<=0 for x in bounds) or not (pulse_min_us<=pulse_max_us and intra_min_us<=intra_max_us<group_min_us<=group_max_us): return bad
-    if not isinstance(edges,list) or not 6<=len(edges)<=54 or len(edges)%2: return bad
-    groups=[0]; prev=None
-    for i,e in enumerate(edges):
-        if not isinstance(e,(list,tuple)) or len(e)!=2 or type(e[0]) is not int or e[0]<0 or type(e[1]) is not int or e[1]!=1-i%2: return bad
-        t=e[0]
-        if prev is not None:
-            d=t-prev
-            if i%2:
-                if not pulse_min_us<=d<=pulse_max_us:return bad
-                groups[-1]+=1
-            elif group_min_us<=d<=group_max_us: groups.append(0)
-            elif not intra_min_us<=d<=intra_max_us:return bad
-        prev=t
-    if len(groups)!=3 or any(not 1<=n<=9 for n in groups):return bad
-    return {'status':'DECODED_REFERENCE','code':''.join(map(str,groups)),'reference':reference(''.join(map(str,groups)),mode),'timing_verified_on_vehicle':False}
+def decode_edges(edges, *, pulse_min_us, pulse_max_us, intra_min_us, intra_max_us,
+                 group_min_us, group_max_us, continuity=False, complete=False, mode=1,
+                 interval_uncertainty_us=0):
+    """Decode one already segmented response using caller-supplied timing bounds."""
+    bounds = (pulse_min_us, pulse_max_us, intra_min_us, intra_max_us, group_min_us, group_max_us)
+    bad = {'status': 'INCONCLUSIVE', 'code': None}
+    if (continuity is not True or complete is not True
+            or any(type(bound) is not int or bound <= 0 for bound in bounds)
+            or not (pulse_min_us <= pulse_max_us
+                    and intra_min_us <= intra_max_us < group_min_us <= group_max_us)
+            or type(interval_uncertainty_us) is not int or interval_uncertainty_us < 0):
+        return bad
+    if not isinstance(edges, list) or not 6 <= len(edges) <= 54 or len(edges) % 2:
+        return bad
+
+    def within(interval, lower, upper):
+        return lower + interval_uncertainty_us <= interval <= upper - interval_uncertainty_us
+
+    groups = [0]
+    previous = None
+    for index, edge in enumerate(edges):
+        if not isinstance(edge, (list, tuple)) or len(edge) != 2:
+            return bad
+        timestamp, active = edge
+        if (type(timestamp) is not int or timestamp < 0
+                or type(active) is not int or active != 1 - index % 2):
+            return bad
+        if previous is not None:
+            interval = timestamp - previous
+            if index % 2:
+                if not within(interval, pulse_min_us, pulse_max_us):
+                    return bad
+                groups[-1] += 1
+            elif within(interval, group_min_us, group_max_us):
+                groups.append(0)
+            elif not within(interval, intra_min_us, intra_max_us):
+                return bad
+        previous = timestamp
+    if len(groups) != 3 or any(not 1 <= group <= 9 for group in groups):
+        return bad
+
+    code = ''.join(map(str, groups))
+    details = reference(code, mode)
+    return {
+        'status': 'DECODED_REFERENCE' if details['description'] is not None else 'DECODED_UNMAPPED',
+        'code': code,
+        'reference': details,
+        'timing_verified_on_vehicle': False,
+    }
 def virtual_model(*,rpm,temp_c,cranking=False,idle=False,full_load=False,accelerating=False,decelerating=False,amm_ok=True,rpm_signal=True,knock_enrichment=False,ac=False,gear_load=False):
     """Qualitative synthetic expectations; no invented fuel map or learned trim."""
     flags=(cranking,idle,full_load,accelerating,decelerating,amm_ok,rpm_signal,knock_enrichment,ac,gear_load)

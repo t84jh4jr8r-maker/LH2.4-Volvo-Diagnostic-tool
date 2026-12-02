@@ -272,6 +272,32 @@
         "display_value": "Approximately 6–7 V"
       },
       "note": "Printed p.176 / PDF 178. Speedometer source, with no pulses-per-distance calibration."
+    },
+    {
+      "id": "aw_transmission_historical_a2_dtm2_inputs",
+      "value": {
+        "124": "AW idle-speed compensation",
+        "114": "A/C request",
+        "134": "A/C compressor enable",
+        "331": "Engine speed signal from ignition",
+        "332": "TPS idle contact",
+        "333": "TPS full-load contact"
+      },
+      "unit": null,
+      "conditions": {
+        "applicability": "Volvo 240 B230F LH 2.4 fuel system, equipment dependent",
+        "operating_state": "Input confirmation (DTM2), socket A2, following the documented input stimulus"
+      },
+      "source": {
+        "title": "Volvo TP31361/1 and TP32134/1",
+        "locator": "TP31361/1 printed pp. 29–31 (A9–A13); TP32134/1 printed p. 23",
+        "url": "https://www.240.se/litteratur/tp32134.pdf#page=25"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "Input-confirmation replies have a separate namespace from stored DTCs. Applicability, pin behavior and read timing of the B230FB 935 remain unverified."
     }
   ]
 }

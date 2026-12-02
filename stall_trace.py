@@ -1,4 +1,4 @@
-"""Analyze annotated pre-stall observations and optional recorded CPS voltages."""
+"""Analyze annotated pre-stall observations, event timing, and recorded CPS voltages."""
 
 import argparse
 from dataclasses import dataclass
@@ -7,6 +7,7 @@ from pathlib import Path
 import sys
 
 from cps_voltage_audit import audit_capture
+from research.rsr.waveform import event_order
 
 
 @dataclass(frozen=True)
@@ -149,26 +150,76 @@ RULES = (
     ),
 )
 SIGNALS = {signal for rule in RULES for signal in rule.observations}
+RULE_BY_CIRCUIT = {rule.circuit: rule for rule in RULES}
+RULE_BY_CIRCUIT["battery_supply"] = Rule(
+    "battery_supply", {},
+    ("배터리 단자와 주 전원 접속부", "공통 상시 전원 공급 경로"),
+    "배터리 단자와 상시 공급 분기의 동시 전압 기록에서 처음 저하한 지점을 비교한다.",
+    "Volvo TP3904202 인쇄 22, 34, 40쪽",
+)
+
+RELAY_CONTEXT = {
+    "lh_relay_supply": ("rsr_input_supply_ok", "lh21_system_command_ok"),
+    "fuel_pump_feed": ("pump_relay_input_supply_ok", "pump_relay_coil_supply_ok", "lh20_pump_command_ok"),
+}
+RELAY_OUTPUTS = {"rsr_output_ok", "pump_relay_output_ok"}
+EXTRA_SIGNALS = RELAY_OUTPUTS | {signal for names in RELAY_CONTEXT.values() for signal in names}
+EVENT_SIGNALS = (SIGNALS | EXTRA_SIGNALS) - {"throttle_closed", "injection_expected"}
+
+IGNITION_LOSSES = {"ezk16_ok", "stage5_trigger_ok", "coil_primary_current_ok", "secondary_spark_ok"}
+INJECTOR_LOSSES = {"lh18_pulses_ok", "injector_current_ok"}
+RPM_LOSSES = {"ezk17_ok", "lh1_ok"}
+ENGINE_LOSSES = IGNITION_LOSSES | INJECTOR_LOSSES | RPM_LOSSES
+PUMP_LOSSES = {"pump_relay_output_ok", "pump_supply_ok", "pump_current_ok", "fuel_pressure_ok"}
 
 
-def analyze_stall(record):
-    """Interpret a caller-checked, synchronous window in which rotation persisted."""
-    if not isinstance(record, dict):
-        raise ValueError("expected an object")
-    capture = record.get("capture", {})
-    observations = record.get("observations", {})
-    if not isinstance(capture, dict) or not isinstance(observations, dict):
-        raise ValueError("capture and observations must be objects")
-    unknown = observations.keys() - SIGNALS
-    if unknown:
-        raise ValueError("unknown observations: " + ", ".join(sorted(unknown)))
-    if any(value is not None and type(value) is not bool for value in observations.values()):
-        raise ValueError("observations must be true, false, or null")
+@dataclass(frozen=True)
+class TimingRule:
+    circuit: str
+    losses: frozenset[str]
+    effects: set[str]
+    required_healthy: tuple[str, ...] | None = None
+    related: frozenset[str] = frozenset()
 
-    report = {"cause_confirmed": False}
-    if "cps_capture" in record:
-        report["cps_voltage"] = audit_capture(record["cps_capture"])
 
+# These identify dependencies in the annotations. Tuple order assigns no priority.
+TIMING_RULES = (
+    TimingRule("battery_supply", frozenset({"battery_supply_ok"}),
+               ENGINE_LOSSES | {"lh35_ok", "ezk6_ok", "lh4_ok", "ezk_power_ok", "lh_power_ok"} | RELAY_OUTPUTS),
+    TimingRule("switched_supply", frozenset({"lh35_ok", "ezk6_ok"}), ENGINE_LOSSES,
+               ("battery_supply_ok", "key_in_run")),
+    TimingRule("ecu_ground", frozenset({"ecu_ground_ok"}), ENGINE_LOSSES | {"cps_at_ezk_ok"}),
+    TimingRule("crank_input", frozenset({"cps_at_ezk_ok"}), ENGINE_LOSSES),
+    TimingRule("lh_relay_supply", frozenset({"rsr_output_ok"}),
+               INJECTOR_LOSSES | PUMP_LOSSES | {"lh9_ok", "injector_supply_ok"},
+               (), frozenset({"lh9_ok", "injector_supply_ok"})),
+    TimingRule("lh_relay_supply", frozenset({"lh9_ok"}),
+               INJECTOR_LOSSES | PUMP_LOSSES | {"injector_supply_ok"},
+               related=frozenset({"rsr_output_ok", "injector_supply_ok"})),
+    TimingRule("fuel_pump_feed", frozenset({"pump_relay_output_ok"}), PUMP_LOSSES - {"pump_relay_output_ok"},
+               (), frozenset({"pump_supply_ok"})),
+    TimingRule("fuel_pump_feed", frozenset({"pump_supply_ok"}), {"pump_current_ok", "fuel_pressure_ok"},
+               related=frozenset({"pump_relay_output_ok"})),
+    TimingRule("ezk_rpm_output", frozenset({"ezk17_ok"}), {"lh1_ok"} | INJECTOR_LOSSES),
+    TimingRule("rpm_to_lh", frozenset({"lh1_ok"}), INJECTOR_LOSSES),
+    TimingRule("ignition_trigger", frozenset({"stage5_trigger_ok"}),
+               {"coil_primary_current_ok", "secondary_spark_ok"}),
+    TimingRule("ignition_primary", frozenset({"coil_primary_current_ok"}), {"secondary_spark_ok"}),
+    TimingRule("injection_command", frozenset({"lh18_pulses_ok"}), {"injector_current_ok"}),
+)
+
+
+def _candidate(rule, observations):
+    return {
+        "circuit": rule.circuit,
+        "observations": observations,
+        "components": rule.candidates,
+        "discriminator": rule.discriminator,
+        "evidence": rule.evidence,
+    }
+
+
+def _capture_issues(capture):
     issues = []
     if capture.get("history_complete") is not True:
         issues.append("CAPTURE_HISTORY_UNVERIFIED")
@@ -181,17 +232,198 @@ def analyze_stall(record):
         issues.append("OBSERVATION_TIMING_UNVERIFIED")
     elif rotation - end <= 2 * error:
         issues.append("ROTATION_NOT_ESTABLISHED_PAST_OBSERVATION")
+    return issues
+
+
+def _interval(event):
+    """Return caller-supplied bounds, including sampling and filter delay uncertainty."""
+    timing_keys = event.keys() & {"interval_us", "t_us", "uncertainty_us"}
+    if timing_keys == {"interval_us"}:
+        bounds = event["interval_us"]
+        if isinstance(bounds, (list, tuple)) and len(bounds) == 2:
+            lo, hi = bounds
+            if type(lo) is int and type(hi) is int and 0 <= lo <= hi:
+                return lo, hi
+    if timing_keys == {"t_us", "uncertainty_us"}:
+        t, error = event["t_us"], event["uncertainty_us"]
+        if type(t) is int and type(error) is int and 0 <= error <= t:
+            return t - error, t + error
+    return None
+
+
+def _qualified_events(events, end):
+    intervals, issues = {}, {}
+    for signal, event in events.items():
+        if signal not in EVENT_SIGNALS or not isinstance(event, dict):
+            issues[signal] = ["UNKNOWN_SIGNAL" if signal not in EVENT_SIGNALS else "EVENT_OBJECT_REQUIRED"]
+            continue
+        reasons = []
+        if event.get("valid") is not True:
+            reasons.append("VALIDITY_UNVERIFIED")
+        if event.get("clipped") is not False:
+            reasons.append("CLIPPED_OR_UNVERIFIED")
+        if event.get("gap_free") is not True:
+            reasons.append("GAP_OR_UNVERIFIED")
+        bounds = _interval(event)
+        if bounds is None:
+            reasons.append("INVALID_TIMING_BOUNDS")
+        elif type(end) is not int or bounds[1] > end:
+            reasons.append("OUTSIDE_OBSERVATION_WINDOW")
+        if reasons:
+            issues[signal] = reasons
+        else:
+            intervals[signal] = bounds
+    return intervals, issues
+
+
+def _state_during(signal, bounds, intervals, observations):
+    """Read the caller-checked state or its relation to the annotated loss."""
+    if signal not in intervals:
+        return observations.get(signal)
+    relation = event_order(bounds, intervals[signal])
+    return {"first_before_second": True, "second_before_first": False}.get(relation)
+
+
+def _timed_candidates(intervals, leads, observations):
+    candidates = {}
+    for timing_rule in TIMING_RULES:
+        circuit, losses = timing_rule.circuit, timing_rule.losses
+        if circuit in candidates or not (leads & losses and losses <= intervals.keys()):
+            continue
+        if leads - losses - timing_rule.related:
+            continue
+        loss_intervals = [intervals[signal] for signal in losses | leads]
+        window = min(lo for lo, _ in loss_intervals), max(hi for _, hi in loss_intervals)
+        if any(event_order(window, intervals[signal]) != "first_before_second"
+               for signal in intervals.keys() - losses - leads - timing_rule.related):
+            continue
+        rule = RULE_BY_CIRCUIT[circuit]
+        required = timing_rule.required_healthy
+        if required is None:
+            required = tuple(signal for signal, expected in rule.observations.items() if expected)
+        context = {
+            signal: _state_during(signal, window, intervals, observations)
+            for signal in dict.fromkeys(required + RELAY_CONTEXT.get(circuit, ()))
+        }
+        if any(context[signal] is not True for signal in required):
+            continue
+        if circuit == "crank_input" and observations.get("cps_at_ezk_ok") is not False:
+            continue
+        if _state_during("key_in_run", window, intervals, observations) is not True:
+            continue
+        effects = timing_rule.effects
+        if observations.get("injection_expected") is not True:
+            effects = effects - {"lh18_pulses_ok"}
+        following = sorted(
+            signal for signal in effects & intervals.keys()
+            if event_order(window, intervals[signal]) == "first_before_second"
+            and _state_during("key_in_run", intervals[signal], intervals, observations) is True
+        )
+        if not following:
+            continue
+        candidates[circuit] = {
+            **_candidate(rule, {**dict.fromkeys(sorted(losses | leads), False), **context}),
+            "lead_events": sorted(losses | leads),
+            "following_events": following,
+        }
+        if circuit in RELAY_CONTEXT:
+            candidates[circuit]["limitation"] = "출력 소실 시각만으로 릴레이 접점·코일·제어의 이상을 구분할 수 없다."
+    return list(candidates.values())
+
+
+def _analyze_chronology(events, capture, observations, capture_issues):
+    chronology = {"status": "INDETERMINATE", "issues": [], "event_intervals_us": {},
+                  "lead_events": [], "context": {signal: observations.get(signal) for signal in (
+                      "key_in_run", "injection_expected",
+                  )}}
+    report = {"status": "INCONCLUSIVE", "candidates": [], "chronology": chronology}
+    if not isinstance(events, dict) or not events:
+        chronology["issues"].append("EVENTS_OBJECT_REQUIRED")
+        return report
+
+    end = capture.get("observation_end_us")
+    intervals, event_issues = _qualified_events(events, end)
+    chronology["event_intervals_us"] = {signal: list(bounds) for signal, bounds in intervals.items()}
+    if event_issues:
+        chronology["event_issues"] = event_issues
+        chronology["issues"].append("EVENT_QUALITY_UNVERIFIED")
+    if any(capture.get(name) is not True for name in ("history_complete", "common_timebase")):
+        chronology["issues"].extend(capture_issues)
+        report.update(status="NOT_TESTED", issues=capture_issues)
+    if chronology["issues"]:
+        return report
+
+    # Fuel cut can stop LH18 pulses while the engine continues to turn.
+    if observations.get("injection_expected") is False:
+        intervals = {signal: bounds for signal, bounds in intervals.items() if signal != "lh18_pulses_ok"}
+    if not intervals:
+        chronology["issues"].append("NO_QUALIFIED_LOSS_EVENTS")
+        return report
+
+    first = min(intervals.values(), key=lambda bounds: bounds[1])
+    leads = {signal for signal, bounds in intervals.items() if event_order(first, bounds) == "overlap"}
+    chronology["lead_events"] = sorted(leads)
+    if leads == {"key_in_run"}:
+        chronology["status"] = report["status"] = "KEY_OFF"
+        chronology["context"]["key_in_run"] = False
+        return report
+    if "key_in_run" in leads:
+        chronology["issues"].append("OVERLAPPING_LEAD_EVENTS")
+        return report
+    if capture_issues:
+        chronology["issues"].extend(capture_issues)
+        report.update(status="NOT_TESTED", issues=capture_issues)
+        return report
+    key_state = _state_during("key_in_run", first, intervals, observations)
+    chronology["context"]["key_in_run"] = key_state
+    if key_state is not True:
+        chronology["issues"].append("KEY_OFF_TIMING_UNVERIFIED" if key_state is False else "KEY_RUN_UNVERIFIED")
+        return report
+
+    candidates = _timed_candidates(intervals, leads, observations)
+    if candidates:
+        chronology["status"] = "LEAD_OBSERVED"
+        report.update(status="SUSPECTED", candidates=candidates)
+    else:
+        chronology["issues"].append("OVERLAPPING_LEAD_EVENTS" if len(leads) > 1 else "LEAD_CONTEXT_INCOMPLETE")
+    return report
+
+
+def analyze_stall(record):
+    """Interpret a caller-checked synchronous window and optional bounded loss events.
+
+    Each events key identifies a signal's transition from observed healthy to
+    observed loss. The key_in_run event specifically means a separately
+    observed RUN to OFF transition. The caller attests valid, unclipped,
+    gap-free signal coverage over the relevant window using the three flags.
+    Timing bounds use the shared capture clock and include measurement and
+    processing error. An event is evidence of timing, not a component diagnosis.
+    """
+    if not isinstance(record, dict):
+        raise ValueError("expected an object")
+    capture = record.get("capture", {})
+    observations = record.get("observations", {})
+    if not isinstance(capture, dict) or not isinstance(observations, dict):
+        raise ValueError("capture and observations must be objects")
+    known = SIGNALS | EXTRA_SIGNALS if "events" in record else SIGNALS
+    unknown = observations.keys() - known
+    if unknown:
+        raise ValueError("unknown observations: " + ", ".join(sorted(unknown)))
+    if any(value is not None and type(value) is not bool for value in observations.values()):
+        raise ValueError("observations must be true, false, or null")
+
+    report = {"cause_confirmed": False}
+    if "cps_capture" in record:
+        report["cps_voltage"] = audit_capture(record["cps_capture"])
+
+    issues = _capture_issues(capture)
+    if "events" in record:
+        return {**_analyze_chronology(record["events"], capture, observations, issues), **report}
     if issues:
         return {"status": "NOT_TESTED", "issues": issues, "candidates": [], **report}
 
     candidates = [
-        {
-            "circuit": rule.circuit,
-            "observations": dict(rule.observations),
-            "components": rule.candidates,
-            "discriminator": rule.discriminator,
-            "evidence": rule.evidence,
-        }
+        _candidate(rule, dict(rule.observations))
         for rule in RULES
         if all(observations.get(signal) is expected for signal, expected in rule.observations.items())
     ]
