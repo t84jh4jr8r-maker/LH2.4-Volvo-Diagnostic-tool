@@ -1,0 +1,894 @@
+{
+  "schema_version": 1,
+  "record_id": "TP3904202-P014-R0",
+  "document": {
+    "id": "TP3904202",
+    "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
+    "printed_page": 14,
+    "pdf_page_1_based": 16
+  },
+  "status": {
+    "image": "CONFIRMED",
+    "page_audit_complete": true,
+    "scope": "Scoped table capture; ambiguity preserved; no target topology approval",
+    "target": "UNVERIFIED"
+  },
+  "topic": "Left suspension tower C50/C51/C132, naturally aspirated EZK and turbo",
+  "profiles": {
+    "NA_EZK": "B200F/G, B230F/FB/FD/G-EZK (as printed)",
+    "TURBO": "B200FT, B230FT/GT (as printed)"
+  },
+  "connector_cavity_drawing": [
+    [
+      1,
+      2,
+      3,
+      4
+    ],
+    [
+      5,
+      6,
+      7,
+      8
+    ]
+  ],
+  "view_orientation": "No mating/wire side declaration; no probing authorization",
+  "tables": [
+    {
+      "id": "C50",
+      "profile": "NA_EZK",
+      "location": "left suspension tower",
+      "cavities": 8,
+      "pins": [
+        {
+          "pin": 1,
+          "assignments": [],
+          "status": "DASH_AS_PRINTED",
+          "source": {
+            "printed_page": 14,
+            "profile": "NA_EZK",
+            "connector": "C50",
+            "row": 1
+          }
+        },
+        {
+          "pin": 2,
+          "assignments": [
+            {
+              "wire": "BL-GN",
+              "function": "C137:1",
+              "condition": null
+            }
+          ],
+          "status": "DOCUMENT_LISTED",
+          "source": {
+            "printed_page": 14,
+            "profile": "NA_EZK",
+            "connector": "C50",
+            "row": 2
+          }
+        },
+        {
+          "pin": 3,
+          "assignments": [
+            {
+              "wire": "BL-R",
+              "function": "C137:2",
+              "condition": null
+            }
+          ],
+          "status": "DOCUMENT_LISTED",
+          "source": {
+            "printed_page": 14,
+            "profile": "NA_EZK",
+            "connector": "C50",
+            "row": 3
+          }
+        },
+        {
+          "pin": 4,
+          "assignments": [
+            {
+              "wire": "BL-W",
+              "function": "C137:3",
+              "condition": null
+            }
+          ],
+          "status": "DOCUMENT_LISTED",
+          "source": {
+            "printed_page": 14,
+            "profile": "NA_EZK",
+            "connector": "C50",
+            "row": 4
+          }
+        },
+        {
+          "pin": 5,
+          "assignments": [
+            {
+              "wire": "BL-Y",
+              "function": "C137:4",
+              "condition": null
+            }
+          ],
+          "status": "DOCUMENT_LISTED",
+          "source": {
+            "printed_page": 14,
+            "profile": "NA_EZK",
+            "connector": "C50",
+            "row": 5
+          }
+        },
+        {
+          "pin": 6,
+          "assignments": [
+            {
+              "wire": "Y-W",
+              "function": "C55:3 (4-pin as printed)",
+              "condition": null
+            }
+          ],
+          "status": "DOCUMENT_LISTED",
+          "source": {
+            "printed_page": 14,
+            "profile": "NA_EZK",
+            "connector": "C50",
+            "row": 6
+          }
+        },
+        {
+          "pin": 7,
+          "assignments": [
+            {
+              "wire": "Y",
+              "function": "LH MFI:25 via C55:2",
+              "condition": null
+            }
+          ],
+          "status": "DOCUMENT_LISTED",
+          "source": {
+            "printed_page": 14,
+            "profile": "NA_EZK",
+            "connector": "C50",
+            "row": 7
+          }
+        },
+        {
+          "pin": 8,
+          "assignments": [],
+          "status": "DASH_AS_PRINTED",
+          "source": {
+            "printed_page": 14,
+            "profile": "NA_EZK",
+            "connector": "C50",
+            "row": 8
+          }
+        }
+      ]
+    },
+    {
+      "id": "C50",
+      "profile": "TURBO",
+      "location": "left suspension tower",
+      "cavities": 8,
+      "pins": [
+        {
+          "pin": 1,
+          "assignments": [
+            {
+              "wire": "GN",
+              "function": "Injector 1",
+              "condition": null
+            }
+          ],
+          "status": "DOCUMENT_LISTED",
+          "source": {
+            "printed_page": 14,
+            "profile": "TURBO",
+            "connector": "C50",
+            "row": 1
+          }
+        },
+        {
+          "pin": 2,
+          "assignments": [
+            {
+              "wire": "GN",
+              "function": "Injector 2",
+              "condition": null
+            }
+          ],
+          "status": "DOCUMENT_LISTED",
+          "source": {
+            "printed_page": 14,
+            "profile": "TURBO",
+            "connector": "C50",
+            "row": 2
+          }
+        },
+        {
+          "pin": 3,
+          "assignments": [
+            {
+              "wire": "GN",
+              "function": "Injector 3",
+              "condition": null
+            }
+          ],
+          "status": "DOCUMENT_LISTED",
+          "source": {
+            "printed_page": 14,
+            "profile": "TURBO",
+            "connector": "C50",
+            "row": 3
+          }
+        },
+        {
+          "pin": 4,
+          "assignments": [
+            {
+              "wire": "GN",
+              "function": "Injector 4",
+              "condition": null
+            }
+          ],
+          "status": "DOCUMENT_LISTED",
+          "source": {
+            "printed_page": 14,
+            "profile": "TURBO",
+            "connector": "C50",
+            "row": 4
+          }
+        },
+        {
+          "pin": 5,
+          "assignments": [],
+          "status": "DASH_AS_PRINTED",
+          "source": {
+            "printed_page": 14,
+            "profile": "TURBO",
+            "connector": "C50",
+            "row": 5
+          }
+        },
+        {
+          "pin": 6,
+          "assignments": [],
+          "status": "DASH_AS_PRINTED",
+          "source": {
+            "printed_page": 14,
+            "profile": "TURBO",
+            "connector": "C50",
+            "row": 6
+          }
+        },
+        {
+          "pin": 7,
+          "assignments": [
+            {
+              "wire": "Y",
+              "function": "LH MFI:25 via C55:2",
+              "condition": null
+            }
+          ],
+          "status": "DOCUMENT_LISTED",
+          "source": {
+            "printed_page": 14,
+            "profile": "TURBO",
+            "connector": "C50",
+            "row": 7
+          }
+        },
+        {
+          "pin": 8,
+          "assignments": [],
+          "status": "DASH_AS_PRINTED",
+          "source": {
+            "printed_page": 14,
+            "profile": "TURBO",
+            "connector": "C50",
+            "row": 8
+          }
+        }
+      ]
+    },
+    {
+      "id": "C51",
+      "profile": "NA_EZK",
+      "location": "left suspension tower",
+      "cavities": 8,
+      "pins": [
+        {
+          "pin": 1,
+          "assignments": [
+            {
+              "wire": "Y-W",
+              "function": "ECT sensor pos.1",
+              "condition": null
+            }
+          ],
+          "status": "DOCUMENT_LISTED",
+          "source": {
+            "printed_page": 14,
+            "profile": "NA_EZK",
+            "connector": "C51",
+            "row": 1
+          }
+        },
+        {
+          "pin": 2,
+          "assignments": [
+            {
+              "wire": "SB",
+              "function": "Oil pressure sensor",
+              "condition": null
+            }
+          ],
+          "status": "DOCUMENT_LISTED",
+          "source": {
+            "printed_page": 14,
+            "profile": "NA_EZK",
+            "connector": "C51",
+            "row": 2
+          }
+        },
+        {
+          "pin": 3,
+          "assignments": [
+            {
+              "wire": [
+                "BN",
+                "BN-SB"
+              ],
+              "function": "Ground, EZK control module pos.20",
+              "condition": null
+            }
+          ],
+          "status": "DOCUMENT_LISTED",
+          "source": {
+            "printed_page": 14,
+            "profile": "NA_EZK",
+            "connector": "C51",
+            "row": 3
+          }
+        },
+        {
+          "pin": 4,
+          "assignments": [
+            {
+              "wire": "R",
+              "function": "Generator D+",
+              "condition": null
+            }
+          ],
+          "status": "DOCUMENT_LISTED",
+          "source": {
+            "printed_page": 14,
+            "profile": "NA_EZK",
+            "connector": "C51",
+            "row": 4
+          }
+        },
+        {
+          "pin": 5,
+          "assignments": [
+            {
+              "wire": "BL-GN",
+              "function": "Starter motor 50",
+              "condition": null
+            }
+          ],
+          "status": "DOCUMENT_LISTED",
+          "source": {
+            "printed_page": 14,
+            "profile": "NA_EZK",
+            "connector": "C51",
+            "row": 5
+          }
+        },
+        {
+          "pin": 6,
+          "assignments": [
+            {
+              "wire": "OR",
+              "function": "TP switch pos.1; C54:8",
+              "condition": null
+            }
+          ],
+          "status": "DOCUMENT_LISTED",
+          "source": {
+            "printed_page": 14,
+            "profile": "NA_EZK",
+            "connector": "C51",
+            "row": 6
+          }
+        },
+        {
+          "pin": 7,
+          "assignments": [
+            {
+              "wire": "R-SB",
+              "function": "ECT sensor fuel/ignition (MFI/DI) pos.2",
+              "condition": null
+            }
+          ],
+          "status": "DOCUMENT_LISTED",
+          "source": {
+            "printed_page": 14,
+            "profile": "NA_EZK",
+            "connector": "C51",
+            "row": 7
+          }
+        },
+        {
+          "pin": 8,
+          "assignments": [
+            {
+              "wire": "Y-SB",
+              "function": "ECT sensor pos.2",
+              "condition": null
+            }
+          ],
+          "status": "DOCUMENT_LISTED",
+          "source": {
+            "printed_page": 14,
+            "profile": "NA_EZK",
+            "connector": "C51",
+            "row": 8
+          }
+        }
+      ]
+    },
+    {
+      "id": "C51",
+      "profile": "TURBO",
+      "location": "left suspension tower",
+      "cavities": 8,
+      "pins": [
+        {
+          "pin": 1,
+          "assignments": [
+            {
+              "wire": "Y-W",
+              "function": "ECT sensor pos.1",
+              "condition": null
+            }
+          ],
+          "status": "DOCUMENT_LISTED",
+          "source": {
+            "printed_page": 14,
+            "profile": "TURBO",
+            "connector": "C51",
+            "row": 1
+          }
+        },
+        {
+          "pin": 2,
+          "assignments": [
+            {
+              "wire": "SB",
+              "function": "Oil pressure sensor",
+              "condition": null
+            }
+          ],
+          "status": "DOCUMENT_LISTED",
+          "source": {
+            "printed_page": 14,
+            "profile": "TURBO",
+            "connector": "C51",
+            "row": 2
+          }
+        },
+        {
+          "pin": 3,
+          "assignments": [
+            {
+              "wire": "BN",
+              "function": "Ground, ICM pos.20",
+              "condition": null
+            }
+          ],
+          "status": "DOCUMENT_LISTED",
+          "source": {
+            "printed_page": 14,
+            "profile": "TURBO",
+            "connector": "C51",
+            "row": 3
+          }
+        },
+        {
+          "pin": 4,
+          "assignments": [
+            {
+              "wire": "R",
+              "function": "Generator D+",
+              "condition": null
+            }
+          ],
+          "status": "DOCUMENT_LISTED",
+          "source": {
+            "printed_page": 14,
+            "profile": "TURBO",
+            "connector": "C51",
+            "row": 4
+          }
+        },
+        {
+          "pin": 5,
+          "assignments": [
+            {
+              "wire": "BL-GN",
+              "function": "Starter motor 50",
+              "condition": null
+            }
+          ],
+          "status": "DOCUMENT_LISTED",
+          "source": {
+            "printed_page": 14,
+            "profile": "TURBO",
+            "connector": "C51",
+            "row": 5
+          }
+        },
+        {
+          "pin": 6,
+          "assignments": [
+            {
+              "wire": "OR",
+              "function": "TP switch pos.1; C54:8",
+              "condition": null
+            }
+          ],
+          "status": "DOCUMENT_LISTED",
+          "source": {
+            "printed_page": 14,
+            "profile": "TURBO",
+            "connector": "C51",
+            "row": 6
+          }
+        },
+        {
+          "pin": 7,
+          "assignments": [
+            {
+              "wire": "R-SB",
+              "function": "ECT sensor fuel/ignition (MFI/DI) pos.2",
+              "condition": null
+            }
+          ],
+          "status": "DOCUMENT_LISTED",
+          "source": {
+            "printed_page": 14,
+            "profile": "TURBO",
+            "connector": "C51",
+            "row": 7
+          }
+        },
+        {
+          "pin": 8,
+          "assignments": [
+            {
+              "wire": "Y-SB",
+              "function": "ECT sensor pos.2",
+              "condition": null
+            }
+          ],
+          "status": "DOCUMENT_LISTED",
+          "source": {
+            "printed_page": 14,
+            "profile": "TURBO",
+            "connector": "C51",
+            "row": 8
+          }
+        }
+      ]
+    },
+    {
+      "id": "C132",
+      "profile": "NA_EZK",
+      "location": "left suspension tower",
+      "cavities": 8,
+      "pins": [
+        {
+          "pin": 1,
+          "assignments": [
+            {
+              "wire": "R-W",
+              "function": "Ignition coil 1",
+              "condition": null
+            }
+          ],
+          "status": "DOCUMENT_LISTED",
+          "source": {
+            "printed_page": 14,
+            "profile": "NA_EZK",
+            "connector": "C132",
+            "row": 1
+          }
+        },
+        {
+          "pin": 2,
+          "assignments": [
+            {
+              "wire": "SB",
+              "function": "Ground, power amplifier EZK",
+              "condition": "All"
+            },
+            {
+              "wire": null,
+              "function": "Ground, EZK pos.14",
+              "condition": "B230FD and B230FT California as printed; color not repeated"
+            }
+          ],
+          "status": "DOCUMENT_LISTED",
+          "source": {
+            "printed_page": 14,
+            "profile": "NA_EZK",
+            "connector": "C132",
+            "row": 2
+          }
+        },
+        {
+          "pin": 3,
+          "assignments": [],
+          "status": "CONDITION_LABEL_ONLY_AS_PRINTED",
+          "printed_text": "B230FD and B230FT California:",
+          "source": {
+            "printed_page": 14,
+            "profile": "NA_EZK",
+            "connector": "C132",
+            "row": 3
+          }
+        },
+        {
+          "pin": 4,
+          "assignments": [
+            {
+              "wire": "Y-SB",
+              "function": "Temperature sensor EGR pos.1",
+              "condition": "Condition label spans preceding row; exact cavity needs dedicated diagram"
+            }
+          ],
+          "status": "DOCUMENT_LISTED",
+          "source": {
+            "printed_page": 14,
+            "profile": "NA_EZK",
+            "connector": "C132",
+            "row": 4
+          }
+        },
+        {
+          "pin": 5,
+          "assignments": [
+            {
+              "wire": "BN",
+              "function": "MAF sensor pos.1",
+              "condition": null
+            }
+          ],
+          "status": "DOCUMENT_LISTED",
+          "source": {
+            "printed_page": 14,
+            "profile": "NA_EZK",
+            "connector": "C132",
+            "row": 5
+          }
+        },
+        {
+          "pin": 6,
+          "assignments": [
+            {
+              "wire": "GN",
+              "function": "Knock sensor pos.1",
+              "condition": null
+            }
+          ],
+          "status": "DOCUMENT_LISTED",
+          "source": {
+            "printed_page": 14,
+            "profile": "NA_EZK",
+            "connector": "C132",
+            "row": 6
+          }
+        },
+        {
+          "pin": 7,
+          "assignments": [
+            {
+              "wire": "SB",
+              "function": "Knock sensor pos.2",
+              "condition": null
+            }
+          ],
+          "status": "DOCUMENT_LISTED",
+          "source": {
+            "printed_page": 14,
+            "profile": "NA_EZK",
+            "connector": "C132",
+            "row": 7
+          }
+        },
+        {
+          "pin": 8,
+          "assignments": [
+            {
+              "wire": "Y-R",
+              "function": "LH MFI:31 via C55:4",
+              "condition": "B230FD"
+            }
+          ],
+          "status": "DOCUMENT_LISTED",
+          "source": {
+            "printed_page": 14,
+            "profile": "NA_EZK",
+            "connector": "C132",
+            "row": 8
+          }
+        }
+      ]
+    },
+    {
+      "id": "C132",
+      "profile": "TURBO",
+      "location": "left suspension tower",
+      "cavities": 8,
+      "pins": [
+        {
+          "pin": 1,
+          "assignments": [
+            {
+              "wire": "R-W",
+              "function": "Ignition coil 1",
+              "condition": null
+            }
+          ],
+          "status": "DOCUMENT_LISTED",
+          "source": {
+            "printed_page": 14,
+            "profile": "TURBO",
+            "connector": "C132",
+            "row": 1
+          }
+        },
+        {
+          "pin": 2,
+          "assignments": [
+            {
+              "wire": "SB",
+              "function": "Ground, power amplifier EZK",
+              "condition": "All"
+            },
+            {
+              "wire": null,
+              "function": "Ground, ICM pos.14",
+              "condition": "California; color not repeated"
+            }
+          ],
+          "status": "DOCUMENT_LISTED",
+          "source": {
+            "printed_page": 14,
+            "profile": "TURBO",
+            "connector": "C132",
+            "row": 2
+          }
+        },
+        {
+          "pin": 3,
+          "assignments": [
+            {
+              "wire": "Y-SB",
+              "function": "Temperature sensor EGR pos.1",
+              "condition": "California"
+            }
+          ],
+          "status": "DOCUMENT_LISTED",
+          "source": {
+            "printed_page": 14,
+            "profile": "TURBO",
+            "connector": "C132",
+            "row": 3
+          }
+        },
+        {
+          "pin": 4,
+          "assignments": [],
+          "status": "DASH_AS_PRINTED",
+          "source": {
+            "printed_page": 14,
+            "profile": "TURBO",
+            "connector": "C132",
+            "row": 4
+          }
+        },
+        {
+          "pin": 5,
+          "assignments": [
+            {
+              "wire": "BL",
+              "function": "Ignition coil 15",
+              "condition": null
+            }
+          ],
+          "status": "DOCUMENT_LISTED",
+          "source": {
+            "printed_page": 14,
+            "profile": "TURBO",
+            "connector": "C132",
+            "row": 5
+          }
+        },
+        {
+          "pin": 6,
+          "assignments": [
+            {
+              "wire": "GN",
+              "function": "Knock sensor pos.1",
+              "condition": null
+            }
+          ],
+          "status": "DOCUMENT_LISTED",
+          "source": {
+            "printed_page": 14,
+            "profile": "TURBO",
+            "connector": "C132",
+            "row": 6
+          }
+        },
+        {
+          "pin": 7,
+          "assignments": [
+            {
+              "wire": "SB",
+              "function": "Knock sensor pos.2",
+              "condition": null
+            }
+          ],
+          "status": "DOCUMENT_LISTED",
+          "source": {
+            "printed_page": 14,
+            "profile": "TURBO",
+            "connector": "C132",
+            "row": 7
+          }
+        },
+        {
+          "pin": 8,
+          "assignments": [],
+          "status": "DASH_AS_PRINTED",
+          "source": {
+            "printed_page": 14,
+            "profile": "TURBO",
+            "connector": "C132",
+            "row": 8
+          }
+        }
+      ]
+    }
+  ],
+  "observations": [
+    "C51:1 and :8 are labeled ECT sensor; :7 explicitly ECT fuel/ignition MFI/DI. Do not equate these sensors; trace p22,34,114.",
+    "C50:2–5 NA C137:1–4 versus turbo C50:1–4 injectors. Profiles are mutually exclusive; do not reuse turbo injector mapping in B230FB.",
+    "C51:3 ground EZK20; NA two colors BN/BN-SB as printed. C132:2 amplifier ground is a separate identified branch; no assumption of equipotential.",
+    "C132:6/7 knock sensor pos.1/2 in both profiles; SB does not alone prove chassis ground.",
+    "C132:5 NA MAF pos.1 versus turbo coil15.",
+    "C132 NA row 3 is condition heading and row 4 sensor line; preserve odd row layout pending p34/36/162. C50 NA row6 describes C55 as 4-pin; check p17 connector table rather than correcting silently."
+  ],
+  "unresolved_items": [
+    "C51:1/8 versus :7 ECT sensor identity and endpoints",
+    "C51:3 ground colors and physical path",
+    "C50:6 C55 printed 4-pin discrepancy",
+    "C132 NA row3/4 EGR condition/physical cavity, actual EGR fitment",
+    "C132:2/6/7 actual ground/shield and electrical specifications",
+    "Target orientation, fitment and continuity"
+  ],
+  "table_checks": {
+    "profiles": 2,
+    "tables": 6,
+    "rows": 48
+  },
+  "next": {
+    "printed_page": 15
+  },
+  "runtime_changes": false,
+  "vehicle_connection_approved": false
+}
