@@ -21,6 +21,19 @@ python3 -m unittest discover -s prototype -p 'test_*.py'
 
 `virtual_elm.py`는 직접 입력한 값에 응답하는 읽기 전용 ELM 형식 파서다. 통신 포트와 실차 장치 연결은 구현 범위 밖이다. [전기 검토와 시동 꺼짐 분석](../docs/DIAGNOSTIC_SOURCE_REVIEW.md#시동이-꺼지기-직전의-회로-판정)
 
+## ECT 전압 기록 검토
+
+```sh
+python3 prototype/component_research.py examples/component_research_synthetic.json
+python3 sensor_reference.py --spec ect
+```
+
+`component_research.ect_capture`에 센서가 연결된 상태에서 저장된 전압을 넘긴다. 기존 [캡처 재생 형식](../docs/CODEX_MASTER_INTEGRATION.md#오프라인-명령)의 `capture`와 `trigger_us`, `pre_us`, `post_us`를 사용한다. `sensor_connected`를 명시하고 `channels`에는 관측한 `lh`, `ezk` 또는 둘 다를 지정한다. LH 13은 `ect_lh_v`와 기준점 `LH 5`, EZK 2는 `ect_ezk_v`와 기준점 `EZK 20`을 사용한다. 각 채널에 계측자가 확인한 `reference_verified`, `calibration_verified`, `uncertainty_v`가 필요하다. [합성 입력 예제](../examples/component_research_synthetic.json)
+
+충분한 공통 시계 기록과 계측자가 지정한 `raw.max_gap_us`가 있으면 채널마다 시작·끝·최소·최대 전압과 불확실성을 표시한다. 리셋, 시각 단절, 샘플 손실, 포화가 있으면 요약을 보류한다. 한 채널의 기준점 또는 전압값만 빠졌으면 다른 채널의 검토 결과는 유지한다. 샘플 간격 한계는 기록 품질 조건이다.
+
+ECT R12의 역사적 A2 `1-2-3`·A6 `2-2-4`, 별도 계기판 센서 후보, LH935·EZK175 정적 자료의 범위를 기술규격 DB에 반영했다. 입력 전압의 온도 환산과 두 ECU의 전압 비교 판정에는 대상 전달 특성이 필요하다. 분리 센서의 저항은 기존 `component_research.ect`에서 소자별로 대조한다. [R12 근거](https://github.com/t84jh4jr8r-maker/LH2.4-Volvo-Diagnostic-tool/blob/0dbe0caa6c7da22b27aaf288e17d71cb52d66eec/docs/ECT_EVIDENCE.md) · [R12 미검증 항목](https://github.com/t84jh4jr8r-maker/LH2.4-Volvo-Diagnostic-tool/blob/0dbe0caa6c7da22b27aaf288e17d71cb52d66eec/research/ect/UNRESOLVED.md)
+
 ## 선택 입력
 
 `--specs /경로/기준.json`을 지정하면 측정값을 별도 기준과 대조한다. 파일은 `profile` 객체와 `specs` 배열로 구성한다. 각 행에 `id`, `part`, `unit`, `conditions`를 두고 `minimum`·`maximum` 중 하나 이상 또는 `nominal`을 지정한다. 기록의 `inspections` 배열에는 `spec_id`, `value`, `unit`, `conditions`, `profile`, `part`, `uncertainty`를 넣는다. 기준의 출처와 차량 적용성 확인은 자료 제공자의 몫이다.

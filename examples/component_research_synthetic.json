@@ -21,6 +21,30 @@
     "temperature_uncertainty_c": 0,
     "legs_ohm": {"lh": 2550, "ezk": 2600}
   },
+  "ect_capture": {
+    "sensor_connected": true,
+    "trigger_us": 1000,
+    "pre_us": 1000,
+    "post_us": 1000,
+    "channels": {
+      "lh": {"reference_point": "LH 5", "reference_verified": true, "calibration_verified": true, "uncertainty_v": 0.02},
+      "ezk": {"reference_point": "EZK 20", "reference_verified": true, "calibration_verified": true, "uncertainty_v": 0.03}
+    },
+    "capture": {
+      "provenance": "synthetic",
+      "common_timebase": true,
+      "history_complete": true,
+      "raw": {
+        "max_gap_us": 1000,
+        "expected_channels": ["ect_lh_v", "ect_ezk_v"],
+        "samples": [
+          {"seq": 0, "timestamp_us": 0, "values": {"ect_lh_v": 2.40, "ect_ezk_v": 1.90}},
+          {"seq": 1, "timestamp_us": 1000, "values": {"ect_lh_v": 2.35, "ect_ezk_v": 1.88}},
+          {"seq": 2, "timestamp_us": 2000, "values": {"ect_lh_v": 2.38, "ect_ezk_v": 1.89}}
+        ]
+      }
+    }
+  },
   "iac": {
     "part": "0280140516",
     "isolated": true,

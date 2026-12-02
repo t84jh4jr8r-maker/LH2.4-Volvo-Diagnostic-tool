@@ -24,6 +24,26 @@
       "note": "문헌상 약 5 V다. 연결된 센서의 운전 전압과 다른 조건이다."
     },
     {
+      "id": "ect_ezk_unplugged_harness_reference",
+      "value": 5,
+      "unit": "V",
+      "conditions": {
+        "applicability": "Volvo 240 EZ116K, TP32134/1의 정비 절차",
+        "operating_state": "키 ON, ECT를 분리한 하네스 측에서 볼트미터로 측정",
+        "terminals": "ECT 하네스 2번 대 접지"
+      },
+      "source": {
+        "title": "Volvo TP32134/1",
+        "locator": "FF2, 인쇄 104쪽",
+        "url": "https://www.240.se/litteratur/tp32134.pdf#page=106"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "문헌상 약 5 V다. 연결 센서 전압, 내부 기준 전압 및 고장 판정 한계는 별도 근거가 필요하다."
+    },
+    {
       "id": "ect_isolated_element_resistance_curve",
       "value": null,
       "unit": "Ω",
@@ -80,6 +100,102 @@
         "target_status": "UNVERIFIED"
       },
       "note": "LH 13번과 EZK 2번은 서로 다른 센서 단자로 이어진다. 입력별 전압 차이의 허용 범위는 미확인이다."
+    },
+    {
+      "id": "ect_ecu_voltage_reference_points",
+      "value": {
+        "lh": {"sensor_terminal": 1, "reference_point": "LH 5"},
+        "ezk": {"sensor_terminal": 2, "reference_point": "EZK 20"}
+      },
+      "unit": null,
+      "conditions": {
+        "applicability": "TP32134/1의 역사적 240 측정점과 TP3904202의 1994 940 회로 경로 대조",
+        "operating_state": "센서와 ECU가 연결된 상태에서 각 ECU 입력과 해당 ECU 기준점 사이의 전압 관측",
+        "measurement_target": "LH 13–5 및 EZK 2–20. 센서 배선은 wiring_1994_dual_ect_routes 참조"
+      },
+      "source": {
+        "title": "Volvo TP32134/1 및 1994 940 배선도 TP3904202",
+        "locator": "TP32134/1 EE7 인쇄 61쪽, FF7 인쇄 106쪽. TP3904202 인쇄 22·34쪽. ECT R12 E01·E02·E04",
+        "url": "https://www.240.se/litteratur/tp32134.pdf#page=63"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "과거 측정 위치를 기준점 후보로 사용한다. EE7은 MY92 이후 LH 지시값이 안정적이지 않다고 명시한다. 대상 차량의 입력 특성이나 결선 승인을 입증하지 않는다."
+    },
+    {
+      "id": "ect_historical_dtm1",
+      "value": {
+        "lh": {"socket": "A2", "code": "1-2-3", "meaning": "ECT signal absent or incorrect"},
+        "ezk": {"socket": "A6", "code": "2-2-4", "meaning": "ECT signal absent or incorrect"}
+      },
+      "unit": null,
+      "conditions": {
+        "applicability": "TP32134/1의 Volvo 240 LH2.4/LH3.1 및 EZ116K",
+        "operating_state": "저장된 DTM1 점멸 코드를 소켓별로 해석할 때"
+      },
+      "source": {
+        "title": "Volvo TP32134/1",
+        "locator": "CB1·CB4 인쇄 41–42쪽, 코드표 44–45쪽, EE 58쪽·FF 103쪽. ECT R12 E04·E06",
+        "url": "https://www.240.se/litteratur/tp32134.pdf#page=46"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "935·175의 코드 발생 조건, 지속시간과 대체 온도는 미확인이다. 기록된 아날로그 전압만으로 코드를 생성하거나 원인을 확정하지 않는다."
+    },
+    {
+      "id": "ect_cluster_sender_candidates",
+      "value": {
+        "candidate": {"volvo": "1362645-2", "fae": "32400"},
+        "reported_v6": {"volvo": "1362644-5", "fae": "32390"},
+        "unresolved_catalog_number": "3515285",
+        "installed_part": null,
+        "transfer_function": null
+      },
+      "unit": null,
+      "conditions": {
+        "applicability": "별도 계기판 온도 센서의 카탈로그 후보. 대상 차량의 계기판 판본과 장착품 미확인",
+        "operating_state": "계기판 센서 부품과 회로를 확인하는 경우"
+      },
+      "source": {
+        "title": "ECT R12 근거 등록",
+        "locator": "E03·E10, Volvo Group 38 및 FAE 카탈로그 단서",
+        "url": "https://github.com/t84jh4jr8r-maker/LH2.4-Volvo-Diagnostic-tool/blob/0dbe0caa6c7da22b27aaf288e17d71cb52d66eec/docs/ECT_EVIDENCE.md"
+      },
+      "verification": {
+        "status": "UNVERIFIED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "계기판 센서의 품번 또는 표시값으로 LH·EZK 온도 입력을 보정하거나 판정하지 않는다."
+    },
+    {
+      "id": "ect_r12_firmware_research",
+      "value": {
+        "upstream_commit": "18cd59919784a22df038236d8d6df50f1b328944",
+        "distinct_lh935_images": 2,
+        "ezk175_image_in_pinned_upstream": false,
+        "lh935_ect_adc_channel": null,
+        "lh935_transfer_function": null,
+        "ezk175_transfer_function": null
+      },
+      "unit": null,
+      "conditions": {
+        "applicability": "고정 업스트림의 원본 경로와 정적 메타데이터. 대상 ECU 실물 및 장착 ROM 미확인",
+        "operating_state": "오프라인 파일과 정적 분석의 근거를 검토할 때"
+      },
+      "source": {
+        "title": "ECT R12 정적 펌웨어 근거와 업스트림 파일 대조",
+        "locator": "E08, firmware_evidence.json 및 pinned upstream tree",
+        "url": "https://github.com/t84jh4jr8r-maker/LH2.4-Volvo-Diagnostic-tool/blob/0dbe0caa6c7da22b27aaf288e17d71cb52d66eec/research/ect/firmware_evidence.json"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "확인 범위는 파일 식별과 존재 여부다. 보고된 ADC 스케줄과 XDF 표식만으로 물리 입력, 샘플 속도 또는 온도 환산을 확정할 수 없다."
     },
     {
       "id": "ect_observation_01",

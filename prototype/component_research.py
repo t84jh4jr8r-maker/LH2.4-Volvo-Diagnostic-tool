@@ -8,7 +8,7 @@ from pathlib import Path
 from component_observation import claim_value, normalize_part, require_number, result
 from component_edges import cps_polarity, ignition_reference
 from component_iac import fan_event, iac_checks
-from component_sensors import ect_reference, maf_reference
+from component_sensors import ect_capture, ect_reference, maf_reference
 from rom_reference import load_rom, require_rom
 from specifications import load_catalog
 
@@ -19,6 +19,7 @@ REFERENCE_ROM_SHA256 = {
 }
 ANALYZERS = {
     "ect": ect_reference,
+    "ect_capture": ect_capture,
     "iac": iac_checks,
     "cps": cps_polarity,
     "ignition": ignition_reference,

@@ -77,6 +77,27 @@ def test_loader_rejects_a_source_without_locator_and_a_claim_of_verified_unknown
         load_domain("cps", tmp_path)
 
 
+def test_ect_research_documents_source_references_without_enabling_target_conversion(checkout):
+    result = query(checkout, "--spec", "ect")
+    assert result.returncode == 0
+    rows = {row["id"]: row for row in json.loads(result.stdout)["records"]}
+    assert rows["ect_ecu_voltage_reference_points"]["value"] == {
+        "lh": {"sensor_terminal": 1, "reference_point": "LH 5"},
+        "ezk": {"sensor_terminal": 2, "reference_point": "EZK 20"},
+    }
+    assert rows["ect_ezk_unplugged_harness_reference"]["source"]["locator"] == "FF2, 인쇄 104쪽"
+    codes = rows["ect_historical_dtm1"]["value"]
+    assert [(codes[module]["socket"], codes[module]["code"]) for module in ("lh", "ezk")] == [
+        ("A2", "1-2-3"), ("A6", "2-2-4"),
+    ]
+    assert rows["ect_lh_connected_voltage_conversion"]["value"] is None
+    assert rows["ect_cluster_sender_candidates"]["value"]["transfer_function"] is None
+    firmware = rows["ect_r12_firmware_research"]["value"]
+    assert firmware["ezk175_image_in_pinned_upstream"] is False
+    assert firmware["lh935_ect_adc_channel"] is firmware["ezk175_transfer_function"] is None
+    assert all(row["verification"]["target_status"] == "UNVERIFIED" for row in rows.values())
+
+
 def test_vst_capabilities_keep_target_transport_and_commands_disabled(checkout):
     result = query(checkout, "--capabilities")
     assert result.returncode == 0
