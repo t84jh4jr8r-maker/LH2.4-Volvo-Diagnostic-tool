@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "record_id": "TP3904202-P004-R8",
+  "record_id": "TP3904202-P004-R9",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -1091,9 +1091,10 @@
         "region": "upper left"
       },
       "status": "CONFIRMED_DOCUMENT",
-      "condition": "B200FT/B230FT/GT marking adjacent to this branch",
+      "condition": "B200FT/B230FT/GT only, p11 row 10 corroborates; excluded from target B230FB",
       "graph_eligible": false,
-      "graph_exclusion_reason": "variant or conditional attachment; target configuration unresolved"
+      "graph_exclusion_reason": "variant or conditional attachment; target configuration unresolved",
+      "target_status": "EXCLUDED_TARGET_ENGINE"
     },
     {
       "id": "S10",
@@ -1106,9 +1107,10 @@
         "region": "upper left"
       },
       "status": "CONFIRMED_DOCUMENT",
-      "condition": "same marked turbo branch",
+      "condition": "B200FT/B230FT/GT only, p11 row 10 corroborates; excluded from target B230FB",
       "graph_eligible": false,
-      "graph_exclusion_reason": "variant or conditional attachment; target configuration unresolved"
+      "graph_exclusion_reason": "variant or conditional attachment; target configuration unresolved",
+      "target_status": "EXCLUDED_TARGET_ENGINE"
     },
     {
       "id": "S11",
@@ -3297,8 +3299,29 @@
         "issue": "Independent exhaustive segment-to-image coverage",
         "revisit": "final integrated topology audit",
         "requires": "line-by-line trace with evidence locators; graph tests alone insufficient"
+      },
+      {
+        "id": "P004-D06",
+        "issue": "C2:10 and C3:7 branch variant selection",
+        "revisit": [
+          11,
+          12,
+          22,
+          24
+        ],
+        "requires": "Separate turbo C2:10 from NA target and confirm C3:7 topology"
       }
     ],
     "policy": "No unresolved item may be silently dropped or treated as confirmed. Later pages reference these IDs. Existing R7 graph retained unchanged."
-  }
+  },
+  "deferred_reaudit": [
+    {
+      "id": "P004-D06",
+      "source_page": 11,
+      "source_revision": "TP3904202-P011-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "evidence_locator": "p11 EZK column row 10",
+      "finding": "C2:10 battery positive / RSR terminal 4, BN, explicitly B200FT/B230FT/GT only; exclude from B230FB target. C3:7 alternate branch still requires p12 and p22/24."
+    }
+  ]
 }
