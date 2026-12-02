@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "record_id": "TP3904202-P040-R0",
+  "record_id": "TP3904202-P040-R1",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -287,5 +287,31 @@
   "vehicle_connection_approved": false,
   "next": {
     "printed_page": 41
-  }
+  },
+  "deferred_reaudit": [
+    {
+      "id": "P040-D01",
+      "source_page": 42,
+      "source_revision": "TP3904202-P042-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "Dedicated starter diagram repeats battery+→starter30 and separate battery+→15/1, then two ignition30 leads. p40 alternator B+ branch not repeated here; no exact cable drop or rating.",
+      "evidence_locator": "ST01–ST04"
+    },
+    {
+      "id": "P040-D03",
+      "source_page": 42,
+      "source_revision": "TP3904202-P042-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "Battery-engine 31/4 and unnumbered starter case ground are distinct source labels; physical return geometry and loaded impedance open.",
+      "evidence_locator": "ST05,ST21"
+    },
+    {
+      "id": "P040-D01",
+      "source_page": 43,
+      "source_revision": "TP3904202-P043-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "p43 identifies starter30 and two ignition30 wires, not number of all cable lugs under installed configuration or actual contact resistance.",
+      "evidence_locator": "6/25,15/1,3/1 panels"
+    }
+  ]
 }
