@@ -1,0 +1,278 @@
+{
+  "schema_version": 1,
+  "record_id": "TP3904202-P007-R0",
+  "document": {
+    "id": "TP3904202",
+    "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
+    "pdf_page_1_based": 9,
+    "printed_page": 7
+  },
+  "topic": "Location of relays in electrical distribution unit",
+  "status": {
+    "image": "CONFIRMED",
+    "page_audit_complete": true,
+    "target": "UNVERIFIED",
+    "scope": "all 18 illustrated and listed slots, including four with no assignment; no internal contact topology inferred"
+  },
+  "location": "central electrical distribution unit in lower center dashboard/console as drawn",
+  "slots": [
+    {
+      "slot": "A",
+      "component_id": "7/75",
+      "function": "Bulb failure warning sensor",
+      "document_condition": null,
+      "installed_status": "UNVERIFIED"
+    },
+    {
+      "slot": "B",
+      "component_id": "2/5",
+      "function": "Seat belt reminder/key warning",
+      "document_condition": "USA, Canada, Korea",
+      "installed_status": "UNVERIFIED"
+    },
+    {
+      "slot": "C",
+      "component_id": "2/4",
+      "function": "Windshield wiper intermittent relay",
+      "document_condition": null,
+      "installed_status": "UNVERIFIED"
+    },
+    {
+      "slot": "D",
+      "component_id": "2/16",
+      "function": "Tailgate wiper intermittent relay",
+      "document_condition": "body fitment to confirm",
+      "installed_status": "UNVERIFIED"
+    },
+    {
+      "slot": "E",
+      "component_id": "2/13",
+      "function": "Fuel injection",
+      "document_condition": null,
+      "installed_status": "UNVERIFIED"
+    },
+    {
+      "slot": "F",
+      "component_id": "2/34",
+      "function": "Front foglights",
+      "document_condition": "2/2 USA, Canada instead",
+      "installed_status": "UNVERIFIED",
+      "alternative": {
+        "component_id": "2/2",
+        "market": [
+          "USA",
+          "Canada"
+        ]
+      }
+    },
+    {
+      "slot": "G",
+      "component_id": "2/36",
+      "function": "Headlight flasher",
+      "document_condition": null,
+      "installed_status": "UNVERIFIED"
+    },
+    {
+      "slot": "H",
+      "component_id": "2/15",
+      "function": "Exhaust temperature sensor",
+      "document_condition": "Japan",
+      "installed_status": "UNVERIFIED"
+    },
+    {
+      "slot": "I",
+      "component_id": "2/8",
+      "function": "Overdrive",
+      "document_condition": null,
+      "installed_status": "UNVERIFIED"
+    },
+    {
+      "slot": "J",
+      "component_id": "2/6",
+      "function": "Overload relay 15I",
+      "document_condition": "power windows/seat heater",
+      "installed_status": "UNVERIFIED"
+    },
+    {
+      "slot": "K",
+      "component_id": "2/37",
+      "function": "Headlight",
+      "document_condition": null,
+      "installed_status": "UNVERIFIED"
+    },
+    {
+      "slot": "L",
+      "component_id": "2/7",
+      "function": "Central lock",
+      "document_condition": null,
+      "installed_status": "UNVERIFIED"
+    },
+    {
+      "slot": "M",
+      "component_id": "2/23",
+      "function": "Fuel pump relay",
+      "document_condition": null,
+      "installed_status": "UNVERIFIED"
+    },
+    {
+      "slot": "N",
+      "component_id": "2/50",
+      "function": "Overload relay high beam",
+      "document_condition": "not USA, Canada",
+      "installed_status": "UNVERIFIED"
+    },
+    {
+      "slot": "O",
+      "component_id": null,
+      "function": null,
+      "document_condition": null,
+      "installed_status": "UNVERIFIED",
+      "assignment": "dash in document; not proof of unused physical socket"
+    },
+    {
+      "slot": "P",
+      "component_id": null,
+      "function": null,
+      "document_condition": null,
+      "installed_status": "UNVERIFIED",
+      "assignment": "dash in document; not proof of unused physical socket"
+    },
+    {
+      "slot": "R",
+      "component_id": null,
+      "function": null,
+      "document_condition": null,
+      "installed_status": "UNVERIFIED",
+      "assignment": "dash in document; not proof of unused physical socket"
+    },
+    {
+      "slot": "S",
+      "component_id": null,
+      "function": null,
+      "document_condition": null,
+      "installed_status": "UNVERIFIED",
+      "assignment": "dash in document; not proof of unused physical socket"
+    }
+  ],
+  "physical_layout": {
+    "reference": "p7 perspective drawing, rows not inferred as electrical buses",
+    "front_row_near_fuses": [
+      "J",
+      "K",
+      "L",
+      "M",
+      "N"
+    ],
+    "rear_and_middle": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I"
+    ],
+    "other_slots": [
+      "O",
+      "P",
+      "R",
+      "S"
+    ]
+  },
+  "cross_references": [
+    {
+      "component": "2/13",
+      "pages": [
+        24,
+        25,
+        36,
+        37
+      ],
+      "note": "Turbo/variant research; p7 is generic and does not establish simultaneous fitment with 2/23."
+    },
+    {
+      "component": "2/23",
+      "pages": [
+        22,
+        23,
+        26,
+        27
+      ],
+      "note": "Use dedicated NA circuit and actual vehicle evidence for B230FB."
+    },
+    {
+      "component": "2/6",
+      "pages": [
+        4,
+        5,
+        6,
+        136,
+        148,
+        150
+      ],
+      "note": "15I relay identification confirms p4 cross-reference; contact switching still conditional."
+    },
+    {
+      "component": "2/8",
+      "pages": [
+        128,
+        130,
+        131
+      ],
+      "note": "Resolve AW vs M46; no assume identical wiring."
+    },
+    {
+      "component": "2/5",
+      "pages": [
+        6,
+        110,
+        112
+      ],
+      "note": "Korea explicitly listed in p7; actual installed relay variant unverified."
+    },
+    {
+      "component": "2/37",
+      "pages": [
+        4,
+        46,
+        48,
+        50,
+        54,
+        56,
+        84
+      ],
+      "note": "Lighting variants preserve separate topologies."
+    }
+  ],
+  "diagnostic_requirements": [
+    {
+      "id": "P007-D01",
+      "rule": "Slot letter, Volvo diagram ID and manufacturer part number are distinct fields."
+    },
+    {
+      "id": "P007-D02",
+      "rule": "Do not confuse engine bay RSR 2/12 and cooling fan 2/11 with central distribution unit relays."
+    },
+    {
+      "id": "P007-D03",
+      "rule": "Use variant specific circuits for 2/13 vs 2/23; p7 layout alone cannot determine the installed fuel relay."
+    },
+    {
+      "id": "P007-D04",
+      "rule": "Physical adjacency is not proof of shared feed, common ground or correlated failure."
+    }
+  ],
+  "unresolved_items": [
+    "Exact installed module part numbers, relay socket pinouts and physical connector measurements.",
+    "Relay coil resistance, contact topology and current capacity not given in p7.",
+    "Four dash-marked slots do not identify all optional hardware or vacant sockets.",
+    "Target market configuration not confirmed."
+  ],
+  "next": {
+    "printed_page": 8
+  },
+  "runtime_changes": false,
+  "vehicle_connection_approved": false
+}
