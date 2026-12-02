@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "record_id": "TP3904202-P004-R11",
+  "record_id": "TP3904202-P004-R12",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -1128,7 +1128,7 @@
       "condition": "alternate drawn branch; exact engine scope not assigned",
       "graph_eligible": false,
       "graph_exclusion_reason": "variant or conditional attachment; target configuration unresolved",
-      "note": "p12 C3:7 distinguishes turbo LH30 from Others B+/RSR pos.2 and 4; p12 C3:9 also lists RSR pos.2. No unconditional join or verified direct alternative to C2:10. Await p22–23."
+      "note": "p22 NA C3:7 B+ to fuse1; prior R5 branch junctions not an approved representation; C3:9 feeds fuel relay 2/23:2, not RSR2. Review complete p4 graph with p22."
     },
     {
       "id": "S12",
@@ -1144,7 +1144,7 @@
       "target_status": "UNVERIFIED_TOPOLOGY",
       "graph_eligible": false,
       "graph_exclusion_reason": "variant or conditional attachment; target configuration unresolved",
-      "note": "p12 C3:7 distinguishes turbo LH30 from Others B+/RSR pos.2 and 4; p12 C3:9 also lists RSR pos.2. No unconditional join or verified direct alternative to C2:10. Await p22–23."
+      "note": "p22 NA C3:7 B+ to fuse1; prior R5 branch junctions not an approved representation; C3:9 feeds fuel relay 2/23:2, not RSR2. Review complete p4 graph with p22."
     },
     {
       "id": "S13",
@@ -3339,6 +3339,22 @@
       "outcome": "PARTIAL_EVIDENCE",
       "finding": "31/10 explicitly lists distribution-unit ground rail and 15I bypass relay. This corroborates the ground allocation, not coil contact continuity or transients.",
       "evidence_locator": "p21 31/10 box"
+    },
+    {
+      "id": "P004-D06",
+      "source_page": 22,
+      "source_revision": "TP3904202-P022-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "p22 draws C3:7 BN B+ to fuse1; RSR2 and RSR4 red branches share B+; C3:9 BL-Y to 2/23:2, not 2/12:2. Turbo C2:10 remains excluded from NA. Prior assumption C3:7 and C2:10 as interchangeable branches not promoted.",
+      "evidence_locator": "N01–N03"
+    },
+    {
+      "id": "P004-D06",
+      "source_page": 23,
+      "source_revision": "TP3904202-P023-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "p23 C3:7 BN and C3:9 BL-Y lead colors corroborate p22; title/content conflict means not independent proof.",
+      "evidence_locator": "C3 lead illustration"
     }
   ]
 }
