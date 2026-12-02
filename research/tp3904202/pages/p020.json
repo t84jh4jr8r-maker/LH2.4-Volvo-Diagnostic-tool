@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "record_id": "TP3904202-P020-R2",
+  "record_id": "TP3904202-P020-R3",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -438,6 +438,22 @@
       "outcome": "PARTIAL_EVIDENCE",
       "finding": "p28 explicitly assigns LH fan pressure switch ground 31/1, turbo B200FT/B230FT/GT 31/2. This resolves fan-pressure ground allocation at document-profile level, not RSR/ABS or fitted continuity.",
       "evidence_locator": "printed p28 LH fan upper schematic"
+    },
+    {
+      "id": "P020-D03",
+      "source_page": 30,
+      "source_revision": "TP3904202-P030-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "5/1 A:2 and 4/3:10 through C2:42 use C1:24 BN-GR to 31/6. Cluster 5/1:E GN-OR goes to 4/3:13; not evidence C1:11/12 sensor return directly grounds there.",
+      "evidence_locator": "CR03"
+    },
+    {
+      "id": "P020-D03",
+      "source_page": 31,
+      "source_revision": "TP3904202-P031-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "31/6 physical attachment illustration corroborates document allocation; no actual impedance or separate ABS return path verified.",
+      "evidence_locator": "31/6 and C1 panels"
     }
   ]
 }
