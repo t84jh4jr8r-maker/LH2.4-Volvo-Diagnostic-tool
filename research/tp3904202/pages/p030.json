@@ -1,0 +1,240 @@
+{
+  "schema_version": 2,
+  "record_id": "TP3904202-P030-R0",
+  "document": {
+    "id": "TP3904202",
+    "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
+    "printed_page": 30,
+    "pdf_page_1_based": 32
+  },
+  "status": {
+    "image": "CONFIRMED",
+    "page_capture_closed": true,
+    "page_audit_complete": false,
+    "target": "DOCUMENT_PROFILE_CANDIDATE",
+    "topology_approved": false
+  },
+  "runtime_changes": false,
+  "vehicle_connection_approved": false,
+  "next": {
+    "printed_page": 31
+  },
+  "topic": "Cruise control",
+  "module": "4/3",
+  "pin_records": [
+    {
+      "pin": 1,
+      "wire": "Y-R",
+      "trace": "6/24:3",
+      "status": "DOCUMENT_OBSERVATION"
+    },
+    {
+      "pin": 2,
+      "wire": "P-SB",
+      "trace": "C2:43 C7:6; dashed C7:5 bridge to start request",
+      "status": "DOCUMENT_OBSERVATION"
+    },
+    {
+      "pin": 3,
+      "wire": "OR-SB",
+      "trace": "C2:48 C7:4 brake valve / clutch valve",
+      "status": "DOCUMENT_OBSERVATION"
+    },
+    {
+      "pin": 4,
+      "wire": "OR-W",
+      "trace": "C2:47 unnumbered connector:3 W to 3/4:3",
+      "status": "DOCUMENT_OBSERVATION"
+    },
+    {
+      "pin": 5,
+      "wire": null,
+      "trace": null,
+      "status": "NOT_DRAWN"
+    },
+    {
+      "pin": 6,
+      "wire": "BL-GR",
+      "trace": "C2:46 unnumbered connector:4 BL to 3/4:4",
+      "status": "DOCUMENT_OBSERVATION"
+    },
+    {
+      "pin": 7,
+      "wire": "BN-OR",
+      "trace": "C2:44 C155:4 brake lamp branch",
+      "status": "DOCUMENT_OBSERVATION"
+    },
+    {
+      "pin": 8,
+      "wire": null,
+      "trace": null,
+      "status": "NOT_DRAWN"
+    },
+    {
+      "pin": 9,
+      "wire": "GN-Y",
+      "trace": "6/24:2",
+      "status": "DOCUMENT_OBSERVATION"
+    },
+    {
+      "pin": 10,
+      "wire": "BN-GR",
+      "trace": "C2:42 C1:24 31/6",
+      "status": "DOCUMENT_OBSERVATION"
+    },
+    {
+      "pin": 11,
+      "wire": "BL-OR",
+      "trace": "C2:45 unnumbered connector:2 Y-R to 3/4:2; BL-R F12 branch",
+      "status": "DOCUMENT_OBSERVATION"
+    },
+    {
+      "pin": 12,
+      "wire": "OR",
+      "trace": "6/24:1",
+      "status": "DOCUMENT_OBSERVATION"
+    },
+    {
+      "pin": 13,
+      "wire": "GN-OR",
+      "trace": "C2:49 5/1:E",
+      "status": "DOCUMENT_OBSERVATION"
+    },
+    {
+      "pin": 14,
+      "wire": "Y",
+      "trace": "17/11:B2",
+      "status": "DOCUMENT_OBSERVATION"
+    }
+  ],
+  "functional_paths": [
+    {
+      "id": "CR01",
+      "topic": "Battery supply",
+      "trace": "1/1:+ R 15/1 R F2/F4 upper bridge; F4:2 GN-Y C7:2 3/9:1; 3/9:2 Y-BN C7:1 7/75:9",
+      "runtime_enabled": false,
+      "source": {
+        "printed_page": 30,
+        "region": "Battery supply"
+      }
+    },
+    {
+      "id": "CR02",
+      "topic": "Ignition supply",
+      "trace": "3/1:15R BL-R F12 upper; F12:2 BL-R junction at unnumbered switch connector:2 to C2:45 BL-OR and 3/4:2 Y-R",
+      "runtime_enabled": false,
+      "source": {
+        "printed_page": 30,
+        "region": "Ignition supply"
+      }
+    },
+    {
+      "id": "CR03",
+      "topic": "Speed and return",
+      "trace": "5/1 A:2 BN-GR C1:24 31/6; 5/1:E GN-OR C2:49 4/3:13; 4/3:10 BN-GR C2:42 C1:24 31/6",
+      "runtime_enabled": false,
+      "source": {
+        "printed_page": 30,
+        "region": "Speed and return"
+      }
+    },
+    {
+      "id": "CR04",
+      "topic": "Stalk switch",
+      "trace": "3/4:1 BL-GN via unnumbered connector:1 GR-OR C7:3 W-SB to 3/38; 3/4:2 Y-R via connector:2 C2:45 BL-OR 4/3:11; :3 W via connector:3 C2:47 OR-W 4/3:4; :4 BL via connector:4 C2:46 BL-GR 4/3:6",
+      "runtime_enabled": false,
+      "source": {
+        "printed_page": 30,
+        "region": "Stalk switch"
+      }
+    },
+    {
+      "id": "CR05",
+      "topic": "Pedal valve chain",
+      "trace": "C7:3 W-SB 3/38; dashed BL-W to 3/39 then OR-SB C7:4 or dashed OR-SB direct from 3/38 to C7:4; C7:4 OR-SB C2:48 4/3:3; variant fitment unresolved",
+      "runtime_enabled": false,
+      "source": {
+        "printed_page": 30,
+        "region": "Pedal valve chain"
+      }
+    },
+    {
+      "id": "CR06",
+      "topic": "Brake lights feedback",
+      "trace": "3/9:2 Y-BN C7:1 branches to 7/75:9 and C155:4; C155:4 BN-OR C2:44 4/3:7; dashed Y-BN to 4/16:25; 7/75:10 Y-R C1:3 10/43; :11 Y C1:4 10/50; lamp grounds SB not numbered",
+      "runtime_enabled": false,
+      "source": {
+        "printed_page": 30,
+        "region": "Brake lights feedback"
+      }
+    },
+    {
+      "id": "CR07",
+      "topic": "Start request",
+      "trace": "3/1:50 P to junction C7:5 and C166:6 P(W); C7:5/6 dashed P bridge; C7:6 P-SB C2:43 4/3:2; C166:6/:5 dashed 3/40 or P bridge; C166:5 BL-GN C2:1 C51:5 6/25:50; no AW fitment selected",
+      "runtime_enabled": false,
+      "source": {
+        "printed_page": 30,
+        "region": "Start request"
+      }
+    },
+    {
+      "id": "CR08",
+      "topic": "Actuator",
+      "trace": "4/3:1 Y-R 6/24:3; :9 GN-Y 6/24:2; :12 OR 6/24:1; internal motor/valve symbol not an electrical spec",
+      "runtime_enabled": false,
+      "source": {
+        "printed_page": 30,
+        "region": "Actuator"
+      }
+    },
+    {
+      "id": "CR09",
+      "topic": "Diagnostic",
+      "trace": "4/3:14 Y 17/11 B:2; no protocol or levels specified",
+      "runtime_enabled": false,
+      "source": {
+        "printed_page": 30,
+        "region": "Diagnostic"
+      }
+    }
+  ],
+  "switch_3_4": {
+    "condition": "ignition position II",
+    "meaning": "live connections, X marks only; blank is not physical open proof",
+    "states": {
+      "OFF": [
+        2
+      ],
+      "ON": [
+        1,
+        2
+      ],
+      "ON_SET": [
+        1,
+        2,
+        4
+      ],
+      "RESUME": [
+        1,
+        2,
+        3
+      ]
+    }
+  },
+  "unresolved_items": [
+    "Unnumbered connector ID and actual pedal/gear variant bridge fitment; p30 dashed routes preserved.",
+    "No calibrated levels, dynamic response, actuator current or diagnostic protocol.",
+    "Independent annotated segment coverage not complete."
+  ],
+  "source_conflicts": [
+    {
+      "id": "P030-C01",
+      "description": "p9 C1:24 BN-GR generic ground label; p30 C1:24 connects 31/6. This identifies document ground path only, no actual continuity."
+    },
+    {
+      "id": "P030-C02",
+      "description": "p19 C7:3 W-SB vs p31 C7:3 GR-OR on illustrated upstream side; p30 unnumbered connector and C7 transition drawn. C7:6 p19 P bridge label vs p30 P-SB output; retain side-specific observations."
+    }
+  ]
+}
