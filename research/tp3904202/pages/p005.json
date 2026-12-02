@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "record_id": "TP3904202-P005-R4",
+  "record_id": "TP3904202-P005-R5",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -811,6 +811,22 @@
       "outcome": "PARTIAL_EVIDENCE",
       "finding": "Turbo 2/13:5 feeds F11 input/main pump and separate C3:8 HO2S branch; unlike NA F11 output heater. No inferred fuse rating/current.",
       "evidence_locator": "T05"
+    },
+    {
+      "id": "P005-D03",
+      "source_page": 28,
+      "source_revision": "TP3904202-P028-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "p28 battery-positive dedicated fused lead GR to splice, R to 2/11:1A; no fuse number/rating shown. 6/29 motor returns via 31/64, not pressure-switch ground. Main fuse value remains unverified.",
+      "evidence_locator": "printed p28 LH fan upper schematic"
+    },
+    {
+      "id": "P005-D02",
+      "source_page": 28,
+      "source_revision": "TP3904202-P028-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "Fan has dedicated B+ feed in p28, no numbered fuse association proven. Battery feed/return shared upstream may affect other loads; magnitude unmeasured.",
+      "evidence_locator": "printed p28 LH fan upper schematic"
     }
   ]
 }
