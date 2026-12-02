@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "record_id": "TP3904202-P034-R0",
+  "record_id": "TP3904202-P034-R1",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -558,5 +558,71 @@
     "printed_page": 35
   },
   "runtime_changes": false,
-  "vehicle_connection_approved": false
+  "vehicle_connection_approved": false,
+  "deferred_reaudit": [
+    {
+      "id": "P034-D01",
+      "source_page": 36,
+      "source_revision": "TP3904202-P036-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "Same C156:1 R→EZK10, :2 BL→EZK23, :3 SB→EZK11 as NA. Shield depiction corroborated; actual sensor type, polarity, amplitude and loading limits unverified.",
+      "evidence_locator": "Z06"
+    },
+    {
+      "id": "P034-D01",
+      "source_page": 37,
+      "source_revision": "TP3904202-P037-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "R1/BL2/SB3 physical illustration agrees with p35/p36; connector orientation not established.",
+      "evidence_locator": "C156 panel"
+    },
+    {
+      "id": "P034-D02",
+      "source_page": 36,
+      "source_revision": "TP3904202-P036-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "Turbo amplifier terminal3 explicitly GR, shield-related; 5 GR separate control. p34 NA color ambiguity not silently corrected; p35 physical GR label now corroborated by comparison.",
+      "evidence_locator": "Z05"
+    },
+    {
+      "id": "P034-D03",
+      "source_page": 36,
+      "source_revision": "TP3904202-P036-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "Turbo coil15 supply through RSR3/C132:5 differs from NA C3:6/15R. Coil1 R-W remains amplifier1 and tach branch; p36 exact offpage tach pin numeral not printed.",
+      "evidence_locator": "Z03"
+    },
+    {
+      "id": "P034-D04",
+      "source_page": 36,
+      "source_revision": "TP3904202-P036-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "Knock sensor C132:6 GN→EZK13 and :7 SB→EZK12 repeated in turbo. No physical sensitivity or shield termination continuity.",
+      "evidence_locator": "Z07"
+    },
+    {
+      "id": "P034-D05",
+      "source_page": 36,
+      "source_revision": "TP3904202-P036-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "All four EZK-LH links and diagram arrow directions corroborated in turbo; no actual signal payload or timing inferred.",
+      "evidence_locator": "Z09"
+    },
+    {
+      "id": "P034-D06",
+      "source_page": 36,
+      "source_revision": "TP3904202-P036-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "Turbo EZK5 C2:32 BN(BN-W) differs from NA C2:9; common EZK6 BL via C2:28. Fuse port and physical electrical thresholds remain open.",
+      "evidence_locator": "Z01,Z04"
+    },
+    {
+      "id": "P034-D07",
+      "source_page": 36,
+      "source_revision": "TP3904202-P036-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "31/32 amplifier/TPS return and 31/33 EZK20 shown separately again; CPS11/knock12 and shield path not collapsed.",
+      "evidence_locator": "Z05,Z07,Z10"
+    }
+  ]
 }
