@@ -97,7 +97,15 @@
       ],
       "requirement": "Diagram cross-reference",
       "status": "OPEN",
-      "reviews": []
+      "reviews": [
+        {
+          "source_page": 12,
+          "source_revision": "TP3904202-P012-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C3 rows 38/41 name rear door central locking, not the complete p138 example.",
+          "evidence_locator": "p12 rows 38,41"
+        }
+      ]
     },
     {
       "id": "P002-D03",
@@ -121,7 +129,15 @@
       ],
       "requirement": "Circuit-specific topology",
       "status": "OPEN",
-      "reviews": []
+      "reviews": [
+        {
+          "source_page": 12,
+          "source_revision": "TP3904202-P012-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No shield termination or ground topology on this connector table.",
+          "evidence_locator": "p12 full table"
+        }
+      ]
     },
     {
       "id": "P003-D01",
@@ -136,7 +152,15 @@
       ],
       "requirement": "Physical diagram cross-reference",
       "status": "OPEN",
-      "reviews": []
+      "reviews": [
+        {
+          "source_page": 12,
+          "source_revision": "TP3904202-P012-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C3 central locking rows do not identify p139 full physical example.",
+          "evidence_locator": "p12 rows 38,41"
+        }
+      ]
     },
     {
       "id": "P003-D02",
@@ -175,6 +199,13 @@
           "evidence_locator": "p10 heading, connector diagram and 53-row table",
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p10 identifies C2 position only in a REX-I comparison profile; does not establish actual target fitment."
+        },
+        {
+          "source_page": 12,
+          "source_revision": "TP3904202-P012-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Location and petrol profile are documented but actual target harness/options are not verified.",
+          "evidence_locator": "p12 captions and heading"
         }
       ]
     },
@@ -380,6 +411,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C2 pin 1 starter terminal 50 only; no contact resistance, thresholds or crank transients.",
           "evidence_locator": "p11 row 1"
+        },
+        {
+          "source_page": 12,
+          "source_revision": "TP3904202-P012-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Coil terminal 15 and LH endpoints are not switch resistance or crank transient data.",
+          "evidence_locator": "p12 rows 6,9"
         }
       ]
     },
@@ -434,6 +472,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Engine options and relay references in connector table do not establish installed equipment or physical orientation.",
           "evidence_locator": "p11 columns and rows 9–10"
+        },
+        {
+          "source_page": 12,
+          "source_revision": "TP3904202-P012-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Conditional relay and coil labels do not establish fitted hardware or connector orientation.",
+          "evidence_locator": "p12 rows 6,7,9"
         }
       ]
     },
@@ -515,6 +560,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p11 turbo-specific engine bay relay references do not establish target installed central relay part numbers or socket pinout.",
           "evidence_locator": "p11 rows 10,33"
+        },
+        {
+          "source_page": 12,
+          "source_revision": "TP3904202-P012-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Engine bay RSR endpoint references do not resolve installed central relay part numbers or socket mapping.",
+          "evidence_locator": "p12 rows 7,9"
         }
       ]
     },
@@ -641,6 +693,13 @@
           "evidence_locator": "p10 heading, connector diagram and 53-row table",
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Harness type illustrated, but target body/market equipment not established."
+        },
+        {
+          "source_page": 12,
+          "source_revision": "TP3904202-P012-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Petrol engine scope does not establish actual target body or market harness.",
+          "evidence_locator": "p12 heading"
         }
       ]
     },
@@ -690,6 +749,14 @@
           "rationale": "B230FB included in EZK C2 table, separate from diesel and REX-I; wire gauge and installed bundle remain open.",
           "evidence_locator": "p11 heading and both profile columns",
           "origin_review_commit": "66fc082283f89849d992246363970dd36cc3f665"
+        },
+        {
+          "source_page": 12,
+          "source_revision": "TP3904202-P012-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "C3 right A-post, 53-pin, separate 1–25 right wheel housing and 26–53 sill harness interfaces established; installed wire gauge and shielding still open.",
+          "evidence_locator": "p12 connector illustration and captions",
+          "origin_review_commit": "42d76614edccd1e682a399d919917e1c578f5d05"
         }
       ]
     },
@@ -821,7 +888,15 @@
       ],
       "requirement": "Ground ID and continuity",
       "status": "OPEN",
-      "reviews": []
+      "reviews": [
+        {
+          "source_page": 12,
+          "source_revision": "TP3904202-P012-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Right A-post C3 table does not establish C1:24 ground identity or continuity.",
+          "evidence_locator": "p12 full table"
+        }
+      ]
     },
     {
       "id": "P009-D06",
@@ -845,7 +920,15 @@
       ],
       "requirement": "Topology and actual current",
       "status": "OPEN",
-      "reviews": []
+      "reviews": [
+        {
+          "source_page": 12,
+          "source_revision": "TP3904202-P012-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C3 rear window lift pins 50/51/53 are a different connector; do not resolve C1 loads or currents.",
+          "evidence_locator": "p12 rows 50,51,53"
+        }
+      ]
     },
     {
       "id": "P009-D07",
@@ -877,7 +960,15 @@
       ],
       "requirement": "Preserve body/market alternatives",
       "status": "OPEN",
-      "reviews": []
+      "reviews": [
+        {
+          "source_page": 12,
+          "source_revision": "TP3904202-P012-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C3 rear door and central locking labels are not evidence of C1 pin variants.",
+          "evidence_locator": "p12 rows 29,35,36,38,41"
+        }
+      ]
     },
     {
       "id": "P009-D08",
@@ -949,6 +1040,14 @@
           "rationale": "C2:10 is explicitly turbo-only; C3:7 and NA path still pending.",
           "evidence_locator": "p11 EZK row 10",
           "origin_review_commit": "f74c883f9727f6bce4c8b6f467da963a36a9ac38"
+        },
+        {
+          "source_page": 12,
+          "source_revision": "TP3904202-P012-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "C3:7 Others lists B+ and RSR pos.2 and 4; turbo lists LH30. C3:9 also lists RSR pos.2. Do not join these nets. Need p22/23 target diagram.",
+          "evidence_locator": "p12 rows 7,9",
+          "origin_review_commit": "3de5372dc62dd0faad7c6d6a5e407c02f5466718"
         }
       ]
     },
@@ -1081,6 +1180,126 @@
         "C2"
       ],
       "requirement": "Physical verification only; dash not proof of vacant cavity",
+      "status": "OPEN",
+      "reviews": []
+    },
+    {
+      "id": "P012-D01",
+      "origin_page": 12,
+      "issue": "C3:7 and C3:9 apparent RSR terminal 2 overlap; identify target topology",
+      "trigger_pages": [
+        22,
+        23,
+        24,
+        25,
+        28,
+        29
+      ],
+      "external_triggers": [
+        "BENCH"
+      ],
+      "watch_terms": [
+        "C3",
+        "2/12",
+        "RSR"
+      ],
+      "requirement": "Resolve source labels and distinct wires; never join B+ and switched supply by text alone.",
+      "status": "OPEN",
+      "reviews": []
+    },
+    {
+      "id": "P012-D02",
+      "origin_page": 12,
+      "issue": "C3:6 and C3:24 LH12 diagnostic path vs coil15; C3:5/7 LH30 engine variant",
+      "trigger_pages": [
+        22,
+        23,
+        24,
+        25,
+        34,
+        35,
+        98,
+        99
+      ],
+      "external_triggers": [],
+      "watch_terms": [
+        "C3",
+        "OBD"
+      ],
+      "requirement": "Trace variant-specific endpoints and record signal direction only with source.",
+      "status": "OPEN",
+      "reviews": []
+    },
+    {
+      "id": "P012-D03",
+      "origin_page": 12,
+      "issue": "C3 pins 12 and 30 multiple wire color labels; national/engine conditions at 15/17",
+      "trigger_pages": [
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        46,
+        54,
+        56,
+        90,
+        92,
+        94,
+        136,
+        138
+      ],
+      "external_triggers": [
+        "VEHICLE"
+      ],
+      "watch_terms": [
+        "C3"
+      ],
+      "requirement": "Do not select an individual conductor without source.",
+      "status": "OPEN",
+      "reviews": []
+    },
+    {
+      "id": "P012-D04",
+      "origin_page": 12,
+      "issue": "C3 physical orientation, fitment, continuity and safe electrical limits",
+      "trigger_pages": [],
+      "external_triggers": [
+        "VEHICLE",
+        "BENCH"
+      ],
+      "watch_terms": [
+        "C3"
+      ],
+      "requirement": "No live probing or voltage limits inferred.",
+      "status": "OPEN",
+      "reviews": []
+    },
+    {
+      "id": "P012-D05",
+      "origin_page": 12,
+      "issue": "C3 LH endpoints, IAC, MAF and HO2S heater shared context",
+      "trigger_pages": [
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        34,
+        35
+      ],
+      "external_triggers": [
+        "BENCH"
+      ],
+      "watch_terms": [
+        "C3",
+        "IAC",
+        "MAF",
+        "HO2S"
+      ],
+      "requirement": "Map conditional branch topology and measured behavior separately.",
       "status": "OPEN",
       "reviews": []
     }
