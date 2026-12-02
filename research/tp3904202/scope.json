@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "decision": "OWNER_AUTHORIZED",
+  "primary_target": "1994 B230FB LH2.4 EZ116K AW",
+  "include": [
+    "B230F",
+    "B230FB",
+    "B230FD",
+    "B230G",
+    "B230FT",
+    "B230GT"
+  ],
+  "include_rule": "All documented B230 variants equipped with LH2.4/EZ116K, including naturally aspirated and turbo; shared chassis, electrical loads, harnesses and equipment variants retained. Shared B200 entries retained only where part of same B230 diagram; no independent B200-only research required.",
+  "exclude": [
+    "D24/D24TIC diesel-specific circuits",
+    "Regina MFI",
+    "REX-I DI"
+  ],
+  "mixed_pages": "Extract only in-scope or shared portions. Record excluded sections/page as intentional skip, not verified. Existing historical records retained but excluded from target graph. Review unresolved ledger items according to scope; no automatic vehicle approval.",
+  "deferred_policy": "Review all due source-page and identifier matches, log scope-based exclusions explicitly; update earlier pages if in-scope evidence changes them."
+}
