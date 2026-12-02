@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "record_id": "TP3904202-P004-R10",
+  "record_id": "TP3904202-P004-R11",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -3331,6 +3331,14 @@
       "outcome": "PARTIAL_EVIDENCE",
       "evidence_locator": "p12 C3 rows 7 and 9; p11 C2 row 10",
       "finding": "C3:7 BN is LH pos.30 for turbo, but Others lists B+ and radio interference suppression relay pos.2 and 4. C3:9 BL-Y separately lists relay pos.2 (not FT/GT). Preserve apparent duplicate terminal label as unresolved; do not electrically join B+ and BL-Y. p22–23 needed for target path and interpretation."
+    },
+    {
+      "id": "P004-D04",
+      "source_page": 21,
+      "source_revision": "TP3904202-P021-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "31/10 explicitly lists distribution-unit ground rail and 15I bypass relay. This corroborates the ground allocation, not coil contact continuity or transients.",
+      "evidence_locator": "p21 31/10 box"
     }
   ]
 }
