@@ -168,7 +168,15 @@
       ],
       "requirement": "Actual fitment",
       "status": "OPEN",
-      "reviews": []
+      "reviews": [
+        {
+          "source_page": 10,
+          "source_revision": "TP3904202-P010-R0",
+          "evidence_locator": "p10 heading, connector diagram and 53-row table",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p10 identifies C2 position only in a REX-I comparison profile; does not establish actual target fitment."
+        }
+      ]
     },
     {
       "id": "P004-D01",
@@ -358,7 +366,15 @@
       ],
       "requirement": "Separate static and dynamic properties",
       "status": "OPEN",
-      "reviews": []
+      "reviews": [
+        {
+          "source_page": 10,
+          "source_revision": "TP3904202-P010-R0",
+          "evidence_locator": "p10 heading, connector diagram and 53-row table",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Starter terminal 50 label, no switch resistance, thresholds or transient information."
+        }
+      ]
     },
     {
       "id": "P006-D02",
@@ -437,7 +453,15 @@
       ],
       "requirement": "AW schematic",
       "status": "OPEN",
-      "reviews": []
+      "reviews": [
+        {
+          "source_page": 10,
+          "source_revision": "TP3904202-P010-R0",
+          "evidence_locator": "p10 heading, connector diagram and 53-row table",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Starter terminal 50 label, no AW inhibitor path or crankshaft rotation evidence."
+        }
+      ]
     },
     {
       "id": "P007-D01",
@@ -580,7 +604,15 @@
       ],
       "requirement": "Actual fitment",
       "status": "OPEN",
-      "reviews": []
+      "reviews": [
+        {
+          "source_page": 10,
+          "source_revision": "TP3904202-P010-R0",
+          "evidence_locator": "p10 heading, connector diagram and 53-row table",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Harness type illustrated, but target body/market equipment not established."
+        }
+      ]
     },
     {
       "id": "P008-D02",
@@ -611,8 +643,17 @@
         "shield"
       ],
       "requirement": "Separate connector records from actual harness",
-      "status": "OPEN",
-      "reviews": []
+      "status": "PARTIAL",
+      "reviews": [
+        {
+          "source_page": 10,
+          "source_revision": "TP3904202-P010-R0",
+          "evidence_locator": "p10 heading, connector diagram and 53-row table",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "C2 53-pin black connector and instrument-panel/left-wheel-housing harness interface identified; exact target pin assignment awaits p11.",
+          "origin_review_commit": "acb2163ba1032319770b5b556658226a73b815a9"
+        }
+      ]
     },
     {
       "id": "P008-D03",
@@ -813,6 +854,25 @@
         "C1"
       ],
       "requirement": "Review any later explicit C1 occurrence and physical requirements",
+      "status": "OPEN",
+      "reviews": []
+    },
+    {
+      "id": "P010-D01",
+      "origin_page": 10,
+      "issue": "C2 profile separation and connector viewing orientation",
+      "trigger_pages": [
+        11,
+        18,
+        19
+      ],
+      "external_triggers": [
+        "VEHICLE"
+      ],
+      "watch_terms": [
+        "C2"
+      ],
+      "requirement": "Do not merge REX-I with B230FB/EZK; actual orientation and fitment require corroboration",
       "status": "OPEN",
       "reviews": []
     }
