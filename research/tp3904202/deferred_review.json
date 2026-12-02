@@ -104,6 +104,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C3 rows 38/41 name rear door central locking, not the complete p138 example.",
           "evidence_locator": "p12 rows 38,41"
+        },
+        {
+          "source_page": 13,
+          "source_revision": "TP3904202-P013-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C3 comparison sill labels do not establish complete central locking circuit",
+          "evidence_locator": "p13 lower C3 table; diesel upper section excluded"
         }
       ]
     },
@@ -128,7 +135,7 @@
         "ground"
       ],
       "requirement": "Circuit-specific topology",
-      "status": "OPEN",
+      "status": "PARTIAL",
       "reviews": [
         {
           "source_page": 12,
@@ -136,6 +143,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No shield termination or ground topology on this connector table.",
           "evidence_locator": "p12 full table"
+        },
+        {
+          "source_page": 14,
+          "source_revision": "TP3904202-P014-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "C51:3 and C132:2/6/7 provide separate ground and knock endpoints, no shield termination proof",
+          "evidence_locator": "p14 C50/C51/C132 profile tables",
+          "origin_review_commit": "0c37bb0f22c597924d056ac7171d09604d93d9b5"
         }
       ]
     },
@@ -159,6 +174,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C3 central locking rows do not identify p139 full physical example.",
           "evidence_locator": "p12 rows 38,41"
+        },
+        {
+          "source_page": 13,
+          "source_revision": "TP3904202-P013-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No p139 physical layout",
+          "evidence_locator": "p13 lower C3 table; diesel upper section excluded"
         }
       ]
     },
@@ -206,6 +228,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Location and petrol profile are documented but actual target harness/options are not verified.",
           "evidence_locator": "p12 captions and heading"
+        },
+        {
+          "source_page": 13,
+          "source_revision": "TP3904202-P013-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No target installed fitment evidence",
+          "evidence_locator": "p13 lower C3 table; diesel upper section excluded"
         }
       ]
     },
@@ -418,6 +447,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Coil terminal 15 and LH endpoints are not switch resistance or crank transient data.",
           "evidence_locator": "p12 rows 6,9"
+        },
+        {
+          "source_page": 13,
+          "source_revision": "TP3904202-P013-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No ignition switch electrical behavior",
+          "evidence_locator": "p13 lower C3 table; diesel upper section excluded"
+        },
+        {
+          "source_page": 14,
+          "source_revision": "TP3904202-P014-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Starter terminal 50 listed, no switch resistance or transient data",
+          "evidence_locator": "p14 C50/C51/C132 profile tables"
         }
       ]
     },
@@ -527,6 +570,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C2 pin 1 starter request identified but no AW inhibitor path or actual crank rotation.",
           "evidence_locator": "p11 row 1"
+        },
+        {
+          "source_page": 14,
+          "source_revision": "TP3904202-P014-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Starter terminal 50 listed, no AW inhibitor or rotation evidence",
+          "evidence_locator": "p14 C50/C51/C132 profile tables"
         }
       ]
     },
@@ -700,6 +750,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Petrol engine scope does not establish actual target body or market harness.",
           "evidence_locator": "p12 heading"
+        },
+        {
+          "source_page": 13,
+          "source_revision": "TP3904202-P013-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No target body or market selection",
+          "evidence_locator": "p13 lower C3 table; diesel upper section excluded"
         }
       ]
     },
@@ -757,6 +814,21 @@
           "rationale": "C3 right A-post, 53-pin, separate 1–25 right wheel housing and 26–53 sill harness interfaces established; installed wire gauge and shielding still open.",
           "evidence_locator": "p12 connector illustration and captions",
           "origin_review_commit": "42d76614edccd1e682a399d919917e1c578f5d05"
+        },
+        {
+          "source_page": 13,
+          "source_revision": "TP3904202-P013-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No additional target harness routing beyond p12; upper diesel excluded",
+          "evidence_locator": "p13 lower C3 table; diesel upper section excluded"
+        },
+        {
+          "source_page": 14,
+          "source_revision": "TP3904202-P014-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "Three left suspension tower connector tables in NA and turbo profiles, no actual bundle or gauge proof",
+          "evidence_locator": "p14 C50/C51/C132 profile tables",
+          "origin_review_commit": "0314ac5ca61ee5899c0469acfed0a79a067511e6"
         }
       ]
     },
@@ -895,6 +967,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Right A-post C3 table does not establish C1:24 ground identity or continuity.",
           "evidence_locator": "p12 full table"
+        },
+        {
+          "source_page": 14,
+          "source_revision": "TP3904202-P014-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No C1:24 ground evidence",
+          "evidence_locator": "p14 C50/C51/C132 profile tables"
         }
       ]
     },
@@ -927,6 +1006,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C3 rear window lift pins 50/51/53 are a different connector; do not resolve C1 loads or currents.",
           "evidence_locator": "p12 rows 50,51,53"
+        },
+        {
+          "source_page": 13,
+          "source_revision": "TP3904202-P013-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C3 comparison only, not C1 load behavior",
+          "evidence_locator": "p13 lower C3 table; diesel upper section excluded"
         }
       ]
     },
@@ -967,6 +1053,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C3 rear door and central locking labels are not evidence of C1 pin variants.",
           "evidence_locator": "p12 rows 29,35,36,38,41"
+        },
+        {
+          "source_page": 13,
+          "source_revision": "TP3904202-P013-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C3 comparison only, not C1 pin variants",
+          "evidence_locator": "p13 lower C3 table; diesel upper section excluded"
         }
       ]
     },
@@ -1048,6 +1141,13 @@
           "rationale": "C3:7 Others lists B+ and RSR pos.2 and 4; turbo lists LH30. C3:9 also lists RSR pos.2. Do not join these nets. Need p22/23 target diagram.",
           "evidence_locator": "p12 rows 7,9",
           "origin_review_commit": "3de5372dc62dd0faad7c6d6a5e407c02f5466718"
+        },
+        {
+          "source_page": 13,
+          "source_revision": "TP3904202-P013-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Diesel-specific upper section intentionally excluded",
+          "evidence_locator": "p13 lower C3 table; diesel upper section excluded"
         }
       ]
     },
@@ -1096,8 +1196,17 @@
         "C2"
       ],
       "requirement": "Separate instrument sender from engine-management ECT",
-      "status": "OPEN",
-      "reviews": []
+      "status": "PARTIAL",
+      "reviews": [
+        {
+          "source_page": 14,
+          "source_revision": "TP3904202-P014-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "C51:1/8 ECT labels vs :7 fuel/ignition ECT; trace exact sensor and ECU/cluster path later",
+          "evidence_locator": "p14 C50/C51/C132 profile tables",
+          "origin_review_commit": "6371e7bfeadda56a25974d7d40b151b6163b75e2"
+        }
+      ]
     },
     {
       "id": "P011-D03",
@@ -1120,8 +1229,17 @@
         "starter"
       ],
       "requirement": "Trace each circuit, do not infer voltages or currents",
-      "status": "OPEN",
-      "reviews": []
+      "status": "PARTIAL",
+      "reviews": [
+        {
+          "source_page": 14,
+          "source_revision": "TP3904202-P014-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "C51:4/5 and C132:1/2 match selected source labels; exact circuit and levels unverified",
+          "evidence_locator": "p14 C50/C51/C132 profile tables",
+          "origin_review_commit": "6371e7bfeadda56a25974d7d40b151b6163b75e2"
+        }
+      ]
     },
     {
       "id": "P011-D04",
@@ -1205,7 +1323,15 @@
       ],
       "requirement": "Resolve source labels and distinct wires; never join B+ and switched supply by text alone.",
       "status": "OPEN",
-      "reviews": []
+      "reviews": [
+        {
+          "source_page": 13,
+          "source_revision": "TP3904202-P013-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Diesel-specific upper section intentionally excluded",
+          "evidence_locator": "p13 lower C3 table; diesel upper section excluded"
+        }
+      ]
     },
     {
       "id": "P012-D02",
@@ -1228,7 +1354,15 @@
       ],
       "requirement": "Trace variant-specific endpoints and record signal direction only with source.",
       "status": "OPEN",
-      "reviews": []
+      "reviews": [
+        {
+          "source_page": 13,
+          "source_revision": "TP3904202-P013-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Diesel-specific upper section intentionally excluded",
+          "evidence_locator": "p13 lower C3 table; diesel upper section excluded"
+        }
+      ]
     },
     {
       "id": "P012-D03",
@@ -1257,8 +1391,17 @@
         "C3"
       ],
       "requirement": "Do not select an individual conductor without source.",
-      "status": "OPEN",
-      "reviews": []
+      "status": "PARTIAL",
+      "reviews": [
+        {
+          "source_page": 13,
+          "source_revision": "TP3904202-P013-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "Row 30 lower comparison only BL-SB; do not override petrol multiple color list",
+          "evidence_locator": "p13 lower C3 table; diesel upper section excluded",
+          "origin_review_commit": "b27af88980738df55fcb8c179a5b3f946a28bbc4"
+        }
+      ]
     },
     {
       "id": "P012-D04",
@@ -1274,7 +1417,15 @@
       ],
       "requirement": "No live probing or voltage limits inferred.",
       "status": "OPEN",
-      "reviews": []
+      "reviews": [
+        {
+          "source_page": 13,
+          "source_revision": "TP3904202-P013-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No actual target connector orientation or continuity",
+          "evidence_locator": "p13 lower C3 table; diesel upper section excluded"
+        }
+      ]
     },
     {
       "id": "P012-D05",
@@ -1300,8 +1451,171 @@
         "HO2S"
       ],
       "requirement": "Map conditional branch topology and measured behavior separately.",
+      "status": "PARTIAL",
+      "reviews": [
+        {
+          "source_page": 13,
+          "source_revision": "TP3904202-P013-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Diesel-specific upper section intentionally excluded",
+          "evidence_locator": "p13 lower C3 table; diesel upper section excluded"
+        },
+        {
+          "source_page": 14,
+          "source_revision": "TP3904202-P014-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "C50:7 and C132:5 document LH25 and MAF1 endpoints, not verified C3 supply net",
+          "evidence_locator": "p14 C50/C51/C132 profile tables",
+          "origin_review_commit": "b27af88980738df55fcb8c179a5b3f946a28bbc4"
+        }
+      ]
+    },
+    {
+      "id": "P014-D01",
+      "origin_page": 14,
+      "issue": "C51 ECT :1/:8 versus fuel/ignition :7; sensor identity and endpoints",
+      "trigger_pages": [
+        17,
+        22,
+        23,
+        24,
+        25,
+        34,
+        35,
+        36,
+        37,
+        114,
+        115
+      ],
+      "external_triggers": [
+        "BENCH"
+      ],
+      "watch_terms": [
+        "C51",
+        "ECT"
+      ],
+      "requirement": "Use in-scope LH/EZK document evidence, preserve variants; physical claims require measurement.",
+      "status": "OPEN",
+      "reviews": []
+    },
+    {
+      "id": "P014-D02",
+      "origin_page": 14,
+      "issue": "C51 EZK20 ground and C132 amplifier/knock sensor ground/shield distinctions",
+      "trigger_pages": [
+        20,
+        21,
+        22,
+        23,
+        34,
+        35,
+        36,
+        37
+      ],
+      "external_triggers": [
+        "BENCH"
+      ],
+      "watch_terms": [
+        "C51",
+        "C132",
+        "ground",
+        "Knock sensor"
+      ],
+      "requirement": "Use in-scope LH/EZK document evidence, preserve variants; physical claims require measurement.",
+      "status": "OPEN",
+      "reviews": []
+    },
+    {
+      "id": "P014-D03",
+      "origin_page": 14,
+      "issue": "C50:6 C55 4-pin as printed; reconcile actual connector profile",
+      "trigger_pages": [
+        16,
+        17,
+        22,
+        23,
+        24,
+        25
+      ],
+      "external_triggers": [],
+      "watch_terms": [
+        "C50",
+        "C55"
+      ],
+      "requirement": "Use in-scope LH/EZK document evidence, preserve variants; physical claims require measurement.",
+      "status": "OPEN",
+      "reviews": []
+    },
+    {
+      "id": "P014-D04",
+      "origin_page": 14,
+      "issue": "C132 EGR row 3/4 condition ambiguity and FD/California fitment",
+      "trigger_pages": [
+        34,
+        35,
+        36,
+        37,
+        162,
+        163
+      ],
+      "external_triggers": [
+        "VEHICLE"
+      ],
+      "watch_terms": [
+        "C132",
+        "EGR"
+      ],
+      "requirement": "Use in-scope LH/EZK document evidence, preserve variants; physical claims require measurement.",
+      "status": "OPEN",
+      "reviews": []
+    },
+    {
+      "id": "P014-D05",
+      "origin_page": 14,
+      "issue": "C50 NA C137 mapping vs turbo injector routes, C132 NA MAF vs turbo coil15",
+      "trigger_pages": [
+        16,
+        17,
+        22,
+        23,
+        24,
+        25,
+        34,
+        35,
+        36,
+        37
+      ],
+      "external_triggers": [
+        "VEHICLE"
+      ],
+      "watch_terms": [
+        "C50",
+        "C137",
+        "C132"
+      ],
+      "requirement": "Use in-scope LH/EZK document evidence, preserve variants; physical claims require measurement.",
+      "status": "OPEN",
+      "reviews": []
+    },
+    {
+      "id": "P014-D06",
+      "origin_page": 14,
+      "issue": "Connector orientation, actual electrical levels and continuity",
+      "trigger_pages": [],
+      "external_triggers": [
+        "BENCH",
+        "VEHICLE"
+      ],
+      "watch_terms": [
+        "C50",
+        "C51",
+        "C132"
+      ],
+      "requirement": "Use in-scope LH/EZK document evidence, preserve variants; physical claims require measurement.",
       "status": "OPEN",
       "reviews": []
     }
-  ]
+  ],
+  "scope_reference": "scope.json",
+  "scope_note": "Existing excluded-profile historical notes are retained as evidence provenance, but excluded-only circuits do not create target topology; future reviews use B230 LH/EZK or shared-body evidence only."
 }
