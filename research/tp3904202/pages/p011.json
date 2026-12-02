@@ -1,0 +1,1632 @@
+{
+  "schema_version": 1,
+  "record_id": "TP3904202-P011-R0",
+  "document": {
+    "id": "TP3904202",
+    "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
+    "pdf_page_1_based": 13,
+    "printed_page": 11
+  },
+  "topic": "C2 connector EZK and D24/D24TIC profiles",
+  "status": {
+    "image": "CONFIRMED",
+    "page_audit_complete": true,
+    "target": "UNVERIFIED",
+    "scope": "53 table rows per profile, 106 total; document transcription with ambiguous printed color field preserved; no target runtime pinmap"
+  },
+  "connector": {
+    "id": "C2",
+    "color": "black",
+    "cavities": 53,
+    "location": "left A-post",
+    "harnesses": [
+      "instrument panel",
+      "left wheel housing"
+    ],
+    "orientation_reference": 10
+  },
+  "profiles": [
+    {
+      "id": "EZK_DI",
+      "printed_heading": "B200F/FT, B230F/FB/FD/G/FT/GT-EZK (DI)",
+      "pins": [
+        {
+          "pin": 1,
+          "wire_color_field": "BL-GN",
+          "functions": [
+            "Starter motor 50"
+          ],
+          "assignment": "DOCUMENT_LISTED",
+          "target_status": "DOCUMENT_PROFILE_CANDIDATE",
+          "source": {
+            "printed_page": 11,
+            "column": "EZK_DI",
+            "table_row": 1
+          }
+        },
+        {
+          "pin": 2,
+          "wire_color_field": "BL-W",
+          "functions": [
+            "High beam, left"
+          ],
+          "assignment": "DOCUMENT_LISTED",
+          "target_status": "DOCUMENT_PROFILE_CANDIDATE",
+          "source": {
+            "printed_page": 11,
+            "column": "EZK_DI",
+            "table_row": 2
+          }
+        },
+        {
+          "pin": 3,
+          "wire_color_field": "GN",
+          "functions": [
+            "Low beam, left",
+            "GN-BN: Beam width control (Germany)"
+          ],
+          "assignment": "DOCUMENT_LISTED",
+          "target_status": "DOCUMENT_PROFILE_CANDIDATE",
+          "source": {
+            "printed_page": 11,
+            "column": "EZK_DI",
+            "table_row": 3
+          }
+        },
+        {
+          "pin": 4,
+          "wire_color_field": "Y",
+          "functions": [
+            "Horn +",
+            "Windshield wiper motor pos. 1",
+            "Headlight wiper motor (not USA/CDN)"
+          ],
+          "assignment": "DOCUMENT_LISTED",
+          "target_status": "DOCUMENT_PROFILE_CANDIDATE",
+          "source": {
+            "printed_page": 11,
+            "column": "EZK_DI",
+            "table_row": 4
+          }
+        },
+        {
+          "pin": 5,
+          "wire_color_field": "GR",
+          "functions": [
+            "Windshield wiper motor pos. 2"
+          ],
+          "assignment": "DOCUMENT_LISTED",
+          "target_status": "DOCUMENT_PROFILE_CANDIDATE",
+          "source": {
+            "printed_page": 11,
+            "column": "EZK_DI",
+            "table_row": 5
+          }
+        },
+        {
+          "pin": 6,
+          "wire_color_field": "GN-W",
+          "functions": [
+            "Windshield wiper motor pos. 3"
+          ],
+          "assignment": "DOCUMENT_LISTED",
+          "target_status": "DOCUMENT_PROFILE_CANDIDATE",
+          "source": {
+            "printed_page": 11,
+            "column": "EZK_DI",
+            "table_row": 6
+          }
+        },
+        {
+          "pin": 7,
+          "wire_color_field": "OR",
+          "functions": [
+            "Windshield wiper motor pos. 4"
+          ],
+          "assignment": "DOCUMENT_LISTED",
+          "target_status": "DOCUMENT_PROFILE_CANDIDATE",
+          "source": {
+            "printed_page": 11,
+            "column": "EZK_DI",
+            "table_row": 7
+          }
+        },
+        {
+          "pin": 8,
+          "wire_color_field": "W-SB",
+          "functions": [
+            "Front foglights"
+          ],
+          "assignment": "DOCUMENT_LISTED",
+          "target_status": "DOCUMENT_PROFILE_CANDIDATE",
+          "source": {
+            "printed_page": 11,
+            "column": "EZK_DI",
+            "table_row": 8
+          }
+        },
+        {
+          "pin": 9,
+          "wire_color_field": "BL; BN",
+          "functions": [
+            "Control module EZK (DI) pos. 5 (not FT/GT)",
+            "Second BN color printed without separate function; applicability unresolved"
+          ],
+          "assignment": "DOCUMENT_LISTED",
+          "target_status": "DOCUMENT_PROFILE_CANDIDATE",
+          "source": {
+            "printed_page": 11,
+            "column": "EZK_DI",
+            "table_row": 9
+          }
+        },
+        {
+          "pin": 10,
+          "wire_color_field": "BN",
+          "functions": [
+            "B200FT, B230FT/GT only: Battery +",
+            "Relay, radio interference suppression pos. 4"
+          ],
+          "assignment": "DOCUMENT_LISTED",
+          "target_status": "EXCLUDED_TARGET_ENGINE",
+          "source": {
+            "printed_page": 11,
+            "column": "EZK_DI",
+            "table_row": 10
+          }
+        },
+        {
+          "pin": 11,
+          "wire_color_field": "GR-OR",
+          "functions": [
+            "OBD socket B pos. 5"
+          ],
+          "assignment": "DOCUMENT_LISTED",
+          "target_status": "DOCUMENT_PROFILE_CANDIDATE",
+          "source": {
+            "printed_page": 11,
+            "column": "EZK_DI",
+            "table_row": 11
+          }
+        },
+        {
+          "pin": 12,
+          "wire_color_field": "BL-P",
+          "functions": [
+            "OBD socket A pos. 3"
+          ],
+          "assignment": "DOCUMENT_LISTED",
+          "target_status": "DOCUMENT_PROFILE_CANDIDATE",
+          "source": {
+            "printed_page": 11,
+            "column": "EZK_DI",
+            "table_row": 12
+          }
+        },
+        {
+          "pin": 13,
+          "wire_color_field": "GN",
+          "functions": [
+            "Turn signal, left"
+          ],
+          "assignment": "DOCUMENT_LISTED",
+          "target_status": "DOCUMENT_PROFILE_CANDIDATE",
+          "source": {
+            "printed_page": 11,
+            "column": "EZK_DI",
+            "table_row": 13
+          }
+        },
+        {
+          "pin": 14,
+          "wire_color_field": "W",
+          "functions": [
+            "Parking lights, left"
+          ],
+          "assignment": "DOCUMENT_LISTED",
+          "target_status": "DOCUMENT_PROFILE_CANDIDATE",
+          "source": {
+            "printed_page": 11,
+            "column": "EZK_DI",
+            "table_row": 14
+          }
+        },
+        {
+          "pin": 15,
+          "wire_color_field": "GR",
+          "functions": [
+            "Beam width control (Germany)"
+          ],
+          "assignment": "DOCUMENT_LISTED",
+          "target_status": "DOCUMENT_PROFILE_CANDIDATE",
+          "source": {
+            "printed_page": 11,
+            "column": "EZK_DI",
+            "table_row": 15
+          }
+        },
+        {
+          "pin": 16,
+          "wire_color_field": "SB",
+          "functions": [
+            "Oil pressure sensor"
+          ],
+          "assignment": "DOCUMENT_LISTED",
+          "target_status": "DOCUMENT_PROFILE_CANDIDATE",
+          "source": {
+            "printed_page": 11,
+            "column": "EZK_DI",
+            "table_row": 16
+          }
+        },
+        {
+          "pin": 17,
+          "wire_color_field": "BL-SB",
+          "functions": [
+            "Horn -"
+          ],
+          "assignment": "DOCUMENT_LISTED",
+          "target_status": "DOCUMENT_PROFILE_CANDIDATE",
+          "source": {
+            "printed_page": 11,
+            "column": "EZK_DI",
+            "table_row": 17
+          }
+        },
+        {
+          "pin": 18,
+          "wire_color_field": "BL-R",
+          "functions": [
+            "Headlight wiper motor (not USA/CDN)",
+            "Windshield washer motor (not FT/GT)"
+          ],
+          "assignment": "DOCUMENT_LISTED",
+          "target_status": "DOCUMENT_PROFILE_CANDIDATE",
+          "source": {
+            "printed_page": 11,
+            "column": "EZK_DI",
+            "table_row": 18
+          }
+        },
+        {
+          "pin": 19,
+          "wire_color_field": "VO",
+          "functions": [
+            "Brake fluid level sensor"
+          ],
+          "assignment": "DOCUMENT_LISTED",
+          "target_status": "DOCUMENT_PROFILE_CANDIDATE",
+          "source": {
+            "printed_page": 11,
+            "column": "EZK_DI",
+            "table_row": 19
+          }
+        },
+        {
+          "pin": 20,
+          "wire_color_field": "Y-W",
+          "functions": [
+            "Engine coolant temperature (ECT) sensor pos. 1"
+          ],
+          "assignment": "DOCUMENT_LISTED",
+          "target_status": "DOCUMENT_PROFILE_CANDIDATE",
+          "source": {
+            "printed_page": 11,
+            "column": "EZK_DI",
+            "table_row": 20
+          }
+        },
+        {
+          "pin": 21,
+          "wire_color_field": "Y-SB",
+          "functions": [
+            "Engine coolant temperature (ECT) sensor pos. 2"
+          ],
+          "assignment": "DOCUMENT_LISTED",
+          "target_status": "DOCUMENT_PROFILE_CANDIDATE",
+          "source": {
+            "printed_page": 11,
+            "column": "EZK_DI",
+            "table_row": 21
+          }
+        },
+        {
+          "pin": 22,
+          "wire_color_field": "R",
+          "functions": [
+            "Generator D+"
+          ],
+          "assignment": "DOCUMENT_LISTED",
+          "target_status": "DOCUMENT_PROFILE_CANDIDATE",
+          "source": {
+            "printed_page": 11,
+            "column": "EZK_DI",
+            "table_row": 22
+          }
+        },
+        {
+          "pin": 23,
+          "wire_color_field": "BL-W",
+          "functions": [
+            "OBD socket B pos. 6"
+          ],
+          "assignment": "DOCUMENT_LISTED",
+          "target_status": "DOCUMENT_PROFILE_CANDIDATE",
+          "source": {
+            "printed_page": 11,
+            "column": "EZK_DI",
+            "table_row": 23
+          }
+        },
+        {
+          "pin": 24,
+          "wire_color_field": "P",
+          "functions": [
+            "Service socket"
+          ],
+          "assignment": "DOCUMENT_LISTED",
+          "target_status": "DOCUMENT_PROFILE_CANDIDATE",
+          "source": {
+            "printed_page": 11,
+            "column": "EZK_DI",
+            "table_row": 24
+          }
+        },
+        {
+          "pin": 25,
+          "wire_color_field": "GN-GR; GN-W",
+          "functions": [
+            "OBD socket A pos. 2"
+          ],
+          "assignment": "DOCUMENT_LISTED",
+          "target_status": "DOCUMENT_PROFILE_CANDIDATE",
+          "source": {
+            "printed_page": 11,
+            "column": "EZK_DI",
+            "table_row": 25
+          }
+        },
+        {
+          "pin": 26,
+          "wire_color_field": "BN-W",
+          "functions": [
+            "Ignition Control Module (ICM) pos. 3"
+          ],
+          "assignment": "DOCUMENT_LISTED",
+          "target_status": "DOCUMENT_PROFILE_CANDIDATE",
+          "source": {
+            "printed_page": 11,
+            "column": "EZK_DI",
+            "table_row": 26
+          }
+        },
+        {
+          "pin": 27,
+          "wire_color_field": "R-W",
+          "functions": [
+            "Power amplifier EZK (DI) pos. 1",
+            "Ignition coil 1"
+          ],
+          "assignment": "DOCUMENT_LISTED",
+          "target_status": "DOCUMENT_PROFILE_CANDIDATE",
+          "source": {
+            "printed_page": 11,
+            "column": "EZK_DI",
+            "table_row": 27
+          }
+        },
+        {
+          "pin": 28,
+          "wire_color_field": "BL",
+          "functions": [
+            "Ignition Control Module (ICM) pos. 6",
+            "Power amplifier EZK (DI) pos. 4",
+            "OBD socket A pos. 4",
+            "Converter, EGR (B230FD and B230FT California)"
+          ],
+          "assignment": "DOCUMENT_LISTED",
+          "target_status": "DOCUMENT_PROFILE_CANDIDATE",
+          "source": {
+            "printed_page": 11,
+            "column": "EZK_DI",
+            "table_row": 28
+          }
+        },
+        {
+          "pin": 29,
+          "wire_color_field": "Y-GR",
+          "functions": [
+            "Ignition Control Module (ICM) pos. 17"
+          ],
+          "assignment": "DOCUMENT_LISTED",
+          "target_status": "DOCUMENT_PROFILE_CANDIDATE",
+          "source": {
+            "printed_page": 11,
+            "column": "EZK_DI",
+            "table_row": 29
+          }
+        },
+        {
+          "pin": 30,
+          "wire_color_field": null,
+          "functions": [],
+          "assignment": "DASH_AS_PRINTED",
+          "target_status": "DASH_NOT_PROOF_OF_VACANCY",
+          "source": {
+            "printed_page": 11,
+            "column": "EZK_DI",
+            "table_row": 30
+          }
+        },
+        {
+          "pin": 31,
+          "wire_color_field": null,
+          "functions": [],
+          "assignment": "DASH_AS_PRINTED",
+          "target_status": "DASH_NOT_PROOF_OF_VACANCY",
+          "source": {
+            "printed_page": 11,
+            "column": "EZK_DI",
+            "table_row": 31
+          }
+        },
+        {
+          "pin": 32,
+          "wire_color_field": "BN; BN-W; R-SB; BL-W",
+          "functions": [
+            "B200FT/B230FT/GT: ICM pos. 5 (BN/BN-W)",
+            "Others: Washer fluid level sensor (R-SB/BL-W)"
+          ],
+          "assignment": "DOCUMENT_LISTED",
+          "target_status": "DOCUMENT_PROFILE_CANDIDATE",
+          "source": {
+            "printed_page": 11,
+            "column": "EZK_DI",
+            "table_row": 32
+          }
+        },
+        {
+          "pin": 33,
+          "wire_color_field": "BL-Y",
+          "functions": [
+            "B200FT/B230FT/GT: Relay, radio interference suppression pos. 2",
+            "Others: Wiper motor, tailgate"
+          ],
+          "assignment": "DOCUMENT_LISTED",
+          "target_status": "DOCUMENT_PROFILE_CANDIDATE",
+          "source": {
+            "printed_page": 11,
+            "column": "EZK_DI",
+            "table_row": 33
+          }
+        },
+        {
+          "pin": 34,
+          "wire_color_field": "BN-SB",
+          "functions": [
+            "Door switch"
+          ],
+          "assignment": "DOCUMENT_LISTED",
+          "target_status": "DOCUMENT_PROFILE_CANDIDATE",
+          "source": {
+            "printed_page": 11,
+            "column": "EZK_DI",
+            "table_row": 34
+          }
+        },
+        {
+          "pin": 35,
+          "wire_color_field": "W-SB",
+          "functions": [
+            "Door switch"
+          ],
+          "assignment": "DOCUMENT_LISTED",
+          "target_status": "DOCUMENT_PROFILE_CANDIDATE",
+          "source": {
+            "printed_page": 11,
+            "column": "EZK_DI",
+            "table_row": 35
+          }
+        },
+        {
+          "pin": 36,
+          "wire_color_field": null,
+          "functions": [],
+          "assignment": "DASH_AS_PRINTED",
+          "target_status": "DASH_NOT_PROOF_OF_VACANCY",
+          "source": {
+            "printed_page": 11,
+            "column": "EZK_DI",
+            "table_row": 36
+          }
+        },
+        {
+          "pin": 37,
+          "wire_color_field": "GR-R",
+          "functions": [
+            "Ignition Control Module (ICM) pos. 4"
+          ],
+          "assignment": "DOCUMENT_LISTED",
+          "target_status": "DOCUMENT_PROFILE_CANDIDATE",
+          "source": {
+            "printed_page": 11,
+            "column": "EZK_DI",
+            "table_row": 37
+          }
+        },
+        {
+          "pin": 38,
+          "wire_color_field": "GN-Y",
+          "functions": [
+            "Ambient temperature sensor"
+          ],
+          "assignment": "DOCUMENT_LISTED",
+          "target_status": "DOCUMENT_PROFILE_CANDIDATE",
+          "source": {
+            "printed_page": 11,
+            "column": "EZK_DI",
+            "table_row": 38
+          }
+        },
+        {
+          "pin": 39,
+          "wire_color_field": "GN-R",
+          "functions": [
+            "Ambient temperature sensor"
+          ],
+          "assignment": "DOCUMENT_LISTED",
+          "target_status": "DOCUMENT_PROFILE_CANDIDATE",
+          "source": {
+            "printed_page": 11,
+            "column": "EZK_DI",
+            "table_row": 39
+          }
+        },
+        {
+          "pin": 40,
+          "wire_color_field": "GR-W",
+          "functions": [
+            "Anti-theft alarm, connector D4 pos. 1"
+          ],
+          "assignment": "DOCUMENT_LISTED",
+          "target_status": "DOCUMENT_PROFILE_CANDIDATE",
+          "source": {
+            "printed_page": 11,
+            "column": "EZK_DI",
+            "table_row": 40
+          }
+        },
+        {
+          "pin": 41,
+          "wire_color_field": "BN-P",
+          "functions": [
+            "Anti-theft alarm, connector D4 pos. 2"
+          ],
+          "assignment": "DOCUMENT_LISTED",
+          "target_status": "DOCUMENT_PROFILE_CANDIDATE",
+          "source": {
+            "printed_page": 11,
+            "column": "EZK_DI",
+            "table_row": 41
+          }
+        },
+        {
+          "pin": 42,
+          "wire_color_field": "BN-GR",
+          "functions": [
+            "Control module cruise control pos. 10"
+          ],
+          "assignment": "DOCUMENT_LISTED",
+          "target_status": "DOCUMENT_PROFILE_CANDIDATE",
+          "source": {
+            "printed_page": 11,
+            "column": "EZK_DI",
+            "table_row": 42
+          }
+        },
+        {
+          "pin": 43,
+          "wire_color_field": "P-SB",
+          "functions": [
+            "Control module cruise control pos. 2"
+          ],
+          "assignment": "DOCUMENT_LISTED",
+          "target_status": "DOCUMENT_PROFILE_CANDIDATE",
+          "source": {
+            "printed_page": 11,
+            "column": "EZK_DI",
+            "table_row": 43
+          }
+        },
+        {
+          "pin": 44,
+          "wire_color_field": "BN-OR",
+          "functions": [
+            "Control module cruise control pos. 7"
+          ],
+          "assignment": "DOCUMENT_LISTED",
+          "target_status": "DOCUMENT_PROFILE_CANDIDATE",
+          "source": {
+            "printed_page": 11,
+            "column": "EZK_DI",
+            "table_row": 44
+          }
+        },
+        {
+          "pin": 45,
+          "wire_color_field": "BL-OR",
+          "functions": [
+            "Control module cruise control pos. 11"
+          ],
+          "assignment": "DOCUMENT_LISTED",
+          "target_status": "DOCUMENT_PROFILE_CANDIDATE",
+          "source": {
+            "printed_page": 11,
+            "column": "EZK_DI",
+            "table_row": 45
+          }
+        },
+        {
+          "pin": 46,
+          "wire_color_field": "BL-GR",
+          "functions": [
+            "Control module cruise control pos. 6"
+          ],
+          "assignment": "DOCUMENT_LISTED",
+          "target_status": "DOCUMENT_PROFILE_CANDIDATE",
+          "source": {
+            "printed_page": 11,
+            "column": "EZK_DI",
+            "table_row": 46
+          }
+        },
+        {
+          "pin": 47,
+          "wire_color_field": "OR-W",
+          "functions": [
+            "Control module cruise control pos. 4"
+          ],
+          "assignment": "DOCUMENT_LISTED",
+          "target_status": "DOCUMENT_PROFILE_CANDIDATE",
+          "source": {
+            "printed_page": 11,
+            "column": "EZK_DI",
+            "table_row": 47
+          }
+        },
+        {
+          "pin": 48,
+          "wire_color_field": "OR-SB",
+          "functions": [
+            "Control module cruise control pos. 3"
+          ],
+          "assignment": "DOCUMENT_LISTED",
+          "target_status": "DOCUMENT_PROFILE_CANDIDATE",
+          "source": {
+            "printed_page": 11,
+            "column": "EZK_DI",
+            "table_row": 48
+          }
+        },
+        {
+          "pin": 49,
+          "wire_color_field": "GN-OR",
+          "functions": [
+            "Control module cruise control pos. 13"
+          ],
+          "assignment": "DOCUMENT_LISTED",
+          "target_status": "DOCUMENT_PROFILE_CANDIDATE",
+          "source": {
+            "printed_page": 11,
+            "column": "EZK_DI",
+            "table_row": 49
+          }
+        },
+        {
+          "pin": 50,
+          "wire_color_field": "BL-W",
+          "functions": [
+            "B230FD only: Solenoid valve, pulsed secondary air injection (PAIR)"
+          ],
+          "assignment": "DOCUMENT_LISTED",
+          "target_status": "EXCLUDED_TARGET_ENGINE",
+          "source": {
+            "printed_page": 11,
+            "column": "EZK_DI",
+            "table_row": 50
+          }
+        },
+        {
+          "pin": 51,
+          "wire_color_field": null,
+          "functions": [],
+          "assignment": "DASH_AS_PRINTED",
+          "target_status": "DASH_NOT_PROOF_OF_VACANCY",
+          "source": {
+            "printed_page": 11,
+            "column": "EZK_DI",
+            "table_row": 51
+          }
+        },
+        {
+          "pin": 52,
+          "wire_color_field": null,
+          "functions": [],
+          "assignment": "DASH_AS_PRINTED",
+          "target_status": "DASH_NOT_PROOF_OF_VACANCY",
+          "source": {
+            "printed_page": 11,
+            "column": "EZK_DI",
+            "table_row": 52
+          }
+        },
+        {
+          "pin": 53,
+          "wire_color_field": null,
+          "functions": [],
+          "assignment": "DASH_AS_PRINTED",
+          "target_status": "DASH_NOT_PROOF_OF_VACANCY",
+          "source": {
+            "printed_page": 11,
+            "column": "EZK_DI",
+            "table_row": 53
+          }
+        }
+      ]
+    },
+    {
+      "id": "D24_D24TIC",
+      "printed_heading": "D24/D24TIC",
+      "pins": [
+        {
+          "pin": 1,
+          "wire_color_field": "BL-GN",
+          "functions": [
+            "Starter motor 50",
+            "Relay, glowplug mechanism pos. 3"
+          ],
+          "assignment": "DOCUMENT_LISTED",
+          "target_status": "EXCLUDED_DIESEL_PROFILE",
+          "source": {
+            "printed_page": 11,
+            "column": "diesel",
+            "table_row": 1
+          }
+        },
+        {
+          "pin": 2,
+          "wire_color_field": "BL-W",
+          "functions": [
+            "High beam, left"
+          ],
+          "assignment": "DOCUMENT_LISTED",
+          "target_status": "EXCLUDED_DIESEL_PROFILE",
+          "source": {
+            "printed_page": 11,
+            "column": "diesel",
+            "table_row": 2
+          }
+        },
+        {
+          "pin": 3,
+          "wire_color_field": "GN",
+          "functions": [
+            "Low beam, left",
+            "GN-BN: Beam width control (Germany)"
+          ],
+          "assignment": "DOCUMENT_LISTED",
+          "target_status": "EXCLUDED_DIESEL_PROFILE",
+          "source": {
+            "printed_page": 11,
+            "column": "diesel",
+            "table_row": 3
+          }
+        },
+        {
+          "pin": 4,
+          "wire_color_field": "Y",
+          "functions": [
+            "Horn +",
+            "Windshield wiper motor pos. 1",
+            "Headlight wiper motor"
+          ],
+          "assignment": "DOCUMENT_LISTED",
+          "target_status": "EXCLUDED_DIESEL_PROFILE",
+          "source": {
+            "printed_page": 11,
+            "column": "diesel",
+            "table_row": 4
+          }
+        },
+        {
+          "pin": 5,
+          "wire_color_field": "GR",
+          "functions": [
+            "Windshield wiper motor pos. 2"
+          ],
+          "assignment": "DOCUMENT_LISTED",
+          "target_status": "EXCLUDED_DIESEL_PROFILE",
+          "source": {
+            "printed_page": 11,
+            "column": "diesel",
+            "table_row": 5
+          }
+        },
+        {
+          "pin": 6,
+          "wire_color_field": "GN-W",
+          "functions": [
+            "Windshield wiper motor pos. 3"
+          ],
+          "assignment": "DOCUMENT_LISTED",
+          "target_status": "EXCLUDED_DIESEL_PROFILE",
+          "source": {
+            "printed_page": 11,
+            "column": "diesel",
+            "table_row": 6
+          }
+        },
+        {
+          "pin": 7,
+          "wire_color_field": "OR",
+          "functions": [
+            "Windshield wiper motor pos. 4"
+          ],
+          "assignment": "DOCUMENT_LISTED",
+          "target_status": "EXCLUDED_DIESEL_PROFILE",
+          "source": {
+            "printed_page": 11,
+            "column": "diesel",
+            "table_row": 7
+          }
+        },
+        {
+          "pin": 8,
+          "wire_color_field": "W-SB",
+          "functions": [
+            "Front foglights"
+          ],
+          "assignment": "DOCUMENT_LISTED",
+          "target_status": "EXCLUDED_DIESEL_PROFILE",
+          "source": {
+            "printed_page": 11,
+            "column": "diesel",
+            "table_row": 8
+          }
+        },
+        {
+          "pin": 9,
+          "wire_color_field": "BL",
+          "functions": [
+            "Relay, glowplug mechanism pos. 4",
+            "Pos. 3, connector C51 at left suspension tower"
+          ],
+          "assignment": "DOCUMENT_LISTED",
+          "target_status": "EXCLUDED_DIESEL_PROFILE",
+          "source": {
+            "printed_page": 11,
+            "column": "diesel",
+            "table_row": 9
+          }
+        },
+        {
+          "pin": 10,
+          "wire_color_field": null,
+          "functions": [],
+          "assignment": "DASH_AS_PRINTED",
+          "target_status": "EXCLUDED_DIESEL_PROFILE",
+          "source": {
+            "printed_page": 11,
+            "column": "diesel",
+            "table_row": 10
+          }
+        },
+        {
+          "pin": 11,
+          "wire_color_field": "GR-OR",
+          "functions": [
+            "OBD socket B pos. 5"
+          ],
+          "assignment": "DOCUMENT_LISTED",
+          "target_status": "EXCLUDED_DIESEL_PROFILE",
+          "source": {
+            "printed_page": 11,
+            "column": "diesel",
+            "table_row": 11
+          }
+        },
+        {
+          "pin": 12,
+          "wire_color_field": "BL-P",
+          "functions": [
+            "OBD socket A pos. 3"
+          ],
+          "assignment": "DOCUMENT_LISTED",
+          "target_status": "EXCLUDED_DIESEL_PROFILE",
+          "source": {
+            "printed_page": 11,
+            "column": "diesel",
+            "table_row": 12
+          }
+        },
+        {
+          "pin": 13,
+          "wire_color_field": "GN",
+          "functions": [
+            "Turn signal, left"
+          ],
+          "assignment": "DOCUMENT_LISTED",
+          "target_status": "EXCLUDED_DIESEL_PROFILE",
+          "source": {
+            "printed_page": 11,
+            "column": "diesel",
+            "table_row": 13
+          }
+        },
+        {
+          "pin": 14,
+          "wire_color_field": "W",
+          "functions": [
+            "Parking lights, left"
+          ],
+          "assignment": "DOCUMENT_LISTED",
+          "target_status": "EXCLUDED_DIESEL_PROFILE",
+          "source": {
+            "printed_page": 11,
+            "column": "diesel",
+            "table_row": 14
+          }
+        },
+        {
+          "pin": 15,
+          "wire_color_field": "GR",
+          "functions": [
+            "Beam width control (Germany)"
+          ],
+          "assignment": "DOCUMENT_LISTED",
+          "target_status": "EXCLUDED_DIESEL_PROFILE",
+          "source": {
+            "printed_page": 11,
+            "column": "diesel",
+            "table_row": 15
+          }
+        },
+        {
+          "pin": 16,
+          "wire_color_field": "SB",
+          "functions": [
+            "Oil pressure sensor"
+          ],
+          "assignment": "DOCUMENT_LISTED",
+          "target_status": "EXCLUDED_DIESEL_PROFILE",
+          "source": {
+            "printed_page": 11,
+            "column": "diesel",
+            "table_row": 16
+          }
+        },
+        {
+          "pin": 17,
+          "wire_color_field": "BL-SB",
+          "functions": [
+            "Horn -"
+          ],
+          "assignment": "DOCUMENT_LISTED",
+          "target_status": "EXCLUDED_DIESEL_PROFILE",
+          "source": {
+            "printed_page": 11,
+            "column": "diesel",
+            "table_row": 17
+          }
+        },
+        {
+          "pin": 18,
+          "wire_color_field": "BL-R",
+          "functions": [
+            "Headlight wiper motor"
+          ],
+          "assignment": "DOCUMENT_LISTED",
+          "target_status": "EXCLUDED_DIESEL_PROFILE",
+          "source": {
+            "printed_page": 11,
+            "column": "diesel",
+            "table_row": 18
+          }
+        },
+        {
+          "pin": 19,
+          "wire_color_field": "VO",
+          "functions": [
+            "Brake fluid level sensor"
+          ],
+          "assignment": "DOCUMENT_LISTED",
+          "target_status": "EXCLUDED_DIESEL_PROFILE",
+          "source": {
+            "printed_page": 11,
+            "column": "diesel",
+            "table_row": 19
+          }
+        },
+        {
+          "pin": 20,
+          "wire_color_field": "Y-W",
+          "functions": [
+            "Engine coolant temperature (ECT) sensor pos. 1"
+          ],
+          "assignment": "DOCUMENT_LISTED",
+          "target_status": "EXCLUDED_DIESEL_PROFILE",
+          "source": {
+            "printed_page": 11,
+            "column": "diesel",
+            "table_row": 20
+          }
+        },
+        {
+          "pin": 21,
+          "wire_color_field": "Y-SB",
+          "functions": [
+            "Engine coolant temperature (ECT) sensor pos. 2"
+          ],
+          "assignment": "DOCUMENT_LISTED",
+          "target_status": "EXCLUDED_DIESEL_PROFILE",
+          "source": {
+            "printed_page": 11,
+            "column": "diesel",
+            "table_row": 21
+          }
+        },
+        {
+          "pin": 22,
+          "wire_color_field": "R",
+          "functions": [
+            "Generator D+"
+          ],
+          "assignment": "DOCUMENT_LISTED",
+          "target_status": "EXCLUDED_DIESEL_PROFILE",
+          "source": {
+            "printed_page": 11,
+            "column": "diesel",
+            "table_row": 22
+          }
+        },
+        {
+          "pin": 23,
+          "wire_color_field": "BL-W",
+          "functions": [
+            "OBD socket B pos. 6"
+          ],
+          "assignment": "DOCUMENT_LISTED",
+          "target_status": "EXCLUDED_DIESEL_PROFILE",
+          "source": {
+            "printed_page": 11,
+            "column": "diesel",
+            "table_row": 23
+          }
+        },
+        {
+          "pin": 24,
+          "wire_color_field": "P",
+          "functions": [
+            "Service socket"
+          ],
+          "assignment": "DOCUMENT_LISTED",
+          "target_status": "EXCLUDED_DIESEL_PROFILE",
+          "source": {
+            "printed_page": 11,
+            "column": "diesel",
+            "table_row": 24
+          }
+        },
+        {
+          "pin": 25,
+          "wire_color_field": null,
+          "functions": [],
+          "assignment": "DASH_AS_PRINTED",
+          "target_status": "EXCLUDED_DIESEL_PROFILE",
+          "source": {
+            "printed_page": 11,
+            "column": "diesel",
+            "table_row": 25
+          }
+        },
+        {
+          "pin": 26,
+          "wire_color_field": null,
+          "functions": [],
+          "assignment": "DASH_AS_PRINTED",
+          "target_status": "EXCLUDED_DIESEL_PROFILE",
+          "source": {
+            "printed_page": 11,
+            "column": "diesel",
+            "table_row": 26
+          }
+        },
+        {
+          "pin": 27,
+          "wire_color_field": "R-W",
+          "functions": [
+            "Generator W"
+          ],
+          "assignment": "DOCUMENT_LISTED",
+          "target_status": "EXCLUDED_DIESEL_PROFILE",
+          "source": {
+            "printed_page": 11,
+            "column": "diesel",
+            "table_row": 27
+          }
+        },
+        {
+          "pin": 28,
+          "wire_color_field": "BL",
+          "functions": [
+            "OBD socket A pos. 4"
+          ],
+          "assignment": "DOCUMENT_LISTED",
+          "target_status": "EXCLUDED_DIESEL_PROFILE",
+          "source": {
+            "printed_page": 11,
+            "column": "diesel",
+            "table_row": 28
+          }
+        },
+        {
+          "pin": 29,
+          "wire_color_field": null,
+          "functions": [],
+          "assignment": "DASH_AS_PRINTED",
+          "target_status": "EXCLUDED_DIESEL_PROFILE",
+          "source": {
+            "printed_page": 11,
+            "column": "diesel",
+            "table_row": 29
+          }
+        },
+        {
+          "pin": 30,
+          "wire_color_field": "Y-R",
+          "functions": [
+            "Pressure sensor, turbodiesel (D24TIC)"
+          ],
+          "assignment": "DOCUMENT_LISTED",
+          "target_status": "EXCLUDED_DIESEL_PROFILE",
+          "source": {
+            "printed_page": 11,
+            "column": "diesel",
+            "table_row": 30
+          }
+        },
+        {
+          "pin": 31,
+          "wire_color_field": null,
+          "functions": [],
+          "assignment": "DASH_AS_PRINTED",
+          "target_status": "EXCLUDED_DIESEL_PROFILE",
+          "source": {
+            "printed_page": 11,
+            "column": "diesel",
+            "table_row": 31
+          }
+        },
+        {
+          "pin": 32,
+          "wire_color_field": null,
+          "functions": [],
+          "assignment": "DASH_AS_PRINTED",
+          "target_status": "EXCLUDED_DIESEL_PROFILE",
+          "source": {
+            "printed_page": 11,
+            "column": "diesel",
+            "table_row": 32
+          }
+        },
+        {
+          "pin": 33,
+          "wire_color_field": null,
+          "functions": [],
+          "assignment": "DASH_AS_PRINTED",
+          "target_status": "EXCLUDED_DIESEL_PROFILE",
+          "source": {
+            "printed_page": 11,
+            "column": "diesel",
+            "table_row": 33
+          }
+        },
+        {
+          "pin": 34,
+          "wire_color_field": "BN-SB",
+          "functions": [
+            "Door switch"
+          ],
+          "assignment": "DOCUMENT_LISTED",
+          "target_status": "EXCLUDED_DIESEL_PROFILE",
+          "source": {
+            "printed_page": 11,
+            "column": "diesel",
+            "table_row": 34
+          }
+        },
+        {
+          "pin": 35,
+          "wire_color_field": "W-SB",
+          "functions": [
+            "Door switch"
+          ],
+          "assignment": "DOCUMENT_LISTED",
+          "target_status": "EXCLUDED_DIESEL_PROFILE",
+          "source": {
+            "printed_page": 11,
+            "column": "diesel",
+            "table_row": 35
+          }
+        },
+        {
+          "pin": 36,
+          "wire_color_field": null,
+          "functions": [],
+          "assignment": "DASH_AS_PRINTED",
+          "target_status": "EXCLUDED_DIESEL_PROFILE",
+          "source": {
+            "printed_page": 11,
+            "column": "diesel",
+            "table_row": 36
+          }
+        },
+        {
+          "pin": 37,
+          "wire_color_field": "OR",
+          "functions": [
+            "Relay, glowplug mechanism pos. 1"
+          ],
+          "assignment": "DOCUMENT_LISTED",
+          "target_status": "EXCLUDED_DIESEL_PROFILE",
+          "source": {
+            "printed_page": 11,
+            "column": "diesel",
+            "table_row": 37
+          }
+        },
+        {
+          "pin": 38,
+          "wire_color_field": "GN-Y",
+          "functions": [
+            "Ambient temperature sensor"
+          ],
+          "assignment": "DOCUMENT_LISTED",
+          "target_status": "EXCLUDED_DIESEL_PROFILE",
+          "source": {
+            "printed_page": 11,
+            "column": "diesel",
+            "table_row": 38
+          }
+        },
+        {
+          "pin": 39,
+          "wire_color_field": "GN-R",
+          "functions": [
+            "Ambient temperature sensor"
+          ],
+          "assignment": "DOCUMENT_LISTED",
+          "target_status": "EXCLUDED_DIESEL_PROFILE",
+          "source": {
+            "printed_page": 11,
+            "column": "diesel",
+            "table_row": 39
+          }
+        },
+        {
+          "pin": 40,
+          "wire_color_field": "GR-W",
+          "functions": [
+            "Anti-theft alarm, connector D4 pos. 1"
+          ],
+          "assignment": "DOCUMENT_LISTED",
+          "target_status": "EXCLUDED_DIESEL_PROFILE",
+          "source": {
+            "printed_page": 11,
+            "column": "diesel",
+            "table_row": 40
+          }
+        },
+        {
+          "pin": 41,
+          "wire_color_field": "BN-P",
+          "functions": [
+            "Anti-theft alarm, connector D4 pos. 2"
+          ],
+          "assignment": "DOCUMENT_LISTED",
+          "target_status": "EXCLUDED_DIESEL_PROFILE",
+          "source": {
+            "printed_page": 11,
+            "column": "diesel",
+            "table_row": 41
+          }
+        },
+        {
+          "pin": 42,
+          "wire_color_field": null,
+          "functions": [],
+          "assignment": "DASH_AS_PRINTED",
+          "target_status": "EXCLUDED_DIESEL_PROFILE",
+          "source": {
+            "printed_page": 11,
+            "column": "diesel",
+            "table_row": 42
+          }
+        },
+        {
+          "pin": 43,
+          "wire_color_field": null,
+          "functions": [],
+          "assignment": "DASH_AS_PRINTED",
+          "target_status": "EXCLUDED_DIESEL_PROFILE",
+          "source": {
+            "printed_page": 11,
+            "column": "diesel",
+            "table_row": 43
+          }
+        },
+        {
+          "pin": 44,
+          "wire_color_field": null,
+          "functions": [],
+          "assignment": "DASH_AS_PRINTED",
+          "target_status": "EXCLUDED_DIESEL_PROFILE",
+          "source": {
+            "printed_page": 11,
+            "column": "diesel",
+            "table_row": 44
+          }
+        },
+        {
+          "pin": 45,
+          "wire_color_field": null,
+          "functions": [],
+          "assignment": "DASH_AS_PRINTED",
+          "target_status": "EXCLUDED_DIESEL_PROFILE",
+          "source": {
+            "printed_page": 11,
+            "column": "diesel",
+            "table_row": 45
+          }
+        },
+        {
+          "pin": 46,
+          "wire_color_field": null,
+          "functions": [],
+          "assignment": "DASH_AS_PRINTED",
+          "target_status": "EXCLUDED_DIESEL_PROFILE",
+          "source": {
+            "printed_page": 11,
+            "column": "diesel",
+            "table_row": 46
+          }
+        },
+        {
+          "pin": 47,
+          "wire_color_field": null,
+          "functions": [],
+          "assignment": "DASH_AS_PRINTED",
+          "target_status": "EXCLUDED_DIESEL_PROFILE",
+          "source": {
+            "printed_page": 11,
+            "column": "diesel",
+            "table_row": 47
+          }
+        },
+        {
+          "pin": 48,
+          "wire_color_field": null,
+          "functions": [],
+          "assignment": "DASH_AS_PRINTED",
+          "target_status": "EXCLUDED_DIESEL_PROFILE",
+          "source": {
+            "printed_page": 11,
+            "column": "diesel",
+            "table_row": 48
+          }
+        },
+        {
+          "pin": 49,
+          "wire_color_field": null,
+          "functions": [],
+          "assignment": "DASH_AS_PRINTED",
+          "target_status": "EXCLUDED_DIESEL_PROFILE",
+          "source": {
+            "printed_page": 11,
+            "column": "diesel",
+            "table_row": 49
+          }
+        },
+        {
+          "pin": 50,
+          "wire_color_field": null,
+          "functions": [],
+          "assignment": "DASH_AS_PRINTED",
+          "target_status": "EXCLUDED_DIESEL_PROFILE",
+          "source": {
+            "printed_page": 11,
+            "column": "diesel",
+            "table_row": 50
+          }
+        },
+        {
+          "pin": 51,
+          "wire_color_field": null,
+          "functions": [],
+          "assignment": "DASH_AS_PRINTED",
+          "target_status": "EXCLUDED_DIESEL_PROFILE",
+          "source": {
+            "printed_page": 11,
+            "column": "diesel",
+            "table_row": 51
+          }
+        },
+        {
+          "pin": 52,
+          "wire_color_field": null,
+          "functions": [],
+          "assignment": "DASH_AS_PRINTED",
+          "target_status": "EXCLUDED_DIESEL_PROFILE",
+          "source": {
+            "printed_page": 11,
+            "column": "diesel",
+            "table_row": 52
+          }
+        },
+        {
+          "pin": 53,
+          "wire_color_field": null,
+          "functions": [],
+          "assignment": "DASH_AS_PRINTED",
+          "target_status": "EXCLUDED_DIESEL_PROFILE",
+          "source": {
+            "printed_page": 11,
+            "column": "diesel",
+            "table_row": 53
+          }
+        }
+      ]
+    }
+  ],
+  "target_exclusions": [
+    {
+      "pins": [
+        10,
+        50
+      ],
+      "reason": "turbo B+ and B230FD PAIR only, respectively"
+    },
+    {
+      "pins": [
+        32,
+        33
+      ],
+      "reason": "exclude turbo-specific ICM/RSR branch, retain Others labels only as document candidates"
+    },
+    {
+      "pins": [
+        28
+      ],
+      "reason": "EGR subfunction only listed FD/FT California; shared other functions retained"
+    }
+  ],
+  "unresolved_items": [
+    "Pin 9 second BN marking in EZK column has no separately identified function; preserve, do not infer connection.",
+    "Pin 25 GN-GR/GN-W alternative assignment requires dedicated circuit corroboration.",
+    "Pin 32 multiple wire colors and branch restrictions; actual color not selected.",
+    "Pin 20/21 ECT pair identity relative to ECU and instrument sender needs p22,p34,p114.",
+    "Pin 27/28 ICM, power amplifier and OBD A4 links need dedicated diagrams, do not infer protocol.",
+    "Viewing side, fitted options and electrical continuity unverified."
+  ],
+  "diagnostic_notes": [
+    {
+      "pins": [
+        1
+      ],
+      "topic": "Starter request route",
+      "revisit": [
+        42,
+        43
+      ]
+    },
+    {
+      "pins": [
+        9,
+        26,
+        27,
+        28,
+        29,
+        37
+      ],
+      "topic": "Ignition connections",
+      "revisit": [
+        34,
+        35
+      ]
+    },
+    {
+      "pins": [
+        11,
+        12,
+        23,
+        25,
+        28
+      ],
+      "topic": "OBD socket pin mapping",
+      "revisit": [
+        98,
+        99
+      ]
+    },
+    {
+      "pins": [
+        20,
+        21
+      ],
+      "topic": "Temperature sensor identity",
+      "revisit": [
+        22,
+        34,
+        114,
+        115
+      ]
+    },
+    {
+      "pins": [
+        22
+      ],
+      "topic": "Generator D+ not battery supply",
+      "revisit": [
+        40,
+        41
+      ]
+    }
+  ],
+  "next": {
+    "printed_page": 12
+  },
+  "runtime_changes": false,
+  "vehicle_connection_approved": false,
+  "table_checks": [
+    {
+      "profile": "EZK_DI",
+      "count": 53,
+      "assigned": 47,
+      "dashes": [
+        30,
+        31,
+        36,
+        51,
+        52,
+        53
+      ]
+    },
+    {
+      "profile": "D24_D24TIC",
+      "count": 53,
+      "assigned": 33,
+      "dashes": [
+        10,
+        25,
+        26,
+        29,
+        31,
+        32,
+        33,
+        36,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53
+      ]
+    }
+  ]
+}
