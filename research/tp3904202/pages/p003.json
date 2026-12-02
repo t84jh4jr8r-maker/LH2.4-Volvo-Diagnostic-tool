@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "record_id": "TP3904202-P003-R0",
+  "document": {
+    "id": "TP3904202",
+    "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
+    "pdf_page_1_based": 5,
+    "printed_page": 3
+  },
+  "status": {
+    "image": "CONFIRMED",
+    "page_audit_complete": true,
+    "target": "UNVERIFIED"
+  },
+  "topic": "Component identification and physical installation drawings",
+  "type_codes": {
+    "1": "battery",
+    "2": "relay",
+    "3": "switch",
+    "4": "control module",
+    "5": "combined instrument",
+    "6": "electric motor",
+    "7": "sensor",
+    "8": "actuator",
+    "9": "heater element",
+    "10": "lamp",
+    "11": "fuse",
+    "15": "distribution rail/current supply",
+    "16": "audio",
+    "17": "service socket",
+    "18": "bridge connector",
+    "19": "gauge",
+    "20": "ignition component",
+    "31": "ground connection"
+  },
+  "identifier_rules": {
+    "component": "type number / specific component number",
+    "example": {
+      "id": "6/7",
+      "type": 6,
+      "component_number": 7,
+      "meaning": "example motor; specific identity to be resolved in component list"
+    },
+    "connectors": {
+      "prefixes": [
+        "C",
+        "D"
+      ],
+      "number": "integer",
+      "preserve_terminal_separately": true
+    },
+    "do_not_assume_component_numbers_are_pin_numbers": true
+  },
+  "physical_diagram_semantics": [
+    "shows wires connected to each component",
+    "shows component placement and routing in vehicle",
+    "component ID links physical drawing with electrical schematic"
+  ],
+  "model_requirements": [
+    {
+      "id": "W03-01",
+      "rule": "Canonical component ID is distinct from terminal ID and connector ID."
+    },
+    {
+      "id": "W03-02",
+      "rule": "Preserve C/D prefixes; never collapse distinct connector identifiers."
+    },
+    {
+      "id": "W03-03",
+      "rule": "Store physical location and harness route as separate evidence from electrical net connectivity."
+    },
+    {
+      "id": "W03-04",
+      "rule": "Do not assume physical proximity implies shared electrical path."
+    },
+    {
+      "id": "W03-05",
+      "rule": "Do not classify a component by guessing from number alone beyond documented type; exact identity requires list and circuit context."
+    }
+  ],
+  "components": [],
+  "connections": [],
+  "unresolved_items": [
+    "Example central locking physical drawing to be cross-linked at printed page 139",
+    "Full component identity dictionary pending foldout",
+    "Exact target harness routing and fitted equipment require vehicle corroboration"
+  ],
+  "next": {
+    "printed_page": 4
+  },
+  "runtime_changes": false,
+  "vehicle_connection_approved": false
+}
