@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "record_id": "TP3904202-P002-R1",
+  "record_id": "TP3904202-P002-R2",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -120,6 +120,22 @@
       "outcome": "PARTIAL_EVIDENCE",
       "evidence_locator": "p14 C51:3 and C132:2,6,7",
       "finding": "EZK20 ground and amplifier ground identified separately; knock sensor terminals 1/2 GN/SB listed, no shield termination or chassis-ground identity established."
+    },
+    {
+      "id": "P002-D03",
+      "source_page": 20,
+      "source_revision": "TP3904202-P020-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "31/3 battery-body and 31/4 battery-engine distinct; 31/1 and 31/2 have variant-dependent listed loads; no shield termination established.",
+      "evidence_locator": "p20 ground boxes 31/1–4"
+    },
+    {
+      "id": "P002-D03",
+      "source_page": 21,
+      "source_revision": "TP3904202-P021-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "31/10 distribution-unit ground rail and many loads listed; no shield termination or equipotential assumption.",
+      "evidence_locator": "p21 31/10 box"
     }
   ]
 }
