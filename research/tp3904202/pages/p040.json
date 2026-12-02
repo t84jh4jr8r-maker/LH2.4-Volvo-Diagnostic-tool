@@ -1,0 +1,291 @@
+{
+  "schema_version": 2,
+  "record_id": "TP3904202-P040-R0",
+  "document": {
+    "id": "TP3904202",
+    "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
+    "printed_page": 40,
+    "pdf_page_1_based": 42
+  },
+  "topic": "Power supply",
+  "status": {
+    "image": "CONFIRMED",
+    "scope": "B230/common power supply; D24TIC-only routes excluded",
+    "page_capture_closed": true,
+    "page_audit_complete": false,
+    "topology_approved": false,
+    "target": "DOCUMENT_PROFILE_CANDIDATE"
+  },
+  "components": [
+    {
+      "id": "1/1",
+      "role": "battery"
+    },
+    {
+      "id": "6/25",
+      "role": "starter, terminal30"
+    },
+    {
+      "id": "6/26",
+      "role": "generator, B+,D+,D-, W (W excluded)"
+    },
+    {
+      "id": "15/1",
+      "role": "power distribution"
+    },
+    {
+      "id": "3/1",
+      "role": "ignition switch 30/15R"
+    },
+    {
+      "id": "5/1",
+      "role": "combined instrument"
+    },
+    {
+      "id": "10/87",
+      "role": "charge warning lamp"
+    },
+    {
+      "id": "D_CHARGE",
+      "role": "unnumbered diode in lamp branch"
+    },
+    {
+      "id": "19/2",
+      "role": "tachometer illustration; W circuit excluded"
+    },
+    {
+      "id": "C51",
+      "role": "connector"
+    },
+    {
+      "id": "C2",
+      "role": "connector"
+    },
+    {
+      "id": "31/4",
+      "role": "battery-engine ground"
+    },
+    {
+      "id": "31/26",
+      "role": "generator ground"
+    }
+  ],
+  "edges": [
+    {
+      "id": "CH01",
+      "a": "1/1:+",
+      "b": "6/25:30",
+      "wire": "R",
+      "region": "upper left heavy red line",
+      "status": "DOCUMENT_OBSERVATION",
+      "runtime_enabled": false
+    },
+    {
+      "id": "CH02",
+      "a": "6/25:30",
+      "b": "6/26:B+",
+      "wire": "R",
+      "region": "lower heavy red line from starter to generator",
+      "status": "DOCUMENT_OBSERVATION",
+      "runtime_enabled": false
+    },
+    {
+      "id": "CH03",
+      "a": "1/1:+",
+      "b": "15/1:common",
+      "wire": "R",
+      "region": "right heavy red line",
+      "status": "DOCUMENT_OBSERVATION",
+      "runtime_enabled": false
+    },
+    {
+      "id": "CH04",
+      "a": "15/1:common",
+      "b": "3/1:30_lead_A",
+      "wire": "R",
+      "region": "upper of two red leads from distribution",
+      "status": "DOCUMENT_OBSERVATION",
+      "runtime_enabled": false
+    },
+    {
+      "id": "CH05",
+      "a": "15/1:common",
+      "b": "3/1:30_lead_B",
+      "wire": "R",
+      "region": "lower of two red leads; two separate drawn leads",
+      "status": "DOCUMENT_OBSERVATION",
+      "runtime_enabled": false
+    },
+    {
+      "id": "CH06",
+      "a": "1/1:-",
+      "b": "31/4",
+      "wire": null,
+      "region": "battery-engine ground symbol",
+      "status": "DOCUMENT_OBSERVATION",
+      "runtime_enabled": false
+    },
+    {
+      "id": "CH07",
+      "a": "6/26:D-",
+      "b": "31/26",
+      "wire": "BL",
+      "region": "generator return upper left",
+      "status": "DOCUMENT_OBSERVATION",
+      "runtime_enabled": false
+    },
+    {
+      "id": "CH08",
+      "a": "6/26:D+",
+      "b": "C51:4:engine",
+      "wire": "R",
+      "region": "thin D+ lead",
+      "status": "DOCUMENT_OBSERVATION",
+      "runtime_enabled": false
+    },
+    {
+      "id": "CH09",
+      "a": "C51:4:engine",
+      "b": "C51:4:body",
+      "wire": null,
+      "region": "connector pass-through",
+      "status": "DOCUMENT_OBSERVATION",
+      "runtime_enabled": false
+    },
+    {
+      "id": "CH10",
+      "a": "C51:4:body",
+      "b": "C2:22:engine",
+      "wire": "R",
+      "region": "horizontal then vertical D+ lead",
+      "status": "DOCUMENT_OBSERVATION",
+      "runtime_enabled": false
+    },
+    {
+      "id": "CH11",
+      "a": "C2:22:engine",
+      "b": "C2:22:body",
+      "wire": null,
+      "region": "connector pass-through",
+      "status": "DOCUMENT_OBSERVATION",
+      "runtime_enabled": false
+    },
+    {
+      "id": "CH12",
+      "a": "C2:22:body",
+      "b": "J_DPLUS",
+      "wire": "R",
+      "region": "circled junction lower left",
+      "status": "DOCUMENT_OBSERVATION",
+      "runtime_enabled": false
+    },
+    {
+      "id": "CH13",
+      "a": "J_DPLUS",
+      "b": "5/1:C16",
+      "wire": "R",
+      "region": "lower lead to cluster",
+      "status": "DOCUMENT_OBSERVATION",
+      "runtime_enabled": false
+    },
+    {
+      "id": "CH14",
+      "a": "3/1:15R",
+      "b": "J_15R",
+      "wire": "BL-R",
+      "region": "ignition switched branch lower right",
+      "status": "DOCUMENT_OBSERVATION",
+      "runtime_enabled": false
+    },
+    {
+      "id": "CH15",
+      "a": "J_15R",
+      "b": "5/1:D4",
+      "wire": "BL-R",
+      "region": "lower lead to cluster",
+      "status": "DOCUMENT_OBSERVATION",
+      "runtime_enabled": false
+    },
+    {
+      "id": "CH16",
+      "a": "5/1:D4",
+      "b": "10/87:feed",
+      "wire": null,
+      "region": "cluster warning lamp right lead",
+      "status": "DOCUMENT_OBSERVATION",
+      "runtime_enabled": false
+    },
+    {
+      "id": "CH17",
+      "a": "10/87:return",
+      "b": "D_CHARGE:anode",
+      "wire": null,
+      "region": "cluster warning lamp left lead toward diode",
+      "status": "DOCUMENT_OBSERVATION",
+      "runtime_enabled": false
+    },
+    {
+      "id": "CH18",
+      "a": "D_CHARGE:cathode",
+      "b": "5/1:C16",
+      "wire": null,
+      "region": "diode bar toward C16 in enlarged view",
+      "status": "DOCUMENT_OBSERVATION",
+      "runtime_enabled": false
+    }
+  ],
+  "excluded_sections": [
+    {
+      "path": "Battery+ direct red lead to generator B+ labeled D24TIC",
+      "status": "EXCLUDED_DIESEL_PROFILE"
+    },
+    {
+      "path": "Generator W R-W via C51:7, C2:27 to cluster A:6 / 19/2, dashed D24TIC",
+      "status": "EXCLUDED_DIESEL_PROFILE",
+      "note": "Do not overwrite B230 C51:7 ECT or C2:27 coil/tach mapping."
+    }
+  ],
+  "internal_components": [
+    {
+      "id": "6/26",
+      "observation": "Internal generator symbol depicts rotor/brush area, stator/rectifier network and regulator assembly; no rated current, regulator setpoint or diode ratings specified; no executable internal component model."
+    },
+    {
+      "id": "10/87",
+      "observation": "Lamp in series with diode on C16 side, symbol bar toward C16 as read enlarged. No lamp wattage or parallel excitation resistor shown; absence in this simplified drawing is not proof of physical absence."
+    }
+  ],
+  "states": [
+    {
+      "id": "KEY_ON_ENGINE_STOPPED",
+      "source": "lower-left illustration",
+      "observation": "15R/lamp feed and B+ highlighted red; warning lamp illustrated illuminated; D+ line not red",
+      "interpretation": "charge warning/excitation path candidate; exact voltage/current not specified"
+    },
+    {
+      "id": "GENERATOR_CHARGING",
+      "source": "lower-right illustration",
+      "observation": "B+ and D+ and 15R paths red; warning lamp not depicted illuminated",
+      "interpretation": "D+ and switched feed approach similar potential in normal charging; no quantitative threshold inferred"
+    }
+  ],
+  "source_conflicts": [
+    {
+      "id": "P040-C01",
+      "status": "CONFLICT",
+      "description": "p40 D+ R and D- BL; p41 alternator drawing labels BL adjacent to D+ terminal, with ground callout separately. Lead attachment/color in p41 ambiguous or inconsistent; preserve p40 electrical route, do not select physical wire by color alone."
+    }
+  ],
+  "unresolved_items": [
+    "Alternator rated current, manufacturer/part number, regulator voltage versus temperature/RPM and load, ripple and transient limits not specified.",
+    "31/26 to engine/battery physical ground geometry and impedance; 31/3 not drawn on this page, prior p20 only.",
+    "Battery/start junction cable gauge, lug/contact resistance and actual fitment, distribution branch geometry and fused/unfused protection elsewhere.",
+    "D+ lamp/diode resistance/voltage/current and actual alternator internal excitation details, p41 color conflict.",
+    "Independent segment coverage, physical measurements and safe monitoring circuit design."
+  ],
+  "runtime_changes": false,
+  "vehicle_connection_approved": false,
+  "next": {
+    "printed_page": 41
+  }
+}
