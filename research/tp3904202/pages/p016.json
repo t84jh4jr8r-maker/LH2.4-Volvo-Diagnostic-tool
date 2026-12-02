@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "record_id": "TP3904202-P016-R0",
+  "record_id": "TP3904202-P016-R1",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -306,5 +306,15 @@
     "tables": 3,
     "pins": 19,
     "all_numbered": true
-  }
+  },
+  "deferred_reaudit": [
+    {
+      "id": "P016-D02",
+      "source_page": 20,
+      "source_revision": "TP3904202-P020-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "Both front ground boxes list low/high fan pressure sensors in parentheses; variant-specific actual ground path remains open.",
+      "evidence_locator": "p20 31/1,31/2 boxes"
+    }
+  ]
 }
