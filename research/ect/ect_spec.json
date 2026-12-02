@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "revision": "R12",
+  "date": "2026-12-02",
+  "target": {
+    "model_year": 1994,
+    "model": "Volvo 940 GL",
+    "engine": "B230FB",
+    "transmission": "AW automatic",
+    "lh": "0280000935",
+    "ezk": "0227400175",
+    "ezk_volvo": "3531648",
+    "identity_basis": "owner-confirmed"
+  },
+  "research_status": "UNVERIFIED",
+  "registration_scope": "documentation and derived static observations only",
+  "vehicle_connection_approved": false,
+  "production_integration_approved": false,
+  "realtime_temperature_enabled": false,
+  "realtime_fault_confirmation_enabled": false,
+  "automatic_gauge_profile_enabled": false,
+  "ecu_writes_allowed": false,
+  "actuator_commands_allowed": false,
+  "channels": [
+    {
+      "id": "ect_lh",
+      "sender": "7/16",
+      "sender_pin": 1,
+      "ecu_pin": 13,
+      "wire": "GR-W",
+      "reference_candidate": "LH5",
+      "source_observation_status": "CONFIRMED",
+      "target_status": "UNVERIFIED",
+      "transfer_function": null,
+      "evidence": [
+        "E01",
+        "E02"
+      ]
+    },
+    {
+      "id": "ect_ezk",
+      "sender": "7/16",
+      "sender_pin": 2,
+      "ecu_pin": 2,
+      "wire": "R-SB",
+      "reference_candidate": "EZK20",
+      "source_observation_status": "CONFIRMED",
+      "target_status": "UNVERIFIED",
+      "transfer_function": null,
+      "evidence": [
+        "E01",
+        "E02"
+      ]
+    },
+    {
+      "id": "ect_gauge",
+      "sender": "independent cluster sender",
+      "sender_pin": null,
+      "ecu_pin": null,
+      "target_status": "UNVERIFIED",
+      "transfer_function": null
+    }
+  ],
+  "part_candidates": [
+    {
+      "bosch": "0280130032",
+      "volvo": "1346030",
+      "construction": "dual NTC common housing return",
+      "source_status": "CONFIRMED",
+      "installed_part_status": "UNVERIFIED",
+      "evidence": [
+        "E03",
+        "E05",
+        "E11"
+      ]
+    },
+    {
+      "volvo": "1362645-2",
+      "fae": "32400",
+      "target_status": "UNVERIFIED",
+      "evidence": [
+        "E10"
+      ]
+    }
+  ],
+  "dtc_references": [
+    {
+      "socket": "A2",
+      "code": "1-2-3",
+      "meaning": "temperature signal fault",
+      "target_logic": "UNVERIFIED"
+    },
+    {
+      "socket": "A6",
+      "code": "2-2-4",
+      "meaning": "temperature signal fault",
+      "target_logic": "UNVERIFIED"
+    }
+  ],
+  "unresolved_ids": [
+    "U01",
+    "U02",
+    "U03",
+    "U04",
+    "U05",
+    "U06",
+    "U07",
+    "U08",
+    "U09",
+    "U10"
+  ],
+  "constraints": [
+    "No fixed pull-up or reference assumption",
+    "No raw-voltage equality comparison",
+    "No automatic cluster selection by year",
+    "No historical VST threshold as target DTC",
+    "No OEM tables or ROMs redistributed",
+    "No runtime changes"
+  ]
+}

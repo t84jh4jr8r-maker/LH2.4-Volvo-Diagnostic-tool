@@ -1,0 +1,106 @@
+{
+  "revision": "R12",
+  "upstream": "redblockpowered/lh-jetronic",
+  "commit": "18cd59919784a22df038236d8d6df50f1b328944",
+  "source_observation_status": "CONFIRMED",
+  "scope": "derived static observations reported in R8; not live target verification",
+  "target_status": "UNVERIFIED",
+  "images": [
+    {
+      "path": "lh-2.4/0280000561.bin",
+      "blob_sha": "ff02132efc402815fa6f77d530f0ea1975d233b4",
+      "bytes": 32768,
+      "signature_offset": "0x0545"
+    },
+    {
+      "path": "lh-2.4/0280000595.bin",
+      "blob_sha": "03658c3cb81217e10547d9a935e58ad25c9b7384",
+      "bytes": 32768,
+      "signature_offset": "0x0545"
+    },
+    {
+      "path": "lh-2.4/0280000935_v1010205_chks77AD.bin",
+      "blob_sha": "df5476943aad1b10d5e6dbbfb39481c0417544c5",
+      "bytes": 32768,
+      "signature_offset": "0x0565"
+    },
+    {
+      "path": "lh-2.4/0280000935_v1010307_chks742D.bin",
+      "blob_sha": "ffcf6d3391e204ebe4ebbae21a2fe3ecc61170d7",
+      "bytes": 32768,
+      "signature_offset": "0x0565"
+    },
+    {
+      "path": "lh-2.4/0280000937.bin",
+      "blob_sha": "b1a6df8de997aeb9f541b798be6e2df37183c342",
+      "bytes": 32768,
+      "signature_offset": "0x0565"
+    },
+    {
+      "path": "lh-2.4/0280000946.bin",
+      "blob_sha": "a9de3aebdd9e71a91f81dd70c9fdb20abb1a1208",
+      "bytes": 32768,
+      "signature_offset": "0x057C"
+    },
+    {
+      "path": "lh-2.4/0280000951.bin",
+      "blob_sha": "8bdd652e173cbf8c17452c4b176d5a4e832a19ed",
+      "bytes": 32768,
+      "signature_offset": "0x0565"
+    },
+    {
+      "path": "lh-2.4/0280000954.bin",
+      "blob_sha": "70a140d082264863bce80ee4891c7c2136ec5f65",
+      "bytes": 32768,
+      "signature_offset": "0x057C"
+    },
+    {
+      "path": "lh-2.4/0280000967.bin",
+      "blob_sha": "ffa00c35c462747415a1d5c0ec8a17a6e1874183",
+      "bytes": 32768,
+      "signature_offset": "0x0565"
+    },
+    {
+      "path": "lh-2.4/0280000984.bin",
+      "blob_sha": "8c84c220c237ace02c4324f72efcfe264e74c703",
+      "bytes": 32768,
+      "signature_offset": null
+    }
+  ],
+  "total_bytes": 327680,
+  "matched_images": 9,
+  "adc_schedule": {
+    "steps": 20,
+    "ch0_count": 13,
+    "ch1_to_ch7_each_count": 1,
+    "ram_mapping_candidate": "0xC3 + channel",
+    "dapr_observation": "Eight zero settings in matched routine; not proof of external input switching behavior",
+    "absolute_sample_rate": null
+  },
+  "lh935": {
+    "scheduler_entry": "0x0560",
+    "store": "0x056F",
+    "control_write": "0x0573",
+    "dapr_write": "0x057F",
+    "schedule": "0x0583",
+    "ch3_consumer_candidate": "0x069F",
+    "ect_adc_channel": null,
+    "temperature_conversion": null,
+    "candidate_xdf_regions": 11,
+    "matching_935_regions": 11,
+    "different_from_937": 10,
+    "direct_dptr_pattern_hits_for_candidate_starts": 0
+  },
+  "ezk175": {
+    "rom_in_pinned_upstream": false,
+    "pcb_photo": "hardware/LH and EZK PCB Pictures/EZ116K 175.jpg",
+    "transfer_function": null
+  },
+  "limitations": [
+    "XDF names and physical units unverified",
+    "Direct address-pattern absence does not exclude indirect references",
+    "Physical ECT channel and exact MCU unverified"
+  ],
+  "raw_rom_included": false,
+  "proprietary_tables_included": false
+}
