@@ -1,0 +1,301 @@
+{
+  "schema_version": 1,
+  "record_id": "TP3904202-P006-R0",
+  "document": {
+    "id": "TP3904202",
+    "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
+    "pdf_page_1_based": 8,
+    "printed_page": 6
+  },
+  "topic": "Ignition lock and engine bay relay location",
+  "status": {
+    "image": "CONFIRMED",
+    "page_audit_complete": true,
+    "target": "UNVERIFIED",
+    "scope": "page-local connector drawing, switch static state table, all six location callouts; target actual fitment and dynamic behavior not verified"
+  },
+  "ignition_switch": {
+    "id": "3/1",
+    "input": {
+      "terminal": "30",
+      "wire": "R",
+      "lead_count": 2,
+      "source": "battery"
+    },
+    "terminals": [
+      {
+        "terminal": "X",
+        "wire": "SB",
+        "lead_count": 2
+      },
+      {
+        "terminal": "50",
+        "wire": "P",
+        "lead_count": 1
+      },
+      {
+        "terminal": "S",
+        "wire": "Y-W",
+        "lead_count": 1
+      },
+      {
+        "terminal": "15R",
+        "wire": "BL-R",
+        "lead_count": 1
+      },
+      {
+        "terminal": "15I",
+        "wire": "BL-Y",
+        "lead_count": 2
+      },
+      {
+        "terminal": "P",
+        "wire": null,
+        "lead_count": null,
+        "note": "Terminal marked P, no external wire shown in this connector drawing."
+      }
+    ],
+    "states": [
+      {
+        "key_position": "withdrawn",
+        "energized_outputs": [
+          "P"
+        ],
+        "outputs_not_listed": [
+          "S",
+          "X",
+          "15R",
+          "15I",
+          "50"
+        ],
+        "voltage_numeric": null,
+        "source": "p6 static table"
+      },
+      {
+        "key_position": "0",
+        "energized_outputs": [
+          "S",
+          "P"
+        ],
+        "outputs_not_listed": [
+          "X",
+          "15R",
+          "15I",
+          "50"
+        ],
+        "voltage_numeric": null,
+        "source": "p6 static table"
+      },
+      {
+        "key_position": "I",
+        "energized_outputs": [
+          "X",
+          "S",
+          "P"
+        ],
+        "outputs_not_listed": [
+          "15R",
+          "15I",
+          "50"
+        ],
+        "voltage_numeric": null,
+        "source": "p6 static table"
+      },
+      {
+        "key_position": "II",
+        "energized_outputs": [
+          "X",
+          "15R",
+          "15I",
+          "S"
+        ],
+        "outputs_not_listed": [
+          "P",
+          "50"
+        ],
+        "voltage_numeric": null,
+        "source": "p6 static table"
+      },
+      {
+        "key_position": "III",
+        "energized_outputs": [
+          "15R",
+          "50",
+          "S"
+        ],
+        "outputs_not_listed": [
+          "P",
+          "X",
+          "15I"
+        ],
+        "voltage_numeric": null,
+        "source": "p6 static table"
+      }
+    ],
+    "interpretation": "Not listed means no supply specified by the static table; it does not establish exact zero volts, absence of backfeed, or contact transient timing. Do not confuse P terminal with P wire color (pink) at 50. X and 15I each have two depicted leads; do not treat leads as independent switches without evidence."
+  },
+  "engine_bay_locations": [
+    {
+      "id": "2/11",
+      "marker": "*",
+      "function": "engine cooling fan relay",
+      "engines": [
+        "B200F",
+        "B200G",
+        "B230F",
+        "B230FB",
+        "B230FD",
+        "B230G"
+      ],
+      "location": "front of engine bay, left side of page illustration, below/near reservoir region",
+      "target_document_applicability": true,
+      "followup": [
+        28,
+        29
+      ]
+    },
+    {
+      "id": "2/11",
+      "marker": "**",
+      "function": "engine cooling fan relay",
+      "engines": [
+        "B200FT",
+        "B230FT",
+        "B230GT"
+      ],
+      "location": "front of engine bay, right side of illustration",
+      "target_document_applicability": false,
+      "followup": [
+        28,
+        29
+      ]
+    },
+    {
+      "id": "2/12",
+      "marker": "*",
+      "function": "interference suppression relay",
+      "engines": [
+        "B200F",
+        "B200G",
+        "B230F",
+        "B230FB",
+        "B230FD",
+        "B230G"
+      ],
+      "location": "left side of page illustration, adjacent to reservoir region",
+      "target_document_applicability": true,
+      "followup": [
+        22,
+        23,
+        28,
+        34
+      ]
+    },
+    {
+      "id": "2/12",
+      "marker": "**",
+      "function": "interference suppression relay",
+      "engines": [
+        "B200FT",
+        "B230FT",
+        "B230GT"
+      ],
+      "location": "right side of page illustration, near strut tower region",
+      "target_document_applicability": false,
+      "followup": [
+        24,
+        25,
+        36
+      ]
+    },
+    {
+      "id": "2/14",
+      "function": "glow plug relay",
+      "engines": [
+        "D24TIC"
+      ],
+      "location": "right side of illustration",
+      "target_document_applicability": false,
+      "followup": [
+        44,
+        45
+      ]
+    },
+    {
+      "id": "2/38",
+      "function": "timer relay, exhaust feedback EGR",
+      "engines": [
+        "D24TIC"
+      ],
+      "location": "right side of illustration near rear of engine compartment",
+      "target_document_applicability": false,
+      "followup": [
+        44,
+        45
+      ]
+    }
+  ],
+  "diagnostic_requirements": [
+    {
+      "id": "P006-D01",
+      "rule": "During documented position III, lack of supply at X/15I can be commanded normal behavior. Do not diagnose their absence without key state evidence."
+    },
+    {
+      "id": "P006-D02",
+      "rule": "15R remains listed in II and III. Loss during start request is an anomaly candidate, but cannot localize ignition switch vs supply, wiring, ground or measurement faults without additional observations."
+    },
+    {
+      "id": "P006-D03",
+      "rule": "Terminal 50 is listed only in III, but indicates start request, not verified starter engagement or crankshaft rotation; use p42 AW inhibitor path and independent RPM evidence."
+    },
+    {
+      "id": "P006-D04",
+      "rule": "S can be energized with key inserted and engine off. Do not equate key presence or accessory power with engine operation."
+    },
+    {
+      "id": "P006-D05",
+      "rule": "P terminal and wire code P have different namespaces."
+    },
+    {
+      "id": "P006-D06",
+      "rule": "Do not apply turbo or diesel relay locations to B230FB. Location is diagram-relative, vehicle left/right needs orientation corroboration."
+    }
+  ],
+  "cross_references": [
+    {
+      "page": 4,
+      "issue": "Resolve previous 3/1 key-state assumptions; use this static state table, retain uncertain p4 topology."
+    },
+    {
+      "page": 7,
+      "issue": "15I overload relay physical slot, not relay internals."
+    },
+    {
+      "page": 22,
+      "issue": "LH feed dependencies and RSR"
+    },
+    {
+      "page": 34,
+      "issue": "EZK feed dependencies"
+    },
+    {
+      "page": 42,
+      "issue": "AW starter inhibitor"
+    },
+    {
+      "page": 28,
+      "issue": "Fan relay internal topology and loads"
+    }
+  ],
+  "unresolved_items": [
+    "Switch contact resistances, voltage thresholds, crank transient, contact overlap, backfeed and wear unverified.",
+    "Engine bay relay pinout, part numbers, coil/contact suppression and motor current not supplied here.",
+    "Exact physical installed equipment and orientation unverified.",
+    "No safe input circuit or runtime validation from this page."
+  ],
+  "next": {
+    "printed_page": 7
+  },
+  "runtime_changes": false,
+  "vehicle_connection_approved": false
+}
