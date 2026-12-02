@@ -1,0 +1,342 @@
+{
+  "schema_version": 2,
+  "record_id": "TP3904202-P042-R0",
+  "document": {
+    "id": "TP3904202",
+    "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
+    "printed_page": 42,
+    "pdf_page_1_based": 44
+  },
+  "topic": "Starter system",
+  "status": {
+    "image": "CONFIRMED",
+    "scope": "B230/common starting circuit; automatic branch and non-automatic comparison separated",
+    "page_capture_closed": true,
+    "page_audit_complete": false,
+    "topology_approved": false,
+    "target": "DOCUMENT_PROFILE_CANDIDATE"
+  },
+  "components": [
+    {
+      "id": "1/1",
+      "role": "battery"
+    },
+    {
+      "id": "15/1",
+      "role": "distribution"
+    },
+    {
+      "id": "3/1",
+      "role": "ignition switch"
+    },
+    {
+      "id": "3/40",
+      "role": "automatic start inhibit switch"
+    },
+    {
+      "id": "6/25",
+      "role": "starter motor and solenoid"
+    },
+    {
+      "id": "17/1",
+      "role": "service socket"
+    },
+    {
+      "id": "C2",
+      "role": "connector"
+    },
+    {
+      "id": "C51",
+      "role": "connector"
+    },
+    {
+      "id": "C166",
+      "role": "variant connector"
+    },
+    {
+      "id": "31/4",
+      "role": "battery-engine ground"
+    },
+    {
+      "id": "UNNUMBERED_STARTER_GROUND",
+      "role": "starter case ground symbol"
+    }
+  ],
+  "edges": [
+    {
+      "id": "ST01",
+      "a": "1/1:+",
+      "b": "6/25:30",
+      "wire": "R",
+      "region": "battery to starter heavy red",
+      "condition": null,
+      "status": "DOCUMENT_OBSERVATION",
+      "runtime_enabled": false
+    },
+    {
+      "id": "ST02",
+      "a": "1/1:+",
+      "b": "15/1:common",
+      "wire": "R",
+      "region": "battery distribution branch",
+      "condition": null,
+      "status": "DOCUMENT_OBSERVATION",
+      "runtime_enabled": false
+    },
+    {
+      "id": "ST03",
+      "a": "15/1:common",
+      "b": "3/1:30_A",
+      "wire": "R",
+      "region": "left red lead",
+      "condition": null,
+      "status": "DOCUMENT_OBSERVATION",
+      "runtime_enabled": false
+    },
+    {
+      "id": "ST04",
+      "a": "15/1:common",
+      "b": "3/1:30_B",
+      "wire": "R",
+      "region": "right red lead",
+      "condition": null,
+      "status": "DOCUMENT_OBSERVATION",
+      "runtime_enabled": false
+    },
+    {
+      "id": "ST05",
+      "a": "1/1:-",
+      "b": "31/4",
+      "wire": "BL",
+      "region": "battery negative ground symbol",
+      "condition": null,
+      "status": "DOCUMENT_OBSERVATION",
+      "runtime_enabled": false
+    },
+    {
+      "id": "ST06",
+      "a": "3/1:50",
+      "b": "J_START_REQUEST",
+      "wire": "P",
+      "region": "lower wire",
+      "condition": null,
+      "status": "DOCUMENT_OBSERVATION",
+      "runtime_enabled": false
+    },
+    {
+      "id": "ST07",
+      "a": "J_START_REQUEST",
+      "b": "C166:6:body",
+      "wire": "P (W)",
+      "region": "right branch",
+      "condition": null,
+      "status": "DOCUMENT_OBSERVATION",
+      "runtime_enabled": false
+    },
+    {
+      "id": "ST08",
+      "a": "J_START_REQUEST",
+      "b": "C2:24:body",
+      "wire": "P",
+      "region": "service branch",
+      "condition": null,
+      "status": "DOCUMENT_OBSERVATION",
+      "runtime_enabled": false
+    },
+    {
+      "id": "ST09",
+      "a": "C2:24:body",
+      "b": "C2:24:engine",
+      "wire": null,
+      "region": "connector",
+      "condition": null,
+      "status": "DOCUMENT_OBSERVATION",
+      "runtime_enabled": false
+    },
+    {
+      "id": "ST10",
+      "a": "C2:24:engine",
+      "b": "17/1:1",
+      "wire": "P",
+      "region": "service terminal",
+      "condition": null,
+      "status": "DOCUMENT_OBSERVATION",
+      "runtime_enabled": false
+    },
+    {
+      "id": "ST11",
+      "a": "C166:6:body",
+      "b": "C166:6:option",
+      "wire": null,
+      "region": "connector",
+      "condition": null,
+      "status": "DOCUMENT_OBSERVATION",
+      "runtime_enabled": false
+    },
+    {
+      "id": "ST12",
+      "a": "C166:6:option",
+      "b": "3/40:50",
+      "wire": "P",
+      "region": "lower dashed option lead",
+      "condition": "AUTOMATIC",
+      "status": "DOCUMENT_OBSERVATION",
+      "runtime_enabled": false
+    },
+    {
+      "id": "ST13",
+      "a": "3/40:P",
+      "b": "C166:5:option",
+      "wire": "BL",
+      "region": "upper dashed option lead",
+      "condition": "AUTOMATIC",
+      "status": "DOCUMENT_OBSERVATION",
+      "runtime_enabled": false
+    },
+    {
+      "id": "ST14",
+      "a": "C166:6:option",
+      "b": "C166:5:option",
+      "wire": "P",
+      "region": "curved dashed alternate connector link",
+      "condition": "NON_AUTOMATIC_DOCUMENT_ALTERNATIVE",
+      "status": "DOCUMENT_OBSERVATION",
+      "runtime_enabled": false
+    },
+    {
+      "id": "ST15",
+      "a": "C166:5:option",
+      "b": "C166:5:body",
+      "wire": null,
+      "region": "connector",
+      "condition": null,
+      "status": "DOCUMENT_OBSERVATION",
+      "runtime_enabled": false
+    },
+    {
+      "id": "ST16",
+      "a": "C166:5:body",
+      "b": "C2:1:body",
+      "wire": "BL-GN",
+      "region": "dashed upstream option route",
+      "condition": null,
+      "status": "DOCUMENT_OBSERVATION",
+      "runtime_enabled": false
+    },
+    {
+      "id": "ST17",
+      "a": "C2:1:body",
+      "b": "C2:1:engine",
+      "wire": null,
+      "region": "connector",
+      "condition": null,
+      "status": "DOCUMENT_OBSERVATION",
+      "runtime_enabled": false
+    },
+    {
+      "id": "ST18",
+      "a": "C2:1:engine",
+      "b": "C51:5:body",
+      "wire": "BL-GN",
+      "region": "vertical line",
+      "condition": null,
+      "status": "DOCUMENT_OBSERVATION",
+      "runtime_enabled": false
+    },
+    {
+      "id": "ST19",
+      "a": "C51:5:body",
+      "b": "C51:5:engine",
+      "wire": null,
+      "region": "connector",
+      "condition": null,
+      "status": "DOCUMENT_OBSERVATION",
+      "runtime_enabled": false
+    },
+    {
+      "id": "ST20",
+      "a": "C51:5:engine",
+      "b": "6/25:50",
+      "wire": "BL-GN",
+      "region": "upper route to solenoid",
+      "condition": null,
+      "status": "DOCUMENT_OBSERVATION",
+      "runtime_enabled": false
+    },
+    {
+      "id": "ST21",
+      "a": "6/25:case_return",
+      "b": "UNNUMBERED_STARTER_GROUND",
+      "wire": null,
+      "region": "starter ground symbol, not labeled 31/4",
+      "condition": null,
+      "status": "DOCUMENT_OBSERVATION",
+      "runtime_enabled": false
+    }
+  ],
+  "variant_rules": [
+    {
+      "id": "AUTOMATIC",
+      "condition": "automatic transmission",
+      "switch": "3/40",
+      "states": [
+        "open",
+        "closed"
+      ],
+      "note": "The printed caption explicitly requires closed 3/40 before starter motor can be energized. P/N selector positions are not enumerated on p42; do not infer installed adjustment or switch state from selector position alone."
+    },
+    {
+      "id": "NON_AUTOMATIC_DOCUMENT_ALTERNATIVE",
+      "condition": "alternative dashed connector link",
+      "note": "Record printed alternate P link only for profile separation. Not an instruction to install a bridge or defeat inhibitor; not enabled for target AW."
+    }
+  ],
+  "internal_observations": [
+    {
+      "id": "SOLENOID",
+      "finding": "Terminal 50 reaches solenoid winding depiction; moving linkage engages pinion and closes main contact, then motor operates per lower captions. Two winding sections and motor field/armature depiction present. Exact internal winding circuit, resistance, coil current, contact timing and travel not inferred."
+    },
+    {
+      "id": "MAIN_CONTACT",
+      "finding": "Terminal 30 supplies upper fixed contact; energized state shown in second lower diagram supplies motor. Motor return ground symbol is unnumbered; do not equate with 31/4 physical bolt by schematic alone."
+    },
+    {
+      "id": "IGNITION_SWITCH",
+      "finding": "Two terminal 30 inputs and terminal 50 shown. Detailed switch matrix not derived from pictorial internal drawing."
+    }
+  ],
+  "functional_states": [
+    {
+      "id": "ENGAGE",
+      "source": "lower left caption and colored diagram",
+      "finding": "Control solenoid engages pinion in ring gear."
+    },
+    {
+      "id": "MOTOR_OPERATES",
+      "source": "lower center caption and colored diagram",
+      "finding": "Pinion engaged, connections closed and starter motor operates."
+    },
+    {
+      "id": "AUTOMATIC_INHIBIT",
+      "source": "lower right caption and colored diagram",
+      "finding": "On automatic vehicles, start inhibit switch 3/40 must be closed for starter motor to be energized."
+    }
+  ],
+  "cross_reference_observations": [
+    "p30 CR07 and p31 panels corroborate C166:5 BL-GN, :6 P(W), C2:1 and C51:5; p42/43 confirm dedicated start path. p30 C7 branch is cruise-related and is not drawn on p42; omission does not prove absence.",
+    "p22 NA LH30 C3:5 and p24 turbo LH30 C3:7 are start request branch observations; p42 draws 17/1 upstream of inhibitor. Do not attribute ECU pin voltage to starter rotation; no direct LH branch shown on p42.",
+    "p40 B230 generator B+ joins starter30; this page shows starter battery cable, not alternator branch. Both documents needed for system context."
+  ],
+  "unresolved_items": [
+    "Exact P/N switch matrix, adjustment and model-specific AW fitment; selector-dependent circuit beyond p42.",
+    "Terminal50 voltage/current, solenoid pull-in/hold current, contact drop, starter motor inrush/current and actual cranking RPM, mechanical engagement and timing.",
+    "Physical starter return path and 31/4 resistance, battery/terminal30 cable impedance.",
+    "17/1 and LH30 loading, transient and unpowered behavior; no live probe or external drive approved.",
+    "Independent annotated visual coverage of all segments and component internals not completed."
+  ],
+  "runtime_changes": false,
+  "vehicle_connection_approved": false,
+  "next": {
+    "printed_page": 43
+  }
+}
