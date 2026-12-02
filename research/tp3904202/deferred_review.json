@@ -77,6 +77,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No installed target market confirmation.",
           "evidence_locator": "printed p25 physical illustrations"
+        },
+        {
+          "source_page": 30,
+          "source_revision": "TP3904202-P030-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No fitted market or equipment selection.",
+          "evidence_locator": "printed p30 cruise control schematic"
         }
       ]
     },
@@ -125,6 +132,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Connector table gives no quantitative voltage limits.",
           "evidence_locator": "printed p17 in-scope connector tables"
+        },
+        {
+          "source_page": 33,
+          "source_revision": "TP3904202-P033-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p33 states battery voltage is applied at brake input, not numerical limits.",
+          "evidence_locator": "printed p33 cruise control functional state diagrams"
         }
       ]
     },
@@ -289,6 +303,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Motor return and pressure return are separate; no actual shield or impedance verification.",
           "evidence_locator": "printed p29 LH/common physical panels"
+        },
+        {
+          "source_page": 30,
+          "source_revision": "TP3904202-P030-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "31/6 ground route documented, but no shield termination or measured impedance.",
+          "evidence_locator": "printed p30 cruise control schematic"
         }
       ]
     },
@@ -796,6 +817,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No switch resistance/timing/transients.",
           "evidence_locator": "printed p25 physical illustrations"
+        },
+        {
+          "source_page": 30,
+          "source_revision": "TP3904202-P030-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No ignition switch resistance/timing or crank transients.",
+          "evidence_locator": "printed p30 cruise control schematic"
+        },
+        {
+          "source_page": 31,
+          "source_revision": "TP3904202-P031-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No ignition switch resistance/timing or crank transients.",
+          "evidence_locator": "printed p31 cruise control physical panels"
         }
       ]
     },
@@ -1006,7 +1041,7 @@
         "starter"
       ],
       "requirement": "AW schematic",
-      "status": "OPEN",
+      "status": "PARTIAL",
       "reviews": [
         {
           "source_page": 10,
@@ -1028,6 +1063,21 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Starter terminal 50 listed, no AW inhibitor or rotation evidence",
           "evidence_locator": "p14 C50/C51/C132 profile tables"
+        },
+        {
+          "source_page": 30,
+          "source_revision": "TP3904202-P030-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "p30 shows 3/1:50 P to C7:5 and C166:6 P(W); C166:5 BL-GN to C2:1 C51:5 starter 6/25:50. Dashed bridge or 3/40 path is not an actual AW target selection; p42–43 remain due.",
+          "evidence_locator": "CR07",
+          "origin_review_commit": "8112bb520fbebdd71e398acc7edd64970d4663c4"
+        },
+        {
+          "source_page": 31,
+          "source_revision": "TP3904202-P031-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Exact deferred claim not established; prior state retained.",
+          "evidence_locator": "printed p31 cruise control physical panels"
         }
       ]
     },
@@ -1577,6 +1627,22 @@
           "rationale": "p29 physical panels identify relay A/B/C connectors, C154 and 31/64 location callout; exact harness gauge/keying/actual routing unknown.",
           "evidence_locator": "printed p29 LH fan physical panel",
           "origin_review_commit": "76489dabe5c8706c469ef04bfd1078b5d279c630"
+        },
+        {
+          "source_page": 30,
+          "source_revision": "TP3904202-P030-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "C1:24, C2:42–49, C7 and C166 routes and unnumbered stalk connector identified. Wire gauge, shielding and actual fitted routing not established.",
+          "evidence_locator": "CR03–CR07",
+          "origin_review_commit": "a67cc4370c68b4c7b73905b54afa87aebe1e6557"
+        },
+        {
+          "source_page": 31,
+          "source_revision": "TP3904202-P031-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "C2, C7, C1, C166 and 31/6 physical illustrations corroborate component location and lead labels; actual harness geometry and mating-side convention unverified.",
+          "evidence_locator": "physical connector panels",
+          "origin_review_commit": "a67cc4370c68b4c7b73905b54afa87aebe1e6557"
         }
       ]
     },
@@ -1688,6 +1754,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No C1 mating-side or physical continuity evidence.",
           "evidence_locator": "printed p29 LH/common physical panels"
+        },
+        {
+          "source_page": 30,
+          "source_revision": "TP3904202-P030-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No C1 installed fitment or mating-side proof.",
+          "evidence_locator": "printed p30 cruise control schematic"
+        },
+        {
+          "source_page": 31,
+          "source_revision": "TP3904202-P031-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No C1 installed fitment or mating-side proof.",
+          "evidence_locator": "printed p31 cruise control physical panels"
         }
       ]
     },
@@ -1739,6 +1819,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No C1 fitted cavity evidence.",
           "evidence_locator": "printed p29 LH/common physical panels"
+        },
+        {
+          "source_page": 30,
+          "source_revision": "TP3904202-P030-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No actual C1 cavity population evidence.",
+          "evidence_locator": "printed p30 cruise control schematic"
+        },
+        {
+          "source_page": 31,
+          "source_revision": "TP3904202-P031-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No actual C1 cavity population evidence.",
+          "evidence_locator": "printed p31 cruise control physical panels"
         }
       ]
     },
@@ -1831,6 +1925,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No C1 fuel sender/pump trace on fan page.",
           "evidence_locator": "printed p29 LH/common physical panels"
+        },
+        {
+          "source_page": 30,
+          "source_revision": "TP3904202-P030-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Cruise/brake circuit does not establish primer pump or sender pins.",
+          "evidence_locator": "printed p30 cruise control schematic"
+        },
+        {
+          "source_page": 31,
+          "source_revision": "TP3904202-P031-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Cruise/brake circuit does not establish primer pump or sender pins.",
+          "evidence_locator": "printed p31 cruise control physical panels"
         }
       ]
     },
@@ -1897,6 +2005,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No C1 speedometer trace.",
           "evidence_locator": "printed p29 LH/common physical panels"
+        },
+        {
+          "source_page": 30,
+          "source_revision": "TP3904202-P030-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Cluster E output to cruise is distinct from C1 speed sensor pair 11/12; pair and polarity not traced.",
+          "evidence_locator": "printed p30 cruise control schematic"
+        },
+        {
+          "source_page": 31,
+          "source_revision": "TP3904202-P031-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Cluster E output to cruise is distinct from C1 speed sensor pair 11/12; pair and polarity not traced.",
+          "evidence_locator": "printed p31 cruise control physical panels"
         }
       ]
     },
@@ -1916,7 +2038,7 @@
         "ground"
       ],
       "requirement": "Ground ID and continuity",
-      "status": "OPEN",
+      "status": "PARTIAL",
       "reviews": [
         {
           "source_page": 12,
@@ -2015,6 +2137,22 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No C1:24 ground identity.",
           "evidence_locator": "printed p29 LH/common physical panels"
+        },
+        {
+          "source_page": 30,
+          "source_revision": "TP3904202-P030-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "C1:24 BN-GR explicitly connects to 31/6; cluster 5/1 A:2 and cruise 4/3:10 via C2:42 are allocated here. Document ground identity resolved; physical continuity, joint construction and dynamic impedance open.",
+          "evidence_locator": "CR03; both 31/6 symbols",
+          "origin_review_commit": "4fe5a40f41fc5d0c69c9b521b080b2b4eba11dd7"
+        },
+        {
+          "source_page": 31,
+          "source_revision": "TP3904202-P031-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "C1:24 BN-GR physical illustration and 31/6 attachment corroborate p30; no actual continuity measurement.",
+          "evidence_locator": "C1 and 31/6 panels",
+          "origin_review_commit": "4fe5a40f41fc5d0c69c9b521b080b2b4eba11dd7"
         }
       ]
     },
@@ -2120,6 +2258,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No rear window/heater path or current.",
           "evidence_locator": "printed p29 LH/common physical panels"
+        },
+        {
+          "source_page": 30,
+          "source_revision": "TP3904202-P030-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Brake lamps are not rear heater/window loads.",
+          "evidence_locator": "printed p30 cruise control schematic"
+        },
+        {
+          "source_page": 31,
+          "source_revision": "TP3904202-P031-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Brake lamps are not rear heater/window loads.",
+          "evidence_locator": "printed p31 cruise control physical panels"
         }
       ]
     },
@@ -2209,6 +2361,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No C1 rear body variants.",
           "evidence_locator": "printed p29 LH/common physical panels"
+        },
+        {
+          "source_page": 30,
+          "source_revision": "TP3904202-P030-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No C1 multifunction body variants resolved.",
+          "evidence_locator": "printed p30 cruise control schematic"
+        },
+        {
+          "source_page": 31,
+          "source_revision": "TP3904202-P031-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No C1 multifunction body variants resolved.",
+          "evidence_locator": "printed p31 cruise control physical panels"
         }
       ]
     },
@@ -2263,6 +2429,21 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No C1 endpoint or load evidence.",
           "evidence_locator": "printed p29 LH/common physical panels"
+        },
+        {
+          "source_page": 30,
+          "source_revision": "TP3904202-P030-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "C1:3 Y-R and :4 Y are brake lamp branches; :24 BN-GR to 31/6 established in document. Do not confuse speedometer sensor pair 11/12 with conditioned speed output 5/1:E.",
+          "evidence_locator": "CR03, CR06",
+          "origin_review_commit": "4fe5a40f41fc5d0c69c9b521b080b2b4eba11dd7"
+        },
+        {
+          "source_page": 31,
+          "source_revision": "TP3904202-P031-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Physical color illustration alone does not establish loading or actual continuity.",
+          "evidence_locator": "printed p31 cruise control physical panels"
         }
       ]
     },
@@ -2333,6 +2514,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Turbo LH/EZK, not REX-I; connector orientation remains open.",
           "evidence_locator": "printed p25 physical illustrations"
+        },
+        {
+          "source_page": 30,
+          "source_revision": "TP3904202-P030-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Common cruise circuit not evidence of REX-I/EZK profile or mating side.",
+          "evidence_locator": "printed p30 cruise control schematic"
+        },
+        {
+          "source_page": 31,
+          "source_revision": "TP3904202-P031-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Common cruise circuit not evidence of REX-I/EZK profile or mating side.",
+          "evidence_locator": "printed p31 cruise control physical panels"
         }
       ]
     },
@@ -2409,6 +2604,20 @@
           "rationale": "C2:10 BN and C3:7 P-W illustrated; supports profile separation only.",
           "evidence_locator": "C2/C3 panels",
           "origin_review_commit": "5eb7fb35de745bfba5886474206bedf85840f135"
+        },
+        {
+          "source_page": 30,
+          "source_revision": "TP3904202-P030-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No C2:10 or C3:7 engine power branch evidence.",
+          "evidence_locator": "printed p30 cruise control schematic"
+        },
+        {
+          "source_page": 31,
+          "source_revision": "TP3904202-P031-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No C2:10 or C3:7 engine power branch evidence.",
+          "evidence_locator": "printed p31 cruise control physical panels"
         }
       ]
     },
@@ -2465,6 +2674,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No exact deferred claim resolved by this page; prior state retained.",
           "evidence_locator": "printed p25 physical illustrations"
+        },
+        {
+          "source_page": 30,
+          "source_revision": "TP3904202-P030-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C2:9 and :25 absent from this cruise circuit.",
+          "evidence_locator": "printed p30 cruise control schematic"
+        },
+        {
+          "source_page": 31,
+          "source_revision": "TP3904202-P031-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C2:9 and :25 absent from this cruise circuit.",
+          "evidence_locator": "printed p31 cruise control physical panels"
         }
       ]
     },
@@ -2542,6 +2765,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Turbo 7/16 circuit does not resolve NA C2:20/21 cluster sender path.",
           "evidence_locator": "printed p25 physical illustrations"
+        },
+        {
+          "source_page": 30,
+          "source_revision": "TP3904202-P030-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No ECT route.",
+          "evidence_locator": "printed p30 cruise control schematic"
+        },
+        {
+          "source_page": 31,
+          "source_revision": "TP3904202-P031-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No ECT route.",
+          "evidence_locator": "printed p31 cruise control physical panels"
         }
       ]
     },
@@ -2604,6 +2841,22 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No new NA starter/alternator/amplifier path verification.",
           "evidence_locator": "printed p25 physical illustrations"
+        },
+        {
+          "source_page": 30,
+          "source_revision": "TP3904202-P030-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "C2:1 BL-GN via C51:5 to starter 6/25:50 corroborates terminal route; C166 alternate bridge/3/40 not selected for target.",
+          "evidence_locator": "CR07",
+          "origin_review_commit": "9c780d528999f173ea04a5151194a07cf36bb759"
+        },
+        {
+          "source_page": 31,
+          "source_revision": "TP3904202-P031-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "C2:1 and C51:5 BL-GN corroborated by illustrations; no actual starter rotation evidence.",
+          "evidence_locator": "C2 and C51 panels",
+          "origin_review_commit": "9c780d528999f173ea04a5151194a07cf36bb759"
         }
       ]
     },
@@ -2664,6 +2917,21 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No exact deferred claim resolved by this page; prior state retained.",
           "evidence_locator": "printed p25 physical illustrations"
+        },
+        {
+          "source_page": 30,
+          "source_revision": "TP3904202-P030-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "Cruise 4/3:14 Y to 17/11 B:2 is separate from LH A2/EZK A-side observations. No diagnostic protocol inferred.",
+          "evidence_locator": "CR09",
+          "origin_review_commit": "9c780d528999f173ea04a5151194a07cf36bb759"
+        },
+        {
+          "source_page": 31,
+          "source_revision": "TP3904202-P031-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "B2 cruise diagnostic panel is not additional LH/EZK A socket proof.",
+          "evidence_locator": "printed p31 cruise control physical panels"
         }
       ]
     },
@@ -2719,6 +2987,20 @@
           "rationale": "C2:32 and :33 illustrated colors match p24; NA alternatives remain separate.",
           "evidence_locator": "C2 panel",
           "origin_review_commit": "434adc88e9cd07a8f8cf156ffd11bd582d6c26d9"
+        },
+        {
+          "source_page": 30,
+          "source_revision": "TP3904202-P030-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No C2:32/33 turbo/washer route evidence.",
+          "evidence_locator": "printed p30 cruise control schematic"
+        },
+        {
+          "source_page": 31,
+          "source_revision": "TP3904202-P031-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No C2:32/33 turbo/washer route evidence.",
+          "evidence_locator": "printed p31 cruise control physical panels"
         }
       ]
     },
@@ -2764,6 +3046,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No target C2 installed continuity.",
           "evidence_locator": "printed p25 physical illustrations"
+        },
+        {
+          "source_page": 30,
+          "source_revision": "TP3904202-P030-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No actual C2 orientation/continuity.",
+          "evidence_locator": "printed p30 cruise control schematic"
+        },
+        {
+          "source_page": 31,
+          "source_revision": "TP3904202-P031-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No actual C2 orientation/continuity.",
+          "evidence_locator": "printed p31 cruise control physical panels"
         }
       ]
     },
@@ -3237,6 +3533,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Turbo ECT corroborates engine-management sensor pattern, not independent NA cluster sender trace.",
           "evidence_locator": "printed p25 physical illustrations"
+        },
+        {
+          "source_page": 30,
+          "source_revision": "TP3904202-P030-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C51:5 starter path, not ECT path.",
+          "evidence_locator": "printed p30 cruise control schematic"
+        },
+        {
+          "source_page": 31,
+          "source_revision": "TP3904202-P031-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C51:5 starter path, not ECT path.",
+          "evidence_locator": "printed p31 cruise control physical panels"
         }
       ]
     },
@@ -3352,6 +3662,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No C51 EZK20 or C132 shield/ground trace.",
           "evidence_locator": "printed p29 LH/common physical panels"
+        },
+        {
+          "source_page": 30,
+          "source_revision": "TP3904202-P030-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No C51:3 EZK ground or C132 shield path.",
+          "evidence_locator": "printed p30 cruise control schematic"
+        },
+        {
+          "source_page": 31,
+          "source_revision": "TP3904202-P031-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No C51:3 EZK ground or C132 shield path.",
+          "evidence_locator": "printed p31 cruise control physical panels"
         }
       ]
     },
@@ -3610,6 +3934,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No measured electrical limits/continuity.",
           "evidence_locator": "printed p25 physical illustrations"
+        },
+        {
+          "source_page": 30,
+          "source_revision": "TP3904202-P030-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No measured connector limits or actual orientation.",
+          "evidence_locator": "printed p30 cruise control schematic"
+        },
+        {
+          "source_page": 31,
+          "source_revision": "TP3904202-P031-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No measured connector limits or actual orientation.",
+          "evidence_locator": "printed p31 cruise control physical panels"
         }
       ]
     },
@@ -4010,8 +4348,33 @@
         "P-shift lock"
       ],
       "requirement": "Resolve exact diagram paths and variants; physical continuity, currents and safe connection require separate evidence.",
-      "status": "OPEN",
-      "reviews": []
+      "status": "PARTIAL",
+      "reviews": [
+        {
+          "source_page": 30,
+          "source_revision": "TP3904202-P030-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "C7:2 GN-Y brake light input and :1 Y-BN output; C7:3 upstream GR-OR, downstream W-SB to 3/38; C7:4 OR-SB return to cruise ECU3. C7:5 P/:6 P-SB start-request bridge shown dashed; no automatic identification of fitted P-shift or clutch variant.",
+          "evidence_locator": "CR04–CR07",
+          "origin_review_commit": "93aeffd989be217d998058625c17f39d9caa6222"
+        },
+        {
+          "source_page": 31,
+          "source_revision": "TP3904202-P031-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "p31 C7:3 GR-OR and :6 P-SB are side-specific observations, not an unconditional correction of p19 W-SB/P labels.",
+          "evidence_locator": "C7 physical panel",
+          "origin_review_commit": "93aeffd989be217d998058625c17f39d9caa6222"
+        },
+        {
+          "source_page": 33,
+          "source_revision": "TP3904202-P033-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "Brake valve interrupts supply to cruise 4/3:3, brake lamp switch applies battery voltage to 4/3:7, disengaging cruise. Separate inputs, no quantitative timing or P-shift lock verification.",
+          "evidence_locator": "Braking state paragraph",
+          "origin_review_commit": "93aeffd989be217d998058625c17f39d9caa6222"
+        }
+      ]
     },
     {
       "id": "P019-D02",
@@ -4167,8 +4530,25 @@
         "31/6"
       ],
       "requirement": "Resolve exact diagram paths and variants; physical continuity, currents and safe connection require separate evidence.",
-      "status": "OPEN",
-      "reviews": []
+      "status": "PARTIAL",
+      "reviews": [
+        {
+          "source_page": 30,
+          "source_revision": "TP3904202-P030-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "5/1 A:2 and 4/3:10 through C2:42 use C1:24 BN-GR to 31/6. Cluster 5/1:E GN-OR goes to 4/3:13; not evidence C1:11/12 sensor return directly grounds there.",
+          "evidence_locator": "CR03",
+          "origin_review_commit": "7b8c68206c0d2e92a61b6089a074e72c903fa2a7"
+        },
+        {
+          "source_page": 31,
+          "source_revision": "TP3904202-P031-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "31/6 physical attachment illustration corroborates document allocation; no actual impedance or separate ABS return path verified.",
+          "evidence_locator": "31/6 and C1 panels",
+          "origin_review_commit": "7b8c68206c0d2e92a61b6089a074e72c903fa2a7"
+        }
+      ]
     },
     {
       "id": "P020-D04",
@@ -4758,6 +5138,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No ECU signal semantics or exact driver circuit established by physical panels.",
           "evidence_locator": "printed p29 LH/common physical panels"
+        },
+        {
+          "source_page": 30,
+          "source_revision": "TP3904202-P030-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Cruise ECU 4/3 and cluster E output do not establish LH/EZK pin semantics.",
+          "evidence_locator": "printed p30 cruise control schematic"
+        },
+        {
+          "source_page": 31,
+          "source_revision": "TP3904202-P031-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Cruise ECU 4/3 and cluster E output do not establish LH/EZK pin semantics.",
+          "evidence_locator": "printed p31 cruise control physical panels"
         }
       ]
     },
@@ -5267,6 +5661,227 @@
         "7/40"
       ],
       "requirement": "Use dedicated LH source and variant-specific physical evidence; no thresholds or hookup permission inferred.",
+      "status": "OPEN",
+      "reviews": []
+    },
+    {
+      "id": "P030-D01",
+      "origin_page": 30,
+      "issue": "Cruise 4/3:3 and :7 separate brake inputs, C7 side-specific wires, brake/clutch and AW variant",
+      "trigger_pages": [
+        31,
+        32,
+        33,
+        42,
+        43,
+        64,
+        65,
+        66,
+        67,
+        132,
+        133
+      ],
+      "external_triggers": [
+        "BENCH",
+        "VEHICLE"
+      ],
+      "watch_terms": [
+        "4/3",
+        "C7",
+        "3/38",
+        "3/39"
+      ],
+      "requirement": "Verify exact diagram or state evidence without assuming installed fitment, numerical limits or live connection safety.",
+      "status": "OPEN",
+      "reviews": [
+        {
+          "source_page": 31,
+          "source_revision": "TP3904202-P031-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Later illustration or state diagram reviewed; exact remaining physical or electrical claim not established.",
+          "evidence_locator": "printed p31 physical panels"
+        },
+        {
+          "source_page": 32,
+          "source_revision": "TP3904202-P032-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Later illustration or state diagram reviewed; exact remaining physical or electrical claim not established.",
+          "evidence_locator": "printed p32 functional diagram and text"
+        },
+        {
+          "source_page": 33,
+          "source_revision": "TP3904202-P033-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Braking paragraph explicitly states 4/3:3 supply interrupted and 4/3:7 battery voltage applied; already captured in p33 record; target variant, timing and physical behavior remain open.",
+          "evidence_locator": "printed p33 functional diagram and text"
+        }
+      ]
+    },
+    {
+      "id": "P030-D02",
+      "origin_page": 30,
+      "issue": "C1:24 ground31/6 and conditioned speedometer E output vs raw sensor pair",
+      "trigger_pages": [
+        31,
+        114,
+        115,
+        116,
+        117,
+        134,
+        135
+      ],
+      "external_triggers": [
+        "BENCH",
+        "VEHICLE"
+      ],
+      "watch_terms": [
+        "31/6",
+        "C1",
+        "4/3"
+      ],
+      "requirement": "Verify exact diagram or state evidence without assuming installed fitment, numerical limits or live connection safety.",
+      "status": "OPEN",
+      "reviews": [
+        {
+          "source_page": 31,
+          "source_revision": "TP3904202-P031-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Later illustration or state diagram reviewed; exact remaining physical or electrical claim not established.",
+          "evidence_locator": "printed p31 physical panels"
+        }
+      ]
+    },
+    {
+      "id": "P030-D03",
+      "origin_page": 30,
+      "issue": "Cruise 4/3:14 diagnostic socket B2 Y and protocol",
+      "trigger_pages": [
+        31,
+        98,
+        99
+      ],
+      "external_triggers": [
+        "SERVICE_SPEC",
+        "BENCH"
+      ],
+      "watch_terms": [
+        "4/3",
+        "17/11"
+      ],
+      "requirement": "Verify exact diagram or state evidence without assuming installed fitment, numerical limits or live connection safety.",
+      "status": "OPEN",
+      "reviews": [
+        {
+          "source_page": 31,
+          "source_revision": "TP3904202-P031-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Later illustration or state diagram reviewed; exact remaining physical or electrical claim not established.",
+          "evidence_locator": "printed p31 physical panels"
+        }
+      ]
+    },
+    {
+      "id": "P030-D04",
+      "origin_page": 30,
+      "issue": "Stalk switch live terminals, exact connector identity, actuator and circuit completeness",
+      "trigger_pages": [
+        31,
+        32,
+        33
+      ],
+      "external_triggers": [
+        "SERVICE_SPEC",
+        "BENCH",
+        "FINAL_TOPOLOGY"
+      ],
+      "watch_terms": [
+        "3/4",
+        "6/24"
+      ],
+      "requirement": "Verify exact diagram or state evidence without assuming installed fitment, numerical limits or live connection safety.",
+      "status": "OPEN",
+      "reviews": [
+        {
+          "source_page": 31,
+          "source_revision": "TP3904202-P031-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Later illustration or state diagram reviewed; exact remaining physical or electrical claim not established.",
+          "evidence_locator": "printed p31 physical panels"
+        },
+        {
+          "source_page": 32,
+          "source_revision": "TP3904202-P032-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "SET and maintain state descriptions, 35 km/h (20 mph as printed), duration and step information recorded in p32; no exact connector identity or actuator values.",
+          "evidence_locator": "printed p32 functional diagram and text"
+        },
+        {
+          "source_page": 33,
+          "source_revision": "TP3904202-P033-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Later illustration or state diagram reviewed; exact remaining physical or electrical claim not established.",
+          "evidence_locator": "printed p33 functional diagram and text"
+        }
+      ]
+    },
+    {
+      "id": "P031-D01",
+      "origin_page": 31,
+      "issue": "Physical connector viewing side, fitted cruise hardware and continuity",
+      "trigger_pages": [],
+      "external_triggers": [
+        "VEHICLE"
+      ],
+      "watch_terms": [
+        "4/3",
+        "C166"
+      ],
+      "requirement": "Verify exact diagram or state evidence without assuming installed fitment, numerical limits or live connection safety.",
+      "status": "OPEN",
+      "reviews": []
+    },
+    {
+      "id": "P032-D01",
+      "origin_page": 32,
+      "issue": "Cruise printed speed threshold and SET time behavior; exact 0.5 s and tolerances undefined",
+      "trigger_pages": [
+        33
+      ],
+      "external_triggers": [
+        "SERVICE_SPEC",
+        "BENCH"
+      ],
+      "watch_terms": [
+        "cruise control"
+      ],
+      "requirement": "Verify exact diagram or state evidence without assuming installed fitment, numerical limits or live connection safety.",
+      "status": "OPEN",
+      "reviews": [
+        {
+          "source_page": 33,
+          "source_revision": "TP3904202-P033-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Later illustration or state diagram reviewed; exact remaining physical or electrical claim not established.",
+          "evidence_locator": "printed p33 functional diagram and text"
+        }
+      ]
+    },
+    {
+      "id": "P033-D01",
+      "origin_page": 33,
+      "issue": "Brake dual-input switching timing and actual safe fault discrimination",
+      "trigger_pages": [],
+      "external_triggers": [
+        "SERVICE_SPEC",
+        "BENCH",
+        "VEHICLE"
+      ],
+      "watch_terms": [
+        "4/3",
+        "3/38",
+        "3/9"
+      ],
+      "requirement": "Verify exact diagram or state evidence without assuming installed fitment, numerical limits or live connection safety.",
       "status": "OPEN",
       "reviews": []
     }
