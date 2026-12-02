@@ -1,0 +1,940 @@
+{
+  "schema_version": 2,
+  "record_id": "TP3904202-P022-R0",
+  "document": {
+    "id": "TP3904202",
+    "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
+    "printed_page": 22,
+    "pdf_page_1_based": 24
+  },
+  "topic": "LH-jetronic 2.4 multipoint fuel injection system (B200F/G, B230F/FB/FD/G)",
+  "status": {
+    "image": "CONFIRMED",
+    "page_capture_closed": false,
+    "page_audit_complete": false,
+    "topology_approved": false,
+    "target": "UNVERIFIED",
+    "scope": "All visible functional regions and 35 ECU cavity records inventoried; traces are document observations, not release netlist."
+  },
+  "ecu": "4/23",
+  "pin_records": [
+    {
+      "pin": 1,
+      "wire": "Y-GR",
+      "trace": [
+        "4/23:1",
+        "4/10:17",
+        "C2:29",
+        "C3:18"
+      ],
+      "description": "EZK link",
+      "status": "DOCUMENT_TRACE",
+      "source": {
+        "printed_page": 22,
+        "region": "upper/left and ECU terminal column"
+      }
+    },
+    {
+      "pin": 2,
+      "wire": "OR",
+      "trace": [
+        "4/23:2",
+        "C54:8",
+        "J_TPS_IDLE",
+        "3/50:connector_1"
+      ],
+      "description": "TPS idle branch",
+      "status": "DOCUMENT_TRACE",
+      "source": {
+        "printed_page": 22,
+        "region": "upper/left and ECU terminal column"
+      }
+    },
+    {
+      "pin": 3,
+      "wire": "R-W",
+      "trace": [
+        "4/23:3",
+        "C54:7",
+        "3/50:connector_3"
+      ],
+      "description": "TPS second contact",
+      "status": "DOCUMENT_TRACE",
+      "source": {
+        "printed_page": 22,
+        "region": "upper/left and ECU terminal column"
+      }
+    },
+    {
+      "pin": 4,
+      "wire": "W",
+      "trace": [
+        "4/23:4",
+        "C3:12",
+        "11/1:2"
+      ],
+      "description": "fuse 1 output; p12 BN/W ambiguity retained",
+      "status": "DOCUMENT_TRACE",
+      "source": {
+        "printed_page": 22,
+        "region": "upper/left and ECU terminal column"
+      }
+    },
+    {
+      "pin": 5,
+      "wire": "BN",
+      "trace": [
+        "4/23:5",
+        "C55:5",
+        "J_31_33",
+        "31/33"
+      ],
+      "description": "ground path; separate C300 branch needs trace",
+      "status": "PARTIAL_DOCUMENT_TRACE",
+      "source": {
+        "printed_page": 22,
+        "region": "upper/left and ECU terminal column"
+      }
+    },
+    {
+      "pin": 6,
+      "wire": "BL-GN",
+      "trace": [
+        "4/23:6",
+        "C137:1",
+        "C50:2",
+        "7/17:2"
+      ],
+      "description": "MAF",
+      "status": "DOCUMENT_TRACE",
+      "source": {
+        "printed_page": 22,
+        "region": "upper/left and ECU terminal column"
+      }
+    },
+    {
+      "pin": 7,
+      "wire": "BL-R",
+      "trace": [
+        "4/23:7",
+        "C137:2",
+        "C50:3",
+        "7/17:3"
+      ],
+      "description": "MAF",
+      "status": "DOCUMENT_TRACE",
+      "source": {
+        "printed_page": 22,
+        "region": "upper/left and ECU terminal column"
+      }
+    },
+    {
+      "pin": 8,
+      "wire": "BL-W",
+      "trace": [
+        "4/23:8",
+        "C137:3",
+        "C50:4",
+        "7/17:4"
+      ],
+      "description": "MAF",
+      "status": "DOCUMENT_TRACE",
+      "source": {
+        "printed_page": 22,
+        "region": "upper/left and ECU terminal column"
+      }
+    },
+    {
+      "pin": 9,
+      "wire": "BL-Y",
+      "trace": [
+        "4/23:9",
+        "J_LH9_SWITCHED",
+        "C3:9",
+        "2/23:2"
+      ],
+      "description": "switched supply/fuel pump relay coil",
+      "status": "DOCUMENT_TRACE",
+      "source": {
+        "printed_page": 22,
+        "region": "upper/left and ECU terminal column"
+      }
+    },
+    {
+      "pin": 10,
+      "wire": "BL-SB",
+      "trace": [
+        "4/23:10",
+        "C154:1",
+        "J_FAN_LOW",
+        "2/11B:1"
+      ],
+      "description": "low fan request/control candidate; polarity not measured",
+      "status": "DOCUMENT_TRACE",
+      "source": {
+        "printed_page": 22,
+        "region": "upper/left and ECU terminal column"
+      }
+    },
+    {
+      "pin": 11,
+      "wire": "W-SB",
+      "trace": [
+        "4/23:11",
+        "C154:2",
+        "J_FAN_HIGH",
+        "2/11B:2"
+      ],
+      "description": "high fan request/control candidate",
+      "status": "DOCUMENT_TRACE",
+      "source": {
+        "printed_page": 22,
+        "region": "upper/left and ECU terminal column"
+      }
+    },
+    {
+      "pin": 12,
+      "wire": "GN-W",
+      "trace": [
+        "4/23:12",
+        "C3:24",
+        "C2:25",
+        "17/11:A2"
+      ],
+      "description": "diagnostic path",
+      "status": "DOCUMENT_TRACE",
+      "source": {
+        "printed_page": 22,
+        "region": "upper/left and ECU terminal column"
+      }
+    },
+    {
+      "pin": 13,
+      "wire": "GR-W",
+      "trace": [
+        "4/23:13",
+        "C54:4",
+        "7/16:1"
+      ],
+      "description": "engine management ECT",
+      "status": "DOCUMENT_TRACE",
+      "source": {
+        "printed_page": 22,
+        "region": "upper/left and ECU terminal column"
+      }
+    },
+    {
+      "pin": 14,
+      "wire": "GN-R",
+      "trace": [
+        "4/23:14",
+        "J_AC",
+        "C154:3",
+        "7/41:2"
+      ],
+      "description": "A/C pressure branch; C54:2 also branches",
+      "status": "DOCUMENT_TRACE",
+      "source": {
+        "printed_page": 22,
+        "region": "upper/left and ECU terminal column"
+      }
+    },
+    {
+      "pin": 15,
+      "wire": "GN-Y",
+      "trace": [
+        "4/23:15",
+        "C3:21",
+        "D1:2",
+        "OFFPAGE_4/6:23_OR_4/40:9"
+      ],
+      "description": "variant offpage destinations; exact condition pending",
+      "status": "PARTIAL_DOCUMENT_TRACE",
+      "source": {
+        "printed_page": 22,
+        "region": "upper/left and ECU terminal column"
+      }
+    },
+    {
+      "pin": 16,
+      "wire": null,
+      "trace": [],
+      "status": "NOT_DRAWN_IN_P22",
+      "note": "Not evidence of unused actual ECU cavity"
+    },
+    {
+      "pin": 17,
+      "wire": "SB",
+      "trace": [
+        "4/23:17",
+        "C54:6",
+        "31/32"
+      ],
+      "description": "ECU ground",
+      "status": "DOCUMENT_TRACE",
+      "source": {
+        "printed_page": 22,
+        "region": "ECU terminal column and lower branches"
+      }
+    },
+    {
+      "pin": 18,
+      "wire": "GR",
+      "trace": [
+        "4/23:18",
+        "C55:7",
+        "J_INJ_RETURN"
+      ],
+      "description": "injector control common node",
+      "status": "DOCUMENT_TRACE",
+      "source": {
+        "printed_page": 22,
+        "region": "ECU terminal column and lower branches"
+      }
+    },
+    {
+      "pin": 19,
+      "wire": "SB",
+      "trace": [
+        "4/23:19",
+        "C105:upper",
+        "18/1"
+      ],
+      "description": "bridge configuration; physical terminal not numbered",
+      "status": "PARTIAL_DOCUMENT_TRACE",
+      "source": {
+        "printed_page": 22,
+        "region": "ECU terminal column and lower branches"
+      }
+    },
+    {
+      "pin": 20,
+      "wire": "Y-SB",
+      "trace": [
+        "4/23:20",
+        "C3:14",
+        "2/23:4"
+      ],
+      "description": "fuel pump relay coil control",
+      "status": "DOCUMENT_TRACE",
+      "source": {
+        "printed_page": 22,
+        "region": "ECU terminal column and lower branches"
+      }
+    },
+    {
+      "pin": 21,
+      "wire": "R-SB",
+      "trace": [
+        "4/23:21",
+        "2/12:1"
+      ],
+      "description": "RSR coil control",
+      "status": "DOCUMENT_TRACE",
+      "source": {
+        "printed_page": 22,
+        "region": "ECU terminal column and lower branches"
+      }
+    },
+    {
+      "pin": 22,
+      "wire": "BN-W",
+      "trace": [
+        "4/23:22",
+        "C3:11",
+        "C2:26",
+        "4/10:3"
+      ],
+      "description": "EZK link plus 5/1C:9 branch",
+      "status": "DOCUMENT_TRACE",
+      "source": {
+        "printed_page": 22,
+        "region": "ECU terminal column and lower branches"
+      }
+    },
+    {
+      "pin": 23,
+      "wire": "Y-W",
+      "trace": [
+        "4/23:23",
+        "C55:3",
+        "C50:6",
+        "7/17:6"
+      ],
+      "description": "B200/230G only",
+      "status": "DOCUMENT_TRACE",
+      "source": {
+        "printed_page": 22,
+        "region": "ECU terminal column and lower branches"
+      }
+    },
+    {
+      "pin": 24,
+      "wire": "GN",
+      "trace": [
+        "4/23:24",
+        "C300:4"
+      ],
+      "description": "oxygen sensor signal; color transition/branch BN unresolved",
+      "status": "PARTIAL_DOCUMENT_TRACE",
+      "source": {
+        "printed_page": 22,
+        "region": "ECU terminal column and lower branches"
+      }
+    },
+    {
+      "pin": 25,
+      "wire": "Y",
+      "trace": [
+        "4/23:25",
+        "C55:2",
+        "C50:7",
+        "4/10:8"
+      ],
+      "description": "EZK link",
+      "status": "DOCUMENT_TRACE",
+      "source": {
+        "printed_page": 22,
+        "region": "ECU terminal column and lower branches"
+      }
+    },
+    {
+      "pin": 26,
+      "wire": null,
+      "trace": [],
+      "status": "NOT_DRAWN_IN_P22",
+      "note": "Not evidence of unused actual ECU cavity"
+    },
+    {
+      "pin": 27,
+      "wire": null,
+      "trace": [],
+      "status": "NOT_DRAWN_IN_P22",
+      "note": "Not evidence of unused actual ECU cavity"
+    },
+    {
+      "pin": 28,
+      "wire": "GR-R",
+      "trace": [
+        "4/23:28",
+        "C3:19",
+        "C2:37",
+        "4/10:4"
+      ],
+      "description": "EZK link",
+      "status": "DOCUMENT_TRACE",
+      "source": {
+        "printed_page": 22,
+        "region": "ECU terminal column and lower branches"
+      }
+    },
+    {
+      "pin": 29,
+      "wire": "BN-SB",
+      "trace": [
+        "4/23:29",
+        "C123:lower",
+        "18/2"
+      ],
+      "description": "automatic variant bridge configuration",
+      "status": "PARTIAL_DOCUMENT_TRACE",
+      "source": {
+        "printed_page": 22,
+        "region": "ECU terminal column and lower branches"
+      }
+    },
+    {
+      "pin": 30,
+      "wire": "P-W",
+      "trace": [
+        "4/23:30",
+        "C3:5",
+        "J_START"
+      ],
+      "description": "start request; P(W) and P branches",
+      "status": "DOCUMENT_TRACE",
+      "source": {
+        "printed_page": 22,
+        "region": "ECU terminal column and lower branches"
+      }
+    },
+    {
+      "pin": 31,
+      "wire": "Y-R",
+      "trace": [
+        "4/23:31",
+        "C55:4",
+        "C132:8",
+        "8/42:2"
+      ],
+      "description": "B230FD PAIR only; dashed",
+      "status": "DOCUMENT_TRACE",
+      "source": {
+        "printed_page": 22,
+        "region": "ECU terminal column and lower branches"
+      }
+    },
+    {
+      "pin": 32,
+      "wire": null,
+      "trace": [],
+      "status": "NOT_DRAWN_IN_P22",
+      "note": "Not evidence of unused actual ECU cavity"
+    },
+    {
+      "pin": 33,
+      "wire": "R-SB",
+      "trace": [
+        "4/23:33",
+        "C54:1",
+        "8/5:2"
+      ],
+      "description": "IAC control",
+      "status": "DOCUMENT_TRACE",
+      "source": {
+        "printed_page": 22,
+        "region": "ECU terminal column and lower branches"
+      }
+    },
+    {
+      "pin": 34,
+      "wire": "VO-W",
+      "trace": [
+        "4/23:34",
+        "C3:25",
+        "5/1E"
+      ],
+      "description": "instrument cluster offpage; specific terminal pending",
+      "status": "DOCUMENT_TRACE",
+      "source": {
+        "printed_page": 22,
+        "region": "ECU terminal column and lower branches"
+      }
+    },
+    {
+      "pin": 35,
+      "wire": "BL",
+      "trace": [
+        "4/23:35",
+        "C3:10",
+        "J_IGN_BL"
+      ],
+      "description": "ignition feed; F12/F13 exact port reconciliation pending",
+      "status": "PARTIAL_DOCUMENT_TRACE",
+      "source": {
+        "printed_page": 22,
+        "region": "ECU terminal column and lower branches"
+      }
+    }
+  ],
+  "circuits": [
+    {
+      "id": "N01",
+      "name": "B+ and fuse 1",
+      "traces": [
+        "1/1:+ R J_BAT",
+        "J_BAT BN C3:7 BN 11/1:upper",
+        "11/1:2 BN 2/23:1",
+        "11/1:2 W C3:12 W 4/23:4",
+        "J_BAT R 15/1 R 3/1:30 (two drawn leads)",
+        "J_BAT R J_RSR_BAT",
+        "J_RSR_BAT R 2/12:2",
+        "J_RSR_BAT R 2/12:4"
+      ],
+      "note": "Fuse element conditional; B+ and switched supply distinct.",
+      "status": "DOCUMENT_OBSERVATION",
+      "runtime_enabled": false,
+      "source": {
+        "printed_page": 22,
+        "region": "B+ and fuse 1"
+      }
+    },
+    {
+      "id": "N02",
+      "name": "RSR",
+      "traces": [
+        "2/12:1 R-SB 4/23:21",
+        "2/12:2 R J_RSR_BAT",
+        "2/12:4 R J_RSR_BAT",
+        "2/12:3 GN-R J_LH9_SWITCHED",
+        "J_LH9_SWITCHED BL-Y 4/23:9",
+        "J_LH9_SWITCHED BL-Y C3:9 BL-Y 2/23:2",
+        "J_LH9_SWITCHED BL-Y C137:4 C50:5 BL-Y 7/17:5",
+        "J_LH9_SWITCHED GN-R C55:6 GN-R J_INJ_SUPPLY"
+      ],
+      "note": "Coil 2–1, switched contact 4–3; diagram state depicted energized; actual resistance, thresholds and part number not established. C3:9 not RSR terminal 2 on p22.",
+      "status": "DOCUMENT_OBSERVATION",
+      "runtime_enabled": false,
+      "source": {
+        "printed_page": 22,
+        "region": "RSR"
+      }
+    },
+    {
+      "id": "N03",
+      "name": "Main pump relay",
+      "traces": [
+        "2/23:1 BN 11/1:2",
+        "2/23:2 BL-Y C3:9",
+        "2/23:4 Y-SB C3:14 Y-SB 4/23:20",
+        "2/23:3 P J_PUMP_FEED",
+        "J_PUMP_FEED P 11/11:upper",
+        "J_PUMP_FEED P C102:2 P 6/31:positive",
+        "6/31:return SB C102:1 SB 31/31 SB 31/10"
+      ],
+      "note": "Coil 2–4, diode drawn across coil; polarity and contact internal alternative not physically validated. Main pump on relay side of fuse 11 in shown drawing.",
+      "status": "DOCUMENT_OBSERVATION",
+      "runtime_enabled": false,
+      "source": {
+        "printed_page": 22,
+        "region": "Main pump relay"
+      }
+    },
+    {
+      "id": "N04",
+      "name": "Primer and oxygen heater",
+      "traces": [
+        "11/11:2 P C1:17 P C93:1 P 6/33-1",
+        "6/33-1:return SB C93:4 SB OFFPAGE_31/11_OR_31/13",
+        "11/11:3 P C3:8 P C300:1"
+      ],
+      "note": "Fuse 11 ports 2 and 3 shown on lower side; verify socket aliases; rear ground alternative by body. C300 sensor-side mapping pending.",
+      "status": "DOCUMENT_OBSERVATION",
+      "runtime_enabled": false,
+      "source": {
+        "printed_page": 22,
+        "region": "Primer and oxygen heater"
+      }
+    },
+    {
+      "id": "N05",
+      "name": "Injection and IAC",
+      "traces": [
+        "4/23:18 GR C55:7 GR J_INJ_RETURN",
+        "J_INJ_RETURN GR 8/6",
+        "J_INJ_RETURN GR 8/7",
+        "J_INJ_RETURN GR 8/8",
+        "J_INJ_RETURN GR 8/9",
+        "J_INJ_SUPPLY GN 8/6",
+        "J_INJ_SUPPLY GN 8/7",
+        "J_INJ_SUPPLY GN 8/8",
+        "J_INJ_SUPPLY GN 8/9",
+        "J_INJ_SUPPLY GN 8/5:1",
+        "4/23:33 R-SB C54:1 R-SB 8/5:2"
+      ],
+      "note": "No individual injector terminal number printed; all four supply and return branches explicitly shown. C54:3 IAC1 not shown in this path; preserve table vs circuit discrepancy.",
+      "status": "DOCUMENT_OBSERVATION",
+      "runtime_enabled": false,
+      "source": {
+        "printed_page": 22,
+        "region": "Injection and IAC"
+      }
+    },
+    {
+      "id": "N06",
+      "name": "ECT",
+      "traces": [
+        "7/16:1 GR-W C54:4 GR-W 4/23:13",
+        "7/16:2 R-SB C51:7 R-SB 4/10:2"
+      ],
+      "note": "Two thermistor elements depicted to sensor body ground; ordinary cluster sender separate. No resistance curve inferred.",
+      "status": "DOCUMENT_OBSERVATION",
+      "runtime_enabled": false,
+      "source": {
+        "printed_page": 22,
+        "region": "ECT"
+      }
+    },
+    {
+      "id": "N07",
+      "name": "TPS",
+      "traces": [
+        "3/50:connector_1 OR J_TPS_IDLE OR C54:8 OR 4/23:2",
+        "J_TPS_IDLE OR C51:6 OR 4/10:7",
+        "3/50:connector_3 R-W C54:7 R-W 4/23:3",
+        "3/50:connector_2 SB 31/32"
+      ],
+      "note": "TPS component-side terminals printed 2/18/3 vs harness 1/2/3; retain numbering namespaces.",
+      "status": "DOCUMENT_OBSERVATION",
+      "runtime_enabled": false,
+      "source": {
+        "printed_page": 22,
+        "region": "TPS"
+      }
+    },
+    {
+      "id": "N08",
+      "name": "MAF",
+      "traces": [
+        "7/17:1 BN C132:4 BN 31/33",
+        "7/17:2 BL-GN C50:2 C137:1 BL-GN 4/23:6",
+        "7/17:3 BL-R C50:3 C137:2 BL-R 4/23:7",
+        "7/17:4 BL-W C50:4 C137:3 BL-W 4/23:8",
+        "7/17:5 BL-Y C50:5 C137:4 BL-Y J_LH9_SWITCHED",
+        "7/17:6 Y-W C50:6 C55:3 Y-W 4/23:23 (B200/230G)"
+      ],
+      "note": "C132:4 in p22 and p23 contradicts p14 C132:5 MAF1. No silent correction; B230FB actual cavity unverified.",
+      "status": "DOCUMENT_OBSERVATION",
+      "runtime_enabled": false,
+      "source": {
+        "printed_page": 22,
+        "region": "MAF"
+      }
+    },
+    {
+      "id": "N09",
+      "name": "A/C",
+      "traces": [
+        "4/23:14 GN-R J_AC",
+        "J_AC GN-R C154:3 GN-R 7/41:2",
+        "J_AC GN-R (GN-SB) C54:2 GN-R UNNUMBERED_CONNECTOR SB 8/3"
+      ],
+      "note": "8/3 case ground depicted; pressure sensor vs clutch path does not prove independent command source.",
+      "status": "DOCUMENT_OBSERVATION",
+      "runtime_enabled": false,
+      "source": {
+        "printed_page": 22,
+        "region": "A/C"
+      }
+    },
+    {
+      "id": "N10",
+      "name": "Fan control",
+      "traces": [
+        "4/23:10 BL-SB C154:1 J_FAN_LOW BL-SB 2/11B:1",
+        "J_FAN_LOW BL-SB 7/38:1",
+        "4/23:11 W-SB C154:2 J_FAN_HIGH W-SB 2/11B:2",
+        "J_FAN_HIGH W-SB 7/40:2"
+      ],
+      "note": "p28 fan power stage and pressure switch grounds pending.",
+      "status": "DOCUMENT_OBSERVATION",
+      "runtime_enabled": false,
+      "source": {
+        "printed_page": 22,
+        "region": "Fan control"
+      }
+    },
+    {
+      "id": "N11",
+      "name": "Diagnostic socket",
+      "traces": [
+        "4/23:12 GN-W C3:24 C2:25 GN-W 17/11:A2",
+        "17/11:A8 SB 31/2",
+        "17/11:A4 BL J_IGN_BL",
+        "J_IGN_BL BL C2:28",
+        "J_IGN_BL BL 8/17:2",
+        "J_IGN_BL BL 4/15:4",
+        "J_IGN_BL BL 4/10:6"
+      ],
+      "note": "A4 supply candidate not a serial data pin; p98 required. 17/11 A terminal positions read from diagram; verify exact physical orientation.",
+      "status": "DOCUMENT_OBSERVATION",
+      "runtime_enabled": false,
+      "source": {
+        "printed_page": 22,
+        "region": "Diagnostic socket"
+      }
+    },
+    {
+      "id": "N12",
+      "name": "Start and instrument links",
+      "traces": [
+        "4/23:30 P-W C3:5 J_START",
+        "J_START P 3/1:50",
+        "J_START P(W) 6/25:50",
+        "J_START P C2:24 P 17/1:1",
+        "4/23:22 BN-W C3:11 C2:26 BN-W 4/10:3",
+        "C2:26 BN-W 5/1C:9",
+        "4/23:34 VO-W C3:25 VO-W 5/1E"
+      ],
+      "note": "Start request not proof of motor rotation; AW inhibitor p42 pending.",
+      "status": "DOCUMENT_OBSERVATION",
+      "runtime_enabled": false,
+      "source": {
+        "printed_page": 22,
+        "region": "Start and instrument links"
+      }
+    },
+    {
+      "id": "N13",
+      "name": "PAIR option",
+      "traces": [
+        "4/23:31 Y-R C55:4 Y-R C132:8 Y-R 8/42:2",
+        "8/42:1 BL-BN C2:50 BL-BN 11/13:lower"
+      ],
+      "note": "B230FD only dashed circuit; excluded from FB target but in B230 research scope.",
+      "status": "DOCUMENT_OBSERVATION",
+      "runtime_enabled": false,
+      "source": {
+        "printed_page": 22,
+        "region": "PAIR option"
+      }
+    },
+    {
+      "id": "N14",
+      "name": "Ground and configuration bridges",
+      "traces": [
+        "4/23:17 SB C54:6 SB 31/32",
+        "4/23:5 BN C55:5 BN J_31_33",
+        "C55:8 BN C105:lower",
+        "C105:upper SB 4/23:19",
+        "C105:lower BN C123:upper",
+        "C123:lower BN-SB 4/23:29",
+        "J_31_33 BN 31/33",
+        "C300:2 SB 31/1"
+      ],
+      "note": "C105 18/1 and C123 18/2 bridge symbols, AUTO label retained; exact closure and C300 BN branch require re-trace.",
+      "status": "PARTIAL_DOCUMENT_TRACE",
+      "runtime_enabled": false,
+      "source": {
+        "printed_page": 22,
+        "region": "Ground and configuration bridges"
+      }
+    },
+    {
+      "id": "N15",
+      "name": "Ignition and fuse 12/13 branch",
+      "traces": [
+        "3/1:15R BL-R 11/12:upper region",
+        "4/23:35 BL C3:10 J_IGN_BL",
+        "J_IGN_BL BL 11/13:upper region",
+        "11/13:lower BL-BN C2:50"
+      ],
+      "note": "Exact 11/12 vs 11/13 bridge and numbered-port assignments pending; do not treat as validated netlist.",
+      "status": "PARTIAL_DOCUMENT_TRACE",
+      "runtime_enabled": false,
+      "source": {
+        "printed_page": 22,
+        "region": "Ignition and fuse 12/13 branch"
+      }
+    },
+    {
+      "id": "N16",
+      "name": "Oxygen sensor",
+      "traces": [
+        "7/15 sensor-side W heater leads toward C300:1/2",
+        "C300:1 P C3:8 P fuse11",
+        "C300:2 SB 31/1",
+        "C300:4 GN 4/23:24",
+        "C300 BN branch to 4/23:5 region"
+      ],
+      "note": "p23 physical figure shows sensor-side W/W/SB vs harness-side P/SB/GN and BN marking. Exact C300 signal/ground variant and pin labels require independent trace. p22 specifies B200F/B230F/FB/FD; dashed alternatives preserved.",
+      "status": "PARTIAL_DOCUMENT_TRACE",
+      "runtime_enabled": false,
+      "source": {
+        "printed_page": 22,
+        "region": "Oxygen sensor"
+      }
+    },
+    {
+      "id": "N17",
+      "name": "Other ECU inputs and links",
+      "traces": [
+        "4/23:15 GN-Y C3:21 D1:2 to 4/6:23 or 4/40:9",
+        "4/23:1 Y-GR C3:18 C2:29 4/10:17",
+        "4/23:28 GR-R C3:19 C2:37 4/10:4",
+        "4/23:25 Y C55:2 C50:7 4/10:8"
+      ],
+      "note": "No digital protocol, signal direction or quantitative levels inferred beyond diagram endpoints.",
+      "status": "DOCUMENT_OBSERVATION",
+      "runtime_enabled": false,
+      "source": {
+        "printed_page": 22,
+        "region": "Other ECU inputs and links"
+      }
+    }
+  ],
+  "component_inventory": [
+    "1/1",
+    "2/12",
+    "2/23",
+    "3/1",
+    "3/50",
+    "4/23",
+    "4/10",
+    "7/17",
+    "7/16",
+    "7/15",
+    "8/3",
+    "8/5",
+    "8/6",
+    "8/7",
+    "8/8",
+    "8/9",
+    "8/42",
+    "6/31",
+    "6/33-1",
+    "11/1",
+    "11/11",
+    "11/12",
+    "11/13",
+    "15/1",
+    "17/1",
+    "17/11",
+    "18/1",
+    "18/2",
+    "31/1",
+    "31/2",
+    "31/10",
+    "31/11",
+    "31/13",
+    "31/31",
+    "31/32",
+    "31/33",
+    "C1",
+    "C2",
+    "C3",
+    "C50",
+    "C51",
+    "C54",
+    "C55",
+    "C93",
+    "C102",
+    "C105",
+    "C123",
+    "C132",
+    "C137",
+    "C154",
+    "C300",
+    "D1"
+  ],
+  "offpage_references": [
+    "4/6:23",
+    "4/40:9",
+    "7/41:2",
+    "5/1C:9",
+    "6/25:50",
+    "7/38:1",
+    "2/11B:1",
+    "2/11B:2",
+    "7/40:2",
+    "5/1E",
+    "8/17:2",
+    "4/15:4",
+    "4/10:6"
+  ],
+  "source_conflicts": [
+    {
+      "id": "P022-C01",
+      "description": "p12 C3:9 RSR terminal 2 differs from p22 C3:9 → 2/23:2. RSR2 and RSR4 are B+ in p22; do not join C3:9 to RSR2."
+    },
+    {
+      "id": "P022-C02",
+      "description": "p14 C132:5 MAF1 vs p22/p23 C132:4 BN. Preserve conflict."
+    },
+    {
+      "id": "P022-C03",
+      "description": "p17 C54:3 IAC1 listed vs p22 IAC1 supplied at injector junction; exact alternate path pending."
+    }
+  ],
+  "unresolved_items": [
+    "Independent segment-by-segment proof not performed; paths represented as chains, not executable edge list.",
+    "C300 sensor-side variants and BN/GN connection, C105/C123 AUTO bridge state, 11/12–13 physical terminals, D1 exact pin and equipment variant.",
+    "Exact relay/fuse pin numbering, polarity, timing, dynamic behavior and safe probing remain unverified.",
+    "23-page title conflict; corroboration only."
+  ],
+  "next": {
+    "printed_page": 23
+  },
+  "runtime_changes": false,
+  "vehicle_connection_approved": false
+}
