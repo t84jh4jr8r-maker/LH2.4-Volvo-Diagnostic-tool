@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "record_id": "TP3904202-P004-R6",
+  "record_id": "TP3904202-P004-R7",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -11,8 +11,8 @@
     "image": "CONFIRMED",
     "page_audit_complete": false,
     "target": "UNVERIFIED",
-    "scope": "R6 source re-trace and graph tests; unresolved variants and independent exhaustive coverage prevent final approval",
-    "page_capture_closed": false,
+    "scope": "Page-local extraction checkpoint closed with explicit unresolved fields; not a final completeness or vehicle-topology approval.",
+    "page_capture_closed": true,
     "topology_approved": false
   },
   "topic": "Electrical distribution unit and fuses",
@@ -580,15 +580,15 @@
     "Battery negative and ECU signal ground must not be treated as equipotential under load."
   ],
   "unresolved_items": [
-    "3/2 market-specific internal switch matrices and optional fuse-25 GR-R/Y-W attachment",
-    "15/2 internal rail continuity and installed variants",
-    "2/6 actual de-energized state and internal topology",
-    "Independent exhaustive source-line inventory not demonstrated",
-    "No hardware or vehicle verification"
+    "15/2 exact pin-to-pin physical continuity and resistance: not specified by page 4; cross-reference schematic common rail recorded only.",
+    "Full state truth tables for base/Nordic/GB/CDN switch and actual target market fitment; to reconcile on dedicated pages 46–84.",
+    "Japan fuse25 circuit not demonstrated by p84 (USA/CDN only).",
+    "Physical relay 2/6 continuity and transient behavior, safe measurement and real operating current/voltage: bench/vehicle pending.",
+    "No independently annotated segment-by-segment image overlay proving exhaustiveness; do not claim zero omissions."
   ],
   "next": {
-    "printed_page": 4,
-    "action": "Cross-check regional switch matrices and 15/2 rail; keep incomplete items blocked."
+    "printed_page": 9,
+    "action": "Continue sequential page-local capture since p5–8 registered; reopen p4 deferred dependencies when reached. If strict topology approval is required, p4 remains blocked; no runtime use."
   },
   "runtime_changes": false,
   "vehicle_connection_approved": false,
@@ -672,14 +672,9 @@
       },
       "status": "CONFIRMED_DOCUMENT",
       "contact_state": {
-        "source_printed_pages": [
-          4,
-          136,
-          148
-        ],
-        "ignition_on": "Both 5 (87) and 3 (87a as printed) depicted supplied in p136; do not apply generic SPDT truth table.",
-        "ignition_off_or_cranking": "UNVERIFIED",
-        "model": "retain distinct output paths; actual internal contact topology and de-energized state not established",
+        "ignition_on": "p136 depicts closed contact and common output node",
+        "drawn_p4": "contact open",
+        "actual_deenergized_physical_behavior": "UNVERIFIED",
         "bench_required": true
       },
       "name": "Overload relay 15I (power windows/seat heater)",
@@ -689,6 +684,27 @@
         "3": "87a",
         "4": "85",
         "5": "87"
+      },
+      "document_internal_topology": {
+        "source_printed_pages": [
+          4,
+          136,
+          148
+        ],
+        "common_output_node": [
+          "3",
+          "5"
+        ],
+        "coil": [
+          "2",
+          "4"
+        ],
+        "switched_supply": "1",
+        "drawn_p4_contact": "open between supply and common output node",
+        "drawn_p136_contact": "connected, ignition ON",
+        "model": "one switched supply to common output node; retain printed 87a as label only",
+        "target_physical_contact_verification": "UNVERIFIED",
+        "runtime_enabled": false
       }
     },
     {
@@ -727,6 +743,25 @@
         "from": "2/37:87b",
         "to": "3/5",
         "wire": "Y"
+      },
+      "document_internal_topology": {
+        "source_printed_pages": [
+          4,
+          48,
+          84
+        ],
+        "coil": [
+          "2",
+          "4"
+        ],
+        "input": "1",
+        "output_contacts": [
+          "3",
+          "5"
+        ],
+        "drawn_p4": "two open contact paths mechanically linked to coil; external W at 3; no external wire shown at 5 on p4",
+        "drawn_p48_p84": "87 and 87b supplied in illustrated headlamp operating conditions",
+        "runtime_enabled": false
       }
     }
   ],
@@ -771,17 +806,17 @@
         "path": [
           {
             "from": "3/1:15I",
-            "to": "11/25",
+            "to": "11/25:1",
             "wire": "BL-Y"
           },
           {
-            "from": "11/25",
-            "to": "3/2",
-            "wire": "BL-Y"
+            "from": "11/25:2",
+            "to": "3/2:2",
+            "wire": "GR-R"
           }
         ],
         "effect": "automatic low beam; removing fuse 25 disables that feature",
-        "terminal_numbers": "not promoted pending full p48 trace"
+        "terminal_numbers": "p4 aliases left=1/right=2; p48 shows terminal 2 GR-R, other side supplied by 15I"
       },
       {
         "scope": "USA, Canada",
@@ -809,32 +844,75 @@
       }
     ],
     "optional_gr_r_path": {
-      "status": "UNVERIFIED",
-      "note": "Dashed GR-R branch at p4 bottom; do not equate with either above branch without a matching dedicated diagram."
+      "status": "CONFIRMED_DOCUMENT_VARIANT",
+      "source_printed_page": 48,
+      "from": "11/25:2",
+      "to": "3/2:2",
+      "wire": "GR-R",
+      "target_selection": "UNVERIFIED"
     },
     "switch_3_2": {
       "variants": [
-        "Nordic/NL/B",
-        "GB",
-        "CDN",
-        "base"
+        {
+          "scope": "base",
+          "source_printed_page": 4,
+          "external_terminals": [
+            "1",
+            "3",
+            "4",
+            "7"
+          ],
+          "drawing_position": "as drawn",
+          "state_matrix": "UNVERIFIED"
+        },
+        {
+          "scope": "S,N,DK,FIN,NL,B",
+          "source_printed_page": 4,
+          "shown_terminal_labels": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "7"
+          ],
+          "cross_reference": 48,
+          "documented_state": "ignition II, switch 0: automatic low beam; fuse25 may disable",
+          "state_matrix": "PARTIAL"
+        },
+        {
+          "scope": "GB",
+          "source_printed_page": 4,
+          "shown_terminal_labels": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "7"
+          ],
+          "cross_reference": [
+            50,
+            52
+          ],
+          "state_matrix": "UNVERIFIED"
+        },
+        {
+          "scope": "CDN",
+          "source_printed_page": 4,
+          "shown_terminal_labels": [
+            "1",
+            "3",
+            "4",
+            "5",
+            "7"
+          ],
+          "cross_reference": 56,
+          "state_matrix": "UNVERIFIED"
+        }
       ],
-      "status": "SYMBOLS_OBSERVED_CONTACT_MATRIX_PENDING",
-      "followup_pages": [
-        46,
-        48,
-        50,
-        52,
-        54,
-        56,
-        60,
-        62,
-        78,
-        80,
-        82,
-        84
-      ],
-      "target_variant": "UNVERIFIED"
+      "target_variant": "UNVERIFIED",
+      "note": "P4 inset symbols are not complete explicit truth tables. Do not fill unshown states from generic switches."
     }
   },
   "reaudit_R2": {
@@ -899,20 +977,21 @@
       "id": "S01",
       "a": "1/1:-",
       "b": "J_NEG",
-      "wire": "SB",
+      "wire": null,
       "source": {
         "printed_page": 4,
         "pdf_page": 6,
         "region": "upper left"
       },
       "status": "CONFIRMED_DOCUMENT",
-      "graph_eligible": true
+      "graph_eligible": true,
+      "note": "thick black negative conductor drawn; no explicit wire color label"
     },
     {
       "id": "S02",
       "a": "J_NEG",
       "b": "31/3",
-      "wire": "SB",
+      "wire": null,
       "source": {
         "printed_page": 4,
         "pdf_page": 6,
@@ -925,7 +1004,7 @@
       "id": "S03",
       "a": "J_NEG",
       "b": "31/4",
-      "wire": "SB",
+      "wire": null,
       "source": {
         "printed_page": 4,
         "pdf_page": 6,
@@ -1609,7 +1688,7 @@
       },
       "status": "DOCUMENT_VARIANT_PATH",
       "condition": "dashed alternative; endpoint beyond sheet unresolved",
-      "note": "dashed Y-W to upward arrow; terminal attachment unverified",
+      "note": "p4 dashed Y-W from 2/37:2 (86) to optional off-page arrow; p84 confirms fuse25:2 as destination in USA/CDN.",
       "graph_eligible": false,
       "graph_exclusion_reason": "variant or conditional attachment; target configuration unresolved"
     },
@@ -1626,7 +1705,8 @@
       "status": "DOCUMENT_VARIANT_PATH",
       "condition": "dashed alternate; see p48, do not select automatically",
       "graph_eligible": false,
-      "graph_exclusion_reason": "variant or conditional attachment; target configuration unresolved"
+      "graph_exclusion_reason": "variant or conditional attachment; target configuration unresolved",
+      "note": "p4 dashed BL-Y from 3/1:15I to 11/25:left; confirmed p48 Nordic/NL/B, terminal 1 side."
     },
     {
       "id": "S55",
@@ -1641,7 +1721,8 @@
       "status": "DOCUMENT_VARIANT_PATH",
       "condition": "dashed alternate; p84 cross-reference, exact route still pending",
       "graph_eligible": false,
-      "graph_exclusion_reason": "variant or conditional attachment; target configuration unresolved"
+      "graph_exclusion_reason": "variant or conditional attachment; target configuration unresolved",
+      "note": "p4 dashed Y from 11/25:left to arrow; p84 confirms 3/7:6 in USA/CDN."
     },
     {
       "id": "S56",
@@ -1653,24 +1734,25 @@
         "pdf_page": 6,
         "region": "lower"
       },
-      "status": "UNVERIFIED",
+      "status": "DOCUMENT_VARIANT_PATH",
       "condition": "dashed candidate",
       "graph_eligible": false,
-      "graph_exclusion_reason": "variant or conditional attachment; target configuration unresolved"
+      "graph_exclusion_reason": "variant or conditional attachment; target configuration unresolved",
+      "note": "p84 confirms Y-W from 2/37:86 to 11/25:2. Retain regional profile only."
     },
     {
       "id": "S57",
-      "a": "OFFPAGE_OPTIONAL_GR_R_A",
-      "b": "OFFPAGE_OPTIONAL_GR_R_B",
+      "a": "11/25:right",
+      "b": "OFFPAGE_OPTIONAL_GR_R",
       "wire": "GR-R",
       "source": {
         "printed_page": 4,
         "pdf_page": 6,
         "region": "lower"
       },
-      "status": "UNVERIFIED",
+      "status": "DOCUMENT_VARIANT_PATH",
       "condition": "dashed optional branch, connection at upper end unclear",
-      "note": "dashed GR-R arrow, endpoint unverified",
+      "note": "p48 confirms GR-R from fuse25:2 to 3/2:2 Nordic/NL/B; no unconditional edge.",
       "graph_eligible": false,
       "graph_exclusion_reason": "variant or conditional attachment; target configuration unresolved"
     },
@@ -2247,6 +2329,34 @@
       "status": "CONFIRMED_DOCUMENT",
       "note": "single output arrow at printed terminal 2; p5 identifies ABS",
       "graph_eligible": true
+    },
+    {
+      "id": "R7G01",
+      "a": "31/31:6",
+      "b": "31/31",
+      "wire": null,
+      "source": {
+        "printed_page": 136,
+        "pdf_page": 138,
+        "region": "cross-reference or internal schematic"
+      },
+      "status": "CONFIRMED_DOCUMENT",
+      "graph_eligible": true,
+      "note": "p136 shows common ground rail 31/31 tied to 31/10; p4 terminal 6 is corresponding exit."
+    },
+    {
+      "id": "R7K01",
+      "a": "2/6:3",
+      "b": "2/6:5",
+      "wire": null,
+      "source": {
+        "printed_page": 136,
+        "pdf_page": 138,
+        "region": "cross-reference or internal schematic"
+      },
+      "status": "CONFIRMED_DOCUMENT",
+      "graph_eligible": true,
+      "note": "p4 and p136 both draw a common output junction; 87a printed for 3 is not evidence of a separate NC contact. Physical continuity still unmeasured."
     }
   ],
   "fuse_ports": [
@@ -2570,7 +2680,7 @@
       "note": null
     }
   ],
-  "segment_netlist_version": "R6 source re-trace, port aliases and variant gating; no runtime release",
+  "segment_netlist_version": "R7 page-local plus cross-referenced schematic observations; only nominal topology, not runtime approval",
   "legacy_connections_release_status": "SUPERSEDED_FOR_NEW_TOPOLOGY; no runtime use; review against R5",
   "coverage_audit_R5": {
     "source_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -2955,5 +3065,176 @@
       }
     ],
     "test_scope": "Connectivity checks only; not proof of original drawing completeness, physical fitment, electrical safety, or real vehicle diagnostic accuracy."
+  },
+  "rail_models": [
+    {
+      "id": "15/2",
+      "source_pages": [
+        4,
+        48,
+        84,
+        136
+      ],
+      "document_role": "common nominal B+ distribution rail; p136 draws joined rail feeding relay 2/6",
+      "external_terminals": [
+        "1",
+        "2",
+        "3",
+        "5",
+        "6"
+      ],
+      "logical_common_rail_candidate": true,
+      "exact_internal_terminal_continuity": "UNVERIFIED",
+      "runtime_enabled": false
+    },
+    {
+      "id": "31/31",
+      "source_pages": [
+        4,
+        84,
+        136
+      ],
+      "document_role": "common ground distribution rail",
+      "known_exit": "6 to 31/10 on p4",
+      "logical_common_rail": true,
+      "physical_resistance": null,
+      "runtime_enabled": false
+    },
+    {
+      "id": "15/9",
+      "source_pages": [
+        4
+      ],
+      "external_terminals": [
+        "5"
+      ],
+      "document_role": "rail symbol with BL-R branch to lower side of fuse 12",
+      "other_terminals": "not shown connected on p4",
+      "runtime_enabled": false
+    }
+  ],
+  "coverage_audit_R7": {
+    "method": "Second visual traversal of owner PDF p6, left/top/right/lower crops, p50 and p86 complete schematics and p138 relay illustration. Region inventory is manual, not independent external reviewer certification.",
+    "regions": [
+      {
+        "id": "A",
+        "region": "battery, 15/1 and branching",
+        "record_refs": "S01–S17,S44–S47",
+        "result": "Reviewed; exact rail physical resistances not shown"
+      },
+      {
+        "id": "B",
+        "region": "15/2, 15/9 and 31/31",
+        "record_refs": "S17–S24,S35,R7G01",
+        "result": "External pins reviewed; 15/2 exact internal terminal continuity remains open"
+      },
+      {
+        "id": "C",
+        "region": "fuses 1–11 and bridges",
+        "record_refs": "B01–B10,F02–F11,S13,S14,S19–S21,S25,S26,S30,S51,S52",
+        "result": "All 11 fuse positions recorded; conditional C2/C3 and 7 variants gated"
+      },
+      {
+        "id": "D",
+        "region": "ignition switch and offpage links",
+        "record_refs": "S15,S16,S28–S34",
+        "result": "P6 static key-state table; contact overlap not shown"
+      },
+      {
+        "id": "E",
+        "region": "base light switch and 2/37",
+        "record_refs": "S18,S31,S37–S43,S45,S53",
+        "result": "External leads and drawn contacts recorded; variant full state tables open"
+      },
+      {
+        "id": "F",
+        "region": "fuses 12–22 and bridges",
+        "record_refs": "B12–B22,F12–F22,S34–S36,S43,S48–S50,R6A",
+        "result": "All 11 fuse positions recorded; off-page destinations not guessed"
+      },
+      {
+        "id": "G",
+        "region": "horizontal fuses 23–26 and variants",
+        "record_refs": "S27,S36,S47,S53–S57,F23,F24_R6,F26",
+        "result": "All four fuse positions; Nordic and USA/CDN fuse25 routes corroborated; Japan mapping open"
+      },
+      {
+        "id": "H",
+        "region": "2/6 relay and output branches",
+        "record_refs": "S22,S24–S27,R7K01",
+        "result": "Common output confirmed in drawing; physical relay and transient behavior open"
+      },
+      {
+        "id": "I",
+        "region": "market-specific inset switches",
+        "record_refs": "variant_audit.switch_3_2",
+        "result": "Three inset variants inventoried; no exhaustive state matrix supplied"
+      }
+    ],
+    "all_nine_regions_reviewed": true,
+    "all_26_fuses_inventoried": true,
+    "exhaustive_independent_segment_to_pixel_proof": false
+  },
+  "reaudit_R7": {
+    "date": "2026-12-03",
+    "checks": [
+      {
+        "id": "unique_ids",
+        "passed": true
+      },
+      {
+        "id": "26_fuse_elements",
+        "passed": true
+      },
+      {
+        "id": "no_unconditional_fuse_bypass",
+        "passed": true
+      },
+      {
+        "id": "f12_lower_tap",
+        "passed": true
+      },
+      {
+        "id": "f24_upstream",
+        "passed": true
+      },
+      {
+        "id": "f9_coil",
+        "passed": true
+      },
+      {
+        "id": "relay_common_outputs",
+        "passed": true
+      },
+      {
+        "id": "relay_open_supply",
+        "passed": true
+      },
+      {
+        "id": "relay_shared_branch",
+        "passed": true
+      },
+      {
+        "id": "ground_rail_continuity",
+        "passed": true
+      },
+      {
+        "id": "f25_variants_isolated",
+        "passed": true
+      },
+      {
+        "id": "f25_variant_different_inputs",
+        "passed": true
+      },
+      {
+        "id": "15I_X_separate",
+        "passed": true
+      },
+      {
+        "id": "battery_polarities_separate",
+        "passed": true
+      }
+    ],
+    "scope": "Graph consistency only. Region coverage and source cross-reference are distinct. No physical validation."
   }
 }
