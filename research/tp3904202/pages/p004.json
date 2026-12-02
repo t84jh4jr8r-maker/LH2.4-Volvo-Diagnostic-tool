@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "record_id": "TP3904202-P004-R9",
+  "record_id": "TP3904202-P004-R10",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -584,7 +584,8 @@
     "Full state truth tables for base/Nordic/GB/CDN switch and actual target market fitment; to reconcile on dedicated pages 46–84.",
     "Japan fuse25 circuit not demonstrated by p84 (USA/CDN only).",
     "Physical relay 2/6 continuity and transient behavior, safe measurement and real operating current/voltage: bench/vehicle pending.",
-    "No independently annotated segment-by-segment image overlay proving exhaustiveness; do not claim zero omissions."
+    "No independently annotated segment-by-segment image overlay proving exhaustiveness; do not claim zero omissions.",
+    "C3:7/C3:9 apparent RSR pos.2 overlap in p12; resolve against p22–23 before target topology."
   ],
   "next": {
     "printed_page": 9,
@@ -1123,11 +1124,11 @@
         "region": "upper left"
       },
       "status": "DOCUMENT_VARIANT_PATH",
-      "target_status": "UNVERIFIED",
+      "target_status": "UNVERIFIED_TOPOLOGY",
       "condition": "alternate drawn branch; exact engine scope not assigned",
       "graph_eligible": false,
       "graph_exclusion_reason": "variant or conditional attachment; target configuration unresolved",
-      "note": "drawn C3:7 branch; no simultaneous installed bridge asserted"
+      "note": "p12 C3:7 distinguishes turbo LH30 from Others B+/RSR pos.2 and 4; p12 C3:9 also lists RSR pos.2. No unconditional join or verified direct alternative to C2:10. Await p22–23."
     },
     {
       "id": "S12",
@@ -1140,10 +1141,10 @@
         "region": "upper left"
       },
       "status": "DOCUMENT_VARIANT_PATH",
-      "target_status": "UNVERIFIED",
+      "target_status": "UNVERIFIED_TOPOLOGY",
       "graph_eligible": false,
       "graph_exclusion_reason": "variant or conditional attachment; target configuration unresolved",
-      "note": "drawn C3:7 branch; no simultaneous installed bridge asserted"
+      "note": "p12 C3:7 distinguishes turbo LH30 from Others B+/RSR pos.2 and 4; p12 C3:9 also lists RSR pos.2. No unconditional join or verified direct alternative to C2:10. Await p22–23."
     },
     {
       "id": "S13",
@@ -3322,6 +3323,14 @@
       "outcome": "PARTIAL_EVIDENCE",
       "evidence_locator": "p11 EZK column row 10",
       "finding": "C2:10 battery positive / RSR terminal 4, BN, explicitly B200FT/B230FT/GT only; exclude from B230FB target. C3:7 alternate branch still requires p12 and p22/24."
+    },
+    {
+      "id": "P004-D06",
+      "source_page": 12,
+      "source_revision": "TP3904202-P012-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "evidence_locator": "p12 C3 rows 7 and 9; p11 C2 row 10",
+      "finding": "C3:7 BN is LH pos.30 for turbo, but Others lists B+ and radio interference suppression relay pos.2 and 4. C3:9 BL-Y separately lists relay pos.2 (not FT/GT). Preserve apparent duplicate terminal label as unresolved; do not electrically join B+ and BL-Y. p22–23 needed for target path and interpretation."
     }
   ]
 }
