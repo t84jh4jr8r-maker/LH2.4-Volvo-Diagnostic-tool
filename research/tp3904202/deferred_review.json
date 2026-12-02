@@ -346,6 +346,21 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p36 turbo shield and ground observations corroborate p34, but no physical shield termination or impedance measurement.",
           "evidence_locator": "printed p37 physical illustrations"
+        },
+        {
+          "source_page": 40,
+          "source_revision": "TP3904202-P040-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "Battery negative is labeled 31/4; generator D- via BL to 31/26. These are distinct reference IDs, not measured equipotential nodes; shield termination unresolved.",
+          "evidence_locator": "CH06, CH07",
+          "origin_review_commit": "f0dfe311ae48f8c329159a6b94df2b634781a18d"
+        },
+        {
+          "source_page": 41,
+          "source_revision": "TP3904202-P041-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Physical ground drawing does not establish shield termination or measured impedance.",
+          "evidence_locator": "printed p41 physical illustration"
         }
       ]
     },
@@ -748,6 +763,14 @@
           "rationale": "Turbo F1 feeds 2/13:3 and EZK5 via distinct printed ports; RSR3 supplies coil15/ballast, not the NA 15R coil path. Exact fuse rating and physical socket topology unverified.",
           "evidence_locator": "Z01–Z04",
           "origin_review_commit": "b7ba4443ed7aef98ea6c576195327a11436397db"
+        },
+        {
+          "source_page": 40,
+          "source_revision": "TP3904202-P040-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "B230 generator B+ connects through starter30 to battery+, with separate battery feed to distribution15/1 and two ignition30 leads. No cable gauge, fuse rating or exact shared upstream impedance inferred.",
+          "evidence_locator": "CH01–CH05, CH14–CH15",
+          "origin_review_commit": "d24d89076d04184168390eed90ec52d8c1e5452f"
         }
       ]
     },
@@ -819,7 +842,7 @@
         "50"
       ],
       "requirement": "Separate static and dynamic properties",
-      "status": "OPEN",
+      "status": "PARTIAL",
       "reviews": [
         {
           "source_page": 10,
@@ -932,6 +955,21 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No contact resistance, timing or transient measurements.",
           "evidence_locator": "printed p37 physical illustrations"
+        },
+        {
+          "source_page": 40,
+          "source_revision": "TP3904202-P040-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "Two ignition terminal30 red leads fed from 15/1; 15R BL-R feeds cluster D:4. Source illustrates key ON and charging states, not contact resistance/timing or cranking voltage.",
+          "evidence_locator": "CH03–CH05, CH14–CH15",
+          "origin_review_commit": "968fa39a3eff7e950b86ba5799cf430af94c07bd"
+        },
+        {
+          "source_page": 41,
+          "source_revision": "TP3904202-P041-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Exact remaining claim not established; actual fitment/electrical limits remain unverified.",
+          "evidence_locator": "printed p41 physical illustration"
         }
       ]
     },
@@ -1230,6 +1268,21 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Exact deferred claim not established; prior state retained.",
           "evidence_locator": "printed p31 cruise control physical panels"
+        },
+        {
+          "source_page": 40,
+          "source_revision": "TP3904202-P040-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Starter terminal30 is permanent feed, not terminal50 request/inhibitor or actual rotation.",
+          "evidence_locator": "printed p40 power supply schematic"
+        },
+        {
+          "source_page": 41,
+          "source_revision": "TP3904202-P041-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "Starter30 two red cable lugs and ignition30/15R shown. No terminal50 inhibitor route on this page; do not infer starter rotation or AW fitment.",
+          "evidence_locator": "6/25 and 3/1 physical panels",
+          "origin_review_commit": "968fa39a3eff7e950b86ba5799cf430af94c07bd"
         }
       ]
     },
@@ -1651,6 +1704,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Relevant source inspected; no additional evidence sufficient to resolve this exact deferred claim beyond the recorded NA EZK wiring or physical labels. Earlier evidence and variant restrictions retained.",
           "evidence_locator": "printed p34 NA EZK schematic"
+        },
+        {
+          "source_page": 40,
+          "source_revision": "TP3904202-P040-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No fitted body or market selection from shared power supply figure.",
+          "evidence_locator": "printed p40 power supply schematic"
         }
       ]
     },
@@ -1867,6 +1927,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Document route/color evidence does not resolve actual harness geometry, wire gauge or shield continuity.",
           "evidence_locator": "printed p37 physical illustrations"
+        },
+        {
+          "source_page": 40,
+          "source_revision": "TP3904202-P040-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "Generator D+ R passes C51:4 and C2:22 to cluster C:16; physical alternator color ambiguity p41 flagged. Harness gauge, shield and actual route unverified.",
+          "evidence_locator": "CH08–CH13",
+          "origin_review_commit": "743526085f73eaefa64c7a0a03ab3605c9159b55"
         }
       ]
     },
@@ -2391,6 +2459,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No new C1:24 ground trace.",
           "evidence_locator": "printed p36 turbo EZK schematic"
+        },
+        {
+          "source_page": 40,
+          "source_revision": "TP3904202-P040-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No C1:24 route.",
+          "evidence_locator": "printed p40 power supply schematic"
+        },
+        {
+          "source_page": 41,
+          "source_revision": "TP3904202-P041-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No C1:24 route.",
+          "evidence_locator": "printed p41 physical illustration"
         }
       ]
     },
@@ -2794,6 +2876,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Source does not establish the exact remaining claim; prior profile restrictions and physical-validation gate retained.",
           "evidence_locator": "printed p37 physical illustrations"
+        },
+        {
+          "source_page": 40,
+          "source_revision": "TP3904202-P040-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Shared power supply does not resolve C2 REX-I/EZK profile or physical orientation.",
+          "evidence_locator": "printed p40 power supply schematic"
+        },
+        {
+          "source_page": 41,
+          "source_revision": "TP3904202-P041-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Shared power supply does not resolve C2 REX-I/EZK profile or physical orientation.",
+          "evidence_locator": "printed p41 physical illustration"
         }
       ]
     },
@@ -2913,6 +3009,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Source does not establish the exact remaining claim; prior profile restrictions and physical-validation gate retained.",
           "evidence_locator": "printed p37 physical illustrations"
+        },
+        {
+          "source_page": 40,
+          "source_revision": "TP3904202-P040-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No C2:10 or C3:7 engine power route in these pages.",
+          "evidence_locator": "printed p40 power supply schematic"
+        },
+        {
+          "source_page": 41,
+          "source_revision": "TP3904202-P041-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No C2:10 or C3:7 engine power route in these pages.",
+          "evidence_locator": "printed p41 physical illustration"
         }
       ]
     },
@@ -3014,6 +3124,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Source does not establish the exact remaining claim; prior profile restrictions and physical-validation gate retained.",
           "evidence_locator": "printed p37 physical illustrations"
+        },
+        {
+          "source_page": 40,
+          "source_revision": "TP3904202-P040-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No C2:9 or :25 color alternative resolution.",
+          "evidence_locator": "printed p40 power supply schematic"
+        },
+        {
+          "source_page": 41,
+          "source_revision": "TP3904202-P041-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No C2:9 or :25 color alternative resolution.",
+          "evidence_locator": "printed p41 physical illustration"
         }
       ]
     },
@@ -3133,6 +3257,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No ordinary ECT C2:20/21 cluster sender route on turbo EZK sheet.",
           "evidence_locator": "printed p37 physical illustrations"
+        },
+        {
+          "source_page": 40,
+          "source_revision": "TP3904202-P040-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C51:7 R-W and C2:27 R-W refer to excluded diesel W line, not B230 ECT or coil wiring.",
+          "evidence_locator": "printed p40 power supply schematic"
+        },
+        {
+          "source_page": 41,
+          "source_revision": "TP3904202-P041-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C51:7 R-W and C2:27 R-W refer to excluded diesel W line, not B230 ECT or coil wiring.",
+          "evidence_locator": "printed p41 physical illustration"
         }
       ]
     },
@@ -3241,6 +3379,22 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Source does not establish the exact remaining claim; prior profile restrictions and physical-validation gate retained.",
           "evidence_locator": "printed p37 physical illustrations"
+        },
+        {
+          "source_page": 40,
+          "source_revision": "TP3904202-P040-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "D+ R via C51:4→C2:22→5/1:C16 confirmed as document route. Diesel W C51:7/C2:27 excluded. p41 BL label near D+ ambiguous; retain source conflict.",
+          "evidence_locator": "CH08–CH13",
+          "origin_review_commit": "d4659ca6961c71b8c3cccd3543a987e637215134"
+        },
+        {
+          "source_page": 41,
+          "source_revision": "TP3904202-P041-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "C51:4 R and C2:22 R and cluster C:16 R illustrated. 6/26 BL near D+ ambiguous relative to p40. No physical wire selection.",
+          "evidence_locator": "6/26, C2 and C51 panels",
+          "origin_review_commit": "d4659ca6961c71b8c3cccd3543a987e637215134"
         }
       ]
     },
@@ -3345,6 +3499,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "A6 ignition diagnostic path repeats p34; no additional protocol information.",
           "evidence_locator": "printed p37 physical illustrations"
+        },
+        {
+          "source_page": 40,
+          "source_revision": "TP3904202-P040-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No OBD path or protocol.",
+          "evidence_locator": "printed p40 power supply schematic"
+        },
+        {
+          "source_page": 41,
+          "source_revision": "TP3904202-P041-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No OBD path or protocol.",
+          "evidence_locator": "printed p41 physical illustration"
         }
       ]
     },
@@ -3444,6 +3612,20 @@
           "rationale": "C2:10 BN, :32 BN(BN-W), :33 BL-Y illustrated. No override of NA alternative washer paths.",
           "evidence_locator": "C2 panel",
           "origin_review_commit": "41432371c392c68b23815d0653a0f9a9f5a4e3b8"
+        },
+        {
+          "source_page": 40,
+          "source_revision": "TP3904202-P040-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No C2:32 or :33 route.",
+          "evidence_locator": "printed p40 power supply schematic"
+        },
+        {
+          "source_page": 41,
+          "source_revision": "TP3904202-P041-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No C2:32 or :33 route.",
+          "evidence_locator": "printed p41 physical illustration"
         }
       ]
     },
@@ -3531,6 +3713,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Source does not establish the exact remaining claim; prior profile restrictions and physical-validation gate retained.",
           "evidence_locator": "printed p37 physical illustrations"
+        },
+        {
+          "source_page": 40,
+          "source_revision": "TP3904202-P040-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Exact remaining claim not established; actual fitment/electrical limits remain unverified.",
+          "evidence_locator": "printed p40 power supply schematic"
+        },
+        {
+          "source_page": 41,
+          "source_revision": "TP3904202-P041-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Exact remaining claim not established; actual fitment/electrical limits remain unverified.",
+          "evidence_locator": "printed p41 physical illustration"
         }
       ]
     },
@@ -4188,6 +4384,21 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Engine ECT topology repeated; ordinary cluster sender still unverified.",
           "evidence_locator": "printed p37 physical illustrations"
+        },
+        {
+          "source_page": 40,
+          "source_revision": "TP3904202-P040-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "C51:7 R-W on p40 is D24TIC W only; never overwrite B230 C51:7 R-SB ECT. C51:4 R D+ is separate.",
+          "evidence_locator": "excluded D24TIC W line",
+          "origin_review_commit": "620d2cee3538420c4c90791ff4b99917458ff04f"
+        },
+        {
+          "source_page": 41,
+          "source_revision": "TP3904202-P041-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Exact remaining claim not established; actual fitment/electrical limits remain unverified.",
+          "evidence_locator": "printed p41 physical illustration"
         }
       ]
     },
@@ -4347,6 +4558,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Source does not establish the exact remaining claim; prior profile restrictions and physical-validation gate retained.",
           "evidence_locator": "printed p37 physical illustrations"
+        },
+        {
+          "source_page": 40,
+          "source_revision": "TP3904202-P040-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No EZK20 or amplifier/knock shield circuit on this charging diagram.",
+          "evidence_locator": "printed p40 power supply schematic"
+        },
+        {
+          "source_page": 41,
+          "source_revision": "TP3904202-P041-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No EZK20 or amplifier/knock shield circuit on this charging diagram.",
+          "evidence_locator": "printed p41 physical illustration"
         }
       ]
     },
@@ -4735,6 +4960,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Source does not establish the exact remaining claim; prior profile restrictions and physical-validation gate retained.",
           "evidence_locator": "printed p37 physical illustrations"
+        },
+        {
+          "source_page": 40,
+          "source_revision": "TP3904202-P040-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Exact remaining claim not established; actual fitment/electrical limits remain unverified.",
+          "evidence_locator": "printed p40 power supply schematic"
+        },
+        {
+          "source_page": 41,
+          "source_revision": "TP3904202-P041-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Exact remaining claim not established; actual fitment/electrical limits remain unverified.",
+          "evidence_locator": "printed p41 physical illustration"
         }
       ]
     },
@@ -5410,8 +5649,25 @@
         "31/4"
       ],
       "requirement": "Resolve exact diagram paths and variants; physical continuity, currents and safe connection require separate evidence.",
-      "status": "OPEN",
-      "reviews": []
+      "status": "PARTIAL",
+      "reviews": [
+        {
+          "source_page": 40,
+          "source_revision": "TP3904202-P040-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "p40 battery negative to 31/4; generator D- BL to 31/26. 31/3 battery-body from p20 remains separate. Ground resistance and physical bonding unmeasured.",
+          "evidence_locator": "CH06–CH07",
+          "origin_review_commit": "e625f571abe214faab872bb86d39da888239a8eb"
+        },
+        {
+          "source_page": 41,
+          "source_revision": "TP3904202-P041-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "31/4 engine attachment illustrated; 31/26 physical bolt not identified on this page. No dynamic drop proof.",
+          "evidence_locator": "31/4 physical panel",
+          "origin_review_commit": "e625f571abe214faab872bb86d39da888239a8eb"
+        }
+      ]
     },
     {
       "id": "P020-D03",
@@ -5578,6 +5834,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No exact deferred claim resolved by this page; prior state retained.",
           "evidence_locator": "printed p25 physical illustrations"
+        },
+        {
+          "source_page": 40,
+          "source_revision": "TP3904202-P040-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Battery/charging upstream context only; no main pump or 31/10 return path evidence.",
+          "evidence_locator": "printed p40 power supply schematic"
+        },
+        {
+          "source_page": 41,
+          "source_revision": "TP3904202-P041-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Battery/charging upstream context only; no main pump or 31/10 return path evidence.",
+          "evidence_locator": "printed p41 physical illustration"
         }
       ]
     },
@@ -5884,6 +6154,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "F12/F13 drawing repeated; no new physical socket continuity or F11 proof.",
           "evidence_locator": "printed p37 physical illustrations"
+        },
+        {
+          "source_page": 40,
+          "source_revision": "TP3904202-P040-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No F12/F13/F11 physical socket mapping.",
+          "evidence_locator": "printed p40 power supply schematic"
+        },
+        {
+          "source_page": 41,
+          "source_revision": "TP3904202-P041-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No F12/F13/F11 physical socket mapping.",
+          "evidence_locator": "printed p41 physical illustration"
         }
       ]
     },
@@ -6394,6 +6678,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Source does not establish the exact remaining claim; prior profile restrictions and physical-validation gate retained.",
           "evidence_locator": "printed p37 physical illustrations"
+        },
+        {
+          "source_page": 40,
+          "source_revision": "TP3904202-P040-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No 2/13 relay detail.",
+          "evidence_locator": "printed p40 power supply schematic"
+        },
+        {
+          "source_page": 41,
+          "source_revision": "TP3904202-P041-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No 2/13 relay detail.",
+          "evidence_locator": "printed p41 physical illustration"
         }
       ]
     },
@@ -6527,6 +6825,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No C300 or bridge state proof on ignition page.",
           "evidence_locator": "printed p37 physical illustrations"
+        },
+        {
+          "source_page": 40,
+          "source_revision": "TP3904202-P040-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No C300, configuration bridge or F11 route.",
+          "evidence_locator": "printed p40 power supply schematic"
+        },
+        {
+          "source_page": 41,
+          "source_revision": "TP3904202-P041-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No C300, configuration bridge or F11 route.",
+          "evidence_locator": "printed p41 physical illustration"
         }
       ]
     },
@@ -6686,7 +6998,7 @@
         "6/29"
       ],
       "requirement": "Use dedicated LH source and variant-specific physical evidence; no thresholds or hookup permission inferred.",
-      "status": "OPEN",
+      "status": "PARTIAL",
       "reviews": [
         {
           "source_page": 29,
@@ -6694,6 +7006,21 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p29 physical panel reviewed; no additional evidence resolving the exact electrical or physical claim beyond p28 observations.",
           "evidence_locator": "p29 physical panels"
+        },
+        {
+          "source_page": 40,
+          "source_revision": "TP3904202-P040-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "Generator B+ via starter30 to battery+, distribution15/1 separate branch. Fan p28 dedicated B+ path shares upstream source, not necessarily starter/15/1 conductor; no fuse ID/current proof.",
+          "evidence_locator": "CH01–CH05",
+          "origin_review_commit": "567188b24475bbdfa0a071bf8ed4134ac56c6eca"
+        },
+        {
+          "source_page": 41,
+          "source_revision": "TP3904202-P041-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Physical charging panels do not identify fan fuse, current rating or precise fan feed route.",
+          "evidence_locator": "printed p41 physical illustration"
         }
       ]
     },
@@ -6798,7 +7125,7 @@
         "31/64"
       ],
       "requirement": "Use dedicated LH source and variant-specific physical evidence; no thresholds or hookup permission inferred.",
-      "status": "OPEN",
+      "status": "PARTIAL",
       "reviews": [
         {
           "source_page": 29,
@@ -6806,6 +7133,21 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p29 physical panel reviewed; no additional evidence resolving the exact electrical or physical claim beyond p28 observations.",
           "evidence_locator": "p29 physical panels"
+        },
+        {
+          "source_page": 40,
+          "source_revision": "TP3904202-P040-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "31/4 battery-engine and 31/26 generator D- documented separately from 31/64 fan motor return. No actual common return conductor or impedance assumed.",
+          "evidence_locator": "CH06–CH07",
+          "origin_review_commit": "567188b24475bbdfa0a071bf8ed4134ac56c6eca"
+        },
+        {
+          "source_page": 41,
+          "source_revision": "TP3904202-P041-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Physical engine ground illustration does not establish 31/64 fan return geometry or dynamic drop.",
+          "evidence_locator": "printed p41 physical illustration"
         }
       ]
     },
@@ -7377,6 +7719,21 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Source does not establish the exact remaining claim; prior profile restrictions and physical-validation gate retained.",
           "evidence_locator": "printed p37 physical illustrations"
+        },
+        {
+          "source_page": 40,
+          "source_revision": "TP3904202-P040-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "15/1 and ignition30/15R upstream power context; does not resolve F1/F12/F13 contact geometry or EZK5/6 thresholds.",
+          "evidence_locator": "CH03–CH05, CH14",
+          "origin_review_commit": "1afb20fdf7690472720c981c82c4e2924033e76b"
+        },
+        {
+          "source_page": 41,
+          "source_revision": "TP3904202-P041-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Physical ignition30/15R labels do not establish EZK fuse port assignment or measured thresholds.",
+          "evidence_locator": "printed p41 physical illustration"
         }
       ]
     },
@@ -7516,6 +7873,20 @@
           "rationale": "Turbo C2:32 BN(BN-W) explicitly illustrated; actual NA fitment remains unverified.",
           "evidence_locator": "C2 panel",
           "origin_review_commit": "1b926e09693c4368ce196472f7b036189d0a4b1c"
+        },
+        {
+          "source_page": 40,
+          "source_revision": "TP3904202-P040-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No NA C2:32 evidence.",
+          "evidence_locator": "printed p40 power supply schematic"
+        },
+        {
+          "source_page": 41,
+          "source_revision": "TP3904202-P041-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No NA C2:32 evidence.",
+          "evidence_locator": "printed p41 physical illustration"
         }
       ]
     },
@@ -7563,6 +7934,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Physical panels corroborate selected labels but do not resolve remaining electrical or actual fitment claims.",
           "evidence_locator": "p37 component and connector panels"
+        },
+        {
+          "source_page": 40,
+          "source_revision": "TP3904202-P040-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No RSR or coil/ballast path here.",
+          "evidence_locator": "printed p40 power supply schematic"
+        },
+        {
+          "source_page": 41,
+          "source_revision": "TP3904202-P041-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No RSR or coil/ballast path here.",
+          "evidence_locator": "printed p41 physical illustration"
         }
       ]
     },
@@ -7584,7 +7969,7 @@
         "4/10"
       ],
       "requirement": "Use variant-specific original diagrams, independent electrical/physical evidence and no runtime hookup approval.",
-      "status": "OPEN",
+      "status": "PARTIAL",
       "reviews": [
         {
           "source_page": 37,
@@ -7592,6 +7977,21 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Physical panels corroborate selected labels but do not resolve remaining electrical or actual fitment claims.",
           "evidence_locator": "p37 component and connector panels"
+        },
+        {
+          "source_page": 40,
+          "source_revision": "TP3904202-P040-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "Distribution and ignition supply upstream context corroborated; no turbo EZK5 fuse port or actual physical threshold verification.",
+          "evidence_locator": "CH03–CH05",
+          "origin_review_commit": "17e3113da6d93d78c616574aa71a942eb69f0bac"
+        },
+        {
+          "source_page": 41,
+          "source_revision": "TP3904202-P041-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Exact remaining claim not established; actual fitment/electrical limits remain unverified.",
+          "evidence_locator": "printed p41 physical illustration"
         }
       ]
     },
@@ -7620,6 +8020,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Physical panels corroborate selected labels but do not resolve remaining electrical or actual fitment claims.",
           "evidence_locator": "p37 component and connector panels"
+        },
+        {
+          "source_page": 40,
+          "source_revision": "TP3904202-P040-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Cluster A:6 R-W in this drawing refers to excluded D24TIC W signal; cannot resolve B230 turbo tach branch by this source.",
+          "evidence_locator": "printed p40 power supply schematic"
+        },
+        {
+          "source_page": 41,
+          "source_revision": "TP3904202-P041-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Cluster A:6 R-W in this drawing refers to excluded D24TIC W signal; cannot resolve B230 turbo tach branch by this source.",
+          "evidence_locator": "printed p41 physical illustration"
         }
       ]
     },
@@ -7668,6 +8082,163 @@
       "requirement": "Use variant-specific original diagrams, independent electrical/physical evidence and no runtime hookup approval.",
       "status": "OPEN",
       "reviews": []
+    },
+    {
+      "id": "P040-D01",
+      "origin_page": 40,
+      "issue": "B230 generator B+ to starter30 and battery, separate distribution15/1; fitted cable gauge, lugs and loaded drop",
+      "trigger_pages": [
+        41,
+        42,
+        43
+      ],
+      "external_triggers": [
+        "BENCH",
+        "VEHICLE"
+      ],
+      "watch_terms": [
+        "6/26",
+        "6/25",
+        "15/1"
+      ],
+      "requirement": "Use B230-specific source and independent physical/electrical evidence; no live connection or threshold approval.",
+      "status": "OPEN",
+      "reviews": [
+        {
+          "source_page": 41,
+          "source_revision": "TP3904202-P041-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Physical illustrations corroborate selected labels but do not establish remaining actual electrical or fitment claim.",
+          "evidence_locator": "p41 generator/starter/ground/cluster physical panels"
+        }
+      ]
+    },
+    {
+      "id": "P040-D02",
+      "origin_page": 40,
+      "issue": "D+ R via C51:4/C2:22 to cluster C:16 and 15R D:4 warning lamp diode; p41 BL label conflict",
+      "trigger_pages": [
+        41,
+        114,
+        115
+      ],
+      "external_triggers": [
+        "SERVICE_SPEC",
+        "BENCH",
+        "VEHICLE"
+      ],
+      "watch_terms": [
+        "6/26",
+        "10/87",
+        "C51"
+      ],
+      "requirement": "Use B230-specific source and independent physical/electrical evidence; no live connection or threshold approval.",
+      "status": "CONFLICT",
+      "reviews": [
+        {
+          "source_page": 41,
+          "source_revision": "TP3904202-P041-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p41 BL near D+ versus p40 R D+ and BL D- is already captured as source conflict; no evidence resolving physical lead association.",
+          "evidence_locator": "p41 generator/starter/ground/cluster physical panels"
+        }
+      ]
+    },
+    {
+      "id": "P040-D03",
+      "origin_page": 40,
+      "issue": "Generator D- via 31/26, battery-engine31/4 and battery-body31/3; physical return geometry and loaded impedance",
+      "trigger_pages": [
+        41,
+        42,
+        43
+      ],
+      "external_triggers": [
+        "BENCH",
+        "VEHICLE"
+      ],
+      "watch_terms": [
+        "31/26",
+        "31/4"
+      ],
+      "requirement": "Use B230-specific source and independent physical/electrical evidence; no live connection or threshold approval.",
+      "status": "OPEN",
+      "reviews": [
+        {
+          "source_page": 41,
+          "source_revision": "TP3904202-P041-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Physical illustrations corroborate selected labels but do not establish remaining actual electrical or fitment claim.",
+          "evidence_locator": "p41 generator/starter/ground/cluster physical panels"
+        }
+      ]
+    },
+    {
+      "id": "P040-D04",
+      "origin_page": 40,
+      "issue": "Alternator identity, rated output, regulator setpoint/temperature and RPM/load behavior, ripple and transient limits",
+      "trigger_pages": [],
+      "external_triggers": [
+        "SERVICE_SPEC",
+        "BENCH",
+        "VEHICLE"
+      ],
+      "watch_terms": [
+        "6/26"
+      ],
+      "requirement": "Use B230-specific source and independent physical/electrical evidence; no live connection or threshold approval.",
+      "status": "OPEN",
+      "reviews": []
+    },
+    {
+      "id": "P040-D05",
+      "origin_page": 40,
+      "issue": "Charge/fan voltage-drop observability and signed KVL relation; safe noninvasive input design and measured cause discrimination",
+      "trigger_pages": [],
+      "external_triggers": [
+        "BENCH",
+        "VEHICLE"
+      ],
+      "watch_terms": [
+        "6/26",
+        "2/11"
+      ],
+      "requirement": "Use B230-specific source and independent physical/electrical evidence; no live connection or threshold approval.",
+      "status": "OPEN",
+      "reviews": []
+    },
+    {
+      "id": "P040-D06",
+      "origin_page": 40,
+      "issue": "Independent exhaustive p40 visual coverage and approved power topology",
+      "trigger_pages": [],
+      "external_triggers": [
+        "FINAL_TOPOLOGY"
+      ],
+      "watch_terms": [
+        "6/26"
+      ],
+      "requirement": "Use B230-specific source and independent physical/electrical evidence; no live connection or threshold approval.",
+      "status": "OPEN",
+      "reviews": []
+    },
+    {
+      "id": "P041-D01",
+      "origin_page": 41,
+      "issue": "Alternator physical label association, actual terminal orientation and fitted hardware; no D24TIC cross-profile mapping",
+      "trigger_pages": [],
+      "external_triggers": [
+        "SERVICE_SPEC",
+        "VEHICLE"
+      ],
+      "watch_terms": [
+        "6/26",
+        "C51",
+        "C2"
+      ],
+      "requirement": "Use B230-specific source and independent physical/electrical evidence; no live connection or threshold approval.",
+      "status": "CONFLICT",
+      "reviews": []
     }
   ],
   "scope_reference": "scope.json",
@@ -7677,6 +8248,12 @@
     "commit": "7700b38c3716458175c29a028f6aff9e991001a7",
     "status": "CALCULATED",
     "cases": 64,
+    "physical_validation": false
+  },
+  "power_supply_audit_reference": {
+    "path": "power_supply_diagnostic_audit.json",
+    "commit": "8b3181f4f2616c04c684c6a7417a2b9cd1c3501f",
+    "status": "CALCULATED",
     "physical_validation": false
   }
 }
