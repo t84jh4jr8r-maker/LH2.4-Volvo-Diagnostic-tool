@@ -1,0 +1,187 @@
+{
+  "schema_version": 1,
+  "id": "TP3904202-POWER-SUPPLY-DIAGNOSTIC-R0",
+  "sources": [
+    {
+      "page": 40,
+      "record": "TP3904202-P040-R0",
+      "blob": "d86caa1a99541456b0f356003899113a9f6fbfc2"
+    },
+    {
+      "page": 41,
+      "record": "TP3904202-P041-R0"
+    },
+    {
+      "page": 28,
+      "record": "TP3904202-P028-R0",
+      "note": "fan dedicated feed and 31/64 return; exact shared conductor not established"
+    },
+    {
+      "page": 20,
+      "note": "31/3 and 31/4 ground allocations"
+    }
+  ],
+  "status": "CALCULATED",
+  "runtime_enabled": false,
+  "scope": "Symbolic voltage relationships and fault discrimination candidates based on B230 power supply diagram. Not a numerical circuit simulation or physical measurement.",
+  "nodes": [
+    "BAT_POS",
+    "BAT_NEG",
+    "ALT_BPLUS",
+    "ALT_DMINUS",
+    "ALT_DPLUS",
+    "STARTER_30",
+    "DIST_15_1",
+    "IGN_30_A",
+    "IGN_30_B",
+    "IGN_15R",
+    "CLUSTER_C16",
+    "CLUSTER_D4",
+    "FAN_1A",
+    "FAN_31_64"
+  ],
+  "observability": [
+    {
+      "id": "V01",
+      "quantity": "V(BAT_POS)-V(BAT_NEG)",
+      "purpose": "Battery terminal voltage reference; distinguish whole-system disturbance from local wiring drop"
+    },
+    {
+      "id": "V02",
+      "quantity": "V(ALT_BPLUS)-V(ALT_DMINUS)",
+      "purpose": "Generator local output differential; not regulator health proof under unknown RPM/load"
+    },
+    {
+      "id": "V03",
+      "quantity": "V(ALT_BPLUS)-V(STARTER_30)",
+      "purpose": "Generator-to-starter positive cable drop during charging"
+    },
+    {
+      "id": "V04",
+      "quantity": "V(STARTER_30)-V(BAT_POS)",
+      "purpose": "Starter junction-to-battery cable drop during charging; sign may reverse during cranking"
+    },
+    {
+      "id": "V05",
+      "quantity": "V(ALT_DMINUS)-V(BAT_NEG)",
+      "purpose": "Generator return offset; no assumed bond geometry between 31/26 and 31/4"
+    },
+    {
+      "id": "V06",
+      "quantity": "V(BAT_POS)-V(DIST_15_1)",
+      "purpose": "Distribution feed drop, separate from generator-to-starter cable"
+    },
+    {
+      "id": "V07",
+      "quantity": "V(IGN_30_A)-V(IGN_15R) and V(IGN_30_B)-V(IGN_15R)",
+      "purpose": "Separate input supply candidates from switched output; actual internal contact mapping not assumed"
+    },
+    {
+      "id": "V08",
+      "quantity": "V(CLUSTER_D4)-V(CLUSTER_C16)",
+      "purpose": "Differential across warning-lamp/diode branch; not direct charging current"
+    },
+    {
+      "id": "V09",
+      "quantity": "V(ALT_DPLUS)-V(CLUSTER_C16)",
+      "purpose": "D+ harness differential; actual wire identification blocked by p40/p41 color conflict"
+    },
+    {
+      "id": "V10",
+      "quantity": "V(FAN_1A)-V(BAT_POS), V(FAN_31_64)-V(BAT_NEG)",
+      "purpose": "Correlate fan path with battery changes; not proof of common starter cable or alternator failure"
+    },
+    {
+      "id": "I01",
+      "quantity": "Independent battery/alternator/fan branch current, engine RPM and time alignment",
+      "purpose": "Identify charge/discharge, operating conditions and load transient response; separate channel requirements and safe sensing pending"
+    }
+  ],
+  "symbolic_identity": {
+    "description": "Pure KVL identity using consistent synchronized references, valid without selecting numeric resistance",
+    "expression": "V_ALT_LOCAL - V_BAT = [V(ALT_BPLUS)-V(STARTER_30)] + [V(STARTER_30)-V(BAT_POS)] - [V(ALT_DMINUS)-V(BAT_NEG)]",
+    "terms": [
+      "V_ALT_LOCAL",
+      "V_BAT",
+      "D_ALT_STARTER",
+      "D_STARTER_BAT",
+      "D_ALT_RETURN"
+    ],
+    "test_status": "CALCULATED only",
+    "synthetic_arithmetic_check": {
+      "cases": 81,
+      "max_absolute_residual": 2.831068712794149e-15,
+      "passed": true,
+      "note": "Arbitrary numbers solely arithmetic check, not vehicle values or physical simulation."
+    }
+  },
+  "hypotheses": [
+    {
+      "condition": "Local generator voltage and battery terminal voltage differ under charging load",
+      "candidates": [
+        "Positive cable drop ALT_BPLUS→STARTER_30",
+        "Starter lug/cable drop STARTER_30→BAT_POS",
+        "Generator return offset"
+      ],
+      "not_proven": "single root cause without per-path signed voltage and current"
+    },
+    {
+      "condition": "Both local generator voltage and battery voltage change together when fan operates",
+      "candidates": [
+        "Generator output response",
+        "Battery state/internal impedance",
+        "Engine speed variation",
+        "Other simultaneous loads"
+      ],
+      "not_proven": "defective regulator or fan without current and speed evidence"
+    },
+    {
+      "condition": "Battery voltage stable but distribution/ignition feed falls",
+      "candidates": [
+        "15/1 branch",
+        "Ignition switch feed/contact",
+        "Local load or measurement return"
+      ],
+      "not_proven": "generator failure"
+    },
+    {
+      "condition": "D+ warning lamp does not illuminate with ignition ON and engine stopped",
+      "candidates": [
+        "Lamp/diode branch",
+        "15R supply",
+        "D+ circuit or excitation path"
+      ],
+      "not_proven": "actual no-charge condition or exact alternator internal design"
+    },
+    {
+      "condition": "Warning lamp remains lit with engine operating",
+      "candidates": [
+        "D+ and 15R potential difference",
+        "Charge circuit or harness fault"
+      ],
+      "not_proven": "charging current magnitude or single failed component"
+    },
+    {
+      "condition": "Fan event coincides with ECU or pump voltage disturbance",
+      "candidates": [
+        "Battery or generator response",
+        "Upstream distribution feed",
+        "Engine/body return impedance",
+        "Local ECU/pump branch fault"
+      ],
+      "not_proven": "causality, exact common conductor, or a fan fault"
+    }
+  ],
+  "safety_gate": [
+    "No probe hookup, live testing, jumper or backfeed approved.",
+    "D+ is excitation/indicator circuit; permissible loading and unpowered leakage require independent validation.",
+    "High-current B+ points and starter terminal30 have stored-energy/short hazards; protection, isolation and physical access procedures must be designed first.",
+    "No numerical thresholds, transient amplitude, alternator current rating, ripple, or regulator setpoint assigned."
+  ],
+  "open": [
+    "Actual 31/26 bonding and 31/4/31/3 return geometry",
+    "D+ physical color and terminal identity",
+    "Alternator part number and specification, charge lamp circuit loading",
+    "Cranking/charging time-aligned bench and vehicle evidence"
+  ]
+}
