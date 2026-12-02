@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "record_id": "TP3904202-P004-R4",
+  "record_id": "TP3904202-P004-R5",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -11,7 +11,7 @@
     "image": "CONFIRMED",
     "page_audit_complete": false,
     "target": "UNVERIFIED",
-    "scope": "Partial record; re-opened after coverage audit. Existing path count is not a completeness claim.",
+    "scope": "Expanded page-local graph; unresolved variant, terminal alias mapping and independent exhaustive trace checks remain; no production usage.",
     "page_capture_closed": false,
     "topology_approved": false
   },
@@ -580,13 +580,15 @@
     "Battery negative and ECU signal ground must not be treated as equipotential under load."
   ],
   "unresolved_items": [
-    "Full 3/2 regional contact matrices and dashed GR-R branch deferred to dedicated lighting pages; no target variant selected.",
-    "2/6 actual unpowered/crank states and dynamic relay behavior require later source/bench validation.",
-    "Actual fitted harness, voltage drops, current and safe observation circuit remain unverified."
+    "Verify unlabeled fuse ports and normalize all legacy aliases against dedicated circuit pages",
+    "Complete optional GR-R and fuse 25 terminal variant routing, regional switch contact truth tables",
+    "Reconcile two drawn 15/1 battery feeds and internal rails; no assumed ideal physical continuity",
+    "Perform independent full sheet segment inventory and topology reconciliation; R5 records are not exhaustive proof",
+    "No installed fitment, electrical safety, dynamic current or voltage thresholds verified"
   ],
   "next": {
     "printed_page": 4,
-    "action": "Repair coverage omissions and validate numbered terminal/netlist representation before promoting the page. Preserve subsequent page records."
+    "action": "Independent visual completeness review and variant reconciliation; subsequent registered pages remain intact."
   },
   "runtime_changes": false,
   "vehicle_connection_approved": false,
@@ -890,5 +892,1601 @@
         "action": "Retain previous deferred checks."
       }
     ]
+  },
+  "segment_netlist": [
+    {
+      "id": "S01",
+      "a": "1/1:-",
+      "b": "J_NEG",
+      "wire": "SB",
+      "source": {
+        "printed_page": 4,
+        "pdf_page": 6,
+        "region": "upper left"
+      },
+      "status": "CONFIRMED_DOCUMENT"
+    },
+    {
+      "id": "S02",
+      "a": "J_NEG",
+      "b": "31/3",
+      "wire": "SB",
+      "source": {
+        "printed_page": 4,
+        "pdf_page": 6,
+        "region": "upper left"
+      },
+      "status": "CONFIRMED_DOCUMENT"
+    },
+    {
+      "id": "S03",
+      "a": "J_NEG",
+      "b": "31/4",
+      "wire": "SB",
+      "source": {
+        "printed_page": 4,
+        "pdf_page": 6,
+        "region": "upper left"
+      },
+      "status": "CONFIRMED_DOCUMENT"
+    },
+    {
+      "id": "S04",
+      "a": "1/1:+",
+      "b": "15/1:feed_A",
+      "wire": "R",
+      "source": {
+        "printed_page": 4,
+        "pdf_page": 6,
+        "region": "upper left"
+      },
+      "status": "CONFIRMED_DOCUMENT"
+    },
+    {
+      "id": "S05",
+      "a": "1/1:+",
+      "b": "15/1:feed_B",
+      "wire": "R",
+      "source": {
+        "printed_page": 4,
+        "pdf_page": 6,
+        "region": "upper left"
+      },
+      "status": "CONFIRMED_DOCUMENT"
+    },
+    {
+      "id": "S06",
+      "a": "1/1:+",
+      "b": "J_BPLUS",
+      "wire": "R",
+      "source": {
+        "printed_page": 4,
+        "pdf_page": 6,
+        "region": "upper left"
+      },
+      "status": "CONFIRMED_DOCUMENT"
+    },
+    {
+      "id": "S07",
+      "a": "J_BPLUS",
+      "b": "2/12:4",
+      "wire": "R",
+      "source": {
+        "printed_page": 4,
+        "pdf_page": 6,
+        "region": "top"
+      },
+      "status": "CONFIRMED_DOCUMENT"
+    },
+    {
+      "id": "S08",
+      "a": "J_BPLUS",
+      "b": "J_BN_UP",
+      "wire": "BN",
+      "source": {
+        "printed_page": 4,
+        "pdf_page": 6,
+        "region": "upper left"
+      },
+      "status": "CONFIRMED_DOCUMENT"
+    },
+    {
+      "id": "S09",
+      "a": "J_BN_UP",
+      "b": "C2:10",
+      "wire": "BN",
+      "source": {
+        "printed_page": 4,
+        "pdf_page": 6,
+        "region": "upper left"
+      },
+      "status": "CONFIRMED_DOCUMENT",
+      "condition": "B200FT/B230FT/GT marking adjacent to this branch"
+    },
+    {
+      "id": "S10",
+      "a": "C2:10",
+      "b": "J_BN_DOWN",
+      "wire": "BN",
+      "source": {
+        "printed_page": 4,
+        "pdf_page": 6,
+        "region": "upper left"
+      },
+      "status": "CONFIRMED_DOCUMENT",
+      "condition": "same marked turbo branch"
+    },
+    {
+      "id": "S11",
+      "a": "J_BN_UP",
+      "b": "C3:7",
+      "wire": "BN",
+      "source": {
+        "printed_page": 4,
+        "pdf_page": 6,
+        "region": "upper left"
+      },
+      "status": "CONFIRMED_DOCUMENT",
+      "target_status": "UNVERIFIED",
+      "condition": "alternate drawn branch; exact engine scope not assigned"
+    },
+    {
+      "id": "S12",
+      "a": "C3:7",
+      "b": "J_BN_DOWN",
+      "wire": "BN",
+      "source": {
+        "printed_page": 4,
+        "pdf_page": 6,
+        "region": "upper left"
+      },
+      "status": "CONFIRMED_DOCUMENT",
+      "target_status": "UNVERIFIED"
+    },
+    {
+      "id": "S13",
+      "a": "J_BN_DOWN",
+      "b": "BUS_1_6",
+      "wire": "BN",
+      "source": {
+        "printed_page": 4,
+        "pdf_page": 6,
+        "region": "upper left/upper fuse row"
+      },
+      "status": "CONFIRMED_DOCUMENT"
+    },
+    {
+      "id": "S14",
+      "a": "15/1:drawn_bus",
+      "b": "BUS_1_6",
+      "wire": "R",
+      "source": {
+        "printed_page": 4,
+        "pdf_page": 6,
+        "region": "upper left/upper fuse row"
+      },
+      "status": "CONFIRMED_DOCUMENT"
+    },
+    {
+      "id": "S15",
+      "a": "15/1:drawn_bus",
+      "b": "3/1:30_A",
+      "wire": "R",
+      "source": {
+        "printed_page": 4,
+        "pdf_page": 6,
+        "region": "left"
+      },
+      "status": "CONFIRMED_DOCUMENT"
+    },
+    {
+      "id": "S16",
+      "a": "15/1:drawn_bus",
+      "b": "3/1:30_B",
+      "wire": "R",
+      "source": {
+        "printed_page": 4,
+        "pdf_page": 6,
+        "region": "left"
+      },
+      "status": "CONFIRMED_DOCUMENT"
+    },
+    {
+      "id": "S17",
+      "a": "15/1:drawn_bus",
+      "b": "15/2:1",
+      "wire": "R",
+      "source": {
+        "printed_page": 4,
+        "pdf_page": 6,
+        "region": "upper left/top"
+      },
+      "status": "CONFIRMED_DOCUMENT"
+    },
+    {
+      "id": "S18",
+      "a": "15/2:2",
+      "b": "3/2:3",
+      "wire": "R",
+      "source": {
+        "printed_page": 4,
+        "pdf_page": 6,
+        "region": "outer top/left"
+      },
+      "status": "CONFIRMED_DOCUMENT"
+    },
+    {
+      "id": "S19",
+      "a": "15/2:3",
+      "b": "BUS_1_6",
+      "wire": "R-SB",
+      "source": {
+        "printed_page": 4,
+        "pdf_page": 6,
+        "region": "upper fuse row"
+      },
+      "status": "CONFIRMED_DOCUMENT"
+    },
+    {
+      "id": "S20",
+      "a": "BUS_1_6",
+      "b": "11/7:lower",
+      "wire": "GR-R",
+      "source": {
+        "printed_page": 4,
+        "pdf_page": 6,
+        "region": "upper fuse row"
+      },
+      "status": "CONFIRMED_DOCUMENT",
+      "condition": "** Europe/Overseas/Japan/Australia"
+    },
+    {
+      "id": "S21",
+      "a": "15/2:6",
+      "b": "11/7:lower",
+      "wire": "GR-R",
+      "source": {
+        "printed_page": 4,
+        "pdf_page": 6,
+        "region": "upper fuse row"
+      },
+      "status": "CONFIRMED_DOCUMENT",
+      "condition": "*** USA/Canada"
+    },
+    {
+      "id": "S22",
+      "a": "15/2:5",
+      "b": "2/6:1",
+      "wire": "R",
+      "source": {
+        "printed_page": 4,
+        "pdf_page": 6,
+        "region": "upper right"
+      },
+      "status": "CONFIRMED_DOCUMENT"
+    },
+    {
+      "id": "S23",
+      "a": "31/31:6",
+      "b": "31/10",
+      "wire": "SB",
+      "source": {
+        "printed_page": 4,
+        "pdf_page": 6,
+        "region": "upper right"
+      },
+      "status": "CONFIRMED_DOCUMENT"
+    },
+    {
+      "id": "S24",
+      "a": "2/6:4",
+      "b": "31/31",
+      "wire": "SB",
+      "source": {
+        "printed_page": 4,
+        "pdf_page": 6,
+        "region": "right"
+      },
+      "status": "CONFIRMED_DOCUMENT"
+    },
+    {
+      "id": "S25",
+      "a": "11/9:upper",
+      "b": "2/6:2",
+      "wire": "BL-GN",
+      "source": {
+        "printed_page": 4,
+        "pdf_page": 6,
+        "region": "upper right"
+      },
+      "status": "CONFIRMED_DOCUMENT"
+    },
+    {
+      "id": "S26",
+      "a": "2/6:5",
+      "b": "11/8:lower",
+      "wire": "Y-R",
+      "source": {
+        "printed_page": 4,
+        "pdf_page": 6,
+        "region": "right"
+      },
+      "status": "CONFIRMED_DOCUMENT"
+    },
+    {
+      "id": "S27",
+      "a": "2/6:3",
+      "b": "11/23:1",
+      "wire": "R-SB",
+      "source": {
+        "printed_page": 4,
+        "pdf_page": 6,
+        "region": "right/lower"
+      },
+      "status": "CONFIRMED_DOCUMENT"
+    },
+    {
+      "id": "S28",
+      "a": "3/1:50",
+      "b": "OFFPAGE_6/25",
+      "wire": "P",
+      "source": {
+        "printed_page": 4,
+        "pdf_page": 6,
+        "region": "left"
+      },
+      "status": "CONFIRMED_DOCUMENT",
+      "note": "offpage only; no claim of bypassing inhibitor"
+    },
+    {
+      "id": "S29",
+      "a": "3/1:S",
+      "b": "2/5:5",
+      "wire": "Y-W",
+      "source": {
+        "printed_page": 4,
+        "pdf_page": 6,
+        "region": "left"
+      },
+      "status": "CONFIRMED_DOCUMENT"
+    },
+    {
+      "id": "S30",
+      "a": "3/1:15I",
+      "b": "BUS_9_10",
+      "wire": "BL-Y",
+      "source": {
+        "printed_page": 4,
+        "pdf_page": 6,
+        "region": "left/top"
+      },
+      "status": "CONFIRMED_DOCUMENT"
+    },
+    {
+      "id": "S31",
+      "a": "3/1:15I",
+      "b": "3/2:1",
+      "wire": "BL-Y",
+      "source": {
+        "printed_page": 4,
+        "pdf_page": 6,
+        "region": "left"
+      },
+      "status": "CONFIRMED_DOCUMENT",
+      "note": "separate lead crosses SB trace without a junction"
+    },
+    {
+      "id": "S32",
+      "a": "3/1:X",
+      "b": "BUS_14_16",
+      "wire": "SB",
+      "source": {
+        "printed_page": 4,
+        "pdf_page": 6,
+        "region": "left/lower"
+      },
+      "status": "CONFIRMED_DOCUMENT"
+    },
+    {
+      "id": "S33",
+      "a": "3/1:15R",
+      "b": "J_15R",
+      "wire": "BL-R",
+      "source": {
+        "printed_page": 4,
+        "pdf_page": 6,
+        "region": "left/middle"
+      },
+      "status": "CONFIRMED_DOCUMENT"
+    },
+    {
+      "id": "S34",
+      "a": "J_15R",
+      "b": "11/12:1",
+      "wire": "BL-R",
+      "source": {
+        "printed_page": 4,
+        "pdf_page": 6,
+        "region": "middle"
+      },
+      "status": "CONFIRMED_DOCUMENT"
+    },
+    {
+      "id": "S35",
+      "a": "15/9:5",
+      "b": "11/12:3",
+      "wire": "BL-R",
+      "source": {
+        "printed_page": 4,
+        "pdf_page": 6,
+        "region": "upper/lower"
+      },
+      "status": "CONFIRMED_DOCUMENT"
+    },
+    {
+      "id": "S36",
+      "a": "BUS_12_13",
+      "b": "11/24:1",
+      "wire": "BL-R",
+      "source": {
+        "printed_page": 4,
+        "pdf_page": 6,
+        "region": "middle/lower"
+      },
+      "status": "CONFIRMED_DOCUMENT"
+    },
+    {
+      "id": "S37",
+      "a": "3/2:4",
+      "b": "J_YW_16/1:6",
+      "wire": "Y-W",
+      "source": {
+        "printed_page": 4,
+        "pdf_page": 6,
+        "region": "left"
+      },
+      "status": "CONFIRMED_DOCUMENT",
+      "note": "16/1:6 tap drawn; distinguish branch from series element"
+    },
+    {
+      "id": "S38",
+      "a": "J_YW_16/1:6",
+      "b": "2/37:2",
+      "wire": "Y-W",
+      "source": {
+        "printed_page": 4,
+        "pdf_page": 6,
+        "region": "left"
+      },
+      "status": "CONFIRMED_DOCUMENT"
+    },
+    {
+      "id": "S39",
+      "a": "J_YW_16/1:6",
+      "b": "16/1:6",
+      "wire": "Y-W",
+      "source": {
+        "printed_page": 4,
+        "pdf_page": 6,
+        "region": "left"
+      },
+      "status": "CONFIRMED_DOCUMENT"
+    },
+    {
+      "id": "S40",
+      "a": "2/37:4",
+      "b": "31/31",
+      "wire": "SB",
+      "source": {
+        "printed_page": 4,
+        "pdf_page": 6,
+        "region": "left"
+      },
+      "status": "CONFIRMED_DOCUMENT"
+    },
+    {
+      "id": "S41",
+      "a": "2/37:3",
+      "b": "J_WHITE",
+      "wire": "W",
+      "source": {
+        "printed_page": 4,
+        "pdf_page": 6,
+        "region": "left"
+      },
+      "status": "CONFIRMED_DOCUMENT"
+    },
+    {
+      "id": "S42",
+      "a": "J_WHITE",
+      "b": "3/2:7",
+      "wire": "W",
+      "source": {
+        "printed_page": 4,
+        "pdf_page": 6,
+        "region": "left"
+      },
+      "status": "CONFIRMED_DOCUMENT"
+    },
+    {
+      "id": "S43",
+      "a": "J_WHITE",
+      "b": "BUS_21_22",
+      "wire": "W",
+      "source": {
+        "printed_page": 4,
+        "pdf_page": 6,
+        "region": "left/lower"
+      },
+      "status": "CONFIRMED_DOCUMENT"
+    },
+    {
+      "id": "S44",
+      "a": "15/1:drawn_bus",
+      "b": "J_LIGHT_BPLUS",
+      "wire": "R",
+      "source": {
+        "printed_page": 4,
+        "pdf_page": 6,
+        "region": "outer left"
+      },
+      "status": "CONFIRMED_DOCUMENT"
+    },
+    {
+      "id": "S45",
+      "a": "J_LIGHT_BPLUS",
+      "b": "2/37:1",
+      "wire": "R",
+      "source": {
+        "printed_page": 4,
+        "pdf_page": 6,
+        "region": "left"
+      },
+      "status": "CONFIRMED_DOCUMENT"
+    },
+    {
+      "id": "S46",
+      "a": "J_LIGHT_BPLUS",
+      "b": "2/50:1",
+      "wire": "R",
+      "source": {
+        "printed_page": 4,
+        "pdf_page": 6,
+        "region": "left"
+      },
+      "status": "CONFIRMED_DOCUMENT"
+    },
+    {
+      "id": "S47",
+      "a": "15/1:drawn_bus",
+      "b": "11/26:1",
+      "wire": "P-SB",
+      "source": {
+        "printed_page": 4,
+        "pdf_page": 6,
+        "region": "outer left/bottom"
+      },
+      "status": "CONFIRMED_DOCUMENT"
+    },
+    {
+      "id": "S48",
+      "a": "BUS_17_18",
+      "b": "OFFPAGE_3/5:2_OR_2/50:3",
+      "wire": "BL-W",
+      "source": {
+        "printed_page": 4,
+        "pdf_page": 6,
+        "region": "lower right"
+      },
+      "status": "CONFIRMED_DOCUMENT"
+    },
+    {
+      "id": "S49",
+      "a": "11/19:upper",
+      "b": "OFFPAGE_7/75:7",
+      "wire": "GN",
+      "source": {
+        "printed_page": 4,
+        "pdf_page": 6,
+        "region": "lower right"
+      },
+      "status": "CONFIRMED_DOCUMENT"
+    },
+    {
+      "id": "S50",
+      "a": "11/20:upper",
+      "b": "OFFPAGE_7/75:2",
+      "wire": "GN-W",
+      "source": {
+        "printed_page": 4,
+        "pdf_page": 6,
+        "region": "lower right"
+      },
+      "status": "CONFIRMED_DOCUMENT"
+    },
+    {
+      "id": "S51",
+      "a": "11/1:upper",
+      "b": "OFFPAGE_2/23:1_OR_2/13:3",
+      "wire": "BN",
+      "source": {
+        "printed_page": 4,
+        "pdf_page": 6,
+        "region": "upper row"
+      },
+      "status": "CONFIRMED_DOCUMENT",
+      "note": "alternative destination, not two simultaneous loads"
+    },
+    {
+      "id": "S52",
+      "a": "11/11:lower",
+      "b": "OFFPAGE_2/13:5",
+      "wire": "P",
+      "source": {
+        "printed_page": 4,
+        "pdf_page": 6,
+        "region": "upper row"
+      },
+      "status": "CONFIRMED_DOCUMENT",
+      "condition": "alternate system"
+    },
+    {
+      "id": "S53",
+      "a": "2/37:2",
+      "b": "OFFPAGE_OPTIONAL_YW",
+      "wire": "Y-W",
+      "source": {
+        "printed_page": 4,
+        "pdf_page": 6,
+        "region": "lower"
+      },
+      "status": "CONFIRMED_DOCUMENT",
+      "condition": "dashed alternative; endpoint beyond sheet unresolved"
+    },
+    {
+      "id": "S54",
+      "a": "OFFPAGE_3/1:15I",
+      "b": "11/25:1",
+      "wire": "BL-Y",
+      "source": {
+        "printed_page": 4,
+        "pdf_page": 6,
+        "region": "lower"
+      },
+      "status": "CONFIRMED_DOCUMENT",
+      "condition": "dashed alternate; see p48, do not select automatically"
+    },
+    {
+      "id": "S55",
+      "a": "11/25:1",
+      "b": "OFFPAGE_OPTIONAL_Y",
+      "wire": "Y",
+      "source": {
+        "printed_page": 4,
+        "pdf_page": 6,
+        "region": "lower"
+      },
+      "status": "CONFIRMED_DOCUMENT",
+      "condition": "dashed alternate; p84 cross-reference, exact route still pending"
+    },
+    {
+      "id": "S56",
+      "a": "11/25:2",
+      "b": "OFFPAGE_OPTIONAL_YW",
+      "wire": "Y-W",
+      "source": {
+        "printed_page": 4,
+        "pdf_page": 6,
+        "region": "lower"
+      },
+      "status": "UNVERIFIED",
+      "condition": "dashed candidate"
+    },
+    {
+      "id": "S57",
+      "a": "OFFPAGE_OPTIONAL_GR_R_A",
+      "b": "OFFPAGE_OPTIONAL_GR_R_B",
+      "wire": "GR-R",
+      "source": {
+        "printed_page": 4,
+        "pdf_page": 6,
+        "region": "lower"
+      },
+      "status": "UNVERIFIED",
+      "condition": "dashed optional branch, connection at upper end unclear"
+    },
+    {
+      "id": "B01",
+      "a": "BUS_1_6",
+      "b": "11/1:lower",
+      "wire": null,
+      "source": {
+        "printed_page": 4,
+        "pdf_page": 6,
+        "region": "upper fuse row"
+      },
+      "status": "CONFIRMED_DOCUMENT",
+      "note": "drawn local bridge; no assumed wire color"
+    },
+    {
+      "id": "B02",
+      "a": "BUS_1_6",
+      "b": "11/2:lower",
+      "wire": null,
+      "source": {
+        "printed_page": 4,
+        "pdf_page": 6,
+        "region": "upper fuse row"
+      },
+      "status": "CONFIRMED_DOCUMENT",
+      "note": "drawn local bridge; no assumed wire color"
+    },
+    {
+      "id": "B03",
+      "a": "BUS_1_6",
+      "b": "11/3:lower",
+      "wire": null,
+      "source": {
+        "printed_page": 4,
+        "pdf_page": 6,
+        "region": "upper fuse row"
+      },
+      "status": "CONFIRMED_DOCUMENT",
+      "note": "drawn local bridge; no assumed wire color"
+    },
+    {
+      "id": "B04",
+      "a": "BUS_1_6",
+      "b": "11/4:lower",
+      "wire": null,
+      "source": {
+        "printed_page": 4,
+        "pdf_page": 6,
+        "region": "upper fuse row"
+      },
+      "status": "CONFIRMED_DOCUMENT",
+      "note": "drawn local bridge; no assumed wire color"
+    },
+    {
+      "id": "B05",
+      "a": "BUS_1_6",
+      "b": "11/5:lower",
+      "wire": null,
+      "source": {
+        "printed_page": 4,
+        "pdf_page": 6,
+        "region": "upper fuse row"
+      },
+      "status": "CONFIRMED_DOCUMENT",
+      "note": "drawn local bridge; no assumed wire color"
+    },
+    {
+      "id": "B06",
+      "a": "BUS_1_6",
+      "b": "11/6:lower",
+      "wire": null,
+      "source": {
+        "printed_page": 4,
+        "pdf_page": 6,
+        "region": "upper fuse row"
+      },
+      "status": "CONFIRMED_DOCUMENT",
+      "note": "drawn local bridge; no assumed wire color"
+    },
+    {
+      "id": "B09",
+      "a": "BUS_9_10",
+      "b": "11/9:lower",
+      "wire": null,
+      "source": {
+        "printed_page": 4,
+        "pdf_page": 6,
+        "region": "upper fuse row"
+      },
+      "status": "CONFIRMED_DOCUMENT",
+      "note": "drawn local bridge; no assumed wire color"
+    },
+    {
+      "id": "B10",
+      "a": "BUS_9_10",
+      "b": "11/10:lower",
+      "wire": null,
+      "source": {
+        "printed_page": 4,
+        "pdf_page": 6,
+        "region": "upper fuse row"
+      },
+      "status": "CONFIRMED_DOCUMENT",
+      "note": "drawn local bridge; no assumed wire color"
+    },
+    {
+      "id": "B12",
+      "a": "BUS_12_13",
+      "b": "11/12:upper",
+      "wire": null,
+      "source": {
+        "printed_page": 4,
+        "pdf_page": 6,
+        "region": "lower fuse row"
+      },
+      "status": "CONFIRMED_DOCUMENT",
+      "note": "drawn local bridge; no assumed wire color"
+    },
+    {
+      "id": "B13",
+      "a": "BUS_12_13",
+      "b": "11/13:upper",
+      "wire": null,
+      "source": {
+        "printed_page": 4,
+        "pdf_page": 6,
+        "region": "lower fuse row"
+      },
+      "status": "CONFIRMED_DOCUMENT",
+      "note": "drawn local bridge; no assumed wire color"
+    },
+    {
+      "id": "B14",
+      "a": "BUS_14_16",
+      "b": "11/14:upper",
+      "wire": null,
+      "source": {
+        "printed_page": 4,
+        "pdf_page": 6,
+        "region": "lower fuse row"
+      },
+      "status": "CONFIRMED_DOCUMENT",
+      "note": "drawn local bridge; no assumed wire color"
+    },
+    {
+      "id": "B15",
+      "a": "BUS_14_16",
+      "b": "11/15:upper",
+      "wire": null,
+      "source": {
+        "printed_page": 4,
+        "pdf_page": 6,
+        "region": "lower fuse row"
+      },
+      "status": "CONFIRMED_DOCUMENT",
+      "note": "drawn local bridge; no assumed wire color"
+    },
+    {
+      "id": "B16",
+      "a": "BUS_14_16",
+      "b": "11/16:upper",
+      "wire": null,
+      "source": {
+        "printed_page": 4,
+        "pdf_page": 6,
+        "region": "lower fuse row"
+      },
+      "status": "CONFIRMED_DOCUMENT",
+      "note": "drawn local bridge; no assumed wire color"
+    },
+    {
+      "id": "B17",
+      "a": "BUS_17_18",
+      "b": "11/17:upper",
+      "wire": null,
+      "source": {
+        "printed_page": 4,
+        "pdf_page": 6,
+        "region": "lower fuse row"
+      },
+      "status": "CONFIRMED_DOCUMENT",
+      "note": "drawn local bridge; no assumed wire color"
+    },
+    {
+      "id": "B18",
+      "a": "BUS_17_18",
+      "b": "11/18:upper",
+      "wire": null,
+      "source": {
+        "printed_page": 4,
+        "pdf_page": 6,
+        "region": "lower fuse row"
+      },
+      "status": "CONFIRMED_DOCUMENT",
+      "note": "drawn local bridge; no assumed wire color"
+    },
+    {
+      "id": "B21",
+      "a": "BUS_21_22",
+      "b": "11/21:upper",
+      "wire": null,
+      "source": {
+        "printed_page": 4,
+        "pdf_page": 6,
+        "region": "lower fuse row"
+      },
+      "status": "CONFIRMED_DOCUMENT",
+      "note": "drawn local bridge; no assumed wire color"
+    },
+    {
+      "id": "B22",
+      "a": "BUS_21_22",
+      "b": "11/22:upper",
+      "wire": null,
+      "source": {
+        "printed_page": 4,
+        "pdf_page": 6,
+        "region": "lower fuse row"
+      },
+      "status": "CONFIRMED_DOCUMENT",
+      "note": "drawn local bridge; no assumed wire color"
+    },
+    {
+      "id": "F02",
+      "a": "11/2:upper",
+      "b": "OFFPAGE_F2_R",
+      "wire": "R",
+      "source": {
+        "printed_page": 4,
+        "pdf_page": 6,
+        "region": "upper fuse row"
+      },
+      "status": "CONFIRMED_DOCUMENT",
+      "note": "page-local outgoing line; no inferred destination"
+    },
+    {
+      "id": "F03",
+      "a": "11/3:upper",
+      "b": "OFFPAGE_F3_W-SB",
+      "wire": "W-SB",
+      "source": {
+        "printed_page": 4,
+        "pdf_page": 6,
+        "region": "upper fuse row"
+      },
+      "status": "CONFIRMED_DOCUMENT",
+      "note": "page-local outgoing line; no inferred destination"
+    },
+    {
+      "id": "F04",
+      "a": "11/4:upper",
+      "b": "OFFPAGE_F4_GN-Y",
+      "wire": "GN-Y",
+      "source": {
+        "printed_page": 4,
+        "pdf_page": 6,
+        "region": "upper fuse row"
+      },
+      "status": "CONFIRMED_DOCUMENT",
+      "note": "page-local outgoing line; no inferred destination"
+    },
+    {
+      "id": "F05",
+      "a": "11/5:upper",
+      "b": "OFFPAGE_F5_GN-R",
+      "wire": "GN-R",
+      "source": {
+        "printed_page": 4,
+        "pdf_page": 6,
+        "region": "upper fuse row"
+      },
+      "status": "CONFIRMED_DOCUMENT",
+      "note": "page-local outgoing line; no inferred destination"
+    },
+    {
+      "id": "F06",
+      "a": "11/6:upper",
+      "b": "OFFPAGE_F6_R-SB",
+      "wire": "R-SB",
+      "source": {
+        "printed_page": 4,
+        "pdf_page": 6,
+        "region": "upper fuse row"
+      },
+      "status": "CONFIRMED_DOCUMENT",
+      "note": "page-local outgoing line; no inferred destination"
+    },
+    {
+      "id": "F07",
+      "a": "11/7:upper",
+      "b": "OFFPAGE_F7_GR-R",
+      "wire": "GR-R",
+      "source": {
+        "printed_page": 4,
+        "pdf_page": 6,
+        "region": "upper fuse row"
+      },
+      "status": "CONFIRMED_DOCUMENT",
+      "note": "page-local outgoing line; no inferred destination"
+    },
+    {
+      "id": "F08",
+      "a": "11/8:upper",
+      "b": "OFFPAGE_F8_Y-R",
+      "wire": "Y-R",
+      "source": {
+        "printed_page": 4,
+        "pdf_page": 6,
+        "region": "upper fuse row"
+      },
+      "status": "CONFIRMED_DOCUMENT",
+      "note": "page-local outgoing line; no inferred destination"
+    },
+    {
+      "id": "F09",
+      "a": "11/9:upper",
+      "b": "OFFPAGE_F9_BL-GN",
+      "wire": "BL-GN",
+      "source": {
+        "printed_page": 4,
+        "pdf_page": 6,
+        "region": "upper fuse row"
+      },
+      "status": "CONFIRMED_DOCUMENT",
+      "note": "arrow or additional route; known destination/bus is separately represented, offpage placeholder is not a new load"
+    },
+    {
+      "id": "F10",
+      "a": "11/10:upper",
+      "b": "OFFPAGE_F10_BL-Y",
+      "wire": "BL-Y",
+      "source": {
+        "printed_page": 4,
+        "pdf_page": 6,
+        "region": "upper fuse row"
+      },
+      "status": "CONFIRMED_DOCUMENT",
+      "note": "arrow or additional route; known destination/bus is separately represented, offpage placeholder is not a new load"
+    },
+    {
+      "id": "F11",
+      "a": "11/11:upper",
+      "b": "OFFPAGE_F11_P",
+      "wire": "P",
+      "source": {
+        "printed_page": 4,
+        "pdf_page": 6,
+        "region": "upper fuse row"
+      },
+      "status": "CONFIRMED_DOCUMENT",
+      "note": "page-local outgoing line; no inferred destination"
+    },
+    {
+      "id": "F12",
+      "a": "11/12:lower",
+      "b": "OFFPAGE_F12_BL-R",
+      "wire": "BL-R",
+      "source": {
+        "printed_page": 4,
+        "pdf_page": 6,
+        "region": "lower fuse row"
+      },
+      "status": "CONFIRMED_DOCUMENT",
+      "note": "page-local outgoing line; no inferred destination"
+    },
+    {
+      "id": "F13",
+      "a": "11/13:lower",
+      "b": "OFFPAGE_F13_BL",
+      "wire": "BL",
+      "source": {
+        "printed_page": 4,
+        "pdf_page": 6,
+        "region": "lower fuse row"
+      },
+      "status": "CONFIRMED_DOCUMENT",
+      "note": "page-local outgoing line; no inferred destination"
+    },
+    {
+      "id": "F14",
+      "a": "11/14:lower",
+      "b": "OFFPAGE_F14_OR",
+      "wire": "OR",
+      "source": {
+        "printed_page": 4,
+        "pdf_page": 6,
+        "region": "lower fuse row"
+      },
+      "status": "CONFIRMED_DOCUMENT",
+      "note": "page-local outgoing line; no inferred destination"
+    },
+    {
+      "id": "F15",
+      "a": "11/15:lower",
+      "b": "OFFPAGE_F15_Y",
+      "wire": "Y",
+      "source": {
+        "printed_page": 4,
+        "pdf_page": 6,
+        "region": "lower fuse row"
+      },
+      "status": "CONFIRMED_DOCUMENT",
+      "note": "page-local outgoing line; no inferred destination"
+    },
+    {
+      "id": "F16",
+      "a": "11/16:lower",
+      "b": "OFFPAGE_F16_SB",
+      "wire": "SB",
+      "source": {
+        "printed_page": 4,
+        "pdf_page": 6,
+        "region": "lower fuse row"
+      },
+      "status": "CONFIRMED_DOCUMENT",
+      "note": "page-local outgoing line; no inferred destination"
+    },
+    {
+      "id": "F17",
+      "a": "11/17:lower",
+      "b": "OFFPAGE_F17_BL-W",
+      "wire": "BL-W",
+      "source": {
+        "printed_page": 4,
+        "pdf_page": 6,
+        "region": "lower fuse row"
+      },
+      "status": "CONFIRMED_DOCUMENT",
+      "note": "arrow or additional route; known destination/bus is separately represented, offpage placeholder is not a new load"
+    },
+    {
+      "id": "F18",
+      "a": "11/18:lower",
+      "b": "OFFPAGE_F18_R-W",
+      "wire": "R-W",
+      "source": {
+        "printed_page": 4,
+        "pdf_page": 6,
+        "region": "lower fuse row"
+      },
+      "status": "CONFIRMED_DOCUMENT",
+      "note": "page-local outgoing line; no inferred destination"
+    },
+    {
+      "id": "F19",
+      "a": "11/19:lower",
+      "b": "OFFPAGE_F19_GN",
+      "wire": "GN",
+      "source": {
+        "printed_page": 4,
+        "pdf_page": 6,
+        "region": "lower fuse row"
+      },
+      "status": "CONFIRMED_DOCUMENT",
+      "note": "arrow or additional route; known destination/bus is separately represented, offpage placeholder is not a new load"
+    },
+    {
+      "id": "F20",
+      "a": "11/20:lower",
+      "b": "OFFPAGE_F20_GN-W",
+      "wire": "GN-W",
+      "source": {
+        "printed_page": 4,
+        "pdf_page": 6,
+        "region": "lower fuse row"
+      },
+      "status": "CONFIRMED_DOCUMENT",
+      "note": "arrow or additional route; known destination/bus is separately represented, offpage placeholder is not a new load"
+    },
+    {
+      "id": "F21",
+      "a": "11/21:lower",
+      "b": "OFFPAGE_F21_W",
+      "wire": "W",
+      "source": {
+        "printed_page": 4,
+        "pdf_page": 6,
+        "region": "lower fuse row"
+      },
+      "status": "CONFIRMED_DOCUMENT",
+      "note": "page-local outgoing line; no inferred destination"
+    },
+    {
+      "id": "F22",
+      "a": "11/22:lower",
+      "b": "OFFPAGE_F22_GR",
+      "wire": "GR",
+      "source": {
+        "printed_page": 4,
+        "pdf_page": 6,
+        "region": "lower fuse row"
+      },
+      "status": "CONFIRMED_DOCUMENT",
+      "note": "page-local outgoing line; no inferred destination"
+    },
+    {
+      "id": "F23",
+      "a": "11/23:left",
+      "b": "OFFPAGE_F23_R-SB",
+      "wire": "R-SB",
+      "source": {
+        "printed_page": 4,
+        "pdf_page": 6,
+        "region": "lower fuse row"
+      },
+      "status": "CONFIRMED_DOCUMENT",
+      "note": "arrow or additional route; known destination/bus is separately represented, offpage placeholder is not a new load"
+    },
+    {
+      "id": "F24",
+      "a": "11/24:left",
+      "b": "OFFPAGE_F24_BL-GN",
+      "wire": "BL-GN",
+      "source": {
+        "printed_page": 4,
+        "pdf_page": 6,
+        "region": "lower fuse row"
+      },
+      "status": "CONFIRMED_DOCUMENT",
+      "note": "arrow or additional route; known destination/bus is separately represented, offpage placeholder is not a new load"
+    },
+    {
+      "id": "F26",
+      "a": "11/26:left",
+      "b": "OFFPAGE_F26_P-SB",
+      "wire": "P-SB",
+      "source": {
+        "printed_page": 4,
+        "pdf_page": 6,
+        "region": "lower fuse row"
+      },
+      "status": "CONFIRMED_DOCUMENT",
+      "note": "page-local outgoing line; no inferred destination"
+    }
+  ],
+  "fuse_ports": [
+    {
+      "id": "11/1",
+      "diagram_orientation": "vertical",
+      "printed_terminal_labels": {},
+      "unlabelled_terminal_policy": "use page-relative port label, do not invent physical number",
+      "offpage_port": "upper",
+      "offpage_wire": "BN",
+      "bus": "BUS_1_6",
+      "port_number_status": "only explicitly visible labels; other pins UNVERIFIED",
+      "note": null
+    },
+    {
+      "id": "11/2",
+      "diagram_orientation": "vertical",
+      "printed_terminal_labels": {},
+      "unlabelled_terminal_policy": "use page-relative port label, do not invent physical number",
+      "offpage_port": "upper",
+      "offpage_wire": "R",
+      "bus": "BUS_1_6",
+      "port_number_status": "only explicitly visible labels; other pins UNVERIFIED",
+      "note": null
+    },
+    {
+      "id": "11/3",
+      "diagram_orientation": "vertical",
+      "printed_terminal_labels": {},
+      "unlabelled_terminal_policy": "use page-relative port label, do not invent physical number",
+      "offpage_port": "upper",
+      "offpage_wire": "W-SB",
+      "bus": "BUS_1_6",
+      "port_number_status": "only explicitly visible labels; other pins UNVERIFIED",
+      "note": null
+    },
+    {
+      "id": "11/4",
+      "diagram_orientation": "vertical",
+      "printed_terminal_labels": {},
+      "unlabelled_terminal_policy": "use page-relative port label, do not invent physical number",
+      "offpage_port": "upper",
+      "offpage_wire": "GN-Y",
+      "bus": "BUS_1_6",
+      "port_number_status": "only explicitly visible labels; other pins UNVERIFIED",
+      "note": null
+    },
+    {
+      "id": "11/5",
+      "diagram_orientation": "vertical",
+      "printed_terminal_labels": {},
+      "unlabelled_terminal_policy": "use page-relative port label, do not invent physical number",
+      "offpage_port": "upper",
+      "offpage_wire": "GN-R",
+      "bus": "BUS_1_6",
+      "port_number_status": "only explicitly visible labels; other pins UNVERIFIED",
+      "note": null
+    },
+    {
+      "id": "11/6",
+      "diagram_orientation": "vertical",
+      "printed_terminal_labels": {
+        "lower": "1"
+      },
+      "unlabelled_terminal_policy": "use page-relative port label, do not invent physical number",
+      "offpage_port": "upper",
+      "offpage_wire": "R-SB",
+      "bus": "BUS_1_6",
+      "port_number_status": "only explicitly visible labels; other pins UNVERIFIED",
+      "note": null
+    },
+    {
+      "id": "11/7",
+      "diagram_orientation": "vertical",
+      "printed_terminal_labels": {},
+      "unlabelled_terminal_policy": "use page-relative port label, do not invent physical number",
+      "offpage_port": "upper",
+      "offpage_wire": "GR-R",
+      "bus": null,
+      "port_number_status": "only explicitly visible labels; other pins UNVERIFIED",
+      "note": null
+    },
+    {
+      "id": "11/8",
+      "diagram_orientation": "vertical",
+      "printed_terminal_labels": {
+        "lower": "1"
+      },
+      "unlabelled_terminal_policy": "use page-relative port label, do not invent physical number",
+      "offpage_port": "upper",
+      "offpage_wire": "Y-R",
+      "bus": null,
+      "port_number_status": "only explicitly visible labels; other pins UNVERIFIED",
+      "note": null
+    },
+    {
+      "id": "11/9",
+      "diagram_orientation": "vertical",
+      "printed_terminal_labels": {
+        "lower": "1"
+      },
+      "unlabelled_terminal_policy": "use page-relative port label, do not invent physical number",
+      "offpage_port": "upper",
+      "offpage_wire": "BL-GN",
+      "bus": "BUS_9_10",
+      "port_number_status": "only explicitly visible labels; other pins UNVERIFIED",
+      "note": null
+    },
+    {
+      "id": "11/10",
+      "diagram_orientation": "vertical",
+      "printed_terminal_labels": {
+        "lower": "1"
+      },
+      "unlabelled_terminal_policy": "use page-relative port label, do not invent physical number",
+      "offpage_port": "upper",
+      "offpage_wire": "BL-Y",
+      "bus": "BUS_9_10",
+      "port_number_status": "only explicitly visible labels; other pins UNVERIFIED",
+      "note": null
+    },
+    {
+      "id": "11/11",
+      "diagram_orientation": "vertical",
+      "printed_terminal_labels": {},
+      "unlabelled_terminal_policy": "use page-relative port label, do not invent physical number",
+      "offpage_port": "upper",
+      "offpage_wire": "P",
+      "bus": null,
+      "port_number_status": "only explicitly visible labels; other pins UNVERIFIED",
+      "note": null
+    },
+    {
+      "id": "11/12",
+      "diagram_orientation": "vertical",
+      "printed_terminal_labels": {
+        "upper": "1",
+        "lower_aux": "3"
+      },
+      "unlabelled_terminal_policy": "use page-relative port label, do not invent physical number",
+      "offpage_port": "lower",
+      "offpage_wire": "BL-R",
+      "bus": "BUS_12_13",
+      "port_number_status": "only explicitly visible labels; other pins UNVERIFIED",
+      "note": "third branch separately represented"
+    },
+    {
+      "id": "11/13",
+      "diagram_orientation": "vertical",
+      "printed_terminal_labels": {},
+      "unlabelled_terminal_policy": "use page-relative port label, do not invent physical number",
+      "offpage_port": "lower",
+      "offpage_wire": "BL",
+      "bus": "BUS_12_13",
+      "port_number_status": "only explicitly visible labels; other pins UNVERIFIED",
+      "note": null
+    },
+    {
+      "id": "11/14",
+      "diagram_orientation": "vertical",
+      "printed_terminal_labels": {
+        "upper": "1"
+      },
+      "unlabelled_terminal_policy": "use page-relative port label, do not invent physical number",
+      "offpage_port": "lower",
+      "offpage_wire": "OR",
+      "bus": "BUS_14_16",
+      "port_number_status": "only explicitly visible labels; other pins UNVERIFIED",
+      "note": null
+    },
+    {
+      "id": "11/15",
+      "diagram_orientation": "vertical",
+      "printed_terminal_labels": {},
+      "unlabelled_terminal_policy": "use page-relative port label, do not invent physical number",
+      "offpage_port": "lower",
+      "offpage_wire": "Y",
+      "bus": "BUS_14_16",
+      "port_number_status": "only explicitly visible labels; other pins UNVERIFIED",
+      "note": null
+    },
+    {
+      "id": "11/16",
+      "diagram_orientation": "vertical",
+      "printed_terminal_labels": {
+        "upper": "1"
+      },
+      "unlabelled_terminal_policy": "use page-relative port label, do not invent physical number",
+      "offpage_port": "lower",
+      "offpage_wire": "SB",
+      "bus": "BUS_14_16",
+      "port_number_status": "only explicitly visible labels; other pins UNVERIFIED",
+      "note": null
+    },
+    {
+      "id": "11/17",
+      "diagram_orientation": "vertical",
+      "printed_terminal_labels": {
+        "upper": "1"
+      },
+      "unlabelled_terminal_policy": "use page-relative port label, do not invent physical number",
+      "offpage_port": "lower",
+      "offpage_wire": "BL-W",
+      "bus": "BUS_17_18",
+      "port_number_status": "only explicitly visible labels; other pins UNVERIFIED",
+      "note": null
+    },
+    {
+      "id": "11/18",
+      "diagram_orientation": "vertical",
+      "printed_terminal_labels": {},
+      "unlabelled_terminal_policy": "use page-relative port label, do not invent physical number",
+      "offpage_port": "lower",
+      "offpage_wire": "R-W",
+      "bus": "BUS_17_18",
+      "port_number_status": "only explicitly visible labels; other pins UNVERIFIED",
+      "note": null
+    },
+    {
+      "id": "11/19",
+      "diagram_orientation": "vertical",
+      "printed_terminal_labels": {
+        "upper": "1"
+      },
+      "unlabelled_terminal_policy": "use page-relative port label, do not invent physical number",
+      "offpage_port": "lower",
+      "offpage_wire": "GN",
+      "bus": null,
+      "port_number_status": "only explicitly visible labels; other pins UNVERIFIED",
+      "note": null
+    },
+    {
+      "id": "11/20",
+      "diagram_orientation": "vertical",
+      "printed_terminal_labels": {
+        "upper": "1"
+      },
+      "unlabelled_terminal_policy": "use page-relative port label, do not invent physical number",
+      "offpage_port": "lower",
+      "offpage_wire": "GN-W",
+      "bus": null,
+      "port_number_status": "only explicitly visible labels; other pins UNVERIFIED",
+      "note": null
+    },
+    {
+      "id": "11/21",
+      "diagram_orientation": "vertical",
+      "printed_terminal_labels": {
+        "upper": "1"
+      },
+      "unlabelled_terminal_policy": "use page-relative port label, do not invent physical number",
+      "offpage_port": "lower",
+      "offpage_wire": "W",
+      "bus": "BUS_21_22",
+      "port_number_status": "only explicitly visible labels; other pins UNVERIFIED",
+      "note": null
+    },
+    {
+      "id": "11/22",
+      "diagram_orientation": "vertical",
+      "printed_terminal_labels": {},
+      "unlabelled_terminal_policy": "use page-relative port label, do not invent physical number",
+      "offpage_port": "lower",
+      "offpage_wire": "GR",
+      "bus": "BUS_21_22",
+      "port_number_status": "only explicitly visible labels; other pins UNVERIFIED",
+      "note": null
+    },
+    {
+      "id": "11/23",
+      "diagram_orientation": "horizontal",
+      "printed_terminal_labels": {
+        "right": "1"
+      },
+      "unlabelled_terminal_policy": "use page-relative port label, do not invent physical number",
+      "offpage_port": "left",
+      "offpage_wire": "R-SB",
+      "bus": null,
+      "port_number_status": "only explicitly visible labels; other pins UNVERIFIED",
+      "note": null
+    },
+    {
+      "id": "11/24",
+      "diagram_orientation": "horizontal",
+      "printed_terminal_labels": {
+        "right": "1",
+        "left": "2"
+      },
+      "unlabelled_terminal_policy": "use page-relative port label, do not invent physical number",
+      "offpage_port": "left",
+      "offpage_wire": "BL-GN",
+      "bus": null,
+      "port_number_status": "only explicitly visible labels; other pins UNVERIFIED",
+      "note": null
+    },
+    {
+      "id": "11/25",
+      "diagram_orientation": "horizontal",
+      "printed_terminal_labels": {
+        "left": "1",
+        "right": "2"
+      },
+      "unlabelled_terminal_policy": "use page-relative port label, do not invent physical number",
+      "offpage_port": "left",
+      "offpage_wire": null,
+      "bus": null,
+      "port_number_status": "only explicitly visible labels; other pins UNVERIFIED",
+      "note": "alternates use both sides; no single fixed output"
+    },
+    {
+      "id": "11/26",
+      "diagram_orientation": "horizontal",
+      "printed_terminal_labels": {
+        "right": "1"
+      },
+      "unlabelled_terminal_policy": "use page-relative port label, do not invent physical number",
+      "offpage_port": "left",
+      "offpage_wire": "P-SB",
+      "bus": null,
+      "port_number_status": "only explicitly visible labels; other pins UNVERIFIED",
+      "note": null
+    }
+  ],
+  "segment_netlist_version": "R5 page-local; legacy connections retained for history only",
+  "legacy_connections_release_status": "SUPERSEDED_FOR_NEW_TOPOLOGY; no runtime use; review against R5",
+  "coverage_audit_R5": {
+    "source_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
+    "method": "full p4 plus enlarged left, upper left, middle, upper and lower crops; explicit port/branch decomposition",
+    "findings": [
+      {
+        "id": "P004-G01",
+        "resolution": "3/1:15I -> 3/2:1 BL-Y S31; separate from X SB",
+        "status": "RESOLVED_DOCUMENT"
+      },
+      {
+        "id": "P004-G02",
+        "resolution": "C2:10 and C3:7 represented as two drawn branches with explicit junctions S08–S13; fitment not selected",
+        "status": "RESOLVED_DOCUMENT_PARTIAL_VARIANT"
+      },
+      {
+        "id": "P004-G03",
+        "resolution": "26 physical-port records with visible numbers and page-local aliases; unknown physical labels remain null",
+        "status": "PARTIAL_RESOLUTION"
+      },
+      {
+        "id": "P004-G04",
+        "resolution": "Explicit segment list and local bridge edges, with unique IDs; coverage count is not proof of exhaustive tracing",
+        "status": "PARTIAL_RESOLUTION"
+      },
+      {
+        "id": "P004-G05",
+        "resolution": "dashed variants separated; regional switch contact matrices and GR-R route pending",
+        "status": "UNVERIFIED"
+      }
+    ],
+    "checks": {
+      "fuse_records": 26,
+      "segment_records": 98,
+      "unique_segment_ids": 98,
+      "complete_visual_segment_inventory": false
+    }
   }
 }
