@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "record_id": "TP3904202-P004-R3",
+  "record_id": "TP3904202-P004-R4",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -11,8 +11,8 @@
     "image": "CONFIRMED",
     "page_audit_complete": false,
     "target": "UNVERIFIED",
-    "scope": "Page-local capture with documented cross-references; all pending fields excluded from runtime. Sequential page extraction may continue, final topology approval blocked.",
-    "page_capture_closed": true,
+    "scope": "Partial record; re-opened after coverage audit. Existing path count is not a completeness claim.",
+    "page_capture_closed": false,
     "topology_approved": false
   },
   "topic": "Electrical distribution unit and fuses",
@@ -585,8 +585,8 @@
     "Actual fitted harness, voltage drops, current and safe observation circuit remain unverified."
   ],
   "next": {
-    "printed_page": 5,
-    "action": "Register fuse function table in sequence; carry unresolved p4 variant references into later page audits. Do not call p4 fully approved."
+    "printed_page": 4,
+    "action": "Repair coverage omissions and validate numbered terminal/netlist representation before promoting the page. Preserve subsequent page records."
   },
   "runtime_changes": false,
   "vehicle_connection_approved": false,
@@ -853,5 +853,42 @@
       "2/37 DIN 87b output to 3/5 documented p48/p84; prior page-local absence is not global absence."
     ],
     "limitations": "No independent target fitment or bench validation. No full re-audit of the 40 previous edges; keep them as historical document observations, not release-approved topology."
+  },
+  "coverage_audit": {
+    "date": "2026-12-03",
+    "source": "uploaded PDF physical page 6, enlarged full diagram",
+    "status": "INCOMPLETE",
+    "findings": [
+      {
+        "id": "P004-G01",
+        "issue": "3/2 terminal 1 and its drawn outgoing line omitted",
+        "status": "DOCUMENT_VISIBLE_ENDPOINT_RETRACE_PENDING",
+        "action": "Trace to 3/1 X or other source; no inferred direct connection promoted."
+      },
+      {
+        "id": "P004-G02",
+        "issue": "C2:10 and C3:7 visible on turbo branch but only described in a note; separate nodes and segment edges missing",
+        "status": "CONFIRMED_OMISSION",
+        "action": "Extract variant topology at p4 and reconcile p24."
+      },
+      {
+        "id": "P004-G03",
+        "issue": "Fuse input/output aliases are not uniformly mapped to physical numbered terminals",
+        "status": "CONFIRMED_SCHEMA_GAP",
+        "action": "Preserve actual terminal numbers, bridges and junctions with per-edge source locator."
+      },
+      {
+        "id": "P004-G04",
+        "issue": "Existing 40 paths are not a complete netlist; no exhaustive segment-to-record coverage check exists",
+        "status": "CONFIRMED_COVERAGE_GAP",
+        "action": "Inventory all drawn segments and components, then trace each path including shared nodes and variant switch symbols."
+      },
+      {
+        "id": "P004-G05",
+        "issue": "Optional GR-R path and regional 3/2 switch matrices unresolved",
+        "status": "UNVERIFIED",
+        "action": "Retain previous deferred checks."
+      }
+    ]
   }
 }
