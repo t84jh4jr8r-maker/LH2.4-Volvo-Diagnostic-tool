@@ -1,0 +1,991 @@
+{
+  "schema_version": 1,
+  "record_id": "TP3904202-P012-R0",
+  "document": {
+    "id": "TP3904202",
+    "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
+    "pdf_page_1_based": 14,
+    "printed_page": 12
+  },
+  "topic": "C3 right A-post petrol profiles",
+  "status": {
+    "image": "CONFIRMED",
+    "page_audit_complete": true,
+    "target": "UNVERIFIED",
+    "scope": "53 rows and conditional labels transcribed; shared color labels repeated for readability, not separate physical wires; no fitted pinmap approval"
+  },
+  "connector": {
+    "id": "C3",
+    "cavities": 53,
+    "color": null,
+    "location": "right A-post",
+    "sections": [
+      {
+        "pins": [
+          1,
+          25
+        ],
+        "harnesses": [
+          "instrument panel harness",
+          "right wheel housing harness"
+        ]
+      },
+      {
+        "pins": [
+          26,
+          53
+        ],
+        "harnesses": [
+          "instrument panel harness",
+          "sill harness"
+        ]
+      }
+    ],
+    "printed_heading": "B200F/G/FT, B230F/FB/FD/G/FT/GT",
+    "illustrated_cavity_rows": [
+      [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      [
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      [
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      [
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      [
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      [
+        26,
+        27,
+        28,
+        29
+      ],
+      [
+        30,
+        31,
+        32,
+        33
+      ],
+      [
+        34,
+        35,
+        36,
+        37
+      ],
+      [
+        38,
+        39,
+        40,
+        41
+      ],
+      [
+        42,
+        43,
+        44,
+        45
+      ],
+      [
+        46,
+        47,
+        48,
+        49
+      ],
+      [
+        50,
+        51,
+        52,
+        53
+      ]
+    ],
+    "view_orientation": "not explicitly identified"
+  },
+  "pins": [
+    {
+      "pin": 1,
+      "assignments": [
+        {
+          "wire_color": "R-W",
+          "function": "High beam, right",
+          "condition": null,
+          "target_status": "DOCUMENT_CANDIDATE"
+        }
+      ],
+      "status": "DOCUMENT_LISTED",
+      "source": {
+        "printed_page": 12,
+        "table_row": 1
+      }
+    },
+    {
+      "pin": 2,
+      "assignments": [
+        {
+          "wire_color": "GN-W",
+          "function": "Low beam, right",
+          "condition": null,
+          "target_status": "DOCUMENT_CANDIDATE"
+        },
+        {
+          "wire_color": "GN-BN",
+          "function": "Beam width control",
+          "condition": "Germany",
+          "target_status": "MARKET_SELECTION_UNVERIFIED"
+        }
+      ],
+      "status": "DOCUMENT_LISTED",
+      "source": {
+        "printed_page": 12,
+        "table_row": 2
+      }
+    },
+    {
+      "pin": 3,
+      "assignments": [
+        {
+          "wire_color": "BL-GN",
+          "function": "Turn signal, right",
+          "condition": null,
+          "target_status": "DOCUMENT_CANDIDATE"
+        }
+      ],
+      "status": "DOCUMENT_LISTED",
+      "source": {
+        "printed_page": 12,
+        "table_row": 3
+      }
+    },
+    {
+      "pin": 4,
+      "assignments": [
+        {
+          "wire_color": "GR",
+          "function": "Parking light, right",
+          "condition": null,
+          "target_status": "DOCUMENT_CANDIDATE"
+        }
+      ],
+      "status": "DOCUMENT_LISTED",
+      "source": {
+        "printed_page": 12,
+        "table_row": 4
+      }
+    },
+    {
+      "pin": 5,
+      "assignments": [
+        {
+          "wire_color": "BL-Y",
+          "function": "Washer motor, tailgate",
+          "condition": "B200FT/B230FT/GT",
+          "target_status": "EXCLUDED_TURBO_ENGINE"
+        },
+        {
+          "wire_color": "P-W",
+          "function": "LH/Regina control module (MFI) pos. 30",
+          "condition": "Others",
+          "target_status": "DOCUMENT_CANDIDATE"
+        }
+      ],
+      "status": "DOCUMENT_LISTED",
+      "source": {
+        "printed_page": 12,
+        "table_row": 5
+      }
+    },
+    {
+      "pin": 6,
+      "assignments": [
+        {
+          "wire_color": "GN-GR",
+          "function": "LH (MFI) control module pos. 12",
+          "condition": "B200FT/B230FT/GT",
+          "target_status": "EXCLUDED_TURBO_ENGINE"
+        },
+        {
+          "wire_color": "BL",
+          "function": "Ignition coil 15",
+          "condition": "Others with EZK (DI)",
+          "target_status": "DOCUMENT_CANDIDATE"
+        }
+      ],
+      "status": "DOCUMENT_LISTED",
+      "source": {
+        "printed_page": 12,
+        "table_row": 6
+      }
+    },
+    {
+      "pin": 7,
+      "assignments": [
+        {
+          "wire_color": "BN",
+          "function": "LH (MFI) control module pos. 30",
+          "condition": "B200FT/B230FT/GT",
+          "target_status": "EXCLUDED_TURBO_ENGINE"
+        },
+        {
+          "wire_color": "BN",
+          "function": "Battery +; relay, radio interference suppression pos. 2 and 4",
+          "condition": "Others",
+          "target_status": "DOCUMENT_CANDIDATE"
+        }
+      ],
+      "status": "DOCUMENT_LISTED",
+      "source": {
+        "printed_page": 12,
+        "table_row": 7
+      }
+    },
+    {
+      "pin": 8,
+      "assignments": [
+        {
+          "wire_color": "P",
+          "function": "Oxygen sensor (HO2S) heating",
+          "condition": null,
+          "target_status": "DOCUMENT_CANDIDATE"
+        }
+      ],
+      "status": "DOCUMENT_LISTED",
+      "source": {
+        "printed_page": 12,
+        "table_row": 8
+      }
+    },
+    {
+      "pin": 9,
+      "assignments": [
+        {
+          "wire_color": "BL-Y",
+          "function": "LH/Regina control module (MFI) pos. 9",
+          "condition": null,
+          "target_status": "DOCUMENT_CANDIDATE"
+        },
+        {
+          "wire_color": "BL-Y",
+          "function": "Idle air control (IAC) valve pos. 1",
+          "condition": null,
+          "target_status": "DOCUMENT_CANDIDATE"
+        },
+        {
+          "wire_color": "BL-Y",
+          "function": "Relay, radio interference suppression pos. 2",
+          "condition": "not FT/GT",
+          "target_status": "DOCUMENT_CANDIDATE"
+        },
+        {
+          "wire_color": "BL-Y",
+          "function": "Mass air flow sensor (MAF) pos. 5",
+          "condition": null,
+          "target_status": "DOCUMENT_CANDIDATE"
+        },
+        {
+          "wire_color": "BL-Y",
+          "function": "PTC-resistor",
+          "condition": "B200FT/B230FT/GT",
+          "target_status": "EXCLUDED_TURBO_ENGINE"
+        }
+      ],
+      "status": "DOCUMENT_LISTED",
+      "source": {
+        "printed_page": 12,
+        "table_row": 9
+      }
+    },
+    {
+      "pin": 10,
+      "assignments": [
+        {
+          "wire_color": "BL",
+          "function": "LH/Regina control module (MFI) pos. 35",
+          "condition": null,
+          "target_status": "DOCUMENT_CANDIDATE"
+        }
+      ],
+      "status": "DOCUMENT_LISTED",
+      "source": {
+        "printed_page": 12,
+        "table_row": 10
+      }
+    },
+    {
+      "pin": 11,
+      "assignments": [
+        {
+          "wire_color": "BN-W",
+          "function": "LH/Regina control module (MFI) pos. 22",
+          "condition": null,
+          "target_status": "DOCUMENT_CANDIDATE"
+        }
+      ],
+      "status": "DOCUMENT_LISTED",
+      "source": {
+        "printed_page": 12,
+        "table_row": 11
+      }
+    },
+    {
+      "pin": 12,
+      "assignments": [
+        {
+          "wire_color": "BN; W",
+          "function": "LH/Regina control module (MFI) pos. 4",
+          "condition": null,
+          "target_status": "DOCUMENT_CANDIDATE"
+        }
+      ],
+      "status": "DOCUMENT_LISTED",
+      "source": {
+        "printed_page": 12,
+        "table_row": 12
+      }
+    },
+    {
+      "pin": 13,
+      "assignments": [
+        {
+          "wire_color": "W-SB",
+          "function": "Front foglights",
+          "condition": null,
+          "target_status": "DOCUMENT_CANDIDATE"
+        }
+      ],
+      "status": "DOCUMENT_LISTED",
+      "source": {
+        "printed_page": 12,
+        "table_row": 13
+      }
+    },
+    {
+      "pin": 14,
+      "assignments": [
+        {
+          "wire_color": "Y-SB",
+          "function": "LH/Regina control module (MFI) pos. 20",
+          "condition": null,
+          "target_status": "DOCUMENT_CANDIDATE"
+        }
+      ],
+      "status": "DOCUMENT_LISTED",
+      "source": {
+        "printed_page": 12,
+        "table_row": 14
+      }
+    },
+    {
+      "pin": 15,
+      "assignments": [
+        {
+          "wire_color": "Y",
+          "function": "Headlight wiper motor",
+          "condition": "not USA/CDN",
+          "target_status": "MARKET_SELECTION_UNVERIFIED"
+        },
+        {
+          "wire_color": "W-SB",
+          "function": "LH/Regina control module (MFI) pos. 26",
+          "condition": "USA/CDN",
+          "target_status": "MARKET_SELECTION_UNVERIFIED"
+        }
+      ],
+      "status": "DOCUMENT_LISTED",
+      "source": {
+        "printed_page": 12,
+        "table_row": 15
+      }
+    },
+    {
+      "pin": 16,
+      "assignments": [
+        {
+          "wire_color": "GR",
+          "function": "Beam width control",
+          "condition": "Germany",
+          "target_status": "MARKET_SELECTION_UNVERIFIED"
+        }
+      ],
+      "status": "DOCUMENT_LISTED",
+      "source": {
+        "printed_page": 12,
+        "table_row": 16
+      }
+    },
+    {
+      "pin": 17,
+      "assignments": [
+        {
+          "wire_color": "BL-R",
+          "function": "Headlight wiper motor",
+          "condition": "not USA/CDN",
+          "target_status": "MARKET_SELECTION_UNVERIFIED"
+        },
+        {
+          "wire_color": "BL-R",
+          "function": "Washer motor",
+          "condition": "B230FT USA/CDN",
+          "target_status": "EXCLUDED_TURBO_ENGINE"
+        },
+        {
+          "wire_color": "BL-R",
+          "function": "Headlight wiper motor; washer motor",
+          "condition": "B200FT/B230FT/GT EU/OS",
+          "target_status": "EXCLUDED_TURBO_ENGINE"
+        }
+      ],
+      "status": "DOCUMENT_LISTED",
+      "source": {
+        "printed_page": 12,
+        "table_row": 17
+      }
+    },
+    {
+      "pin": 18,
+      "assignments": [
+        {
+          "wire_color": "Y-GR",
+          "function": "LH/Regina control module (MFI) pos. 1",
+          "condition": null,
+          "target_status": "DOCUMENT_CANDIDATE"
+        }
+      ],
+      "status": "DOCUMENT_LISTED",
+      "source": {
+        "printed_page": 12,
+        "table_row": 18
+      }
+    },
+    {
+      "pin": 19,
+      "assignments": [
+        {
+          "wire_color": "GR-R",
+          "function": "LH control module (MFI) pos. 28",
+          "condition": null,
+          "target_status": "DOCUMENT_CANDIDATE"
+        }
+      ],
+      "status": "DOCUMENT_LISTED",
+      "source": {
+        "printed_page": 12,
+        "table_row": 19
+      }
+    },
+    {
+      "pin": 20,
+      "assignments": [],
+      "status": "DASH_AS_PRINTED",
+      "source": {
+        "printed_page": 12,
+        "table_row": 20
+      }
+    },
+    {
+      "pin": 21,
+      "assignments": [
+        {
+          "wire_color": "GN-Y",
+          "function": "LH control module (MFI) pos. 15",
+          "condition": null,
+          "target_status": "DOCUMENT_CANDIDATE"
+        }
+      ],
+      "status": "DOCUMENT_LISTED",
+      "source": {
+        "printed_page": 12,
+        "table_row": 21
+      }
+    },
+    {
+      "pin": 22,
+      "assignments": [
+        {
+          "wire_color": "R",
+          "function": "LH/Regina control module (MFI) pos. 21",
+          "condition": null,
+          "target_status": "DOCUMENT_CANDIDATE"
+        }
+      ],
+      "status": "DOCUMENT_LISTED",
+      "source": {
+        "printed_page": 12,
+        "table_row": 22
+      }
+    },
+    {
+      "pin": 23,
+      "assignments": [],
+      "status": "DASH_AS_PRINTED",
+      "source": {
+        "printed_page": 12,
+        "table_row": 23
+      }
+    },
+    {
+      "pin": 24,
+      "assignments": [
+        {
+          "wire_color": "BL-W",
+          "function": "Washer fluid level sensor",
+          "condition": "B200FT/B230FT/GT",
+          "target_status": "EXCLUDED_TURBO_ENGINE"
+        },
+        {
+          "wire_color": "GN-W",
+          "function": "LH/Regina control module (MFI) pos. 12",
+          "condition": "Others",
+          "target_status": "DOCUMENT_CANDIDATE"
+        }
+      ],
+      "status": "DOCUMENT_LISTED",
+      "source": {
+        "printed_page": 12,
+        "table_row": 24
+      }
+    },
+    {
+      "pin": 25,
+      "assignments": [
+        {
+          "wire_color": "VO-W",
+          "function": "LH/Regina control module (MFI) pos. 34",
+          "condition": null,
+          "target_status": "DOCUMENT_CANDIDATE"
+        }
+      ],
+      "status": "DOCUMENT_LISTED",
+      "source": {
+        "printed_page": 12,
+        "table_row": 25
+      }
+    },
+    {
+      "pin": 26,
+      "assignments": [],
+      "status": "DASH_AS_PRINTED",
+      "source": {
+        "printed_page": 12,
+        "table_row": 26
+      }
+    },
+    {
+      "pin": 27,
+      "assignments": [],
+      "status": "DASH_AS_PRINTED",
+      "source": {
+        "printed_page": 12,
+        "table_row": 27
+      }
+    },
+    {
+      "pin": 28,
+      "assignments": [],
+      "status": "DASH_AS_PRINTED",
+      "source": {
+        "printed_page": 12,
+        "table_row": 28
+      }
+    },
+    {
+      "pin": 29,
+      "assignments": [
+        {
+          "wire_color": "GN-R",
+          "function": "Door-open warning light, right rear",
+          "condition": null,
+          "target_status": "DOCUMENT_CANDIDATE"
+        }
+      ],
+      "status": "DOCUMENT_LISTED",
+      "source": {
+        "printed_page": 12,
+        "table_row": 29
+      }
+    },
+    {
+      "pin": 30,
+      "assignments": [
+        {
+          "wire_color": "W-SB; BN-SB; BL-SB",
+          "function": "Door switch, front and rear doors",
+          "condition": null,
+          "target_status": "DOCUMENT_CANDIDATE"
+        }
+      ],
+      "status": "DOCUMENT_LISTED",
+      "source": {
+        "printed_page": 12,
+        "table_row": 30
+      }
+    },
+    {
+      "pin": 31,
+      "assignments": [
+        {
+          "wire_color": "W-SB",
+          "function": "Door switch, front door",
+          "condition": null,
+          "target_status": "DOCUMENT_CANDIDATE"
+        }
+      ],
+      "status": "DOCUMENT_LISTED",
+      "source": {
+        "printed_page": 12,
+        "table_row": 31
+      }
+    },
+    {
+      "pin": 32,
+      "assignments": [
+        {
+          "wire_color": "BL-GN",
+          "function": "Side turn signal repeaters",
+          "condition": null,
+          "target_status": "DOCUMENT_CANDIDATE"
+        }
+      ],
+      "status": "DOCUMENT_LISTED",
+      "source": {
+        "printed_page": 12,
+        "table_row": 32
+      }
+    },
+    {
+      "pin": 33,
+      "assignments": [],
+      "status": "DASH_AS_PRINTED",
+      "source": {
+        "printed_page": 12,
+        "table_row": 33
+      }
+    },
+    {
+      "pin": 34,
+      "assignments": [],
+      "status": "DASH_AS_PRINTED",
+      "source": {
+        "printed_page": 12,
+        "table_row": 34
+      }
+    },
+    {
+      "pin": 35,
+      "assignments": [
+        {
+          "wire_color": "Y-W",
+          "function": "Loudspeaker, right rear door +",
+          "condition": null,
+          "target_status": "DOCUMENT_CANDIDATE"
+        }
+      ],
+      "status": "DOCUMENT_LISTED",
+      "source": {
+        "printed_page": 12,
+        "table_row": 35
+      }
+    },
+    {
+      "pin": 36,
+      "assignments": [
+        {
+          "wire_color": "W",
+          "function": "Loudspeaker, right rear door -",
+          "condition": null,
+          "target_status": "DOCUMENT_CANDIDATE"
+        }
+      ],
+      "status": "DOCUMENT_LISTED",
+      "source": {
+        "printed_page": 12,
+        "table_row": 36
+      }
+    },
+    {
+      "pin": 37,
+      "assignments": [],
+      "status": "DASH_AS_PRINTED",
+      "source": {
+        "printed_page": 12,
+        "table_row": 37
+      }
+    },
+    {
+      "pin": 38,
+      "assignments": [
+        {
+          "wire_color": "R-W",
+          "function": "Central locking, rear door",
+          "condition": null,
+          "target_status": "DOCUMENT_CANDIDATE"
+        }
+      ],
+      "status": "DOCUMENT_LISTED",
+      "source": {
+        "printed_page": 12,
+        "table_row": 38
+      }
+    },
+    {
+      "pin": 39,
+      "assignments": [],
+      "status": "DASH_AS_PRINTED",
+      "source": {
+        "printed_page": 12,
+        "table_row": 39
+      }
+    },
+    {
+      "pin": 40,
+      "assignments": [],
+      "status": "DASH_AS_PRINTED",
+      "source": {
+        "printed_page": 12,
+        "table_row": 40
+      }
+    },
+    {
+      "pin": 41,
+      "assignments": [
+        {
+          "wire_color": "BL-R",
+          "function": "Central locking, rear door",
+          "condition": null,
+          "target_status": "DOCUMENT_CANDIDATE"
+        }
+      ],
+      "status": "DOCUMENT_LISTED",
+      "source": {
+        "printed_page": 12,
+        "table_row": 41
+      }
+    },
+    {
+      "pin": 42,
+      "assignments": [],
+      "status": "DASH_AS_PRINTED",
+      "source": {
+        "printed_page": 12,
+        "table_row": 42
+      }
+    },
+    {
+      "pin": 43,
+      "assignments": [],
+      "status": "DASH_AS_PRINTED",
+      "source": {
+        "printed_page": 12,
+        "table_row": 43
+      }
+    },
+    {
+      "pin": 44,
+      "assignments": [],
+      "status": "DASH_AS_PRINTED",
+      "source": {
+        "printed_page": 12,
+        "table_row": 44
+      }
+    },
+    {
+      "pin": 45,
+      "assignments": [],
+      "status": "DASH_AS_PRINTED",
+      "source": {
+        "printed_page": 12,
+        "table_row": 45
+      }
+    },
+    {
+      "pin": 46,
+      "assignments": [],
+      "status": "DASH_AS_PRINTED",
+      "source": {
+        "printed_page": 12,
+        "table_row": 46
+      }
+    },
+    {
+      "pin": 47,
+      "assignments": [],
+      "status": "DASH_AS_PRINTED",
+      "source": {
+        "printed_page": 12,
+        "table_row": 47
+      }
+    },
+    {
+      "pin": 48,
+      "assignments": [],
+      "status": "DASH_AS_PRINTED",
+      "source": {
+        "printed_page": 12,
+        "table_row": 48
+      }
+    },
+    {
+      "pin": 49,
+      "assignments": [],
+      "status": "DASH_AS_PRINTED",
+      "source": {
+        "printed_page": 12,
+        "table_row": 49
+      }
+    },
+    {
+      "pin": 50,
+      "assignments": [
+        {
+          "wire_color": "GN",
+          "function": "Power window lift motor, rear door",
+          "condition": null,
+          "target_status": "DOCUMENT_CANDIDATE"
+        }
+      ],
+      "status": "DOCUMENT_LISTED",
+      "source": {
+        "printed_page": 12,
+        "table_row": 50
+      }
+    },
+    {
+      "pin": 51,
+      "assignments": [
+        {
+          "wire_color": "GR",
+          "function": "Power window lift motor, rear door",
+          "condition": null,
+          "target_status": "DOCUMENT_CANDIDATE"
+        }
+      ],
+      "status": "DOCUMENT_LISTED",
+      "source": {
+        "printed_page": 12,
+        "table_row": 51
+      }
+    },
+    {
+      "pin": 52,
+      "assignments": [],
+      "status": "DASH_AS_PRINTED",
+      "source": {
+        "printed_page": 12,
+        "table_row": 52
+      }
+    },
+    {
+      "pin": 53,
+      "assignments": [
+        {
+          "wire_color": "P",
+          "function": "Power window lift motor, rear door ON/OFF",
+          "condition": null,
+          "target_status": "DOCUMENT_CANDIDATE"
+        }
+      ],
+      "status": "DOCUMENT_LISTED",
+      "source": {
+        "printed_page": 12,
+        "table_row": 53
+      }
+    }
+  ],
+  "observations": [
+    {
+      "pins": [
+        7,
+        9
+      ],
+      "finding": "p12 Others C3:7 BN B+ and RSR pos. 2 and 4; C3:9 BL-Y LH pos.9, IAC pos.1, RSR pos.2 (not FT/GT), MAF pos.5. Do not merge these two references to RSR pos.2 into unconditional B+ wiring; reconcile p22 and actual diagram labels."
+    },
+    {
+      "pins": [
+        6,
+        24
+      ],
+      "finding": "LH diagnostic pin 12 appears at C3:6 turbo only, C3:24 Others. C3:6 Others with EZK is ignition coil terminal 15. Keep engine conditions explicit."
+    },
+    {
+      "pins": [
+        5,
+        7
+      ],
+      "finding": "LH pos.30 routes via C3:5 Others or C3:7 turbo. No automatic identification of ECU ground or supply beyond listed endpoint."
+    },
+    {
+      "pins": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        14,
+        18,
+        19,
+        21,
+        22,
+        25
+      ],
+      "finding": "Record endpoints, not inferred voltages, current, direction or pin role."
+    }
+  ],
+  "unresolved_items": [
+    "Apparent shared RSR terminal 2 label on C3:7 and C3:9 must be reconciled against p22/p23 and component connector drawings; not a confirmed shared net.",
+    "Pin 12 BN and W and pin 30 three printed colors: individual conductor assignments unresolved.",
+    "Pin 15/17 national and engine variants, fitted options and actual C3 viewing side unverified.",
+    "No electrical measurements, thresholds or safe connection approval."
+  ],
+  "next": {
+    "printed_page": 13
+  },
+  "runtime_changes": false,
+  "vehicle_connection_approved": false,
+  "table_checks": {
+    "total": 53,
+    "assigned": 34,
+    "dashes": [
+      20,
+      23,
+      26,
+      27,
+      28,
+      33,
+      34,
+      37,
+      39,
+      40,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      52
+    ],
+    "cavity_order": true
+  }
+}
