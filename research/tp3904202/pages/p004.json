@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "record_id": "TP3904202-P004-R2",
+  "record_id": "TP3904202-P004-R3",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -11,7 +11,9 @@
     "image": "CONFIRMED",
     "page_audit_complete": false,
     "target": "UNVERIFIED",
-    "scope": "Revised visible main diagram paths, regional optional circuit map remains incomplete"
+    "scope": "Page-local capture with documented cross-references; all pending fields excluded from runtime. Sequential page extraction may continue, final topology approval blocked.",
+    "page_capture_closed": true,
+    "topology_approved": false
   },
   "topic": "Electrical distribution unit and fuses",
   "fuses": [
@@ -578,13 +580,13 @@
     "Battery negative and ECU signal ground must not be treated as equipotential under load."
   ],
   "unresolved_items": [
-    "Regional 3/2 contact truth tables and optional 11/25 branch routing; dedicated lighting pages p46–84 needed for reconciliation",
-    "2/6 contact state and installed variant need dedicated circuit confirmation",
-    "Installed harness, dynamic voltage drops and physical currents remain unverified"
+    "Full 3/2 regional contact matrices and dashed GR-R branch deferred to dedicated lighting pages; no target variant selected.",
+    "2/6 actual unpowered/crank states and dynamic relay behavior require later source/bench validation.",
+    "Actual fitted harness, voltage drops, current and safe observation circuit remain unverified."
   ],
   "next": {
-    "printed_page": 4,
-    "action": "Complete regional optional circuit trace or record explicitly bounded variant exclusion before final page approval; do not claim full topology."
+    "printed_page": 5,
+    "action": "Register fuse function table in sequence; carry unresolved p4 variant references into later page audits. Do not call p4 fully approved."
   },
   "runtime_changes": false,
   "vehicle_connection_approved": false,
@@ -667,7 +669,24 @@
         "5": "11/8:input"
       },
       "status": "CONFIRMED_DOCUMENT",
-      "contact_state": "UNVERIFIED; no assumed energized routing"
+      "contact_state": {
+        "source_printed_pages": [
+          7,
+          136,
+          148
+        ],
+        "ignition_on": "p136 and p148 depict feed via fuse 9 and both fuse 8 and 23 output paths at system voltage",
+        "ignition_off_or_cranking": "UNVERIFIED; do not infer from 87a label alone",
+        "bench_required": true
+      },
+      "name": "Overload relay 15I (power windows/seat heater)",
+      "din_labels": {
+        "1": "30",
+        "2": "86",
+        "3": "87a",
+        "4": "85",
+        "5": "87"
+      }
     },
     {
       "id": "2/37",
@@ -687,7 +706,7 @@
         "3": "87",
         "4": "85"
       },
-      "din_label_5": null,
+      "din_label_5": "87b",
       "external_output_paths": {
         "3": [
           "3/2:7",
@@ -695,34 +714,32 @@
         ],
         "5": []
       },
-      "note": "No external wire at 5 visible on p4. Do not infer contact state from red overlay."
+      "note": "p4 overview does not explicitly draw external wire from physical terminal 5. p48 and p84 show DIN 87b Y lead to 3/5. Keep page-local and cross-reference claims separate.",
+      "name": "Headlight relay",
+      "cross_reference": {
+        "source_printed_pages": [
+          48,
+          84
+        ],
+        "from": "2/37:87b",
+        "to": "3/5",
+        "wire": "Y"
+      }
     }
   ],
   "pending_connections": [
     {
-      "a": "3/1:15I",
-      "b": "11/25:1",
-      "wire": "BL-Y",
-      "status": "UNVERIFIED_VARIANT",
-      "note": "Dashed path shown; alternative feeds must not be enabled together."
-    },
-    {
-      "a": "11/25",
-      "b": "OFFPAGE_Y",
-      "wire": "Y",
-      "status": "UNVERIFIED_VARIANT"
-    },
-    {
-      "a": "2/37:2",
-      "b": "OPTIONAL_Y_W_PATH",
-      "wire": "Y-W",
-      "status": "UNVERIFIED_VARIANT"
-    },
-    {
-      "a": "11/25",
-      "b": "OFFPAGE_GR_R",
-      "wire": "GR-R",
-      "status": "UNVERIFIED_VARIANT"
+      "a": "OPTIONAL_GR_R",
+      "b": "11/25 variant or lighting circuit",
+      "status": "UNVERIFIED",
+      "followup_printed_pages": [
+        48,
+        56,
+        78,
+        80,
+        82,
+        84
+      ]
     }
   ],
   "corrections_R1": [
@@ -733,8 +750,89 @@
     "No actual ECU pin mapping or fan motor current is established here."
   ],
   "variant_audit": {
-    "light_switch": "Three regional drawings (Nordic/NL/B, GB, CDN) plus main diagram. Preserve drawings as distinct configurations; contact truth tables and installed Korean variant require dedicated lighting pages. No runtime selection permitted.",
-    "fuse25": "p5 identifies rear fog USA/CDN/Japan and disconnectable low beam Nordic/NL/B. Dashed topology is not a verified installed circuit."
+    "status": "DOCUMENTED_VARIANTS_TARGET_NOT_SELECTED",
+    "references": [
+      4,
+      5,
+      7,
+      48,
+      84,
+      136,
+      148
+    ],
+    "fuse25": [
+      {
+        "scope": "Nordic region, Netherlands, Belgium",
+        "source_printed_page": 48,
+        "condition": "ignition lock II, light switch 0",
+        "path": [
+          {
+            "from": "3/1:15I",
+            "to": "11/25",
+            "wire": "BL-Y"
+          },
+          {
+            "from": "11/25",
+            "to": "3/2",
+            "wire": "BL-Y"
+          }
+        ],
+        "effect": "automatic low beam; removing fuse 25 disables that feature",
+        "terminal_numbers": "not promoted pending full p48 trace"
+      },
+      {
+        "scope": "USA, Canada",
+        "source_printed_page": 84,
+        "condition": "ignition II, headlamps on",
+        "path": [
+          {
+            "from": "2/37:86",
+            "to": "11/25:2",
+            "wire": "Y-W"
+          },
+          {
+            "from": "11/25:1",
+            "to": "3/7:6",
+            "wire": "Y"
+          }
+        ],
+        "effect": "rear fog supply; p84 shows 3/7 switching GR output to rear lamps"
+      },
+      {
+        "scope": "Japan",
+        "source_printed_page": 5,
+        "effect": "rear fog listed",
+        "status": "FUNCTION_CONFIRMED_TOPOLOGY_UNVERIFIED"
+      }
+    ],
+    "optional_gr_r_path": {
+      "status": "UNVERIFIED",
+      "note": "Dashed GR-R branch at p4 bottom; do not equate with either above branch without a matching dedicated diagram."
+    },
+    "switch_3_2": {
+      "variants": [
+        "Nordic/NL/B",
+        "GB",
+        "CDN",
+        "base"
+      ],
+      "status": "SYMBOLS_OBSERVED_CONTACT_MATRIX_PENDING",
+      "followup_pages": [
+        46,
+        48,
+        50,
+        52,
+        54,
+        56,
+        60,
+        62,
+        78,
+        80,
+        82,
+        84
+      ],
+      "target_variant": "UNVERIFIED"
+    }
   },
   "reaudit_R2": {
     "method": "Reopened uploaded p4 full image, upper/lower crops, enlarged 2/37 symbol; used p5 and p6 solely as cross-reference.",
@@ -746,5 +844,14 @@
       "Fuse 26 routed via 15/1, not direct battery terminal."
     ],
     "remaining": "Regional switch internal contact mapping and optional dashed branches not resolved. No calibrated currents or physical verification."
+  },
+  "reaudit_R3": {
+    "source": "Owner PDF p6, p7, p9, p50, p86, p138, p150 (1-based)",
+    "findings": [
+      "Fuse 25 alternate loads separately sourced from p5/p48/p84.",
+      "2/6 name, DIN terminal labels and ignition-ON context sourced from p7/p136/p148.",
+      "2/37 DIN 87b output to 3/5 documented p48/p84; prior page-local absence is not global absence."
+    ],
+    "limitations": "No independent target fitment or bench validation. No full re-audit of the 40 previous edges; keep them as historical document observations, not release-approved topology."
   }
 }
