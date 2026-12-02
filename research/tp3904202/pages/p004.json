@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "record_id": "TP3904202-P004-R5",
+  "record_id": "TP3904202-P004-R6",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -11,7 +11,7 @@
     "image": "CONFIRMED",
     "page_audit_complete": false,
     "target": "UNVERIFIED",
-    "scope": "Expanded page-local graph; unresolved variant, terminal alias mapping and independent exhaustive trace checks remain; no production usage.",
+    "scope": "R6 source re-trace and graph tests; unresolved variants and independent exhaustive coverage prevent final approval",
     "page_capture_closed": false,
     "topology_approved": false
   },
@@ -580,15 +580,15 @@
     "Battery negative and ECU signal ground must not be treated as equipotential under load."
   ],
   "unresolved_items": [
-    "Verify unlabeled fuse ports and normalize all legacy aliases against dedicated circuit pages",
-    "Complete optional GR-R and fuse 25 terminal variant routing, regional switch contact truth tables",
-    "Reconcile two drawn 15/1 battery feeds and internal rails; no assumed ideal physical continuity",
-    "Perform independent full sheet segment inventory and topology reconciliation; R5 records are not exhaustive proof",
-    "No installed fitment, electrical safety, dynamic current or voltage thresholds verified"
+    "3/2 market-specific internal switch matrices and optional fuse-25 GR-R/Y-W attachment",
+    "15/2 internal rail continuity and installed variants",
+    "2/6 actual de-energized state and internal topology",
+    "Independent exhaustive source-line inventory not demonstrated",
+    "No hardware or vehicle verification"
   ],
   "next": {
     "printed_page": 4,
-    "action": "Independent visual completeness review and variant reconciliation; subsequent registered pages remain intact."
+    "action": "Cross-check regional switch matrices and 15/2 rail; keep incomplete items blocked."
   },
   "runtime_changes": false,
   "vehicle_connection_approved": false,
@@ -667,18 +667,19 @@
         5
       ],
       "output_paths": {
-        "3": "11/23:1",
-        "5": "11/8:input"
+        "3": "11/23:right",
+        "5": "11/8:lower"
       },
       "status": "CONFIRMED_DOCUMENT",
       "contact_state": {
         "source_printed_pages": [
-          7,
+          4,
           136,
           148
         ],
-        "ignition_on": "p136 and p148 depict feed via fuse 9 and both fuse 8 and 23 output paths at system voltage",
-        "ignition_off_or_cranking": "UNVERIFIED; do not infer from 87a label alone",
+        "ignition_on": "Both 5 (87) and 3 (87a as printed) depicted supplied in p136; do not apply generic SPDT truth table.",
+        "ignition_off_or_cranking": "UNVERIFIED",
+        "model": "retain distinct output paths; actual internal contact topology and de-energized state not established",
         "bench_required": true
       },
       "name": "Overload relay 15I (power windows/seat heater)",
@@ -904,7 +905,8 @@
         "pdf_page": 6,
         "region": "upper left"
       },
-      "status": "CONFIRMED_DOCUMENT"
+      "status": "CONFIRMED_DOCUMENT",
+      "graph_eligible": true
     },
     {
       "id": "S02",
@@ -916,7 +918,8 @@
         "pdf_page": 6,
         "region": "upper left"
       },
-      "status": "CONFIRMED_DOCUMENT"
+      "status": "CONFIRMED_DOCUMENT",
+      "graph_eligible": true
     },
     {
       "id": "S03",
@@ -928,31 +931,36 @@
         "pdf_page": 6,
         "region": "upper left"
       },
-      "status": "CONFIRMED_DOCUMENT"
+      "status": "CONFIRMED_DOCUMENT",
+      "graph_eligible": true
     },
     {
       "id": "S04",
       "a": "1/1:+",
-      "b": "15/1:feed_A",
+      "b": "15/1:drawn_bus",
       "wire": "R",
       "source": {
         "printed_page": 4,
         "pdf_page": 6,
         "region": "upper left"
       },
-      "status": "CONFIRMED_DOCUMENT"
+      "status": "CONFIRMED_DOCUMENT",
+      "note": "first depicted conductor to rail",
+      "graph_eligible": true
     },
     {
       "id": "S05",
       "a": "1/1:+",
-      "b": "15/1:feed_B",
+      "b": "15/1:drawn_bus",
       "wire": "R",
       "source": {
         "printed_page": 4,
         "pdf_page": 6,
         "region": "upper left"
       },
-      "status": "CONFIRMED_DOCUMENT"
+      "status": "CONFIRMED_DOCUMENT",
+      "note": "second depicted conductor to rail",
+      "graph_eligible": true
     },
     {
       "id": "S06",
@@ -964,7 +972,8 @@
         "pdf_page": 6,
         "region": "upper left"
       },
-      "status": "CONFIRMED_DOCUMENT"
+      "status": "CONFIRMED_DOCUMENT",
+      "graph_eligible": true
     },
     {
       "id": "S07",
@@ -976,7 +985,8 @@
         "pdf_page": 6,
         "region": "top"
       },
-      "status": "CONFIRMED_DOCUMENT"
+      "status": "CONFIRMED_DOCUMENT",
+      "graph_eligible": true
     },
     {
       "id": "S08",
@@ -988,7 +998,8 @@
         "pdf_page": 6,
         "region": "upper left"
       },
-      "status": "CONFIRMED_DOCUMENT"
+      "status": "CONFIRMED_DOCUMENT",
+      "graph_eligible": true
     },
     {
       "id": "S09",
@@ -1001,7 +1012,9 @@
         "region": "upper left"
       },
       "status": "CONFIRMED_DOCUMENT",
-      "condition": "B200FT/B230FT/GT marking adjacent to this branch"
+      "condition": "B200FT/B230FT/GT marking adjacent to this branch",
+      "graph_eligible": false,
+      "graph_exclusion_reason": "variant or conditional attachment; target configuration unresolved"
     },
     {
       "id": "S10",
@@ -1014,7 +1027,9 @@
         "region": "upper left"
       },
       "status": "CONFIRMED_DOCUMENT",
-      "condition": "same marked turbo branch"
+      "condition": "same marked turbo branch",
+      "graph_eligible": false,
+      "graph_exclusion_reason": "variant or conditional attachment; target configuration unresolved"
     },
     {
       "id": "S11",
@@ -1026,9 +1041,12 @@
         "pdf_page": 6,
         "region": "upper left"
       },
-      "status": "CONFIRMED_DOCUMENT",
+      "status": "DOCUMENT_VARIANT_PATH",
       "target_status": "UNVERIFIED",
-      "condition": "alternate drawn branch; exact engine scope not assigned"
+      "condition": "alternate drawn branch; exact engine scope not assigned",
+      "graph_eligible": false,
+      "graph_exclusion_reason": "variant or conditional attachment; target configuration unresolved",
+      "note": "drawn C3:7 branch; no simultaneous installed bridge asserted"
     },
     {
       "id": "S12",
@@ -1040,32 +1058,37 @@
         "pdf_page": 6,
         "region": "upper left"
       },
-      "status": "CONFIRMED_DOCUMENT",
-      "target_status": "UNVERIFIED"
+      "status": "DOCUMENT_VARIANT_PATH",
+      "target_status": "UNVERIFIED",
+      "graph_eligible": false,
+      "graph_exclusion_reason": "variant or conditional attachment; target configuration unresolved",
+      "note": "drawn C3:7 branch; no simultaneous installed bridge asserted"
     },
     {
       "id": "S13",
       "a": "J_BN_DOWN",
-      "b": "BUS_1_6",
+      "b": "11/1:lower",
       "wire": "BN",
       "source": {
         "printed_page": 4,
         "pdf_page": 6,
         "region": "upper left/upper fuse row"
       },
-      "status": "CONFIRMED_DOCUMENT"
+      "status": "CONFIRMED_DOCUMENT",
+      "graph_eligible": true
     },
     {
       "id": "S14",
       "a": "15/1:drawn_bus",
-      "b": "BUS_1_6",
+      "b": "11/2:lower",
       "wire": "R",
       "source": {
         "printed_page": 4,
         "pdf_page": 6,
         "region": "upper left/upper fuse row"
       },
-      "status": "CONFIRMED_DOCUMENT"
+      "status": "CONFIRMED_DOCUMENT",
+      "graph_eligible": true
     },
     {
       "id": "S15",
@@ -1077,7 +1100,8 @@
         "pdf_page": 6,
         "region": "left"
       },
-      "status": "CONFIRMED_DOCUMENT"
+      "status": "CONFIRMED_DOCUMENT",
+      "graph_eligible": true
     },
     {
       "id": "S16",
@@ -1089,7 +1113,8 @@
         "pdf_page": 6,
         "region": "left"
       },
-      "status": "CONFIRMED_DOCUMENT"
+      "status": "CONFIRMED_DOCUMENT",
+      "graph_eligible": true
     },
     {
       "id": "S17",
@@ -1101,7 +1126,8 @@
         "pdf_page": 6,
         "region": "upper left/top"
       },
-      "status": "CONFIRMED_DOCUMENT"
+      "status": "CONFIRMED_DOCUMENT",
+      "graph_eligible": true
     },
     {
       "id": "S18",
@@ -1113,23 +1139,25 @@
         "pdf_page": 6,
         "region": "outer top/left"
       },
-      "status": "CONFIRMED_DOCUMENT"
+      "status": "CONFIRMED_DOCUMENT",
+      "graph_eligible": true
     },
     {
       "id": "S19",
       "a": "15/2:3",
-      "b": "BUS_1_6",
+      "b": "11/6:lower",
       "wire": "R-SB",
       "source": {
         "printed_page": 4,
         "pdf_page": 6,
         "region": "upper fuse row"
       },
-      "status": "CONFIRMED_DOCUMENT"
+      "status": "CONFIRMED_DOCUMENT",
+      "graph_eligible": true
     },
     {
       "id": "S20",
-      "a": "BUS_1_6",
+      "a": "11/3:lower",
       "b": "11/7:lower",
       "wire": "GR-R",
       "source": {
@@ -1138,7 +1166,9 @@
         "region": "upper fuse row"
       },
       "status": "CONFIRMED_DOCUMENT",
-      "condition": "** Europe/Overseas/Japan/Australia"
+      "condition": "** Europe, Overseas, Japan, Australia; alternative to S21",
+      "graph_eligible": false,
+      "graph_exclusion_reason": "variant or conditional attachment; target configuration unresolved"
     },
     {
       "id": "S21",
@@ -1151,7 +1181,9 @@
         "region": "upper fuse row"
       },
       "status": "CONFIRMED_DOCUMENT",
-      "condition": "*** USA/Canada"
+      "condition": "*** USA/Canada",
+      "graph_eligible": false,
+      "graph_exclusion_reason": "variant or conditional attachment; target configuration unresolved"
     },
     {
       "id": "S22",
@@ -1163,7 +1195,8 @@
         "pdf_page": 6,
         "region": "upper right"
       },
-      "status": "CONFIRMED_DOCUMENT"
+      "status": "CONFIRMED_DOCUMENT",
+      "graph_eligible": true
     },
     {
       "id": "S23",
@@ -1175,7 +1208,8 @@
         "pdf_page": 6,
         "region": "upper right"
       },
-      "status": "CONFIRMED_DOCUMENT"
+      "status": "CONFIRMED_DOCUMENT",
+      "graph_eligible": true
     },
     {
       "id": "S24",
@@ -1187,7 +1221,8 @@
         "pdf_page": 6,
         "region": "right"
       },
-      "status": "CONFIRMED_DOCUMENT"
+      "status": "CONFIRMED_DOCUMENT",
+      "graph_eligible": true
     },
     {
       "id": "S25",
@@ -1199,7 +1234,8 @@
         "pdf_page": 6,
         "region": "upper right"
       },
-      "status": "CONFIRMED_DOCUMENT"
+      "status": "CONFIRMED_DOCUMENT",
+      "graph_eligible": true
     },
     {
       "id": "S26",
@@ -1211,19 +1247,21 @@
         "pdf_page": 6,
         "region": "right"
       },
-      "status": "CONFIRMED_DOCUMENT"
+      "status": "CONFIRMED_DOCUMENT",
+      "graph_eligible": true
     },
     {
       "id": "S27",
       "a": "2/6:3",
-      "b": "11/23:1",
+      "b": "11/23:right",
       "wire": "R-SB",
       "source": {
         "printed_page": 4,
         "pdf_page": 6,
         "region": "right/lower"
       },
-      "status": "CONFIRMED_DOCUMENT"
+      "status": "CONFIRMED_DOCUMENT",
+      "graph_eligible": true
     },
     {
       "id": "S28",
@@ -1236,7 +1274,8 @@
         "region": "left"
       },
       "status": "CONFIRMED_DOCUMENT",
-      "note": "offpage only; no claim of bypassing inhibitor"
+      "note": "offpage only; no claim of bypassing inhibitor",
+      "graph_eligible": true
     },
     {
       "id": "S29",
@@ -1248,19 +1287,21 @@
         "pdf_page": 6,
         "region": "left"
       },
-      "status": "CONFIRMED_DOCUMENT"
+      "status": "CONFIRMED_DOCUMENT",
+      "graph_eligible": true
     },
     {
       "id": "S30",
       "a": "3/1:15I",
-      "b": "BUS_9_10",
+      "b": "11/10:lower",
       "wire": "BL-Y",
       "source": {
         "printed_page": 4,
         "pdf_page": 6,
         "region": "left/top"
       },
-      "status": "CONFIRMED_DOCUMENT"
+      "status": "CONFIRMED_DOCUMENT",
+      "graph_eligible": true
     },
     {
       "id": "S31",
@@ -1273,19 +1314,21 @@
         "region": "left"
       },
       "status": "CONFIRMED_DOCUMENT",
-      "note": "separate lead crosses SB trace without a junction"
+      "note": "separate lead crosses SB trace without a junction",
+      "graph_eligible": true
     },
     {
       "id": "S32",
       "a": "3/1:X",
-      "b": "BUS_14_16",
+      "b": "11/16:upper",
       "wire": "SB",
       "source": {
         "printed_page": 4,
         "pdf_page": 6,
         "region": "left/lower"
       },
-      "status": "CONFIRMED_DOCUMENT"
+      "status": "CONFIRMED_DOCUMENT",
+      "graph_eligible": true
     },
     {
       "id": "S33",
@@ -1297,43 +1340,50 @@
         "pdf_page": 6,
         "region": "left/middle"
       },
-      "status": "CONFIRMED_DOCUMENT"
+      "status": "CONFIRMED_DOCUMENT",
+      "graph_eligible": true
     },
     {
       "id": "S34",
       "a": "J_15R",
-      "b": "11/12:1",
+      "b": "11/12:upper",
       "wire": "BL-R",
       "source": {
         "printed_page": 4,
         "pdf_page": 6,
         "region": "middle"
       },
-      "status": "CONFIRMED_DOCUMENT"
+      "status": "CONFIRMED_DOCUMENT",
+      "note": "printed terminal 1",
+      "graph_eligible": true
     },
     {
       "id": "S35",
       "a": "15/9:5",
-      "b": "11/12:3",
+      "b": "11/12:lower_aux",
       "wire": "BL-R",
       "source": {
         "printed_page": 4,
         "pdf_page": 6,
         "region": "upper/lower"
       },
-      "status": "CONFIRMED_DOCUMENT"
+      "status": "CONFIRMED_DOCUMENT",
+      "note": "printed terminal 3 joins lower side",
+      "graph_eligible": true
     },
     {
       "id": "S36",
-      "a": "BUS_12_13",
-      "b": "11/24:1",
+      "a": "11/12:upper",
+      "b": "11/24:right",
       "wire": "BL-R",
       "source": {
         "printed_page": 4,
         "pdf_page": 6,
         "region": "middle/lower"
       },
-      "status": "CONFIRMED_DOCUMENT"
+      "status": "CONFIRMED_DOCUMENT",
+      "note": "branch from fuse 12 upstream side reaches fuse 24 terminal 1",
+      "graph_eligible": true
     },
     {
       "id": "S37",
@@ -1346,7 +1396,8 @@
         "region": "left"
       },
       "status": "CONFIRMED_DOCUMENT",
-      "note": "16/1:6 tap drawn; distinguish branch from series element"
+      "note": "16/1:6 tap drawn; distinguish branch from series element",
+      "graph_eligible": true
     },
     {
       "id": "S38",
@@ -1358,7 +1409,8 @@
         "pdf_page": 6,
         "region": "left"
       },
-      "status": "CONFIRMED_DOCUMENT"
+      "status": "CONFIRMED_DOCUMENT",
+      "graph_eligible": true
     },
     {
       "id": "S39",
@@ -1370,7 +1422,8 @@
         "pdf_page": 6,
         "region": "left"
       },
-      "status": "CONFIRMED_DOCUMENT"
+      "status": "CONFIRMED_DOCUMENT",
+      "graph_eligible": true
     },
     {
       "id": "S40",
@@ -1382,7 +1435,8 @@
         "pdf_page": 6,
         "region": "left"
       },
-      "status": "CONFIRMED_DOCUMENT"
+      "status": "CONFIRMED_DOCUMENT",
+      "graph_eligible": true
     },
     {
       "id": "S41",
@@ -1394,7 +1448,8 @@
         "pdf_page": 6,
         "region": "left"
       },
-      "status": "CONFIRMED_DOCUMENT"
+      "status": "CONFIRMED_DOCUMENT",
+      "graph_eligible": true
     },
     {
       "id": "S42",
@@ -1406,19 +1461,21 @@
         "pdf_page": 6,
         "region": "left"
       },
-      "status": "CONFIRMED_DOCUMENT"
+      "status": "CONFIRMED_DOCUMENT",
+      "graph_eligible": true
     },
     {
       "id": "S43",
       "a": "J_WHITE",
-      "b": "BUS_21_22",
+      "b": "11/21:upper",
       "wire": "W",
       "source": {
         "printed_page": 4,
         "pdf_page": 6,
         "region": "left/lower"
       },
-      "status": "CONFIRMED_DOCUMENT"
+      "status": "CONFIRMED_DOCUMENT",
+      "graph_eligible": true
     },
     {
       "id": "S44",
@@ -1430,7 +1487,8 @@
         "pdf_page": 6,
         "region": "outer left"
       },
-      "status": "CONFIRMED_DOCUMENT"
+      "status": "CONFIRMED_DOCUMENT",
+      "graph_eligible": true
     },
     {
       "id": "S45",
@@ -1442,7 +1500,8 @@
         "pdf_page": 6,
         "region": "left"
       },
-      "status": "CONFIRMED_DOCUMENT"
+      "status": "CONFIRMED_DOCUMENT",
+      "graph_eligible": true
     },
     {
       "id": "S46",
@@ -1454,23 +1513,25 @@
         "pdf_page": 6,
         "region": "left"
       },
-      "status": "CONFIRMED_DOCUMENT"
+      "status": "CONFIRMED_DOCUMENT",
+      "graph_eligible": true
     },
     {
       "id": "S47",
       "a": "15/1:drawn_bus",
-      "b": "11/26:1",
+      "b": "11/26:right",
       "wire": "P-SB",
       "source": {
         "printed_page": 4,
         "pdf_page": 6,
         "region": "outer left/bottom"
       },
-      "status": "CONFIRMED_DOCUMENT"
+      "status": "CONFIRMED_DOCUMENT",
+      "graph_eligible": true
     },
     {
       "id": "S48",
-      "a": "BUS_17_18",
+      "a": "11/17:upper",
       "b": "OFFPAGE_3/5:2_OR_2/50:3",
       "wire": "BL-W",
       "source": {
@@ -1478,7 +1539,8 @@
         "pdf_page": 6,
         "region": "lower right"
       },
-      "status": "CONFIRMED_DOCUMENT"
+      "status": "CONFIRMED_DOCUMENT",
+      "graph_eligible": true
     },
     {
       "id": "S49",
@@ -1490,7 +1552,8 @@
         "pdf_page": 6,
         "region": "lower right"
       },
-      "status": "CONFIRMED_DOCUMENT"
+      "status": "CONFIRMED_DOCUMENT",
+      "graph_eligible": true
     },
     {
       "id": "S50",
@@ -1502,7 +1565,8 @@
         "pdf_page": 6,
         "region": "lower right"
       },
-      "status": "CONFIRMED_DOCUMENT"
+      "status": "CONFIRMED_DOCUMENT",
+      "graph_eligible": true
     },
     {
       "id": "S51",
@@ -1515,7 +1579,8 @@
         "region": "upper row"
       },
       "status": "CONFIRMED_DOCUMENT",
-      "note": "alternative destination, not two simultaneous loads"
+      "note": "alternative destination, not two simultaneous loads",
+      "graph_eligible": true
     },
     {
       "id": "S52",
@@ -1528,7 +1593,9 @@
         "region": "upper row"
       },
       "status": "CONFIRMED_DOCUMENT",
-      "condition": "alternate system"
+      "condition": "alternate system",
+      "graph_eligible": false,
+      "graph_exclusion_reason": "variant or conditional attachment; target configuration unresolved"
     },
     {
       "id": "S53",
@@ -1540,25 +1607,30 @@
         "pdf_page": 6,
         "region": "lower"
       },
-      "status": "CONFIRMED_DOCUMENT",
-      "condition": "dashed alternative; endpoint beyond sheet unresolved"
+      "status": "DOCUMENT_VARIANT_PATH",
+      "condition": "dashed alternative; endpoint beyond sheet unresolved",
+      "note": "dashed Y-W to upward arrow; terminal attachment unverified",
+      "graph_eligible": false,
+      "graph_exclusion_reason": "variant or conditional attachment; target configuration unresolved"
     },
     {
       "id": "S54",
       "a": "OFFPAGE_3/1:15I",
-      "b": "11/25:1",
+      "b": "11/25:left",
       "wire": "BL-Y",
       "source": {
         "printed_page": 4,
         "pdf_page": 6,
         "region": "lower"
       },
-      "status": "CONFIRMED_DOCUMENT",
-      "condition": "dashed alternate; see p48, do not select automatically"
+      "status": "DOCUMENT_VARIANT_PATH",
+      "condition": "dashed alternate; see p48, do not select automatically",
+      "graph_eligible": false,
+      "graph_exclusion_reason": "variant or conditional attachment; target configuration unresolved"
     },
     {
       "id": "S55",
-      "a": "11/25:1",
+      "a": "11/25:left",
       "b": "OFFPAGE_OPTIONAL_Y",
       "wire": "Y",
       "source": {
@@ -1566,12 +1638,14 @@
         "pdf_page": 6,
         "region": "lower"
       },
-      "status": "CONFIRMED_DOCUMENT",
-      "condition": "dashed alternate; p84 cross-reference, exact route still pending"
+      "status": "DOCUMENT_VARIANT_PATH",
+      "condition": "dashed alternate; p84 cross-reference, exact route still pending",
+      "graph_eligible": false,
+      "graph_exclusion_reason": "variant or conditional attachment; target configuration unresolved"
     },
     {
       "id": "S56",
-      "a": "11/25:2",
+      "a": "11/25:right",
       "b": "OFFPAGE_OPTIONAL_YW",
       "wire": "Y-W",
       "source": {
@@ -1580,7 +1654,9 @@
         "region": "lower"
       },
       "status": "UNVERIFIED",
-      "condition": "dashed candidate"
+      "condition": "dashed candidate",
+      "graph_eligible": false,
+      "graph_exclusion_reason": "variant or conditional attachment; target configuration unresolved"
     },
     {
       "id": "S57",
@@ -1593,7 +1669,10 @@
         "region": "lower"
       },
       "status": "UNVERIFIED",
-      "condition": "dashed optional branch, connection at upper end unclear"
+      "condition": "dashed optional branch, connection at upper end unclear",
+      "note": "dashed GR-R arrow, endpoint unverified",
+      "graph_eligible": false,
+      "graph_exclusion_reason": "variant or conditional attachment; target configuration unresolved"
     },
     {
       "id": "B01",
@@ -1606,7 +1685,8 @@
         "region": "upper fuse row"
       },
       "status": "CONFIRMED_DOCUMENT",
-      "note": "drawn local bridge; no assumed wire color"
+      "note": "drawn local bridge; no assumed wire color",
+      "graph_eligible": true
     },
     {
       "id": "B02",
@@ -1619,7 +1699,8 @@
         "region": "upper fuse row"
       },
       "status": "CONFIRMED_DOCUMENT",
-      "note": "drawn local bridge; no assumed wire color"
+      "note": "drawn local bridge; no assumed wire color",
+      "graph_eligible": true
     },
     {
       "id": "B03",
@@ -1632,7 +1713,8 @@
         "region": "upper fuse row"
       },
       "status": "CONFIRMED_DOCUMENT",
-      "note": "drawn local bridge; no assumed wire color"
+      "note": "drawn local bridge; no assumed wire color",
+      "graph_eligible": true
     },
     {
       "id": "B04",
@@ -1645,7 +1727,8 @@
         "region": "upper fuse row"
       },
       "status": "CONFIRMED_DOCUMENT",
-      "note": "drawn local bridge; no assumed wire color"
+      "note": "drawn local bridge; no assumed wire color",
+      "graph_eligible": true
     },
     {
       "id": "B05",
@@ -1658,7 +1741,8 @@
         "region": "upper fuse row"
       },
       "status": "CONFIRMED_DOCUMENT",
-      "note": "drawn local bridge; no assumed wire color"
+      "note": "drawn local bridge; no assumed wire color",
+      "graph_eligible": true
     },
     {
       "id": "B06",
@@ -1671,7 +1755,8 @@
         "region": "upper fuse row"
       },
       "status": "CONFIRMED_DOCUMENT",
-      "note": "drawn local bridge; no assumed wire color"
+      "note": "drawn local bridge; no assumed wire color",
+      "graph_eligible": true
     },
     {
       "id": "B09",
@@ -1684,7 +1769,8 @@
         "region": "upper fuse row"
       },
       "status": "CONFIRMED_DOCUMENT",
-      "note": "drawn local bridge; no assumed wire color"
+      "note": "drawn local bridge; no assumed wire color",
+      "graph_eligible": true
     },
     {
       "id": "B10",
@@ -1697,7 +1783,8 @@
         "region": "upper fuse row"
       },
       "status": "CONFIRMED_DOCUMENT",
-      "note": "drawn local bridge; no assumed wire color"
+      "note": "drawn local bridge; no assumed wire color",
+      "graph_eligible": true
     },
     {
       "id": "B12",
@@ -1710,7 +1797,8 @@
         "region": "lower fuse row"
       },
       "status": "CONFIRMED_DOCUMENT",
-      "note": "drawn local bridge; no assumed wire color"
+      "note": "drawn local bridge; no assumed wire color",
+      "graph_eligible": true
     },
     {
       "id": "B13",
@@ -1723,7 +1811,8 @@
         "region": "lower fuse row"
       },
       "status": "CONFIRMED_DOCUMENT",
-      "note": "drawn local bridge; no assumed wire color"
+      "note": "drawn local bridge; no assumed wire color",
+      "graph_eligible": true
     },
     {
       "id": "B14",
@@ -1736,7 +1825,8 @@
         "region": "lower fuse row"
       },
       "status": "CONFIRMED_DOCUMENT",
-      "note": "drawn local bridge; no assumed wire color"
+      "note": "drawn local bridge; no assumed wire color",
+      "graph_eligible": true
     },
     {
       "id": "B15",
@@ -1749,7 +1839,8 @@
         "region": "lower fuse row"
       },
       "status": "CONFIRMED_DOCUMENT",
-      "note": "drawn local bridge; no assumed wire color"
+      "note": "drawn local bridge; no assumed wire color",
+      "graph_eligible": true
     },
     {
       "id": "B16",
@@ -1762,7 +1853,8 @@
         "region": "lower fuse row"
       },
       "status": "CONFIRMED_DOCUMENT",
-      "note": "drawn local bridge; no assumed wire color"
+      "note": "drawn local bridge; no assumed wire color",
+      "graph_eligible": true
     },
     {
       "id": "B17",
@@ -1775,7 +1867,8 @@
         "region": "lower fuse row"
       },
       "status": "CONFIRMED_DOCUMENT",
-      "note": "drawn local bridge; no assumed wire color"
+      "note": "drawn local bridge; no assumed wire color",
+      "graph_eligible": true
     },
     {
       "id": "B18",
@@ -1788,7 +1881,8 @@
         "region": "lower fuse row"
       },
       "status": "CONFIRMED_DOCUMENT",
-      "note": "drawn local bridge; no assumed wire color"
+      "note": "drawn local bridge; no assumed wire color",
+      "graph_eligible": true
     },
     {
       "id": "B21",
@@ -1801,7 +1895,8 @@
         "region": "lower fuse row"
       },
       "status": "CONFIRMED_DOCUMENT",
-      "note": "drawn local bridge; no assumed wire color"
+      "note": "drawn local bridge; no assumed wire color",
+      "graph_eligible": true
     },
     {
       "id": "B22",
@@ -1814,7 +1909,8 @@
         "region": "lower fuse row"
       },
       "status": "CONFIRMED_DOCUMENT",
-      "note": "drawn local bridge; no assumed wire color"
+      "note": "drawn local bridge; no assumed wire color",
+      "graph_eligible": true
     },
     {
       "id": "F02",
@@ -1827,7 +1923,8 @@
         "region": "upper fuse row"
       },
       "status": "CONFIRMED_DOCUMENT",
-      "note": "page-local outgoing line; no inferred destination"
+      "note": "page-local outgoing line; no inferred destination",
+      "graph_eligible": true
     },
     {
       "id": "F03",
@@ -1840,7 +1937,8 @@
         "region": "upper fuse row"
       },
       "status": "CONFIRMED_DOCUMENT",
-      "note": "page-local outgoing line; no inferred destination"
+      "note": "page-local outgoing line; no inferred destination",
+      "graph_eligible": true
     },
     {
       "id": "F04",
@@ -1853,7 +1951,8 @@
         "region": "upper fuse row"
       },
       "status": "CONFIRMED_DOCUMENT",
-      "note": "page-local outgoing line; no inferred destination"
+      "note": "page-local outgoing line; no inferred destination",
+      "graph_eligible": true
     },
     {
       "id": "F05",
@@ -1866,7 +1965,8 @@
         "region": "upper fuse row"
       },
       "status": "CONFIRMED_DOCUMENT",
-      "note": "page-local outgoing line; no inferred destination"
+      "note": "page-local outgoing line; no inferred destination",
+      "graph_eligible": true
     },
     {
       "id": "F06",
@@ -1879,7 +1979,8 @@
         "region": "upper fuse row"
       },
       "status": "CONFIRMED_DOCUMENT",
-      "note": "page-local outgoing line; no inferred destination"
+      "note": "page-local outgoing line; no inferred destination",
+      "graph_eligible": true
     },
     {
       "id": "F07",
@@ -1892,7 +1993,8 @@
         "region": "upper fuse row"
       },
       "status": "CONFIRMED_DOCUMENT",
-      "note": "page-local outgoing line; no inferred destination"
+      "note": "page-local outgoing line; no inferred destination",
+      "graph_eligible": true
     },
     {
       "id": "F08",
@@ -1905,20 +2007,8 @@
         "region": "upper fuse row"
       },
       "status": "CONFIRMED_DOCUMENT",
-      "note": "page-local outgoing line; no inferred destination"
-    },
-    {
-      "id": "F09",
-      "a": "11/9:upper",
-      "b": "OFFPAGE_F9_BL-GN",
-      "wire": "BL-GN",
-      "source": {
-        "printed_page": 4,
-        "pdf_page": 6,
-        "region": "upper fuse row"
-      },
-      "status": "CONFIRMED_DOCUMENT",
-      "note": "arrow or additional route; known destination/bus is separately represented, offpage placeholder is not a new load"
+      "note": "page-local outgoing line; no inferred destination",
+      "graph_eligible": true
     },
     {
       "id": "F10",
@@ -1931,7 +2021,8 @@
         "region": "upper fuse row"
       },
       "status": "CONFIRMED_DOCUMENT",
-      "note": "arrow or additional route; known destination/bus is separately represented, offpage placeholder is not a new load"
+      "note": "arrow or additional route; known destination/bus is separately represented, offpage placeholder is not a new load",
+      "graph_eligible": true
     },
     {
       "id": "F11",
@@ -1944,7 +2035,8 @@
         "region": "upper fuse row"
       },
       "status": "CONFIRMED_DOCUMENT",
-      "note": "page-local outgoing line; no inferred destination"
+      "note": "page-local outgoing line; no inferred destination",
+      "graph_eligible": true
     },
     {
       "id": "F12",
@@ -1957,7 +2049,8 @@
         "region": "lower fuse row"
       },
       "status": "CONFIRMED_DOCUMENT",
-      "note": "page-local outgoing line; no inferred destination"
+      "note": "page-local outgoing line; no inferred destination",
+      "graph_eligible": true
     },
     {
       "id": "F13",
@@ -1970,7 +2063,8 @@
         "region": "lower fuse row"
       },
       "status": "CONFIRMED_DOCUMENT",
-      "note": "page-local outgoing line; no inferred destination"
+      "note": "page-local outgoing line; no inferred destination",
+      "graph_eligible": true
     },
     {
       "id": "F14",
@@ -1983,7 +2077,8 @@
         "region": "lower fuse row"
       },
       "status": "CONFIRMED_DOCUMENT",
-      "note": "page-local outgoing line; no inferred destination"
+      "note": "page-local outgoing line; no inferred destination",
+      "graph_eligible": true
     },
     {
       "id": "F15",
@@ -1996,7 +2091,8 @@
         "region": "lower fuse row"
       },
       "status": "CONFIRMED_DOCUMENT",
-      "note": "page-local outgoing line; no inferred destination"
+      "note": "page-local outgoing line; no inferred destination",
+      "graph_eligible": true
     },
     {
       "id": "F16",
@@ -2009,7 +2105,8 @@
         "region": "lower fuse row"
       },
       "status": "CONFIRMED_DOCUMENT",
-      "note": "page-local outgoing line; no inferred destination"
+      "note": "page-local outgoing line; no inferred destination",
+      "graph_eligible": true
     },
     {
       "id": "F17",
@@ -2022,7 +2119,8 @@
         "region": "lower fuse row"
       },
       "status": "CONFIRMED_DOCUMENT",
-      "note": "arrow or additional route; known destination/bus is separately represented, offpage placeholder is not a new load"
+      "note": "arrow or additional route; known destination/bus is separately represented, offpage placeholder is not a new load",
+      "graph_eligible": true
     },
     {
       "id": "F18",
@@ -2035,7 +2133,8 @@
         "region": "lower fuse row"
       },
       "status": "CONFIRMED_DOCUMENT",
-      "note": "page-local outgoing line; no inferred destination"
+      "note": "page-local outgoing line; no inferred destination",
+      "graph_eligible": true
     },
     {
       "id": "F19",
@@ -2048,7 +2147,8 @@
         "region": "lower fuse row"
       },
       "status": "CONFIRMED_DOCUMENT",
-      "note": "arrow or additional route; known destination/bus is separately represented, offpage placeholder is not a new load"
+      "note": "arrow or additional route; known destination/bus is separately represented, offpage placeholder is not a new load",
+      "graph_eligible": true
     },
     {
       "id": "F20",
@@ -2061,7 +2161,8 @@
         "region": "lower fuse row"
       },
       "status": "CONFIRMED_DOCUMENT",
-      "note": "arrow or additional route; known destination/bus is separately represented, offpage placeholder is not a new load"
+      "note": "arrow or additional route; known destination/bus is separately represented, offpage placeholder is not a new load",
+      "graph_eligible": true
     },
     {
       "id": "F21",
@@ -2074,7 +2175,8 @@
         "region": "lower fuse row"
       },
       "status": "CONFIRMED_DOCUMENT",
-      "note": "page-local outgoing line; no inferred destination"
+      "note": "page-local outgoing line; no inferred destination",
+      "graph_eligible": true
     },
     {
       "id": "F22",
@@ -2087,7 +2189,8 @@
         "region": "lower fuse row"
       },
       "status": "CONFIRMED_DOCUMENT",
-      "note": "page-local outgoing line; no inferred destination"
+      "note": "page-local outgoing line; no inferred destination",
+      "graph_eligible": true
     },
     {
       "id": "F23",
@@ -2100,20 +2203,8 @@
         "region": "lower fuse row"
       },
       "status": "CONFIRMED_DOCUMENT",
-      "note": "arrow or additional route; known destination/bus is separately represented, offpage placeholder is not a new load"
-    },
-    {
-      "id": "F24",
-      "a": "11/24:left",
-      "b": "OFFPAGE_F24_BL-GN",
-      "wire": "BL-GN",
-      "source": {
-        "printed_page": 4,
-        "pdf_page": 6,
-        "region": "lower fuse row"
-      },
-      "status": "CONFIRMED_DOCUMENT",
-      "note": "arrow or additional route; known destination/bus is separately represented, offpage placeholder is not a new load"
+      "note": "arrow or additional route; known destination/bus is separately represented, offpage placeholder is not a new load",
+      "graph_eligible": true
     },
     {
       "id": "F26",
@@ -2126,7 +2217,36 @@
         "region": "lower fuse row"
       },
       "status": "CONFIRMED_DOCUMENT",
-      "note": "page-local outgoing line; no inferred destination"
+      "note": "page-local outgoing line; no inferred destination",
+      "graph_eligible": true
+    },
+    {
+      "id": "R6A",
+      "a": "11/12:lower_aux",
+      "b": "11/12:lower",
+      "wire": null,
+      "source": {
+        "printed_page": 4,
+        "pdf_page": 6,
+        "region": "lower fuse row"
+      },
+      "status": "CONFIRMED_DOCUMENT",
+      "note": "terminal 3 connects to depicted lower side; no remaining pin number inferred",
+      "graph_eligible": true
+    },
+    {
+      "id": "F24_R6",
+      "a": "11/24:left",
+      "b": "OFFPAGE_F24_BL_GN_ABS",
+      "wire": "BL-GN",
+      "source": {
+        "printed_page": 4,
+        "pdf_page": 6,
+        "region": "lower fuse row"
+      },
+      "status": "CONFIRMED_DOCUMENT",
+      "note": "single output arrow at printed terminal 2; p5 identifies ABS",
+      "graph_eligible": true
     }
   ],
   "fuse_ports": [
@@ -2229,11 +2349,11 @@
         "lower": "1"
       },
       "unlabelled_terminal_policy": "use page-relative port label, do not invent physical number",
-      "offpage_port": "upper",
-      "offpage_wire": "BL-GN",
+      "offpage_port": null,
+      "offpage_wire": null,
       "bus": "BUS_9_10",
       "port_number_status": "only explicitly visible labels; other pins UNVERIFIED",
-      "note": null
+      "note": "upper port follows BL-GN to 2/6:2; no offpage arrow"
     },
     {
       "id": "11/10",
@@ -2271,7 +2391,7 @@
       "offpage_wire": "BL-R",
       "bus": "BUS_12_13",
       "port_number_status": "only explicitly visible labels; other pins UNVERIFIED",
-      "note": "third branch separately represented"
+      "note": "upper port 1; lower_aux port 3 joins depicted lower side; remaining physical number not inferred"
     },
     {
       "id": "11/13",
@@ -2434,7 +2554,7 @@
       "offpage_wire": null,
       "bus": null,
       "port_number_status": "only explicitly visible labels; other pins UNVERIFIED",
-      "note": "alternates use both sides; no single fixed output"
+      "note": "separate dashed paths; no unconditional supply/load assignment"
     },
     {
       "id": "11/26",
@@ -2450,7 +2570,7 @@
       "note": null
     }
   ],
-  "segment_netlist_version": "R5 page-local; legacy connections retained for history only",
+  "segment_netlist_version": "R6 source re-trace, port aliases and variant gating; no runtime release",
   "legacy_connections_release_status": "SUPERSEDED_FOR_NEW_TOPOLOGY; no runtime use; review against R5",
   "coverage_audit_R5": {
     "source_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -2488,5 +2608,352 @@
       "unique_segment_ids": 98,
       "complete_visual_segment_inventory": false
     }
+  },
+  "fuse_elements": [
+    {
+      "id": "11/1",
+      "ports": [
+        "upper",
+        "lower"
+      ],
+      "rating_A": 25,
+      "relation": "conductive only if fuse intact; resistance unspecified",
+      "model_status": "DOCUMENT_TOPOLOGY_ONLY",
+      "runtime_enabled": false
+    },
+    {
+      "id": "11/2",
+      "ports": [
+        "upper",
+        "lower"
+      ],
+      "rating_A": 25,
+      "relation": "conductive only if fuse intact; resistance unspecified",
+      "model_status": "DOCUMENT_TOPOLOGY_ONLY",
+      "runtime_enabled": false
+    },
+    {
+      "id": "11/3",
+      "ports": [
+        "upper",
+        "lower"
+      ],
+      "rating_A": 30,
+      "relation": "conductive only if fuse intact; resistance unspecified",
+      "model_status": "DOCUMENT_TOPOLOGY_ONLY",
+      "runtime_enabled": false
+    },
+    {
+      "id": "11/4",
+      "ports": [
+        "upper",
+        "lower"
+      ],
+      "rating_A": 15,
+      "relation": "conductive only if fuse intact; resistance unspecified",
+      "model_status": "DOCUMENT_TOPOLOGY_ONLY",
+      "runtime_enabled": false
+    },
+    {
+      "id": "11/5",
+      "ports": [
+        "upper",
+        "lower"
+      ],
+      "rating_A": 15,
+      "relation": "conductive only if fuse intact; resistance unspecified",
+      "model_status": "DOCUMENT_TOPOLOGY_ONLY",
+      "runtime_enabled": false
+    },
+    {
+      "id": "11/6",
+      "ports": [
+        "upper",
+        "lower"
+      ],
+      "rating_A": 30,
+      "relation": "conductive only if fuse intact; resistance unspecified",
+      "model_status": "DOCUMENT_TOPOLOGY_ONLY",
+      "runtime_enabled": false
+    },
+    {
+      "id": "11/7",
+      "ports": [
+        "upper",
+        "lower"
+      ],
+      "rating_A": 15,
+      "relation": "conductive only if fuse intact; resistance unspecified",
+      "model_status": "DOCUMENT_TOPOLOGY_ONLY",
+      "runtime_enabled": false
+    },
+    {
+      "id": "11/8",
+      "ports": [
+        "upper",
+        "lower"
+      ],
+      "rating_A": 30,
+      "relation": "conductive only if fuse intact; resistance unspecified",
+      "model_status": "DOCUMENT_TOPOLOGY_ONLY",
+      "runtime_enabled": false
+    },
+    {
+      "id": "11/9",
+      "ports": [
+        "upper",
+        "lower"
+      ],
+      "rating_A": 15,
+      "relation": "conductive only if fuse intact; resistance unspecified",
+      "model_status": "DOCUMENT_TOPOLOGY_ONLY",
+      "runtime_enabled": false
+    },
+    {
+      "id": "11/10",
+      "ports": [
+        "upper",
+        "lower"
+      ],
+      "rating_A": 30,
+      "relation": "conductive only if fuse intact; resistance unspecified",
+      "model_status": "DOCUMENT_TOPOLOGY_ONLY",
+      "runtime_enabled": false
+    },
+    {
+      "id": "11/11",
+      "ports": [
+        "upper",
+        "lower"
+      ],
+      "rating_A": 15,
+      "relation": "conductive only if fuse intact; resistance unspecified",
+      "model_status": "DOCUMENT_TOPOLOGY_ONLY",
+      "runtime_enabled": false
+    },
+    {
+      "id": "11/12",
+      "ports": [
+        "upper",
+        "lower"
+      ],
+      "rating_A": 15,
+      "relation": "conductive only if fuse intact; resistance unspecified",
+      "model_status": "DOCUMENT_TOPOLOGY_ONLY",
+      "runtime_enabled": false
+    },
+    {
+      "id": "11/13",
+      "ports": [
+        "upper",
+        "lower"
+      ],
+      "rating_A": 15,
+      "relation": "conductive only if fuse intact; resistance unspecified",
+      "model_status": "DOCUMENT_TOPOLOGY_ONLY",
+      "runtime_enabled": false
+    },
+    {
+      "id": "11/14",
+      "ports": [
+        "upper",
+        "lower"
+      ],
+      "rating_A": 15,
+      "relation": "conductive only if fuse intact; resistance unspecified",
+      "model_status": "DOCUMENT_TOPOLOGY_ONLY",
+      "runtime_enabled": false
+    },
+    {
+      "id": "11/15",
+      "ports": [
+        "upper",
+        "lower"
+      ],
+      "rating_A": 25,
+      "relation": "conductive only if fuse intact; resistance unspecified",
+      "model_status": "DOCUMENT_TOPOLOGY_ONLY",
+      "runtime_enabled": false
+    },
+    {
+      "id": "11/16",
+      "ports": [
+        "upper",
+        "lower"
+      ],
+      "rating_A": 30,
+      "relation": "conductive only if fuse intact; resistance unspecified",
+      "model_status": "DOCUMENT_TOPOLOGY_ONLY",
+      "runtime_enabled": false
+    },
+    {
+      "id": "11/17",
+      "ports": [
+        "upper",
+        "lower"
+      ],
+      "rating_A": 15,
+      "relation": "conductive only if fuse intact; resistance unspecified",
+      "model_status": "DOCUMENT_TOPOLOGY_ONLY",
+      "runtime_enabled": false
+    },
+    {
+      "id": "11/18",
+      "ports": [
+        "upper",
+        "lower"
+      ],
+      "rating_A": 15,
+      "relation": "conductive only if fuse intact; resistance unspecified",
+      "model_status": "DOCUMENT_TOPOLOGY_ONLY",
+      "runtime_enabled": false
+    },
+    {
+      "id": "11/19",
+      "ports": [
+        "upper",
+        "lower"
+      ],
+      "rating_A": 15,
+      "relation": "conductive only if fuse intact; resistance unspecified",
+      "model_status": "DOCUMENT_TOPOLOGY_ONLY",
+      "runtime_enabled": false
+    },
+    {
+      "id": "11/20",
+      "ports": [
+        "upper",
+        "lower"
+      ],
+      "rating_A": 15,
+      "relation": "conductive only if fuse intact; resistance unspecified",
+      "model_status": "DOCUMENT_TOPOLOGY_ONLY",
+      "runtime_enabled": false
+    },
+    {
+      "id": "11/21",
+      "ports": [
+        "upper",
+        "lower"
+      ],
+      "rating_A": 15,
+      "relation": "conductive only if fuse intact; resistance unspecified",
+      "model_status": "DOCUMENT_TOPOLOGY_ONLY",
+      "runtime_enabled": false
+    },
+    {
+      "id": "11/22",
+      "ports": [
+        "upper",
+        "lower"
+      ],
+      "rating_A": 15,
+      "relation": "conductive only if fuse intact; resistance unspecified",
+      "model_status": "DOCUMENT_TOPOLOGY_ONLY",
+      "runtime_enabled": false
+    },
+    {
+      "id": "11/23",
+      "ports": [
+        "left",
+        "right"
+      ],
+      "rating_A": 25,
+      "relation": "conductive only if fuse intact; resistance unspecified",
+      "model_status": "DOCUMENT_TOPOLOGY_ONLY",
+      "runtime_enabled": false
+    },
+    {
+      "id": "11/24",
+      "ports": [
+        "left",
+        "right"
+      ],
+      "rating_A": 15,
+      "relation": "conductive only if fuse intact; resistance unspecified",
+      "model_status": "DOCUMENT_TOPOLOGY_ONLY",
+      "runtime_enabled": false
+    },
+    {
+      "id": "11/25",
+      "ports": [
+        "left",
+        "right"
+      ],
+      "rating_A": 25,
+      "relation": "conductive only if fuse intact; resistance unspecified",
+      "model_status": "DOCUMENT_TOPOLOGY_ONLY",
+      "runtime_enabled": false
+    },
+    {
+      "id": "11/26",
+      "ports": [
+        "left",
+        "right"
+      ],
+      "rating_A": 15,
+      "relation": "conductive only if fuse intact; resistance unspecified",
+      "model_status": "DOCUMENT_TOPOLOGY_ONLY",
+      "runtime_enabled": false
+    }
+  ],
+  "reaudit_R6": {
+    "date": "2026-12-03",
+    "source": "uploaded PDF p6 full and upper/lower/left/middle/right enlarged regions; p138 (printed 136) cross-reference",
+    "corrections": [
+      "Removed unsupported F09 offpage arrow; replaced duplicate F24 with one explicit ABS output.",
+      "Normalized explicit numbered fuse endpoints and modeled fuse elements separately.",
+      "F12 terminal 3 joins output side; F24 input branches from upstream side.",
+      "15/1 common rail and fuse 1,2,6 individual feed endpoints clarified.",
+      "2/6 not assigned conventional SPDT behavior; both outputs shown supplied in p136.",
+      "Conditional and market-specific paths excluded from unconditional graph."
+    ],
+    "checks": [
+      {
+        "id": "unique_segment_ids",
+        "passed": true
+      },
+      {
+        "id": "26_fuse_elements",
+        "passed": true
+      },
+      {
+        "id": "no_fuse_bypass_unconditional",
+        "passed": true
+      },
+      {
+        "id": "fuse12_output_tap",
+        "passed": true
+      },
+      {
+        "id": "fuse24_feed_from_12_upper",
+        "passed": true
+      },
+      {
+        "id": "fuse9_relay_coil",
+        "passed": true
+      },
+      {
+        "id": "relay_outputs_not_shorted_by_assumption",
+        "passed": true
+      },
+      {
+        "id": "variant_fuse25_excluded",
+        "passed": true
+      },
+      {
+        "id": "numbered_fuse_endpoints_normalized",
+        "passed": true
+      },
+      {
+        "id": "ignition_15I_X_separate",
+        "passed": true
+      },
+      {
+        "id": "battery_ground_separate",
+        "passed": true
+      }
+    ],
+    "test_scope": "Connectivity checks only; not proof of original drawing completeness, physical fitment, electrical safety, or real vehicle diagnostic accuracy."
   }
 }
