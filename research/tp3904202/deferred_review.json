@@ -82,7 +82,22 @@
       ],
       "requirement": "Quantitative specification",
       "status": "OPEN",
-      "reviews": []
+      "reviews": [
+        {
+          "source_page": 16,
+          "source_revision": "TP3904202-P016-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Connector table gives no quantitative voltage limits.",
+          "evidence_locator": "printed p16 in-scope connector tables"
+        },
+        {
+          "source_page": 17,
+          "source_revision": "TP3904202-P017-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Connector table gives no quantitative voltage limits.",
+          "evidence_locator": "printed p17 in-scope connector tables"
+        }
+      ]
     },
     {
       "id": "P002-D02",
@@ -151,6 +166,20 @@
           "rationale": "C51:3 and C132:2/6/7 provide separate ground and knock endpoints, no shield termination proof",
           "evidence_locator": "p14 C50/C51/C132 profile tables",
           "origin_review_commit": "0c37bb0f22c597924d056ac7171d09604d93d9b5"
+        },
+        {
+          "source_page": 16,
+          "source_revision": "TP3904202-P016-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "LH and MAF ground labels alone do not establish shield termination or grounding topology.",
+          "evidence_locator": "printed p16 in-scope connector tables"
+        },
+        {
+          "source_page": 17,
+          "source_revision": "TP3904202-P017-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "LH and MAF ground labels alone do not establish shield termination or grounding topology.",
+          "evidence_locator": "printed p17 in-scope connector tables"
         }
       ]
     },
@@ -403,8 +432,17 @@
         "6/29"
       ],
       "requirement": "Fan schematic",
-      "status": "OPEN",
-      "reviews": []
+      "status": "PARTIAL",
+      "reviews": [
+        {
+          "source_page": 17,
+          "source_revision": "TP3904202-P017-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "C154:1/2 low/high fan pressure and relay 1B/2B; C154:3 A/C high pressure sensor. p16 same. Fan power/protection still pending p28.",
+          "evidence_locator": "printed p17 in-scope connector tables",
+          "origin_review_commit": "f5ab031958dfff48548368ea2bea29a1ff0b65c8"
+        }
+      ]
     },
     {
       "id": "P006-D01",
@@ -522,6 +560,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Conditional relay and coil labels do not establish fitted hardware or connector orientation.",
           "evidence_locator": "p12 rows 6,7,9"
+        },
+        {
+          "source_page": 16,
+          "source_revision": "TP3904202-P016-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Document location is not installed equipment or mating-side verification.",
+          "evidence_locator": "printed p16 in-scope connector tables"
+        },
+        {
+          "source_page": 17,
+          "source_revision": "TP3904202-P017-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Document location is not installed equipment or mating-side verification.",
+          "evidence_locator": "printed p17 in-scope connector tables"
         }
       ]
     },
@@ -617,6 +669,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Engine bay RSR endpoint references do not resolve installed central relay part numbers or socket mapping.",
           "evidence_locator": "p12 rows 7,9"
+        },
+        {
+          "source_page": 16,
+          "source_revision": "TP3904202-P016-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Fan relay 1B/2B endpoints do not resolve central relay socket pinout or installed part numbers.",
+          "evidence_locator": "printed p16 in-scope connector tables"
+        },
+        {
+          "source_page": 17,
+          "source_revision": "TP3904202-P017-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Fan relay 1B/2B endpoints do not resolve central relay socket pinout or installed part numbers.",
+          "evidence_locator": "printed p17 in-scope connector tables"
         }
       ]
     },
@@ -829,6 +895,29 @@
           "rationale": "Three left suspension tower connector tables in NA and turbo profiles, no actual bundle or gauge proof",
           "evidence_locator": "p14 C50/C51/C132 profile tables",
           "origin_review_commit": "0314ac5ca61ee5899c0469acfed0a79a067511e6"
+        },
+        {
+          "source_page": 15,
+          "source_revision": "TP3904202-P015-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "REX-I and diesel page excluded by owner.",
+          "evidence_locator": "printed p15 profile headings"
+        },
+        {
+          "source_page": 16,
+          "source_revision": "TP3904202-P016-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "Right suspension tower in-scope connector inventory added; wire gauge, shield and fitted routing open.",
+          "evidence_locator": "printed p16 in-scope connector tables",
+          "origin_review_commit": "fcf24a17c7100dc8c7c25fa6e81a1ee292b7d6da"
+        },
+        {
+          "source_page": 17,
+          "source_revision": "TP3904202-P017-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "Right suspension tower in-scope connector inventory added; wire gauge, shield and fitted routing open.",
+          "evidence_locator": "printed p17 in-scope connector tables",
+          "origin_review_commit": "fcf24a17c7100dc8c7c25fa6e81a1ee292b7d6da"
         }
       ]
     },
@@ -974,6 +1063,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No C1:24 ground evidence",
           "evidence_locator": "p14 C50/C51/C132 profile tables"
+        },
+        {
+          "source_page": 16,
+          "source_revision": "TP3904202-P016-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No C1:24 ground identity evidence.",
+          "evidence_locator": "printed p16 in-scope connector tables"
+        },
+        {
+          "source_page": 17,
+          "source_revision": "TP3904202-P017-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No C1:24 ground identity evidence.",
+          "evidence_locator": "printed p17 in-scope connector tables"
         }
       ]
     },
@@ -1205,6 +1308,22 @@
           "rationale": "C51:1/8 ECT labels vs :7 fuel/ignition ECT; trace exact sensor and ECU/cluster path later",
           "evidence_locator": "p14 C50/C51/C132 profile tables",
           "origin_review_commit": "6371e7bfeadda56a25974d7d40b151b6163b75e2"
+        },
+        {
+          "source_page": 16,
+          "source_revision": "TP3904202-P016-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "C54:4 fuel/ignition ECT pos.1 complements C51:7 pos.2; C2 ordinary ECT path remains separately unverified.",
+          "evidence_locator": "printed p16 in-scope connector tables",
+          "origin_review_commit": "f500860ab227291977fa139e102f44815b7f1b5d"
+        },
+        {
+          "source_page": 17,
+          "source_revision": "TP3904202-P017-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "C54:4 fuel/ignition ECT pos.1 complements C51:7 pos.2; C2 ordinary ECT path remains separately unverified.",
+          "evidence_locator": "printed p17 in-scope connector tables",
+          "origin_review_commit": "f500860ab227291977fa139e102f44815b7f1b5d"
         }
       ]
     },
@@ -1467,6 +1586,22 @@
           "rationale": "C50:7 and C132:5 document LH25 and MAF1 endpoints, not verified C3 supply net",
           "evidence_locator": "p14 C50/C51/C132 profile tables",
           "origin_review_commit": "b27af88980738df55fcb8c179a5b3f946a28bbc4"
+        },
+        {
+          "source_page": 16,
+          "source_revision": "TP3904202-P016-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "C54 IAC endpoints and LH ground listed; shared C3 supply net not established.",
+          "evidence_locator": "printed p16 in-scope connector tables",
+          "origin_review_commit": "24cba3484c18e898dce0738228a66c20bbafaf61"
+        },
+        {
+          "source_page": 17,
+          "source_revision": "TP3904202-P017-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "IAC and LH ground endpoints, NA MAF via C137; shared supply net remains unverified.",
+          "evidence_locator": "printed p17 in-scope connector tables",
+          "origin_review_commit": "24cba3484c18e898dce0738228a66c20bbafaf61"
         }
       ]
     },
@@ -1495,8 +1630,25 @@
         "ECT"
       ],
       "requirement": "Use in-scope LH/EZK document evidence, preserve variants; physical claims require measurement.",
-      "status": "OPEN",
-      "reviews": []
+      "status": "PARTIAL",
+      "reviews": [
+        {
+          "source_page": 16,
+          "source_revision": "TP3904202-P016-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "C54:4 fuel/ignition ECT pos.1 complements C51:7 pos.2; ordinary ECT separate.",
+          "evidence_locator": "printed p16 in-scope connector tables",
+          "origin_review_commit": "20b050c972155f5adfd7b99be1e51278e921bcc5"
+        },
+        {
+          "source_page": 17,
+          "source_revision": "TP3904202-P017-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "C54:4 fuel/ignition ECT pos.1 complements C51:7 pos.2; ordinary ECT separate.",
+          "evidence_locator": "printed p17 in-scope connector tables",
+          "origin_review_commit": "20b050c972155f5adfd7b99be1e51278e921bcc5"
+        }
+      ]
     },
     {
       "id": "P014-D02",
@@ -1522,8 +1674,25 @@
         "Knock sensor"
       ],
       "requirement": "Use in-scope LH/EZK document evidence, preserve variants; physical claims require measurement.",
-      "status": "OPEN",
-      "reviews": []
+      "status": "PARTIAL",
+      "reviews": [
+        {
+          "source_page": 16,
+          "source_revision": "TP3904202-P016-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "C54/C55 ground labels added; no physical equivalence or shield termination inferred.",
+          "evidence_locator": "printed p16 in-scope connector tables",
+          "origin_review_commit": "20b050c972155f5adfd7b99be1e51278e921bcc5"
+        },
+        {
+          "source_page": 17,
+          "source_revision": "TP3904202-P017-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "C54/C55 ground labels added; no physical equivalence or shield termination inferred.",
+          "evidence_locator": "printed p17 in-scope connector tables",
+          "origin_review_commit": "20b050c972155f5adfd7b99be1e51278e921bcc5"
+        }
+      ]
     },
     {
       "id": "P014-D03",
@@ -1543,8 +1712,25 @@
         "C55"
       ],
       "requirement": "Use in-scope LH/EZK document evidence, preserve variants; physical claims require measurement.",
-      "status": "OPEN",
-      "reviews": []
+      "status": "PARTIAL",
+      "reviews": [
+        {
+          "source_page": 16,
+          "source_revision": "TP3904202-P016-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "Turbo C55 table explicitly 8-pin; NA C50:6 discrepancy not resolved on turbo sheet.",
+          "evidence_locator": "printed p16 in-scope connector tables",
+          "origin_review_commit": "20b050c972155f5adfd7b99be1e51278e921bcc5"
+        },
+        {
+          "source_page": 17,
+          "source_revision": "TP3904202-P017-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "C55 explicitly 8-pin; p14 NA C50:6 says 4-pin. p17 gives reciprocal C55:3/C50:6 for B200/230G; source discrepancy preserved.",
+          "evidence_locator": "printed p17 in-scope connector tables",
+          "origin_review_commit": "20b050c972155f5adfd7b99be1e51278e921bcc5"
+        }
+      ]
     },
     {
       "id": "P014-D04",
@@ -1594,8 +1780,25 @@
         "C132"
       ],
       "requirement": "Use in-scope LH/EZK document evidence, preserve variants; physical claims require measurement.",
-      "status": "OPEN",
-      "reviews": []
+      "status": "PARTIAL",
+      "reviews": [
+        {
+          "source_page": 16,
+          "source_revision": "TP3904202-P016-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "Turbo C55:2 via C50:7 to ICM8, C55:5 MAF ground, C55:7 injectors; retain turbo profile.",
+          "evidence_locator": "printed p16 in-scope connector tables",
+          "origin_review_commit": "20b050c972155f5adfd7b99be1e51278e921bcc5"
+        },
+        {
+          "source_page": 17,
+          "source_revision": "TP3904202-P017-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "C55 ICM/EZK8 via C50:7; p17 NA C137 reciprocates C50:2–5; preserve distinct turbo paths.",
+          "evidence_locator": "printed p17 in-scope connector tables",
+          "origin_review_commit": "20b050c972155f5adfd7b99be1e51278e921bcc5"
+        }
+      ]
     },
     {
       "id": "P014-D06",
@@ -1612,6 +1815,135 @@
         "C132"
       ],
       "requirement": "Use in-scope LH/EZK document evidence, preserve variants; physical claims require measurement.",
+      "status": "OPEN",
+      "reviews": [
+        {
+          "source_page": 16,
+          "source_revision": "TP3904202-P016-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No actual continuity, electrical limits or fitted orientation.",
+          "evidence_locator": "printed p16 in-scope connector tables"
+        },
+        {
+          "source_page": 17,
+          "source_revision": "TP3904202-P017-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No actual continuity, electrical limits or fitted orientation.",
+          "evidence_locator": "printed p17 in-scope connector tables"
+        }
+      ]
+    },
+    {
+      "id": "P016-D01",
+      "origin_page": 16,
+      "issue": "Turbo C54/55 IAC, TPS and high-power accessory paths",
+      "trigger_pages": [
+        24,
+        25,
+        36,
+        37
+      ],
+      "external_triggers": [
+        "VEHICLE",
+        "BENCH"
+      ],
+      "watch_terms": [
+        "C54",
+        "C55",
+        "IAC",
+        "TP switch"
+      ],
+      "requirement": "Use in-scope document topology; no physical measurement or runtime approval inferred.",
+      "status": "OPEN",
+      "reviews": []
+    },
+    {
+      "id": "P016-D02",
+      "origin_page": 16,
+      "issue": "Turbo C154 fan pressure and relay control topology",
+      "trigger_pages": [
+        17,
+        28,
+        29,
+        158,
+        160
+      ],
+      "external_triggers": [
+        "BENCH"
+      ],
+      "watch_terms": [
+        "C154",
+        "2/11",
+        "pressure sensor"
+      ],
+      "requirement": "Use in-scope document topology; no physical measurement or runtime approval inferred.",
+      "status": "OPEN",
+      "reviews": []
+    },
+    {
+      "id": "P017-D01",
+      "origin_page": 17,
+      "issue": "NA C54/C55/C137 endpoint paths and C55:3/4 optional configurations",
+      "trigger_pages": [
+        22,
+        23,
+        34,
+        35
+      ],
+      "external_triggers": [
+        "VEHICLE",
+        "BENCH"
+      ],
+      "watch_terms": [
+        "C54",
+        "C55",
+        "C137"
+      ],
+      "requirement": "Use in-scope document topology; no physical measurement or runtime approval inferred.",
+      "status": "OPEN",
+      "reviews": []
+    },
+    {
+      "id": "P017-D02",
+      "origin_page": 17,
+      "issue": "NA C154 fan low/high and A/C pressure paths, actual operating states",
+      "trigger_pages": [
+        28,
+        29,
+        158,
+        159,
+        160,
+        161
+      ],
+      "external_triggers": [
+        "BENCH",
+        "VEHICLE"
+      ],
+      "watch_terms": [
+        "C154",
+        "2/11",
+        "pressure sensor"
+      ],
+      "requirement": "Use in-scope document topology; no physical measurement or runtime approval inferred.",
+      "status": "OPEN",
+      "reviews": []
+    },
+    {
+      "id": "P017-D03",
+      "origin_page": 17,
+      "issue": "Connector orientation, fitted options and physical continuity",
+      "trigger_pages": [],
+      "external_triggers": [
+        "BENCH",
+        "VEHICLE"
+      ],
+      "watch_terms": [
+        "C54",
+        "C55",
+        "C137",
+        "C154"
+      ],
+      "requirement": "Use in-scope document topology; no physical measurement or runtime approval inferred.",
       "status": "OPEN",
       "reviews": []
     }
