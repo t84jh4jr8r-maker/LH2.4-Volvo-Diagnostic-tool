@@ -1,0 +1,573 @@
+{
+  "schema_version": 2,
+  "record_id": "TP3904202-P028-R0",
+  "document": {
+    "id": "TP3904202",
+    "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
+    "printed_page": 28,
+    "pdf_page_1_based": 30
+  },
+  "topic": "Engine cooling fan LH-2,4",
+  "status": {
+    "image": "CONFIRMED",
+    "scope": "LH upper panel only",
+    "page_audit_complete": false,
+    "page_capture_closed": true,
+    "topology_approved": false,
+    "target": "DOCUMENT_PROFILE_CANDIDATE"
+  },
+  "excluded_sections": [
+    "Regina, early version",
+    "Regina, recent version"
+  ],
+  "components": [
+    {
+      "id": "1/1",
+      "role": "battery"
+    },
+    {
+      "id": "FAN_FUSE",
+      "role": "fused mark; no number/rating"
+    },
+    {
+      "id": "4/23",
+      "role": "LH ECU"
+    },
+    {
+      "id": "C154",
+      "role": "connector"
+    },
+    {
+      "id": "7/38",
+      "role": "low pressure switch"
+    },
+    {
+      "id": "7/40",
+      "role": "high pressure switch"
+    },
+    {
+      "id": "2/11",
+      "role": "dual relay with interlock"
+    },
+    {
+      "id": "6/29",
+      "role": "three-lead motor"
+    },
+    {
+      "id": "31/1",
+      "role": "NA pressure switch ground"
+    },
+    {
+      "id": "31/2",
+      "role": "turbo pressure switch ground"
+    },
+    {
+      "id": "31/64",
+      "role": "motor ground"
+    }
+  ],
+  "edges": [
+    {
+      "id": "F01",
+      "a": "1/1:+",
+      "b": "FAN_FUSE:in",
+      "wire": null,
+      "region": "battery positive; fused mark",
+      "condition": null,
+      "status": "CONFIRMED_DOCUMENT"
+    },
+    {
+      "id": "F02",
+      "a": "FAN_FUSE:out",
+      "b": "J_FAN_POWER",
+      "wire": "GR",
+      "region": "fused lead below break",
+      "condition": null,
+      "status": "CONFIRMED_DOCUMENT"
+    },
+    {
+      "id": "F03",
+      "a": "J_FAN_POWER",
+      "b": "2/11:1A",
+      "wire": "R",
+      "region": "GR to R labeled splice",
+      "condition": null,
+      "status": "CONFIRMED_DOCUMENT"
+    },
+    {
+      "id": "F04",
+      "a": "4/23:10",
+      "b": "C154:1:ECU",
+      "wire": "BL-SB",
+      "region": "upper left",
+      "condition": null,
+      "status": "CONFIRMED_DOCUMENT"
+    },
+    {
+      "id": "F05",
+      "a": "C154:1:ECU",
+      "b": "C154:1:relay",
+      "wire": null,
+      "region": "connector pass-through",
+      "condition": null,
+      "status": "CONFIRMED_DOCUMENT"
+    },
+    {
+      "id": "F06",
+      "a": "C154:1:relay",
+      "b": "J_LOW",
+      "wire": "BL-SB",
+      "region": "low junction",
+      "condition": null,
+      "status": "CONFIRMED_DOCUMENT"
+    },
+    {
+      "id": "F07",
+      "a": "7/38:2",
+      "b": "J_LOW",
+      "wire": "BL-SB",
+      "region": "upper pressure switch",
+      "condition": null,
+      "status": "CONFIRMED_DOCUMENT"
+    },
+    {
+      "id": "F08",
+      "a": "J_LOW",
+      "b": "2/11:1B",
+      "wire": "BL-SB",
+      "region": "low coil input",
+      "condition": null,
+      "status": "CONFIRMED_DOCUMENT"
+    },
+    {
+      "id": "F09",
+      "a": "4/23:11",
+      "b": "C154:2:ECU",
+      "wire": "W-SB",
+      "region": "lower ECU line",
+      "condition": null,
+      "status": "CONFIRMED_DOCUMENT"
+    },
+    {
+      "id": "F10",
+      "a": "C154:2:ECU",
+      "b": "C154:2:relay",
+      "wire": null,
+      "region": "connector pass-through",
+      "condition": null,
+      "status": "CONFIRMED_DOCUMENT"
+    },
+    {
+      "id": "F11",
+      "a": "C154:2:relay",
+      "b": "J_HIGH",
+      "wire": "W-SB",
+      "region": "high junction",
+      "condition": null,
+      "status": "CONFIRMED_DOCUMENT"
+    },
+    {
+      "id": "F12",
+      "a": "7/40:2",
+      "b": "J_HIGH",
+      "wire": "W-SB",
+      "region": "lower pressure switch; p29 confirms pin2",
+      "condition": null,
+      "status": "CONFIRMED_DOCUMENT"
+    },
+    {
+      "id": "F13",
+      "a": "J_HIGH",
+      "b": "2/11:2B",
+      "wire": "W-SB",
+      "region": "high coil input",
+      "condition": null,
+      "status": "CONFIRMED_DOCUMENT"
+    },
+    {
+      "id": "F14",
+      "a": "7/38:1",
+      "b": "J_PRESSURE_GND",
+      "wire": "SB",
+      "region": "upper switch ground",
+      "condition": null,
+      "status": "CONFIRMED_DOCUMENT"
+    },
+    {
+      "id": "F15",
+      "a": "7/40:1",
+      "b": "J_PRESSURE_GND",
+      "wire": "SB",
+      "region": "lower switch ground; p29 confirms pin1",
+      "condition": null,
+      "status": "CONFIRMED_DOCUMENT"
+    },
+    {
+      "id": "F16",
+      "a": "J_PRESSURE_GND",
+      "b": "31/1",
+      "wire": "SB",
+      "region": "left ground symbol",
+      "condition": "NA LH2.4",
+      "status": "CONFIRMED_DOCUMENT"
+    },
+    {
+      "id": "F17",
+      "a": "J_PRESSURE_GND",
+      "b": "31/2",
+      "wire": "SB",
+      "region": "explicit footnote",
+      "condition": "B200FT/B230FT/GT",
+      "status": "CONFIRMED_DOCUMENT"
+    },
+    {
+      "id": "F18",
+      "a": "2/11:1C",
+      "b": "6/29:GN_LEAD",
+      "wire": "GN",
+      "region": "upper motor lead",
+      "condition": null,
+      "status": "CONFIRMED_DOCUMENT"
+    },
+    {
+      "id": "F19",
+      "a": "2/11:2C",
+      "b": "6/29:R_LEAD",
+      "wire": "R",
+      "region": "lower motor lead",
+      "condition": null,
+      "status": "CONFIRMED_DOCUMENT"
+    },
+    {
+      "id": "F20",
+      "a": "6/29:SB_LEAD",
+      "b": "31/64",
+      "wire": "SB",
+      "region": "motor return",
+      "condition": null,
+      "status": "CONFIRMED_DOCUMENT"
+    },
+    {
+      "id": "I01",
+      "a": "2/11:1A",
+      "b": "J_INTERNAL_BPLUS",
+      "wire": null,
+      "region": "relay center bus dot",
+      "condition": null,
+      "status": "CONFIRMED_DOCUMENT"
+    },
+    {
+      "id": "I02",
+      "a": "J_INTERNAL_BPLUS",
+      "b": "K_LOW:COM",
+      "wire": null,
+      "region": "left internal vertical bus",
+      "condition": null,
+      "status": "CONFIRMED_DOCUMENT"
+    },
+    {
+      "id": "I03",
+      "a": "J_INTERNAL_BPLUS",
+      "b": "K_HIGH:COM",
+      "wire": null,
+      "region": "left internal vertical bus",
+      "condition": null,
+      "status": "CONFIRMED_DOCUMENT"
+    },
+    {
+      "id": "I04",
+      "a": "J_INTERNAL_BPLUS",
+      "b": "COIL_HIGH:+",
+      "wire": null,
+      "region": "center dot to lower coil right",
+      "condition": null,
+      "status": "CONFIRMED_DOCUMENT"
+    },
+    {
+      "id": "I05",
+      "a": "2/11:2B",
+      "b": "COIL_HIGH:-",
+      "wire": null,
+      "region": "crosses left rail without junction",
+      "condition": null,
+      "status": "CONFIRMED_DOCUMENT"
+    },
+    {
+      "id": "I06",
+      "a": "K_HIGH:NC",
+      "b": "COIL_LOW:+",
+      "wire": null,
+      "region": "right internal vertical rail crosses center feed without dot",
+      "condition": null,
+      "status": "CONFIRMED_DOCUMENT"
+    },
+    {
+      "id": "I07",
+      "a": "2/11:1B",
+      "b": "COIL_LOW:-",
+      "wire": null,
+      "region": "crosses left rail without junction",
+      "condition": null,
+      "status": "CONFIRMED_DOCUMENT"
+    },
+    {
+      "id": "I08",
+      "a": "K_LOW:NO",
+      "b": "2/11:1C",
+      "wire": null,
+      "region": "upper right output",
+      "condition": null,
+      "status": "CONFIRMED_DOCUMENT"
+    },
+    {
+      "id": "I09",
+      "a": "K_HIGH:NO",
+      "b": "2/11:2C",
+      "wire": null,
+      "region": "lower right output",
+      "condition": null,
+      "status": "CONFIRMED_DOCUMENT"
+    }
+  ],
+  "relay": {
+    "ports": {
+      "1A": "B+ R",
+      "1B": "low request BL-SB",
+      "2B": "high request W-SB",
+      "1C": "low output GN",
+      "2C": "high output R"
+    },
+    "internal_contacts": [
+      {
+        "id": "K_LOW",
+        "common": "J_INTERNAL_BPLUS",
+        "rest": "unconnected upper throw",
+        "energized": "K_LOW:NO",
+        "coil": "COIL_LOW"
+      },
+      {
+        "id": "K_HIGH",
+        "common": "J_INTERNAL_BPLUS",
+        "rest": "K_HIGH:NC (feeds low coil)",
+        "energized": "K_HIGH:NO (2C)",
+        "coil": "COIL_HIGH"
+      }
+    ],
+    "evidence": "p28 enlarged relay image: center and left bus dots present; right rail intersection with center feed has no dot. Low coil supply from high relay rest contact.",
+    "state_model": "CALCULATED ideal stable relay model; assumes intact fuse/power/ground and normal contacts; no timing, bounce, simultaneous transient or actual motor speed proof",
+    "physical_validation": "UNVERIFIED"
+  },
+  "truth_table": [
+    {
+      "ecu_low_sink": false,
+      "ecu_high_sink": false,
+      "pressure_low_closed": false,
+      "pressure_high_closed": false,
+      "high_coil": false,
+      "low_coil": false,
+      "output_1C": false,
+      "output_2C": false,
+      "nominal_state": "OFF"
+    },
+    {
+      "ecu_low_sink": false,
+      "ecu_high_sink": false,
+      "pressure_low_closed": false,
+      "pressure_high_closed": true,
+      "high_coil": true,
+      "low_coil": false,
+      "output_1C": false,
+      "output_2C": true,
+      "nominal_state": "HIGH"
+    },
+    {
+      "ecu_low_sink": false,
+      "ecu_high_sink": false,
+      "pressure_low_closed": true,
+      "pressure_high_closed": false,
+      "high_coil": false,
+      "low_coil": true,
+      "output_1C": true,
+      "output_2C": false,
+      "nominal_state": "LOW"
+    },
+    {
+      "ecu_low_sink": false,
+      "ecu_high_sink": false,
+      "pressure_low_closed": true,
+      "pressure_high_closed": true,
+      "high_coil": true,
+      "low_coil": false,
+      "output_1C": false,
+      "output_2C": true,
+      "nominal_state": "HIGH"
+    },
+    {
+      "ecu_low_sink": false,
+      "ecu_high_sink": true,
+      "pressure_low_closed": false,
+      "pressure_high_closed": false,
+      "high_coil": true,
+      "low_coil": false,
+      "output_1C": false,
+      "output_2C": true,
+      "nominal_state": "HIGH"
+    },
+    {
+      "ecu_low_sink": false,
+      "ecu_high_sink": true,
+      "pressure_low_closed": false,
+      "pressure_high_closed": true,
+      "high_coil": true,
+      "low_coil": false,
+      "output_1C": false,
+      "output_2C": true,
+      "nominal_state": "HIGH"
+    },
+    {
+      "ecu_low_sink": false,
+      "ecu_high_sink": true,
+      "pressure_low_closed": true,
+      "pressure_high_closed": false,
+      "high_coil": true,
+      "low_coil": false,
+      "output_1C": false,
+      "output_2C": true,
+      "nominal_state": "HIGH"
+    },
+    {
+      "ecu_low_sink": false,
+      "ecu_high_sink": true,
+      "pressure_low_closed": true,
+      "pressure_high_closed": true,
+      "high_coil": true,
+      "low_coil": false,
+      "output_1C": false,
+      "output_2C": true,
+      "nominal_state": "HIGH"
+    },
+    {
+      "ecu_low_sink": true,
+      "ecu_high_sink": false,
+      "pressure_low_closed": false,
+      "pressure_high_closed": false,
+      "high_coil": false,
+      "low_coil": true,
+      "output_1C": true,
+      "output_2C": false,
+      "nominal_state": "LOW"
+    },
+    {
+      "ecu_low_sink": true,
+      "ecu_high_sink": false,
+      "pressure_low_closed": false,
+      "pressure_high_closed": true,
+      "high_coil": true,
+      "low_coil": false,
+      "output_1C": false,
+      "output_2C": true,
+      "nominal_state": "HIGH"
+    },
+    {
+      "ecu_low_sink": true,
+      "ecu_high_sink": false,
+      "pressure_low_closed": true,
+      "pressure_high_closed": false,
+      "high_coil": false,
+      "low_coil": true,
+      "output_1C": true,
+      "output_2C": false,
+      "nominal_state": "LOW"
+    },
+    {
+      "ecu_low_sink": true,
+      "ecu_high_sink": false,
+      "pressure_low_closed": true,
+      "pressure_high_closed": true,
+      "high_coil": true,
+      "low_coil": false,
+      "output_1C": false,
+      "output_2C": true,
+      "nominal_state": "HIGH"
+    },
+    {
+      "ecu_low_sink": true,
+      "ecu_high_sink": true,
+      "pressure_low_closed": false,
+      "pressure_high_closed": false,
+      "high_coil": true,
+      "low_coil": false,
+      "output_1C": false,
+      "output_2C": true,
+      "nominal_state": "HIGH"
+    },
+    {
+      "ecu_low_sink": true,
+      "ecu_high_sink": true,
+      "pressure_low_closed": false,
+      "pressure_high_closed": true,
+      "high_coil": true,
+      "low_coil": false,
+      "output_1C": false,
+      "output_2C": true,
+      "nominal_state": "HIGH"
+    },
+    {
+      "ecu_low_sink": true,
+      "ecu_high_sink": true,
+      "pressure_low_closed": true,
+      "pressure_high_closed": false,
+      "high_coil": true,
+      "low_coil": false,
+      "output_1C": false,
+      "output_2C": true,
+      "nominal_state": "HIGH"
+    },
+    {
+      "ecu_low_sink": true,
+      "ecu_high_sink": true,
+      "pressure_low_closed": true,
+      "pressure_high_closed": true,
+      "high_coil": true,
+      "low_coil": false,
+      "output_1C": false,
+      "output_2C": true,
+      "nominal_state": "HIGH"
+    }
+  ],
+  "checks": {
+    "unique_edges": true,
+    "all_16_inputs": true,
+    "mutual_exclusion": true,
+    "high_priority": true,
+    "pressure_independent": true
+  },
+  "source_conflicts": [
+    {
+      "id": "P028-C01",
+      "status": "CONFLICT",
+      "description": "p22/p24 offpage low switch reference 7/38:1; p28 upper panel and p29 physical view show 7/38:1 SB ground and 7/38:2 BL-SB command. Do not alias these terminals or join command to ground."
+    }
+  ],
+  "source_observations": [
+    "7/40 pressure switch pin2 W-SB command, pin1 SB ground (p29 physical labels).",
+    "C154 p28 two fan leads; p16/17 third pin GN-R A/C pressure path is outside this panel.",
+    "Battery positive fused mark with GR below break and R at relay 1A, no fuse ID/rating or location given.",
+    "Motor has GN and R feeds, SB return 31/64; internal speed selection not drawn. No direct electrical tie between motor GN/R leads inferred.",
+    "No ignition switch in fan power path; possible operation with key off if request sink available; key-off ECU strategy and pressure switch behavior not specified.",
+    "No diode/suppression symbol drawn in relay; absence in schematic not proof of physical absence."
+  ],
+  "unresolved_items": [
+    "Fused feed exact fuse rating, physical location, wire gauge, source impedance and thermal limits",
+    "Fan motor actual current, inrush, speed, internal winding/resistor topology, back-EMF and coast time",
+    "Relay coil resistance, contact resistance/rating, suppression, switching overlap/dead time and fault states",
+    "7/38 and 7/40 opening/closing pressure and hysteresis, ECU temperature thresholds, request driver behavior",
+    "31/64 physical point continuity and dynamic ground drop; variant actual fitment",
+    "p22/p24 low switch terminal conflict; independent annotated coverage proof not completed"
+  ],
+  "next": {
+    "printed_page": 29
+  },
+  "runtime_changes": false,
+  "vehicle_connection_approved": false
+}
