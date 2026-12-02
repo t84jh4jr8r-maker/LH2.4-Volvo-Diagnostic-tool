@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "source_repo": "https://github.com/redblockpowered/lh-jetronic",
+  "source_commit": "18cd59919784a22df038236d8d6df50f1b328944",
+  "xdf_path": "lh-2.4/Volvo 935 MrJaybeeze v27.xdf",
+  "xdf_blob_sha": "2923491dddf12cb7b368c612a32321c4d29ed1a3",
+  "images": [
+    {
+      "path": "lh-2.4/0280000935_v1010205_chks77AD.bin",
+      "git_blob_sha": "df5476943aad1b10d5e6dbbfb39481c0417544c5",
+      "size": 32768,
+      "branch_candidate_offset": 7763
+    },
+    {
+      "path": "lh-2.4/0280000935_v1010307_chks742D.bin",
+      "git_blob_sha": "ffcf6d3391e204ebe4ebbae21a2fe3ecc61170d7",
+      "size": 32768,
+      "branch_candidate_offset": 7765
+    }
+  ],
+  "observations": {
+    "different_byte_count": 9702,
+    "wot_flag_offset": 14329,
+    "both_flag_zero": true,
+    "wot_adder_offset": 15572,
+    "wot_adder_length": 17,
+    "both_adder_all_zero": true,
+    "secondary_offset": 25906,
+    "secondary_length": 17,
+    "both_secondary_all_zero": true,
+    "dtc_table_offset": 14472,
+    "dtc_table_comparison_span": 75,
+    "dtc_table_equal": true,
+    "dtc_flags_offset": 14542,
+    "dtc_flags_length": 16,
+    "dtc_flags_equal": true,
+    "dtc_213_triplet_present": true,
+    "branch_reads_flag_and_skips_bit_test_when_zero": true
+  },
+  "status": {
+    "raw_observations": "CONFIRMED for the two repository images only",
+    "semantic_mapping": "UNVERIFIED community XDF and partial static disassembly",
+    "physical_pin_to_bit": "UNVERIFIED",
+    "as_built_vehicle_firmware": "UNVERIFIED",
+    "vehicle_verified": false
+  },
+  "restrictions": "No ROM images, raw tables or original disassembly bytes redistributed; reproduce locally from caller-provided images."
+}

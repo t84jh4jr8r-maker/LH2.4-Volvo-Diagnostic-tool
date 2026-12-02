@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "target": {
+    "year": 1994,
+    "engine": "B230FB",
+    "transmission": "AW",
+    "lh": "0280000935",
+    "ezk": "0227400175"
+  },
+  "scope": "offline research only",
+  "vehicle_connection_approved": false,
+  "part": {
+    "bosch": "0280120325",
+    "volvo": "3517068",
+    "type": "mechanical dual contact switch",
+    "target_status": "UNVERIFIED"
+  },
+  "channels": {
+    "idle_lh": {
+      "pin": 2,
+      "reference_pin": 5,
+      "net": "idle_shared",
+      "target_status": "UNVERIFIED"
+    },
+    "idle_ezk": {
+      "pin": 7,
+      "reference_pin": 20,
+      "net": "idle_shared",
+      "target_status": "UNVERIFIED"
+    },
+    "wot_lh": {
+      "pin": 3,
+      "reference_pin": 5,
+      "net": "wot_candidate",
+      "target_status": "UNVERIFIED"
+    }
+  },
+  "reference": {
+    "vst_threshold_v": 1.2,
+    "open_voltage_v_approx": 12,
+    "closed_voltage_v_approx": 0,
+    "high_reference_min_v": 10,
+    "source": "Volvo TP32053/1 EA/EB printed pp.17–19 and historical control-module tables",
+    "target_status": "UNVERIFIED",
+    "equality": "indeterminate"
+  },
+  "policy": {
+    "wot_missing_fault_enabled": false,
+    "wot_contact_observation": "optional; physical path unverified",
+    "dtc_213_missing_fault_enabled": false,
+    "dtm2_333_missing_fault_enabled": false,
+    "other_engine_profiles": "do not activate by hardware similarity",
+    "status": "provisional conservative policy"
+  },
+  "hardware": {
+    "source_resistance_ohm": null,
+    "channel_input_impedance_target_ohm": 10000000,
+    "shared_channel_count": 2,
+    "perturbation_target_v": 0.05,
+    "assumed_source_resistance_range_ohm": [
+      2000,
+      15000
+    ],
+    "assumed_voltage_v": 16,
+    "status": "CALCULATED",
+    "max_leakage_a": null,
+    "input_capacitance_f": null,
+    "bandwidth_hz": null,
+    "transient_range_v": null,
+    "unpowered_behavior": "UNVERIFIED",
+    "fault_behavior": "UNVERIFIED",
+    "connection": "DNP until approved"
+  }
+}
