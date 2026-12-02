@@ -56,6 +56,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Ground list does not verify installed market variant.",
           "evidence_locator": "printed p21 ground allocation boxes"
+        },
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No actual target market fitment.",
+          "evidence_locator": "printed p22 circuit/illustration review"
         }
       ]
     },
@@ -225,6 +232,21 @@
           "rationale": "31/10 lists distribution unit ground rail; no shield or equipotential assumption.",
           "evidence_locator": "printed p21 ground allocation boxes",
           "origin_review_commit": "d2405768403b9c4b194873022a3cf07f4b6da827"
+        },
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "31/32,31/33 ECU/MAF ground and 31/1 oxygen heater return, 31/2 OBD A8 return drawn; shield termination and physical impedance not established.",
+          "evidence_locator": "N06–N08,N11,N14,N16",
+          "origin_review_commit": "224cfb7f78406e81dbdaef4de01167ae4ebbfbb5"
+        },
+        {
+          "source_page": 23,
+          "source_revision": "TP3904202-P023-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Page does not establish exact deferred claim; retain prior status.",
+          "evidence_locator": "printed p23 circuit/illustration review"
         }
       ]
     },
@@ -316,6 +338,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No target installed fitment evidence",
           "evidence_locator": "p13 lower C3 table; diesel upper section excluded"
+        },
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Page does not establish exact deferred claim; retain prior status.",
+          "evidence_locator": "printed p22 circuit/illustration review"
+        },
+        {
+          "source_page": 23,
+          "source_revision": "TP3904202-P023-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Page does not establish exact deferred claim; retain prior status.",
+          "evidence_locator": "printed p23 circuit/illustration review"
         }
       ]
     },
@@ -453,7 +489,15 @@
       ],
       "requirement": "Line-by-line evidence",
       "status": "OPEN",
-      "reviews": []
+      "reviews": [
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No independent exhaustive source-image coverage verification.",
+          "evidence_locator": "printed p22 circuit/illustration review"
+        }
+      ]
     },
     {
       "id": "P005-D01",
@@ -469,7 +513,15 @@
       ],
       "requirement": "Actual fitment",
       "status": "OPEN",
-      "reviews": []
+      "reviews": [
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No measured or installed fuse verification.",
+          "evidence_locator": "printed p22 circuit/illustration review"
+        }
+      ]
     },
     {
       "id": "P005-D02",
@@ -508,6 +560,14 @@
           "rationale": "31/10 lists main pump and multiple electrical loads; 31/9 heated seats and 31/13 rear loads. No load current inferred.",
           "evidence_locator": "printed p21 ground allocation boxes",
           "origin_review_commit": "950d064eacca56ef62a77ce6e4053b22d7f11492"
+        },
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "F1 output feeds LH4 and 2/23:1; 2/23:3 feeds main pump and fuse11 input; fuse11 downstream feeds primer and HO2S heater. No current or fuse rating inferred from schematic.",
+          "evidence_locator": "N01,N03,N04",
+          "origin_review_commit": "ab6921ef159e0aff893654726942090ac5a14fc1"
         }
       ]
     },
@@ -607,6 +667,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No switch resistance or transient measurements.",
           "evidence_locator": "printed p21 ground allocation boxes"
+        },
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No quantitative contact resistance, switching timing or transient data.",
+          "evidence_locator": "printed p22 circuit/illustration review"
+        },
+        {
+          "source_page": 23,
+          "source_revision": "TP3904202-P023-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No quantitative contact resistance, switching timing or transient data.",
+          "evidence_locator": "printed p23 circuit/illustration review"
         }
       ]
     },
@@ -637,8 +711,24 @@
         "2/38"
       ],
       "requirement": "Relay schematic and specifications",
-      "status": "OPEN",
-      "reviews": []
+      "status": "PARTIAL",
+      "reviews": [
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "2/12 coil 2–1 and contact 4–3, 2/23 coil 2–4 and contact 1–3 drawn; part number, ratings, suppression behavior and physical measurement pending.",
+          "evidence_locator": "N02,N03",
+          "origin_review_commit": "ab7d2c734b8e1ca0784ed903dc14a9711cfdf87a"
+        },
+        {
+          "source_page": 23,
+          "source_revision": "TP3904202-P023-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Page does not establish exact deferred claim; retain prior status.",
+          "evidence_locator": "printed p23 circuit/illustration review"
+        }
+      ]
     },
     {
       "id": "P006-D03",
@@ -703,6 +793,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Document locations do not establish fitted hardware.",
           "evidence_locator": "printed p21 ground allocation boxes"
+        },
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No installed equipment or physical connector orientation verification.",
+          "evidence_locator": "printed p22 circuit/illustration review"
+        },
+        {
+          "source_page": 23,
+          "source_revision": "TP3904202-P023-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No installed equipment or physical connector orientation verification.",
+          "evidence_locator": "printed p23 circuit/illustration review"
         }
       ]
     },
@@ -833,6 +937,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No installed relay part numbers or socket mapping.",
           "evidence_locator": "printed p21 ground allocation boxes"
+        },
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No part-number or installed socket verification.",
+          "evidence_locator": "printed p22 circuit/illustration review"
+        },
+        {
+          "source_page": 23,
+          "source_revision": "TP3904202-P023-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No part-number or installed socket verification.",
+          "evidence_locator": "printed p23 circuit/illustration review"
         }
       ]
     },
@@ -861,8 +979,24 @@
         "2/8"
       ],
       "requirement": "Circuit and measured/spec behavior",
-      "status": "OPEN",
-      "reviews": []
+      "status": "PARTIAL",
+      "reviews": [
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "2/23 fuel pump relay coil 2–4 with suppression diode drawn, contact 1–3; physical behavior/rating not established.",
+          "evidence_locator": "N03",
+          "origin_review_commit": "ac015dc97634b1a7e464e308d46fb6c769e32081"
+        },
+        {
+          "source_page": 23,
+          "source_revision": "TP3904202-P023-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Page does not establish exact deferred claim; retain prior status.",
+          "evidence_locator": "printed p23 circuit/illustration review"
+        }
+      ]
     },
     {
       "id": "P007-D03",
@@ -918,8 +1052,25 @@
         "2/23"
       ],
       "requirement": "Variant-specific paths",
-      "status": "OPEN",
-      "reviews": []
+      "status": "PARTIAL",
+      "reviews": [
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "2/23 is shown in NA LH circuit; do not merge 2/13 alternative from turbo or other systems. Target fitted part number unverified.",
+          "evidence_locator": "N01,N03",
+          "origin_review_commit": "ac015dc97634b1a7e464e308d46fb6c769e32081"
+        },
+        {
+          "source_page": 23,
+          "source_revision": "TP3904202-P023-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "p23 physical distribution unit highlights 2/23; corroborates p22 only due inconsistent heading.",
+          "evidence_locator": "distribution unit panel",
+          "origin_review_commit": "ac015dc97634b1a7e464e308d46fb6c769e32081"
+        }
+      ]
     },
     {
       "id": "P007-D06",
@@ -987,6 +1138,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Illustrations do not prove actual body/market equipment.",
           "evidence_locator": "printed p21 ground allocation boxes"
+        },
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Page does not establish exact deferred claim; retain prior status.",
+          "evidence_locator": "printed p22 circuit/illustration review"
+        },
+        {
+          "source_page": 23,
+          "source_revision": "TP3904202-P023-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Page does not establish exact deferred claim; retain prior status.",
+          "evidence_locator": "printed p23 circuit/illustration review"
         }
       ]
     },
@@ -1112,6 +1277,22 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Ground allocation does not establish wire gauge/shield or harness routing.",
           "evidence_locator": "printed p21 ground allocation boxes"
+        },
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "C102, C93, C105/C123, C300, C50/C137 and C154 circuit endpoints mapped; wire gauge and actual harness routing not established.",
+          "evidence_locator": "N03,N04,N08,N10,N14,N16",
+          "origin_review_commit": "3670d43e3d354cac803af1205c4b4d23f0786009"
+        },
+        {
+          "source_page": 23,
+          "source_revision": "TP3904202-P023-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "p23 physical drawings identify these harness connectors and ECU/bridge locations; source heading conflict and installed routing remain open.",
+          "evidence_locator": "connector and vehicle illustrations",
+          "origin_review_commit": "3670d43e3d354cac803af1205c4b4d23f0786009"
         }
       ]
     },
@@ -1188,6 +1369,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Other connector drawings do not establish C1 viewing side or installed continuity.",
           "evidence_locator": "printed p19 connector tables"
+        },
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No actual C1 viewing side or continuity.",
+          "evidence_locator": "printed p22 circuit/illustration review"
+        },
+        {
+          "source_page": 23,
+          "source_revision": "TP3904202-P023-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No actual C1 viewing side or continuity.",
+          "evidence_locator": "printed p23 circuit/illustration review"
         }
       ]
     },
@@ -1204,7 +1399,22 @@
       ],
       "requirement": "Actual cavity population",
       "status": "OPEN",
-      "reviews": []
+      "reviews": [
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No actual cavity population.",
+          "evidence_locator": "printed p22 circuit/illustration review"
+        },
+        {
+          "source_page": 23,
+          "source_revision": "TP3904202-P023-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No actual cavity population.",
+          "evidence_locator": "printed p23 circuit/illustration review"
+        }
+      ]
     },
     {
       "id": "P009-D03",
@@ -1242,6 +1452,22 @@
           "rationale": "31/13 LH primer pump vs 31/10 main pump/fuel gauge; exact body variant and C1 pin roles open.",
           "evidence_locator": "printed p21 ground allocation boxes",
           "origin_review_commit": "0eb723694367e93397756e96457037c1827a722e"
+        },
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "C1:17 P from fuse11 to C93:1 primer pump; C1:9/16 sender-specific roles not established. Rear return C93:4 SB to 31/11 or 31/13.",
+          "evidence_locator": "N04",
+          "origin_review_commit": "e8be2703a5d6217e307f34d89dc0e4dd039eb5d6"
+        },
+        {
+          "source_page": 23,
+          "source_revision": "TP3904202-P023-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "C1:17 P and C93:1 P/:4 SB illustrated; corroboration only given heading conflict.",
+          "evidence_locator": "C1/C93 panels",
+          "origin_review_commit": "e8be2703a5d6217e307f34d89dc0e4dd039eb5d6"
         }
       ]
     },
@@ -1273,6 +1499,20 @@
           "rationale": "31/6 speedometer ground allocation; no evidence either C1 sensor wire directly grounds there.",
           "evidence_locator": "printed p20 ground allocation boxes",
           "origin_review_commit": "0eb723694367e93397756e96457037c1827a722e"
+        },
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No separate C1 speedometer sensor route.",
+          "evidence_locator": "printed p22 circuit/illustration review"
+        },
+        {
+          "source_page": 23,
+          "source_revision": "TP3904202-P023-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No separate C1 speedometer sensor route.",
+          "evidence_locator": "printed p23 circuit/illustration review"
         }
       ]
     },
@@ -1349,6 +1589,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No explicit C1:24 BN-GR ground ID in source.",
           "evidence_locator": "printed p21 ground allocation boxes"
+        },
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No C1:24 ground identity.",
+          "evidence_locator": "printed p22 circuit/illustration review"
+        },
+        {
+          "source_page": 23,
+          "source_revision": "TP3904202-P023-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No C1:24 ground identity.",
+          "evidence_locator": "printed p23 circuit/illustration review"
         }
       ]
     },
@@ -1419,6 +1673,20 @@
           "rationale": "31/10 power windows and 31/9 heated seats listed; no current or C1 continuity verified.",
           "evidence_locator": "printed p21 ground allocation boxes",
           "origin_review_commit": "0eb723694367e93397756e96457037c1827a722e"
+        },
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No C1 rear heater/window trace.",
+          "evidence_locator": "printed p22 circuit/illustration review"
+        },
+        {
+          "source_page": 23,
+          "source_revision": "TP3904202-P023-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No C1 rear heater/window trace.",
+          "evidence_locator": "printed p23 circuit/illustration review"
         }
       ]
     },
@@ -1473,6 +1741,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Door connector data do not establish C1 row variants.",
           "evidence_locator": "printed p18 connector tables"
+        },
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No C1 multi-function rear body variants resolved.",
+          "evidence_locator": "printed p22 circuit/illustration review"
+        },
+        {
+          "source_page": 23,
+          "source_revision": "TP3904202-P023-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No C1 multi-function rear body variants resolved.",
+          "evidence_locator": "printed p23 circuit/illustration review"
         }
       ]
     },
@@ -1489,8 +1771,24 @@
         "C1"
       ],
       "requirement": "Review any later explicit C1 occurrence and physical requirements",
-      "status": "OPEN",
-      "reviews": []
+      "status": "PARTIAL",
+      "reviews": [
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "C1:17 P is primer pump feed via C93:1. No voltage/current/physical probing permission.",
+          "evidence_locator": "N04",
+          "origin_review_commit": "e8be2703a5d6217e307f34d89dc0e4dd039eb5d6"
+        },
+        {
+          "source_page": 23,
+          "source_revision": "TP3904202-P023-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Page does not establish exact deferred claim; retain prior status.",
+          "evidence_locator": "printed p23 circuit/illustration review"
+        }
+      ]
     },
     {
       "id": "P010-D01",
@@ -1531,6 +1829,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No new C2 profile or actual connector orientation evidence.",
           "evidence_locator": "printed p19 connector tables"
+        },
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No REX-I profile merger permitted; viewing orientation remains unverified.",
+          "evidence_locator": "printed p22 circuit/illustration review"
+        },
+        {
+          "source_page": 23,
+          "source_revision": "TP3904202-P023-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No REX-I profile merger permitted; viewing orientation remains unverified.",
+          "evidence_locator": "printed p23 circuit/illustration review"
         }
       ]
     },
@@ -1575,6 +1887,22 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Diesel-specific upper section intentionally excluded",
           "evidence_locator": "p13 lower C3 table; diesel upper section excluded"
+        },
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "p22 draws C3:7 BN B+ to fuse1; RSR2 and RSR4 red branches share B+; C3:9 BL-Y to 2/23:2, not 2/12:2. Turbo C2:10 remains excluded from NA. Prior assumption C3:7 and C2:10 as interchangeable branches not promoted.",
+          "evidence_locator": "N01–N03",
+          "origin_review_commit": "2d437de746103f3ef7dcd8b1400ac5761852a64e"
+        },
+        {
+          "source_page": 23,
+          "source_revision": "TP3904202-P023-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "p23 C3:7 BN and C3:9 BL-Y lead colors corroborate p22; title/content conflict means not independent proof.",
+          "evidence_locator": "C3 lead illustration",
+          "origin_review_commit": "2d437de746103f3ef7dcd8b1400ac5761852a64e"
         }
       ]
     },
@@ -1599,8 +1927,25 @@
         "C2"
       ],
       "requirement": "Resolve colors and branch identities without guessing",
-      "status": "OPEN",
-      "reviews": []
+      "status": "PARTIAL",
+      "reviews": [
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "C2:25 GN-W is drawn in NA LH diagnostic route; C2:9 second BN not resolved.",
+          "evidence_locator": "N11",
+          "origin_review_commit": "e906baa11ea5f5abff2a12b098b51edf1874c50f"
+        },
+        {
+          "source_page": 23,
+          "source_revision": "TP3904202-P023-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "C2:25 GN-W illustrated; corroboration only.",
+          "evidence_locator": "C2 lead panel",
+          "origin_review_commit": "e906baa11ea5f5abff2a12b098b51edf1874c50f"
+        }
+      ]
     },
     {
       "id": "P011-D02",
@@ -1648,6 +1993,20 @@
           "rationale": "C54:4 fuel/ignition ECT pos.1 complements C51:7 pos.2; C2 ordinary ECT path remains separately unverified.",
           "evidence_locator": "printed p17 in-scope connector tables",
           "origin_review_commit": "f500860ab227291977fa139e102f44815b7f1b5d"
+        },
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No new explicit C2:20/21 instrument sender route on these pages; 7/16 engine management ECT separately covered by P014-D01.",
+          "evidence_locator": "printed p22 circuit/illustration review"
+        },
+        {
+          "source_page": 23,
+          "source_revision": "TP3904202-P023-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No new explicit C2:20/21 instrument sender route on these pages; 7/16 engine management ECT separately covered by P014-D01.",
+          "evidence_locator": "printed p23 circuit/illustration review"
         }
       ]
     },
@@ -1681,6 +2040,21 @@
           "rationale": "C51:4/5 and C132:1/2 match selected source labels; exact circuit and levels unverified",
           "evidence_locator": "p14 C50/C51/C132 profile tables",
           "origin_review_commit": "6371e7bfeadda56a25974d7d40b151b6163b75e2"
+        },
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "C2:24 P leads to 17/1:1 on start request branch; AW inhibition and D+ pending.",
+          "evidence_locator": "N12",
+          "origin_review_commit": "e906baa11ea5f5abff2a12b098b51edf1874c50f"
+        },
+        {
+          "source_page": 23,
+          "source_revision": "TP3904202-P023-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Page does not establish exact deferred claim; retain prior status.",
+          "evidence_locator": "printed p23 circuit/illustration review"
         }
       ]
     },
@@ -1711,6 +2085,21 @@
           "rationale": "31/2 lists OBD data link connector; individual socket terminals and protocol not established.",
           "evidence_locator": "printed p20 ground allocation boxes",
           "origin_review_commit": "6fc96b4b12d9db11c96f9e16e3160245917671fa"
+        },
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "LH12 GN-W via C3:24 and C2:25 to A2, A8 SB to 31/2, A4 BL ignition branch. C2:28 BL and EZK6 linked to same branch; no high-speed protocol inferred.",
+          "evidence_locator": "N11",
+          "origin_review_commit": "e906baa11ea5f5abff2a12b098b51edf1874c50f"
+        },
+        {
+          "source_page": 23,
+          "source_revision": "TP3904202-P023-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Page does not establish exact deferred claim; retain prior status.",
+          "evidence_locator": "printed p23 circuit/illustration review"
         }
       ]
     },
@@ -1734,8 +2123,24 @@
         "C2"
       ],
       "requirement": "Preserve explicit conditional functions and unresolved color assignment",
-      "status": "OPEN",
-      "reviews": []
+      "status": "PARTIAL",
+      "reviews": [
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "C2:50 BL-BN PAIR feed is B230FD-only; C2:32/33 not resolved.",
+          "evidence_locator": "N13",
+          "origin_review_commit": "e906baa11ea5f5abff2a12b098b51edf1874c50f"
+        },
+        {
+          "source_page": 23,
+          "source_revision": "TP3904202-P023-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Page does not establish exact deferred claim; retain prior status.",
+          "evidence_locator": "printed p23 circuit/illustration review"
+        }
+      ]
     },
     {
       "id": "P011-D06",
@@ -1751,7 +2156,22 @@
       ],
       "requirement": "Physical verification only; dash not proof of vacant cavity",
       "status": "OPEN",
-      "reviews": []
+      "reviews": [
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No actual C2 physical continuity.",
+          "evidence_locator": "printed p22 circuit/illustration review"
+        },
+        {
+          "source_page": 23,
+          "source_revision": "TP3904202-P023-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No actual C2 physical continuity.",
+          "evidence_locator": "printed p23 circuit/illustration review"
+        }
+      ]
     },
     {
       "id": "P012-D01",
@@ -1774,7 +2194,7 @@
         "RSR"
       ],
       "requirement": "Resolve source labels and distinct wires; never join B+ and switched supply by text alone.",
-      "status": "PARTIAL",
+      "status": "CONFLICT",
       "reviews": [
         {
           "source_page": 13,
@@ -1790,6 +2210,21 @@
           "rationale": "31/1 and 31/2 both list RSR parenthetically; no resolution of C3 terminal 2 conflict.",
           "evidence_locator": "printed p20 ground allocation boxes",
           "origin_review_commit": "0bc04103afd353d8e16b773528d84fd0fa3a2f40"
+        },
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R0",
+          "outcome": "CONFLICT",
+          "rationale": "Direct conflict: C3:9 connects 2/23:2 fuel pump relay; RSR2 and 4 are fed B+ by red wiring. C3:7 is BN B+ to F1, not a proven RSR2 pin-to-pin conductor. Block old merged topology.",
+          "evidence_locator": "N01–N03",
+          "origin_review_commit": "763022a544e4f1c606079af3c40c64cf249c0220"
+        },
+        {
+          "source_page": 23,
+          "source_revision": "TP3904202-P023-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Page does not establish exact deferred claim; retain prior status.",
+          "evidence_locator": "printed p23 circuit/illustration review"
         }
       ]
     },
@@ -1813,7 +2248,7 @@
         "OBD"
       ],
       "requirement": "Trace variant-specific endpoints and record signal direction only with source.",
-      "status": "OPEN",
+      "status": "PARTIAL",
       "reviews": [
         {
           "source_page": 13,
@@ -1828,6 +2263,21 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No C3 LH12/LH30 topology on ground allocation sheet.",
           "evidence_locator": "printed p20 ground allocation boxes"
+        },
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "NA LH12 via C3:24 and C2:25 to A2; LH30 via C3:5 P-W start request. C3:6 not drawn on LH page, compare EZK p34.",
+          "evidence_locator": "N11,N12",
+          "origin_review_commit": "763022a544e4f1c606079af3c40c64cf249c0220"
+        },
+        {
+          "source_page": 23,
+          "source_revision": "TP3904202-P023-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Page does not establish exact deferred claim; retain prior status.",
+          "evidence_locator": "printed p23 circuit/illustration review"
         }
       ]
     },
@@ -1867,6 +2317,22 @@
           "rationale": "Row 30 lower comparison only BL-SB; do not override petrol multiple color list",
           "evidence_locator": "p13 lower C3 table; diesel upper section excluded",
           "origin_review_commit": "b27af88980738df55fcb8c179a5b3f946a28bbc4"
+        },
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "C3:12 W to fuse1 output in NA diagram; BN alternative not established. C3:30 and market options remain open.",
+          "evidence_locator": "N01",
+          "origin_review_commit": "763022a544e4f1c606079af3c40c64cf249c0220"
+        },
+        {
+          "source_page": 23,
+          "source_revision": "TP3904202-P023-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "C3:12 W and :15 W-SB illustrated; heading conflict prevents independent profile confirmation.",
+          "evidence_locator": "C3 lead illustration",
+          "origin_review_commit": "763022a544e4f1c606079af3c40c64cf249c0220"
         }
       ]
     },
@@ -1891,6 +2357,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No actual target connector orientation or continuity",
           "evidence_locator": "p13 lower C3 table; diesel upper section excluded"
+        },
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No C3 viewing-side or physical safety verification.",
+          "evidence_locator": "printed p22 circuit/illustration review"
+        },
+        {
+          "source_page": 23,
+          "source_revision": "TP3904202-P023-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No C3 viewing-side or physical safety verification.",
+          "evidence_locator": "printed p23 circuit/illustration review"
         }
       ]
     },
@@ -1958,6 +2438,21 @@
           "rationale": "31/1 lists HO2S pre-heating; no direct C3 continuity or heater current established.",
           "evidence_locator": "printed p20 ground allocation boxes",
           "origin_review_commit": "0bc04103afd353d8e16b773528d84fd0fa3a2f40"
+        },
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "LH9/MAF5 and C3:9 relay coil supply branch share RSR3 switched supply; IAC and injector branch shown at C55:6 GN-R. HO2S heater via F11 C3:8. C54:3 table link remains unresolved.",
+          "evidence_locator": "N02,N04,N05,N08",
+          "origin_review_commit": "763022a544e4f1c606079af3c40c64cf249c0220"
+        },
+        {
+          "source_page": 23,
+          "source_revision": "TP3904202-P023-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Page does not establish exact deferred claim; retain prior status.",
+          "evidence_locator": "printed p23 circuit/illustration review"
         }
       ]
     },
@@ -2003,6 +2498,21 @@
           "rationale": "C54:4 fuel/ignition ECT pos.1 complements C51:7 pos.2; ordinary ECT separate.",
           "evidence_locator": "printed p17 in-scope connector tables",
           "origin_review_commit": "20b050c972155f5adfd7b99be1e51278e921bcc5"
+        },
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "7/16:1 GR-W via C54:4 to LH13; :2 R-SB via C51:7 to EZK2, two elements drawn with case ground. Cluster sender not on this page.",
+          "evidence_locator": "N06",
+          "origin_review_commit": "1f6b39da33c9fdcdee71d13a788bf7b64147fa6c"
+        },
+        {
+          "source_page": 23,
+          "source_revision": "TP3904202-P023-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Page does not establish exact deferred claim; retain prior status.",
+          "evidence_locator": "printed p23 circuit/illustration review"
         }
       ]
     },
@@ -2075,6 +2585,21 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No explicit C51 EZK20 or C132 shield/ground endpoint evidence.",
           "evidence_locator": "printed p21 ground allocation boxes"
+        },
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "MAF1 BN to 31/33 and LH17/TPS return to 31/32; C132 MAF cavity conflict; EZK20 and knock shielding not established.",
+          "evidence_locator": "N07,N08,N14",
+          "origin_review_commit": "1f6b39da33c9fdcdee71d13a788bf7b64147fa6c"
+        },
+        {
+          "source_page": 23,
+          "source_revision": "TP3904202-P023-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Page does not establish exact deferred claim; retain prior status.",
+          "evidence_locator": "printed p23 circuit/illustration review"
         }
       ]
     },
@@ -2113,6 +2638,21 @@
           "rationale": "C55 explicitly 8-pin; p14 NA C50:6 says 4-pin. p17 gives reciprocal C55:3/C50:6 for B200/230G; source discrepancy preserved.",
           "evidence_locator": "printed p17 in-scope connector tables",
           "origin_review_commit": "20b050c972155f5adfd7b99be1e51278e921bcc5"
+        },
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "C50:6 to C55:3 Y-W and LH23, B200/230G only. No pin count correction from this schematic.",
+          "evidence_locator": "N08",
+          "origin_review_commit": "1f6b39da33c9fdcdee71d13a788bf7b64147fa6c"
+        },
+        {
+          "source_page": 23,
+          "source_revision": "TP3904202-P023-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Page does not establish exact deferred claim; retain prior status.",
+          "evidence_locator": "printed p23 circuit/illustration review"
         }
       ]
     },
@@ -2136,8 +2676,24 @@
         "EGR"
       ],
       "requirement": "Use in-scope LH/EZK document evidence, preserve variants; physical claims require measurement.",
-      "status": "OPEN",
-      "reviews": []
+      "status": "PARTIAL",
+      "reviews": [
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "PAIR B230FD C132:8 shown; no confirmation of EGR row 3/4 in p14.",
+          "evidence_locator": "N13",
+          "origin_review_commit": "1f6b39da33c9fdcdee71d13a788bf7b64147fa6c"
+        },
+        {
+          "source_page": 23,
+          "source_revision": "TP3904202-P023-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Page does not establish exact deferred claim; retain prior status.",
+          "evidence_locator": "printed p23 circuit/illustration review"
+        }
+      ]
     },
     {
       "id": "P014-D05",
@@ -2164,7 +2720,7 @@
         "C132"
       ],
       "requirement": "Use in-scope LH/EZK document evidence, preserve variants; physical claims require measurement.",
-      "status": "PARTIAL",
+      "status": "CONFLICT",
       "reviews": [
         {
           "source_page": 16,
@@ -2181,6 +2737,22 @@
           "rationale": "C55 ICM/EZK8 via C50:7; p17 NA C137 reciprocates C50:2–5; preserve distinct turbo paths.",
           "evidence_locator": "printed p17 in-scope connector tables",
           "origin_review_commit": "20b050c972155f5adfd7b99be1e51278e921bcc5"
+        },
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R0",
+          "outcome": "CONFLICT",
+          "rationale": "MAF2–5 via C50:2–5/C137:1–4 corroborated. MAF1 BN through C132:4 conflicts with p14 C132:5; block both as runtime pin assignments.",
+          "evidence_locator": "N08",
+          "origin_review_commit": "1f6b39da33c9fdcdee71d13a788bf7b64147fa6c"
+        },
+        {
+          "source_page": 23,
+          "source_revision": "TP3904202-P023-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "Physical C132 lead explicitly BN at 4, C50/C137 colors corroborated; title/content conflict retained. Does not independently prove installed cavity.",
+          "evidence_locator": "C132/C50/C137 panels",
+          "origin_review_commit": "1f6b39da33c9fdcdee71d13a788bf7b64147fa6c"
         }
       ]
     },
@@ -2214,6 +2786,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No actual continuity, electrical limits or fitted orientation.",
           "evidence_locator": "printed p17 in-scope connector tables"
+        },
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No physical electrical limits or continuity.",
+          "evidence_locator": "printed p22 circuit/illustration review"
+        },
+        {
+          "source_page": 23,
+          "source_revision": "TP3904202-P023-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No physical electrical limits or continuity.",
+          "evidence_locator": "printed p23 circuit/illustration review"
         }
       ]
     },
@@ -2239,7 +2825,22 @@
       ],
       "requirement": "Use in-scope document topology; no physical measurement or runtime approval inferred.",
       "status": "OPEN",
-      "reviews": []
+      "reviews": [
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "NA schematic does not establish turbo-specific circuit.",
+          "evidence_locator": "printed p22 circuit/illustration review"
+        },
+        {
+          "source_page": 23,
+          "source_revision": "TP3904202-P023-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "NA schematic does not establish turbo-specific circuit.",
+          "evidence_locator": "printed p23 circuit/illustration review"
+        }
+      ]
     },
     {
       "id": "P016-D02",
@@ -2270,6 +2871,20 @@
           "rationale": "31/1 and 31/2 list fan pressure sensors parenthetically; target variant open.",
           "evidence_locator": "printed p20 ground allocation boxes",
           "origin_review_commit": "257c6c5c8e0d620ff9cc7370658d990bf93d8871"
+        },
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "NA schematic does not establish turbo-specific circuit.",
+          "evidence_locator": "printed p22 circuit/illustration review"
+        },
+        {
+          "source_page": 23,
+          "source_revision": "TP3904202-P023-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "NA schematic does not establish turbo-specific circuit.",
+          "evidence_locator": "printed p23 circuit/illustration review"
         }
       ]
     },
@@ -2293,8 +2908,25 @@
         "C137"
       ],
       "requirement": "Use in-scope document topology; no physical measurement or runtime approval inferred.",
-      "status": "OPEN",
-      "reviews": []
+      "status": "CONFLICT",
+      "reviews": [
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R0",
+          "outcome": "CONFLICT",
+          "rationale": "C54:1 IAC2 via LH33, C54:4 ECT1 via LH13, C54:6 LH17 ground, C54:7/8 TPS, C55:2 EZK8/LH25, C55:4 B230FD PAIR, C137 MAF2–5 corroborated. C54:3 IAC1 not drawn in this route; direct shared injector/IAC supply shown. Keep conflict open.",
+          "evidence_locator": "N05–N08,N13",
+          "origin_review_commit": "8529704abbef7dd7f377d505cfd75d53f17d5331"
+        },
+        {
+          "source_page": 23,
+          "source_revision": "TP3904202-P023-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "C54/55/C137 color drawings match tables; C54:3 BL-Y exists in illustration but no exact circuit endpoint corroborated. Source heading conflict retained.",
+          "evidence_locator": "C54/C55/C137 panels",
+          "origin_review_commit": "8529704abbef7dd7f377d505cfd75d53f17d5331"
+        }
+      ]
     },
     {
       "id": "P017-D02",
@@ -2327,6 +2959,22 @@
           "rationale": "Both front grounds list fan pressure sensors; cannot infer both fitted or substitute for motor ground.",
           "evidence_locator": "printed p20 ground allocation boxes",
           "origin_review_commit": "e872a7378534354e0d829b3d4466ac2b0642e0cc"
+        },
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "LH10 BL-SB via C154:1 to 2/11B:1 and 7/38:1; LH11 W-SB via C154:2 to 2/11B:2 and 7/40:2. C154:3 connects LH14 and A/C clutch branch with 7/41:2. Active polarity and fan motor power pending p28.",
+          "evidence_locator": "N09,N10",
+          "origin_review_commit": "8529704abbef7dd7f377d505cfd75d53f17d5331"
+        },
+        {
+          "source_page": 23,
+          "source_revision": "TP3904202-P023-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "C154 three colors corroborate p17, not active states or motor current.",
+          "evidence_locator": "C154 panel",
+          "origin_review_commit": "8529704abbef7dd7f377d505cfd75d53f17d5331"
         }
       ]
     },
@@ -2347,7 +2995,22 @@
       ],
       "requirement": "Use in-scope document topology; no physical measurement or runtime approval inferred.",
       "status": "OPEN",
-      "reviews": []
+      "reviews": [
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No installed options, actual continuity or orientation.",
+          "evidence_locator": "printed p22 circuit/illustration review"
+        },
+        {
+          "source_page": 23,
+          "source_revision": "TP3904202-P023-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No installed options, actual continuity or orientation.",
+          "evidence_locator": "printed p23 circuit/illustration review"
+        }
+      ]
     },
     {
       "id": "P018-D01",
@@ -2487,8 +3150,24 @@
         "31/2"
       ],
       "requirement": "Resolve exact diagram paths and variants; physical continuity, currents and safe connection require separate evidence.",
-      "status": "OPEN",
-      "reviews": []
+      "status": "PARTIAL",
+      "reviews": [
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "p22 RSR coil and contact use B+ and LH21; no direct case-ground RSR path drawn here. O2 heater return 31/1 and OBD return 31/2 explicit; pressure switch ground unresolved.",
+          "evidence_locator": "N02,N11,N16",
+          "origin_review_commit": "5cbbecaa07d3e0431d9c494517f3890b0c3fa38b"
+        },
+        {
+          "source_page": 23,
+          "source_revision": "TP3904202-P023-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Page does not establish exact deferred claim; retain prior status.",
+          "evidence_locator": "printed p23 circuit/illustration review"
+        }
+      ]
     },
     {
       "id": "P020-D02",
@@ -2556,7 +3235,7 @@
         "31/13"
       ],
       "requirement": "Resolve exact diagram paths and variants; physical continuity, currents and safe connection require separate evidence.",
-      "status": "OPEN",
+      "status": "PARTIAL",
       "reviews": [
         {
           "source_page": 21,
@@ -2564,6 +3243,22 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "31/13 rear point and primer pump documented but exact body variant not established; p20 already notes p21 comparison.",
           "evidence_locator": "p21 31/13 box"
+        },
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "Primer pump C93:4 SB to 31/11 or 31/13 shown; actual body assignment pending.",
+          "evidence_locator": "N04",
+          "origin_review_commit": "5cbbecaa07d3e0431d9c494517f3890b0c3fa38b"
+        },
+        {
+          "source_page": 23,
+          "source_revision": "TP3904202-P023-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "31/11 and 31/13 rear physical drawings corroborate p22 alternative ground IDs, not fitted body choice.",
+          "evidence_locator": "31/11 and 31/13 panels",
+          "origin_review_commit": "5cbbecaa07d3e0431d9c494517f3890b0c3fa38b"
         }
       ]
     },
@@ -2598,8 +3293,25 @@
         "31/31"
       ],
       "requirement": "Resolve exact diagram paths and variants; physical continuity, currents and safe connection require separate evidence.",
-      "status": "OPEN",
-      "reviews": []
+      "status": "PARTIAL",
+      "reviews": [
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "6/31 main pump return through C102:1 SB to 31/31 then 31/10; other loads not proven to share individual conductor.",
+          "evidence_locator": "N03",
+          "origin_review_commit": "481683dd7340bc3621e4212196019bbf17be818b"
+        },
+        {
+          "source_page": 23,
+          "source_revision": "TP3904202-P023-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "C102:1 SB/2 P, 6/31 location and 31/31/31/10 physical illustrations corroborate p22, not physical resistance.",
+          "evidence_locator": "C102 and ground panels",
+          "origin_review_commit": "481683dd7340bc3621e4212196019bbf17be818b"
+        }
+      ]
     },
     {
       "id": "P021-D02",
@@ -2642,6 +3354,263 @@
         "31/13"
       ],
       "requirement": "Resolve exact diagram paths and variants; physical continuity, currents and safe connection require separate evidence.",
+      "status": "PARTIAL",
+      "reviews": [
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "6/33-1 primer pump C93:4 SB to 31/11 or 31/13; body variant unselected.",
+          "evidence_locator": "N04",
+          "origin_review_commit": "481683dd7340bc3621e4212196019bbf17be818b"
+        },
+        {
+          "source_page": 23,
+          "source_revision": "TP3904202-P023-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "C93:4 SB and 31/13 illustration corroborate alternative, not installed body.",
+          "evidence_locator": "C93 and 31/13 panels",
+          "origin_review_commit": "481683dd7340bc3621e4212196019bbf17be818b"
+        }
+      ]
+    },
+    {
+      "id": "P022-D01",
+      "origin_page": 22,
+      "issue": "Independent exhaustive visual segment inventory and canonical executable edge model; p22 R0 is functional chains only",
+      "trigger_pages": [],
+      "external_triggers": [
+        "FINAL_TOPOLOGY"
+      ],
+      "watch_terms": [
+        "4/23",
+        "netlist"
+      ],
+      "requirement": "Verify against in-scope original evidence, preserve conflicts and block runtime use until separately approved.",
+      "status": "OPEN",
+      "reviews": []
+    },
+    {
+      "id": "P022-D02",
+      "origin_page": 22,
+      "issue": "C300 oxygen sensor connector exact signal, heater and BN/GN variant branch",
+      "trigger_pages": [
+        23,
+        24,
+        25
+      ],
+      "external_triggers": [
+        "SERVICE_SPEC",
+        "BENCH"
+      ],
+      "watch_terms": [
+        "C300",
+        "7/15"
+      ],
+      "requirement": "Verify against in-scope original evidence, preserve conflicts and block runtime use until separately approved.",
+      "status": "OPEN",
+      "reviews": [
+        {
+          "source_page": 23,
+          "source_revision": "TP3904202-P023-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C300 illustrated P1/SB2/GN4 harness vs W1/W2/SB4 sensor and BN marking; exact mapping unresolved.",
+          "evidence_locator": "C300 panel"
+        }
+      ]
+    },
+    {
+      "id": "P022-D03",
+      "origin_page": 22,
+      "issue": "C105/C123 AUTO bridge exact terminals and ECU19/29 configuration states",
+      "trigger_pages": [
+        23,
+        24,
+        25
+      ],
+      "external_triggers": [
+        "SERVICE_SPEC",
+        "BENCH"
+      ],
+      "watch_terms": [
+        "C105",
+        "C123",
+        "18/1",
+        "18/2"
+      ],
+      "requirement": "Verify against in-scope original evidence, preserve conflicts and block runtime use until separately approved.",
+      "status": "OPEN",
+      "reviews": [
+        {
+          "source_page": 23,
+          "source_revision": "TP3904202-P023-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C105/C123 bridge assemblies illustrated but closure states not stated.",
+          "evidence_locator": "4/23 and bridge panel"
+        }
+      ]
+    },
+    {
+      "id": "P022-D04",
+      "origin_page": 22,
+      "issue": "F12/F13 ignition supply and F11 numbered terminals; main and primer pump separation",
+      "trigger_pages": [
+        23,
+        24,
+        25,
+        40,
+        41
+      ],
+      "external_triggers": [
+        "BENCH"
+      ],
+      "watch_terms": [
+        "11/11",
+        "11/12",
+        "11/13",
+        "2/23"
+      ],
+      "requirement": "Verify against in-scope original evidence, preserve conflicts and block runtime use until separately approved.",
+      "status": "OPEN",
+      "reviews": [
+        {
+          "source_page": 23,
+          "source_revision": "TP3904202-P023-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Fuse colors and C102/C93 physical drawings corroborate selected observations, exact numbered terminals pending.",
+          "evidence_locator": "distribution unit and pump connector panels"
+        }
+      ]
+    },
+    {
+      "id": "P022-D05",
+      "origin_page": 22,
+      "issue": "D1 variant and LH15 offpage 4/6:23 or 4/40:9",
+      "trigger_pages": [
+        24,
+        25,
+        130,
+        131,
+        134,
+        135
+      ],
+      "external_triggers": [
+        "VEHICLE"
+      ],
+      "watch_terms": [
+        "D1",
+        "4/40",
+        "4/6"
+      ],
+      "requirement": "Verify against in-scope original evidence, preserve conflicts and block runtime use until separately approved.",
+      "status": "OPEN",
+      "reviews": []
+    },
+    {
+      "id": "P022-D06",
+      "origin_page": 22,
+      "issue": "RSR/FPR coil driver polarity, suppression, current, contact resistance, dynamic timing and fitted part numbers",
+      "trigger_pages": [
+        24,
+        25,
+        28,
+        29,
+        34,
+        35
+      ],
+      "external_triggers": [
+        "SERVICE_SPEC",
+        "BENCH",
+        "VEHICLE"
+      ],
+      "watch_terms": [
+        "2/12",
+        "2/23"
+      ],
+      "requirement": "Verify against in-scope original evidence, preserve conflicts and block runtime use until separately approved.",
+      "status": "OPEN",
+      "reviews": []
+    },
+    {
+      "id": "P022-D07",
+      "origin_page": 22,
+      "issue": "Fan pressure/ECU shared command path, actual state, protection and current",
+      "trigger_pages": [
+        28,
+        29,
+        158,
+        159,
+        160,
+        161
+      ],
+      "external_triggers": [
+        "BENCH",
+        "VEHICLE"
+      ],
+      "watch_terms": [
+        "2/11",
+        "C154"
+      ],
+      "requirement": "Verify against in-scope original evidence, preserve conflicts and block runtime use until separately approved.",
+      "status": "OPEN",
+      "reviews": []
+    },
+    {
+      "id": "P022-D08",
+      "origin_page": 22,
+      "issue": "LH/EZK signal semantics and instrument/offpage endpoints; no protocol inferred",
+      "trigger_pages": [
+        34,
+        35,
+        98,
+        99,
+        114,
+        115
+      ],
+      "external_triggers": [
+        "SERVICE_SPEC",
+        "BENCH"
+      ],
+      "watch_terms": [
+        "4/10",
+        "4/23",
+        "17/11"
+      ],
+      "requirement": "Verify against in-scope original evidence, preserve conflicts and block runtime use until separately approved.",
+      "status": "OPEN",
+      "reviews": []
+    },
+    {
+      "id": "P023-D01",
+      "origin_page": 23,
+      "issue": "Printed heading Regina vs LH component illustration conflict; alternate edition/source index needed",
+      "trigger_pages": [],
+      "external_triggers": [
+        "SERVICE_SPEC",
+        "FINAL_DOCUMENT"
+      ],
+      "watch_terms": [
+        "Regina",
+        "4/23"
+      ],
+      "requirement": "Verify against in-scope original evidence, preserve conflicts and block runtime use until separately approved.",
+      "status": "OPEN",
+      "reviews": []
+    },
+    {
+      "id": "P023-D02",
+      "origin_page": 23,
+      "issue": "Physical illustration does not establish mating-side orientation or installed connector pin map",
+      "trigger_pages": [],
+      "external_triggers": [
+        "BENCH",
+        "VEHICLE"
+      ],
+      "watch_terms": [
+        "C132",
+        "C300"
+      ],
+      "requirement": "Verify against in-scope original evidence, preserve conflicts and block runtime use until separately approved.",
       "status": "OPEN",
       "reviews": []
     }
