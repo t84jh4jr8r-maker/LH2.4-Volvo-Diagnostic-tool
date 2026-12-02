@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "record_id": "TP3904202-P011-R0",
+  "record_id": "TP3904202-P011-R1",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -1627,6 +1627,24 @@
         52,
         53
       ]
+    }
+  ],
+  "deferred_reaudit": [
+    {
+      "id": "P011-D02",
+      "source_page": 14,
+      "source_revision": "TP3904202-P014-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "evidence_locator": "p14 C51:1,7,8",
+      "finding": "C51:1 Y-W and :8 Y-SB ordinary ECT labels correspond in color/function to C2:20/21. C51:7 R-SB explicitly ECT fuel/ignition pos.2. Do not assert direct continuity or assign the first pair to cluster until p22/34/114."
+    },
+    {
+      "id": "P011-D03",
+      "source_page": 14,
+      "source_revision": "TP3904202-P014-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "evidence_locator": "p14 C51:4,5 and C132:1,2",
+      "finding": "C51:4 R D+ and :5 BL-GN starter50 match C2 table labels; C132:1 R-W coil1 and :2 amplifier ground identified. Intermediate topology and physical levels remain unverified."
     }
   ]
 }
