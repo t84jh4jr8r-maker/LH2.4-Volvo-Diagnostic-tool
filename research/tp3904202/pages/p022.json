@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "record_id": "TP3904202-P022-R1",
+  "record_id": "TP3904202-P022-R2",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -924,6 +924,12 @@
     {
       "id": "P022-C03",
       "description": "p17 C54:3 IAC1 listed vs p22 IAC1 supplied at injector junction; exact alternate path pending."
+    },
+    {
+      "id": "P028-C01",
+      "status": "CONFLICT",
+      "description": "Raw p22 7/38:1 BL-SB offpage reference is inconsistent with dedicated p28/p29 7/38:2 BL-SB command and 7/38:1 SB ground. Prevent terminal aliasing and electrical net merge.",
+      "runtime_enabled": false
     }
   ],
   "unresolved_items": [
@@ -969,6 +975,30 @@
       "outcome": "PARTIAL_EVIDENCE",
       "finding": "C300 illustrated same three labeled leads each side and BN marking; dashed variant mapping unresolved.",
       "evidence_locator": "C300 panel"
+    },
+    {
+      "id": "P022-D07",
+      "source_page": 28,
+      "finding": "Dedicated p28 confirms LH10/11 via C154:1/2 to 2/11:1B/2B. Pressure switches are parallel low-side requests; high relay NC feeds low coil. 7/38:1 offpage reference conflicts with p28/p29 command pin2.",
+      "source_revision": "TP3904202-P028-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "evidence_locator": "p28 LH cooling fan schematic/physical panel"
+    },
+    {
+      "id": "P022-D07",
+      "source_page": 29,
+      "finding": "Physical 7/38:1 SB ground, :2 BL-SB command; 7/40:1 SB ground, :2 W-SB command. A/B/C relay connectors corroborate p28.",
+      "source_revision": "TP3904202-P029-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "evidence_locator": "p29 LH cooling fan schematic/physical panel"
+    },
+    {
+      "id": "P022-D08",
+      "source_page": 28,
+      "finding": "Shared active-low request nets establish circuit function, not individual ECU driver state or actual fan operation.",
+      "source_revision": "TP3904202-P028-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "evidence_locator": "p28 LH cooling fan schematic/physical panel"
     }
   ]
 }
