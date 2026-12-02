@@ -275,6 +275,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Turbo ground endpoints shown, but no shield termination or measured ground impedance resolution.",
           "evidence_locator": "printed p25 physical illustrations"
+        },
+        {
+          "source_page": 28,
+          "source_revision": "TP3904202-P028-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Motor return and pressure return are separate; no actual shield or impedance verification.",
+          "evidence_locator": "printed p28 LH upper schematic"
+        },
+        {
+          "source_page": 29,
+          "source_revision": "TP3904202-P029-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Motor return and pressure return are separate; no actual shield or impedance verification.",
+          "evidence_locator": "printed p29 LH/common physical panels"
         }
       ]
     },
@@ -569,6 +583,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No fitted fuse value verification.",
           "evidence_locator": "printed p24 turbo schematic"
+        },
+        {
+          "source_page": 28,
+          "source_revision": "TP3904202-P028-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No fuse rating or fitted fuse values stated.",
+          "evidence_locator": "printed p28 LH upper schematic"
         }
       ]
     },
@@ -625,6 +646,14 @@
           "rationale": "Turbo 2/13:5 feeds F11 input/main pump and separate C3:8 HO2S branch; unlike NA F11 output heater. No inferred fuse rating/current.",
           "evidence_locator": "T05",
           "origin_review_commit": "125ed2ab84192c2059d9114a4ce4117add8b0a01"
+        },
+        {
+          "source_page": 28,
+          "source_revision": "TP3904202-P028-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "Fan has dedicated B+ feed in p28, no numbered fuse association proven. Battery feed/return shared upstream may affect other loads; magnitude unmeasured.",
+          "evidence_locator": "printed p28 LH fan upper schematic",
+          "origin_review_commit": "4db263a41e8522d660d0727e68da3c394bf437e7"
         }
       ]
     },
@@ -659,6 +688,21 @@
           "rationale": "Both front ground points list low/high fan pressure sensors parenthetically; variant selection and motor protection pending.",
           "evidence_locator": "printed p20 ground allocation boxes",
           "origin_review_commit": "950d064eacca56ef62a77ce6e4053b22d7f11492"
+        },
+        {
+          "source_page": 28,
+          "source_revision": "TP3904202-P028-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "p28 battery-positive dedicated fused lead GR to splice, R to 2/11:1A; no fuse number/rating shown. 6/29 motor returns via 31/64, not pressure-switch ground. Main fuse value remains unverified.",
+          "evidence_locator": "printed p28 LH fan upper schematic",
+          "origin_review_commit": "4db263a41e8522d660d0727e68da3c394bf437e7"
+        },
+        {
+          "source_page": 29,
+          "source_revision": "TP3904202-P029-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p29 physical view does not state the exact fused feed rating.",
+          "evidence_locator": "printed p29 LH/common physical panels"
         }
       ]
     },
@@ -813,6 +857,21 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No exact deferred claim resolved by this page; prior state retained.",
           "evidence_locator": "printed p25 physical illustrations"
+        },
+        {
+          "source_page": 28,
+          "source_revision": "TP3904202-P028-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "2/11 internal high relay NC feeds low coil; high relay coil supplied directly from 1A. 1B/2B low-side request nodes, 1C/2C outputs. Contact rating/timing/suppression not specified.",
+          "evidence_locator": "printed p28 LH fan upper schematic",
+          "origin_review_commit": "307f3715243a0aa8d1f22a16cd4f3229e98eec5d"
+        },
+        {
+          "source_page": 29,
+          "source_revision": "TP3904202-P029-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p29 connector labels do not establish relay part number, electrical ratings or timing.",
+          "evidence_locator": "printed p29 LH/common physical panels"
         }
       ]
     },
@@ -907,6 +966,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No fitted hardware or orientation verification.",
           "evidence_locator": "printed p25 physical illustrations"
+        },
+        {
+          "source_page": 28,
+          "source_revision": "TP3904202-P028-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No actual installed hardware verification.",
+          "evidence_locator": "printed p28 LH upper schematic"
         }
       ]
     },
@@ -1065,6 +1131,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No fitted relay part number or measured socket verification.",
           "evidence_locator": "printed p25 physical illustrations"
+        },
+        {
+          "source_page": 28,
+          "source_revision": "TP3904202-P028-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No fitted relay part number or central relay socket verification.",
+          "evidence_locator": "printed p28 LH upper schematic"
         }
       ]
     },
@@ -1214,6 +1287,20 @@
           "rationale": "Distribution illustration marks 2/13, corroborating turbo diagram.",
           "evidence_locator": "distribution panel",
           "origin_review_commit": "2f5c63d8228a4adcec8e019b6b67052cd33c5bfc"
+        },
+        {
+          "source_page": 26,
+          "source_revision": "TP3904202-P026-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Regina-only source deliberately excluded by owner scope; no target topology derived.",
+          "evidence_locator": "printed p26 Regina scope exclusion"
+        },
+        {
+          "source_page": 27,
+          "source_revision": "TP3904202-P027-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Regina-only source deliberately excluded by owner scope; no target topology derived.",
+          "evidence_locator": "printed p27 Regina scope exclusion"
         }
       ]
     },
@@ -1311,6 +1398,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No target body/market selection.",
           "evidence_locator": "printed p25 physical illustrations"
+        },
+        {
+          "source_page": 29,
+          "source_revision": "TP3904202-P029-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No actual target body/market verification.",
+          "evidence_locator": "printed p29 LH/common physical panels"
         }
       ]
     },
@@ -1468,6 +1562,21 @@
           "rationale": "Physical routing and connector panels added for turbo, not actual fitted harness proof.",
           "evidence_locator": "vehicle/engine panels",
           "origin_review_commit": "e8a07bc660c48a276f42bc663f54a96c09b703cf"
+        },
+        {
+          "source_page": 28,
+          "source_revision": "TP3904202-P028-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p28 schematic not evidence of actual wire gauge, shield or physical harness geometry.",
+          "evidence_locator": "printed p28 LH upper schematic"
+        },
+        {
+          "source_page": 29,
+          "source_revision": "TP3904202-P029-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "p29 physical panels identify relay A/B/C connectors, C154 and 31/64 location callout; exact harness gauge/keying/actual routing unknown.",
+          "evidence_locator": "printed p29 LH fan physical panel",
+          "origin_review_commit": "76489dabe5c8706c469ef04bfd1078b5d279c630"
         }
       ]
     },
@@ -1572,6 +1681,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No C1 mating-side convention or actual continuity.",
           "evidence_locator": "printed p25 physical illustrations"
+        },
+        {
+          "source_page": 29,
+          "source_revision": "TP3904202-P029-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No C1 mating-side or physical continuity evidence.",
+          "evidence_locator": "printed p29 LH/common physical panels"
         }
       ]
     },
@@ -1616,6 +1732,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No actual cavity population.",
           "evidence_locator": "printed p25 physical illustrations"
+        },
+        {
+          "source_page": 29,
+          "source_revision": "TP3904202-P029-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No C1 fitted cavity evidence.",
+          "evidence_locator": "printed p29 LH/common physical panels"
         }
       ]
     },
@@ -1687,6 +1810,27 @@
           "rationale": "C1:17 and C93:1/:4 color drawings corroborate turbo path.",
           "evidence_locator": "C1/C93 panels",
           "origin_review_commit": "cb498464e1504a1302a7572854707c7d6306a36a"
+        },
+        {
+          "source_page": 26,
+          "source_revision": "TP3904202-P026-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Regina-only source deliberately excluded by owner scope; no target topology derived.",
+          "evidence_locator": "printed p26 Regina scope exclusion"
+        },
+        {
+          "source_page": 27,
+          "source_revision": "TP3904202-P027-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Regina-only source deliberately excluded by owner scope; no target topology derived.",
+          "evidence_locator": "printed p27 Regina scope exclusion"
+        },
+        {
+          "source_page": 29,
+          "source_revision": "TP3904202-P029-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No C1 fuel sender/pump trace on fan page.",
+          "evidence_locator": "printed p29 LH/common physical panels"
         }
       ]
     },
@@ -1746,6 +1890,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No C1 speedometer path.",
           "evidence_locator": "printed p25 physical illustrations"
+        },
+        {
+          "source_page": 29,
+          "source_revision": "TP3904202-P029-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No C1 speedometer trace.",
+          "evidence_locator": "printed p29 LH/common physical panels"
         }
       ]
     },
@@ -1850,6 +2001,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No C1:24 ground identity.",
           "evidence_locator": "printed p25 physical illustrations"
+        },
+        {
+          "source_page": 28,
+          "source_revision": "TP3904202-P028-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No C1:24 ground identity.",
+          "evidence_locator": "printed p28 LH upper schematic"
+        },
+        {
+          "source_page": 29,
+          "source_revision": "TP3904202-P029-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No C1:24 ground identity.",
+          "evidence_locator": "printed p29 LH/common physical panels"
         }
       ]
     },
@@ -1948,6 +2113,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No rear heater/window load measurement or path.",
           "evidence_locator": "printed p25 physical illustrations"
+        },
+        {
+          "source_page": 29,
+          "source_revision": "TP3904202-P029-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No rear window/heater path or current.",
+          "evidence_locator": "printed p29 LH/common physical panels"
         }
       ]
     },
@@ -2030,6 +2202,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No C1 multifunction body variation resolution.",
           "evidence_locator": "printed p25 physical illustrations"
+        },
+        {
+          "source_page": 29,
+          "source_revision": "TP3904202-P029-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No C1 rear body variants.",
+          "evidence_locator": "printed p29 LH/common physical panels"
         }
       ]
     },
@@ -2077,6 +2256,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No exact deferred claim resolved by this page; prior state retained.",
           "evidence_locator": "printed p25 physical illustrations"
+        },
+        {
+          "source_page": 29,
+          "source_revision": "TP3904202-P029-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No C1 endpoint or load evidence.",
+          "evidence_locator": "printed p29 LH/common physical panels"
         }
       ]
     },
@@ -2648,6 +2834,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No exact deferred claim resolved by this page; prior state retained.",
           "evidence_locator": "printed p25 physical illustrations"
+        },
+        {
+          "source_page": 28,
+          "source_revision": "TP3904202-P028-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Fan relay is not RSR; C3 ambiguity not resolved.",
+          "evidence_locator": "printed p28 LH upper schematic"
+        },
+        {
+          "source_page": 29,
+          "source_revision": "TP3904202-P029-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Fan relay is not RSR; C3 ambiguity not resolved.",
+          "evidence_locator": "printed p29 LH/common physical panels"
         }
       ]
     },
@@ -2786,6 +2986,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No NA C3:12/30 color variants or market conditions resolved.",
           "evidence_locator": "printed p25 physical illustrations"
+        },
+        {
+          "source_page": 26,
+          "source_revision": "TP3904202-P026-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Regina-only source deliberately excluded by owner scope; no target topology derived.",
+          "evidence_locator": "printed p26 Regina scope exclusion"
+        },
+        {
+          "source_page": 27,
+          "source_revision": "TP3904202-P027-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Regina-only source deliberately excluded by owner scope; no target topology derived.",
+          "evidence_locator": "printed p27 Regina scope exclusion"
         }
       ]
     },
@@ -2935,6 +3149,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No exact deferred claim resolved by this page; prior state retained.",
           "evidence_locator": "printed p25 physical illustrations"
+        },
+        {
+          "source_page": 26,
+          "source_revision": "TP3904202-P026-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Regina-only source deliberately excluded by owner scope; no target topology derived.",
+          "evidence_locator": "printed p26 Regina scope exclusion"
+        },
+        {
+          "source_page": 27,
+          "source_revision": "TP3904202-P027-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Regina-only source deliberately excluded by owner scope; no target topology derived.",
+          "evidence_locator": "printed p27 Regina scope exclusion"
         }
       ]
     },
@@ -3110,6 +3338,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No NA EZK20/knock shield route established.",
           "evidence_locator": "printed p25 physical illustrations"
+        },
+        {
+          "source_page": 28,
+          "source_revision": "TP3904202-P028-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No C51 EZK20 or C132 shield/ground trace.",
+          "evidence_locator": "printed p28 LH upper schematic"
+        },
+        {
+          "source_page": 29,
+          "source_revision": "TP3904202-P029-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No C51 EZK20 or C132 shield/ground trace.",
+          "evidence_locator": "printed p29 LH/common physical panels"
         }
       ]
     },
@@ -3483,6 +3725,22 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No exact deferred claim resolved by this page; prior state retained.",
           "evidence_locator": "printed p25 physical illustrations"
+        },
+        {
+          "source_page": 28,
+          "source_revision": "TP3904202-P028-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "Turbo pressure-switch returns 31/2; command 7/38:2 BL-SB and 7/40:2 W-SB. p24 offpage 7/38:1 conflicts; do not connect command to ground unconditionally. High coil NC interlock cuts low coil feed.",
+          "evidence_locator": "printed p28 LH fan upper schematic",
+          "origin_review_commit": "37baada7d7f658db26acc59a9a85c46847b117ae"
+        },
+        {
+          "source_page": 29,
+          "source_revision": "TP3904202-P029-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "Physical C154:1/2 colors and relay B1/B2, C1/C2 corroborated; 7/38:2 BL-SB / :1 SB confirmed in illustration.",
+          "evidence_locator": "printed p29 LH fan physical panel",
+          "origin_review_commit": "37baada7d7f658db26acc59a9a85c46847b117ae"
         }
       ]
     },
@@ -3601,6 +3859,22 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Turbo fan layout is a comparison only; NA motor/polarity verification awaits p28.",
           "evidence_locator": "printed p25 physical illustrations"
+        },
+        {
+          "source_page": 28,
+          "source_revision": "TP3904202-P028-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "NA pressure-switch return 31/1; separate motor 31/64. p22 7/38:1 offpage conflicts with dedicated p28 switch pin2. High-priority relay model documented; no physical thresholds.",
+          "evidence_locator": "printed p28 LH fan upper schematic",
+          "origin_review_commit": "1409ee213313f19958ef9eff0f1a35fa7ffbaf4e"
+        },
+        {
+          "source_page": 29,
+          "source_revision": "TP3904202-P029-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "Physical C154:1/2 and relay connectors match p28; 7/38 and 7/40 command pin2, ground pin1.",
+          "evidence_locator": "printed p29 LH fan physical panel",
+          "origin_review_commit": "1409ee213313f19958ef9eff0f1a35fa7ffbaf4e"
         }
       ]
     },
@@ -3649,6 +3923,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No actual fitted options/orientation.",
           "evidence_locator": "printed p25 physical illustrations"
+        },
+        {
+          "source_page": 28,
+          "source_revision": "TP3904202-P028-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No physical connector orientation or electrical limits established.",
+          "evidence_locator": "printed p28 LH upper schematic"
+        },
+        {
+          "source_page": 29,
+          "source_revision": "TP3904202-P029-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No physical connector orientation or electrical limits established.",
+          "evidence_locator": "printed p29 LH/common physical panels"
         }
       ]
     },
@@ -3820,6 +4108,21 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Turbo RSR1 ground 31/2 documented in p24, but overall variant set and fan/ABS ground selection remain open; no change of prior NA path.",
           "evidence_locator": "printed p25 physical illustrations"
+        },
+        {
+          "source_page": 28,
+          "source_revision": "TP3904202-P028-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "p28 explicitly assigns LH fan pressure switch ground 31/1, turbo B200FT/B230FT/GT 31/2. This resolves fan-pressure ground allocation at document-profile level, not RSR/ABS or fitted continuity.",
+          "evidence_locator": "printed p28 LH fan upper schematic",
+          "origin_review_commit": "ac14e7f7bc8272405ace2686fcc48159ba1ea48d"
+        },
+        {
+          "source_page": 29,
+          "source_revision": "TP3904202-P029-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Physical illustration corroborates alternate ground locations but no fitted continuity or RSR/ABS ground variant closure.",
+          "evidence_locator": "printed p29 LH/common physical panels"
         }
       ]
     },
@@ -4100,6 +4403,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No independent NA exhaustive visual edge proof.",
           "evidence_locator": "printed p25 physical illustrations"
+        },
+        {
+          "source_page": 28,
+          "source_revision": "TP3904202-P028-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Dedicated fan graph is not exhaustive p22 netlist proof.",
+          "evidence_locator": "printed p28 LH upper schematic"
+        },
+        {
+          "source_page": 29,
+          "source_revision": "TP3904202-P029-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Dedicated fan graph is not exhaustive p22 netlist proof.",
+          "evidence_locator": "printed p29 LH/common physical panels"
         }
       ]
     },
@@ -4316,6 +4633,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Physical coil current, driver thresholds and installed part numbers not established.",
           "evidence_locator": "printed p25 physical illustrations"
+        },
+        {
+          "source_page": 28,
+          "source_revision": "TP3904202-P028-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Fan relay is not RSR/FPR; no evidence of their coil or contact characteristics.",
+          "evidence_locator": "printed p28 LH upper schematic"
+        },
+        {
+          "source_page": 29,
+          "source_revision": "TP3904202-P029-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Fan relay is not RSR/FPR; no evidence of their coil or contact characteristics.",
+          "evidence_locator": "printed p29 LH/common physical panels"
         }
       ]
     },
@@ -4340,7 +4671,7 @@
         "C154"
       ],
       "requirement": "Verify against in-scope original evidence, preserve conflicts and block runtime use until separately approved.",
-      "status": "OPEN",
+      "status": "PARTIAL",
       "reviews": [
         {
           "source_page": 24,
@@ -4355,6 +4686,22 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No fan motor current/protection or request polarity established.",
           "evidence_locator": "printed p25 physical illustrations"
+        },
+        {
+          "source_page": 28,
+          "source_revision": "TP3904202-P028-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "Dedicated p28 confirms LH10/11 via C154:1/2 to 2/11:1B/2B. Pressure switches are parallel low-side requests; high relay NC feeds low coil. 7/38:1 offpage reference conflicts with p28/p29 command pin2.",
+          "evidence_locator": "p28 LH cooling fan schematic/physical panel",
+          "origin_review_commit": "1534455923fc2fd832ef002c43782e1d86364b97"
+        },
+        {
+          "source_page": 29,
+          "source_revision": "TP3904202-P029-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "Physical 7/38:1 SB ground, :2 BL-SB command; 7/40:1 SB ground, :2 W-SB command. A/B/C relay connectors corroborate p28.",
+          "evidence_locator": "p29 LH cooling fan schematic/physical panel",
+          "origin_review_commit": "1534455923fc2fd832ef002c43782e1d86364b97"
         }
       ]
     },
@@ -4396,6 +4743,21 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No protocol, signal semantics, or offpage endpoint verification.",
           "evidence_locator": "printed p25 physical illustrations"
+        },
+        {
+          "source_page": 28,
+          "source_revision": "TP3904202-P028-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "Shared active-low request nets establish circuit function, not individual ECU driver state or actual fan operation.",
+          "evidence_locator": "p28 LH cooling fan schematic/physical panel",
+          "origin_review_commit": "1534455923fc2fd832ef002c43782e1d86364b97"
+        },
+        {
+          "source_page": 29,
+          "source_revision": "TP3904202-P029-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No ECU signal semantics or exact driver circuit established by physical panels.",
+          "evidence_locator": "printed p29 LH/common physical panels"
         }
       ]
     },
@@ -4428,6 +4790,34 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Adjacent turbo illustration does not resolve p23 title/content conflict.",
           "evidence_locator": "printed p25 physical illustrations"
+        },
+        {
+          "source_page": 26,
+          "source_revision": "TP3904202-P026-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Regina-only source deliberately excluded by owner scope; no target topology derived.",
+          "evidence_locator": "printed p26 Regina scope exclusion"
+        },
+        {
+          "source_page": 27,
+          "source_revision": "TP3904202-P027-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Regina-only source deliberately excluded by owner scope; no target topology derived.",
+          "evidence_locator": "printed p27 Regina scope exclusion"
+        },
+        {
+          "source_page": 28,
+          "source_revision": "TP3904202-P028-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Dedicated fan drawing does not resolve p23 title conflict.",
+          "evidence_locator": "printed p28 LH upper schematic"
+        },
+        {
+          "source_page": 29,
+          "source_revision": "TP3904202-P029-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Dedicated fan drawing does not resolve p23 title conflict.",
+          "evidence_locator": "printed p29 LH/common physical panels"
         }
       ]
     },
@@ -4476,8 +4866,25 @@
         "netlist"
       ],
       "requirement": "Keep turbo and NA profiles separate; validate quantitative/physical claims independently.",
-      "status": "OPEN",
-      "reviews": []
+      "status": "PARTIAL",
+      "reviews": [
+        {
+          "source_page": 28,
+          "source_revision": "TP3904202-P028-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "7/38:1 offpage reference conflicts with dedicated p28 command terminal 2; raw p24 preserved, mapping blocked.",
+          "evidence_locator": "p28 LH cooling fan schematic/physical panel",
+          "origin_review_commit": "c039e7bf14323bd7b1394795e5d9453dbc717ec6"
+        },
+        {
+          "source_page": 29,
+          "source_revision": "TP3904202-P029-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "Physical view corroborates 7/38:1 SB and :2 BL-SB. Do not use p24 offpage number as verified wiring.",
+          "evidence_locator": "p29 LH cooling fan schematic/physical panel",
+          "origin_review_commit": "c039e7bf14323bd7b1394795e5d9453dbc717ec6"
+        }
+      ]
     },
     {
       "id": "P024-D02",
@@ -4638,8 +5045,239 @@
       "requirement": "Keep turbo and NA profiles separate; validate quantitative/physical claims independently.",
       "status": "OPEN",
       "reviews": []
+    },
+    {
+      "id": "P028-D01",
+      "origin_page": 28,
+      "issue": "7/38 low-pressure switch pin conflict: p22/p24 reference 1 vs p28/p29 physical command 2 and ground 1",
+      "trigger_pages": [
+        29,
+        158,
+        159,
+        160,
+        161
+      ],
+      "external_triggers": [
+        "SERVICE_SPEC",
+        "VEHICLE"
+      ],
+      "watch_terms": [
+        "7/38",
+        "C154"
+      ],
+      "requirement": "Use dedicated LH source and variant-specific physical evidence; no thresholds or hookup permission inferred.",
+      "status": "CONFLICT",
+      "reviews": [
+        {
+          "source_page": 29,
+          "source_revision": "TP3904202-P029-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p29 physical panel supports p28 pin assignment; discrepancy already explicitly captured in p28; p22/p24 reference remains conflicting. No independent edition or actual continuity evidence.",
+          "evidence_locator": "p29 physical panels"
+        }
+      ]
+    },
+    {
+      "id": "P028-D02",
+      "origin_page": 28,
+      "issue": "Dedicated fan fused feed rating, location, gauge and battery path",
+      "trigger_pages": [
+        29,
+        40,
+        41
+      ],
+      "external_triggers": [
+        "SERVICE_SPEC",
+        "BENCH",
+        "VEHICLE"
+      ],
+      "watch_terms": [
+        "2/11",
+        "6/29"
+      ],
+      "requirement": "Use dedicated LH source and variant-specific physical evidence; no thresholds or hookup permission inferred.",
+      "status": "OPEN",
+      "reviews": [
+        {
+          "source_page": 29,
+          "source_revision": "TP3904202-P029-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p29 physical panel reviewed; no additional evidence resolving the exact electrical or physical claim beyond p28 observations.",
+          "evidence_locator": "p29 physical panels"
+        }
+      ]
+    },
+    {
+      "id": "P028-D03",
+      "origin_page": 28,
+      "issue": "Relay 2/11 part number, coil/contact ratings, suppression and switching timing; high-priority interlock physically unverified",
+      "trigger_pages": [
+        29
+      ],
+      "external_triggers": [
+        "SERVICE_SPEC",
+        "BENCH"
+      ],
+      "watch_terms": [
+        "2/11"
+      ],
+      "requirement": "Use dedicated LH source and variant-specific physical evidence; no thresholds or hookup permission inferred.",
+      "status": "OPEN",
+      "reviews": [
+        {
+          "source_page": 29,
+          "source_revision": "TP3904202-P029-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p29 physical panel reviewed; no additional evidence resolving the exact electrical or physical claim beyond p28 observations.",
+          "evidence_locator": "p29 physical panels"
+        }
+      ]
+    },
+    {
+      "id": "P028-D04",
+      "origin_page": 28,
+      "issue": "Fan motor internal speed topology, inrush, loaded current, speed, back-EMF and thermal limits",
+      "trigger_pages": [
+        29
+      ],
+      "external_triggers": [
+        "SERVICE_SPEC",
+        "BENCH"
+      ],
+      "watch_terms": [
+        "6/29"
+      ],
+      "requirement": "Use dedicated LH source and variant-specific physical evidence; no thresholds or hookup permission inferred.",
+      "status": "OPEN",
+      "reviews": [
+        {
+          "source_page": 29,
+          "source_revision": "TP3904202-P029-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p29 physical panel reviewed; no additional evidence resolving the exact electrical or physical claim beyond p28 observations.",
+          "evidence_locator": "p29 physical panels"
+        }
+      ]
+    },
+    {
+      "id": "P028-D05",
+      "origin_page": 28,
+      "issue": "Pressure switch thresholds and hysteresis; LH thermal control strategy and key-off behavior",
+      "trigger_pages": [
+        29,
+        158,
+        159,
+        160,
+        161
+      ],
+      "external_triggers": [
+        "SERVICE_SPEC",
+        "BENCH",
+        "VEHICLE"
+      ],
+      "watch_terms": [
+        "7/38",
+        "7/40"
+      ],
+      "requirement": "Use dedicated LH source and variant-specific physical evidence; no thresholds or hookup permission inferred.",
+      "status": "OPEN",
+      "reviews": [
+        {
+          "source_page": 29,
+          "source_revision": "TP3904202-P029-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p29 physical panel reviewed; no additional evidence resolving the exact electrical or physical claim beyond p28 observations.",
+          "evidence_locator": "p29 physical panels"
+        }
+      ]
+    },
+    {
+      "id": "P028-D06",
+      "origin_page": 28,
+      "issue": "31/64 motor return geometry, dynamic drop and separate pressure ground",
+      "trigger_pages": [
+        29,
+        40,
+        41
+      ],
+      "external_triggers": [
+        "BENCH",
+        "VEHICLE"
+      ],
+      "watch_terms": [
+        "31/64"
+      ],
+      "requirement": "Use dedicated LH source and variant-specific physical evidence; no thresholds or hookup permission inferred.",
+      "status": "OPEN",
+      "reviews": [
+        {
+          "source_page": 29,
+          "source_revision": "TP3904202-P029-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p29 physical panel reviewed; no additional evidence resolving the exact electrical or physical claim beyond p28 observations.",
+          "evidence_locator": "p29 physical panels"
+        }
+      ]
+    },
+    {
+      "id": "P028-D07",
+      "origin_page": 28,
+      "issue": "Shared ECU/pressure request observability, diagnostic fault discrimination and synchronized voltage/current/rotation evidence",
+      "trigger_pages": [],
+      "external_triggers": [
+        "BENCH",
+        "VEHICLE"
+      ],
+      "watch_terms": [
+        "2/11",
+        "C154"
+      ],
+      "requirement": "Use dedicated LH source and variant-specific physical evidence; no thresholds or hookup permission inferred.",
+      "status": "OPEN",
+      "reviews": []
+    },
+    {
+      "id": "P028-D08",
+      "origin_page": 28,
+      "issue": "Independent annotated visual completeness review of 29 manually transcribed fan edges",
+      "trigger_pages": [],
+      "external_triggers": [
+        "FINAL_TOPOLOGY"
+      ],
+      "watch_terms": [
+        "2/11",
+        "netlist"
+      ],
+      "requirement": "Use dedicated LH source and variant-specific physical evidence; no thresholds or hookup permission inferred.",
+      "status": "OPEN",
+      "reviews": []
+    },
+    {
+      "id": "P029-D01",
+      "origin_page": 29,
+      "issue": "Actual relay housing, connector orientation, bracket location, pressure switch markings and fitted hardware",
+      "trigger_pages": [],
+      "external_triggers": [
+        "VEHICLE",
+        "SERVICE_SPEC"
+      ],
+      "watch_terms": [
+        "2/11",
+        "7/38",
+        "7/40"
+      ],
+      "requirement": "Use dedicated LH source and variant-specific physical evidence; no thresholds or hookup permission inferred.",
+      "status": "OPEN",
+      "reviews": []
     }
   ],
   "scope_reference": "scope.json",
-  "scope_note": "Existing excluded-profile historical notes are retained as evidence provenance, but excluded-only circuits do not create target topology; future reviews use B230 LH/EZK or shared-body evidence only."
+  "scope_note": "Existing excluded-profile historical notes are retained as evidence provenance, but excluded-only circuits do not create target topology; future reviews use B230 LH/EZK or shared-body evidence only.",
+  "fan_audit_reference": {
+    "path": "fan_diagnostic_audit.json",
+    "commit": "7700b38c3716458175c29a028f6aff9e991001a7",
+    "status": "CALCULATED",
+    "cases": 64,
+    "physical_validation": false
+  }
 }
