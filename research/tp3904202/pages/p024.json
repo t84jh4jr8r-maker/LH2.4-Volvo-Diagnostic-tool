@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "record_id": "TP3904202-P024-R1",
+  "record_id": "TP3904202-P024-R2",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -610,6 +610,30 @@
       "source_revision": "TP3904202-P029-R0",
       "outcome": "PARTIAL_EVIDENCE",
       "evidence_locator": "p29 LH cooling fan schematic/physical panel"
+    },
+    {
+      "id": "P024-D02",
+      "source_page": 36,
+      "source_revision": "TP3904202-P036-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "p36 enlarged relay resolves printed terminal aliases 3=30,4=86/1,1=87/1,6=85,2=86/2,5=87/2. p24 raw trace retained; physical relay state timing and ratings still open.",
+      "evidence_locator": "Z02"
+    },
+    {
+      "id": "P024-D03",
+      "source_page": 36,
+      "source_revision": "TP3904202-P036-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "RSR3 GR to junction branching 20/15:2 and BL C132:5 coil15 confirmed. RSR2 BL-Y via C2:33 to 2/13:6, RSR1 to 31/2. Resistor values/current unverified.",
+      "evidence_locator": "Z02,Z03"
+    },
+    {
+      "id": "P024-D06",
+      "source_page": 36,
+      "source_revision": "TP3904202-P036-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "Turbo p36 shows only OR and SB TPS leads; p24 high-output R-W branch remains separately conditional.",
+      "evidence_locator": "Z08"
     }
   ],
   "source_conflicts": [
@@ -619,5 +643,18 @@
       "description": "Raw p24 7/38:1 BL-SB offpage reference is inconsistent with dedicated p28/p29 7/38:2 BL-SB command and 7/38:1 SB ground. Prevent terminal aliasing and electrical net merge.",
       "runtime_enabled": false
     }
-  ]
+  ],
+  "relay_terminal_alias_evidence": {
+    "source": "printed p36 2/13 enlarged schematic",
+    "status": "DOCUMENT_OBSERVATION",
+    "aliases": {
+      "1": "87/1",
+      "2": "86/2",
+      "3": "30",
+      "4": "86/1",
+      "5": "87/2",
+      "6": "85"
+    },
+    "physical_verified": false
+  }
 }
