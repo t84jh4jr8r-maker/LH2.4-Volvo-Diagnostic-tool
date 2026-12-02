@@ -373,6 +373,13 @@
           "evidence_locator": "p10 heading, connector diagram and 53-row table",
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Starter terminal 50 label, no switch resistance, thresholds or transient information."
+        },
+        {
+          "source_page": 11,
+          "source_revision": "TP3904202-P011-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C2 pin 1 starter terminal 50 only; no contact resistance, thresholds or crank transients.",
+          "evidence_locator": "p11 row 1"
         }
       ]
     },
@@ -420,7 +427,15 @@
       ],
       "requirement": "Vehicle confirmation",
       "status": "OPEN",
-      "reviews": []
+      "reviews": [
+        {
+          "source_page": 11,
+          "source_revision": "TP3904202-P011-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Engine options and relay references in connector table do not establish installed equipment or physical orientation.",
+          "evidence_locator": "p11 columns and rows 9–10"
+        }
+      ]
     },
     {
       "id": "P006-D04",
@@ -460,6 +475,13 @@
           "evidence_locator": "p10 heading, connector diagram and 53-row table",
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Starter terminal 50 label, no AW inhibitor path or crankshaft rotation evidence."
+        },
+        {
+          "source_page": 11,
+          "source_revision": "TP3904202-P011-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C2 pin 1 starter request identified but no AW inhibitor path or actual crank rotation.",
+          "evidence_locator": "p11 row 1"
         }
       ]
     },
@@ -486,7 +508,15 @@
       ],
       "requirement": "Circuit and actual hardware",
       "status": "OPEN",
-      "reviews": []
+      "reviews": [
+        {
+          "source_page": 11,
+          "source_revision": "TP3904202-P011-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p11 turbo-specific engine bay relay references do not establish target installed central relay part numbers or socket pinout.",
+          "evidence_locator": "p11 rows 10,33"
+        }
+      ]
     },
     {
       "id": "P007-D02",
@@ -652,6 +682,14 @@
           "outcome": "PARTIAL_EVIDENCE",
           "rationale": "C2 53-pin black connector and instrument-panel/left-wheel-housing harness interface identified; exact target pin assignment awaits p11.",
           "origin_review_commit": "acb2163ba1032319770b5b556658226a73b815a9"
+        },
+        {
+          "source_page": 11,
+          "source_revision": "TP3904202-P011-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "B230FB included in EZK C2 table, separate from diesel and REX-I; wire gauge and installed bundle remain open.",
+          "evidence_locator": "p11 heading and both profile columns",
+          "origin_review_commit": "66fc082283f89849d992246363970dd36cc3f665"
         }
       ]
     },
@@ -873,6 +911,176 @@
         "C2"
       ],
       "requirement": "Do not merge REX-I with B230FB/EZK; actual orientation and fitment require corroboration",
+      "status": "PARTIAL",
+      "reviews": [
+        {
+          "source_page": 11,
+          "source_revision": "TP3904202-P011-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "B230FB belongs to p11 EZK profile, not p10 REX-I; physical viewing side not established.",
+          "evidence_locator": "p11 EZK heading and p10 REX-I heading",
+          "origin_review_commit": "1595d09040a9a9fb2129344962116602351d2531"
+        }
+      ]
+    },
+    {
+      "id": "P004-D06",
+      "origin_page": 4,
+      "issue": "C2:10 and C3:7 branch selection",
+      "trigger_pages": [
+        11,
+        12,
+        22,
+        24
+      ],
+      "external_triggers": [],
+      "watch_terms": [
+        "C2",
+        "C3",
+        "2/12"
+      ],
+      "requirement": "Separate turbo C2:10 from NA target and establish C3:7 path",
+      "status": "PARTIAL",
+      "reviews": [
+        {
+          "source_page": 11,
+          "source_revision": "TP3904202-P011-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "C2:10 is explicitly turbo-only; C3:7 and NA path still pending.",
+          "evidence_locator": "p11 EZK row 10",
+          "origin_review_commit": "f74c883f9727f6bce4c8b6f467da963a36a9ac38"
+        }
+      ]
+    },
+    {
+      "id": "P011-D01",
+      "origin_page": 11,
+      "issue": "EZK C2 pin 9 second BN marking and pin 25 color variants",
+      "trigger_pages": [
+        22,
+        23,
+        24,
+        25,
+        34,
+        35,
+        98,
+        99
+      ],
+      "external_triggers": [
+        "VEHICLE"
+      ],
+      "watch_terms": [
+        "C2"
+      ],
+      "requirement": "Resolve colors and branch identities without guessing",
+      "status": "OPEN",
+      "reviews": []
+    },
+    {
+      "id": "P011-D02",
+      "origin_page": 11,
+      "issue": "C2 pins 20/21 temperature sensor identity",
+      "trigger_pages": [
+        22,
+        23,
+        34,
+        35,
+        114,
+        115
+      ],
+      "external_triggers": [
+        "SERVICE_SPEC",
+        "BENCH"
+      ],
+      "watch_terms": [
+        "ECT",
+        "C2"
+      ],
+      "requirement": "Separate instrument sender from engine-management ECT",
+      "status": "OPEN",
+      "reviews": []
+    },
+    {
+      "id": "P011-D03",
+      "origin_page": 11,
+      "issue": "C2 starter, generator D+ and power amplifier routes",
+      "trigger_pages": [
+        34,
+        35,
+        40,
+        41,
+        42,
+        43
+      ],
+      "external_triggers": [
+        "BENCH"
+      ],
+      "watch_terms": [
+        "C2",
+        "Generator D+",
+        "starter"
+      ],
+      "requirement": "Trace each circuit, do not infer voltages or currents",
+      "status": "OPEN",
+      "reviews": []
+    },
+    {
+      "id": "P011-D04",
+      "origin_page": 11,
+      "issue": "C2 OBD A/B and ICM links",
+      "trigger_pages": [
+        22,
+        34,
+        98,
+        99
+      ],
+      "external_triggers": [
+        "BENCH"
+      ],
+      "watch_terms": [
+        "C2",
+        "OBD"
+      ],
+      "requirement": "Verify endpoints; no protocol inferred from table",
+      "status": "OPEN",
+      "reviews": []
+    },
+    {
+      "id": "P011-D05",
+      "origin_page": 11,
+      "issue": "C2 pins 32/33 turbo/other branch and fitted options",
+      "trigger_pages": [
+        22,
+        24,
+        34,
+        36,
+        90,
+        92,
+        94
+      ],
+      "external_triggers": [
+        "VEHICLE"
+      ],
+      "watch_terms": [
+        "C2"
+      ],
+      "requirement": "Preserve explicit conditional functions and unresolved color assignment",
+      "status": "OPEN",
+      "reviews": []
+    },
+    {
+      "id": "P011-D06",
+      "origin_page": 11,
+      "issue": "C2 viewing side and installed continuity",
+      "trigger_pages": [],
+      "external_triggers": [
+        "VEHICLE",
+        "BENCH"
+      ],
+      "watch_terms": [
+        "C2"
+      ],
+      "requirement": "Physical verification only; dash not proof of vacant cavity",
       "status": "OPEN",
       "reviews": []
     }
