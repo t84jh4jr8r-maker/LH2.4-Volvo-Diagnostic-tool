@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "record_id": "TP3904202-P017-R1",
+  "record_id": "TP3904202-P017-R2",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -376,6 +376,46 @@
       "outcome": "PARTIAL_EVIDENCE",
       "finding": "Both front ground boxes list low/high fan pressure sensors in parentheses; cannot assume both are fitted or substitute for motor ground.",
       "evidence_locator": "p20 31/1,31/2 boxes"
+    },
+    {
+      "id": "P017-D01",
+      "source_page": 22,
+      "source_revision": "TP3904202-P022-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "C54:1 IAC2 via LH33, C54:4 ECT1 via LH13, C54:6 LH17 ground, C54:7/8 TPS, C55:2 EZK8/LH25, C55:4 B230FD PAIR, C137 MAF2–5 corroborated. C54:3 IAC1 not drawn in this route; direct shared injector/IAC supply shown. Keep conflict open.",
+      "evidence_locator": "N05–N08,N13"
+    },
+    {
+      "id": "P017-D02",
+      "source_page": 22,
+      "source_revision": "TP3904202-P022-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "LH10 BL-SB via C154:1 to 2/11B:1 and 7/38:1; LH11 W-SB via C154:2 to 2/11B:2 and 7/40:2. C154:3 connects LH14 and A/C clutch branch with 7/41:2. Active polarity and fan motor power pending p28.",
+      "evidence_locator": "N09,N10"
+    },
+    {
+      "id": "P017-D01",
+      "source_page": 23,
+      "source_revision": "TP3904202-P023-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "C54/55/C137 color drawings match tables; C54:3 BL-Y exists in illustration but no exact circuit endpoint corroborated. Source heading conflict retained.",
+      "evidence_locator": "C54/C55/C137 panels"
+    },
+    {
+      "id": "P017-D02",
+      "source_page": 23,
+      "source_revision": "TP3904202-P023-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "C154 three colors corroborate p17, not active states or motor current.",
+      "evidence_locator": "C154 panel"
+    }
+  ],
+  "source_conflicts": [
+    {
+      "id": "P022-C03",
+      "status": "CONFLICT",
+      "runtime_enabled": false,
+      "description": "C54:3 IAC1 listed in p17 but p22 draws IAC1 at shared injector supply node. No contradiction resolved by p23 color-only illustration."
     }
   ]
 }
