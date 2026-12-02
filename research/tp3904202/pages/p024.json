@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "record_id": "TP3904202-P024-R0",
+  "record_id": "TP3904202-P024-R1",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -593,5 +593,31 @@
     ],
     "groups": 9,
     "chains": 64
-  }
+  },
+  "deferred_reaudit": [
+    {
+      "id": "P024-D01",
+      "source_page": 28,
+      "finding": "7/38:1 offpage reference conflicts with dedicated p28 command terminal 2; raw p24 preserved, mapping blocked.",
+      "source_revision": "TP3904202-P028-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "evidence_locator": "p28 LH cooling fan schematic/physical panel"
+    },
+    {
+      "id": "P024-D01",
+      "source_page": 29,
+      "finding": "Physical view corroborates 7/38:1 SB and :2 BL-SB. Do not use p24 offpage number as verified wiring.",
+      "source_revision": "TP3904202-P029-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "evidence_locator": "p29 LH cooling fan schematic/physical panel"
+    }
+  ],
+  "source_conflicts": [
+    {
+      "id": "P028-C01",
+      "status": "CONFLICT",
+      "description": "Raw p24 7/38:1 BL-SB offpage reference is inconsistent with dedicated p28/p29 7/38:2 BL-SB command and 7/38:1 SB ground. Prevent terminal aliasing and electrical net merge.",
+      "runtime_enabled": false
+    }
+  ]
 }
