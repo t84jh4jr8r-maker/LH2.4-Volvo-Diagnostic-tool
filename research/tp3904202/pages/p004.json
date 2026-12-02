@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "record_id": "TP3904202-P004-R1",
+  "record_id": "TP3904202-P004-R2",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -11,7 +11,7 @@
     "image": "CONFIRMED",
     "page_audit_complete": false,
     "target": "UNVERIFIED",
-    "scope": "visual inventory and 34 explicit paths, pending cross-checks for crowded branch crossings and market switch contact truth tables"
+    "scope": "Revised visible main diagram paths, regional optional circuit map remains incomplete"
   },
   "topic": "Electrical distribution unit and fuses",
   "fuses": [
@@ -316,19 +316,6 @@
       "status": "CONFIRMED_DOCUMENT"
     },
     {
-      "a": "15/1",
-      "b": "11/2:input",
-      "wire": "R",
-      "status": "CONFIRMED_DOCUMENT"
-    },
-    {
-      "a": "1/1:+",
-      "b": "11/1:input",
-      "wire": "BN",
-      "status": "CONFIRMED_DOCUMENT",
-      "note": "Brown section after battery red branch; turbo connector alternative separately drawn"
-    },
-    {
       "a": "1/1:+",
       "b": "2/50:1",
       "wire": "R",
@@ -339,13 +326,6 @@
       "b": "2/37:1",
       "wire": "R",
       "status": "CONFIRMED_DOCUMENT"
-    },
-    {
-      "a": "1/1:+",
-      "b": "11/26:input",
-      "wire": "P-SB",
-      "status": "CONFIRMED_DOCUMENT",
-      "note": "Red B+ branch drawn to violet-black lead"
     },
     {
       "a": "15/2:2",
@@ -469,12 +449,6 @@
       "status": "CONFIRMED_DOCUMENT"
     },
     {
-      "a": "2/37:5",
-      "b": "F21_F22_SUPPLY_BUS",
-      "wire": "W",
-      "status": "CONFIRMED_DOCUMENT"
-    },
-    {
       "a": "11/19:input",
       "b": "7/75:7",
       "wire": "GN",
@@ -501,6 +475,68 @@
       "wire": "BL-W",
       "status": "CONFIRMED_DOCUMENT",
       "note": "Same off-page reference"
+    },
+    {
+      "a": "2/37:3",
+      "b": "F21_F22_SUPPLY_BUS",
+      "wire": "W",
+      "status": "CONFIRMED_DOCUMENT",
+      "note": "Corrected R1: both external white paths join terminal 3, not 5."
+    },
+    {
+      "a": "11/9:output",
+      "b": "2/6:2",
+      "wire": "BL-GN",
+      "status": "CONFIRMED_DOCUMENT",
+      "note": "Visible upper fuse-9 side follows line to relay coil."
+    },
+    {
+      "a": "3/1:15R",
+      "b": "11/12:1",
+      "wire": "BL-R",
+      "status": "CONFIRMED_DOCUMENT",
+      "note": "Via drawn intermediate symbol; identity not assigned."
+    },
+    {
+      "a": "15/9:5",
+      "b": "11/12:3",
+      "wire": "BL-R",
+      "status": "CONFIRMED_DOCUMENT",
+      "note": "Separate lower terminal 3, not upper fuse bus."
+    },
+    {
+      "a": "F12_F13_SUPPLY_BUS",
+      "b": "11/24:1",
+      "wire": "BL-R",
+      "status": "CONFIRMED_DOCUMENT",
+      "note": "Distinct left-side return route from upper bus to fuse 24."
+    },
+    {
+      "a": "11/24:2",
+      "b": "OFFPAGE_BL_GN_ABS",
+      "wire": "BL-GN",
+      "status": "CONFIRMED_DOCUMENT",
+      "note": "Load identified in p5; destination terminal not shown here."
+    },
+    {
+      "a": "15/1",
+      "b": "11/2:input",
+      "wire": "R",
+      "status": "CONFIRMED_DOCUMENT"
+    },
+    {
+      "a": "1/1:+",
+      "b": "11/1:input",
+      "wire": "BN",
+      "status": "CONFIRMED_DOCUMENT",
+      "note": "B+ to fuse via R then BN; C2:10/C3:7 alternative turbo branch preserved separately."
+    },
+    {
+      "a": "15/1",
+      "b": "11/26:1",
+      "wire": "P-SB",
+      "status": "CONFIRMED_DOCUMENT",
+      "note": "Visible routed supply from rail; not direct battery terminal."
     }
   ],
   "regional_variants": [
@@ -542,14 +578,13 @@
     "Battery negative and ECU signal ground must not be treated as equipotential under load."
   ],
   "unresolved_items": [
-    "2/6 coil feed 2 and switching truth table; verify dedicated circuits",
-    "15/9:5, 11/12 terminals 1 and 3, 11/24 branch continuity",
-    "11/25 dashed alternatives and 3/2 regional contact truth tables",
-    "All physical fitment, currents, contact resistances and dynamic voltage drops unverified"
+    "Regional 3/2 contact truth tables and optional 11/25 branch routing; dedicated lighting pages p46–84 needed for reconciliation",
+    "2/6 contact state and installed variant need dedicated circuit confirmation",
+    "Installed harness, dynamic voltage drops and physical currents remain unverified"
   ],
   "next": {
     "printed_page": 4,
-    "action": "Cross-check unresolved paths against p5/p6 and relevant dedicated circuits as references; p4 remains open until resolved or explicitly excluded with evidence. Do not promote automatic diagnosis."
+    "action": "Complete regional optional circuit trace or record explicitly bounded variant exclusion before final page approval; do not claim full topology."
   },
   "runtime_changes": false,
   "vehicle_connection_approved": false,
@@ -652,42 +687,42 @@
         "3": "87",
         "4": "85"
       },
-      "din_label_5": null
+      "din_label_5": null,
+      "external_output_paths": {
+        "3": [
+          "3/2:7",
+          "F21_F22_SUPPLY_BUS"
+        ],
+        "5": []
+      },
+      "note": "No external wire at 5 visible on p4. Do not infer contact state from red overlay."
     }
   ],
   "pending_connections": [
     {
-      "a": "2/6:2",
-      "b": "11/9:output",
-      "wire": "BL-GN",
-      "status": "UNVERIFIED",
-      "note": "Candidate trace in crowded area; do not promote until continuity checked in dedicated circuit."
-    },
-    {
-      "a": "15/9:5",
-      "b": "F12_F13_SUPPLY_BUS",
-      "wire": "BL-R",
-      "status": "UNVERIFIED"
-    },
-    {
-      "a": "3/1:15R",
-      "b": "11/12",
-      "wire": "BL-R",
-      "status": "UNVERIFIED",
-      "note": "Symbol and fuse terminal 3 branch need trace."
-    },
-    {
-      "a": "11/24",
-      "b": "11/12/13 branch",
-      "wire": "BL-R",
-      "status": "UNVERIFIED"
+      "a": "3/1:15I",
+      "b": "11/25:1",
+      "wire": "BL-Y",
+      "status": "UNVERIFIED_VARIANT",
+      "note": "Dashed path shown; alternative feeds must not be enabled together."
     },
     {
       "a": "11/25",
-      "b": "3/1:15I",
-      "wire": "BL-Y",
-      "status": "UNVERIFIED",
-      "note": "Dashed optional circuits BL-Y, Y, Y-W, GR-R; variant logic not resolved."
+      "b": "OFFPAGE_Y",
+      "wire": "Y",
+      "status": "UNVERIFIED_VARIANT"
+    },
+    {
+      "a": "2/37:2",
+      "b": "OPTIONAL_Y_W_PATH",
+      "wire": "Y-W",
+      "status": "UNVERIFIED_VARIANT"
+    },
+    {
+      "a": "11/25",
+      "b": "OFFPAGE_GR_R",
+      "wire": "GR-R",
+      "status": "UNVERIFIED_VARIANT"
     }
   ],
   "corrections_R1": [
@@ -696,5 +731,20 @@
     "Fuses 1–6 common drawn bus; fuse 7 uses distinct regional feeds.",
     "Do not infer fuse output current from protective rating.",
     "No actual ECU pin mapping or fan motor current is established here."
-  ]
+  ],
+  "variant_audit": {
+    "light_switch": "Three regional drawings (Nordic/NL/B, GB, CDN) plus main diagram. Preserve drawings as distinct configurations; contact truth tables and installed Korean variant require dedicated lighting pages. No runtime selection permitted.",
+    "fuse25": "p5 identifies rear fog USA/CDN/Japan and disconnectable low beam Nordic/NL/B. Dashed topology is not a verified installed circuit."
+  },
+  "reaudit_R2": {
+    "method": "Reopened uploaded p4 full image, upper/lower crops, enlarged 2/37 symbol; used p5 and p6 solely as cross-reference.",
+    "corrected": [
+      "2/37 terminal 3 supplies both W paths; terminal 5 has no external connection on this sheet.",
+      "2/6 coil feed from fuse 9 upper terminal, BL-GN.",
+      "15/9:5 linked to fuse 12 terminal 3 rather than F12/13 feed bus.",
+      "Fuse 24 upper supply is the F12/F13 feed; load ABS.",
+      "Fuse 26 routed via 15/1, not direct battery terminal."
+    ],
+    "remaining": "Regional switch internal contact mapping and optional dashed branches not resolved. No calibrated currents or physical verification."
+  }
 }
