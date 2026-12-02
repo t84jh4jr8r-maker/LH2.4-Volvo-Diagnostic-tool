@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "record_id": "TP3904202-P002-R4",
+  "record_id": "TP3904202-P002-R5",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -152,6 +152,14 @@
       "outcome": "PARTIAL_EVIDENCE",
       "finding": "EZK11/12 sensor-return symbols, C156 and C132 shield depictions, amplifier pin3 shield vs pin2 to 31/32, EZK20 to 31/33 identified; do not equate external chassis ground or quantify impedance.",
       "evidence_locator": "EZ04–EZ06,EZ10"
+    },
+    {
+      "id": "P002-D03",
+      "source_page": 40,
+      "source_revision": "TP3904202-P040-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "Battery negative is labeled 31/4; generator D- via BL to 31/26. These are distinct reference IDs, not measured equipotential nodes; shield termination unresolved.",
+      "evidence_locator": "CH06, CH07"
     }
   ]
 }
