@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "record_id": "TP3904202-P005-R7",
+  "record_id": "TP3904202-P005-R8",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -843,6 +843,14 @@
       "outcome": "PARTIAL_EVIDENCE",
       "finding": "Turbo F1 feeds 2/13:3 and EZK5 via distinct printed ports; RSR3 supplies coil15/ballast, not the NA 15R coil path. Exact fuse rating and physical socket topology unverified.",
       "evidence_locator": "Z01–Z04"
+    },
+    {
+      "id": "P005-D02",
+      "source_page": 40,
+      "source_revision": "TP3904202-P040-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "B230 generator B+ connects through starter30 to battery+, with separate battery feed to distribution15/1 and two ignition30 leads. No cable gauge, fuse rating or exact shared upstream impedance inferred.",
+      "evidence_locator": "CH01–CH05, CH14–CH15"
     }
   ]
 }
