@@ -1,0 +1,562 @@
+{
+  "schema_version": 2,
+  "record_id": "TP3904202-P034-R0",
+  "document": {
+    "id": "TP3904202",
+    "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
+    "printed_page": 34,
+    "pdf_page_1_based": 36
+  },
+  "topic": "EZ 116 K Distributor ignition (DI) system (B200F/G, B230F/FB/FD/G)",
+  "status": {
+    "image": "CONFIRMED",
+    "page_capture_closed": false,
+    "page_audit_complete": false,
+    "topology_approved": false,
+    "target": "DOCUMENT_PROFILE_CANDIDATE",
+    "scope": "Manual functional trace of p34 with p35 physical corroboration, not independent exhaustive segment proof"
+  },
+  "ecu": "4/10",
+  "target_module_identity": {
+    "user_confirmed": "Bosch 0 227 400 175 / Volvo 3531648",
+    "note": "User-confirmed installed identifier; p34 does not specify Bosch part number or prove this pinmap at actual unit."
+  },
+  "pin_records": [
+    {
+      "pin": 1,
+      "wire": "Y-R",
+      "trace": "17/11:A6",
+      "printed_symbol": "bidirectional arrow",
+      "role": "diagnostic connection",
+      "status": "DOCUMENT_OBSERVATION",
+      "source": {
+        "printed_page": 34,
+        "region": "4/10 terminal column"
+      }
+    },
+    {
+      "pin": 2,
+      "wire": "R-SB",
+      "trace": "C51:7 → 7/16:2",
+      "printed_symbol": "input arrow",
+      "role": "engine-management ECT",
+      "status": "DOCUMENT_OBSERVATION",
+      "source": {
+        "printed_page": 34,
+        "region": "4/10 terminal column"
+      }
+    },
+    {
+      "pin": 3,
+      "wire": "BN-W",
+      "trace": "C2:26 → C3:11 → LH22; C2:26 → 5/1C:9",
+      "printed_symbol": "large outward arrow",
+      "role": "shared ECU/cluster connection",
+      "status": "DOCUMENT_OBSERVATION",
+      "source": {
+        "printed_page": 34,
+        "region": "4/10 terminal column"
+      }
+    },
+    {
+      "pin": 4,
+      "wire": "GR-R",
+      "trace": "C2:37 → C3:19 → LH28",
+      "printed_symbol": "outward arrow",
+      "role": "LH link",
+      "status": "DOCUMENT_OBSERVATION",
+      "source": {
+        "printed_page": 34,
+        "region": "4/10 terminal column"
+      }
+    },
+    {
+      "pin": 5,
+      "wire": "BN",
+      "trace": "C2:9 → 11/1:3 / 11/2 bridge region",
+      "printed_symbol": "positive input symbol",
+      "role": "battery supply; fuse path shown separately",
+      "status": "DOCUMENT_OBSERVATION",
+      "source": {
+        "printed_page": 34,
+        "region": "4/10 terminal column"
+      }
+    },
+    {
+      "pin": 6,
+      "wire": "BL",
+      "trace": "J_IGN → C2:28 → F12/F13 region; A4 and 4/15:4 branch",
+      "printed_symbol": "positive input symbol",
+      "role": "ignition supply",
+      "status": "DOCUMENT_OBSERVATION",
+      "source": {
+        "printed_page": 34,
+        "region": "4/10 terminal column"
+      }
+    },
+    {
+      "pin": 7,
+      "wire": "OR",
+      "trace": "C51:6 → TPS harness1; junction to C54:8 → LH2",
+      "printed_symbol": "input arrow",
+      "role": "TPS common input",
+      "status": "DOCUMENT_OBSERVATION",
+      "source": {
+        "printed_page": 34,
+        "region": "4/10 terminal column"
+      }
+    },
+    {
+      "pin": 8,
+      "wire": "Y",
+      "trace": "C50:7 → C55:2 → LH25",
+      "printed_symbol": "input arrow",
+      "role": "LH link",
+      "status": "DOCUMENT_OBSERVATION",
+      "source": {
+        "printed_page": 34,
+        "region": "4/10 terminal column"
+      }
+    },
+    {
+      "pin": 9,
+      "wire": null,
+      "trace": null,
+      "printed_symbol": null,
+      "role": null,
+      "status": "NOT_DRAWN_IN_P34",
+      "source": {
+        "printed_page": 34,
+        "region": "4/10 terminal column"
+      }
+    },
+    {
+      "pin": 10,
+      "wire": "R",
+      "trace": "C156:1 → 7/25 connector top lead",
+      "printed_symbol": "input arrow",
+      "role": "CPS conductor",
+      "status": "DOCUMENT_OBSERVATION",
+      "source": {
+        "printed_page": 34,
+        "region": "4/10 terminal column"
+      }
+    },
+    {
+      "pin": 11,
+      "wire": "SB",
+      "trace": "C156:3 → 7/25 connector lower lead; shield depiction",
+      "printed_symbol": "internal return symbol",
+      "role": "CPS shield/return; do not alias to chassis",
+      "status": "DOCUMENT_OBSERVATION",
+      "source": {
+        "printed_page": 34,
+        "region": "4/10 terminal column"
+      }
+    },
+    {
+      "pin": 12,
+      "wire": "SB",
+      "trace": "C132:7 → 7/24:2",
+      "printed_symbol": "internal return symbol",
+      "role": "knock sensor return",
+      "status": "DOCUMENT_OBSERVATION",
+      "source": {
+        "printed_page": 34,
+        "region": "4/10 terminal column"
+      }
+    },
+    {
+      "pin": 13,
+      "wire": "GN",
+      "trace": "C132:6 → 7/24:1",
+      "printed_symbol": "input arrow",
+      "role": "knock sensor signal",
+      "status": "DOCUMENT_OBSERVATION",
+      "source": {
+        "printed_page": 34,
+        "region": "4/10 terminal column"
+      }
+    },
+    {
+      "pin": 14,
+      "wire": "SB",
+      "trace": "dashed B230FD → 4/15:2 ground branch",
+      "printed_symbol": "no arrow shown",
+      "role": "FD-specific EGR ground link",
+      "status": "FD_ONLY_DOCUMENT",
+      "source": {
+        "printed_page": 34,
+        "region": "4/10 terminal column"
+      }
+    },
+    {
+      "pin": 15,
+      "wire": "GN-R",
+      "trace": "8/17:1 B230FD",
+      "printed_symbol": "large outward arrow",
+      "role": "FD-specific EGR control",
+      "status": "FD_ONLY_DOCUMENT",
+      "source": {
+        "printed_page": 34,
+        "region": "4/10 terminal column"
+      }
+    },
+    {
+      "pin": 16,
+      "wire": "GR",
+      "trace": "4/15:5",
+      "printed_symbol": "outward arrow",
+      "role": "ignition amplifier control",
+      "status": "DOCUMENT_OBSERVATION",
+      "source": {
+        "printed_page": 34,
+        "region": "4/10 terminal column"
+      }
+    },
+    {
+      "pin": 17,
+      "wire": "Y-GR",
+      "trace": "C2:29 → C3:18 → LH1",
+      "printed_symbol": "outward arrow",
+      "role": "LH link",
+      "status": "DOCUMENT_OBSERVATION",
+      "source": {
+        "printed_page": 34,
+        "region": "4/10 terminal column"
+      }
+    },
+    {
+      "pin": 18,
+      "wire": null,
+      "trace": null,
+      "printed_symbol": null,
+      "role": null,
+      "status": "NOT_DRAWN_IN_P34",
+      "source": {
+        "printed_page": 34,
+        "region": "4/10 terminal column"
+      }
+    },
+    {
+      "pin": 19,
+      "wire": null,
+      "trace": null,
+      "printed_symbol": null,
+      "role": null,
+      "status": "NOT_DRAWN_IN_P34",
+      "source": {
+        "printed_page": 34,
+        "region": "4/10 terminal column"
+      }
+    },
+    {
+      "pin": 20,
+      "wire": "BN (BN-SB)",
+      "trace": "C51:3 → 31/33",
+      "printed_symbol": "no arrow shown",
+      "role": "module ground",
+      "status": "DOCUMENT_OBSERVATION",
+      "source": {
+        "printed_page": 34,
+        "region": "4/10 terminal column"
+      }
+    },
+    {
+      "pin": 21,
+      "wire": null,
+      "trace": null,
+      "printed_symbol": null,
+      "role": null,
+      "status": "NOT_DRAWN_IN_P34",
+      "source": {
+        "printed_page": 34,
+        "region": "4/10 terminal column"
+      }
+    },
+    {
+      "pin": 22,
+      "wire": "Y-SB",
+      "trace": "C132:3 → unnumbered 2-pin connector:1 → 7/37",
+      "printed_symbol": "input arrow",
+      "role": "FD-specific EGR temperature sensor",
+      "status": "FD_ONLY_DOCUMENT",
+      "source": {
+        "printed_page": 34,
+        "region": "4/10 terminal column"
+      }
+    },
+    {
+      "pin": 23,
+      "wire": "BL",
+      "trace": "C156:2 → 7/25 connector middle lead",
+      "printed_symbol": "input arrow",
+      "role": "CPS conductor",
+      "status": "DOCUMENT_OBSERVATION",
+      "source": {
+        "printed_page": 34,
+        "region": "4/10 terminal column"
+      }
+    },
+    {
+      "pin": 24,
+      "wire": null,
+      "trace": null,
+      "printed_symbol": null,
+      "role": null,
+      "status": "NOT_DRAWN_IN_P34",
+      "source": {
+        "printed_page": 34,
+        "region": "4/10 terminal column"
+      }
+    },
+    {
+      "pin": 25,
+      "wire": null,
+      "trace": null,
+      "printed_symbol": null,
+      "role": null,
+      "status": "NOT_DRAWN_IN_P34",
+      "source": {
+        "printed_page": 34,
+        "region": "4/10 terminal column"
+      }
+    }
+  ],
+  "circuits": [
+    {
+      "id": "EZ01",
+      "topic": "B+ distribution",
+      "traces": [
+        "1/1:+ R → 15/1",
+        "15/1 R → 3/1:30 (two leads)",
+        "15/1 R → fuse 11/2 / 11/1 bridged region",
+        "11/1:3 BN → C2:9 → 4/10:5"
+      ],
+      "note": "F1/F2 diagram port and feed bridge transcribed as pictured; no fuse ratings inferred.",
+      "runtime_enabled": false,
+      "source": {
+        "printed_page": 34,
+        "region": "B+ distribution"
+      }
+    },
+    {
+      "id": "EZ02",
+      "topic": "Ignition switched supply",
+      "traces": [
+        "3/1:15R BL-R → J_IGN_COIL",
+        "J_IGN_COIL R → C3:6 → BL → 20/1:15",
+        "J_IGN_COIL BL-R → 11/12 / 11/13 bridged region",
+        "11/13-side BL → J_IGN → C2:28 → J_EZK_IGN",
+        "J_EZK_IGN BL → 4/10:6",
+        "J_EZK_IGN BL → 4/15:4",
+        "J_EZK_IGN BL → 17/11:A4",
+        "J_EZK_IGN BL → 8/17:2 (FD only)"
+      ],
+      "note": "R coil branch crosses B+ vertical red line with no junction dot; do not join permanent and switched supplies. Fuse drawing shows bridged region; exact fuse socket contacts remain open.",
+      "runtime_enabled": false,
+      "source": {
+        "printed_page": 34,
+        "region": "Ignition switched supply"
+      }
+    },
+    {
+      "id": "EZ03",
+      "topic": "Coil and amplifier output",
+      "traces": [
+        "4/15:1 R-W → J_COIL_NEG",
+        "J_COIL_NEG R-W → C132:1 → 20/1:1",
+        "J_COIL_NEG R-W → C2:27 → 5/1A:6",
+        "20/1 high-tension output → 20/2 distributor → 20/3–6 spark plugs"
+      ],
+      "note": "Coil terminal 1 is not logic-level; no peak voltage/suppression/energy inferred. Tachometer branch distinct from LH/EZK digital link.",
+      "runtime_enabled": false,
+      "source": {
+        "printed_page": 34,
+        "region": "Coil and amplifier output"
+      }
+    },
+    {
+      "id": "EZ04",
+      "topic": "Amplifier command and shield",
+      "traces": [
+        "4/10:16 GR → 4/15:5",
+        "4/15:3 thick SB shield lead → shield depiction around GR",
+        "4/15:2 SB → C132:2 → 31/32",
+        "4/10:14 dashed SB → same ground branch (FD only)"
+      ],
+      "note": "Do not merge amplifier shield terminal3 with power ground2 from visual proximity. Amplifier terminals 1,5,3,2,4 drawn; 6/7 not established by page. Internal circuit not shown.",
+      "runtime_enabled": false,
+      "source": {
+        "printed_page": 34,
+        "region": "Amplifier command and shield"
+      }
+    },
+    {
+      "id": "EZ05",
+      "topic": "CPS 7/25",
+      "traces": [
+        "7/25 top lead → C156:1 R → 4/10:10",
+        "7/25 middle lead → C156:2 BL → 4/10:23",
+        "7/25 lower lead → C156:3 SB → 4/10:11",
+        "shield symbols around R/BL at both sides of C156, associated with SB"
+      ],
+      "note": "Sensor symbol and two input arrows do not establish VR amplitude, polarity convention, exact sensor-side cavity orientation, shielding continuity, tooth count or allowable input loading. Internal return symbol at EZK11 not external chassis ground.",
+      "runtime_enabled": false,
+      "source": {
+        "printed_page": 34,
+        "region": "CPS 7/25"
+      }
+    },
+    {
+      "id": "EZ06",
+      "topic": "Knock sensor 7/24",
+      "traces": [
+        "7/24:1 GN → C132:6 → 4/10:13",
+        "7/24:2 SB → C132:7 → 4/10:12",
+        "shield depiction associated with SB across C132"
+      ],
+      "note": "EZK12 internal return symbol, no external chassis ground alias. No measured frequency or sensor sensitivity.",
+      "runtime_enabled": false,
+      "source": {
+        "printed_page": 34,
+        "region": "Knock sensor 7/24"
+      }
+    },
+    {
+      "id": "EZ07",
+      "topic": "ECT 7/16",
+      "traces": [
+        "7/16:1 GR-W → C54:4 → LH13",
+        "7/16:2 R-SB → C51:7 → EZK2",
+        "two elements drawn with case reference"
+      ],
+      "note": "Distinct from ordinary ECT C51:1/8; separate electrical elements shown. No temperature curve.",
+      "runtime_enabled": false,
+      "source": {
+        "printed_page": 34,
+        "region": "ECT 7/16"
+      }
+    },
+    {
+      "id": "EZ08",
+      "topic": "TPS 3/50",
+      "traces": [
+        "harness1 OR → junction → C51:6 → EZK7",
+        "OR junction → C54:8 → LH2",
+        "harness2 SB → 31/32",
+        "harness3 R-W → C54:7 → LH3"
+      ],
+      "note": "Component markings 2/18/3 and harness 1/2/3 separately retained.",
+      "runtime_enabled": false,
+      "source": {
+        "printed_page": 34,
+        "region": "TPS 3/50"
+      }
+    },
+    {
+      "id": "EZ09",
+      "topic": "LH intermodule",
+      "traces": [
+        "EZK3 BN-W → C2:26 → C3:11 → LH22; C2:26 → 5/1C:9",
+        "EZK4 GR-R → C2:37 → C3:19 → LH28",
+        "EZK17 Y-GR → C2:29 → C3:18 → LH1",
+        "LH25 Y → C55:2 → C50:7 → EZK8"
+      ],
+      "note": "Arrow directions recorded at EZK symbol, not waveform, protocol, frequency or source impedance proof. Cluster C:9 branch distinct from coil terminal1 tach branch.",
+      "runtime_enabled": false,
+      "source": {
+        "printed_page": 34,
+        "region": "LH intermodule"
+      }
+    },
+    {
+      "id": "EZ10",
+      "topic": "Ground and OBD",
+      "traces": [
+        "EZK20 BN (BN-SB) → C51:3 → 31/33",
+        "EZK1 Y-R → 17/11:A6",
+        "17/11:A8 SB → 31/2",
+        "17/11:A4 BL → J_EZK_IGN"
+      ],
+      "note": "ECU grounds, sensor returns, shield, amplifier power ground and OBD ground distinct until verified. Diagnostic bidirectional arrow is not protocol specification.",
+      "runtime_enabled": false,
+      "source": {
+        "printed_page": 34,
+        "region": "Ground and OBD"
+      }
+    },
+    {
+      "id": "EZ11",
+      "topic": "B230FD EGR option",
+      "traces": [
+        "EZK14 dashed SB → amplifier ground branch → C132:2 → 31/32",
+        "EZK15 GN-R → 8/17:1; 8/17:2 BL → ignition",
+        "EZK22 Y-SB → C132:3 → unnumbered connector:1 → 7/37; connector:2 BN → 31/33; sensor-side both SB"
+      ],
+      "note": "FD-only dashed boxes, excluded from B230FB target, retained in B230 scope. Connector ID and FD fitment unverified.",
+      "runtime_enabled": false,
+      "source": {
+        "printed_page": 34,
+        "region": "B230FD EGR option"
+      }
+    }
+  ],
+  "component_inventory": [
+    "1/1",
+    "15/1",
+    "3/1",
+    "11/1",
+    "11/2",
+    "11/12",
+    "11/13",
+    "4/23",
+    "4/10",
+    "4/15",
+    "20/1",
+    "20/2",
+    "20/3-6",
+    "7/16",
+    "7/24",
+    "7/25",
+    "3/50",
+    "17/11",
+    "8/17",
+    "7/37",
+    "5/1A:6",
+    "5/1C:9",
+    "31/2",
+    "31/32",
+    "31/33",
+    "C2",
+    "C3",
+    "C50",
+    "C51",
+    "C54",
+    "C55",
+    "C132",
+    "C156"
+  ],
+  "source_conflicts": [
+    {
+      "id": "P034-C01",
+      "description": "p14 C132 NA EGR conditional row 3/4 unclear; p34 and p35 explicitly show C132:3 Y-SB EGR temperature sensor FD. Preserve p14 raw row; C132:4/5 MAF conflict not resolved by EZK-only p34."
+    },
+    {
+      "id": "P034-C02",
+      "description": "p11 C2:9 BL/BN ambiguity; p34 and p35 show BN for NA EZK5. Other NA colors/market variants not selected."
+    }
+  ],
+  "unresolved_items": [
+    "Independent segment-by-segment completeness; fuse socket port/bridge exact mapping.",
+    "Actual CPS sensor type and detailed electrical specification, polarity, shielding termination and unpowered loading.",
+    "Amplifier physical housing cavity count, pin6/7 function if present, shielding/ground impedance, coil primary transient magnitude and safe acquisition.",
+    "Signal semantics of EZK3/4/8/17 and LH counterpart, frequency/direction under conditions, protocol.",
+    "Actual fitted hardware and all bench/vehicle validation."
+  ],
+  "next": {
+    "printed_page": 35
+  },
+  "runtime_changes": false,
+  "vehicle_connection_approved": false
+}
