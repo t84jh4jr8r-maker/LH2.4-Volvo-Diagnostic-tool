@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "record_id": "TP3904202-P006-R7",
+  "record_id": "TP3904202-P006-R8",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -362,6 +362,30 @@
       "outcome": "PARTIAL_EVIDENCE",
       "finding": "Starter30 two red cable lugs and ignition30/15R shown. No terminal50 inhibitor route on this page; do not infer starter rotation or AW fitment.",
       "evidence_locator": "6/25 and 3/1 physical panels"
+    },
+    {
+      "id": "P006-D01",
+      "source_page": 42,
+      "source_revision": "TP3904202-P042-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "Two ignition30 supply leads and switched terminal50 P documented. No full switch state table, contact resistance or cranking transient specified.",
+      "evidence_locator": "ST02–ST06"
+    },
+    {
+      "id": "P006-D05",
+      "source_page": 42,
+      "source_revision": "TP3904202-P042-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "Automatic starter inhibit switch 3/40 must close before starter motor can be energized. Terminal50 ignition request branches to 17/1 via C2:24 upstream of inhibitor. C166:6 P(W) input, :5 BL-GN output to C2:1/C51:5/starter50. Exact P/N contact matrix and installed AW physical state unverified.",
+      "evidence_locator": "ST06–ST20; lower right caption"
+    },
+    {
+      "id": "P006-D05",
+      "source_page": 43,
+      "source_revision": "TP3904202-P043-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "Selector-associated 3/40 and C166:5 BL-GN/:6 P(W) physical labels corroborate p42; no P/N matrix or actual rotation evidence.",
+      "evidence_locator": "3/40, C166, C2, C51 panels"
     }
   ]
 }
