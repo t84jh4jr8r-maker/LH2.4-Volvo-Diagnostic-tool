@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "record_id": "TP3904202-P017-R0",
+  "record_id": "TP3904202-P017-R1",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -367,5 +367,15 @@
     "tables": 4,
     "pins": 23,
     "all_numbered": true
-  }
+  },
+  "deferred_reaudit": [
+    {
+      "id": "P017-D02",
+      "source_page": 20,
+      "source_revision": "TP3904202-P020-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "Both front ground boxes list low/high fan pressure sensors in parentheses; cannot assume both are fitted or substitute for motor ground.",
+      "evidence_locator": "p20 31/1,31/2 boxes"
+    }
+  ]
 }
