@@ -15,7 +15,7 @@
 | `archive_manifest_audit.py` | 제공된 분할 ZIP의 파일 목록·크기·SHA-256 대조 |
 | `tests/` | 자체 생성 데이터 기반 테스트 |
 | `docs/` | 프로젝트 기술 기록 |
-| `data/sensor_reference.json` | 새 복제본에서 조회할 수 있는 센서 관측 53건 |
+| [기술규격 데이터베이스](specifications/README.md) | 16개 분야의 규격과 출처·조건·검증 상태. 기존 센서 관측 53건 포함 |
 | `.local/` | 원본 자료, 근거 SQLite, 검증 로그와 체크포인트 DB의 보관 위치 |
 
 Python 3.10 이상과 표준 라이브러리 SQLite로 체크포인트를 사용할 수 있다.
@@ -39,11 +39,12 @@ python3 -m unittest discover -s prototype -p 'test_*.py'
 
 ```sh
 python3 sensor_reference.py --signal crank
+python3 sensor_reference.py --spec cps
 python3 sensor_reference.py --vst-report
 python3 prototype/offline_extensions.py prototype/example.json
 ```
 
-센서 조회는 기본 근거 SQLite가 있으면 그 파일을 읽기 전용으로 연다. 없으면 15개 신호의 출처 있는 관측 53건을 사용한다. 다른 SQLite를 조회할 때는 `--db`로 경로를 지정한다. 53건은 모두 대상 차량 검증 전의 문헌·도면 관측이다. 출처가 충분히 식별되지 않은 표의 17건은 로컬 근거에만 보관한다.
+규격 분야는 `--list-specs`로 확인한다. `--spec`은 공통 카탈로그를 사용하며, `--signal`은 기본 근거 SQLite가 있을 때 해당 파일을 읽기 전용으로 연다. SQLite가 없으면 카탈로그에서 15개 신호의 출처 있는 관측 53건을 제공한다. 다른 SQLite를 조회할 때는 `--db`로 경로를 지정한다. 53건은 모두 대상 차량 검증 전의 문헌·도면 관측이다. 출처가 충분히 식별되지 않은 표의 17건은 로컬 근거에 보관한다.
 
 시동 꺼짐 직전 관측의 JSON은 `python3 stall_trace.py capture.json`으로 분석한다. 필요한 캡처 조건과 CPS 합성 예제는 [시동 꺼짐 회로 판정](docs/DIAGNOSTIC_SOURCE_REVIEW.md#시동이-꺼지기-직전의-회로-판정)에 있다. RSR 파형을 생성하려면 NumPy와 ngspice 공유 라이브러리가 필요하다. [합성 파형 재현](docs/RSR_RESEARCH.md#재현과-파일)
 

@@ -7,15 +7,17 @@ import sys
 
 import pytest
 
+from specifications import DOMAINS, load_catalog, load_domain
+
 
 REPO = Path(__file__).resolve().parents[1]
 
 
 @pytest.fixture
 def checkout(tmp_path):
-    (tmp_path / "data").mkdir()
     shutil.copy2(REPO / "sensor_reference.py", tmp_path)
-    shutil.copy2(REPO / "data" / "sensor_reference.json", tmp_path / "data")
+    shutil.copytree(REPO / "specifications", tmp_path / "specifications",
+                    ignore=shutil.ignore_patterns("__pycache__"))
     return tmp_path
 
 
@@ -37,6 +39,42 @@ def test_source_cited_observations_are_available_without_the_private_db(checkout
     assert all(row["source_image"] is None or row["source_image"].startswith("https://")
                for row in rows)
     assert not (checkout / ".local").exists()
+
+
+def test_catalog_contains_all_domains_and_keeps_existing_observations(checkout):
+    catalog = load_catalog()
+    assert len(catalog) == 16
+    assert json.loads(query(checkout, "--list-specs").stdout) == list(DOMAINS)
+    result = query(checkout, "--spec", "cps", "--db", "missing.sqlite")
+    assert result.returncode == 0
+    assert json.loads(result.stdout) == catalog["cps"]
+    assert not (checkout / "missing.sqlite").exists()
+    cranking = next(record for record in catalog["cps"]["records"]
+                    if record["conditions"]["operating_state"].startswith("cranking;"))
+    assert cranking["value"] == {"minimum": 0.5}
+    assert cranking["unit"] == "V AC"
+    assert cranking["verification"]["target_status"] == "UNVERIFIED"
+
+    rows = json.loads(query(checkout).stdout)
+    assert len(rows) == 53
+    assert len({row["signal"] for row in rows}) == 15
+    assert {row["target_status"] for row in rows} == {"UNVERIFIED"}
+
+
+def test_loader_rejects_a_source_without_locator_and_a_claim_of_verified_unknown(tmp_path):
+    domain = load_domain("cps")
+    path = tmp_path / "cps.json"
+    record = domain["records"][0]
+    source = record.pop("source")
+    path.write_text(json.dumps(domain), encoding="utf-8")
+    with pytest.raises(ValueError, match="source title and locator"):
+        load_domain("cps", tmp_path)
+    record["source"] = source
+    record["value"] = None
+    record["verification"]["target_status"] = "VEHICLE_VERIFIED"
+    path.write_text(json.dumps(domain), encoding="utf-8")
+    with pytest.raises(ValueError, match="unknown values must have UNVERIFIED target status"):
+        load_domain("cps", tmp_path)
 
 
 def test_existing_default_db_is_used_and_missing_explicit_db_still_errors(checkout):

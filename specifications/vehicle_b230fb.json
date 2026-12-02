@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "id": "vehicle_b230fb",
+  "title": "Volvo 940 GL B230FB target vehicle",
+  "records": [
+    {
+      "id": "vehicle_b230fb_owner_profile",
+      "value": {
+        "make": "Volvo",
+        "model": "940 GL",
+        "model_year": 1994,
+        "engine": "B230FB",
+        "aspiration": "naturally aspirated",
+        "transmission": "AW automatic",
+        "fuel_ecu": "0280000935",
+        "ignition_ecu": "0227400175"
+      },
+      "unit": null,
+      "conditions": {
+        "applicability": "1994 Volvo 940 GL B230FB, AW automatic, Bosch LH 935 and EZK 175",
+        "operating_state": "Vehicle profile identification"
+      },
+      "source": {
+        "title": "Volvo 940 diagnostic project, AGENTS.md",
+        "locator": "target and project scope"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "The owner supplied this target identity. Electrical behavior and installed connector continuity remain unverified."
+    },
+    {
+      "id": "vehicle_b230fb_wiring_scope",
+      "value": {
+        "fuel_model": "LH-Jetronic 2.4 MFI 4/23",
+        "ignition_model": "EZ116K 4/10"
+      },
+      "unit": null,
+      "conditions": {
+        "applicability": "1994 Volvo 940 GL B230FB, AW automatic, Bosch LH 935 and EZK 175",
+        "operating_state": "Factory reference drawing selection"
+      },
+      "source": {
+        "title": "Volvo 940 Wiring Diagrams, TP3904202",
+        "locator": "printed pp. 22, 34",
+        "url": "https://ozvolvo.org/archive/?book=908864f399",
+        "revision": "1994"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "The naturally aspirated drawings include B230FB. The B230FT relay and ignition supply arrangements have separate drawings."
+    },
+    {
+      "id": "vehicle_b230fb_connection_approved",
+      "value": false,
+      "unit": null,
+      "conditions": {
+        "applicability": "1994 Volvo 940 GL B230FB, AW automatic, Bosch LH 935 and EZK 175",
+        "operating_state": "Offline diagnosis development"
+      },
+      "source": {
+        "title": "Volvo 940 diagnostic project, AGENTS.md",
+        "locator": "vehicle hookup prerequisites"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "Electrical design review and bench validation are prerequisites for a vehicle connection."
+    },
+    {
+      "id": "vehicle_b230fb_adjacent_model_profile",
+      "value": {
+        "B230FT": "comparison only",
+        "B230FK": "comparison only"
+      },
+      "unit": null,
+      "conditions": {
+        "applicability": "Related Volvo 940 Turbo profiles referenced by the project",
+        "operating_state": "Profile and evidence selection"
+      },
+      "source": {
+        "title": "Volvo 940 diagnostic project, AGENTS.md",
+        "locator": "target and project scope"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "B230FT and B230FK have no validated target calibration in this project."
+    }
+  ]
+}

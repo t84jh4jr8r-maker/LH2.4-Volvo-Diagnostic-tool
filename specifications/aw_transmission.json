@@ -1,0 +1,277 @@
+{
+  "schema_version": 1,
+  "id": "aw_transmission",
+  "title": "AW automatic signal observations",
+  "records": [
+    {
+      "id": "aw_transmission_owner_family",
+      "value": "AW automatic",
+      "unit": null,
+      "conditions": {
+        "applicability": "1994 Volvo 940 GL B230FB, AW automatic, Bosch LH 935 and EZK 175",
+        "operating_state": "Vehicle profile identification"
+      },
+      "source": {
+        "title": "Volvo 940 diagnostic project, AGENTS.md",
+        "locator": "target and project scope"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "The project identifies the AW family. The installed subtype and model-specific electrical calibration remain open."
+    },
+    {
+      "id": "aw_transmission_lh_start_request",
+      "value": {
+        "engine_ecu_terminal": "LH 30",
+        "through": "C3:5",
+        "source": "ignition switch terminal 50 request"
+      },
+      "unit": null,
+      "conditions": {
+        "applicability": "1994 Volvo 940 GL B230FB, AW automatic, Bosch LH 935 and EZK 175",
+        "operating_state": "Crank request circuit"
+      },
+      "source": {
+        "title": "Volvo 940 Wiring Diagrams, TP3904202",
+        "locator": "printed pp. 22, 42, 130",
+        "url": "https://ozvolvo.org/archive/?book=908864f399",
+        "revision": "1994"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "This terminal observes the START request upstream of starter inhibition. Actual starter operation requires independent observation."
+    },
+    {
+      "id": "aw_transmission_starter_and_selector_locks",
+      "value": {
+        "starter_inhibit": "component 3/40",
+        "selector_lock": "separate brake/park release circuit"
+      },
+      "unit": null,
+      "conditions": {
+        "applicability": "1994 Volvo 940 GL B230FB, AW automatic, Bosch LH 935 and EZK 175",
+        "operating_state": "Starting and selector interlocks"
+      },
+      "source": {
+        "title": "Mitchell 1994 Volvo 940 wiring diagrams",
+        "locator": "PDF pp. 54, 56",
+        "revision": "1994"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "The two drawings describe different circuits. A reading on LH 30 alone gives limited information about selector position or starter engagement."
+    },
+    {
+      "id": "aw_transmission_vss_to_lh",
+      "value": {
+        "raw_sensor_destination": "instrument cluster D1/D2",
+        "conditioned_output": "instrument cluster E2",
+        "lh_terminal": 34,
+        "parallel_branch": "overdrive relay terminal 6"
+      },
+      "unit": null,
+      "conditions": {
+        "applicability": "1994 Volvo 940 GL B230FB, AW automatic, Bosch LH 935 and EZK 175",
+        "operating_state": "Vehicle speed path downstream of the speed sensor"
+      },
+      "source": {
+        "title": "Mitchell 1994 Volvo 940 wiring diagrams",
+        "locator": "PDF pp. 14–15, 34",
+        "revision": "1994"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "TP3904202 p. 22 corroborates the LH 34 and cluster route. Target pulse count per distance, connector markings and calibration remain open."
+    },
+    {
+      "id": "aw_transmission_target_selector_voltages",
+      "value": null,
+      "unit": null,
+      "conditions": {
+        "applicability": "1994 Volvo 940 GL B230FB, AW automatic, Bosch LH 935 and EZK 175",
+        "operating_state": "AW selector positions with ignition on and while requesting START"
+      },
+      "source": {
+        "title": "LH 2.4 connector evidence review",
+        "locator": "Mitchell START and P/N cross-reference"
+      },
+      "verification": {
+        "status": "UNVERIFIED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "The historical TP32134/1 condition is documented separately. Exact target voltage limits and their relationship to gear selection require target measurements."
+    },
+    {
+      "id": "aw_transmission_observation_01",
+      "value": "LH 30 → ignition terminal 50 request junction via continuation 21",
+      "unit": null,
+      "conditions": {
+        "applicability": "Mitchell 1994 Volvo 940 LH-Jetronic schematic; owner's exact wiring and electrical behavior remain unverified.",
+        "operating_state": "Mitchell PDF pp.14–15, 54 and 56",
+        "reference_point": "Schematic route (not a meter reference)"
+      },
+      "source": {
+        "title": "Mitchell, 1994 Volvo 940 wiring diagrams",
+        "locator": "PDF pp. 14–15, 54, 56",
+        "revision": "598b13c57db63f102cd020d355f463bc913a8ffdd297564a06fbd98d594002c1"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "sensor_lookup": {
+        "signal": "start-pnp",
+        "module": "LH2.4",
+        "pin": 30,
+        "source_id": "owner-mitchell-1994-940-start"
+      },
+      "note": "Starter inhibit and park shift lock are shown separately. Target AW gear-state voltages and actual starter operation unverified."
+    },
+    {
+      "id": "aw_transmission_observation_02",
+      "value": "Low in P/N; battery voltage in D/1/2/3/R",
+      "unit": null,
+      "conditions": {
+        "applicability": "Volvo 240 1989–, revisions through June 1992. 700/900 tester menu documented; B230FB/AW Bosch 935/175 applicability unverified.",
+        "operating_state": "ignition on, automatic transmission",
+        "reference_point": "LH terminal 5"
+      },
+      "source": {
+        "title": "Volvo TP32134/1",
+        "locator": "control-module signal tables",
+        "revision": "50dc6a4c7252839cea6616069361975aeda96ba9e744fdef25802cd4cd379bfa",
+        "url": "https://www.240.se/litteratur/tp32134.pdf"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "sensor_lookup": {
+        "signal": "start-pnp",
+        "module": "LH2.4",
+        "pin": 30,
+        "source_id": "owner-tp32134-1"
+      },
+      "note": "Printed p.176 / PDF 178. Historical table; confirm 1994 AW wiring and behavior."
+    },
+    {
+      "id": "aw_transmission_observation_03",
+      "value": "LH 4/23:30 → C3:5 → start circuit junction",
+      "unit": null,
+      "conditions": {
+        "applicability": "Owner identifies 1994 Volvo 940. Printed p.22 lists B230FB and AUTO branch. Edition, market and exact ECU coverage unverified.",
+        "operating_state": "schematic (p.22)",
+        "reference_point": "Not applicable to a wiring path"
+      },
+      "source": {
+        "title": "Volvo, 1994 940 wiring diagrams",
+        "locator": "printed p. 22",
+        "revision": "d48a426342a54fb6103f1ed2eaf9b9e27314d196df91b134d3459411075fc8a2",
+        "url": "https://ozvolvo.org/archive/?book=908864f399"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "sensor_lookup": {
+        "signal": "start-pnp",
+        "module": "LH2.4",
+        "pin": 30,
+        "source_id": "owner-volvo940-1994-lh24-p22"
+      },
+      "note": "AUTO variants include B230FB. Mitchell pp.14–15 and 56 corroborate START request and separately show the inhibitor. Exact target behavior unverified."
+    },
+    {
+      "id": "aw_transmission_observation_04",
+      "value": "Instrument E2 → LH 34 (VIO/WHT), branch to overdrive relay 6",
+      "unit": null,
+      "conditions": {
+        "applicability": "Mitchell 1994 Volvo 940 LH-Jetronic schematic; owner's exact wiring and electrical behavior remain unverified.",
+        "operating_state": "Mitchell PDF pp.14–15 and 34",
+        "reference_point": "Schematic route (not a meter reference)"
+      },
+      "source": {
+        "title": "Mitchell, 1994 Volvo 940 wiring diagrams",
+        "locator": "PDF pp. 14–15, 34",
+        "revision": "598b13c57db63f102cd020d355f463bc913a8ffdd297564a06fbd98d594002c1"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "sensor_lookup": {
+        "signal": "vss",
+        "module": "LH2.4",
+        "pin": 34,
+        "source_id": "owner-mitchell-1994-940-vss"
+      },
+      "note": "VSS input reaches cluster D pins 1/2 first. Candidate conditioned speed channel; no pulses/km or calibration."
+    },
+    {
+      "id": "aw_transmission_observation_05",
+      "value": "LH 4/23:34 → C3:25 → 5/1E",
+      "unit": null,
+      "conditions": {
+        "applicability": "Same printed p.22 as prior image. Edition and downstream 5/1E terminal not confirmed.",
+        "operating_state": "schematic (p.22 PDF)",
+        "reference_point": "Not applicable to a wiring path"
+      },
+      "source": {
+        "title": "Volvo, 1994 940 wiring diagrams",
+        "locator": "printed p. 22",
+        "revision": "5e871ec8e6a0c00cb697b422e2eeb471ee56ad3d96385019ee449b51c4598f9c",
+        "url": "https://ozvolvo.org/archive/?book=908864f399"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "sensor_lookup": {
+        "signal": "vss",
+        "module": "LH2.4",
+        "pin": 34,
+        "source_id": "owner-volvo940-lh24-p22-pdf"
+      },
+      "note": "Mitchell PDF p.34 labels the cluster output E2. As-built cluster terminal and distance calibration remain unverified."
+    },
+    {
+      "id": "aw_transmission_observation_06",
+      "value": {
+        "minimum": 6,
+        "maximum": 7
+      },
+      "unit": "V",
+      "conditions": {
+        "applicability": "Volvo 240 1989–, revisions through June 1992. 700/900 tester menu documented; B230FB/AW Bosch 935/175 applicability unverified.",
+        "operating_state": "vehicle speed >10 km/h",
+        "reference_point": "LH terminal 5"
+      },
+      "source": {
+        "title": "Volvo TP32134/1",
+        "locator": "control-module signal tables",
+        "revision": "50dc6a4c7252839cea6616069361975aeda96ba9e744fdef25802cd4cd379bfa",
+        "url": "https://www.240.se/litteratur/tp32134.pdf"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "sensor_lookup": {
+        "signal": "vss",
+        "module": "LH2.4",
+        "pin": 34,
+        "source_id": "owner-tp32134-1",
+        "display_value": "Approximately 6–7 V"
+      },
+      "note": "Printed p.176 / PDF 178. Speedometer source, with no pulses-per-distance calibration."
+    }
+  ]
+}

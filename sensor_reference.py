@@ -1,4 +1,4 @@
-"""Read offline sensor observations or the documented VST research profile."""
+"""Read Volvo 940 specifications, sensor observations or the VST research report."""
 
 import argparse
 from contextlib import closing
@@ -6,9 +6,10 @@ import json
 from pathlib import Path
 import sqlite3
 
+from specifications import DOMAINS, load_domain, sensor_observations
+
 ROOT = Path(__file__).resolve().parent
 DEFAULT_DB = ROOT / ".local" / "evidence.sqlite3"
-BUNDLED_REFERENCE = ROOT / "data" / "sensor_reference.json"
 VST_REPORT = ROOT / "research" / "vst" / "report01.json"
 
 
@@ -16,14 +17,25 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument(
         "--db", type=Path,
-        help="Read this SQLite database. Without --db, use .local/evidence.sqlite3 "
-             "if present, otherwise the bundled source-cited observations.",
+        help="Read sensor observations from this SQLite database. Without --db, use "
+             ".local/evidence.sqlite3 if present, otherwise the specification catalog.",
     )
     view = parser.add_mutually_exclusive_group()
     view.add_argument("--signal", help="Filter by signal name, such as rpm or ect")
+    view.add_argument("--spec", choices=DOMAINS, help="Show a technical specification domain")
+    view.add_argument("--list-specs", action="store_true", help="List available specification domains")
     view.add_argument("--vst-report", action="store_true",
                       help="Show the sourced VST reference, including target validation status")
     args = parser.parse_args()
+    if args.list_specs:
+        print(json.dumps(DOMAINS, indent=2))
+        return
+    if args.spec is not None:
+        try:
+            print(json.dumps(load_domain(args.spec), ensure_ascii=False, indent=2))
+        except (OSError, ValueError) as error:
+            parser.exit(1, f"specifications: {error}\n")
+        return
     if args.vst_report:
         try:
             print(VST_REPORT.read_text(encoding="utf-8"), end="")
@@ -32,11 +44,9 @@ def main():
         return
     if args.db is None and not DEFAULT_DB.exists():
         try:
-            rows = json.loads(BUNDLED_REFERENCE.read_text(encoding="utf-8"))
+            rows = sensor_observations(args.signal)
         except (OSError, ValueError) as error:
-            parser.exit(1, f"bundled sensor reference: {error}\n")
-        if args.signal is not None:
-            rows = [row for row in rows if row["signal"] == args.signal]
+            parser.exit(1, f"specifications: {error}\n")
         print(json.dumps(rows, ensure_ascii=False, indent=2))
         return
     try:

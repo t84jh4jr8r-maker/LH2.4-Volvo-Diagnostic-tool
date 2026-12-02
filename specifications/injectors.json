@@ -1,0 +1,256 @@
+{
+  "schema_version": 1,
+  "id": "injectors",
+  "title": "인젝터와 분사 계측",
+  "records": [
+    {
+      "id": "injectors_common_driver_route",
+      "value": {
+        "controller_terminal": "LH 18",
+        "low_side_wire": "GR",
+        "via": "C55:7",
+        "injectors": [
+          "8/6",
+          "8/7",
+          "8/8",
+          "8/9"
+        ],
+        "supply": "2/12:3 공통 출력"
+      },
+      "unit": null,
+      "conditions": {
+        "applicability": "1994 Volvo 940 GL B230FB/AW, LH 0280000935 and EZ116K 0227400175; schematic evidence, installed harness unverified",
+        "operating_state": "순정 자연흡기 차종의 회로 대조"
+      },
+      "source": {
+        "title": "Volvo TP3904202, 1994 940 wiring diagrams",
+        "locator": "인쇄 22쪽, LH 4/23·2/12·인젝터 8/6–8/9",
+        "url": "https://ozvolvo.org/archive/?book=908864f399",
+        "revision": "1994"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "LH 18은 인젝터 네 개의 공통 저측 구동선이다. 개별 인젝터의 분사를 식별하려면 별도 관측이 필요하다."
+    },
+    {
+      "id": "injectors_driver_pulse_observation_scope",
+      "value": {
+        "terminal": "LH 18",
+        "observed_signal": "공통 제어선의 전압 변화",
+        "separate_evidence": [
+          "인젝터 공통 공급 전압",
+          "개별 또는 공통 부하 전류",
+          "실제 연료 공급"
+        ]
+      },
+      "unit": null,
+      "conditions": {
+        "applicability": "Volvo 200 LH 2.4 정비회보, 대상 회로에는 문헌 비교용",
+        "operating_state": "제어 펄스가 관측되었으나 작동을 판단하는 경우"
+      },
+      "source": {
+        "title": "Volvo SM 200-2-23-211",
+        "locator": "3쪽, Volvo System Tester의 관측 한계",
+        "url": "https://www.240.se/litteratur/sm23-211.pdf#page=3",
+        "revision": "1990-06"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "공급이나 부하 데이터를 확보하기 전까지 분사 작동과 연료 전달은 미확인으로 표시한다."
+    },
+    {
+      "id": "injectors_historical_fuel_cut_exception",
+      "value": {
+        "crossed_above_rpm": 2200,
+        "has_not_dropped_below_rpm": 1100,
+        "idle_contact_closed": true
+      },
+      "unit": null,
+      "conditions": {
+        "applicability": "Volvo 240 LH 2.4/LH 3.1 순정 Running Test의 역사적 TL 조건",
+        "operating_state": "가속 이후 감속하면서 공회전 접점이 닫힌 구간"
+      },
+      "source": {
+        "title": "Volvo TP32134/1",
+        "locator": "인쇄 207쪽 / PDF 209쪽, TL",
+        "url": "https://www.240.se/litteratur/tp32134.pdf#page=209"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "문서상 위 상태에서는 분사 펄스 누락 메시지를 표시하지 않는다. 대상 935의 차단 보정이나 연료 차단 판정 기준으로 사용하지 않는다."
+    },
+    {
+      "id": "injectors_nominal_flow_handoff_reference",
+      "value": 185,
+      "unit": "cm3/min",
+      "conditions": {
+        "applicability": "B230FB Bosch 0280150762에 대한 과거 인수인계 기록",
+        "operating_state": "기록된 지정 압력의 공칭 유량 참고",
+        "part_number": "0280150762",
+        "test_pressure_kpa": 300
+      },
+      "source": {
+        "title": "Volvo 940 프로젝트 연구 인수인계",
+        "locator": "RESEARCH_HANDOFF.md, Service evidence priorities; TP0302035 인쇄 33쪽으로 기록"
+      },
+      "verification": {
+        "status": "UNVERIFIED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "현재 근거는 인수인계 기록이다. 원본 판본, 대상 장착 부품, 유량 허용오차 및 시험 조건을 확인하기 전 연료 소비를 계산하지 않는다."
+    },
+    {
+      "id": "injectors_operating_calibration",
+      "value": null,
+      "unit": null,
+      "conditions": {
+        "applicability": "1994 Volvo 940 GL B230FB/AW, LH 0280000935 and EZ116K 0227400175",
+        "operating_state": "실제 연료량 추정 또는 전기적 부하 판정 전"
+      },
+      "source": {
+        "title": "Volvo 940 호스트 트립 진단",
+        "locator": "prototype/trip_diagnostics.py, injector 및 analyze"
+      },
+      "verification": {
+        "status": "UNVERIFIED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "장착 인젝터의 유량과 공급 압력 조건, 데드타임, 부하 전류와 저항을 검증한다. 합성 입력이나 역사적 공칭값을 보정으로 채택하지 않는다."
+    },
+    {
+      "id": "injectors_driver_electrical_limits",
+      "value": null,
+      "unit": null,
+      "conditions": {
+        "applicability": "1994 Volvo 940 GL B230FB/AW, LH 0280000935 and EZ116K 0227400175",
+        "operating_state": "차단 과도전압과 입력 로딩을 포함한 계측기 검증"
+      },
+      "source": {
+        "title": "Volvo 940 RSR 관측 연구",
+        "locator": "docs/RSR_RESEARCH.md, RSR-09와 오프라인 화면과 전기 설계 조건"
+      },
+      "verification": {
+        "status": "UNVERIFIED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "LH 18 드라이버 내부 바이어스와 클램프, 개방 시 거동과 허용 부하는 미확인이다. 1989년 740 파형은 참고 사례다."
+    },
+    {
+      "id": "injectors_observation_01",
+      "value": "No voltage below 9 V in about 250 ms",
+      "unit": null,
+      "conditions": {
+        "applicability": "240 TP32134/1 printed p.207; factory VST Running Test",
+        "operating_state": "Running Test; excluding the documented overrun condition",
+        "reference_point": "VST adapter measurement"
+      },
+      "source": {
+        "title": "Volvo TP32134/1",
+        "locator": "factory Running Test TL",
+        "revision": "50dc6a4c7252839cea6616069361975aeda96ba9e744fdef25802cd4cd379bfa",
+        "url": "https://www.240.se/litteratur/tp32134.pdf#page=209"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "sensor_lookup": {
+        "signal": "injector",
+        "module": "LH",
+        "pin": 18,
+        "source_id": "coreps-tp32134-tl"
+      },
+      "note": "Exclude closed idle contact after exceeding 2200 rpm without subsequently dropping below 1100 rpm."
+    },
+    {
+      "id": "injectors_observation_02",
+      "value": "LH 18 → shared GRY injector control",
+      "unit": null,
+      "conditions": {
+        "applicability": "Mitchell 1994 Volvo 940 LH-Jetronic schematic; owner's exact wiring and electrical behavior remain unverified.",
+        "operating_state": "Mitchell PDF pp.14–15, 2.3L LH-Jetronic schematic",
+        "reference_point": "Schematic route (not a meter reference)"
+      },
+      "source": {
+        "title": "Mitchell, 1994 Volvo 940 wiring diagrams",
+        "locator": "PDF pp. 14–15",
+        "revision": "598b13c57db63f102cd020d355f463bc913a8ffdd297564a06fbd98d594002c1"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "sensor_lookup": {
+        "signal": "injector",
+        "module": "LH2.4",
+        "pin": 18,
+        "source_id": "owner-mitchell-1994-940-engine"
+      },
+      "note": "Measured current, clamp transient and pulse width unverified."
+    },
+    {
+      "id": "injectors_observation_03",
+      "value": {
+        "minimum": 2.45,
+        "maximum": 2.65
+      },
+      "unit": "ms",
+      "conditions": {
+        "applicability": "Volvo 200-series LH-Jetronic 2.4 fuel system bulletin, June 1990. No direct 1994 B230FB/AW 935/175 normative limits.",
+        "operating_state": "historical B230F; warm idle, neutral, A/C off",
+        "reference_point": "VST Monitor display via branch box with battery reference"
+      },
+      "source": {
+        "title": "Volvo SM 200-2-23-211 (1990)",
+        "locator": "pp. 1–4, B230F",
+        "revision": "5e912832b4f19c750ff9fbd37e725b595fce7906d365224512537dc7d5568a49",
+        "url": "https://www.240.se/litteratur/sm23-211.pdf#page=4"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "sensor_lookup": {
+        "signal": "injector",
+        "module": "LH2.4",
+        "pin": 18,
+        "source_id": "owner-volvo-sb-200-2-23-211",
+        "display_value": "2.45–2.65 ms"
+      },
+      "note": "p.4 B230F row; ECU pulse duration does not prove injector supply or fuel delivery."
+    },
+    {
+      "id": "injectors_observation_04",
+      "value": "LH 4/23:18 → common control leg of injectors 8/6–8/9",
+      "unit": null,
+      "conditions": {
+        "applicability": "Owner identifies 1994 Volvo 940. Printed p.22 lists B230FB and AUTO branch. Edition, market and exact ECU coverage unverified.",
+        "operating_state": "schematic (p.22)",
+        "reference_point": "Not applicable to a wiring path"
+      },
+      "source": {
+        "title": "Volvo, 1994 940 wiring diagrams",
+        "locator": "printed p. 22",
+        "revision": "d48a426342a54fb6103f1ed2eaf9b9e27314d196df91b134d3459411075fc8a2",
+        "url": "https://ozvolvo.org/archive/?book=908864f399"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "sensor_lookup": {
+        "signal": "injector",
+        "module": "LH2.4",
+        "pin": 18,
+        "source_id": "owner-volvo940-1994-lh24-p22"
+      },
+      "note": "GR control leg is separate from GN supply."
+    }
+  ]
+}

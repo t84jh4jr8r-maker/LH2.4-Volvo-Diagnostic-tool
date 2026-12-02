@@ -1,0 +1,204 @@
+{
+  "schema_version": 1,
+  "id": "wiring_1994",
+  "title": "1994 Volvo 940 wiring cross-references",
+  "records": [
+    {
+      "id": "wiring_1994_inter_ecu_links",
+      "value": {
+        "rpm": {
+          "source": "EZK 17",
+          "destination": "LH 1",
+          "wire": "Y-GR"
+        },
+        "load": {
+          "source": "LH 25",
+          "destination": "EZK 8",
+          "wire": "Y"
+        }
+      },
+      "unit": null,
+      "conditions": {
+        "applicability": "1994 Volvo 940 GL B230FB, AW automatic, Bosch LH 935 and EZK 175",
+        "operating_state": "Engine speed and load signal routes"
+      },
+      "source": {
+        "title": "Volvo 940 Wiring Diagrams, TP3904202",
+        "locator": "printed pp. 22, 34",
+        "url": "https://ozvolvo.org/archive/?book=908864f399",
+        "revision": "1994"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "Voltage, polarity and pulse specifications are outside the diagram evidence. D1 is an RPM observation candidate."
+    },
+    {
+      "id": "wiring_1994_dual_ect_routes",
+      "value": {
+        "sensor": "7/16",
+        "sensor_terminal_1": {
+          "destination": "LH 13",
+          "wire": "GR-W"
+        },
+        "sensor_terminal_2": {
+          "destination": "EZK 2",
+          "wire": "R-SB"
+        }
+      },
+      "unit": null,
+      "conditions": {
+        "applicability": "1994 Volvo 940 GL B230FB, AW automatic, Bosch LH 935 and EZK 175",
+        "operating_state": "Engine coolant temperature circuit"
+      },
+      "source": {
+        "title": "Volvo 940 Wiring Diagrams, TP3904202",
+        "locator": "printed pp. 22, 34",
+        "url": "https://ozvolvo.org/archive/?book=908864f399",
+        "revision": "1994"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "The routes support separate observations with their respective ECU reference points."
+    },
+    {
+      "id": "wiring_1994_dlc_routes",
+      "value": {
+        "connector": "17/11",
+        "socket": "A",
+        "A2": "LH 12",
+        "A6": "EZK 1"
+      },
+      "unit": null,
+      "conditions": {
+        "applicability": "1994 Volvo 940 GL B230FB, AW automatic, Bosch LH 935 and EZK 175",
+        "operating_state": "Diagnosis socket routing"
+      },
+      "source": {
+        "title": "Volvo 940 Wiring Diagrams, TP3904202",
+        "locator": "printed pp. 22, 34",
+        "url": "https://ozvolvo.org/archive/?book=908864f399",
+        "revision": "1994"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "Mitchell PDF pp. 7 and 14–15 agree on function; the color assigned to LH 12 differs by drawing. Installed continuity remains to be confirmed."
+    },
+    {
+      "id": "wiring_1994_na_system_relay",
+      "value": {
+        "relay": "2/12",
+        "supply_terminals": [
+          2,
+          4
+        ],
+        "control_terminal": 1,
+        "output_terminal": 3,
+        "ecu_control": "LH 21",
+        "common_loads": [
+          "LH 9",
+          "AMM",
+          "injectors",
+          "IAC",
+          "2/23 coil"
+        ]
+      },
+      "unit": null,
+      "conditions": {
+        "applicability": "1994 Volvo 940 GL B230FB, AW automatic, Bosch LH 935 and EZK 175",
+        "operating_state": "Naturally aspirated engine and system relay wiring"
+      },
+      "source": {
+        "title": "Volvo 940 Wiring Diagrams, TP3904202",
+        "locator": "printed pp. 22",
+        "url": "https://ozvolvo.org/archive/?book=908864f399",
+        "revision": "1994"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "The component numbers and functional paths are from this drawing. Installed terminal markings and suppression component remain open."
+    },
+    {
+      "id": "wiring_1994_na_pump_relay",
+      "value": {
+        "relay": "2/23",
+        "coil_control": "LH 20",
+        "switched_load": "fuel pump"
+      },
+      "unit": null,
+      "conditions": {
+        "applicability": "1994 Volvo 940 GL B230FB, AW automatic, Bosch LH 935 and EZK 175",
+        "operating_state": "Naturally aspirated fuel pump circuit"
+      },
+      "source": {
+        "title": "Volvo 940 Wiring Diagrams, TP3904202",
+        "locator": "printed pp. 22",
+        "url": "https://ozvolvo.org/archive/?book=908864f399",
+        "revision": "1994"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "A measurement on LH 20 reports the control terminal. Pump current, pressure and contact position require separate evidence."
+    },
+    {
+      "id": "wiring_1994_na_ignition_coil_supply",
+      "value": {
+        "coil": "20/1",
+        "terminal": 15,
+        "path": "ignition switch 3/1 terminal 15R"
+      },
+      "unit": null,
+      "conditions": {
+        "applicability": "1994 Volvo 940 GL B230FB, AW automatic, Bosch LH 935 and EZK 175",
+        "operating_state": "Naturally aspirated ignition supply"
+      },
+      "source": {
+        "title": "Volvo 940 Wiring Diagrams, TP3904202",
+        "locator": "printed pp. 34",
+        "url": "https://ozvolvo.org/archive/?book=908864f399",
+        "revision": "1994"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "The NA coil feed follows the ignition switch route. See the distinct Turbo feed on printed pp. 24 and 36."
+    },
+    {
+      "id": "wiring_1994_observation_01",
+      "value": "EZK 4/10:20 → C51 → ground 31/33",
+      "unit": null,
+      "conditions": {
+        "applicability": "Printed p.34, B200 F/G and B230 F/FB/FD. Edition and as-built Bosch 175 fitment pending.",
+        "operating_state": "schematic (p.34)",
+        "reference_point": "Not applicable to a wiring path"
+      },
+      "source": {
+        "title": "Volvo, 1994 940 wiring diagrams",
+        "locator": "printed p. 34",
+        "revision": "1cc7e5ed50c7183ccec9186f011fde4f268f8ce3e2f744f37efe38f3caa43357",
+        "url": "https://ozvolvo.org/archive/?book=908864f399"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "sensor_lookup": {
+        "signal": "ground",
+        "module": "EZ116K",
+        "pin": 20,
+        "source_id": "owner-volvo940-ez116k-p34"
+      },
+      "note": "Separate from CPS shield."
+    }
+  ]
+}

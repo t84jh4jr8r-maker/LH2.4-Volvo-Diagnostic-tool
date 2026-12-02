@@ -1,0 +1,163 @@
+{
+  "schema_version": 1,
+  "id": "relays",
+  "title": "공급 릴레이와 관측 범위",
+  "records": [
+    {
+      "id": "relays_na_rsr_topology",
+      "value": {
+        "relay_designator": "2/12",
+        "coil_supply_terminal": "2",
+        "contact_supply_terminal": "4",
+        "coil_return_terminal": "1",
+        "coil_return_observation": "LH 21",
+        "contact_output_terminal": "3",
+        "branches": [
+          "LH 9",
+          "AMM",
+          "인젝터",
+          "IAC",
+          "2/23 코일 공급"
+        ]
+      },
+      "unit": null,
+      "conditions": {
+        "applicability": "1994 Volvo 940 GL B230FB/AW, LH 0280000935 and EZ116K 0227400175; schematic evidence, installed harness unverified",
+        "operating_state": "1994 자연흡기 분사 회로의 RSR 공급 경로"
+      },
+      "source": {
+        "title": "Volvo TP3904202, 1994 940 wiring diagrams",
+        "locator": "인쇄 22쪽, 2/12와 분기; RSR-02",
+        "url": "https://ozvolvo.org/archive/?book=908864f399",
+        "revision": "1994"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "번호는 도면 단자 표기다. 릴레이 외형, 장착품 각인과 코일 억제소자는 확인이 필요하다."
+    },
+    {
+      "id": "relays_na_pump_relay_topology",
+      "value": {
+        "relay_designator": "2/23",
+        "coil_supply": "2/12:3 공통 출력 → 2/23:2",
+        "coil_return": "2/23:4 → LH 20",
+        "contact_supply": "퓨즈 11/1 경로 → 2/23:1",
+        "contact_output": "2/23:3 → 펌프 공급"
+      },
+      "unit": null,
+      "conditions": {
+        "applicability": "1994 Volvo 940 GL B230FB/AW, LH 0280000935 and EZ116K 0227400175; schematic evidence, installed harness unverified",
+        "operating_state": "1994 자연흡기 연료 펌프 공급 경로"
+      },
+      "source": {
+        "title": "Volvo TP3904202, 1994 940 wiring diagrams",
+        "locator": "인쇄 22쪽, 2/23; RSR-02",
+        "url": "https://ozvolvo.org/archive/?book=908864f399",
+        "revision": "1994"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "LH 20 전압이 보여도 접점 후단 공급·펌프 전류·연료 압력은 별도 확인이 필요하다."
+    },
+    {
+      "id": "relays_na_coil_supply_branch",
+      "value": {
+        "from": "3/1:15R",
+        "via": "C3:6",
+        "to": "20/1:15"
+      },
+      "unit": null,
+      "conditions": {
+        "applicability": "1994 Volvo 940 GL B230FB/AW, LH 0280000935 and EZ116K 0227400175; schematic evidence, installed harness unverified",
+        "operating_state": "1994 자연흡기 점화 코일의 순정 공급 경로"
+      },
+      "source": {
+        "title": "Volvo TP3904202, 1994 940 wiring diagrams",
+        "locator": "인쇄 34쪽, 점화 스위치부터 코일까지; RSR-04",
+        "url": "https://ozvolvo.org/archive/?book=908864f399",
+        "revision": "1994"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "B230FB의 코일 양극은 점화 스위치 분기에서 공급된다."
+    },
+    {
+      "id": "relays_turbo_comparison_topology",
+      "value": {
+        "main_relay": "2/13",
+        "main_control": "LH 21",
+        "main_output": "87/1 → LH 9와 2/12 코일",
+        "rsr_contact_output": "2/12:3 → 저항 팩과 코일 양극",
+        "pump_control": "LH 20 → 2/13:86/2",
+        "pump_output": "2/13:87/2",
+        "active_profile_enabled": false
+      },
+      "unit": null,
+      "conditions": {
+        "applicability": "1994 Volvo 940 B230FT/GT 순정 도면 비교용",
+        "operating_state": "터보 분사·점화 회로의 공급 경로 대조"
+      },
+      "source": {
+        "title": "Volvo TP3904202, 1994 940 wiring diagrams",
+        "locator": "인쇄 24·36쪽, 2/13과 2/12; RSR-05",
+        "url": "https://ozvolvo.org/archive/?book=908864f399",
+        "revision": "1994"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "비교용 토폴로지다. B230FB의 LH 9 또는 LH 18 진단 근거로 가져오지 않는다."
+    },
+    {
+      "id": "relays_na_shared_feed_abstention",
+      "value": {
+        "observations": [
+          "LH 4·35 공급과 기준 접지 유지",
+          "LH 21 저전압",
+          "LH 9 저하"
+        ],
+        "candidate_scope": "2/12를 포함한 공급 경로",
+        "fault_location_resolved": false
+      },
+      "unit": null,
+      "conditions": {
+        "applicability": "1994 B230FB 자연흡기 회로 논리와 합성 모델",
+        "operating_state": "같은 시간축에서 공급, 접지와 제어를 관찰한 구간"
+      },
+      "source": {
+        "title": "Volvo 940 RSR 관측 연구",
+        "locator": "docs/RSR_RESEARCH.md, RSR-10–11"
+      },
+      "verification": {
+        "status": "CALCULATED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "동일한 직렬 가지의 접점·소켓·배선 저항은 합으로 관측된다. LH 21 저전압은 코일 전류의 직접 관측값이 아니다."
+    },
+    {
+      "id": "relays_installed_relay_electrical_characteristics",
+      "value": null,
+      "unit": null,
+      "conditions": {
+        "applicability": "1994 Volvo 940 GL B230FB/AW, LH 0280000935 and EZ116K 0227400175",
+        "operating_state": "장착 릴레이와 커넥터 검증 전"
+      },
+      "source": {
+        "title": "Volvo 940 RSR 관측 연구",
+        "locator": "docs/RSR_RESEARCH.md, RSR-02와 RSR-06"
+      },
+      "verification": {
+        "status": "UNVERIFIED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "실물 부품 번호, 코일 억제소자, 커넥터 키잉, 접점과 코일의 등급은 확인이 필요하다. 비교 도면과 판매자 표기의 DIN 85/86 불일치를 실제 단자 번호로 대조한다."
+    }
+  ]
+}

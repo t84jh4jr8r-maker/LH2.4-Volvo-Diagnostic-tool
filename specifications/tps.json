@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "id": "tps",
+  "title": "스로틀 위치 스위치(TPS)",
+  "records": [
+    {
+      "id": "tps_idle_contact_closed_resistance",
+      "value": 0,
+      "unit": "Ω",
+      "conditions": {
+        "applicability": "Volvo 240 LH 2.4, TP32134/1",
+        "operating_state": "키 OFF, 스위치를 분리하고 스로틀을 닫아 스위치 자체를 측정",
+        "terminals": "스위치 18–2번"
+      },
+      "source": {
+        "title": "Volvo TP32134/1",
+        "locator": "EH3, 인쇄 66쪽",
+        "url": "https://www.240.se/litteratur/tp32134.pdf#page=68"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "문헌상 약 0 Ω이다."
+    },
+    {
+      "id": "tps_idle_contact_open_resistance",
+      "value": "개방",
+      "unit": null,
+      "conditions": {
+        "applicability": "Volvo 240 LH 2.4, TP32134/1",
+        "operating_state": "키 OFF, 스위치를 분리하고 스로틀을 살짝 열어 스위치 자체를 측정",
+        "terminals": "스위치 18–2번"
+      },
+      "source": {
+        "title": "Volvo TP32134/1",
+        "locator": "EH3, 인쇄 66쪽",
+        "url": "https://www.240.se/litteratur/tp32134.pdf#page=68"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "문헌은 무한 저항 지시를 기대한다. 접점 개방 상태를 뜻한다."
+    },
+    {
+      "id": "tps_wot_unplugged_harness_reference",
+      "value": 12,
+      "unit": "V",
+      "conditions": {
+        "applicability": "Volvo 240 LH 2.4, TP32134/1",
+        "operating_state": "키 ON, 스위치를 분리한 하네스 측에서 볼트미터로 측정",
+        "terminals": "하네스 3번 대 2번(접지)"
+      },
+      "source": {
+        "title": "Volvo TP32134/1",
+        "locator": "EK1, 인쇄 71쪽",
+        "url": "https://www.240.se/litteratur/tp32134.pdf#page=73"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "문헌상 약 12 V다. ECU의 실제 입력 전환 임계값은 별도 근거가 필요하다."
+    },
+    {
+      "id": "tps_installed_switch_transition_limits",
+      "value": null,
+      "unit": null,
+      "conditions": {
+        "applicability": "1994 Volvo 940 GL B230FB/AW, LH 935·EZK 175",
+        "operating_state": "스로틀을 천천히 열고 닫으며 접점과 ECU 입력을 함께 대조"
+      },
+      "source": {
+        "title": "Volvo 940 Digital Breakout Box 전기 설계 검토",
+        "locator": "1994년식 배선도와 TPS 접점 대조"
+      },
+      "verification": {
+        "status": "UNVERIFIED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "일부 개방에서 연속 각도를 제공하는 센서로 처리할 근거는 없다. 실제 접점의 전환 각도, 바운스 및 ECU 인식 전압은 미확인이다."
+    },
+    {
+      "id": "tps_observation_01",
+      "value": "TPS 3/50 closed-throttle circuit → C51 → EZK 4/10:7",
+      "unit": null,
+      "conditions": {
+        "applicability": "Printed p.34, B200 F/G and B230 F/FB/FD. Edition and as-built Bosch 175 fitment pending.",
+        "operating_state": "schematic (p.34)",
+        "reference_point": "Not applicable to a wiring path"
+      },
+      "source": {
+        "title": "Volvo, 1994 940 wiring diagrams",
+        "locator": "printed p. 34",
+        "revision": "1cc7e5ed50c7183ccec9186f011fde4f268f8ce3e2f744f37efe38f3caa43357",
+        "url": "https://ozvolvo.org/archive/?book=908864f399"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "sensor_lookup": {
+        "signal": "tps",
+        "module": "EZ116K",
+        "pin": 7,
+        "source_id": "owner-volvo940-ez116k-p34"
+      },
+      "note": "Also branches toward LH."
+    }
+  ]
+}

@@ -1,0 +1,329 @@
+{
+  "schema_version": 1,
+  "id": "cps",
+  "title": "크랭크 위치 센서(CPS)",
+  "records": [
+    {
+      "id": "cps_capture_voltage_definitions",
+      "value": {
+        "differential": "V23 − V10",
+        "common_mode": "(V23 + V10) / 2"
+      },
+      "unit": "V",
+      "conditions": {
+        "applicability": "1994 Volvo 940 GL B230FB/AW, LH 935·EZK 175",
+        "operating_state": "EZK 20번 기준으로 같은 시각에 취득한 두 채널의 저장 기록",
+        "reference": "EZK 20번",
+        "signal_terminals": [
+          "EZK 10번",
+          "EZK 23번"
+        ]
+      },
+      "source": {
+        "title": "Volvo 940 프로젝트 진단 자료 대조",
+        "locator": "크랭크 센서 저장 파형 요약 및 cps_voltage_audit.py"
+      },
+      "verification": {
+        "status": "CALCULATED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "계산의 부호는 로거의 표기 규약이다. 센서의 물리적 극성은 미확인이다."
+    },
+    {
+      "id": "cps_meter_to_sample_rms_equivalence",
+      "value": null,
+      "unit": null,
+      "conditions": {
+        "applicability": "1994 Volvo 940 GL B230FB/AW, LH 935·EZK 175",
+        "operating_state": "크랭킹의 EZK 10–23 볼트미터 지시값과 같은 기록의 차동 AC RMS 대조"
+      },
+      "source": {
+        "title": "Volvo TP32053/1 및 프로젝트 진단 자료 대조",
+        "locator": "GD3, 인쇄 48쪽 / PDF 35쪽 및 크랭크 센서 저장 파형 요약"
+      },
+      "verification": {
+        "status": "UNVERIFIED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "계측기의 응답과 집계 구간을 알아야 두 표시값을 대조할 수 있다."
+    },
+    {
+      "id": "cps_differential_transient_limit",
+      "value": null,
+      "unit": "V",
+      "conditions": {
+        "applicability": "1994 Volvo 940 GL B230FB/AW, LH 935·EZK 175",
+        "operating_state": "공회전·크랭킹·가감속에서 EZK 23번과 10번 사이의 과도 파형"
+      },
+      "source": {
+        "title": "Volvo 940 프로젝트 진단 자료 대조",
+        "locator": "크랭크 센서 저장 파형 요약 및 cps_voltage_audit.py"
+      },
+      "verification": {
+        "status": "UNVERIFIED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "차동 과도 최대값과 허용 입력 범위는 대상 부품의 자료 또는 벤치 검증이 필요하다."
+    },
+    {
+      "id": "cps_common_mode_input_limit",
+      "value": null,
+      "unit": "V",
+      "conditions": {
+        "applicability": "1994 Volvo 940 GL B230FB/AW, LH 935·EZK 175",
+        "operating_state": "로거 정상 전원·무전원·전원 전이에서 EZK 20번 기준 입력"
+      },
+      "source": {
+        "title": "Volvo 940 Digital Breakout Box 전기 설계 검토",
+        "locator": "D0 및 기준 접지 검토"
+      },
+      "verification": {
+        "status": "UNVERIFIED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "두 입력의 개별 범위와 공통모드 한계가 확인될 때까지 D0의 설계 상태는 미실장이다."
+    },
+    {
+      "id": "cps_signal_polarity",
+      "value": null,
+      "unit": null,
+      "conditions": {
+        "applicability": "1994 Volvo 940 GL B230FB/AW, LH 935·EZK 175",
+        "operating_state": "독립적인 크랭크 위치 기준과 10·23번 차동 파형 대조"
+      },
+      "source": {
+        "title": "Volvo 940 1994 순정 배선도 TP3904202",
+        "locator": "인쇄 34쪽, 센서 7/25 및 C156",
+        "url": "https://ozvolvo.org/archive/?book=908864f399"
+      },
+      "verification": {
+        "status": "UNVERIFIED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "11번은 배선도상 실드 경로다. 펄스 방향과 엔진 회전 위치의 대응은 공통 시간축의 기록이 필요하다."
+    },
+    {
+      "id": "cps_observation_01",
+      "value": "CPS terminal 1 RED → EZK 10",
+      "unit": null,
+      "conditions": {
+        "applicability": "Mitchell 1994 Volvo 940 LH-Jetronic schematic; owner's exact wiring and electrical behavior remain unverified.",
+        "operating_state": "Mitchell PDF pp.14–15, 2.3L LH-Jetronic schematic",
+        "reference_point": "Schematic route (not a meter reference)"
+      },
+      "source": {
+        "title": "Mitchell, 1994 Volvo 940 wiring diagrams",
+        "locator": "PDF pp. 14–15",
+        "revision": "598b13c57db63f102cd020d355f463bc913a8ffdd297564a06fbd98d594002c1"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "sensor_lookup": {
+        "signal": "crank",
+        "module": "EZ116K",
+        "pin": 10,
+        "source_id": "owner-mitchell-1994-940-crank"
+      },
+      "note": "Member of VR pair. Inspect as pair with 23."
+    },
+    {
+      "id": "cps_observation_02",
+      "value": "CPS 7/25 red lead via C156 → EZK 4/10:10",
+      "unit": null,
+      "conditions": {
+        "applicability": "Printed p.34, B200 F/G and B230 F/FB/FD. Edition and as-built Bosch 175 fitment pending.",
+        "operating_state": "schematic (p.34)",
+        "reference_point": "Not applicable to a wiring path"
+      },
+      "source": {
+        "title": "Volvo, 1994 940 wiring diagrams",
+        "locator": "printed p. 34",
+        "revision": "1cc7e5ed50c7183ccec9186f011fde4f268f8ce3e2f744f37efe38f3caa43357",
+        "url": "https://ozvolvo.org/archive/?book=908864f399"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "sensor_lookup": {
+        "signal": "crank",
+        "module": "EZ116K",
+        "pin": 10,
+        "source_id": "owner-volvo940-ez116k-p34"
+      },
+      "note": "One lead of sensor pair. Exact polarity unverified."
+    },
+    {
+      "id": "cps_observation_03",
+      "value": "CPS terminal 3 BLK shield → EZK 11",
+      "unit": null,
+      "conditions": {
+        "applicability": "Mitchell 1994 Volvo 940 LH-Jetronic schematic; owner's exact wiring and electrical behavior remain unverified.",
+        "operating_state": "Mitchell PDF pp.14–15, 2.3L LH-Jetronic schematic",
+        "reference_point": "Schematic route (not a meter reference)"
+      },
+      "source": {
+        "title": "Mitchell, 1994 Volvo 940 wiring diagrams",
+        "locator": "PDF pp. 14–15",
+        "revision": "598b13c57db63f102cd020d355f463bc913a8ffdd297564a06fbd98d594002c1"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "sensor_lookup": {
+        "signal": "crank",
+        "module": "EZ116K",
+        "pin": 11,
+        "source_id": "owner-mitchell-1994-940-crank"
+      },
+      "note": "G115 branch shown on TPS ground in p.15; shield connection not determined by color alone."
+    },
+    {
+      "id": "cps_observation_04",
+      "value": "CPS shield via C156 → EZK 4/10:11",
+      "unit": null,
+      "conditions": {
+        "applicability": "Printed p.34, B200 F/G and B230 F/FB/FD. Edition and as-built Bosch 175 fitment pending.",
+        "operating_state": "schematic (p.34)",
+        "reference_point": "Not applicable to a wiring path"
+      },
+      "source": {
+        "title": "Volvo, 1994 940 wiring diagrams",
+        "locator": "printed p. 34",
+        "revision": "1cc7e5ed50c7183ccec9186f011fde4f268f8ce3e2f744f37efe38f3caa43357",
+        "url": "https://ozvolvo.org/archive/?book=908864f399"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "sensor_lookup": {
+        "signal": "crank",
+        "module": "EZ116K",
+        "pin": 11,
+        "source_id": "owner-volvo940-ez116k-p34"
+      },
+      "note": "Shield separate from the two sensor leads."
+    },
+    {
+      "id": "cps_observation_05",
+      "value": "CPS terminal 2 BLU → EZK 23",
+      "unit": null,
+      "conditions": {
+        "applicability": "Mitchell 1994 Volvo 940 LH-Jetronic schematic; owner's exact wiring and electrical behavior remain unverified.",
+        "operating_state": "Mitchell PDF pp.14–15, 2.3L LH-Jetronic schematic",
+        "reference_point": "Schematic route (not a meter reference)"
+      },
+      "source": {
+        "title": "Mitchell, 1994 Volvo 940 wiring diagrams",
+        "locator": "PDF pp. 14–15",
+        "revision": "598b13c57db63f102cd020d355f463bc913a8ffdd297564a06fbd98d594002c1"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "sensor_lookup": {
+        "signal": "crank",
+        "module": "EZ116K",
+        "pin": 23,
+        "source_id": "owner-mitchell-1994-940-crank"
+      },
+      "note": "Member of VR pair. D0 unpopulated for first hardware."
+    },
+    {
+      "id": "cps_observation_06",
+      "value": {
+        "minimum": 0.5
+      },
+      "unit": "V AC",
+      "conditions": {
+        "applicability": "Preliminary Volvo manual; 740/940 MY92 circuit diagrams except 940 SE USA/CDN. Certain branches name B230F/FB. 1994 935/175 values unverified.",
+        "operating_state": "cranking; TP32053/1 GD3",
+        "reference_point": "EZK terminal 10 (voltage across 10/23)"
+      },
+      "source": {
+        "title": "Volvo TP32053/1 (preliminary)",
+        "locator": "GD3–GD4, printed p. 48",
+        "revision": "c157d1d0cdb89b86fc614e273db681b99350bdb589ded45cb56c65bb750424f4",
+        "url": "https://ozvolvo.org/archive/?book=d229ebbd15"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "sensor_lookup": {
+        "signal": "crank",
+        "module": "EZ116K",
+        "pin": 23,
+        "source_id": "archive-tp32053-1",
+        "display_value": "At least 500 mV AC"
+      },
+      "note": "Printed p.48 / PDF p.35. Historical Volvo voltmeter check, no polarity or waveform limit."
+    },
+    {
+      "id": "cps_observation_07",
+      "value": {
+        "voltage_ac_v": {
+          "minimum": 1.6,
+          "maximum": 2.3
+        },
+        "frequency_approx_hz": 770
+      },
+      "unit": null,
+      "conditions": {
+        "applicability": "Volvo 240 1989–, revisions through June 1992. 700/900 tester menu documented; B230FB/AW Bosch 935/175 applicability unverified.",
+        "operating_state": "idle",
+        "reference_point": "EZK terminal 20 (table default)"
+      },
+      "source": {
+        "title": "Volvo TP32134/1",
+        "locator": "control-module signal tables",
+        "revision": "50dc6a4c7252839cea6616069361975aeda96ba9e744fdef25802cd4cd379bfa",
+        "url": "https://www.240.se/litteratur/tp32134.pdf"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "sensor_lookup": {
+        "signal": "crank",
+        "module": "EZ116K",
+        "pin": 23,
+        "source_id": "owner-tp32134-1",
+        "display_value": "1.6–2.3 V AC, approximately 770 Hz"
+      },
+      "note": "Printed pp.178, 180 / PDF 180, 182. Historical single-terminal table reference; does not specify differential capture or polarity across the two CPS leads."
+    },
+    {
+      "id": "cps_observation_08",
+      "value": "CPS 7/25 blue lead via C156 → EZK 4/10:23",
+      "unit": null,
+      "conditions": {
+        "applicability": "Printed p.34, B200 F/G and B230 F/FB/FD. Edition and as-built Bosch 175 fitment pending.",
+        "operating_state": "schematic (p.34)",
+        "reference_point": "Not applicable to a wiring path"
+      },
+      "source": {
+        "title": "Volvo, 1994 940 wiring diagrams",
+        "locator": "printed p. 34",
+        "revision": "1cc7e5ed50c7183ccec9186f011fde4f268f8ce3e2f744f37efe38f3caa43357",
+        "url": "https://ozvolvo.org/archive/?book=908864f399"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "sensor_lookup": {
+        "signal": "crank",
+        "module": "EZ116K",
+        "pin": 23,
+        "source_id": "owner-volvo940-ez116k-p34"
+      },
+      "note": "Other lead of sensor pair. Exact polarity unverified."
+    }
+  ]
+}

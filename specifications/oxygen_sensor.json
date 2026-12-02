@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "id": "oxygen_sensor",
+  "title": "산소 센서(람다)",
+  "records": [
+    {
+      "id": "oxygen_sensor_warm_switching_reference",
+      "value": {
+        "minimum": 0.1,
+        "maximum": 0.9
+      },
+      "unit": "V",
+      "conditions": {
+        "applicability": "Volvo 240 LH 2.4/LH 3.1, TP32134/1의 정비 절차",
+        "operating_state": "온간 운전, 연결된 센서 출력을 볼트미터로 관찰",
+        "terminals": "1극 신호 커넥터 1번 대 접지"
+      },
+      "source": {
+        "title": "Volvo TP32134/1",
+        "locator": "EJ1, 인쇄 67쪽",
+        "url": "https://www.240.se/litteratur/tp32134.pdf#page=69"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "표시값이 오가는 범위다. 파형의 전환 속도·연료 보정값·AFR을 산출하는 기준은 아니다."
+    },
+    {
+      "id": "oxygen_sensor_unplugged_ecu_bias_reference",
+      "value": 0.5,
+      "unit": "V",
+      "conditions": {
+        "applicability": "Volvo 240 LH 2.4/LH 3.1, TP32134/1의 정비 절차",
+        "operating_state": "키 ON, 신호 커넥터를 분리한 ECU 측 볼트미터 점검",
+        "terminals": "ECU 측 1극 신호 커넥터 대 접지"
+      },
+      "source": {
+        "title": "Volvo TP32134/1",
+        "locator": "EJ2, 인쇄 68쪽",
+        "url": "https://www.240.se/litteratur/tp32134.pdf#page=70"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "문헌상 약 0.5 V다. 연결된 상태의 센서 출력 지시와 분리해서 기록한다."
+    },
+    {
+      "id": "oxygen_sensor_heater_supply_reference",
+      "value": "배터리 전압",
+      "unit": "V",
+      "conditions": {
+        "applicability": "Volvo 240 LH 2.4/LH 3.1, TP32134/1의 정비 절차",
+        "operating_state": "엔진 작동, 히터의 2극 커넥터 공급 측을 볼트미터로 측정",
+        "terminals": "2극 히터 커넥터 1번 대 접지"
+      },
+      "source": {
+        "title": "Volvo TP32134/1",
+        "locator": "EJ6, 인쇄 69쪽",
+        "url": "https://www.240.se/litteratur/tp32134.pdf#page=71"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "히터 공급 회로 점검이다. LH 24번 센서 신호와 단자 및 기준이 다르다."
+    },
+    {
+      "id": "oxygen_sensor_target_switching_limits",
+      "value": null,
+      "unit": null,
+      "conditions": {
+        "applicability": "1994 Volvo 940 GL B230FB/AW, LH 935·EZK 175",
+        "operating_state": "LH 24번의 동일 시간축 저장 파형에서 온간 전환과 응답을 평가"
+      },
+      "source": {
+        "title": "Volvo 940 Digital Breakout Box 전기 설계 검토",
+        "locator": "1994년식 배선도와 O₂ 입력 검토"
+      },
+      "verification": {
+        "status": "UNVERIFIED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "전환 시간, ECU 판정 임계값과 입력 부하는 대상 캡처 및 시험 조건이 필요하다."
+    }
+  ]
+}

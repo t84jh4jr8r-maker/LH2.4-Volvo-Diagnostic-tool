@@ -1,0 +1,233 @@
+{
+  "schema_version": 1,
+  "id": "amm",
+  "title": "공기질량계(AMM/MAF)",
+  "records": [
+    {
+      "id": "amm_signal_and_return_topology",
+      "value": {
+        "sensor_signal_pin": 3,
+        "lh_signal_pin": 7,
+        "sensor_return_pin": 2,
+        "lh_return_pin": 6,
+        "sensor_ground_pin": 1
+      },
+      "unit": null,
+      "conditions": {
+        "applicability": "Volvo 940 1994 B230FB 배선도",
+        "operating_state": "정지 상태의 배선 경로 확인"
+      },
+      "source": {
+        "title": "Volvo 940 1994 순정 배선도 TP3904202",
+        "locator": "인쇄 22쪽, 센서 7/17 및 C50·C137",
+        "url": "https://ozvolvo.org/archive/?book=908864f399"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "센서 리턴과 엔진 접지의 경로를 구분해 기록한다."
+    },
+    {
+      "id": "amm_shared_supply_branch",
+      "value": {
+        "sensor_supply_pin": 5,
+        "lh_supply_pin": 9,
+        "relay": "2/12"
+      },
+      "unit": null,
+      "conditions": {
+        "applicability": "Volvo 940 1994 B230FB 자연흡기 배선도",
+        "operating_state": "시스템 전원 공급 상태"
+      },
+      "source": {
+        "title": "Volvo 940 1994 순정 배선도 TP3904202",
+        "locator": "인쇄 22쪽, 2/12 릴레이 공통 출력 분기",
+        "url": "https://ozvolvo.org/archive/?book=908864f399"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "LH 9 전압과 센서 5번의 전압을 각각 기록해야 센서 쪽 분기 이상을 좁힐 수 있다."
+    },
+    {
+      "id": "amm_bosch_60_kg_h_bench_example",
+      "value": {
+        "nominal": 3.0091,
+        "new_min": 2.9871,
+        "new_max": 3.0305,
+        "service_min": 2.9758,
+        "service_max": 3.0411
+      },
+      "unit": "V",
+      "conditions": {
+        "applicability": "Bosch HLM AMM 016/021 시험표의 부품",
+        "operating_state": "독립 기준 유량이 정해진 벤치 시험",
+        "reference_flow_kg_h": 60
+      },
+      "source": {
+        "title": "Bosch HLM AMM 016/021 시험표",
+        "locator": "부록 A, 60 kg/h 시험점",
+        "revision": "고정 복제본 18cd59919784a22df038236d8d6df50f1b328944",
+        "url": "https://github.com/redblockpowered/lh-jetronic/blob/18cd59919784a22df038236d8d6df50f1b328944/hardware/MAF%20info/bosch_hlm_amm_0280000016_021_table.pdf"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "수명 중 범위는 시험표의 160,000 km 범위다. 대상 차량의 센서 각인과 기준 유량 확인이 필요하다."
+    },
+    {
+      "id": "amm_installed_part_number",
+      "value": null,
+      "unit": null,
+      "conditions": {
+        "applicability": "1994 Volvo 940 GL B230FB/AW, LH 935·EZK 175",
+        "operating_state": "장착 센서 각인 확인"
+      },
+      "source": {
+        "title": "Volvo 940 프로젝트 MAF 진단 검토",
+        "locator": "016/021 시험표를 쓸 수 있는 조건"
+      },
+      "verification": {
+        "status": "UNVERIFIED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "Bosch D154에서 B230F의 935와 016 조합을 확인했다. B230FB 현물 각인은 미확인이다."
+    },
+    {
+      "id": "amm_lh935_voltage_to_mass_flow_calibration",
+      "value": null,
+      "unit": "kg/h",
+      "conditions": {
+        "applicability": "1994 Volvo 940 GL B230FB/AW, LH 935·EZK 175",
+        "operating_state": "LH 7 입력 전압을 절대 공기질량 유량으로 환산하는 경우"
+      },
+      "source": {
+        "title": "Volvo 940 프로젝트 MAF 진단 검토",
+        "locator": "ODS·ROM 바이트 대조 및 보정 범위"
+      },
+      "verification": {
+        "status": "UNVERIFIED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "기존 ODS의 전압 환산식은 937 회로에 근거하며 동일 ROM 표만으로 935의 전압 환산을 확인할 수 없다."
+    },
+    {
+      "id": "amm_observation_01",
+      "value": {
+        "minimum": 2.3,
+        "maximum": 2.5
+      },
+      "unit": "V",
+      "conditions": {
+        "applicability": "Volvo 200-series LH-Jetronic 2.4 fuel system bulletin, June 1990. No direct 1994 B230FB/AW 935/175 normative limits.",
+        "operating_state": "historical B230F; warm idle, neutral, A/C off",
+        "reference_point": "VST Monitor display via branch box with battery reference"
+      },
+      "source": {
+        "title": "Volvo SM 200-2-23-211 (1990)",
+        "locator": "pp. 1–4, B230F",
+        "revision": "5e912832b4f19c750ff9fbd37e725b595fce7906d365224512537dc7d5568a49",
+        "url": "https://www.240.se/litteratur/sm23-211.pdf#page=4"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "sensor_lookup": {
+        "signal": "maf",
+        "module": "LH2.4",
+        "pin": 7,
+        "source_id": "owner-volvo-sb-200-2-23-211",
+        "display_value": "2.3–2.5 V"
+      },
+      "note": "p.4 B230F load display; p.2 associates air mass meter signal with LH 7."
+    },
+    {
+      "id": "amm_observation_02",
+      "value": 2.3,
+      "unit": "V",
+      "conditions": {
+        "applicability": "Volvo 240 1989–, revisions through June 1992. 700/900 tester menu documented; B230FB/AW Bosch 935/175 applicability unverified.",
+        "operating_state": "idle",
+        "reference_point": "LH terminal 5"
+      },
+      "source": {
+        "title": "Volvo TP32134/1",
+        "locator": "control-module signal tables",
+        "revision": "50dc6a4c7252839cea6616069361975aeda96ba9e744fdef25802cd4cd379bfa",
+        "url": "https://www.240.se/litteratur/tp32134.pdf"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "sensor_lookup": {
+        "signal": "maf",
+        "module": "LH2.4",
+        "pin": 7,
+        "source_id": "owner-tp32134-1",
+        "display_value": "Approximately 2.3 V"
+      },
+      "note": "Printed p.172 / PDF 174. Separate LH 3.1 specification."
+    },
+    {
+      "id": "amm_observation_03",
+      "value": 1.4,
+      "unit": "V",
+      "conditions": {
+        "applicability": "Volvo 240 LH 2.4, TP32134/1 printed pp.53–55, EC2–EC7",
+        "operating_state": "ignition on, engine stopped; ECU connected (EC7)",
+        "reference_point": "LH 5"
+      },
+      "source": {
+        "title": "Volvo TP32134/1",
+        "locator": "EC4 and EC7",
+        "revision": "50dc6a4c7252839cea6616069361975aeda96ba9e744fdef25802cd4cd379bfa",
+        "url": "https://www.240.se/litteratur/tp32134.pdf#page=56"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "sensor_lookup": {
+        "signal": "maf",
+        "module": "LH2.4",
+        "pin": 7,
+        "source_id": "maf04-ec",
+        "display_value": "Same as EC4 (1.4 V)"
+      },
+      "note": "A difference with verified references points to the signal path. Application to B230FB not tested."
+    },
+    {
+      "id": "amm_observation_04",
+      "value": 1.4,
+      "unit": "V",
+      "conditions": {
+        "applicability": "Volvo 240 LH 2.4, TP32134/1 printed pp.53–55, EC2–EC7",
+        "operating_state": "ignition on, engine stopped; MAF plugged in (EC4)",
+        "reference_point": "ground per Volvo EC4"
+      },
+      "source": {
+        "title": "Volvo TP32134/1",
+        "locator": "EC4 and EC7",
+        "revision": "50dc6a4c7252839cea6616069361975aeda96ba9e744fdef25802cd4cd379bfa",
+        "url": "https://www.240.se/litteratur/tp32134.pdf#page=56"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "sensor_lookup": {
+        "signal": "maf",
+        "module": "MAF",
+        "pin": 3,
+        "source_id": "maf04-ec",
+        "display_value": "1.4 V"
+      },
+      "note": "240 service reference. Compare in the same operating state with EC7 and account for reference-ground difference."
+    }
+  ]
+}

@@ -1,0 +1,238 @@
+{
+  "schema_version": 1,
+  "id": "electrical_safety",
+  "title": "전기 안전과 활성화 조건",
+  "records": [
+    {
+      "id": "electrical_safety_vehicle_connection_enabled",
+      "value": false,
+      "unit": null,
+      "conditions": {
+        "applicability": "현재 대상 차량과 모든 비교 프로파일",
+        "operating_state": "실차 배선 또는 신호 연결 전"
+      },
+      "source": {
+        "title": "Volvo 940 프로젝트 개발 지침",
+        "locator": "AGENTS.md, Before vehicle hookup"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "정확한 배선과 전기적 한계, USB 절연, FMEA, 시뮬레이션 및 벤치 검증 승인까지 잠금 상태다."
+    },
+    {
+      "id": "electrical_safety_active_vehicle_transmission_enabled",
+      "value": false,
+      "unit": null,
+      "conditions": {
+        "applicability": "Volvo 940 프로젝트 전체",
+        "operating_state": "VST·DLC 또는 ECU 계측을 사용할 때"
+      },
+      "source": {
+        "title": "Volvo 940 프로젝트 개발 지침",
+        "locator": "AGENTS.md, Owner-use non-invasive diagnosis"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "오프라인 분석과 비침습 관측을 기준으로 한다. 능동 명령, 쓰기, 튜닝 및 미검증 전송은 비활성 상태다."
+    },
+    {
+      "id": "electrical_safety_d0_population_enabled",
+      "value": false,
+      "unit": null,
+      "conditions": {
+        "applicability": "1994 Volvo 940 GL B230FB/AW, LH 0280000935 and EZ116K 0227400175",
+        "operating_state": "첫 보드의 원시 VR D0 채널"
+      },
+      "source": {
+        "title": "Volvo 940 프로젝트 개발 지침",
+        "locator": "AGENTS.md, Before vehicle hookup"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "EZK 10·23은 센서 신호 쌍이고 EZK 11은 실드다. 차동 입력, 허용 부하 및 무전원 거동을 검증하기 전 D0는 미실장이다."
+    },
+    {
+      "id": "electrical_safety_d1_vehicle_measurement_enabled",
+      "value": false,
+      "unit": null,
+      "conditions": {
+        "applicability": "1994 Volvo 940 GL B230FB/AW, LH 0280000935 and EZ116K 0227400175",
+        "operating_state": "EZK 17 → LH 1 RPM 경로"
+      },
+      "source": {
+        "title": "Volvo 940 프로젝트 개발 지침",
+        "locator": "AGENTS.md, Before vehicle hookup"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "분리된 벤치의 우선 후보로 둔다. 입력 하중, 기준점, 극성·펄스폭·회전당 에지 수는 확인해야 한다."
+    },
+    {
+      "id": "electrical_safety_lh18_population_enabled",
+      "value": false,
+      "unit": null,
+      "conditions": {
+        "applicability": "1994 Volvo 940 GL B230FB/AW, LH 0280000935 and EZ116K 0227400175",
+        "operating_state": "초기 보드의 공통 인젝터 제어선 계측 채널"
+      },
+      "source": {
+        "title": "Volvo 940 Digital Breakout Box 전기 설계 검토",
+        "locator": "docs/BREAKOUT_ELECTRICAL_REVIEW.md, 1994년식 배선도와 대조"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "과도전압, 입력 보호 및 부하 영향이 확인되기 전 미실장이다."
+    },
+    {
+      "id": "electrical_safety_voltage_and_transient_limits",
+      "value": {
+        "minimum_input_v": null,
+        "maximum_input_v": null,
+        "negative_transient_v": null,
+        "positive_transient_v": null,
+        "transient_duration_us": null,
+        "fault_current_limit_a": null
+      },
+      "unit": null,
+      "conditions": {
+        "applicability": "보호 회로의 모든 차량 입력 채널",
+        "operating_state": "정상, 크랭킹, 과도 입력, 개방·단락·오결선"
+      },
+      "source": {
+        "title": "Volvo 940 Digital Breakout Box 전기 설계 검토",
+        "locator": "docs/BREAKOUT_ELECTRICAL_REVIEW.md, 첫 벤치 시험 범위"
+      },
+      "verification": {
+        "status": "UNVERIFIED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "채널별로 확정한다. 역사 자료의 정상 관측값이나 합성 ADC 범위를 설계 정격으로 사용하지 않는다."
+    },
+    {
+      "id": "electrical_safety_input_loading_limits",
+      "value": {
+        "minimum_input_impedance_ohm": null,
+        "maximum_leakage_a": null,
+        "maximum_input_capacitance_f": null
+      },
+      "unit": null,
+      "conditions": {
+        "applicability": "센서·ECU·스위치·전원 계측 채널",
+        "operating_state": "입력 소스 저항 범위와 로거 전원 상태를 바꾸어 검증"
+      },
+      "source": {
+        "title": "Volvo 940 Digital Breakout Box 전기 설계 검토",
+        "locator": "docs/BREAKOUT_ELECTRICAL_REVIEW.md, 첫 벤치 시험 범위"
+      },
+      "verification": {
+        "status": "UNVERIFIED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "바이어스와 입력 보호를 포함한 부하를 연결 전후로 비교한다. 신호 레벨과 에지 시각의 영향을 기록한다."
+    },
+    {
+      "id": "electrical_safety_acquisition_error_limits",
+      "value": {
+        "accuracy_v": null,
+        "bandwidth_hz": null,
+        "sample_rate_hz": null,
+        "interchannel_skew_us": null
+      },
+      "unit": null,
+      "conditions": {
+        "applicability": "동기 수집하는 모든 계측 채널",
+        "operating_state": "정상 캡처와 ADC·DMA·USB 동시 부하"
+      },
+      "source": {
+        "title": "Volvo 940 Digital Breakout Box 전기 설계 검토",
+        "locator": "docs/BREAKOUT_ELECTRICAL_REVIEW.md, 수집 데이터와 ADC 교정"
+      },
+      "verification": {
+        "status": "UNVERIFIED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "교정, 포화, 리셋, 큐 드롭과 프레임 누락을 확인한다. 관측 간격에 유실이 있으면 연속성을 보류한다."
+    },
+    {
+      "id": "electrical_safety_backfeed_and_isolation_limits",
+      "value": {
+        "allowable_backfeed_a": null,
+        "approved_isolation_barrier": null,
+        "allowable_common_mode_v": null
+      },
+      "unit": null,
+      "conditions": {
+        "applicability": "로거·USB·차량 하네스와 접지 경로",
+        "operating_state": "로거 전원 OFF, USB만 인가, 전원 저하·복구와 단일 고장"
+      },
+      "source": {
+        "title": "Volvo 940 RSR 관측 연구",
+        "locator": "docs/RSR_RESEARCH.md, 오프라인 화면과 전기 설계 조건"
+      },
+      "verification": {
+        "status": "UNVERIFIED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "로거에 전원이 없을 때도 ECU 신호가 유지되는지 확인한다. 실제 절연과 접지 루프 제한값은 미정이다."
+    },
+    {
+      "id": "electrical_safety_reference_and_return_roles",
+      "value": {
+        "LH 5": "LH 신호 기준",
+        "LH 6": "AMM 리턴",
+        "LH 17": "LH 출력단 접지",
+        "EZK 20": "EZK 접지 기준",
+        "EZK 11": "크랭크 실드"
+      },
+      "unit": null,
+      "conditions": {
+        "applicability": "1994 Volvo 940 GL B230FB/AW, LH 0280000935 and EZ116K 0227400175; schematic evidence, installed harness unverified",
+        "operating_state": "입력 기준점과 접지 경로 검토"
+      },
+      "source": {
+        "title": "Volvo TP3904202, 1994 940 wiring diagrams",
+        "locator": "인쇄 20·22·34쪽, 접지·LH·EZK 회로",
+        "url": "https://ozvolvo.org/archive/?book=908864f399",
+        "revision": "1994"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "각 선의 역할을 유지한다. 런타임 기준점, 실드 연결과 USB 접지 경로는 벤치에서 대조해야 한다."
+    },
+    {
+      "id": "electrical_safety_approval_evidence",
+      "value": [
+        "하네스 키잉·연속성과 차종 확인",
+        "채널별 전압·과도전압·로딩·오차 검증",
+        "무전원·개방·단락·오결선과 복구 시험",
+        "접지·실드·USB 절연 검증",
+        "FMEA와 시뮬레이션·분리 벤치 시험 승인"
+      ],
+      "unit": null,
+      "conditions": {
+        "applicability": "Digital Breakout Box 전 채널 및 연결 방법",
+        "operating_state": "실차 승인 전에 확인할 근거"
+      },
+      "source": {
+        "title": "Volvo 940 프로젝트 개발 지침",
+        "locator": "AGENTS.md, Before vehicle hookup"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      }
+    }
+  ]
+}

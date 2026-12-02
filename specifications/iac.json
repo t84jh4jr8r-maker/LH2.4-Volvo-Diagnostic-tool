@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "id": "iac",
+  "title": "공회전 제어 밸브(IAC/CIS)",
+  "records": [
+    {
+      "id": "iac_na_supply_and_driver_path",
+      "value": {
+        "supply": "2/12 공통 출력",
+        "control": "LH 33번"
+      },
+      "unit": null,
+      "conditions": {
+        "applicability": "Volvo 940 1994 B230FB 자연흡기 배선도",
+        "operating_state": "시스템 전원 공급 상태"
+      },
+      "source": {
+        "title": "Volvo 940 1994 순정 배선도 TP3904202",
+        "locator": "인쇄 22쪽, 공회전 밸브 및 공통 공급",
+        "url": "https://ozvolvo.org/archive/?book=908864f399"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "공통 공급과 ECU 제어를 각각 관측한다."
+    },
+    {
+      "id": "iac_valve_coil_resistance_reference",
+      "value": 8,
+      "unit": "Ω",
+      "conditions": {
+        "applicability": "Volvo 240 LH 2.4/LH 3.1, TP32134/1의 정비 절차",
+        "operating_state": "키 OFF, 밸브의 단자 1–2에서 오옴미터로 측정"
+      },
+      "source": {
+        "title": "Volvo TP32134/1",
+        "locator": "EM2, 인쇄 76쪽",
+        "url": "https://www.240.se/litteratur/tp32134.pdf#page=78"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "문헌상 약 8 Ω이다. 장착 밸브 품번·시험 온도별 허용 범위와 실제 움직임은 별도 근거가 필요하다."
+    },
+    {
+      "id": "iac_historical_dtc_open_current_condition",
+      "value": {
+        "comparison": "<",
+        "threshold": 0.12
+      },
+      "unit": "A",
+      "conditions": {
+        "applicability": "Volvo 240 LH 2.4/LH 3.1, TP32134/1의 정비 절차",
+        "operating_state": "역사 매뉴얼의 DTC 2-2-3 단선 판정 설명"
+      },
+      "source": {
+        "title": "Volvo TP32134/1",
+        "locator": "EM, 인쇄 75쪽",
+        "url": "https://www.240.se/litteratur/tp32134.pdf#page=77"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "역사 ECU가 회로 단선으로 보는 전류 조건이다. 측정창과 935에서의 적용성은 미확인이다."
+    },
+    {
+      "id": "iac_duty_to_actual_opening",
+      "value": null,
+      "unit": "%",
+      "conditions": {
+        "applicability": "1994 Volvo 940 GL B230FB/AW, LH 935·EZK 175",
+        "operating_state": "LH 33번 파형 듀티에서 밸브의 실제 개도를 환산하는 경우"
+      },
+      "source": {
+        "title": "Volvo TP32134/1",
+        "locator": "Monitor Test, 인쇄 233·235쪽",
+        "url": "https://www.240.se/litteratur/tp32134.pdf#page=235"
+      },
+      "verification": {
+        "status": "UNVERIFIED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "VST 표시 %, 저측 드라이버 듀티, 기계 개도의 대응이 확인될 때까지 각각의 관측으로 기록한다."
+    },
+    {
+      "id": "iac_observation_01",
+      "value": {
+        "minimum": 38,
+        "maximum": 41
+      },
+      "unit": "% indicated CIS opening",
+      "conditions": {
+        "applicability": "Volvo 200-series LH-Jetronic 2.4 fuel system bulletin, June 1990. No direct 1994 B230FB/AW 935/175 normative limits.",
+        "operating_state": "historical B230F; warm idle, neutral, A/C off",
+        "reference_point": "VST Monitor display via branch box with battery reference"
+      },
+      "source": {
+        "title": "Volvo SM 200-2-23-211 (1990)",
+        "locator": "pp. 1–4, B230F",
+        "revision": "5e912832b4f19c750ff9fbd37e725b595fce7906d365224512537dc7d5568a49",
+        "url": "https://www.240.se/litteratur/sm23-211.pdf#page=4"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "sensor_lookup": {
+        "signal": "iac",
+        "module": "LH2.4",
+        "pin": 33,
+        "source_id": "owner-volvo-sb-200-2-23-211",
+        "display_value": "38–41% indicated CIS opening"
+      },
+      "note": "pp.1, 2, 4. Displayed opening must not be equated to measured pin duty."
+    }
+  ]
+}

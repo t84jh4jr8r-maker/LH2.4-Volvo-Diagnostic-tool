@@ -1,0 +1,299 @@
+{
+  "schema_version": 1,
+  "id": "lh24_935",
+  "title": "Bosch LH-Jetronic 2.4 0280000935",
+  "records": [
+    {
+      "id": "lh24_935_identity",
+      "value": {
+        "manufacturer": "Bosch",
+        "part_number": "0280000935",
+        "wiring_designator": "4/23"
+      },
+      "unit": null,
+      "conditions": {
+        "applicability": "1994 Volvo 940 GL B230FB, AW automatic, Bosch LH 935 and EZK 175",
+        "operating_state": "ECU profile identification"
+      },
+      "source": {
+        "title": "Volvo 940 diagnostic project, AGENTS.md",
+        "locator": "target and project scope"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "Owner-confirmed part number. The harness designator is documented on TP3904202 printed p. 22."
+    },
+    {
+      "id": "lh24_935_supply_roles",
+      "value": {
+        "fused_permanent_supply": 4,
+        "system_relay_output_supply": 9,
+        "key_switched_supply": 35
+      },
+      "unit": null,
+      "conditions": {
+        "applicability": "1994 Volvo 940 GL B230FB, AW automatic, Bosch LH 935 and EZK 175",
+        "operating_state": "Factory wiring normal supply paths"
+      },
+      "source": {
+        "title": "Volvo 940 Wiring Diagrams, TP3904202",
+        "locator": "printed pp. 22, 40",
+        "url": "https://ozvolvo.org/archive/?book=908864f399",
+        "revision": "1994"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "These roles locate useful simultaneous observations before a stall. The terminal voltage limits are open."
+    },
+    {
+      "id": "lh24_935_ground_roles",
+      "value": {
+        "signal_ground": 5,
+        "output_stage_ground": 17
+      },
+      "unit": null,
+      "conditions": {
+        "applicability": "1994 Volvo 940 GL B230FB, AW automatic, Bosch LH 935 and EZK 175",
+        "operating_state": "Factory harness reference points"
+      },
+      "source": {
+        "title": "Volvo 940 Wiring Diagrams, TP3904202",
+        "locator": "printed pp. 20, 22",
+        "url": "https://ozvolvo.org/archive/?book=908864f399",
+        "revision": "1994"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "The references serve different roles. Confirm their voltage difference under load before correlating input measurements."
+    },
+    {
+      "id": "lh24_935_sensor_interfaces",
+      "value": {
+        "amm_return": 6,
+        "amm_signal": 7,
+        "idle_switch": 2,
+        "wide_open_switch": 3,
+        "oxygen_signal": 24,
+        "idle_valve_command": 33
+      },
+      "unit": null,
+      "conditions": {
+        "applicability": "1994 Volvo 940 GL B230FB, AW automatic, Bosch LH 935 and EZK 175",
+        "operating_state": "Naturally aspirated wiring topology"
+      },
+      "source": {
+        "title": "Volvo 940 Wiring Diagrams, TP3904202",
+        "locator": "printed pp. 22",
+        "url": "https://ozvolvo.org/archive/?book=908864f399",
+        "revision": "1994"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "Sensor transfer functions, voltage limits, and the IAC command waveform still need target evidence."
+    },
+    {
+      "id": "lh24_935_injector_output_electrical_limits",
+      "value": null,
+      "unit": null,
+      "conditions": {
+        "applicability": "1994 Volvo 940 GL B230FB, AW automatic, Bosch LH 935 and EZK 175",
+        "operating_state": "LH 18 active, inactive, load open, and transient behavior"
+      },
+      "source": {
+        "title": "Volvo 940 RSR observability research",
+        "locator": "RSR-09 and RSR-15"
+      },
+      "verification": {
+        "status": "UNVERIFIED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "Factory wiring identifies a shared low-side control. Driver protection, internal bias and input measurement limits remain unverified."
+    },
+    {
+      "id": "lh24_935_dlc_physical_layer",
+      "value": null,
+      "unit": null,
+      "conditions": {
+        "applicability": "1994 Volvo 940 GL B230FB, AW automatic, Bosch LH 935 and EZK 175",
+        "operating_state": "LH 12 and DLC A2 observation"
+      },
+      "source": {
+        "title": "Volvo 940 Wiring Diagrams, TP3904202",
+        "locator": "printed pp. 22",
+        "url": "https://ozvolvo.org/archive/?book=908864f399",
+        "revision": "1994"
+      },
+      "verification": {
+        "status": "UNVERIFIED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "The drawing establishes a route. Signal levels, loading, polarity, timing and supported diagnostic modes require separate evidence."
+    },
+    {
+      "id": "lh24_935_auxiliary_diagnostic_terminal",
+      "value": null,
+      "unit": null,
+      "conditions": {
+        "applicability": "1994 Volvo 940 GL B230FB, AW automatic, Bosch LH 935 and EZK 175",
+        "operating_state": "Possible alternate-model use of LH 16"
+      },
+      "source": {
+        "title": "LH 2.4 connector evidence review",
+        "locator": "LH 12 and LH 16 comparison"
+      },
+      "verification": {
+        "status": "UNVERIFIED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "The source tables conflict on LH 16 use. Target diagnostic wiring and communication on this pin are unresolved."
+    },
+    {
+      "id": "lh24_935_observation_01",
+      "value": "LH 25 → EZK 8 (YEL)",
+      "unit": null,
+      "conditions": {
+        "applicability": "Mitchell 1994 Volvo 940 LH-Jetronic schematic; owner's exact wiring and electrical behavior remain unverified.",
+        "operating_state": "Mitchell PDF pp.14–15, 2.3L LH-Jetronic schematic",
+        "reference_point": "Schematic route (not a meter reference)"
+      },
+      "source": {
+        "title": "Mitchell, 1994 Volvo 940 wiring diagrams",
+        "locator": "PDF pp. 14–15",
+        "revision": "598b13c57db63f102cd020d355f463bc913a8ffdd297564a06fbd98d594002c1"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "sensor_lookup": {
+        "signal": "load",
+        "module": "LH2.4",
+        "pin": 25,
+        "source_id": "owner-mitchell-1994-940-engine"
+      },
+      "note": "Load output link, separate from injector LH 18."
+    },
+    {
+      "id": "lh24_935_observation_02",
+      "value": "LH 4/23:25 → EZK 4/10:8",
+      "unit": null,
+      "conditions": {
+        "applicability": "Owner identifies 1994 Volvo 940. Printed p.22 lists B230FB and AUTO branch. Edition, market and exact ECU coverage unverified.",
+        "operating_state": "schematic (p.22)",
+        "reference_point": "Not applicable to a wiring path"
+      },
+      "source": {
+        "title": "Volvo, 1994 940 wiring diagrams",
+        "locator": "printed p. 22",
+        "revision": "d48a426342a54fb6103f1ed2eaf9b9e27314d196df91b134d3459411075fc8a2",
+        "url": "https://ozvolvo.org/archive/?book=908864f399"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "sensor_lookup": {
+        "signal": "load",
+        "module": "LH2.4",
+        "pin": 25,
+        "source_id": "owner-volvo940-1994-lh24-p22"
+      },
+      "note": "Signal direction is shown by input/output arrows."
+    },
+    {
+      "id": "lh24_935_observation_03",
+      "value": "EZK 17 → LH 1 (YEL/GRY)",
+      "unit": null,
+      "conditions": {
+        "applicability": "Mitchell 1994 Volvo 940 LH-Jetronic schematic; owner's exact wiring and electrical behavior remain unverified.",
+        "operating_state": "Mitchell PDF pp.14–15, 2.3L LH-Jetronic schematic",
+        "reference_point": "Schematic route (not a meter reference)"
+      },
+      "source": {
+        "title": "Mitchell, 1994 Volvo 940 wiring diagrams",
+        "locator": "PDF pp. 14–15",
+        "revision": "598b13c57db63f102cd020d355f463bc913a8ffdd297564a06fbd98d594002c1"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "sensor_lookup": {
+        "signal": "rpm",
+        "module": "LH2.4",
+        "pin": 1,
+        "source_id": "owner-mitchell-1994-940-engine"
+      },
+      "note": "Electrical levels, polarity, and PPR remain open."
+    },
+    {
+      "id": "lh24_935_observation_04",
+      "value": {
+        "meter_voltage_v": {
+          "minimum": 7,
+          "maximum": 8
+        },
+        "frequency_approx_hz": 27
+      },
+      "unit": null,
+      "conditions": {
+        "applicability": "Volvo 240 1989–, revisions through June 1992. 700/900 tester menu documented; B230FB/AW Bosch 935/175 applicability unverified.",
+        "operating_state": "idle",
+        "reference_point": "LH terminal 5"
+      },
+      "source": {
+        "title": "Volvo TP32134/1",
+        "locator": "control-module signal tables",
+        "revision": "50dc6a4c7252839cea6616069361975aeda96ba9e744fdef25802cd4cd379bfa",
+        "url": "https://www.240.se/litteratur/tp32134.pdf"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "sensor_lookup": {
+        "signal": "rpm",
+        "module": "LH2.4",
+        "pin": 1,
+        "source_id": "owner-tp32134-1",
+        "display_value": "7–8 V, approximately 27 Hz"
+      },
+      "note": "Printed p.172 / PDF 174. Input from EZK 17."
+    },
+    {
+      "id": "lh24_935_observation_05",
+      "value": "EZK 4/10:17 → LH 4/23:1",
+      "unit": null,
+      "conditions": {
+        "applicability": "Owner identifies 1994 Volvo 940. Printed p.22 lists B230FB and AUTO branch. Edition, market and exact ECU coverage unverified.",
+        "operating_state": "schematic (p.22)",
+        "reference_point": "Not applicable to a wiring path"
+      },
+      "source": {
+        "title": "Volvo, 1994 940 wiring diagrams",
+        "locator": "printed p. 22",
+        "revision": "d48a426342a54fb6103f1ed2eaf9b9e27314d196df91b134d3459411075fc8a2",
+        "url": "https://ozvolvo.org/archive/?book=908864f399"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "sensor_lookup": {
+        "signal": "rpm",
+        "module": "LH2.4",
+        "pin": 1,
+        "source_id": "owner-volvo940-1994-lh24-p22"
+      },
+      "note": "Visible via C2/C3. Corroborates D1 route for schematic review."
+    }
+  ]
+}

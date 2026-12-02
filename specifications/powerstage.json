@@ -1,0 +1,304 @@
+{
+  "schema_version": 1,
+  "id": "powerstage",
+  "title": "점화 파워스테이지",
+  "records": [
+    {
+      "id": "powerstage_terminal_roles",
+      "value": {
+        "module_designator": "4/15",
+        "terminals": {
+          "1": "코일 20/1 단자 1 및 계기판 방향",
+          "2": "전력 접지",
+          "3": "EZK 제어선 실드",
+          "4": "점화 스위치 공급",
+          "5": "EZK 16의 트리거 입력"
+        }
+      },
+      "unit": null,
+      "conditions": {
+        "applicability": "1994 Volvo 940 GL B230FB/AW, LH 0280000935 and EZ116K 0227400175; schematic evidence, installed harness unverified",
+        "operating_state": "순정 자연흡기 점화 배선 대조"
+      },
+      "source": {
+        "title": "Volvo TP3904202, 1994 940 wiring diagrams",
+        "locator": "인쇄 34쪽, EZK 4/10·파워스테이지 4/15·코일 20/1",
+        "url": "https://ozvolvo.org/archive/?book=908864f399",
+        "revision": "1994"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "도면 단자의 기능을 기록한다. 실제 하네스의 키잉과 단자 연속성은 확인이 필요하다."
+    },
+    {
+      "id": "powerstage_documented_part",
+      "value": {
+        "bosch": "0227100124",
+        "volvo": "3501921-5"
+      },
+      "unit": null,
+      "conditions": {
+        "applicability": "Volvo 700/900 B230FB 1991년 이후 제원",
+        "operating_state": "문헌상 부품 식별"
+      },
+      "source": {
+        "title": "Volvo 700/900 Pocket Data, ignition systems",
+        "locator": "인쇄 23쪽, power stage 1991–",
+        "url": "https://sergvolvo.com/spravochnic/PDBC/789.pdf"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "4/15는 도면상의 부품 지정이다. 장착품의 각인과 이력은 별도 확인이 필요하다."
+    },
+    {
+      "id": "powerstage_command_and_delivery_evidence",
+      "value": [
+        "EZK 16 명령",
+        "파워스테이지 5 입력",
+        "파워스테이지 4 전원과 2 접지",
+        "코일 15 전원",
+        "코일 1차 전류",
+        "2차 점화"
+      ],
+      "unit": null,
+      "conditions": {
+        "applicability": "1994 Volvo 940 GL B230FB/AW, LH 0280000935 and EZ116K 0227400175",
+        "operating_state": "동기 캡처로 시동 불량 또는 정지 직전의 점화 관측을 비교"
+      },
+      "source": {
+        "title": "Volvo 940 점화 연구 검토",
+        "locator": "docs/CORE_POWER_STAGE_AUDIT.md, 시동 꺼짐에서 점화 계통을 구분하는 근거"
+      },
+      "verification": {
+        "status": "CALCULATED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "입력 명령이 확인되어도 1차 전류와 2차 점화는 각각 확인이 필요하다. 관측이 빠지면 단품 원인을 확정하지 않는다."
+    },
+    {
+      "id": "powerstage_trigger_input_electrical_limits",
+      "value": null,
+      "unit": null,
+      "conditions": {
+        "applicability": "1994 Volvo 940 GL B230FB/AW, LH 0280000935 and EZ116K 0227400175",
+        "operating_state": "파워스테이지 5와 EZK 16을 해석하거나 입력 회로를 검증할 때"
+      },
+      "source": {
+        "title": "Volvo 940 점화 연구 검토",
+        "locator": "docs/CORE_POWER_STAGE_AUDIT.md, 시동 꺼짐에서 점화 계통을 구분하는 근거"
+      },
+      "verification": {
+        "status": "UNVERIFIED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "트리거의 임계값과 히스테리시스, 입력 부하, EZK 허용 부하, 파형과 무전원 역급전은 확정 전이다. 역사적 Running Test 조건으로 이 한계를 대체할 수 없다."
+    },
+    {
+      "id": "powerstage_primary_output_electrical_limits",
+      "value": null,
+      "unit": null,
+      "conditions": {
+        "applicability": "1994 Volvo 940 GL B230FB/AW, LH 0280000935 and EZ116K 0227400175",
+        "operating_state": "파워스테이지 1과 코일 1차의 동작 및 과도응답을 검토할 때"
+      },
+      "source": {
+        "title": "Volvo 940 점화 연구 검토",
+        "locator": "docs/CORE_POWER_STAGE_AUDIT.md, 시동 꺼짐에서 점화 계통을 구분하는 근거"
+      },
+      "verification": {
+        "status": "UNVERIFIED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "실제 클램프 전압, 전류 제한, 충전 시간, 열 특성 및 과도 입력 보호에 필요한 한계를 확인해야 한다."
+    },
+    {
+      "id": "powerstage_historical_supply_comparison_tolerance",
+      "value": null,
+      "unit": "V",
+      "conditions": {
+        "applicability": "Volvo 240 LH 2.4/LH 3.1 및 EZ116K용 역사적 절차",
+        "operating_state": "Running Test UH에서 PS 4, EZK 6과 LH 35 공급을 비교"
+      },
+      "source": {
+        "title": "Volvo TP32134/1",
+        "locator": "인쇄 232쪽 / PDF 234쪽, UH",
+        "url": "https://www.240.se/litteratur/tp32134.pdf#page=234"
+      },
+      "verification": {
+        "status": "UNVERIFIED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "문서는 서로 다른 공급 전압을 조건으로 제시한다. 수치 허용오차는 확인되지 않았다."
+    },
+    {
+      "id": "powerstage_observation_01",
+      "value": {
+        "meter_voltage_approx_v": 0.85,
+        "frequency_approx_hz": 27
+      },
+      "unit": null,
+      "conditions": {
+        "applicability": "Volvo 240 1989–, revisions through June 1992. 700/900 tester menu documented; B230FB/AW Bosch 935/175 applicability unverified.",
+        "operating_state": "idle",
+        "reference_point": "EZK terminal 20"
+      },
+      "source": {
+        "title": "Volvo TP32134/1",
+        "locator": "control-module signal tables",
+        "revision": "50dc6a4c7252839cea6616069361975aeda96ba9e744fdef25802cd4cd379bfa",
+        "url": "https://www.240.se/litteratur/tp32134.pdf"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "sensor_lookup": {
+        "signal": "ignition",
+        "module": "EZ116K",
+        "pin": 16,
+        "source_id": "owner-tp32134-1",
+        "display_value": "Approximately 850 mV and 27 Hz"
+      },
+      "note": "Printed p.180 / PDF 182. Trigger to power stage; meter reading is not a waveform limit."
+    },
+    {
+      "id": "powerstage_observation_02",
+      "value": "EZK 4/10:16 → ignition amplifier 4/15",
+      "unit": null,
+      "conditions": {
+        "applicability": "Printed p.34, B200 F/G and B230 F/FB/FD. Edition and as-built Bosch 175 fitment pending.",
+        "operating_state": "schematic (p.34)",
+        "reference_point": "Not applicable to a wiring path"
+      },
+      "source": {
+        "title": "Volvo, 1994 940 wiring diagrams",
+        "locator": "printed p. 34",
+        "revision": "1cc7e5ed50c7183ccec9186f011fde4f268f8ce3e2f744f37efe38f3caa43357",
+        "url": "https://ozvolvo.org/archive/?book=908864f399"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "sensor_lookup": {
+        "signal": "ignition",
+        "module": "EZ116K",
+        "pin": 16,
+        "source_id": "owner-volvo940-ez116k-p34"
+      },
+      "note": "Control signal circuit, separate from coil primary."
+    },
+    {
+      "id": "powerstage_observation_03",
+      "value": "No voltage above 7 V within 200 ms",
+      "unit": null,
+      "conditions": {
+        "applicability": "240 TP32134/1 printed p.229; factory VST Running Test",
+        "operating_state": "Running Test; 200 ms observation",
+        "reference_point": "VST adapter measurement"
+      },
+      "source": {
+        "title": "Volvo TP32134/1",
+        "locator": "factory Running Test UF",
+        "revision": "50dc6a4c7252839cea6616069361975aeda96ba9e744fdef25802cd4cd379bfa",
+        "url": "https://www.240.se/litteratur/tp32134.pdf#page=231"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "sensor_lookup": {
+        "signal": "power-stage",
+        "module": "PS",
+        "pin": 1,
+        "source_id": "coreps-tp32134-uf"
+      },
+      "note": "This is a level event. A steady high signal can avoid the message without proving coil switching or spark."
+    },
+    {
+      "id": "powerstage_observation_04",
+      "value": "Voltage exceeds 1.2 V",
+      "unit": null,
+      "conditions": {
+        "applicability": "240 TP32134/1 printed p.231; factory VST Running Test",
+        "operating_state": "Running Test; ground check",
+        "reference_point": "VST adapter measurement"
+      },
+      "source": {
+        "title": "Volvo TP32134/1",
+        "locator": "factory Running Test UG",
+        "revision": "50dc6a4c7252839cea6616069361975aeda96ba9e744fdef25802cd4cd379bfa",
+        "url": "https://www.240.se/litteratur/tp32134.pdf#page=233"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "sensor_lookup": {
+        "signal": "power-stage",
+        "module": "PS",
+        "pin": 2,
+        "source_id": "coreps-tp32134-ug"
+      },
+      "note": "Comparison in the factory tester; installed ground drop requires a reference and load condition."
+    },
+    {
+      "id": "powerstage_observation_05",
+      "value": "Supply fails to exceed 1 V on entry, or PS 4, EZK 6 and LH 35 supplies disagree",
+      "unit": null,
+      "conditions": {
+        "applicability": "240 TP32134/1 printed p.232; factory VST Running Test",
+        "operating_state": "Running Test entry or comparison of connected supplies",
+        "reference_point": "VST adapter measurement"
+      },
+      "source": {
+        "title": "Volvo TP32134/1",
+        "locator": "factory Running Test UH",
+        "revision": "50dc6a4c7252839cea6616069361975aeda96ba9e744fdef25802cd4cd379bfa",
+        "url": "https://www.240.se/litteratur/tp32134.pdf#page=234"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "sensor_lookup": {
+        "signal": "power-stage",
+        "module": "PS",
+        "pin": 4,
+        "source_id": "coreps-tp32134-uh"
+      },
+      "note": "Mismatch tolerance unspecified. This is not the minimum operating voltage of the module."
+    },
+    {
+      "id": "powerstage_observation_06",
+      "value": "No voltage above 2.5 V during a speed-dependent window, about 300 ms at idle",
+      "unit": null,
+      "conditions": {
+        "applicability": "240 TP32134/1 printed p.223; factory VST Running Test",
+        "operating_state": "Running Test; idle example",
+        "reference_point": "VST adapter measurement"
+      },
+      "source": {
+        "title": "Volvo TP32134/1",
+        "locator": "factory Running Test UC",
+        "revision": "50dc6a4c7252839cea6616069361975aeda96ba9e744fdef25802cd4cd379bfa",
+        "url": "https://www.240.se/litteratur/tp32134.pdf#page=225"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "sensor_lookup": {
+        "signal": "power-stage",
+        "module": "PS",
+        "pin": 5,
+        "source_id": "coreps-tp32134-uc"
+      },
+      "note": "Compare with EZK 16 at the same time. RPM-to-window function unspecified."
+    }
+  ]
+}

@@ -1,0 +1,364 @@
+{
+  "schema_version": 1,
+  "id": "ez116k_175",
+  "title": "Bosch EZ116K 0227400175",
+  "records": [
+    {
+      "id": "ez116k_175_identity",
+      "value": {
+        "manufacturer": "Bosch",
+        "part_number": "0227400175",
+        "volvo_part_number": "3531648",
+        "wiring_designator": "4/10"
+      },
+      "unit": null,
+      "conditions": {
+        "applicability": "1994 Volvo 940 GL B230FB, AW automatic, Bosch LH 935 and EZK 175",
+        "operating_state": "ECU profile identification"
+      },
+      "source": {
+        "title": "Volvo 940 diagnostic project, AGENTS.md",
+        "locator": "target and project scope"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "Owner-confirmed part numbers. The wiring designator appears on TP3904202 printed p. 34."
+    },
+    {
+      "id": "ez116k_175_supply_and_ground",
+      "value": {
+        "key_switched_supply": 6,
+        "ecu_ground": 20
+      },
+      "unit": null,
+      "conditions": {
+        "applicability": "1994 Volvo 940 GL B230FB, AW automatic, Bosch LH 935 and EZK 175",
+        "operating_state": "Factory ignition wiring"
+      },
+      "source": {
+        "title": "Volvo 940 Wiring Diagrams, TP3904202",
+        "locator": "printed pp. 34, 40",
+        "url": "https://ozvolvo.org/archive/?book=908864f399",
+        "revision": "1994"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "Use the documented ground reference when comparing ECU supply and output observations."
+    },
+    {
+      "id": "ez116k_175_raw_crank_interface",
+      "value": {
+        "input_pair": [
+          10,
+          23
+        ],
+        "shield": 11,
+        "sensor": "7/25",
+        "series_connector": "C156"
+      },
+      "unit": null,
+      "conditions": {
+        "applicability": "1994 Volvo 940 GL B230FB, AW automatic, Bosch LH 935 and EZK 175",
+        "operating_state": "Variable-reluctance sensor circuit"
+      },
+      "source": {
+        "title": "Volvo 940 Wiring Diagrams, TP3904202",
+        "locator": "printed pp. 34",
+        "url": "https://ozvolvo.org/archive/?book=908864f399",
+        "revision": "1994"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "The published route supports differential analysis. The target waveform, polarity, voltage limits and allowable loading remain open."
+    },
+    {
+      "id": "ez116k_175_ignition_amplifier_trigger",
+      "value": {
+        "ezk_output": 16,
+        "ignition_amplifier": "4/15",
+        "stage_input": 5
+      },
+      "unit": null,
+      "conditions": {
+        "applicability": "1994 Volvo 940 GL B230FB, AW automatic, Bosch LH 935 and EZK 175",
+        "operating_state": "Ignition command path"
+      },
+      "source": {
+        "title": "Volvo System Tester TP32053/1",
+        "locator": "GC, printed p. 44; cross-checked against TP3904202 p. 34",
+        "url": "https://ozvolvo.org/archive/?book=d229ebbd15",
+        "revision": "preliminary"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "The path carries control to the power stage. Coil primary current and secondary spark require their own evidence."
+    },
+    {
+      "id": "ez116k_175_raw_crank_input_limits",
+      "value": null,
+      "unit": null,
+      "conditions": {
+        "applicability": "1994 Volvo 940 GL B230FB, AW automatic, Bosch LH 935 and EZK 175",
+        "operating_state": "Capture candidate D0 during cranking and running"
+      },
+      "source": {
+        "title": "Volvo 940 Digital Breakout Box electrical design review",
+        "locator": "Raw crank D0 and bench scope"
+      },
+      "verification": {
+        "status": "UNVERIFIED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "Target extrema, transients, differential and common-mode limits, and permissible added loading are still open. Initial breakout design leaves D0 unpopulated."
+    },
+    {
+      "id": "ez116k_175_platform_and_diagnostic_limits",
+      "value": null,
+      "unit": null,
+      "conditions": {
+        "applicability": "1994 Volvo 940 GL B230FB, AW automatic, Bosch LH 935 and EZK 175",
+        "operating_state": "Internal hardware, program image and EZK 1/A6"
+      },
+      "source": {
+        "title": "Project roadmap",
+        "locator": "Stage 9 EZK175 and Stage 10 VST"
+      },
+      "verification": {
+        "status": "UNVERIFIED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "The project still needs a verified matching ROM and PCB revision, plus target DLC physical-layer and protocol evidence."
+    },
+    {
+      "id": "ez116k_175_observation_01",
+      "value": "Knock sensor 7/24 return via C132 → EZK 4/10:12",
+      "unit": null,
+      "conditions": {
+        "applicability": "Printed p.34, B200 F/G and B230 F/FB/FD. Edition and as-built Bosch 175 fitment pending.",
+        "operating_state": "schematic (p.34)",
+        "reference_point": "Not applicable to a wiring path"
+      },
+      "source": {
+        "title": "Volvo, 1994 940 wiring diagrams",
+        "locator": "printed p. 34",
+        "revision": "1cc7e5ed50c7183ccec9186f011fde4f268f8ce3e2f744f37efe38f3caa43357",
+        "url": "https://ozvolvo.org/archive/?book=908864f399"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "sensor_lookup": {
+        "signal": "knock",
+        "module": "EZ116K",
+        "pin": 12,
+        "source_id": "owner-volvo940-ez116k-p34"
+      }
+    },
+    {
+      "id": "ez116k_175_observation_02",
+      "value": "Knock sensor 7/24 signal via C132 → EZK 4/10:13",
+      "unit": null,
+      "conditions": {
+        "applicability": "Printed p.34, B200 F/G and B230 F/FB/FD. Edition and as-built Bosch 175 fitment pending.",
+        "operating_state": "schematic (p.34)",
+        "reference_point": "Not applicable to a wiring path"
+      },
+      "source": {
+        "title": "Volvo, 1994 940 wiring diagrams",
+        "locator": "printed p. 34",
+        "revision": "1cc7e5ed50c7183ccec9186f011fde4f268f8ce3e2f744f37efe38f3caa43357",
+        "url": "https://ozvolvo.org/archive/?book=908864f399"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "sensor_lookup": {
+        "signal": "knock",
+        "module": "EZ116K",
+        "pin": 13,
+        "source_id": "owner-volvo940-ez116k-p34"
+      }
+    },
+    {
+      "id": "ez116k_175_observation_03",
+      "value": "LH 25 → EZK 8 (YEL)",
+      "unit": null,
+      "conditions": {
+        "applicability": "Mitchell 1994 Volvo 940 LH-Jetronic schematic; owner's exact wiring and electrical behavior remain unverified.",
+        "operating_state": "Mitchell PDF pp.14–15, 2.3L LH-Jetronic schematic",
+        "reference_point": "Schematic route (not a meter reference)"
+      },
+      "source": {
+        "title": "Mitchell, 1994 Volvo 940 wiring diagrams",
+        "locator": "PDF pp. 14–15",
+        "revision": "598b13c57db63f102cd020d355f463bc913a8ffdd297564a06fbd98d594002c1"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "sensor_lookup": {
+        "signal": "load",
+        "module": "EZ116K",
+        "pin": 8,
+        "source_id": "owner-mitchell-1994-940-engine"
+      },
+      "note": "Load input link, waveform unverified."
+    },
+    {
+      "id": "ez116k_175_observation_04",
+      "value": "LH 4/23:25 → C55/C50 → EZK 4/10:8",
+      "unit": null,
+      "conditions": {
+        "applicability": "Printed p.34, B200 F/G and B230 F/FB/FD. Edition and as-built Bosch 175 fitment pending.",
+        "operating_state": "schematic (p.34)",
+        "reference_point": "Not applicable to a wiring path"
+      },
+      "source": {
+        "title": "Volvo, 1994 940 wiring diagrams",
+        "locator": "printed p. 34",
+        "revision": "1cc7e5ed50c7183ccec9186f011fde4f268f8ce3e2f744f37efe38f3caa43357",
+        "url": "https://ozvolvo.org/archive/?book=908864f399"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "sensor_lookup": {
+        "signal": "load",
+        "module": "EZ116K",
+        "pin": 8,
+        "source_id": "owner-volvo940-ez116k-p34"
+      },
+      "note": "Cross-check with p.22."
+    },
+    {
+      "id": "ez116k_175_observation_05",
+      "value": "EZK 17 → LH 1 (YEL/GRY)",
+      "unit": null,
+      "conditions": {
+        "applicability": "Mitchell 1994 Volvo 940 LH-Jetronic schematic; owner's exact wiring and electrical behavior remain unverified.",
+        "operating_state": "Mitchell PDF pp.14–15, 2.3L LH-Jetronic schematic",
+        "reference_point": "Schematic route (not a meter reference)"
+      },
+      "source": {
+        "title": "Mitchell, 1994 Volvo 940 wiring diagrams",
+        "locator": "PDF pp. 14–15",
+        "revision": "598b13c57db63f102cd020d355f463bc913a8ffdd297564a06fbd98d594002c1"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "sensor_lookup": {
+        "signal": "rpm",
+        "module": "EZ116K",
+        "pin": 17,
+        "source_id": "owner-mitchell-1994-940-engine"
+      },
+      "note": "Corroborates D1 candidate with Volvo pp.22/34."
+    },
+    {
+      "id": "ez116k_175_observation_06",
+      "value": {
+        "minimum": 6,
+        "maximum": 9
+      },
+      "unit": "V DC",
+      "conditions": {
+        "applicability": "Preliminary Volvo manual; 740/940 MY92 circuit diagrams except 940 SE USA/CDN. Certain branches name B230F/FB. 1994 935/175 values unverified.",
+        "operating_state": "cranking; TP32053/1 GD4",
+        "reference_point": "EZK terminal 20"
+      },
+      "source": {
+        "title": "Volvo TP32053/1 (preliminary)",
+        "locator": "GD3–GD4, printed p. 48",
+        "revision": "c157d1d0cdb89b86fc614e273db681b99350bdb589ded45cb56c65bb750424f4",
+        "url": "https://ozvolvo.org/archive/?book=d229ebbd15"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "sensor_lookup": {
+        "signal": "rpm",
+        "module": "EZ116K",
+        "pin": 17,
+        "source_id": "archive-tp32053-1",
+        "display_value": "6–9 V DC on the illustrated meter"
+      },
+      "note": "Printed p.48 / PDF p.35. Distinguish cranking meter measurement from an edge threshold in Running Test."
+    },
+    {
+      "id": "ez116k_175_observation_07",
+      "value": {
+        "meter_voltage_v": {
+          "minimum": 7,
+          "maximum": 8
+        },
+        "frequency_approx_hz": 27
+      },
+      "unit": null,
+      "conditions": {
+        "applicability": "Volvo 240 1989–, revisions through June 1992. 700/900 tester menu documented; B230FB/AW Bosch 935/175 applicability unverified.",
+        "operating_state": "idle",
+        "reference_point": "EZK terminal 20"
+      },
+      "source": {
+        "title": "Volvo TP32134/1",
+        "locator": "control-module signal tables",
+        "revision": "50dc6a4c7252839cea6616069361975aeda96ba9e744fdef25802cd4cd379bfa",
+        "url": "https://www.240.se/litteratur/tp32134.pdf"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "sensor_lookup": {
+        "signal": "rpm",
+        "module": "EZ116K",
+        "pin": 17,
+        "source_id": "owner-tp32134-1",
+        "display_value": "7–8 V, approximately 27 Hz"
+      },
+      "note": "Printed p.180 / PDF 182. Destination stated as fuel system pin 1, consistent with the supplied 940 board wiring on pp.22 and 34."
+    },
+    {
+      "id": "ez116k_175_observation_08",
+      "value": "EZK 4/10:17 → C2/C3 → LH 4/23:1",
+      "unit": null,
+      "conditions": {
+        "applicability": "Printed p.34, B200 F/G and B230 F/FB/FD. Edition and as-built Bosch 175 fitment pending.",
+        "operating_state": "schematic (p.34)",
+        "reference_point": "Not applicable to a wiring path"
+      },
+      "source": {
+        "title": "Volvo, 1994 940 wiring diagrams",
+        "locator": "printed p. 34",
+        "revision": "1cc7e5ed50c7183ccec9186f011fde4f268f8ce3e2f744f37efe38f3caa43357",
+        "url": "https://ozvolvo.org/archive/?book=908864f399"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "sensor_lookup": {
+        "signal": "rpm",
+        "module": "EZ116K",
+        "pin": 17,
+        "source_id": "owner-volvo940-ez116k-p34"
+      },
+      "note": "Cross-check with p.22. Conditioned RPM candidate."
+    }
+  ]
+}

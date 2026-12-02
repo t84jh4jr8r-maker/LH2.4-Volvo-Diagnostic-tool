@@ -1,0 +1,960 @@
+{
+  "schema_version": 1,
+  "id": "vst",
+  "title": "Virtual VST diagnostic access and Digital Breakout Box observation references",
+  "records": [
+    {
+      "id": "vst_st_legacy_access",
+      "value": {
+        "location": "engine compartment",
+        "adapter_vehicle_end_pins": 6,
+        "connector_options": [
+          "A",
+          "B"
+        ]
+      },
+      "unit": null,
+      "conditions": {
+        "applicability": "Volvo Scan Tool ST on covered vehicles through model year 1995",
+        "operating_state": "Select the DLC according to the system being diagnosed."
+      },
+      "source": {
+        "title": "Volvo Scan Tool ST manual",
+        "locator": "printed pp. 20, 22",
+        "revision": "Edition unverified"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "For the target LH and EZK paths use socket A as documented in the 1994 wiring diagrams."
+    },
+    {
+      "id": "vst_dlc_family_generation",
+      "value": "Volvo Diagnostics I, first version",
+      "unit": null,
+      "conditions": {
+        "applicability": "Volvo 900 series, LH 2.4 and EZ116K",
+        "operating_state": "Volvo Scan Tool connected to the specified DLC, ignition on, battery voltage normal."
+      },
+      "source": {
+        "title": "Volvo Scan Tool ST manual",
+        "locator": "printed pp. 117, 119",
+        "revision": "Edition unverified"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "The manual places these systems in the first generation. Exact response and timing for the two Bosch part numbers still need verification."
+    },
+    {
+      "id": "vst_st_dlc_cable_routes",
+      "value": {
+        "lh24": {
+          "ecu_component": "4/23",
+          "ecu_terminal": 12,
+          "dlc_socket": "A2",
+          "st_intermediate_16_pin_terminal": 2,
+          "st_cable_25_pin_terminal": 2
+        },
+        "ez116k": {
+          "ecu_component": "4/10",
+          "ecu_terminal": 1,
+          "dlc_socket": "A6",
+          "st_intermediate_16_pin_terminal": 8,
+          "st_cable_25_pin_terminal": 6
+        }
+      },
+      "unit": null,
+      "conditions": {
+        "applicability": "1994 Volvo 940 GL B230FB/AW, LH 2.4 Bosch 0280000935 and EZ116K Bosch 0227400175",
+        "operating_state": "Schematic paths joined to the documented Scan Tool cable continuity tables."
+      },
+      "source": {
+        "title": "1994 Volvo 940 wiring diagrams and Volvo Scan Tool ST manual",
+        "locator": "wiring printed pp. 22 and 34, ST printed p. 153 KB11 and p. 155 KB13",
+        "revision": "Wiring TP3904202, ST edition unverified"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "The 16-pin connector is an ST cable intermediate link. The adapter-box data circuitry and installed continuity remain unverified."
+    },
+    {
+      "id": "vst_st_adapter_25_pin_supplies",
+      "value": {
+        "battery_voltage_terminals": [
+          15,
+          20,
+          21,
+          22
+        ],
+        "ground_continuity_terminals": [
+          23,
+          24,
+          25
+        ]
+      },
+      "unit": null,
+      "conditions": {
+        "applicability": "Volvo Scan Tool ST cable at the adapter-box 25-pin connector",
+        "operating_state": "ST troubleshooting with the cable separated at the adapter box. KB6 uses ignition on for supply and KB7 uses ignition off for continuity."
+      },
+      "source": {
+        "title": "Volvo Scan Tool ST manual",
+        "locator": "printed p. 150 KB6 and KB7",
+        "revision": "Edition unverified"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "These are ST cable power and ground checks. The vehicle diagnostic lines are identified in the separate cable route record."
+    },
+    {
+      "id": "vst_st_body_3_pin_supplies",
+      "value": {
+        "terminal_1_supply_v": {
+          "min": 7,
+          "max": 9
+        },
+        "terminal_2_ground_continuity_ohm_approx": 0,
+        "terminal_3_supply": "battery voltage"
+      },
+      "unit": null,
+      "conditions": {
+        "applicability": "Volvo Scan Tool ST separate 3-pin body connector",
+        "operating_state": "At the disconnected body connector. KB8 measures supply with adapter-box power on and KB9 checks ground continuity."
+      },
+      "source": {
+        "title": "Volvo Scan Tool ST manual",
+        "locator": "printed p. 151 KB8 and KB9",
+        "revision": "Edition unverified"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "These values describe tool power. The target DLC electrical limits remain unknown."
+    },
+    {
+      "id": "vst_st_engine_bay_adapter_continuity",
+      "value": {
+        "checked_16_pin_terminals": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          16
+        ],
+        "internally_linked_pair": [
+          5,
+          16
+        ],
+        "other_listed_pairs": "open"
+      },
+      "unit": null,
+      "conditions": {
+        "applicability": "Volvo Scan Tool ST engine-compartment adapter",
+        "operating_state": "Adapter disconnected during continuity checks."
+      },
+      "source": {
+        "title": "Volvo Scan Tool ST manual",
+        "locator": "printed pp. 155–156 KB13 and KB14",
+        "revision": "Edition unverified"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      }
+    },
+    {
+      "id": "vst_st_communication_recovery_observations",
+      "value": [
+        "tool startup",
+        "DLC response observed",
+        "intermittent contact candidate"
+      ],
+      "unit": null,
+      "conditions": {
+        "applicability": "Volvo Scan Tool ST troubleshooting",
+        "operating_state": "Classify distinct observations in prior captures and service records."
+      },
+      "source": {
+        "title": "Volvo Scan Tool ST manual",
+        "locator": "printed pp. 152, 157 KB10 and KB15",
+        "revision": "Edition unverified"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "Startup provides evidence of tool power-up. Pin contact or corrosion is a candidate when communication returns."
+    },
+    {
+      "id": "vst_dlc_dtm1_menu",
+      "value": {
+        "lh24": [
+          "read DTC",
+          "erase DTC"
+        ],
+        "ez116k": [
+          "read DTC",
+          "erase DTC"
+        ]
+      },
+      "unit": null,
+      "conditions": {
+        "applicability": "Volvo 900 series, LH 2.4 and EZ116K",
+        "operating_state": "Original Scan Tool diagnostic menu under the specified ignition and battery conditions."
+      },
+      "source": {
+        "title": "Volvo Scan Tool ST manual",
+        "locator": "printed pp. 117, 119",
+        "revision": "Edition unverified"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "This project permits offline interpretation of recorded reads. Live DTC clearing is disabled."
+    },
+    {
+      "id": "vst_dlc_lh24_dtm2_inputs",
+      "value": [
+        "A/C request",
+        "automatic transmission engine-speed compensation",
+        "A/C compressor switching on",
+        "engine-speed sensor signal",
+        "engine-speed signal from ignition",
+        "TPS idle contact",
+        "TPS full-load contact"
+      ],
+      "unit": null,
+      "conditions": {
+        "applicability": "Volvo 900 series LH 2.4, depending on fitted equipment",
+        "operating_state": "Original Scan Tool MOD 2 input confirmation."
+      },
+      "source": {
+        "title": "Volvo Scan Tool ST manual",
+        "locator": "printed pp. 117–118",
+        "revision": "Edition unverified"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "Configured for retrospective interpretation of observed inputs. The exact 935 responses are unverified."
+    },
+    {
+      "id": "vst_dlc_ez116k_dtm2_inputs",
+      "value": [
+        "engine-speed sensor signal",
+        "TPS idle contact"
+      ],
+      "unit": null,
+      "conditions": {
+        "applicability": "Volvo 900 series EZ116K",
+        "operating_state": "Original Scan Tool MOD 2 input confirmation."
+      },
+      "source": {
+        "title": "Volvo Scan Tool ST manual",
+        "locator": "printed pp. 119–120",
+        "revision": "Edition unverified"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "Configured for retrospective interpretation of observed inputs. The exact 175 responses are unverified."
+    },
+    {
+      "id": "vst_dlc_dtm3_documented",
+      "value": {
+        "lh24": "equipment-dependent cyclic actuator test",
+        "ez116k": "cyclic EGR controller test on equipped variants"
+      },
+      "unit": null,
+      "conditions": {
+        "applicability": "Volvo 900 series, LH 2.4 and EZ116K",
+        "operating_state": "Original Scan Tool MOD 3 menu."
+      },
+      "source": {
+        "title": "Volvo Scan Tool ST manual",
+        "locator": "printed pp. 118, 120",
+        "revision": "Edition unverified"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "Active commands are disabled. Target EGR fitment is unverified."
+    },
+    {
+      "id": "vst_dlc_target_extended_features",
+      "value": {
+        "exact_module_protocol_revision": null,
+        "high_speed": null,
+        "dtm4": null,
+        "dtm5": null,
+        "dtm6": null,
+        "numeric_monitor_stream": null
+      },
+      "unit": null,
+      "conditions": {
+        "applicability": "1994 Volvo 940 GL B230FB/AW, LH 2.4 Bosch 0280000935 and EZ116K Bosch 0227400175",
+        "operating_state": "Capability of each exact module at A2 or A6."
+      },
+      "source": {
+        "title": "VST Report 01",
+        "locator": "research/vst/report01.json, dlc.target_support"
+      },
+      "verification": {
+        "status": "UNVERIFIED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "The second-version functions and inline Monitor results provide historical context. Target observations are required to fill these fields."
+    },
+    {
+      "id": "vst_dlc_historical_high_speed",
+      "value": {
+        "normal_rate_multiplier": 10,
+        "transition_time_s_approx": 25
+      },
+      "unit": null,
+      "conditions": {
+        "applicability": "North American service bulletin for covered modules, including listed B230F/FT, B234F and B6304F applications",
+        "operating_state": "OBD DTC cassette selects an increased rate when supported by the module."
+      },
+      "source": {
+        "title": "Volvo SB 28-111",
+        "locator": "Overview, p. 1",
+        "url": "https://charm.li/Volvo/1991/240%20L4-2.3L%20SOHC%20VIN%2088%20B230F/Repair%20and%20Diagnosis/Technical%20Service%20Bulletins/All%20Technical%20Service%20Bulletins/Scan%20Tool%20-%20Usage%20During%20Trouble%20Code%20Diagnostics/Overview/",
+        "revision": "February 1993"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "B230FB and the exact LH 935/EZK 175 part numbers are absent from the bulletin application list."
+    },
+    {
+      "id": "vst_lh_flash_reference_entry_counts",
+      "value": {
+        "dtm1": 1,
+        "dtm2": 2,
+        "dtm3": 3
+      },
+      "unit": null,
+      "conditions": {
+        "applicability": "Volvo 240 LH 2.4 fuel-system diagnostic socket 2",
+        "operating_state": "Historical operator button inputs separated by test mode."
+      },
+      "source": {
+        "title": "Volvo TP31361/1",
+        "locator": "printed pp. 24, 26, 29, 31",
+        "url": "https://github.com/redblockpowered/lh-jetronic/blob/18cd59919784a22df038236d8d6df50f1b328944/oddities/LH2.4%20Fault%20Tracing.pdf"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "The project can use this information to label archived sequences. Active mode entry has no approved target transport."
+    },
+    {
+      "id": "vst_lh_flash_reference_button_duration",
+      "value": {
+        "min_inclusive": 1000,
+        "max_inclusive": 3000
+      },
+      "unit": "ms",
+      "conditions": {
+        "applicability": "Volvo 240 LH 2.4 fuel-system diagnostic socket 2",
+        "operating_state": "Historical duration of each diagnostic-box button press."
+      },
+      "source": {
+        "title": "Volvo TP31361/1",
+        "locator": "printed pp. 24, 26",
+        "url": "https://github.com/redblockpowered/lh-jetronic/blob/18cd59919784a22df038236d8d6df50f1b328944/oddities/LH2.4%20Fault%20Tracing.pdf"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "Operator button timing is documented. ECU line command timing remains unverified."
+    },
+    {
+      "id": "vst_lh_flash_reference_read_alternate_duration",
+      "value": 1000,
+      "unit": "ms",
+      "conditions": {
+        "applicability": "Volvo 240 LH 2.4 fuel-system diagnostic socket 2",
+        "operating_state": "Approximate operator press for reading stored trouble codes."
+      },
+      "source": {
+        "title": "Volvo TP32134/1",
+        "locator": "printed p. 41",
+        "url": "https://www.240.se/litteratur/tp32134.pdf"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "TP32134/1 uses approximate wording. TP31361/1 reports a 1–3 s duration."
+    },
+    {
+      "id": "vst_lh_flash_reference_code_digits",
+      "value": 3,
+      "unit": null,
+      "conditions": {
+        "applicability": "Volvo 240 LH 2.4 fuel-system diagnostic socket 2",
+        "operating_state": "Visible LED fault-code groups."
+      },
+      "source": {
+        "title": "Volvo TP31361/1",
+        "locator": "printed pp. 24–26",
+        "url": "https://github.com/redblockpowered/lh-jetronic/blob/18cd59919784a22df038236d8d6df50f1b328944/oddities/LH2.4%20Fault%20Tracing.pdf"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      }
+    },
+    {
+      "id": "vst_lh_flash_reference_inter_digit_gap",
+      "value": 3000,
+      "unit": "ms",
+      "conditions": {
+        "applicability": "Volvo 240 LH 2.4 fuel-system diagnostic socket 2",
+        "operating_state": "Nominal dark interval separating adjacent digits of a visible LED code."
+      },
+      "source": {
+        "title": "Volvo TP31361/1",
+        "locator": "printed pp. 24–26",
+        "url": "https://github.com/redblockpowered/lh-jetronic/blob/18cd59919784a22df038236d8d6df50f1b328944/oddities/LH2.4%20Fault%20Tracing.pdf"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "Target line timing and decoder tolerances remain unset."
+    },
+    {
+      "id": "vst_ez_flash_reference_led_timing",
+      "value": {
+        "on_approx": 500,
+        "intra_digit_off_approx": 500,
+        "inter_digit_min": 2500,
+        "inter_digit_max": 3000
+      },
+      "unit": "ms",
+      "conditions": {
+        "applicability": "Volvo 240 B230F EZ116K ignition-system diagnostic socket 6",
+        "operating_state": "Visual timing of the historical ignition diagnostic-box LED."
+      },
+      "source": {
+        "title": "Volvo SM 2-28-201",
+        "locator": "revised printed p. 2",
+        "url": "https://www.240.se/litteratur/sm28-201.pdf#page=2",
+        "revision": "1988 bulletin, amended p. 2"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "Bosch 0227400175 electrical timing requires independent verification."
+    },
+    {
+      "id": "vst_dlc_target_electrical_timing",
+      "value": {
+        "idle_voltage_v": null,
+        "thresholds_v": null,
+        "polarity": null,
+        "pulse_width_ms": null,
+        "timing_tolerance_ms": null,
+        "active_request_waveform": null
+      },
+      "unit": null,
+      "conditions": {
+        "applicability": "1994 Volvo 940 GL B230FB/AW, LH 2.4 Bosch 0280000935 and EZ116K Bosch 0227400175",
+        "operating_state": "Physical layer at the diagnostic socket, by module and operating state."
+      },
+      "source": {
+        "title": "VST Report 01",
+        "locator": "research/vst/report01.json, flash_reference and ignition_led_reference"
+      },
+      "verification": {
+        "status": "UNVERIFIED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "The operator-button, visible LED and tool supply references have different measurement points."
+    },
+    {
+      "id": "vst_monitor_historical_acquisition",
+      "value": {
+        "path": "ECU harness adapters and distribution box",
+        "tool_kit": "9813100-6",
+        "numeric_display_count": 7,
+        "conditional_state_count": 3
+      },
+      "unit": null,
+      "conditions": {
+        "applicability": "Historical Volvo 200 LH 2.4 and equipped EZ116K systems with VST ECU harness adapters and a distribution box",
+        "operating_state": "Original VST Monitor Test with matching tester and cassette."
+      },
+      "source": {
+        "title": "Volvo SM 200-2-23-211",
+        "locator": "printed p. 1",
+        "url": "https://www.240.se/litteratur/sm23-211.pdf",
+        "revision": "June 1990"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "This is the historical inline acquisition path. Numeric Monitor streaming at the target DLC remains unverified."
+    },
+    {
+      "id": "vst_monitor_engine_rpm",
+      "value": "engine_rpm",
+      "unit": "rpm",
+      "conditions": {
+        "applicability": "Historical Volvo 200 LH 2.4 and equipped EZ116K systems with VST ECU harness adapters and a distribution box",
+        "operating_state": "Historical VST Monitor display with applicable modules and equipment connected."
+      },
+      "source": {
+        "title": "Volvo SM 200-2-23-211 and Volvo TP32134/1",
+        "locator": "SM printed p. 1, TP32134/1 printed p. 235",
+        "url": "https://www.240.se/litteratur/tp32134.pdf"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "Display uses LH when both modules are connected, EZ116K when only that module is connected."
+    },
+    {
+      "id": "vst_monitor_coolant_temperature",
+      "value": "coolant_temperature",
+      "unit": "°C",
+      "conditions": {
+        "applicability": "Historical Volvo 200 LH 2.4 and equipped EZ116K systems with VST ECU harness adapters and a distribution box",
+        "operating_state": "Historical VST Monitor display with applicable modules and equipment connected."
+      },
+      "source": {
+        "title": "Volvo SM 200-2-23-211 and Volvo TP32134/1",
+        "locator": "SM printed p. 1, TP32134/1 printed p. 234",
+        "url": "https://www.240.se/litteratur/tp32134.pdf"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "Target voltage-to-temperature calibration is unverified."
+    },
+    {
+      "id": "vst_monitor_oxygen_sensor_mv",
+      "value": "oxygen_sensor_mv",
+      "unit": "mV",
+      "conditions": {
+        "applicability": "Historical Volvo 200 LH 2.4 and equipped EZ116K systems with VST ECU harness adapters and a distribution box",
+        "operating_state": "Historical VST Monitor display with applicable modules and equipment connected."
+      },
+      "source": {
+        "title": "Volvo SM 200-2-23-211 and Volvo TP32134/1",
+        "locator": "SM printed p. 1, TP32134/1 printed p. 234",
+        "url": "https://www.240.se/litteratur/tp32134.pdf"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "SM display unit. TP32134 describes the same voltage in V."
+    },
+    {
+      "id": "vst_monitor_injector_duration_ms",
+      "value": "injector_duration_ms",
+      "unit": "ms",
+      "conditions": {
+        "applicability": "Historical Volvo 200 LH 2.4 and equipped EZ116K systems with VST ECU harness adapters and a distribution box",
+        "operating_state": "Historical VST Monitor display with applicable modules and equipment connected."
+      },
+      "source": {
+        "title": "Volvo SM 200-2-23-211 and Volvo TP32134/1",
+        "locator": "SM printed p. 1, TP32134/1 printed p. 233",
+        "url": "https://www.240.se/litteratur/tp32134.pdf"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "Electrical injection pulse duration. Injector supply and fuel delivery are separate observations."
+    },
+    {
+      "id": "vst_monitor_battery_voltage",
+      "value": "battery_voltage",
+      "unit": "V",
+      "conditions": {
+        "applicability": "Historical Volvo 200 LH 2.4 and equipped EZ116K systems with VST ECU harness adapters and a distribution box",
+        "operating_state": "Historical VST Monitor display with applicable modules and equipment connected."
+      },
+      "source": {
+        "title": "Volvo SM 200-2-23-211 and Volvo TP32134/1",
+        "locator": "SM printed p. 1, TP32134/1 printed p. 234 and p. 235",
+        "url": "https://www.240.se/litteratur/tp32134.pdf"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "LH terminal 35 for LH or both modules. EZ116K terminal 6 for EZK alone (p.235)."
+    },
+    {
+      "id": "vst_monitor_maf_voltage",
+      "value": "maf_voltage",
+      "unit": "V",
+      "conditions": {
+        "applicability": "Historical Volvo 200 LH 2.4 and equipped EZ116K systems with VST ECU harness adapters and a distribution box",
+        "operating_state": "Historical VST Monitor display with applicable modules and equipment connected."
+      },
+      "source": {
+        "title": "Volvo SM 200-2-23-211 and Volvo TP32134/1",
+        "locator": "SM printed p. 1, TP32134/1 printed p. 234",
+        "url": "https://www.240.se/litteratur/tp32134.pdf"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "LH terminal 7 relative to ground. LH 25 carries the separate load signal to EZK."
+    },
+    {
+      "id": "vst_monitor_iac_percent",
+      "value": "iac_percent",
+      "unit": "%",
+      "conditions": {
+        "applicability": "Historical Volvo 200 LH 2.4 and equipped EZ116K systems with VST ECU harness adapters and a distribution box",
+        "operating_state": "Historical VST Monitor display with applicable modules and equipment connected."
+      },
+      "source": {
+        "title": "Volvo SM 200-2-23-211 and Volvo TP32134/1",
+        "locator": "SM printed p. 1, TP32134/1 printed p. 233",
+        "url": "https://www.240.se/litteratur/tp32134.pdf"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "Displayed opening. Mapping from the control waveform to the display and mechanical position is unverified."
+    },
+    {
+      "id": "vst_monitor_throttle_state",
+      "value": "Throttle idle and full-load contacts",
+      "unit": null,
+      "conditions": {
+        "applicability": "Historical Volvo 200 LH 2.4 and equipped EZ116K systems with VST ECU harness adapters and a distribution box",
+        "operating_state": "Historical VST Monitor display with applicable modules and equipment connected."
+      },
+      "source": {
+        "title": "Volvo SM 200-2-23-211 and Volvo TP32134/1",
+        "locator": "SM printed p. 1, TP32134/1 printed p. 235",
+        "url": "https://www.240.se/litteratur/tp32134.pdf"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "Idle and full-load contacts. EZK alone displays the idle contact."
+    },
+    {
+      "id": "vst_monitor_ac_compressor_state",
+      "value": "A/C indication",
+      "unit": null,
+      "conditions": {
+        "applicability": "Historical Volvo 200 LH 2.4 and equipped EZ116K systems with VST ECU harness adapters and a distribution box, A/C equipped",
+        "operating_state": "Historical VST Monitor display with applicable modules and equipment connected."
+      },
+      "source": {
+        "title": "Volvo SM 200-2-23-211 and Volvo TP32134/1",
+        "locator": "SM printed p. 1, TP32134/1 printed p. 235",
+        "url": "https://www.240.se/litteratur/tp32134.pdf"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "1990 bulletin describes compressor activation. TP32134 describes pressure switch indication. Mechanical engagement is unobserved."
+    },
+    {
+      "id": "vst_monitor_egr_status",
+      "value": "EGR control activity",
+      "unit": null,
+      "conditions": {
+        "applicability": "Historical Volvo 200 LH 2.4 and equipped EZ116K systems with VST ECU harness adapters and a distribution box, electrically controlled EGR equipped",
+        "operating_state": "Historical VST Monitor display with applicable modules and equipment connected."
+      },
+      "source": {
+        "title": "Volvo SM 200-2-23-211 and Volvo TP32134/1",
+        "locator": "SM printed p. 1, TP32134/1 printed p. 235",
+        "url": "https://www.240.se/litteratur/tp32134.pdf"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "Control activity indication. Target equipment and mechanical valve travel unverified."
+    },
+    {
+      "id": "vst_running_test_historical",
+      "value": {
+        "terminal_count": 18,
+        "priority_order": [
+          "ECU supply",
+          "ground",
+          "essential sensors",
+          "remaining signals"
+        ]
+      },
+      "unit": null,
+      "conditions": {
+        "applicability": "Historical Volvo 200 LH 2.4 and equipped EZ116K systems with VST ECU harness adapters and a distribution box",
+        "operating_state": "Historical VST Running Test on a warm engine at idle, transmission in neutral and A/C off."
+      },
+      "source": {
+        "title": "Volvo SM 200-2-23-211",
+        "locator": "printed pp. 2–4",
+        "url": "https://www.240.se/litteratur/sm23-211.pdf",
+        "revision": "June 1990"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "A pin observation identifies a signal at the measured point. An injector command or fuel pump relay command alone leaves downstream supply and fuel delivery unknown."
+    },
+    {
+      "id": "vst_inline_tool_signal_treatment",
+      "value": {
+        "vst_adapter": "may filter or reorder signals and leave some disconnected",
+        "measurement_box": "preserves the ECU connector pin order"
+      },
+      "unit": null,
+      "conditions": {
+        "applicability": "Volvo 200/300 series diagnostic-tool application chart",
+        "operating_state": "Selecting the historical inline tool and comparison paths."
+      },
+      "source": {
+        "title": "Volvo SM 200-2-28-209",
+        "locator": "printed pp. 1, 3",
+        "url": "https://www.240.se/litteratur/sm28-209.pdf",
+        "revision": "August 1993"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "Each target adapter pin assignment and filtering behavior needs a source or independent measurement."
+    },
+    {
+      "id": "vst_inline_measurement_loading_limits",
+      "value": [
+        "simultaneous tester and measurement-box connection may distort measurements",
+        "loss of tester power while attached may change ECU loading"
+      ],
+      "unit": null,
+      "conditions": {
+        "applicability": "Historical Volvo 200 LH 2.4 and equipped EZ116K systems with VST ECU harness adapters and a distribution box",
+        "operating_state": "Original equipment attached for signal observation."
+      },
+      "source": {
+        "title": "Volvo TP32134/1",
+        "locator": "printed pp. 168, 182",
+        "url": "https://www.240.se/litteratur/tp32134.pdf"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "The target Digital Breakout Box still requires input loading, grounding and fault-state validation."
+    },
+    {
+      "id": "vst_offline_legacy_prototype_scope",
+      "value": {
+        "flash_decoder_reference": "240 B230F LH 2.4 556/561",
+        "flash_decoder_inputs": ["grouped pulses", "segmented logical edges", "segmented voltage samples"],
+        "virtual_elm_inputs": "application-supplied values",
+        "vehicle_io": false
+      },
+      "unit": null,
+      "conditions": {
+        "applicability": "Existing handoff prototype software",
+        "operating_state": "Host execution of historical reference and synthetic adapter paths."
+      },
+      "source": {
+        "title": "Project prototype",
+        "locator": "prototype/manual31361.py decode_groups, manual_extended.py decode_edges, manual_review.py decode_voltage, virtual_elm.py VirtualELM"
+      },
+      "verification": {
+        "status": "SIMULATED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "These tools provide offline behavior. No wire capture validates a matching transport for LH 935 or EZK 175."
+    },
+    {
+      "id": "vst_offline_motronic_cartridge_scope",
+      "value": {
+        "application": "Bosch Motronic 1.8",
+        "vehicle_io": false
+      },
+      "unit": null,
+      "conditions": {
+        "applicability": "Optional VST Motronic 1.8 structural analysis",
+        "operating_state": "Offline analysis using a local cartridge image or synthetic data."
+      },
+      "source": {
+        "title": "VST Motronic 1.8 research",
+        "locator": "research/vst/m18/README.md"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "The cartridge uses a different ECU family. Its offline results leave the 935/175 communication and measurement paths unverified."
+    },
+    {
+      "id": "vst_target_project_transport_limits",
+      "value": {
+        "vehicle_connection_approved": false,
+        "active_commands_enabled": false,
+        "dtc_clear_enabled": false,
+        "electrical_validation_required": true
+      },
+      "unit": null,
+      "conditions": {
+        "applicability": "1994 Volvo 940 GL B230FB/AW, LH 2.4 Bosch 0280000935 and EZ116K Bosch 0227400175",
+        "operating_state": "Project approval and transport limits in force."
+      },
+      "source": {
+        "title": "AGENTS.md and VST Report 01",
+        "locator": "target and vehicle hookup rules, research/vst/report01.json target"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "Virtual VST and Digital Breakout Box are tracked as separate subsystems pending verification."
+    },
+    {
+      "id": "vst_observation_01",
+      "value": "EZK 1 → DLC A6 (YEL/RED)",
+      "unit": null,
+      "conditions": {
+        "applicability": "Mitchell 1994 Volvo 940 LH-Jetronic schematic; owner's exact wiring and electrical behavior remain unverified.",
+        "operating_state": "Mitchell PDF pp.7 and 14–15",
+        "reference_point": "Schematic route (not a meter reference)"
+      },
+      "source": {
+        "title": "Mitchell, 1994 Volvo 940 wiring diagrams",
+        "locator": "PDF pp. 7, 14–15",
+        "revision": "598b13c57db63f102cd020d355f463bc913a8ffdd297564a06fbd98d594002c1"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "sensor_lookup": {
+        "signal": "dlc",
+        "module": "EZ116K",
+        "pin": 1,
+        "source_id": "owner-mitchell-1994-940-dlc"
+      },
+      "note": "Connection only; target READ DTC timing and voltage open."
+    },
+    {
+      "id": "vst_observation_02",
+      "value": "EZK 4/10:1 ↔ 17/11 socket A terminal 6",
+      "unit": null,
+      "conditions": {
+        "applicability": "Printed p.34, B200 F/G and B230 F/FB/FD. Edition and as-built Bosch 175 fitment pending.",
+        "operating_state": "schematic (p.34)",
+        "reference_point": "Not applicable to a wiring path"
+      },
+      "source": {
+        "title": "Volvo, 1994 940 wiring diagrams",
+        "locator": "printed p. 34",
+        "revision": "1cc7e5ed50c7183ccec9186f011fde4f268f8ce3e2f744f37efe38f3caa43357",
+        "url": "https://ozvolvo.org/archive/?book=908864f399"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "sensor_lookup": {
+        "signal": "dlc",
+        "module": "EZ116K",
+        "pin": 1,
+        "source_id": "owner-volvo940-ez116k-p34"
+      },
+      "note": "LH uses socket A terminal 2 on p.22. Protocol unverified."
+    },
+    {
+      "id": "vst_observation_03",
+      "value": "LH 12 → DLC A2",
+      "unit": null,
+      "conditions": {
+        "applicability": "Mitchell 1994 Volvo 940 LH-Jetronic schematic; owner's exact wiring and electrical behavior remain unverified.",
+        "operating_state": "Mitchell PDF pp.7 and 14–15",
+        "reference_point": "Schematic route (not a meter reference)"
+      },
+      "source": {
+        "title": "Mitchell, 1994 Volvo 940 wiring diagrams",
+        "locator": "PDF pp. 7, 14–15",
+        "revision": "598b13c57db63f102cd020d355f463bc913a8ffdd297564a06fbd98d594002c1"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "sensor_lookup": {
+        "signal": "dlc",
+        "module": "LH2.4",
+        "pin": 12,
+        "source_id": "owner-mitchell-1994-940-dlc"
+      },
+      "note": "GRN/GRY on data lines, GRN/WHT in engine diagrams. Confirm installed continuity."
+    },
+    {
+      "id": "vst_observation_04",
+      "value": "LH 4/23:12 ↔ diagnostic unit 17/11, socket A terminal 2",
+      "unit": null,
+      "conditions": {
+        "applicability": "Owner identifies 1994 Volvo 940. Printed p.22 lists B230FB and AUTO branch. Edition, market and exact ECU coverage unverified.",
+        "operating_state": "schematic (p.22)",
+        "reference_point": "Not applicable to a wiring path"
+      },
+      "source": {
+        "title": "Volvo, 1994 940 wiring diagrams",
+        "locator": "printed p. 22",
+        "revision": "d48a426342a54fb6103f1ed2eaf9b9e27314d196df91b134d3459411075fc8a2",
+        "url": "https://ozvolvo.org/archive/?book=908864f399"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "sensor_lookup": {
+        "signal": "dlc",
+        "module": "LH2.4",
+        "pin": 12,
+        "source_id": "owner-volvo940-1994-lh24-p22"
+      },
+      "note": "DLC path only. Protocol and electrical characteristics remain open."
+    }
+  ]
+}

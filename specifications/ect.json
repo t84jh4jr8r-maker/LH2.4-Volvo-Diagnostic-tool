@@ -1,0 +1,219 @@
+{
+  "schema_version": 1,
+  "id": "ect",
+  "title": "엔진 냉각수 온도 센서(ECT)",
+  "records": [
+    {
+      "id": "ect_lh_unplugged_harness_reference",
+      "value": 5,
+      "unit": "V",
+      "conditions": {
+        "applicability": "Volvo 240 LH 2.4/LH 3.1, TP32134/1의 정비 절차",
+        "operating_state": "키 ON, ECT를 분리한 하네스 측에서 볼트미터로 측정",
+        "terminals": "ECT 하네스 1번 대 접지"
+      },
+      "source": {
+        "title": "Volvo TP32134/1",
+        "locator": "EE2, 인쇄 59쪽",
+        "url": "https://www.240.se/litteratur/tp32134.pdf#page=61"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "문헌상 약 5 V다. 연결된 센서의 운전 전압과 다른 조건이다."
+    },
+    {
+      "id": "ect_isolated_element_resistance_curve",
+      "value": null,
+      "unit": "Ω",
+      "conditions": {
+        "applicability": "1994 Volvo 940 GL B230FB/AW, LH 935·EZK 175",
+        "operating_state": "키 OFF, 센서를 분리하고 알려진 온도에서 소자별 저항 확인"
+      },
+      "source": {
+        "title": "Volvo TP32134/1",
+        "locator": "EE3, 인쇄 59쪽, 분리 센서 저항 도표",
+        "url": "https://www.240.se/litteratur/tp32134.pdf#page=61"
+      },
+      "verification": {
+        "status": "UNVERIFIED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "240의 절차는 분리한 센서 1번 대 접지 저항이다. 장착 소자의 정확한 품번과 온도별 허용 범위가 필요하다."
+    },
+    {
+      "id": "ect_lh_connected_voltage_conversion",
+      "value": null,
+      "unit": "°C",
+      "conditions": {
+        "applicability": "1994 Volvo 940 GL B230FB/AW, LH 935·EZK 175",
+        "operating_state": "키 ON, 센서와 LH ECU가 연결된 상태의 LH 13번 전압",
+        "reference": "LH 5번"
+      },
+      "source": {
+        "title": "Volvo TP32134/1",
+        "locator": "EE7, 인쇄 61쪽",
+        "url": "https://www.240.se/litteratur/tp32134.pdf#page=63"
+      },
+      "verification": {
+        "status": "UNVERIFIED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "역사 자료 EE7는 MY92 이후 지시값이 안정적이지 않다고 명시한다. 온도 환산에는 해당 판본의 입력 특성과 참조 온도가 필요하다."
+    },
+    {
+      "id": "ect_lh_ezk_element_equivalence",
+      "value": null,
+      "unit": null,
+      "conditions": {
+        "applicability": "1994 Volvo 940 GL B230FB/AW, LH 935·EZK 175",
+        "operating_state": "같은 센서 온도와 운전 상태에서 두 ECU 입력을 대조"
+      },
+      "source": {
+        "title": "Volvo 940 1994 순정 배선도 TP3904202",
+        "locator": "인쇄 22·34쪽, 7/16의 LH와 EZK 경로",
+        "url": "https://ozvolvo.org/archive/?book=908864f399"
+      },
+      "verification": {
+        "status": "UNVERIFIED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "LH 13번과 EZK 2번은 서로 다른 센서 단자로 이어진다. 입력별 전압 차이의 허용 범위는 미확인이다."
+    },
+    {
+      "id": "ect_observation_01",
+      "value": "ECT sensor terminal 2 → EZK 2 (RED/BLK)",
+      "unit": null,
+      "conditions": {
+        "applicability": "Mitchell 1994 Volvo 940 LH-Jetronic schematic; owner's exact wiring and electrical behavior remain unverified.",
+        "operating_state": "Mitchell PDF pp.14–15, 2.3L LH-Jetronic schematic",
+        "reference_point": "Schematic route (not a meter reference)"
+      },
+      "source": {
+        "title": "Mitchell, 1994 Volvo 940 wiring diagrams",
+        "locator": "PDF pp. 14–15",
+        "revision": "598b13c57db63f102cd020d355f463bc913a8ffdd297564a06fbd98d594002c1"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "sensor_lookup": {
+        "signal": "ect",
+        "module": "EZ116K",
+        "pin": 2,
+        "source_id": "owner-mitchell-1994-940-engine"
+      },
+      "note": "Separate sensor element from LH circuit."
+    },
+    {
+      "id": "ect_observation_02",
+      "value": "ECT 7/16 terminal 2 → C51 → EZK 4/10:2",
+      "unit": null,
+      "conditions": {
+        "applicability": "Printed p.34, B200 F/G and B230 F/FB/FD. Edition and as-built Bosch 175 fitment pending.",
+        "operating_state": "schematic (p.34)",
+        "reference_point": "Not applicable to a wiring path"
+      },
+      "source": {
+        "title": "Volvo, 1994 940 wiring diagrams",
+        "locator": "printed p. 34",
+        "revision": "1cc7e5ed50c7183ccec9186f011fde4f268f8ce3e2f744f37efe38f3caa43357",
+        "url": "https://ozvolvo.org/archive/?book=908864f399"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "sensor_lookup": {
+        "signal": "ect",
+        "module": "EZ116K",
+        "pin": 2,
+        "source_id": "owner-volvo940-ez116k-p34"
+      },
+      "note": "Separate GR-W path to LH 13, consistent with p.22."
+    },
+    {
+      "id": "ect_observation_03",
+      "value": 1.5,
+      "unit": "V",
+      "conditions": {
+        "applicability": "Volvo 240 1989–, revisions through June 1992. 700/900 tester menu documented; B230FB/AW Bosch 935/175 applicability unverified.",
+        "operating_state": "warm engine",
+        "reference_point": "EZK terminal 20"
+      },
+      "source": {
+        "title": "Volvo TP32134/1",
+        "locator": "control-module signal tables",
+        "revision": "50dc6a4c7252839cea6616069361975aeda96ba9e744fdef25802cd4cd379bfa",
+        "url": "https://www.240.se/litteratur/tp32134.pdf"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "sensor_lookup": {
+        "signal": "ect",
+        "module": "EZ116K",
+        "pin": 2,
+        "source_id": "owner-tp32134-1",
+        "display_value": "Approximately 1.5 V; falls as temperature rises"
+      },
+      "note": "Printed p.178 / PDF 180. Breakout table default reference."
+    },
+    {
+      "id": "ect_observation_04",
+      "value": "ECT sensor terminal 1 → LH 13 (GRY/WHT)",
+      "unit": null,
+      "conditions": {
+        "applicability": "Mitchell 1994 Volvo 940 LH-Jetronic schematic; owner's exact wiring and electrical behavior remain unverified.",
+        "operating_state": "Mitchell PDF pp.14–15, 2.3L LH-Jetronic schematic",
+        "reference_point": "Schematic route (not a meter reference)"
+      },
+      "source": {
+        "title": "Mitchell, 1994 Volvo 940 wiring diagrams",
+        "locator": "PDF pp. 14–15",
+        "revision": "598b13c57db63f102cd020d355f463bc913a8ffdd297564a06fbd98d594002c1"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "sensor_lookup": {
+        "signal": "ect",
+        "module": "LH2.4",
+        "pin": 13,
+        "source_id": "owner-mitchell-1994-940-engine"
+      },
+      "note": "Separate sensor element from EZK circuit."
+    },
+    {
+      "id": "ect_observation_05",
+      "value": "Temperature sensor 7/16 → LH 4/23:13",
+      "unit": null,
+      "conditions": {
+        "applicability": "Owner identifies 1994 Volvo 940. Printed p.22 lists B230FB and AUTO branch. Edition, market and exact ECU coverage unverified.",
+        "operating_state": "schematic (p.22)",
+        "reference_point": "Not applicable to a wiring path"
+      },
+      "source": {
+        "title": "Volvo, 1994 940 wiring diagrams",
+        "locator": "printed p. 22",
+        "revision": "d48a426342a54fb6103f1ed2eaf9b9e27314d196df91b134d3459411075fc8a2",
+        "url": "https://ozvolvo.org/archive/?book=908864f399"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "sensor_lookup": {
+        "signal": "ect",
+        "module": "LH2.4",
+        "pin": 13,
+        "source_id": "owner-volvo940-1994-lh24-p22"
+      },
+      "note": "Other sensor lead runs separately to EZK 4/10:2."
+    }
+  ]
+}
