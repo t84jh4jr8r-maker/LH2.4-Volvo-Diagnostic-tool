@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "record_id": "TP3904202-P097-R0",
+  "record_id": "TP3904202-P097-R1",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -135,7 +135,17 @@
     "F14 output2 versus4 physical outlet geometry, 9/1 actual center/shell wiring and accessory rating, 15/1 fitted distribution location and terminal continuity.",
     "31/10 attachment and31/31 common conductor resistance, electrical and thermal validation, independent exhaustive coverage."
   ],
-  "deferred_reaudit": {
+  "deferred_reaudit": [
+    {
+      "id": "P097-D01",
+      "source_page": 98,
+      "source_revision": "TP3904202-P098-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "Limited component identity lookahead during p98: original PDF170 component list names 3/8-1 switch, heated rear window and 3/8-2 switch with timer relay, heated rear window/door mirrors. Corroborates p97 pictograms and formal names. No new fitted option, lighter return crimp, ground impedance or electrical evidence; later index sequential audit not claimed.",
+      "evidence_locator": "p98 lookahead_index note; original PDF170 fitz169 list rows 3/8-1 and3/8-2"
+    }
+  ],
+  "deferred_reaudit_prior_summary": {
     "reviewed": 20,
     "automatic_candidates": 20,
     "partial_evidence": 4,
