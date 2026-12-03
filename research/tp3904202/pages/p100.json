@@ -1,0 +1,312 @@
+{
+  "schema_version": 2,
+  "record_id": "TP3904202-P100-R0",
+  "document": {
+    "id": "TP3904202",
+    "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
+    "printed_page": 100,
+    "pdf_page_1_based": 102
+  },
+  "runtime_changes": false,
+  "vehicle_connection_approved": false,
+  "next": {
+    "printed_page": 101
+  },
+  "status": {
+    "image": "CONFIRMED",
+    "scope": "PRE_ROUTED_ANTI_THEFT_ALARM_SHARED_CHASSIS_OPTION",
+    "page_capture_closed": true,
+    "page_audit_complete": false,
+    "topology_approved": false,
+    "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
+    "audit_limit": "Source capture; prior annotation review and original gate pending. Optional preparation harness only; no installed alarm, bypass, physical/electrical validation or vehicle approval."
+  },
+  "topic": "Pre-routed wiring for anti-theft alarm",
+  "source_locator": "Verified original SHA-256, 173 pages, printed100/PDF102/fitz101, 596x842pt; full 3x and 6x crops (35,55,320,240),(310,55,560,290),(20,225,250,600),(250,260,550,580),(45,580,310,810),(305,565,565,810); 12x detail crops for lower connectors and fuse/start area.",
+  "depicted_state": {
+    "finding": "Heavy red overlay on battery/distribution feeds and F2/F5 branches and central locking relay supply/internal coil feed; no numeric voltage or measured current, key position not assigned from drawing alone. Title explicitly pre-routed, not installed alarm logic."
+  },
+  "nets": [
+    {
+      "id": "O100-01",
+      "segments": [
+        "1/1 positive R→15/1; negative unnumbered ground",
+        "15/1 two R→3/1:30,30; separate R→central distribution F2 and F5 upper common rail",
+        "11/2 lower R→2/7:1 and branch R→D3:3; 11/5 lower GN-R→circled branch→D3:1"
+      ],
+      "note": "F2 lower shown two outgoing leads. No reliable lower terminal numeral, fuse rating or physical rail continuity inferred here."
+    },
+    {
+      "id": "O100-02",
+      "segments": [
+        "3/1:15R BL-R→circled branch→11/12 upper→lower BL-R→15/9→D3:2 BL-R",
+        "D3:4 SB→circled junction→31/10; 31/31→31/10 SB; separate 31/31 SB→2/7:2"
+      ],
+      "note": "15/9 bus explicitly shown, distinct from p98 F12/F13 upper bridge. No conflation of alarm prep feed with LH/EZK control supply."
+    },
+    {
+      "id": "O100-03",
+      "segments": [
+        "D2:1 GN→3/5 L exterior branch→C2:13 GN",
+        "C2:13 GN→10/13; dashed GN→10/15; both SB to circled junction→31/2",
+        "C2:13 GN→C1:7 GN→10/54:3 sedan illustration; 5/1C:2 GN branch at C1:7",
+        "D2:2 BL-GN→circled junction with 3/5 R,5/1A:1, C3:3 and C3:32, C1:8",
+        "C3:3 BL-GN→10/14→SB junction→31/1; C3:32 dashed BL-GN→10/16→dashed SB→31/10",
+        "C1:8 BL-GN→10/47:3 sedan illustration; both sedan carriers :5 SB→common junction→31/13",
+        "Separate estate-style 10/54 GN/SB→31/11 and10/47 BL-GN/SB→31/12 drawings, broken vertical leaders; no simultaneous body fitment"
+      ],
+      "note": "Preserve raw cluster references 5/1A:1 and 5/1C:2, not guessed physical connector face. Optional dashed repeaters."
+    },
+    {
+      "id": "O100-04",
+      "segments": [
+        "D2:3 BN-SB→C1:30 BN-SB",
+        "3/31 BN-SB→C2:34→C1:30 BN-SB; C2:34→C3:30 BN-SB",
+        "C3:30 branches BL-SB→3/32 and3/34; C1:30 BN-SB→3/33",
+        "3/31,3/32,3/33,3/34 drawn with paired mechanically linked contacts and separate unnumbered ground symbols"
+      ],
+      "note": "p72/p73 door switch color discrepancies retained; p100 3/33 BN-SB explicitly printed. Does not establish universal conductor color across sides or exact switch contact state."
+    },
+    {
+      "id": "O100-05",
+      "segments": [
+        "D2:4 Y-SB→C144:14→C79:3→3/14 Y-SB; same C144:14 branch→2/7:9 Y-SB",
+        "D2:5 GN-SB→C144:13→C79:2→3/14 GN-SB; same C144:13 branch→2/7:4 GN-SB",
+        "3/14 SB common→C79:1→off-page 2/7:2 SB",
+        "D2:7 BN-P→C2:41→D4:2; D2:8 GR-W→C2:40→D4:1"
+      ],
+      "note": "3/14 switch contact graphic and 2/7 OPEN/LOCK labels preserved; no pulse, polarity or activation instructions, fitted alarm module absent from drawing."
+    },
+    {
+      "id": "O100-06",
+      "segments": [
+        "3/1:50 P→circled junction→W→C166:6; 6/25:50 BL-GN→C51:5→C2:1→dashed BL-GN→C166:5",
+        "C166:6 and :5 dashed P curved bridge depiction; separate dashed P and BL branches to 3/40 contact symbol",
+        "6/25 case ground symbol unnumbered"
+      ],
+      "note": "Shared starter preparation topology only. The drawing does not establish fitted bridge/contact option, RUN feed interruption, anti-theft module control, or permission to manipulate starting circuit. p68 earlier C166:5/6 vs p133:3/4 conflict remains."
+    },
+    {
+      "id": "O100-07",
+      "segments": [
+        "2/7:5 R-W and2/7:3 BL-R leave separate circled branch networks; 2/7:2 SB is separate ground",
+        "BL-R via C1:41, R-W via C1:38→C150:2/1→unnumbered housing :2/:1→6/7",
+        "dashed branches from C1-side BL-R/R-W network→C23:2/1→unnumbered housing :2/:1→6/8; dashed 3/78:7 BL-R, :6 R-W motor branches",
+        "BL-R/R-W via C3:41/38→C149:2/1→unnumbered housing :2/:1→6/6",
+        "BL-R/R-W→C144:6/5→unnumbered housing :2/:1→6/36; BL-R/R-W→C143:6/5→unnumbered housing :2/:1→6/5"
+      ],
+      "note": "Five drawn actuator motors plus 3/78 motor/contact assembly; no actual simultaneous body/equipment fitment, current, relay dynamics or safe command permission."
+    },
+    {
+      "id": "O100-08",
+      "segments": [
+        "D2:6 BN-OR→C1:31→dashed BN-OR branches toward off-page 10/24:2 and10/25:3",
+        "3/78:1 GN-R dashed→10/24:2; 3/78:8 SB→circled junction→31/13; mechanical linkage arrow from contact to motor",
+        "3/35 unnumbered ground and W-SB dashed→10/25:3; BN-OR dashed separate continuation to same off-page reference"
+      ],
+      "note": "Two alternative rear closure/lamp references retained as page-local off-page edges. No inference of internal junction geometry or simultaneously installed variants."
+    }
+  ],
+  "terminal_labels": {
+    "D2": {
+      "1": "GN",
+      "2": "BL-GN",
+      "3": "BN-SB",
+      "4": "Y-SB",
+      "5": "GN-SB",
+      "6": "BN-OR",
+      "7": "BN-P",
+      "8": "GR-W"
+    },
+    "D3": {
+      "1": "GN-R",
+      "2": "BL-R",
+      "3": "R",
+      "4": "SB"
+    },
+    "D4": {
+      "1": "GR-W",
+      "2": "BN-P"
+    },
+    "C1": {
+      "7": "GN",
+      "8": "BL-GN",
+      "30": "BN-SB",
+      "31": "BN-OR",
+      "38": "R-W",
+      "41": "BL-R"
+    },
+    "C2": {
+      "1": "BL-GN",
+      "13": "GN",
+      "34": "BN-SB",
+      "40": "GR-W",
+      "41": "BN-P"
+    },
+    "C3": {
+      "3": "BL-GN",
+      "30": "BN-SB to BL-SB branches",
+      "32": "BL-GN",
+      "38": "R-W",
+      "41": "BL-R"
+    },
+    "C79": {
+      "1": "SB",
+      "2": "GN-SB",
+      "3": "Y-SB"
+    },
+    "C144": {
+      "5": "R-W",
+      "6": "BL-R",
+      "13": "GN-SB",
+      "14": "Y-SB"
+    },
+    "C143": {
+      "5": "R-W",
+      "6": "BL-R"
+    },
+    "C150": {
+      "1": "R-W",
+      "2": "BL-R"
+    },
+    "C149": {
+      "1": "R-W",
+      "2": "BL-R"
+    },
+    "C23": {
+      "1": "R-W dashed",
+      "2": "BL-R dashed"
+    },
+    "C51": {
+      "5": "BL-GN"
+    },
+    "C166": {
+      "5": "BL-GN/BL drawing fragments",
+      "6": "W/P drawing fragments"
+    },
+    "3/1": {
+      "30": [
+        "R",
+        "R"
+      ],
+      "50": "P",
+      "15R": "BL-R"
+    },
+    "2/7": {
+      "1": "R",
+      "2": "SB",
+      "3": "BL-R",
+      "4": "GN-SB",
+      "5": "R-W",
+      "9": "Y-SB"
+    },
+    "3/78": {
+      "1": "GN-R dashed",
+      "6": "R-W dashed",
+      "7": "BL-R dashed",
+      "8": "SB"
+    },
+    "6/25": {
+      "50": "BL-GN"
+    },
+    "3/14": [
+      "Y-SB",
+      "GN-SB",
+      "SB"
+    ],
+    "3/40": [
+      "P dashed",
+      "BL dashed"
+    ],
+    "3/35": [
+      "W-SB dashed",
+      "unnumbered ground"
+    ],
+    "10/54 sedan": {
+      "3": "GN",
+      "5": "SB"
+    },
+    "10/47 sedan": {
+      "3": "BL-GN",
+      "5": "SB"
+    }
+  },
+  "source_conflicts": [
+    {
+      "id": "O100-C01",
+      "finding": "C166:6 W/P and :5 BL-GN/BL page-local side labels corroborate previous schematic numeral pattern, not p133 physical :3/:4. Do not resolve hardware or map to direct RUN stall causality."
+    },
+    {
+      "id": "O100-C02",
+      "finding": "C3:30 BN-SB incoming, BL-SB branches; 3/33 BN-SB here vs p72/p73 differing parenthetical variants. Preserve page-local colors and identifiers."
+    },
+    {
+      "id": "O100-C03",
+      "finding": "Alarm connector D2,D3,D4 preparation versus fitted alarm not equivalent. No internal alarm electronics or logic drawn."
+    },
+    {
+      "id": "O100-C04",
+      "finding": "6/36,6/5 and other actuators shown together with dashed rear alternatives; exact body-specific selection and contact behavior await dedicated central locking and physical panels."
+    }
+  ],
+  "cross_references": [
+    {
+      "page": 4,
+      "finding": "F2/F5/F12 separate supply paths; no new rating."
+    },
+    {
+      "page": 7,
+      "finding": "2/7 relay component qualified."
+    },
+    {
+      "page": 9,
+      "finding": "C1:7/8/30/31/38/41 table matching."
+    },
+    {
+      "page": 11,
+      "finding": "C2:1/13/34/40/41 EZK profile table matching."
+    },
+    {
+      "page": 12,
+      "finding": "C3:3/30/32/38/41 table matching; color differences retained."
+    },
+    {
+      "page": 14,
+      "finding": "C51:5 start request, no intermodule path."
+    },
+    {
+      "page": 20,
+      "finding": "31/1,31/2,31/10,31/11,31/12,31/13 documentary allocation only."
+    },
+    {
+      "page": 21,
+      "finding": "31/31 central ground rail."
+    },
+    {
+      "page": 38,
+      "finding": "Starter 50 path candidate; not physical continuity."
+    },
+    {
+      "page": 68,
+      "finding": "C166:5/6 versus later physical alias conflict preserved."
+    },
+    {
+      "page": 72,
+      "finding": "Door switches and C3:30 color transition."
+    },
+    {
+      "page": 74,
+      "finding": "Rear closure/trunk lamp off-page references."
+    }
+  ],
+  "diagnostic_implications": [
+    "Optional pre-wiring alone is not evidence of an installed anti-theft device or engine immobilizer.",
+    "For no-crank versus running-stall classification, keep terminal50 start request separate from 15R and LH/EZK running supply. No causal stall claim from this page.",
+    "Document-only shared supply/ground references are not measured common impedance; no actuator command, alarm bypass or starter intervention approved."
+  ],
+  "unresolved_items": [
+    "Actual D2/D3/D4 connector fitment, physical viewing side, alarm option and internal logic; p101 physical page and later component index.",
+    "C166 side-specific numbering and fitted variant, terminal50 contact matrix; no physical manipulation or connection approval.",
+    "Door switch colors, body-specific rear branches, locking relay contacts/dynamics, fuse/ground paths, actual safe input specs and independent exhaustive segment review."
+  ]
+}
