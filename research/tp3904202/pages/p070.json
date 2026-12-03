@@ -1,0 +1,115 @@
+{
+  "schema_version": 2,
+  "record_id": "TP3904202-P070-R0",
+  "document": {
+    "id": "TP3904202",
+    "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
+    "printed_page": 70,
+    "pdf_page_1_based": 72
+  },
+  "runtime_changes": false,
+  "vehicle_connection_approved": false,
+  "next": {
+    "printed_page": 71
+  },
+  "status": {
+    "image": "CONFIRMED",
+    "scope": "SHARED_BODY_LIGHTING",
+    "page_capture_closed": true,
+    "page_audit_complete": false,
+    "topology_approved": false,
+    "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED"
+  },
+  "topic": "Glove compartment and vanity mirror lighting",
+  "source_locator": "SHA-256 verified original PDF physical p72, whole-page 180 dpi render and upper panel 4x crops; lower panel visually inspected",
+  "components": [
+    "1/1",
+    "15/1",
+    "11/2",
+    "11/5",
+    "C144",
+    "C301",
+    "C302",
+    "10/114",
+    "10/115",
+    "10/29",
+    "3/36",
+    "31/10",
+    "5/1C:1"
+  ],
+  "nets": [
+    {
+      "id": "GL01",
+      "path": "1/1 positive R → 15/1 R → common supply-side bridge at 11/2 and 11/5 → protected output of 11/5 GN-R → junction",
+      "limit": "11/2 shown on upstream common bridge, not a second series fuse; no ignition switch in drawn feed. Do not infer installed rating/current."
+    },
+    {
+      "id": "GL02",
+      "path": "GL01 junction GN-R → C144:1 branch point → C302:1 GN-R → 10/115 lamp assembly → integral switch → C302:2 SB → GL06",
+      "limit": "C144:1 drawn as branch termination; do not put door connector in series with mirror feed."
+    },
+    {
+      "id": "GL03",
+      "path": "GL01 junction GN-R → C301:1 GN-R → 10/114 lamp assembly → integral switch → C301:2 SB → GL06"
+    },
+    {
+      "id": "GL04",
+      "path": "GL01 junction GN-R → unnamed connector cavity 2 → SB → 3/36 switch → SB → 10/29 glove compartment bulb → SB → unnamed connector cavity 1 → W-SB → GL06",
+      "limit": "Unnamed cavity labels 1 and 2 are visible; identity, whether same housing, orientation unverified. Switch is supply-side, not ground-side; SB occurs on switched feed as well as return."
+    },
+    {
+      "id": "GL05",
+      "path": "GL01 junction GN-R → 5/1C:1 off-page continuation",
+      "limit": "Internal circuit or function not depicted; no inference beyond label."
+    },
+    {
+      "id": "GL06",
+      "path": "C301:2 SB + C302:2 SB + glove light connector cavity 1 W-SB → common splice symbol → SB → 31/10",
+      "limit": "Document junction for these lighting returns; not evidence of shared individual conductor with the LH pump."
+    }
+  ],
+  "states": [
+    {
+      "caption": "Glove compartment open",
+      "glove_switch": "CLOSED",
+      "glove_lamp": "ON",
+      "vanity_switches": "OPEN_AS_DRAWN",
+      "vanity_lamps": "OFF"
+    },
+    {
+      "caption": "Vanity mirror light on",
+      "glove_switch": "OPEN_AS_DRAWN",
+      "glove_lamp": "OFF",
+      "vanity_switches": "CLOSED_AS_DRAWN",
+      "vanity_lamps": "BOTH_ILLUSTRATED_ON",
+      "limit": "Separate branch switches; illustration does not prove mutually exclusive operation."
+    }
+  ],
+  "cross_references": [
+    {
+      "page": 5,
+      "finding": "11/5 lists clock, vanity and glove lights, other body loads. GL01–05 corroborate two loads and continuation, not all allocations."
+    },
+    {
+      "page": 18,
+      "finding": "C144:1 GN-R warning-light listing corroborates wire and cavity; p70 adds common feed branch, not door connector orientation or window/mirror motor paths."
+    },
+    {
+      "page": 21,
+      "finding": "31/10 lists vanity/glove lights and LH2.4 main pump. p70 independently confirms lighting return; p22 identifies separate pump path through C102:1 and 31/31."
+    }
+  ],
+  "diagnostic_implications": [
+    "Common loss of 11/5 feed or lighting return may affect multiple lamps; one lamp failure does not identify the fuse or earth.",
+    "An open lamp branch is not a documented direct engine shutdown path. A physical 31/10 ground defect is a candidate common-cause mechanism with main LH pump, not a proven stall cause. Distinguish lighting splice from 31/31 pump path; verify actual ground drop and pump feed simultaneously before attribution.",
+    "Battery-fed lamp branch potentially permits key-off load if a switch remains closed; no current or discharge-time thresholds without measurement.",
+    "No live tapping, induced faults, or runtime rules approved."
+  ],
+  "unresolved_items": [
+    "Unnamed connector identity/cavity orientation and actual installed option/part numbers.",
+    "Fuse rating and fitted loads; current, voltage drop, wire gauge and physical continuity.",
+    "5/1C:1 internal function and C144 warning-lamp downstream route; later dedicated diagrams.",
+    "31/10 physical ground impedance and correlation to LH pump interruption; no quantitative threshold or causal approval."
+  ],
+  "deferred_reaudit": "Ledger gate pending; capture only."
+}
