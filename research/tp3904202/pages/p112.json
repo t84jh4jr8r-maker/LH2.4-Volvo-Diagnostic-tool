@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "record_id": "TP3904202-P112-R0",
+  "record_id": "TP3904202-P112-R1",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -16,10 +16,10 @@
     "image": "CONFIRMED",
     "scope": "SEAT_BELT_REMINDER_WITH_IGNITION_KEY_WARNING_USA_CANADA_KOREA",
     "page_capture_closed": true,
-    "page_audit_complete": true,
+    "page_audit_complete": false,
     "topology_approved": false,
     "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
-    "audit_limit": "Original source-page gate passed on exact snapshot; independent exhaustive coverage, actual fitment, physical/electrical validation and installed topology remain unapproved.",
+    "audit_limit": "Prior source gate proof preserved; later source evidence updated this revision. Current-revision regression review not yet cleared. No physical or topology approval.",
     "final_source_gate": {
       "source_revision": "TP3904202-P112-R0",
       "checkout_commit": "aeb88e8359bd6df633a87160bac65c1ed30dd4f5",
@@ -310,7 +310,41 @@
     "P112-D03",
     "P112-D04"
   ],
-  "deferred_reaudit": {
+  "deferred_reaudit": [
+    {
+      "id": "P112-D01",
+      "source_page": 113,
+      "source_revision": "TP3904202-P113-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "2/5 six aliases and switch S,15I, door/buckle hardware and holder corroborated; timing only from p112 condition, no fitted part or key/door state matrix.",
+      "evidence_locator": "printed p113 P113-A,B,C,D,K"
+    },
+    {
+      "id": "P112-D02",
+      "source_page": 113,
+      "source_revision": "TP3904202-P113-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "B:7 BL-GN (GN), B:6 Y and C9:1 GN physical labels corroborate p112 role separation; parenthetical GN variant unresolved, no actual cluster continuity or universal assignment.",
+      "evidence_locator": "printed p113 P113-A,F,I,K"
+    },
+    {
+      "id": "P112-D03",
+      "source_page": 113,
+      "source_revision": "TP3904202-P113-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "Physical printed 11/9:3 and :4 BL-GN,11/10:1 BL-Y corroborate p112 candidate tap labels; C1:13/C144:2 dual W-SB and C1:26 vicinity conflict remain, no loaded return continuity.",
+      "evidence_locator": "printed p113 P113-C,D,G,H,I,J"
+    },
+    {
+      "id": "P112-D04",
+      "source_page": 113,
+      "source_revision": "TP3904202-P113-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "Physical key, door, belt and 10/78 points corroborate isolated profile test design; no electrical ratings or bench observer/optical response measured.",
+      "evidence_locator": "printed p113 P113-A,B,C,D,F,I,J,K"
+    }
+  ],
+  "deferred_reaudit_prior_summary": {
     "baseline_commit": "6976e8ffe062948ec31cf6e89f8f3e4c4fdcefb9",
     "integrated": false,
     "gate_execution": "PENDING",
