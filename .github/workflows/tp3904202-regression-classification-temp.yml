@@ -1,0 +1,30 @@
+name: TP3904202 regression evidence classification
+on:
+  push:
+    branches:
+      - research/tp3904202-p109-p113-integration
+    paths:
+      - '.github/workflows/tp3904202-regression-classification-temp.yml'
+permissions:
+  contents: write
+jobs:
+  classify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 0
+      - name: Classify unresolved revisions without changing any review decision
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD^)" = 8902a8eea3198879e12a5661e54aa8b6ddf947ca
+          python research/tp3904202/staging/classify_p113_regression.py
+          git diff --exit-code
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add research/tp3904202/staging/p113_regression_classification.json
+          git commit -m "Preserve regression classification and exact historical evidence links"
+          git fetch origin refs/heads/research/tp3904202-p109-p113-integration
+          test "$(git rev-parse FETCH_HEAD)" = "${GITHUB_SHA}"
+          git push origin HEAD:refs/heads/research/tp3904202-p109-p113-integration
