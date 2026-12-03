@@ -1,0 +1,228 @@
+{
+  "schema_version": 2,
+  "record_id": "TP3904202-P094-R0",
+  "document": {
+    "id": "TP3904202",
+    "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
+    "printed_page": 94,
+    "pdf_page_1_based": 96
+  },
+  "runtime_changes": false,
+  "vehicle_connection_approved": false,
+  "next": {
+    "printed_page": 95
+  },
+  "status": {
+    "image": "CONFIRMED",
+    "scope": "TAILGATE_WASH_WIPE_ESTATE_WITH_ENGINE_VARIANTS",
+    "page_capture_closed": true,
+    "page_audit_complete": false,
+    "topology_approved": false,
+    "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
+    "audit_limit": "Document capture recorded; mandatory ledger review and original Python gate pending. Estate equipment not assumed on target sedan; actual fitted hardware, independent exhaustive coverage and electrical validation unapproved."
+  },
+  "topic": "Tailgate wash/wipe",
+  "source_locator": "Original SHA-256 and 173 pages verified; printed94/PDF96/fitz95, 596x842pt. Full 3x; 8x crop (20,35,240,230); 7x (45,150,400,400); 6x (300,360,540,580) and (35,590,540,810). Four illustrated states, labels concentrated in upper-left.",
+  "nets": [
+    {
+      "id": "O94-01",
+      "segments": [
+        "1/1 positive R→15/1→3/1 two 30 R feeds",
+        "1/1 negative→unnumbered ground symbol",
+        "3/1:X SB→11/16 upper→11/15 upper→11/14 upper common bridge",
+        "11/14 lower printed4 OR→2/16:4/15 exterior common OR"
+      ],
+      "note": "F14 p4 document15A; F15/F16 upper bridges not series fuse path. No physical tap continuity."
+    },
+    {
+      "id": "O94-02",
+      "segments": [
+        "2/16:4/15 OR exterior branch→C6:1 OR→C1:19 OR→C22:3 OR→6/32:53a",
+        "C6:1 OR branch upward→unnamed vertical connector:1 OR→3/13:53a"
+      ],
+      "note": "Upper vertical connector shows 2,5,4,1 but no unambiguous separate identifier. Lower C6 explicitly printed above 1,2; preserve separate drawing fragments, no guessed mating orientation."
+    },
+    {
+      "id": "O94-03",
+      "segments": [
+        "3/13:J R→unnamed vertical connector:5 R→2/16:2/J",
+        "3/13:31b Y→unnamed vertical connector:4 Y→2/16:5/31b",
+        "3/13:P BL-Y→unnamed vertical connector:2 BL-Y→2/16:3/86 exterior branch",
+        "2/16:6/S Y-W→C6:2 Y-W→C1:20 Y-W→C22:4 Y-W→6/32:31b"
+      ],
+      "note": "Relay terminal names component-qualified; front 2/4 and 3/12 are different. Motor53a OR and31b Y-W not swapped."
+    },
+    {
+      "id": "O94-04",
+      "segments": [
+        "2/16:3/86 exterior BL-Y common→C6:3 BL-Y→C2:33 BL-Y→6/30 unnumbered motor lead",
+        "6/30 other lead SB→circled junction→31/1,31/2 combined ground reference"
+      ],
+      "profile": "Unqualified C2 route; p11 Others C2:33 BL-Y tailgate wiper versus turbo RSR2. Do not merge profiles. Exact pump identity/function naming per component index pending."
+    },
+    {
+      "id": "O94-05",
+      "segments": [
+        "Dashed alternate box D24TIC, B200FT, B230FT/GT: BL-Y→C3:5 BL-Y→horizontal stub"
+      ],
+      "note": "Alternative connector depiction, not simultaneous C2/C3 net; no explicit bridge across box edge. p12 turbo C3:5 BL-Y tailgate washer versus Others P-W LH/Regina30. D24TIC excluded; B200FT shared reference retained; no connection to B230FB LH30."
+    },
+    {
+      "id": "O94-06",
+      "segments": [
+        "3/13:31 SB→31/63",
+        "2/16:1/31 SB→31/31→31/10 SB",
+        "6/32:31 SB→circled junction→C25:2 SB→C22:6 SB→circled junction→31/11 SB"
+      ],
+      "note": "Distinct switch, central rail, rear and front ground references. C25:2 and C22:6 shared with other estate loads in p60/p64; no common physical impedance measured."
+    }
+  ],
+  "terminal_labels": {
+    "3/1": {
+      "30": [
+        "R",
+        "R"
+      ],
+      "X": "SB"
+    },
+    "11/14": {
+      "lower_printed": "4",
+      "wire": "OR"
+    },
+    "11/15": "upper bridge only",
+    "11/16": "upper bridge only",
+    "2/16": {
+      "1": "31 SB",
+      "2": "J R",
+      "3": "86 BL-Y",
+      "4": "15 OR",
+      "5": "31b Y",
+      "6": "S Y-W"
+    },
+    "3/13": {
+      "31": "SB",
+      "J": "R",
+      "P": "BL-Y",
+      "53a": "OR",
+      "31b": "Y"
+    },
+    "unnamed vertical connector": {
+      "1": "OR",
+      "2": "BL-Y",
+      "4": "Y",
+      "5": "R"
+    },
+    "C6": {
+      "1": "OR",
+      "2": "Y-W",
+      "3": "BL-Y"
+    },
+    "C1": {
+      "19": "OR",
+      "20": "Y-W"
+    },
+    "C22": {
+      "3": "OR",
+      "4": "Y-W",
+      "6": "SB"
+    },
+    "C25": {
+      "2": "SB"
+    },
+    "C2": {
+      "33": "BL-Y"
+    },
+    "C3": {
+      "5": "BL-Y conditional"
+    },
+    "6/30": [
+      "BL-Y",
+      "SB"
+    ],
+    "6/32": {
+      "31": "SB",
+      "31b": "Y-W",
+      "53a": "OR"
+    }
+  },
+  "depicted_states": [
+    {
+      "caption": "Wiper motor on",
+      "finding": "OR supply, Y switched lead to relay31b and Y-W relay S output highlighted red; relay S movable contact toward31b, motor cam/contact and M shown. Washer BL-Y and J R not highlighted as active. Switch stalk arrow right. Red overlay not actual wire-color or measured current."
+    },
+    {
+      "caption": "Wiper motor in parking cycle",
+      "finding": "OR F14 feed and OR motor53a highlighted; relay contact still depicted toward31b, Y-W external path not highlighted red. Stalk no arrow; motor cam/park internal drawing. No numeric timing or exact braking sequence inferred."
+    },
+    {
+      "caption": "Washer motor on with a few wiper strokes",
+      "finding": "BL-Y P/86 and pump route highlighted red, relay S depicted toward15, OR feed and Y-W motor path highlighted; stalk arrow left. Number of strokes unspecified, no timing/current inference."
+    },
+    {
+      "caption": "Intermittent wiping",
+      "finding": "J R control path highlighted red, relay S depicted toward15, Y-W path dashed red through C6/C1/C22 to motor31b; OR feed highlighted. Stalk left arrow with different slider position. Dashed red indicates depicted operation not a physical intermittent conductor or calibrated duty cycle."
+    }
+  ],
+  "source_conflicts": [
+    {
+      "id": "O94-C01",
+      "finding": "C2:33 BL-Y and C3:5 BL-Y are profile-dependent: p11 turbo C2:33 is RSR2, p12 Others C3:5 is LH/Regina30 P-W. p94 dashed turbo C3:5 and unqualified C2:33 must remain exclusive candidates. p11 tailgate wiper wording vs p94 depicted washer pump branch requires component index reconciliation."
+    },
+    {
+      "id": "O94-C02",
+      "finding": "F14 lower4 explicit here; p4 only upper1 and unnumbered lower. Do not extrapolate this tap to F15 lower2/3 or equate all physical cavities."
+    },
+    {
+      "id": "O94-C03",
+      "finding": "Vertical connector 2/5/4/1 not separately identified; C6 labels on other blocks preserved. Exact housing and actual mating orientation await physical illustrations."
+    }
+  ],
+  "cross_references": [
+    {
+      "page": 4,
+      "finding": "F14–16 supply bridge, p94 F14 output4 OR"
+    },
+    {
+      "page": 5,
+      "finding": "F14 tailgate washer/wiper loads"
+    },
+    {
+      "page": 7,
+      "finding": "2/16 slot D tailgate intermittent relay"
+    },
+    {
+      "page": 9,
+      "finding": "C1:19 OR,20 Y-W match tailgate wiper"
+    },
+    {
+      "page": 11,
+      "finding": "C2:33 Others tailgate wiper vs turbo RSR2"
+    },
+    {
+      "page": 12,
+      "finding": "C3:5 turbo tailgate washer vs Others LH30"
+    },
+    {
+      "page": 19,
+      "finding": "C22:3 OR,4 Y-W,6 SB estate; p94 traces all three"
+    },
+    {
+      "page": 20,
+      "finding": "31/11 estate tailgate motor and LH primer pump list; front ground references"
+    },
+    {
+      "page": 21,
+      "finding": "31/31→31/10 central ground rail; distinct rear return"
+    }
+  ],
+  "diagnostic_implications": [
+    "Estate-only rear wash/wipe candidate; preserve sedan target isolation.",
+    "C2:33 and C3:5 profile selection is critical to avoid attaching washer circuit to RSR or LH30. No direct engine shutdown causal link established.",
+    "Rear ground31/11 shared documentary reference with LH primer pump does not prove shared conductor or loaded drop."
+  ],
+  "unresolved_items": [
+    "Actual C6 housing and unidentified vertical connector, 3/13 and 2/16 socket aliases, 6/30 and 6/32 physical identification; p95/index required.",
+    "31/63 switch ground location and rear C25:2/C22:6 actual continuity, F14 physical output4 and ratings beyond fuse, relay delay and motor park/braking/transients.",
+    "Actual estate/market/engine fitment; no physical or electrical safety approval."
+  ]
+}
