@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "record_id": "TP3904202-P107-R2",
+  "record_id": "TP3904202-P107-R3",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -16,10 +16,10 @@
     "image": "CONFIRMED",
     "scope": "EXTRA_BRAKE_LIGHT_BULB_MONITOR_PHYSICAL_ILLUSTRATIONS",
     "page_capture_closed": true,
-    "page_audit_complete": true,
+    "page_audit_complete": false,
     "topology_approved": false,
     "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
-    "audit_limit": "Document capture and mandatory review completed. Actual equipment, physical/electrical validation, independent exhaustive coverage and installed topology remain unapproved."
+    "audit_limit": "Later evidence/revalidation updates require current-revision gate; earlier proof preserved. No physical or installed topology approval."
   },
   "topic": "Bulb malfunction indicator for cars with extra brake light — physical illustrations",
   "source_locator": "Original PDF SHA and 173 pages verified; printed107/PDF109/fitz108,596x842pt. Full 3x; 7x crops (48,50,177,245),(188,52,428,245),(440,50,576,245),(48,480,282,800),(290,657,575,800).",
@@ -214,6 +214,22 @@
       "id": "P107-D02",
       "source_page": 109,
       "source_revision": "TP3904202-P109-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "C1:3/4 colors repeat, C1:18 and S/5/54L/54R labels absent; no inference of absence, actual profile or rear lamp ID.",
+      "evidence_locator": "printed p109 panels G,I; original physical illustrations"
+    },
+    {
+      "id": "P107-D01",
+      "source_page": 109,
+      "source_revision": "TP3904202-P109-R7",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "C:15 BL-Y, D:4 BL-R and same selected 10/88 holder; K/1 BLY not reprinted; no actual PCB or mating side.",
+      "evidence_locator": "printed p109 panels A; original physical illustrations"
+    },
+    {
+      "id": "P107-D02",
+      "source_page": 109,
+      "source_revision": "TP3904202-P109-R7",
       "outcome": "PARTIAL_EVIDENCE",
       "finding": "C1:3/4 colors repeat, C1:18 and S/5/54L/54R labels absent; no inference of absence, actual profile or rear lamp ID.",
       "evidence_locator": "printed p109 panels G,I; original physical illustrations"
