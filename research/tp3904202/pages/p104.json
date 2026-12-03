@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "record_id": "TP3904202-P104-R1",
+  "record_id": "TP3904202-P104-R2",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -196,6 +196,46 @@
       "outcome": "PARTIAL_EVIDENCE",
       "finding": "Cluster rear D:4 and C:15 distinct connectors and module K/1 and31/8 identified; 10/88 pictogram separate. Supports documentary observation-point separation for native versus observer-induced false assertion/suppression tests, but no actual error signal or bench outcome established; no input connection authorized.",
       "evidence_locator": "printed p105 physical panels; P104-D05 comparison"
+    },
+    {
+      "id": "P104-D01",
+      "source_page": 106,
+      "source_revision": "TP3904202-P106-R0",
+      "outcome": "CONFLICT",
+      "finding": "p106 lower legend5/S Y-SB USA/CDN dedicated high-level output,10/54L EU/OS left plus extra; upper generic5 common to3/4 remains incompatible with p66 brake-specific three branches from9 if merged. No actual module pin3/4 roles or part number.",
+      "evidence_locator": "printed p106 upper schematic and lower 7/75 legend; P104-D01 comparison"
+    },
+    {
+      "id": "P104-D02",
+      "source_page": 106,
+      "source_revision": "TP3904202-P106-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "Same aggregate warning 10/88 caption for three load groups; p106 EU/OS output10 carries left plus extra load, so equal left/right currents not a universal healthy criterion; USA/CDN output5 separately routed. No threshold, timing or fault-identifying channel proven.",
+      "evidence_locator": "printed p106 upper schematic and lower 7/75 legend; P104-D02 comparison"
+    },
+    {
+      "id": "P104-D03",
+      "source_page": 106,
+      "source_revision": "TP3904202-P106-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "D:4 BL-R→10/88→C:15 BL-Y→K/1 and8 SB→2/4 region→31/31→31/10 corroborated; rear31/13 separate load return. No actual continuity or electrical limits.",
+      "evidence_locator": "printed p106 upper schematic and lower 7/75 legend; P104-D03 comparison"
+    },
+    {
+      "id": "P104-D04",
+      "source_page": 106,
+      "source_revision": "TP3904202-P106-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "7/75 output10 EU/OS supplies left and extra lamp, USA/CDN output5 supplies extra independently externally; branch failure may affect multiple loads, not just warning. No actual internal resistance or fault location verified.",
+      "evidence_locator": "printed p106 upper schematic and lower 7/75 legend; P104-D04 comparison"
+    },
+    {
+      "id": "P104-D05",
+      "source_page": 106,
+      "source_revision": "TP3904202-P106-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "Healthy-load baseline must distinguish USA/CDN separate5/S extra output from EU/OS shared10/54L left+extra output. Wrong profile, load/return imbalance or monitor/observer defect may create false assertion/suppression. Source supports variant-specific bench test design, not actual false warning or observer susceptibility; no connection approval.",
+      "evidence_locator": "printed p106 upper schematic and lower 7/75 legend; P104-D05 comparison"
     }
   ],
   "deferred_reaudit_prior_summary": {
