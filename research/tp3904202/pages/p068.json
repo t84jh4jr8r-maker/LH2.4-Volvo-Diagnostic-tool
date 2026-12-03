@@ -1,0 +1,170 @@
+{
+  "schema_version": 2,
+  "record_id": "TP3904202-P068-R0",
+  "document": {
+    "id": "TP3904202",
+    "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
+    "printed_page": 68,
+    "pdf_page_1_based": 70
+  },
+  "runtime_changes": false,
+  "vehicle_connection_approved": false,
+  "next": {
+    "printed_page": 69
+  },
+  "status": {
+    "image": "CONFIRMED",
+    "scope": "GENERAL_REVERSE_LIGHTS_BODY_AND_MARKET_VARIANTS",
+    "page_capture_closed": false,
+    "page_audit_complete": false,
+    "topology_approved": false,
+    "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED"
+  },
+  "topic": "Back-up (reversing) lights",
+  "source_locator": "Verified 173-page original SHA-256; physical p70; full 2.5x render and 5x upper/rear and 10x C15/C166 crops",
+  "components": [
+    "1/1",
+    "15/1",
+    "3/1",
+    "11/12",
+    "C166",
+    "C15",
+    "3/10",
+    "C1",
+    "D5",
+    "10/55",
+    "10/48",
+    "31/11",
+    "31/12",
+    "31/13"
+  ],
+  "circuits": [
+    {
+      "id": "RV01",
+      "topic": "Ignition-switched supply",
+      "traces": [
+        "1/1:+ R → 15/1 → 3/1:30 two R leads",
+        "1/1:- → unnumbered ground symbol",
+        "3/1:15R BL-R → junction → 11/12:1",
+        "11/12:3 BL-R → C166:8"
+      ],
+      "note": "F12 source side printed1, output3. Do not equate 15R with 15I or presume cranking behavior; no fuse current or loaded voltage measurement.",
+      "source": {
+        "printed_page": 68,
+        "region": "Ignition-switched supply"
+      },
+      "runtime_enabled": false
+    },
+    {
+      "id": "RV02",
+      "topic": "Reversing switch and transmission alternatives",
+      "traces": [
+        "C166:8 BL-R vehicle side → BL-R (GR) switch side",
+        "BL-R (GR) → dashed C15 right cavity (appears 4; provisional read) → 3/10",
+        "3/10 other terminal → (W) SB → dashed C15 left cavity (numeral not confidently read) → C166:7",
+        "C166:7 vehicle side SB → C1:5"
+      ],
+      "note": "C166:7/8 corroborated by p69. C15 dashed connector and p69 manual gearbox and selector-mounted switch illustrations preserve alternative hardware; exact AW connector selection, C15 pin numerals, parenthetical color-to-transmission mapping, switch terminal numbers and P/N inhibitor relation unverified. SB output is switched lamp feed, NOT ground merely because wire is black.",
+      "source": {
+        "printed_page": 68,
+        "region": "Reversing switch and transmission alternatives"
+      },
+      "runtime_enabled": false
+    },
+    {
+      "id": "RV03",
+      "topic": "USA/CDN estate",
+      "traces": [
+        "C1:5 SB → 10/55:5 left supply",
+        "same SB branch → 10/48:5 right supply",
+        "10/55 SB return → 31/11",
+        "10/48 SB return → 31/12"
+      ],
+      "note": "Top body-specific branch labeled USA/CDN. No D5 branch shown in this profile; no actual absence inference.",
+      "source": {
+        "printed_page": 68,
+        "region": "USA/CDN estate"
+      },
+      "runtime_enabled": false
+    },
+    {
+      "id": "RV04",
+      "topic": "EU/OS estate",
+      "traces": [
+        "C1:5 SB → drawn junction → 10/55 supply",
+        "same junction SB → 10/48 supply",
+        "junction → dashed GR-SB → D5:8",
+        "left SB return → 31/11",
+        "right SB return → 31/12"
+      ],
+      "note": "EU/OS label, distinct market branch, individual lamp terminal numbers not printed in this middle view. D5 optional wiring not verified installed.",
+      "source": {
+        "printed_page": 68,
+        "region": "EU/OS estate"
+      },
+      "runtime_enabled": false
+    },
+    {
+      "id": "RV05",
+      "topic": "Sedan alternative",
+      "traces": [
+        "C1:5 SB → 10/55:3 left supply",
+        "same SB feed branches to 10/48:3 right supply",
+        "10/55:5 SB and 10/48:5 SB → common drawn junction → 31/13",
+        "C1:5 lower conductor junction → dashed GR-SB → D5:8"
+      ],
+      "note": "Separate sedan alternative, not concurrent with estate; dashed branch and connector cavity depiction not physical evidence. Both supply and return SB distinguished by topology and terminal numbers.",
+      "source": {
+        "printed_page": 68,
+        "region": "Sedan alternative"
+      },
+      "runtime_enabled": false
+    }
+  ],
+  "terminal_labels": {
+    "3/1": {
+      "30": [
+        "R",
+        "R"
+      ],
+      "15R": "BL-R"
+    },
+    "11/12": {
+      "1": "BL-R supply",
+      "3": "BL-R output"
+    },
+    "C166": {
+      "7": "SB (W)",
+      "8": "BL-R (GR)"
+    },
+    "C1": {
+      "5": "SB"
+    },
+    "D5": {
+      "8": "GR-SB"
+    },
+    "sedan_lamps": {
+      "3": "SB switched supply",
+      "5": "SB ground return"
+    }
+  },
+  "mode_illustrations": [
+    {
+      "condition": "Ignition ON",
+      "observation": "15R/F12/switch input highlighted; switch open and lamps unlit."
+    },
+    {
+      "condition": "Ignition ON, gear lever in reverse",
+      "observation": "3/10 contact closed and both lamps highlighted; no actual switching threshold, adjustment, current or complete position matrix."
+    }
+  ],
+  "cross_references": [
+    "p9 C1:5 listed as reversing lights",
+    "p5 F12 reversing light function",
+    "p30/p42/p43 C166:5/6 start request and inhibitor 3/40; p68 uses different pins7/8 and switch3/10, do not merge functions."
+  ],
+  "unresolved_items": [
+    "C15 left/right exact cavity labels, parenthetical wire variants and fitted AW/manual switch part/adjustment; complete selector state matrix and actual continuity.",
+    "Fuse12 rating, 15R behavior during cranking, switch loading, physical ground and D5 fitment, independent atomic visual coverage."
+  ]
+}
