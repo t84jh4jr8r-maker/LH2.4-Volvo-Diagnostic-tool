@@ -16,10 +16,10 @@
     "image": "CONFIRMED",
     "scope": "SEAT_BELT_REMINDER_FLASHER_DOCUMENT_PROFILE",
     "page_capture_closed": true,
-    "page_audit_complete": false,
+    "page_audit_complete": true,
     "topology_approved": false,
     "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
-    "audit_limit": "Later evidence/revalidation updates require current-revision gate; earlier proof preserved. No physical or installed topology approval.",
+    "audit_limit": "Original source and current revision regression gates passed; no physical/electrical, independent exhaustive coverage or installed topology approval. Earlier global regression tracked separately.",
     "final_source_gate": {
       "workflow_run_id": 47156327984,
       "job_id": 144431237793,
@@ -34,6 +34,22 @@
       "partial": 19,
       "no_new": 26,
       "new_items": 3
+    },
+    "final_revision_gate": {
+      "source_revision": "TP3904202-P110-R5",
+      "checkout_commit": "57c101ee314b2f00fec4205b1b6363bf5f0e5bf2",
+      "ledger_blob": "441194260ed2730240699be8695b4950ea0447e3",
+      "gate_blob": "bd6662a6b9981314161321bb96382b3c562e2af2",
+      "workflow_run_id": 47164570898,
+      "pending_reviews": 0,
+      "prior_source_gate_commit": "5b2fe753b708e2e4468410b090df8670c932d585",
+      "source_fingerprint": "2f625f33edefb96079f17fdcf0644bfd6f10fac49b6cf23ec9a92988e2be1dbc",
+      "reviewed": 45,
+      "origin_review_commit": "1d1fa8d8d7902a18d8bbdad86c7119f518f4cb17",
+      "counts": {
+        "NO_NEW_EVIDENCE": 26,
+        "PARTIAL_EVIDENCE": 19
+      }
     }
   },
   "topic": "Seat belt reminder",
