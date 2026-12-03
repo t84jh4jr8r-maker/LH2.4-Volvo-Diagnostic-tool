@@ -1,0 +1,152 @@
+{
+  "schema_version": 2,
+  "record_id": "TP3904202-P075-R0",
+  "document": {
+    "id": "TP3904202",
+    "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
+    "printed_page": 75,
+    "pdf_page_1_based": 77
+  },
+  "runtime_changes": false,
+  "vehicle_connection_approved": false,
+  "next": {
+    "printed_page": 76
+  },
+  "status": {
+    "image": "CONFIRMED",
+    "scope": "SHARED_BODY_TRUNK_LIGHT_PHYSICAL_ILLUSTRATIONS",
+    "page_capture_closed": true,
+    "page_audit_complete": false,
+    "topology_approved": false,
+    "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED"
+  },
+  "topic": "Trunk light physical illustrations",
+  "source_locator": "Original PDF SHA-256 verified, 173 pages; physical p77 rendered at 240 dpi (1987x2807); native-resolution fuse/C21/C98 crops inspected.",
+  "panels": [
+    {
+      "id": "15/1",
+      "finding": "Distribution unit two R leads; dashed leader to forward engine-compartment location."
+    },
+    {
+      "id": "11/2 and 11/5",
+      "finding": "Two highlighted fuse positions. Explicit labels 11/2:1 R and 11/5:3 GN-R; no printed fuse rating. No inference that F2 is series protection."
+    },
+    {
+      "id": "C21",
+      "finding": "Cavity 2: two GN-R leads on upper illustrated side and one GN-R lead on lower side, numbered 2 on both sides. Branch corroborated; actual wire-side orientation and fitted continuity unverified."
+    },
+    {
+      "id": "10/24",
+      "finding": "Sedan lamp assembly; GN-R at terminals 1 and 2. Do not identify both as battery supply; p74 terminal 2 is switched return."
+    },
+    {
+      "id": "3/78",
+      "finding": "Sedan latch/actuator assembly; terminal 1 GN-R, terminal 8 SB. No terminal 6/7 motor wiring in this panel."
+    },
+    {
+      "id": "C1",
+      "finding": "29 GN-R, perspective cavity drawing; no verified physical viewing side."
+    },
+    {
+      "id": "C98",
+      "finding": "Cavity 1 two GN-R leads, cavity 4 two SB leads on illustrated upper side. No lower-side wire labels. Do not infer which branch is which without circuit or continuity evidence."
+    },
+    {
+      "id": "31/13",
+      "finding": "Sedan rear ground attachment drawn low near rear lamp/trunk opening."
+    },
+    {
+      "id": "3/35",
+      "finding": "Separate plunger-type lid switch with W-SB lead and mounting eye; no explicit numbered ground or electrical contact orientation."
+    },
+    {
+      "id": "31/11",
+      "finding": "Estate rear ground attachment at vertical rear lamp area; distinct from sedan 31/13."
+    },
+    {
+      "id": "10/25",
+      "finding": "Estate lamp assembly with SB, W-SB and GN-R leads; selector contact positions and terminal numbers not printed."
+    },
+    {
+      "id": "vehicle illustrations",
+      "finding": "Sedan and estate routing drawn separately, red route highlights and location leaders are approximate physical illustrations, not extra electrical nets."
+    }
+  ],
+  "terminal_labels": {
+    "11/2": {
+      "1": "R"
+    },
+    "11/5": {
+      "3": "GN-R"
+    },
+    "C21": {
+      "2": {
+        "upper": [
+          "GN-R",
+          "GN-R"
+        ],
+        "lower": "GN-R"
+      }
+    },
+    "C1": {
+      "29": "GN-R"
+    },
+    "C98": {
+      "1": [
+        "GN-R",
+        "GN-R"
+      ],
+      "4": [
+        "SB",
+        "SB"
+      ]
+    },
+    "10/24": {
+      "1": "GN-R",
+      "2": "GN-R"
+    },
+    "3/78": {
+      "1": "GN-R",
+      "8": "SB"
+    },
+    "3/35": {
+      "unnumbered": "W-SB"
+    },
+    "10/25": {
+      "unnumbered": [
+        "SB",
+        "W-SB",
+        "GN-R"
+      ]
+    }
+  },
+  "cross_references": [
+    {
+      "page": 74,
+      "finding": "TL01 F2:1 R and F5:3 GN-R physical port labels corroborated. TL02 physical C21:2 and C98:1 double leads, C98:4 double SB add branch evidence. TL03/04 body-specific components and ground locations corroborated; no selector detent, actual continuity or motor power added."
+    },
+    {
+      "page": 9,
+      "finding": "C1:29 GN-R corroborated; antenna endpoint still unresolved."
+    },
+    {
+      "page": 72,
+      "finding": "C21:2 GN-R supply and physical branch corroborated; no 10/22 timing or 31/31B label evidence."
+    },
+    {
+      "page": 20,
+      "finding": "31/11 estate and 31/13 sedan physical attachment distinction supported; no pump conductor or shared impedance evidence."
+    }
+  ],
+  "diagnostic_implications": [
+    "C21:2 and C98:1/4 double leads are documentary branching evidence; not permission to splice, probe or assume wire-side orientation.",
+    "Sedan GN-R both lamp terminals corroborates switched-return color hazard from p74; not two constant sources.",
+    "Separate body variants and rear ground attachments retained; common-cause ground defect with primer pump remains a hypothesis requiring measurement."
+  ],
+  "unresolved_items": [
+    "Actual fitted body, part numbers, physical pin view and continuity; exact C21/C98 branch conductor destinations.",
+    "3/35 local ground contact identity and 10/25 selector detents; 3/78 motor 6/7 electrical mapping.",
+    "Fuse rating, lamp load, measured key-off current and ground voltage drop, actual pump correlation."
+  ],
+  "deferred_reaudit": "Pending."
+}
