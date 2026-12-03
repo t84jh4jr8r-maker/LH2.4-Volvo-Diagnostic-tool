@@ -15,11 +15,26 @@
   "status": {
     "image": "CONFIRMED",
     "scope": "SEAT_BELT_REMINDER_WITH_KEY_WARNING_USA_CANADA_KOREA_PHYSICAL_ILLUSTRATIONS",
-    "page_capture_closed": false,
-    "page_audit_complete": false,
+    "page_capture_closed": true,
+    "page_audit_complete": true,
     "topology_approved": false,
     "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
-    "audit_limit": "Isolated page draft; previous sequential pages and full original Python gate not verified; no canonical ledger or origin changes."
+    "audit_limit": "Original source-page gate passed on exact snapshot; independent exhaustive coverage, actual fitment, physical/electrical validation and installed topology remain unapproved.",
+    "final_source_gate": {
+      "source_revision": "TP3904202-P113-R0",
+      "checkout_commit": "7eacd2ba612d4e06ab7258f2f8d2210b07dfae7d",
+      "ledger_blob": "5cf4098ce7636e364e602da23fb47e474be94674",
+      "gate_blob": "bd6662a6b9981314161321bb96382b3c562e2af2",
+      "pending_reviews": 0,
+      "workflow_run_id": 47163505982,
+      "review_counts": {
+        "PARTIAL_EVIDENCE": 34,
+        "NO_NEW_EVIDENCE": 50,
+        "CONFLICT": 1
+      },
+      "new_items": 3,
+      "origin_review_commit": "4cbbb295a82d6b972f59f9f82105858e80ead32f"
+    }
   },
   "topic": "Seat belt reminder with ignition key warning — physical illustrations (p112 USA, Canada, Korea)",
   "source_locator": "Original PDF SHA-256 and 33042916 bytes, 173 pages verified; p113/PDF115/fitz114, 596x842pt. Full 3x and four overlapping 6x quadrants inspected; p112 used read-only for comparison.",
