@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "record_id": "TP3904202-P106-R0",
+  "record_id": "TP3904202-P106-R1",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -188,7 +188,33 @@
     "Exact extra-lamp connector identifier and continuity, EU/OS branch tap, rear31/13 actual grounding; no rating or electrical approval.",
     "P104-D05 profile-specific healthy load baseline, false assertion/suppression, observer influence and bench acceptance not executed."
   ],
-  "deferred_reaudit": {
+  "deferred_reaudit": [
+    {
+      "id": "P106-D01",
+      "source_page": 107,
+      "source_revision": "TP3904202-P107-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "Physical S/5 Y-SB,54L/10 Y-R and54R/11 Y corroborate p106 lower separate-output labels; no internal graphic,3/4 function, actual market/part or compensation evidence. Conflict remains.",
+      "evidence_locator": "printed p107 physical panels; P106-D01 comparison"
+    },
+    {
+      "id": "P106-D02",
+      "source_page": 107,
+      "source_revision": "TP3904202-P107-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "C1:3 Y-R,4 Y,18 Y-SB physical labels corroborated, no rear component IDs10/43/10/50 or unnamed extra-lamp connector; preserve p66/p106 reversal.",
+      "evidence_locator": "printed p107 physical panels; P106-D02 comparison"
+    },
+    {
+      "id": "P106-D03",
+      "source_page": 107,
+      "source_revision": "TP3904202-P107-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "Physical S/5 Y-SB and C1:18 Y-SB,54L/10 and54R/11 separate outputs support variant-specific bench path identification; no rear31/13, healthy load, actual false warning or electrical response.",
+      "evidence_locator": "printed p107 physical panels; P106-D03 comparison"
+    }
+  ],
+  "deferred_reaudit_prior_summary": {
     "reviewed": 74,
     "automatic_candidates": 74,
     "partial_evidence": 31,
