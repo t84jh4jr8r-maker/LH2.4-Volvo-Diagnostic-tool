@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "record_id": "TP3904202-P005-R12",
+  "record_id": "TP3904202-P005-R13",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -892,5 +892,10 @@
       "finding": "11/25 location labeled although UK p50 circuit omits F25 branch. Physical location label alone is not evidence of fitted fuse or electrical role.",
       "evidence_locator": "distribution panel"
     }
-  ]
+  ],
+  "uk_fuse_scope": {
+    "source": "p50 electrical schematic and p51 physical distribution panel",
+    "f25": "Location illustrated, no UK electrical branch drawn; installed fuse and function not established.",
+    "f17": "p50 printed lower-side aliases 2 indicator,3 left lamp; not transferred to physical socket without verification."
+  }
 }
