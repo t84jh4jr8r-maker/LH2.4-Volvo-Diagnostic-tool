@@ -1,0 +1,191 @@
+{
+  "schema_version": 1,
+  "id": "AW70-AW71-INHIBITOR-STALL-AUDIT-20261203",
+  "primary_target": "1994 Korean official-import Volvo 940 GL B230FB LH2.4 Bosch 0280000935 EZ116K Bosch 0227400175 AW automatic",
+  "scope": "Documentary and offline symbolic investigation only. Sequential audit remains printed p69; p132/133 consulted ahead solely as cross-reference.",
+  "status": {
+    "documentary_mechanism": "CONFIRMED_COMPARATIVE_OEM_AND_DOCUMENT_TOPOLOGY",
+    "target_exact_electrical_behavior": "UNVERIFIED",
+    "runtime_enabled": false,
+    "vehicle_connection_approved": false
+  },
+  "source_pdf": {
+    "id": "TP3904202",
+    "sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
+    "physical_pages": 173
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "kind": "OEM wiring diagram original",
+      "pages": [
+        22,
+        34,
+        42,
+        43,
+        68,
+        69,
+        132,
+        133
+      ],
+      "status": "CONFIRMED_DOCUMENT_OBSERVATION"
+    },
+    {
+      "id": "S2",
+      "kind": "OEM service procedure mirror, 1993 B230FD comparative",
+      "url": "https://lemon-manuals.org.ua/Volvo/1993/940%20L4-2320cc%202.3L%20SOHC%20VIN%2083%20B230FD/Repair%20and%20Diagnosis/Powertrain%20Management/Computers%20and%20Control%20Systems/Testing%20and%20Inspection/Symptom%20Related%20Diagnostic%20Procedures/J.%20Idling%20Problems/JE.%20Engine%20Falters%20or%20Stops%20When%20Drive%20Is%20Engaged/",
+      "table_url": "https://lemon-manuals.org.ua/images/IMP68Q313/euro650/490893006/",
+      "finding": "JE3–6 checks P/N signal at LH30 for engine falters or stops when drive engaged. Nominal P/N 0 ohm and ignition ON 0 V; R/D/1/2/3 infinity and battery voltage. DTM2 N-to-D response 1-2-4, functional response not stored DTC."
+    },
+    {
+      "id": "S3",
+      "kind": "OEM Bosch PNP description mirror, 1992 B230F comparative; breadcrumb Bendix but body Bosch",
+      "url": "https://workshop-manuals.com/volvo/940/l4-2320cc_2.3l_sohc_vin_88_b230f/powertrain_management/computers_and_control_systems/transmission_position_switch/sensor_a/t/component_information/description_and_operation/bendix/page_6248/",
+      "finding": "PNP input informs idle control of drive load."
+    },
+    {
+      "id": "S4",
+      "kind": "OEM AW70/71/72 switch replacement manual mirror",
+      "url": "https://workshop-manuals.com/volvo/940_1991_factory/4_power_transmission/43_transmission/removal_replacement_and_installation/start_inhibitor_reversing_light_switch_replacement/",
+      "finding": "Start inhibitor and reversing switch combined assembly; exact fitted part/adjustment not established."
+    },
+    {
+      "id": "S5",
+      "kind": "Earlier OEM manual comparative",
+      "url": "https://www.240.se/litteratur/tp32134.pdf#page=151",
+      "pages": [
+        149,
+        150,
+        152,
+        153
+      ],
+      "finding": "JE P/N signal checks and idle/throttle body checks; not a 1994 B230FB-specific specification."
+    },
+    {
+      "id": "S6",
+      "kind": "Independent wiring reference",
+      "url": "https://www.davebarton.com/pdf/Harness_LH-2.4-940EZKPinFunctions2024.pdf",
+      "finding": "Pin30 start enrichment and PNP drive-state input, secondary corroboration only."
+    },
+    {
+      "id": "S7",
+      "kind": "Owner FAQ comparative",
+      "url": "https://volvoclub.org.uk/faq/ElectricalStarting.html",
+      "finding": "Worn selector contact no-crank example; does not establish running stall from isolated open contact."
+    }
+  ],
+  "topology": [
+    {
+      "id": "T1",
+      "pages": [
+        22,
+        42
+      ],
+      "trace": "3/1:50 P → J_START upstream of C166:6; branch C2:24 → 17/1:1; NA LH30 P-W via C3:5 → same J_START. C166:6 → 3/40:50 → 3/40:P → C166:5 → C2:1 → C51:5 → 6/25:50 starter solenoid",
+      "finding": "RUN P/N closed provides low path through starter winding; drive open allows high state. START high also normal; raw upstream voltage alone cannot distinguish key50 driven vs input high. Independent qualified key/source evidence required."
+    },
+    {
+      "id": "T2",
+      "pages": [
+        22,
+        34
+      ],
+      "trace": "3/1:15R → common ignition bus → LH35 (C3:10), EZK6 (C2:28), power stage4/15:4, NA coil20/1:15 via C3:6; F12 branch separately supplies reversing circuit",
+      "finding": "3/40 contacts not in series with these run feeds. F12 output loss alone not equivalent to loss of common upstream 15R. Exact port and transient limits remain deferred."
+    },
+    {
+      "id": "T3",
+      "pages": [
+        68,
+        69
+      ],
+      "trace": "F12:3 BL-R → C166:8 → 3/10 → C166:7 SB → C1:5 → reversing lamps",
+      "finding": "Reverse contact open causes lamp interruption. SB is not automatically ground. C15 cavity/variant unresolved."
+    },
+    {
+      "id": "T4",
+      "pages": [
+        132,
+        133
+      ],
+      "trace": "15I/F9:3 → C7:8 → 2/45 coil4; coil2 P → C7:5/start request upstream C166:6 → 3/40 → starter winding return in P/N. Brake switch3/9 Y-BN → 2/45 contact1; contact3 BN → C7:7 → W → 8/36 via C139:2; C139:4 SB return.",
+      "finding": "Shift-lock coil shares start node; potential loading/backfeed requires actual measurement, not a direct demonstrated cut-off.",
+      "conflict": "p132 schematic C166:5/6 vs p133 physical illustration C166:3/4 BL-GN/W and BL/P; preserve both, no alias normalization. Future cross-reference only."
+    }
+  ],
+  "semantic_corrections": [
+    {
+      "page": 22,
+      "field": "LH30 start request description",
+      "replacement": "START request plus RUN P/N sensing; do not infer actual cranking or independent key50 source from raw voltage."
+    },
+    {
+      "page": 24,
+      "field": "turbo LH30 start request",
+      "replacement": "Comparative same dual-function hypothesis with variant-specific C3:7; do not transfer to NA connector."
+    },
+    {
+      "page": 42,
+      "field": "starter inhibitor scope",
+      "replacement": "P/N switch is also an LH idle-load state path. Isolated open does not directly interrupt engine RUN feed."
+    }
+  ],
+  "fault_matrix": [
+    {
+      "mode": "P/N contact open or high resistance while P/N",
+      "effect": "No crank or intermittent crank; possible false drive indication/high or ambiguous LH30 in P/N; not demonstrated sudden running cut-off.",
+      "classification": "DOCUMENT_TOPOLOGY_INFERENCE"
+    },
+    {
+      "mode": "P/N contact normal open in R/D",
+      "effect": "Normal high LH30; further open alone does not change state.",
+      "classification": "DOCUMENT_TOPOLOGY_INFERENCE"
+    },
+    {
+      "mode": "False closure, short-to-low, delayed opening or wrong transition during gear engagement",
+      "effect": "False P/N indication in drive; idle load compensation error can cause RPM fall or stall at engagement/idle. OEM symptom procedure supports mechanism, exact switch-fault causality on 935 unverified.",
+      "classification": "CONDITIONAL_CAUSE_CANDIDATE"
+    },
+    {
+      "mode": "Reverse contact open",
+      "effect": "Reverse lamps intermittent, no direct engine RUN interruption in diagram.",
+      "classification": "DOCUMENT_TOPOLOGY_INFERENCE"
+    },
+    {
+      "mode": "Cross-contact short, shared supply collapse, backfeed, harness fault",
+      "effect": "Potential indirect running stall if actual LH/EZK/coil supply disturbed; not established from ordinary contact opening.",
+      "classification": "UNVERIFIED"
+    },
+    {
+      "mode": "Normal LH30 while engine dies",
+      "effect": "Investigate CPS/RPM, fuel relay, RSR, power stage, ignition supply, fuel pressure, IAC/TPS, mechanical/hydraulic load; transient may be missed.",
+      "classification": "DIAGNOSTIC_DIFFERENTIAL"
+    }
+  ],
+  "diagnostic_reference": {
+    "required_independent_observations": [
+      "key state",
+      "gear selection independent of LH30",
+      "LH30 symbolic state",
+      "upstream key50 source independently qualified",
+      "downstream starter50",
+      "cranking/RPM",
+      "qualified LH/EZK/coil run supplies",
+      "TPS idle",
+      "IAC behavior and time alignment"
+    ],
+    "limitations": [
+      "No numeric ADC thresholds, debounce, pullup current, resistance allowance or actual target input spec established.",
+      "No actual switch-induced driving stall case verified for 1994 B230FB 935. No live fault injection, bridge, actuation or vehicle connection authorization.",
+      "Comparator factory 0 ohm is whole measurement path nominal, not allowable switch resistance.",
+      "DTM2 1-2-4 checks transition only, not intermittent faults; exact 935 applicability pending."
+    ],
+    "offline_test": {
+      "file": "aw70_aw71_pnp_reference.py",
+      "test_count": 22,
+      "kind": "synthetic symbolic branch tests only",
+      "local_blob": "10a584e11351086f1fa05f1362b8fa6e570b1074"
+    }
+  },
+  "next_page_policy": "Do not claim physical root cause eliminated. Preserve printed p69 as sequential position; document mechanism now identified, exact fitted part and bench/vehicle verification remain deferred."
+}
