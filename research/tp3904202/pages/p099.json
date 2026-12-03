@@ -16,10 +16,10 @@
     "image": "CONFIRMED",
     "scope": "OBD_SHARED_CHASSIS_AND_LH_EZK_PHYSICAL_ILLUSTRATIONS",
     "page_capture_closed": true,
-    "page_audit_complete": false,
+    "page_audit_complete": true,
     "topology_approved": false,
     "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
-    "audit_limit": "Source capture candidate; mandatory ledger review and original Python gate not completed. No topology or vehicle approval."
+    "audit_limit": "Document capture and mandatory review completed. Actual fitted equipment, physical/electrical validation, independent exhaustive coverage and installed topology remain unapproved."
   },
   "topic": "On-board diagnosis (OBD) physical illustrations",
   "source_locator": "Verified original PDF SHA-256 and 173 pages; printed99/PDF101/fitz100, 596x842pt; full 3x and four 6x crops (0,35,310,430),(290,35,596,430),(0,400,310,842),(290,400,596,842).",
@@ -236,5 +236,24 @@
     "C2:25 GN-R versus GN-GR by actual harness and OEM connector documentation; exact installed variant.",
     "17/11 socket numbering/mating side, 15R actual feed, 31/2 loaded reference, line voltages and protocol.",
     "SRS, ABS, cruise, seat option fitment and C158 physical branching; independent exhaustive coverage and electrical safety."
-  ]
+  ],
+  "deferred_reaudit": {
+    "reviewed": 68,
+    "automatic_candidates": 68,
+    "partial_evidence": 12,
+    "conflict": 2,
+    "no_new_evidence": 54,
+    "new_items": 0,
+    "ledger_commit": "a92e64d2b2e4a758751afe3cb69d1c35ac2dbcac",
+    "gate_execution": "Original Python --self-test (6 assertions) and 99 --check passed on exact checkout; prior 257 entries and 3892 reviews preserved, 14 origin links verified, p98 pre-revision baseline gate passed, 1–99 page files present. Separate cumulative regression queue 2578 candidates across 64 pages, p98 R1 74, p99 zero.",
+    "pending": 0,
+    "gate_execution_evidence": {
+      "checkout_commit": "a92e64d2b2e4a758751afe3cb69d1c35ac2dbcac",
+      "workflow_run_id": 47110023849,
+      "job_id": 144265987857,
+      "result": "success",
+      "url": "https://github.com/t84jh4jr8r-maker/LH2.4-Volvo-Diagnostic-tool/actions/runs/47110023849/job/144265987857",
+      "ledger_blob": "7d8dacecda7b0d7a4932387a922064c7214683e4"
+    }
+  }
 }
