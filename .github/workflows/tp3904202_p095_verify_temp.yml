@@ -52,7 +52,7 @@ jobs:
                       path='pages/p%03d.json'%n
                       op=old(path,x['origin_review_commit'])
                       assert any(y['id']==b['id'] and y['source_page']==95 and y['source_revision']==p['record_id'] and y['finding']==x['rationale'] and y['evidence_locator']==x['evidence_locator'] for y in op['deferred_reaudit'])
-          assert count=={'PARTIAL_EVIDENCE':11,'NO_NEW_EVIDENCE':72},count
+          assert count=={'PARTIAL_EVIDENCE':11,'NO_NEW_EVIDENCE':73},count
           assert origins=={7:1,9:1,11:1,12:1,19:1,20:1,21:1,46:1,94:3}
           for n in origins:
               path='pages/p%03d.json'%n
@@ -66,7 +66,7 @@ jobs:
               b['record_id']=a['record_id']
               assert a==b,path
           assert [x['id'] for x in l['entries'][-2:]]==['P095-D01','P095-D02']
-          assert sum(len(x['reviews']) for x in l['entries'])==3778
+          assert sum(len(x['reviews']) for x in l['entries'])==3779
           assert not p['runtime_changes'] and not p['vehicle_connection_approved']
           assert len(p['panels'])==14
           assert p['terminal_labels']['2/16']['3']=='86 BL-Y,BL-Y'
