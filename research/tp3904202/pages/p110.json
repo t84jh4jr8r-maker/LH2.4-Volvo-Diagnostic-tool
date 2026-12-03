@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "record_id": "TP3904202-P110-R3",
+  "record_id": "TP3904202-P110-R4",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -19,7 +19,7 @@
     "page_audit_complete": false,
     "topology_approved": false,
     "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
-    "audit_limit": "Prior source gate proof preserved; later source evidence updated this revision. Current-revision regression review not yet cleared. No physical or topology approval.",
+    "audit_limit": "Later evidence/revalidation updates require current-revision gate; earlier proof preserved. No physical or installed topology approval.",
     "final_source_gate": {
       "workflow_run_id": 47156327984,
       "job_id": 144431237793,
@@ -251,6 +251,30 @@
       "outcome": "PARTIAL_EVIDENCE",
       "finding": "Different B:7 supply, B:6 module control and separate GF2 buckle input; grounds distinct, no electrical/observer response; cannot reuse generic pin function.",
       "evidence_locator": "printed p113 B:6/B:7,C9,C29,3/44"
+    },
+    {
+      "id": "P110-D01",
+      "source_page": 112,
+      "source_revision": "TP3904202-P112-R1",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "Named Korean-inclusive key-warning profile distinct from 2/36; p112 printed ignition-on/unfastened 4–8 s, no fitted timer/other state proof.",
+      "evidence_locator": "printed p112 p112 title,2/5"
+    },
+    {
+      "id": "P110-D02",
+      "source_page": 112,
+      "source_revision": "TP3904202-P112-R1",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "Separate profile uses 2/5 rather than flasher/hazard switches; F9 branches and F10 bridge corroborate context, not 2/36 matrix or frequency.",
+      "evidence_locator": "printed p112 F9,F10,2/5"
+    },
+    {
+      "id": "P110-D03",
+      "source_page": 112,
+      "source_revision": "TP3904202-P112-R1",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "Different B:7 supply, B:6 module control and separate GF2 buckle input; grounds distinct, no electrical/observer response; cannot reuse generic pin function.",
+      "evidence_locator": "printed p112 B:6/B:7,C9,C29,3/44"
     }
   ],
   "deferred_reaudit_prior_summary": {
