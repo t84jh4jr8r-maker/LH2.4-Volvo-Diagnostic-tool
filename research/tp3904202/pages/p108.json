@@ -1,0 +1,220 @@
+{
+  "schema_version": 2,
+  "record_id": "TP3904202-P108-R0",
+  "document": {
+    "id": "TP3904202",
+    "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
+    "printed_page": 108,
+    "pdf_page_1_based": 110
+  },
+  "runtime_changes": false,
+  "vehicle_connection_approved": false,
+  "next": {
+    "printed_page": 109
+  },
+  "status": {
+    "image": "CONFIRMED",
+    "scope": "BULB_MALFUNCTION_INDICATOR_WITH_BRAKE_MONITOR_DOCUMENT_PROFILE",
+    "page_capture_closed": true,
+    "page_audit_complete": false,
+    "topology_approved": false,
+    "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
+    "audit_limit": "Original page capture only; prior ledger review and original Python gate pending. No installed topology, physical/electrical validation or independent exhaustive coverage approval."
+  },
+  "topic": "Bulb malfunction indicator with brake monitor",
+  "source_locator": "Original PDF SHA verified; 173 pages; printed108/PDF110/fitz109,596x842pt. Full 3x; 6x crops (70,55,365,385),(20,620,520,795),(65,390,280,610).",
+  "depicted_states": [
+    {
+      "region": "upper",
+      "caption": "Ignition ON and indicator lamp lit",
+      "observations": "3/9 open, 10/88 drawn illuminated, rear lamps not highlighted. Red 15R, D:4, F12/15/9 and S/5 feed paths; C:15/K unhighlighted. Do not interpret unhighlighted conductor as numeric zero, red as measured voltage or infer exact ignition detent."
+    },
+    {
+      "region": "middle",
+      "caption": "When the brake pedal is pressed, the indicator lamp goes out if the system is fault-free",
+      "observations": "3/9 closed, both lower outer rear lamp regions highlighted; 10/88 unlit; K path red along both sides of indicator depiction. Upper-left winding group red in inset although external tail feeds not drawn; no separate assertion of tail illumination or current. No delay, reset, latching, release behavior, failure detection matrix or repeated ignition cycle details given."
+    }
+  ],
+  "nets": [
+    {
+      "id": "O108-01",
+      "segments": [
+        "1/1 positive R→15/1→3/1 two 30 R leads",
+        "1/1 negative→unnumbered ground",
+        "3/1:15R BL-R→circled junction→5/1 D:4→10/88→5/1 C:15 BL-Y→7/75:1/K"
+      ],
+      "note": "D:4 branch upstream of depicted F12; not proof entire installed warning supply lacks protection. Warning optical state and K electrical state are separate."
+    },
+    {
+      "id": "O108-02",
+      "segments": [
+        "3/1:15R BL-R junction→11/12 upper depicted terminal1",
+        "11/12 lower depicted terminal3 BL-R→15/9 rail",
+        "15/9 BL-R→7/75:5/S"
+      ],
+      "note": "F12 protected switched supply to pin5; explicit bottom legend confirms protected 15 rail. p4 F12:3→15/9:5 corroborates rail path; p108 does not print individual rail tap numbers. Pin5 is input here, not extra brake output."
+    },
+    {
+      "id": "O108-03",
+      "segments": [
+        "7/75:8/31 SB→central 2/4:1 region (two SB branches depicted at top)→31/31 strip",
+        "31/31→31/10 SB"
+      ],
+      "note": "Ground junction/connection region only; no evidence of warning return in series through wiper relay 2/4 or its contacts. No measured common impedance."
+    },
+    {
+      "id": "O108-04",
+      "segments": [
+        "15/1 R→11/2 depicted upper1 supply→bridge to 11/4 upper supply side",
+        "11/4 lower depicted2 GN-Y→C7:2→3/9",
+        "3/9 switched side Y-BN→C7:1→7/75:9/54S"
+      ],
+      "note": "Permanent brake supply separate from ignition-protected monitor supply. No external load drawn from F2 lower side; no inference brake current passes through F2 fuse. p64 drawing reverses orientation; preserve p108 raw side, not physical cavity orientation. 3/9 local blade numbers not legible/printed clearly; p64 gives 1 GN-Y and 2 Y-BN, corroboration only."
+    },
+    {
+      "id": "O108-05",
+      "segments": [
+        "7/75:9/54S→two winding-like branches→10/54L and11/54R",
+        "7/75:10/54L Y-R→C1:3→10/43",
+        "7/75:11/54R Y→C1:4→10/50",
+        "10/43 SB and10/50 SB→circled rear junction→31/13 SB"
+      ],
+      "note": "Two rear lamps only in this view; no extra 10/19/C1:18 or D5 branch drawn; absence here not proof absent in vehicle. p64/66 raw identifiers reversed. No individual lamp connector pin numerals here."
+    },
+    {
+      "id": "O108-06",
+      "segments": [
+        "Upper 7/75 left-to-right raw aliases 13/58L,15/57L,12/58R,14/57R,10/54L,11/54R,9/54S,5/S,1/K,8/31,7/56bR,2/56bL,6/56b,3/SR,4/SL",
+        "13↔15 winding-like pair;12↔14 winding-like pair;9 common to10 and11 winding-like branches;6 common to7 and2 winding-like branches",
+        "5/S drawn to boxed transistor-like central symbol,1/K and8/31 to adjacent central symbol; no complete validated internal circuit"
+      ],
+      "note": "Six load winding-like paths, unlike p104/p106 generic eight depiction. Upper 3/SR and4/SL printed but no internal/external paths drawn here; bottom3/4 unlabeled. Do not infer transistor polarity, logic, timing, winding turns, direction or component ratings from symbols."
+    },
+    {
+      "id": "O108-07",
+      "segments": [
+        "Lower circular 7/75 legend1/K BL-Y indicator",
+        "2/56bL GN left low beam",
+        "5/S BL-R fuse-protected 15 rail in electrical distribution unit",
+        "6/56b Y-W turn signal/high-low beam switch",
+        "7/56bR GN-W right low beam",
+        "8/31 SB ground for indicator lamp",
+        "9/54S Y-BN brake light switch",
+        "10/54L Y-R left brake",
+        "11/54R Y right brake",
+        "12/58R BN-W tail",
+        "13/58L R tail",
+        "14/57R GR F22",
+        "15/57L W F21"
+      ],
+      "note": "Lower drawing is simplified internal symbol set; 3 and4 have numbered circles but no external function. Arrows as printed are endpoint symbols, not validated current flow. No automatic low beam market note in this legend."
+    }
+  ],
+  "terminal_labels": {
+    "3/1": {
+      "30": [
+        "R",
+        "R"
+      ],
+      "15R": "BL-R"
+    },
+    "5/1": {
+      "D:4": "BL-R",
+      "C:15": "BL-Y"
+    },
+    "7/75": {
+      "1/K": "BL-Y",
+      "2/56bL": "GN",
+      "3/SR": "upper alias only; lower unassigned",
+      "4/SL": "upper alias only; lower unassigned",
+      "5/S": "BL-R protected 15 rail input",
+      "6/56b": "Y-W",
+      "7/56bR": "GN-W",
+      "8/31": "SB",
+      "9/54S": "Y-BN",
+      "10/54L": "Y-R",
+      "11/54R": "Y",
+      "12/58R": "BN-W",
+      "13/58L": "R",
+      "14/57R": "GR",
+      "15/57L": "W"
+    },
+    "11/12": {
+      "1": "BL-R feed",
+      "3": "BL-R to 15/9"
+    },
+    "11/2": {
+      "1": "R supply shared with F4",
+      "other": "external load not depicted"
+    },
+    "11/4": {
+      "2": "GN-Y to C7:2",
+      "supply": "bridge to F2 supply side"
+    },
+    "C7": {
+      "1": "Y-BN",
+      "2": "GN-Y"
+    },
+    "C1": {
+      "3": "Y-R",
+      "4": "Y"
+    },
+    "2/4:1": "SB junction region",
+    "15/9": "BL-R protected rail",
+    "31/31": "SB strip",
+    "31/10": "SB indicator return",
+    "31/13": "SB rear lamp return"
+  },
+  "source_conflicts": [
+    {
+      "id": "O108-C01",
+      "finding": "7/75:5/S BL-R switched protected rail input in p108; p106/p107 USA/CDN 5/S Y-SB extra brake output; p104 generic 5 common winding depiction. Profiles non-interchangeable; do not join net or substitute module by cavity number."
+    },
+    {
+      "id": "O108-C02",
+      "finding": "p108 Y-R C1:3→10/43, Y C1:4→10/50 matches p106/p30 raw; p64/p66/p67/p102 opposite IDs. Preserve all raw observations, no canonical component-side merge."
+    },
+    {
+      "id": "O108-C03",
+      "finding": "Upper 3/SR and4/SL labels unconnected, lower circular3/4 unassigned; six load winding-like paths and separate5 central symbol compared to p104/p106 generic eight. No universal internal netlist."
+    }
+  ],
+  "cross_references": [
+    {
+      "page": 4,
+      "finding": "F12 terminal3→15/9:5 rail record corroborates protected feed to S/5 here; actual rail tap identity not drawn."
+    },
+    {
+      "page": 64,
+      "finding": "Permanent F4 C7:2 GN-Y/C7:1 Y-BN brake switch path corroborated; raw lamp IDs reversed. Optional D5/C1:28 absent from p108 function view."
+    },
+    {
+      "page": 66,
+      "finding": "Three winding/5/S extra output profile distinct from p108 5 input and two brake winding branches."
+    },
+    {
+      "page": 104,
+      "finding": "Warning D:4/C:15 and K/1,31/8 paths corroborated, p108 adds distinct S supply and normal startup check."
+    },
+    {
+      "page": 106,
+      "finding": "Same warning and raw rear lamp IDs but S/5 different profile; do not carry startup behavior over without evidence."
+    },
+    {
+      "page": 107,
+      "finding": "Physical K/1 BLY candidate correspondence with p108 BL-Y; physical S/5 Y-SB is different profile."
+    }
+  ],
+  "diagnostic_implications": [
+    "P104-D05: initial ignition-on illumination is normal for this brake monitor profile; normal brake application extinguishes warning if fault-free. Do not count initial lamp as failure or treat any extinction as proof all lamps healthy. State machine must condition on confirmed fitted profile, ignition supply, brake request, actual lamp observation and verified behavior; no assumed timing or release/reset semantics.",
+    "Observe separately D:4 supply, K/1/C:15 warning path, S/5 protected feed, ground31/10, brake input9 and outputs10/11, rear31/13 and optical state. S supply loss may alter self-check, but direction not established. F4 permanent brake path independent of 15R in drawing.",
+    "Wrong variant or observer loading/backfeed of K, S, brake input/output or shared return may assert or suppress warning; hypotheses only. Verify fitted module/cluster/wire identity, safe input specifications, bench test using known healthy loads and simulated opens/wrong loads/ground drop with observer disconnected/powered/unpowered; no in-vehicle injection or approval.",
+    "No numerical threshold, polarity guarantee, current, timing, hysteresis, internal transistor behavior or exact part fitment supplied. Distinguish native false warning from logger-induced false warning and false clear; verify both."
+  ],
+  "unresolved_items": [
+    "Actual installed module part/profile, 3/SR 4/SL meaning, internal graph and S/5 incompatibility across profiles; actual connector orientation and supply path.",
+    "Normal startup behavior only for depicted profile; brake release, reset, repeated cycles, F12 loss, unequal load, simultaneous failures, tail/low-beam states, indicator failed and observer influence require OEM/bench evidence.",
+    "Rear lamp raw ID conflict, actual body/market carriers and ground return; no 10/19 or D5 branch inferred absent in vehicle.",
+    "No electrical/physical or runtime approval."
+  ]
+}
