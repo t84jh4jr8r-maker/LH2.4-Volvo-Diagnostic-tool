@@ -1,0 +1,284 @@
+{
+  "schema_version": 2,
+  "record_id": "TP3904202-P102-R0",
+  "document": {
+    "id": "TP3904202",
+    "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
+    "printed_page": 102,
+    "pdf_page_1_based": 104
+  },
+  "runtime_changes": false,
+  "vehicle_connection_approved": false,
+  "next": {
+    "printed_page": 103
+  },
+  "status": {
+    "image": "CONFIRMED",
+    "scope": "PRE_ROUTED_TOWING_HOOK_SHARED_CHASSIS",
+    "page_capture_closed": true,
+    "page_audit_complete": false,
+    "topology_approved": false,
+    "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
+    "audit_limit": "Source capture; mandatory review and original Python gate pending. Actual equipment, safe electrical limits and installed topology unapproved."
+  },
+  "topic": "Pre-routed wiring for towing hook",
+  "source_locator": "Original SHA-256 and 173 pages verified; printed102/PDF104/fitz103,596x842pt; full 3x, four 6x crops (0,30,310,440),(280,30,596,440),(0,400,310,842),(280,400,596,842); 9x central details (205,340,546,478),(180,230,340,385).",
+  "legend_D5": {
+    "1": "Left turn signal",
+    "2": "Rear foglights",
+    "3": "Ground connector",
+    "4": "Right turn signal",
+    "5": "Right parking light",
+    "6": "Brake light",
+    "7": "Left parking light",
+    "8": "Backup (reversing) lights",
+    "9": "Supply 30+",
+    "10": "Supply 15I+"
+  },
+  "depicted_state": "Battery and certain fuse/source branches highlighted red; qualitative state illustration only. Do not infer loaded voltage, current or exact switch contact sequence from highlight.",
+  "nets": [
+    {
+      "id": "O102-01",
+      "segments": [
+        "1/1 positive R→15/1; negative unnumbered ground",
+        "15/1 R→3/1:30 twice, separate R→2/37:30, R→F2 upper junction, R→15/2",
+        "15/2 R→3/2:3, F6 upper and F7 upper; F1–F6 common upper conductor; F7 upper to F3 upper via GR-R depicted separate lead",
+        "1/1+ BN off-page→F1 upper"
+      ],
+      "note": "Separate diagram ports, not physical socket or current rating. F7 supply line intersects F6 feed without junction; do not conflate branch geometry."
+    },
+    {
+      "id": "O102-02",
+      "segments": [
+        "3/1:15I BL-Y→F10 upper→F9 upper common; F9 lower2 BL-GN→3/5+3/6:15 and C1:14→D5:10",
+        "3/1 BL-Y via F25 compact branch region→3/2:1",
+        "3/1:15R BL-R→circled junction→F12 upper→F12 lower BL-R"
+      ],
+      "note": "F25 region is compact, exact physical tap and market installation unresolved. 15I and15R distinct."
+    },
+    {
+      "id": "O102-03",
+      "segments": [
+        "3/2:7 W→2/37:87 W branch→F21/F22 upper bridge",
+        "3/2:4 Y-W→16/1:6→2/37:86",
+        "2/37:85 SB→31/31→31/10; 87b contact shown without external continuation",
+        "3/2 main switch plus S,N,DK,FIN,NL,B and GB inset contacts; raw labels 5,7,2,3,4,1 on insets"
+      ],
+      "note": "No universal market fitment or complete contact matrix. 2/37 labels DIN aliases only in this page."
+    },
+    {
+      "id": "O102-04",
+      "segments": [
+        "F2 lower2 R→3/5+3/6:30",
+        "3/5+3/6:49 W→2/36:49/4; 49a conductor→2/36:49a/3; 31 SB→31/31; 2/36:31/2→31/31",
+        "L GN→D2:1 branch and C2:13→10/13,10/15 and C1:7→5/1(10/95),10/54→D5:1 GN",
+        "R BL-GN→D2:2 and junction→10/14,10/16 dashed,5/1(10/94),C1:8→10/47→D5:4 BL"
+      ],
+      "note": "D5:4 raw BL different from BL-GN on lamp upstream side; preserve lamp connector boundary. 49a wire color not clearly printed here; p86 Y separately evidenced. D2 preparation branch not installed equipment evidence."
+    },
+    {
+      "id": "O102-05",
+      "segments": [
+        "F21 lower W→C1:26→D5:7 W; W offpage 10/11,10/20,10/21; 7/75:15 W→13 R→10/51,10/45",
+        "F22 lower GR→C1:27→D5:5 GR; GR offpage10/12; 7/75:14 GR→12 BN-W→10/44,10/52"
+      ],
+      "note": "D5 parking branches shown on fuse output upstream of monitor windings, not monitored tail output. F21/F22 numbered lower taps multiple; preserve drawing without unverified socket mapping."
+    },
+    {
+      "id": "O102-06",
+      "segments": [
+        "F3 lower3 W-SB→C1:25→D5:9 30+",
+        "F9 lower2 BL-GN→C1:14→D5:10 15I+",
+        "D5:3 SB→circled junction→31/11,31/13"
+      ],
+      "note": "D5 legend explicitly differentiates permanent and ignition supply. No approved accessory power/current, no actual terminal fitment."
+    },
+    {
+      "id": "O102-07",
+      "segments": [
+        "F7 lower2 Y→3/7:6",
+        "3/7:5 GR→5/1(10/89) and C1:15→dashed 10/53/10/46 branches and D5:2 VO-W",
+        "3/7:3 SB→3/59:3 dashed reference and central ground return; separate internal indicator branch drawn"
+      ],
+      "note": "3/7:6 Y is p102 local supply; p78 W-SB and regional arrangements remain distinct. Dashed fog lamp paths indicate alternatives, not actual simultaneous routing; no trailer cutout behavior inferred."
+    },
+    {
+      "id": "O102-08",
+      "segments": [
+        "F4 lower2 GN-Y→C7:2→3/9 upper contact GN-Y",
+        "3/9 lower Y-BN→C7:1→7/75:9 and C1:28→D5:6 Y-BN",
+        "7/75:10 Y-R→10/50,10/19; 7/75:11 Y→10/43"
+      ],
+      "note": "D5 brake branch upstream of monitor outputs. No contact resistance or monitor current threshold."
+    },
+    {
+      "id": "O102-09",
+      "segments": [
+        "F12 lower BL-R→C166:8→C15:4 BL-R (GR)→3/10",
+        "3/10 return SB (W)→C15:3→C166:7→C1:5 SB",
+        "C1:5 SB→dashed10/55,10/48 alternative branches and circled junction→D5:8 GR-SB"
+      ],
+      "note": "SB is switched lamp feed here, not necessarily ground. C166:7/8 reverse function separate from prior starter-related numbering discrepancy; no fitted AW/manual contact matrix or actual ground implication."
+    }
+  ],
+  "terminal_labels": {
+    "D5": {
+      "1": "GN",
+      "2": "VO-W dashed",
+      "3": "SB",
+      "4": "BL",
+      "5": "GR",
+      "6": "Y-BN",
+      "7": "W",
+      "8": "GR-SB",
+      "9": "W-SB",
+      "10": "BL-GN"
+    },
+    "C1": {
+      "5": "SB",
+      "7": "GN",
+      "8": "BL-GN",
+      "14": "BL-GN",
+      "15": "GR",
+      "25": "W-SB",
+      "26": "W",
+      "27": "GR",
+      "28": "Y-BN"
+    },
+    "C2": {
+      "13": "GN"
+    },
+    "D2": {
+      "1": "GN",
+      "2": "BL-GN"
+    },
+    "3/1": {
+      "30": [
+        "R",
+        "R"
+      ],
+      "15R": "BL-R",
+      "15I": "BL-Y"
+    },
+    "3/2": {
+      "1": "BL-Y",
+      "3": "R",
+      "4": "Y-W",
+      "7": "W"
+    },
+    "2/37": {
+      "30": "R",
+      "85": "SB",
+      "86": "Y-W",
+      "87": "W",
+      "87b": "no external continuation drawn"
+    },
+    "3/5+3/6": {
+      "15": "BL-GN",
+      "30": "R",
+      "31": "SB",
+      "49": "W",
+      "49a": "color not clearly printed",
+      "L": "GN",
+      "R": "BL-GN"
+    },
+    "2/36": {
+      "49/4": "W",
+      "49a/3": "color not clearly printed",
+      "31/2": "SB"
+    },
+    "7/75": {
+      "9": "Y-BN",
+      "10": "Y-R",
+      "11": "Y",
+      "12": "BN-W",
+      "13": "R",
+      "14": "GR",
+      "15": "W"
+    },
+    "3/7": {
+      "3": "SB",
+      "5": "GR",
+      "6": "Y"
+    },
+    "3/9": [
+      "GN-Y",
+      "Y-BN"
+    ],
+    "C7": {
+      "1": "Y-BN",
+      "2": "GN-Y"
+    },
+    "C15": {
+      "3": "SB (W)",
+      "4": "BL-R (GR)"
+    },
+    "C166": {
+      "7": "SB (W)",
+      "8": "BL-R (GR)"
+    },
+    "3/10": [
+      "BL-R (GR)",
+      "SB (W)"
+    ]
+  },
+  "source_conflicts": [
+    {
+      "id": "O102-C01",
+      "finding": "D5:4 BL versus C1:8 BL-GN on opposite sides of 10/47 connector region; do not silently normalize. Source-local boundary, actual lead color pending."
+    },
+    {
+      "id": "O102-C02",
+      "finding": "p102 3/7:6 Y versus p78 W-SB; source profile/branch differences retained, no universal switch-feed mapping."
+    },
+    {
+      "id": "O102-C03",
+      "finding": "C166:7/8 reverse contacts corroborate p68, not a resolution of start-side C166:5/6 versus physical3/4. SB switched feed not ground."
+    }
+  ],
+  "cross_references": [
+    {
+      "page": 4,
+      "finding": "Fuse rail branches and page-relative taps."
+    },
+    {
+      "page": 9,
+      "finding": "C1 documentary aliases."
+    },
+    {
+      "page": 60,
+      "finding": "Parking feeds and monitor input/output separation."
+    },
+    {
+      "page": 64,
+      "finding": "Brake monitor and D5 branch."
+    },
+    {
+      "page": 68,
+      "finding": "Reverse C166/C15 and D5:8."
+    },
+    {
+      "page": 78,
+      "finding": "Fog switch feed difference and D5:2."
+    },
+    {
+      "page": 86,
+      "finding": "Hazard/turn signal and fuse branches."
+    },
+    {
+      "page": 100,
+      "finding": "D2 preparation branches, independent D5 towing equipment."
+    }
+  ],
+  "diagnostic_implications": [
+    "D5 is towing-hook preparation only; actual trailer socket pin standard and fitted equipment not established.",
+    "Do not infer available power, load capacity, fuse rating or electrical safety from 30+/15I+ legend.",
+    "Brake and parking trailer branches drawn before relevant lamp-monitor windings, not proof of monitor response or installed trailer behavior.",
+    "C166 reverse and starter paths must remain distinct; no bypass or actuation approval."
+  ],
+  "unresolved_items": [
+    "Actual D5 connector identity, orientation, fitment, rated load and wiring continuity; next physical page.",
+    "D5:4 color transition, 3/7:6 feed variant, rear dashed branch selection, F21/22 and F12 physical tap assignment.",
+    "Actual ground path/loaded drop, full switch and relay state matrix, monitoring threshold and independent exhaustive topology audit."
+  ]
+}
