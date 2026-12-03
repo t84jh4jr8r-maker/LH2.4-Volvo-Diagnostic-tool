@@ -16,9 +16,10 @@
     "image": "CONFIRMED",
     "scope": "SHARED_BODY_LIGHTING_PHYSICAL_ILLUSTRATIONS",
     "page_capture_closed": true,
-    "page_audit_complete": false,
+    "page_audit_complete": true,
     "topology_approved": false,
-    "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED"
+    "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
+    "audit_limit": "Document capture and prior-annotation review complete only; no physical/topology approval."
   },
   "topic": "Glove compartment and vanity mirror lighting physical illustrations",
   "source_locator": "SHA-256 verified original PDF physical p73 full-page 180 dpi rendering, upper-center connector panel additionally inspected at 4x",
@@ -117,5 +118,13 @@
     "Downstream C144 and 5/1C:1 circuits; actual branch and harness geometry.",
     "Electrical load values, key-off current, switch behavior, 31/10 ground drop; no physical validation."
   ],
-  "deferred_reaudit": "Pending ledger gate."
+  "deferred_reaudit": {
+    "reviewed": 22,
+    "partial_evidence": 9,
+    "no_new_evidence": 13,
+    "new_items": 0,
+    "pending": 0,
+    "ledger_commit": "e865c679c858d67502e0db526bac4f095464f19b",
+    "gate_execution": "Equivalent predicate evaluated in connector script; Python CLI not executed."
+  }
 }
