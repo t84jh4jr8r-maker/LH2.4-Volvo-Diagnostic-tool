@@ -1,0 +1,233 @@
+{
+  "schema_version": 2,
+  "record_id": "TP3904202-P056-R0",
+  "document": {
+    "id": "TP3904202",
+    "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
+    "printed_page": 56,
+    "pdf_page_1_based": 58
+  },
+  "runtime_changes": false,
+  "vehicle_connection_approved": false,
+  "next": {
+    "printed_page": 57
+  },
+  "status": {
+    "image": "CONFIRMED",
+    "scope": "CANADA_COMPARISON_ONLY",
+    "page_capture_closed": false,
+    "page_audit_complete": false,
+    "topology_approved": false,
+    "target": "UNVERIFIED_MARKET_FITMENT"
+  },
+  "topic": "High and low beam, Canada",
+  "source_locator": "Pinned original verified SHA-256 and 173 physical pages; PDF physical 58, full page and enlarged main schematic",
+  "components": [
+    "1/1",
+    "15/1",
+    "15/2",
+    "3/1",
+    "3/2",
+    "16/1",
+    "2/37",
+    "3/5",
+    "7/75",
+    "11/2",
+    "11/17",
+    "11/18",
+    "11/19",
+    "11/20",
+    "C2",
+    "C3",
+    "10/64",
+    "10/66",
+    "10/68",
+    "10/70",
+    "5/1",
+    "10/85",
+    "31/1",
+    "31/2",
+    "31/10",
+    "31/31"
+  ],
+  "circuits": [
+    {
+      "id": "CA01",
+      "topic": "Permanent supply",
+      "traces": [
+        "1/1:+ R → 15/1",
+        "1/1:- → unnumbered ground symbol",
+        "15/1 R → 2/37:30",
+        "15/1 R → 3/1:30 lead A",
+        "15/1 R → 3/1:30 lead B",
+        "15/1 R → 11/2 upper contact",
+        "15/1 R → 15/2 rail",
+        "1/1:+ R via drawn junction → 3/2:3 and 15/2 region"
+      ],
+      "note": "Compact distribution paths are functional traces, not independent atomic segments or rated conductors.",
+      "source": {
+        "printed_page": 56,
+        "region": "Permanent supply"
+      },
+      "runtime_enabled": false
+    },
+    {
+      "id": "CA02",
+      "topic": "Automatic low beam switch",
+      "traces": [
+        "3/1:15I BL-Y → 3/2:1",
+        "3/2:3 R → permanent supply",
+        "3/2:7 W → 2/37:87",
+        "3/2:4 Y-W → 16/1:6 box → Y-W → 2/37:86",
+        "3/5:56b Y-W → 3/2:5 lead A",
+        "3/2:5 lead B Y-W → 7/75:56B/6"
+      ],
+      "note": "Two separate external Y-W conductors at 3/2:5 corroborated by p57. Unlike p54 separate 3/2:5 reference box, here both wires route to the depicted switch. Shared terminal does not establish all internal contact states; 16/1:6 internals not shown. Caption states automatic low beam with ignition II; main illustration highlights low-beam paths. No F25 shown; no absence or disablement inference.",
+      "source": {
+        "printed_page": 56,
+        "region": "Automatic low beam switch"
+      },
+      "runtime_enabled": false
+    },
+    {
+      "id": "CA03",
+      "topic": "Headlamp relay",
+      "traces": [
+        "2/37:30 R → linked NO contact commons",
+        "2/37:87 W → 3/2:7",
+        "2/37:87b Y → 3/5:56",
+        "2/37:86 Y-W → 16/1:6",
+        "2/37:85 SB → 31/31"
+      ],
+      "note": "In automatic main view coil supply Y-W is unhighlighted; red path exists from switch5 to low-beam monitor. Do not infer energized relay solely from lamp state. Actual coil state/threshold and contact timing unknown.",
+      "source": {
+        "printed_page": 56,
+        "region": "Headlamp relay"
+      },
+      "runtime_enabled": false
+    },
+    {
+      "id": "CA04",
+      "topic": "Stalk and direct high beam",
+      "traces": [
+        "11/2 lower contact printed 2 R → 3/5:30",
+        "2/37:87b Y → 3/5:56",
+        "3/5:56a BL-W → junction feeding 11/17 and 11/18 upper contacts",
+        "3/5:56b Y-W → 3/2:5 → Y-W → 7/75:56B/6"
+      ],
+      "note": "No 2/50 separate high-beam relay depicted; matches USA direct load path, not European coil command. Current/rating unknown.",
+      "source": {
+        "printed_page": 56,
+        "region": "Stalk and direct high beam"
+      },
+      "runtime_enabled": false
+    },
+    {
+      "id": "CA05",
+      "topic": "High beam fuses and indicator",
+      "traces": [
+        "11/17 upper contact ← 56a BL-W junction",
+        "11/18 upper contact ← same drawn junction",
+        "11/17 lower conductor printed 3 → BL-W → C2:2 → left lamp1",
+        "11/17 lower conductor printed 2 → BL-W → 5/1:C18 → 10/85",
+        "11/18 lower conductor R-W → C3:1 → right lamp1",
+        "10/85 → 5/1:D3 BN → 31/31"
+      ],
+      "note": "Printed lower taps 2 and 3; no physical socket orientation inference.",
+      "source": {
+        "printed_page": 56,
+        "region": "High beam fuses and indicator"
+      },
+      "runtime_enabled": false
+    },
+    {
+      "id": "CA06",
+      "topic": "Low beam monitor",
+      "traces": [
+        "3/2:5 Y-W → 7/75:56B/6",
+        "7/75:56BL/2 GN → 11/19 → C2:3 → left lamp2",
+        "7/75:56BR/7 GN-W → 11/20 → C3:2 → right lamp2"
+      ],
+      "note": "Two winding paths; no threshold/current or reduced intensity implied; not UK DIM-DIP.",
+      "source": {
+        "printed_page": 56,
+        "region": "Low beam monitor"
+      },
+      "runtime_enabled": false
+    },
+    {
+      "id": "CA07",
+      "topic": "Ground allocation",
+      "traces": [
+        "Left assembly 10/68,10/70:3 SB → eyelet → 31/2",
+        "Right assembly 10/64,10/66:3 SB → eyelet → 31/1",
+        "2/37:85 SB → 31/31",
+        "5/1:D3 BN → 31/31",
+        "31/31 SB → 31/10"
+      ],
+      "note": "Separate front and central grounds; pin3 not European ground4; no shared physical impedance assumption.",
+      "source": {
+        "printed_page": 56,
+        "region": "Ground allocation"
+      },
+      "runtime_enabled": false
+    }
+  ],
+  "switch_leads": {
+    "1": "BL-Y",
+    "3": "R",
+    "4": "Y-W",
+    "5": [
+      "Y-W",
+      "Y-W"
+    ],
+    "7": "W"
+  },
+  "relay_aliases": {
+    "2/37": {
+      "1": "30 R",
+      "2": "86 Y-W",
+      "3": "87 W",
+      "4": "85 SB",
+      "5": "87b Y"
+    }
+  },
+  "stalk_leads": {
+    "56a/5": "BL-W",
+    "56b/1": "Y-W",
+    "30/6": "R",
+    "56/7": "Y"
+  },
+  "mode_illustrations": [
+    {
+      "id": "AUTO_LOW_BEAM",
+      "source": "main diagram and caption",
+      "observation": "Ignition II explicitly stated; both low beams highlighted, switch5 feed highlighted. No complete truth table."
+    },
+    {
+      "id": "HIGH_BEAM",
+      "source": "lower left",
+      "observation": "High lamps and indicator highlighted."
+    },
+    {
+      "id": "LOW_BEAM",
+      "source": "lower center",
+      "observation": "Low lamps and monitor paths highlighted."
+    },
+    {
+      "id": "FLASHER",
+      "source": "lower right",
+      "observation": "High lamps and indicator highlighted."
+    }
+  ],
+  "regional_differences": [
+    "Canada and USA both direct 56a BL-W high-beam fuse feed and lamp ground3; p46/p50 use 2/50 coil command and ground4.",
+    "Canada switch terminal5 two external Y-W leads integrated in main switch illustration; p54 separate 3/2:5 reference; p55 does not label physical terminal5.",
+    "Canada automatic low beam with ignition II explicitly documented; p48 Nordic F25 switch2 branch differs; p52 UK regulator 2/3 absent from this drawing."
+  ],
+  "unresolved_items": [
+    "Actual Canadian and target market fitment, internal 3/2 and 3/5 state matrix, 16/1:6 bridge and switch5 physical continuity.",
+    "Stalk load current, rating, voltage drop, monitor threshold, fuse ratings, transient safety, independent exhaustive visual coverage.",
+    "No runtime or vehicle connection approval."
+  ]
+}
