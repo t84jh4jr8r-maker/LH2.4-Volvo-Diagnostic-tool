@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "record_id": "TP3904202-P042-R1",
+  "record_id": "TP3904202-P042-R2",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -356,5 +356,18 @@
       "finding": "Physical p69 shows gearbox-mounted and selector-area alternatives for 3/10; no exact fitted AW switch variant or relationship to 3/40 established.",
       "evidence_locator": "3/10 and C15 panel"
     }
-  ]
+  ],
+  "diagnostic_notes": {
+    "previous": null,
+    "aw70_aw71_pnp": {
+      "id": "AW70-AW71-PNP-20261203",
+      "source": "aw70_aw71_inhibitor_stall_audit.json",
+      "source_commit": "841c5317e8c14a7cce46dff3efd7bf2102894f87",
+      "previous_revision": "TP3904202-P042-R1",
+      "disposition": "3/40 is both starter permission and LH30 RUN P/N return path through starter winding; isolated open does not cut LH/EZK RUN power. False P/N during engagement is conditional idle-stall candidate. p132/133 shift-lock shared node and connector numbering conflict recorded separately.",
+      "status": "PARTIAL_DOCUMENTARY",
+      "runtime_enabled": false,
+      "vehicle_connection_approved": false
+    }
+  }
 }
