@@ -1208,7 +1208,7 @@
         "Japan"
       ],
       "requirement": "Japan-specific diagram",
-      "status": "PARTIAL",
+      "status": "RESOLVED_DOCUMENT",
       "reviews": [
         {
           "source_page": 21,
@@ -1273,6 +1273,23 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p63 North American physical panels: no new Japan/Nordic/UK F25 routing or fitted function evidence; p63 location callout does not prove a circuit.",
           "evidence_locator": "p63 physical panels and distribution list"
+        }
+      ],
+      "thematic_cross_audits": [
+        {
+          "id": "TP3904202-CLOSURE-AUDIT-075-B",
+          "commit": "a0be61cbdf5f20bf0cd2362028eecaccb27a6972",
+          "outcome": "RESOLVED_DOCUMENT",
+          "finding": "On p80, the Y-W node from light switch 3/2:4 via 16/1:6 and relay 2/37 coil86 branches to F25:2; F25:1 Y feeds fog switch 3/7:6. Rear foglight output 3/7:5 GR through C1:15 to 10/53 and 10/46, sedan return 31/13 or estate 31/11 and 31/12. p80 caption: high beam permits both front and rear foglights; low beam only rear. p82/84 explicitly USA/Canada, not Japan evidence.",
+          "source_pages": [
+            80,
+            82,
+            84
+          ],
+          "evidence_locator": "p80 titled Foglights, Japan, Saudi Arabia, Taiwan and Overseas; left-side F25 and 3/7 circuit",
+          "limits": "Japan-group documented route only, not Korean market selection, fitted fuse rating or measured continuity. Future p80 sequential audit still required.",
+          "document_subclaim_status": "RESOLVED_DOCUMENT",
+          "lookahead_only": true
         }
       ]
     },
@@ -1927,7 +1944,7 @@
         "6/29"
       ],
       "requirement": "Fan schematic",
-      "status": "PARTIAL",
+      "status": "RESOLVED_DOCUMENT",
       "reviews": [
         {
           "source_page": 17,
@@ -1959,6 +1976,22 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p29 physical view does not state the exact fused feed rating.",
           "evidence_locator": "printed p29 LH/common physical panels"
+        }
+      ],
+      "thematic_cross_audits": [
+        {
+          "id": "TP3904202-CLOSURE-AUDIT-075-B",
+          "commit": "a0be61cbdf5f20bf0cd2362028eecaccb27a6972",
+          "outcome": "RESOLVED_DOCUMENT",
+          "finding": "Dedicated B+ from 1/1 through printed *) Fused protection on GR lead, splice to R at 2/11:1A. Relay outputs 1C GN and 2C R to motor 6/29, return SB to 31/64. Distinct from pressure-switch ground 31/1 or 31/2 (turbo). p29 confirms A R, B1 BL-SB/B2 W-SB, C1 GN/C2 R, fan GN/R/SB.",
+          "source_pages": [
+            28,
+            29
+          ],
+          "evidence_locator": "p28 upper LH2.4 diagram; p29 2/11 and 6/29 panels",
+          "limits": "No fuse rating, fuse element type, cable gauge or installed location specified. P028-D02, P028-D06 and P022-D07 keep these physical and electrical gates; no live connection.",
+          "document_subclaim_status": "RESOLVED_DOCUMENT",
+          "lookahead_only": false
         }
       ]
     },
@@ -4584,6 +4617,23 @@
           "rationale": "No C1:11/12 speedometer pair.",
           "evidence_locator": "printed p75 C1"
         }
+      ],
+      "thematic_cross_audits": [
+        {
+          "id": "TP3904202-CLOSURE-AUDIT-075-B",
+          "commit": "a0be61cbdf5f20bf0cd2362028eecaccb27a6972",
+          "outcome": "PARTIAL_EVIDENCE",
+          "finding": "7/33 sensor GN-W through sealed connector cavity2 to C1:12 and cluster D:1 (+S as drawn); sensor BN through sealed connector cavity1 transitions BN-W to C1:11 and D:2 (-S as drawn). Twisted pair illustrated. D:4 BL-R from ignition15R through cluster 11/41; D:3 is ground rail return per p114, distinct from raw pair. p116 shows a series internal element between D:2 and reference ground, so D:2 must not be shorted to 31/6.",
+          "source_pages": [
+            114,
+            116,
+            117
+          ],
+          "evidence_locator": "p114 5/1D rows1–4; p116 full schematic and sealed connector; p117 C1, 7/33 and 5/1 panels",
+          "limits": "The terminal labels and wire mapping are document-confirmed, not measured waveform polarity, amplitude, frequency, sensor impedance, or input loading.",
+          "document_subclaim_status": "RESOLVED_DOCUMENT",
+          "lookahead_only": true
+        }
       ]
     },
     {
@@ -4955,6 +5005,23 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No C1:24 ground mapping.",
           "evidence_locator": "printed p75 C1"
+        }
+      ],
+      "thematic_cross_audits": [
+        {
+          "id": "TP3904202-CLOSURE-AUDIT-075-B",
+          "commit": "a0be61cbdf5f20bf0cd2362028eecaccb27a6972",
+          "outcome": "PARTIAL_EVIDENCE",
+          "finding": "C1:24 BN-GR connects cluster 5/1A:2 reference ground to 31/6. It is not C1:11 or :12. p117 separately depicts all three wire colors and ground attachment.",
+          "source_pages": [
+            30,
+            116,
+            117
+          ],
+          "evidence_locator": "p30 cluster A:2 and C1:24; p116 left ground branch; p117 C1 and 31/6 panels",
+          "limits": "Physical continuity, contact resistance and loaded ground drop remain unverified.",
+          "document_subclaim_status": "RESOLVED_DOCUMENT",
+          "lookahead_only": true
         }
       ]
     },
@@ -9636,7 +9703,7 @@
         "C55"
       ],
       "requirement": "Use in-scope LH/EZK document evidence, preserve variants; physical claims require measurement.",
-      "status": "PARTIAL",
+      "status": "CONFLICT",
       "reviews": [
         {
           "source_page": 16,
@@ -9710,6 +9777,23 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No NA C55 cavity ambiguity resolved.",
           "evidence_locator": "printed p37 physical illustrations"
+        }
+      ],
+      "thematic_cross_audits": [
+        {
+          "id": "TP3904202-CLOSURE-AUDIT-075-B",
+          "commit": "a0be61cbdf5f20bf0cd2362028eecaccb27a6972",
+          "outcome": "CONFLICT",
+          "finding": "p14 calls C55 4-pin within C50:6 description; p17 dedicated C55 table calls it 8-pin and lists cavities1–8, with C55:3 reciprocal to C50:6 and MAF6 only B200/230G. p22 confirms dashed MAF6–C50:6–C55:3–LH23 B200/230G-only route. For B230FB do not enable that route. Prefer dedicated 8-pin document profile; raw 4-pin text remains unresolved discrepancy.",
+          "source_pages": [
+            14,
+            17,
+            22
+          ],
+          "evidence_locator": "p14 C50:6 row; p17 C55 heading and row3; p22 MAF6 dashed B200/230G path",
+          "limits": "Actual housing/cavity count and part fitment need OEM or vehicle evidence. Do not silently correct p14.",
+          "document_subclaim_status": "PREFERRED_PROFILE_CONFLICT_RETAINED",
+          "lookahead_only": false
         }
       ]
     },
@@ -10206,6 +10290,23 @@
           "evidence_locator": "printed p29 LH fan physical panel",
           "origin_review_commit": "37baada7d7f658db26acc59a9a85c46847b117ae"
         }
+      ],
+      "thematic_cross_audits": [
+        {
+          "id": "TP3904202-CLOSURE-AUDIT-075-B",
+          "commit": "a0be61cbdf5f20bf0cd2362028eecaccb27a6972",
+          "outcome": "PARTIAL_EVIDENCE",
+          "finding": "Fan C154:1 BL-SB low request and :2 W-SB high request distinct from C154:3 GN-R A/C pressure path; p160 shows A/C C154:3 path to 7/41 and 8/3 branch including 4/23:14. 7/38 offpage alias still disputed separately P028-D01.",
+          "source_pages": [
+            28,
+            29,
+            160
+          ],
+          "evidence_locator": "p28/29 dedicated fan and C154; p160 ECC C154:3",
+          "limits": "No contact pressure thresholds, timing, fitted climate profile or measured load.",
+          "document_subclaim_status": "RESOLVED_DOCUMENT",
+          "lookahead_only": true
+        }
       ]
     },
     {
@@ -10368,6 +10469,24 @@
           "rationale": "Physical C154:1/2 and relay connectors match p28; 7/38 and 7/40 command pin2, ground pin1.",
           "evidence_locator": "printed p29 LH fan physical panel",
           "origin_review_commit": "1409ee213313f19958ef9eff0f1a35fa7ffbaf4e"
+        }
+      ],
+      "thematic_cross_audits": [
+        {
+          "id": "TP3904202-CLOSURE-AUDIT-075-B",
+          "commit": "a0be61cbdf5f20bf0cd2362028eecaccb27a6972",
+          "outcome": "PARTIAL_EVIDENCE",
+          "finding": "LH fan C154:1/2 and A/C C154:3 are separate circuits; both climate diagrams show C154:3 GN-R branch to 7/41 and LH14/8/3 circuit, not fan relay low/high inputs. Fan pressure contacts and ECU requests share low/high paths per p28.",
+          "source_pages": [
+            28,
+            29,
+            158,
+            160
+          ],
+          "evidence_locator": "p28/29 fan; p158 MCC C154:3 and p160 ECC C154:3",
+          "limits": "No pressure setpoints or physical MCC/ECC option selection; P028-D01 alias remains.",
+          "document_subclaim_status": "RESOLVED_DOCUMENT",
+          "lookahead_only": true
         }
       ]
     },
@@ -11095,6 +11214,24 @@
           "rationale": "31/6 physical attachment illustration corroborates document allocation; no actual impedance or separate ABS return path verified.",
           "evidence_locator": "31/6 and C1 panels",
           "origin_review_commit": "7b8c68206c0d2e92a61b6089a074e72c903fa2a7"
+        }
+      ],
+      "thematic_cross_audits": [
+        {
+          "id": "TP3904202-CLOSURE-AUDIT-075-B",
+          "commit": "a0be61cbdf5f20bf0cd2362028eecaccb27a6972",
+          "outcome": "PARTIAL_EVIDENCE",
+          "finding": "Reference ground 31/6 through C1:24 BN-GR is separate from the raw sensor pair externally. Cruise 4/3:10 via C2:42 to C1:24/31/6 also drawn. p116 internal D:2 connection includes an unnamed element.",
+          "source_pages": [
+            30,
+            114,
+            116,
+            117
+          ],
+          "evidence_locator": "p30 A:2 and cruise ground through C2:42; p116–117 raw pair and ground",
+          "limits": "ABS branch p134/135 still requires dedicated review; no physical ground impedance or sensor return short inference.",
+          "document_subclaim_status": "RESOLVED_DOCUMENT",
+          "lookahead_only": true
         }
       ]
     },
@@ -12118,6 +12255,25 @@
           "evidence_locator": "p29 LH cooling fan schematic/physical panel",
           "origin_review_commit": "1534455923fc2fd832ef002c43782e1d86364b97"
         }
+      ],
+      "thematic_cross_audits": [
+        {
+          "id": "TP3904202-CLOSURE-AUDIT-075-B",
+          "commit": "a0be61cbdf5f20bf0cd2362028eecaccb27a6972",
+          "outcome": "PARTIAL_EVIDENCE",
+          "finding": "LH10/11 fan requests are distinct from LH14 A/C path; C154:1/2 to 2/11:1B/2B share respective pressure switch branch. Dedicated fused power separate from command path. P028-D01 conflict retained; no claim of exact software timing.",
+          "source_pages": [
+            22,
+            28,
+            29,
+            158,
+            160
+          ],
+          "evidence_locator": "p28 upper circuit, p29 terminals, p158/160 C154:3",
+          "limits": "Bench and vehicle verification required for command current, actual states and transient protection.",
+          "document_subclaim_status": "RESOLVED_DOCUMENT",
+          "lookahead_only": true
+        }
       ]
     },
     {
@@ -12778,6 +12934,23 @@
           "rationale": "p29 physical panel supports p28 pin assignment; discrepancy already explicitly captured in p28; p22/p24 reference remains conflicting. No independent edition or actual continuity evidence.",
           "evidence_locator": "p29 physical panels"
         }
+      ],
+      "thematic_cross_audits": [
+        {
+          "id": "TP3904202-CLOSURE-AUDIT-075-B",
+          "commit": "a0be61cbdf5f20bf0cd2362028eecaccb27a6972",
+          "outcome": "CONFLICT",
+          "finding": "Dedicated circuit and physical panel both show 7/38:1 SB ground and :2 BL-SB command. p22 offpage 7/38:1 on BL-SB command conflicts. Use p28/29 as preferred document candidate; preserve p22 alias and prohibit actual wiring/ground assignment based solely on p22. 7/40:2 W-SB command and :1 SB return corroborate.",
+          "source_pages": [
+            22,
+            28,
+            29
+          ],
+          "evidence_locator": "p22 bottom C154 offpage 7/38:1; p28 LH upper circuit; p29 7/38 connector illustration",
+          "limits": "No switch contact thresholds, measured fitment or actual cavity orientation. Conflict remains.",
+          "document_subclaim_status": "PREFERRED_PROFILE_CONFLICT_RETAINED",
+          "lookahead_only": false
+        }
       ]
     },
     {
@@ -13156,7 +13329,7 @@
         "4/3"
       ],
       "requirement": "Verify exact diagram or state evidence without assuming installed fitment, numerical limits or live connection safety.",
-      "status": "OPEN",
+      "status": "PARTIAL",
       "reviews": [
         {
           "source_page": 31,
@@ -13262,6 +13435,24 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No C1:24 or speedometer signal.",
           "evidence_locator": "printed p75 C1"
+        }
+      ],
+      "thematic_cross_audits": [
+        {
+          "id": "TP3904202-CLOSURE-AUDIT-075-B",
+          "commit": "a0be61cbdf5f20bf0cd2362028eecaccb27a6972",
+          "outcome": "PARTIAL_EVIDENCE",
+          "finding": "Raw sensor pair C1:11/12 enters cluster D:2/D:1. Separate cluster E is listed as connection to cruise, ECC, automatic overdrive/MFI; p30 explicitly routes GN-OR E via C2:49 to 4/3:13. Reference ground C1:24 is separate. Distinguish cluster-derived E path from raw pair; do not infer signal conditioning circuit or logic levels.",
+          "source_pages": [
+            30,
+            114,
+            116,
+            117
+          ],
+          "evidence_locator": "p30 speedometer E GN-OR via C2:49 to cruise 4/3:13; p114 connector E function listing; p116/117 raw sensor pair",
+          "limits": "Output waveform, actual fitted cluster hardware, loading and safe sampling still unverified.",
+          "document_subclaim_status": "RESOLVED_DOCUMENT",
+          "lookahead_only": true
         }
       ]
     },
@@ -20994,6 +21185,13 @@
       "id": "TP3904202-CLOSURE-AUDIT-075-A",
       "path": "closure_audit_p075_a.json",
       "commit": "6ec521137232ef0a297373d0d69a2a9420e3eee8",
+      "scope": "targeted document claims; not sequential audit",
+      "next_printed_page": 76
+    },
+    {
+      "id": "TP3904202-CLOSURE-AUDIT-075-B",
+      "path": "closure_audit_p075_b.json",
+      "commit": "a0be61cbdf5f20bf0cd2362028eecaccb27a6972",
       "scope": "targeted document claims; not sequential audit",
       "next_printed_page": 76
     }
