@@ -281,6 +281,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Engine/market alternatives are document profiles, not actual installed equipment.",
           "evidence_locator": "printed p92 schematic and switch matrix; P001-D02 comparison"
+        },
+        {
+          "source_page": 93,
+          "source_revision": "TP3904202-P093-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Physical washer alternatives are not evidence of actual target market/equipment.",
+          "evidence_locator": "printed p93 physical illustrations; P001-D02 comparison"
         }
       ],
       "owner_annotations": [
@@ -894,6 +901,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Motor and relay grounds are not shield termination evidence.",
           "evidence_locator": "printed p92 schematic and switch matrix; P002-D03 comparison"
+        },
+        {
+          "source_page": 93,
+          "source_revision": "TP3904202-P093-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Auxiliary ground images not shield termination evidence.",
+          "evidence_locator": "printed p93 physical illustrations; P002-D03 comparison"
         }
       ]
     },
@@ -1169,6 +1183,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Schematic routing does not establish actual target harness geometry or equipment.",
           "evidence_locator": "printed p92 schematic and switch matrix; P003-D03 comparison"
+        },
+        {
+          "source_page": 93,
+          "source_revision": "TP3904202-P093-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Location leaders and approximate route do not establish target installed harness geometry or equipment.",
+          "evidence_locator": "printed p93 physical illustrations; P003-D03 comparison"
         }
       ]
     },
@@ -1672,6 +1693,14 @@
           "rationale": "p92 windshield-specific schematic and matrix both label 3/12, consistent with p88/90/91 and contrary to p89 raw3/2 wiper panel. No transfer to lighting 3/2 matrix or global alias; index pending.",
           "evidence_locator": "p92 switch and matrix; p89 O89-C01",
           "origin_review_commit": "234c807a4fc0e4c26e45ff1934d033da2e735244"
+        },
+        {
+          "source_page": 93,
+          "source_revision": "TP3904202-P093-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "p93 wiper stalk physical panel explicitly3/12, complete six aliases 1/53b GN-W,2/53 GR,3/53a Y,Y,4/P BL-R,BL-R,5/J BL-Y,6/31b W. Distinct from lighting3/2; p89 raw3/2 retained and component index still pending; no lighting matrix changes.",
+          "evidence_locator": "p93 3/12 panel; p89 O89-C01",
+          "origin_review_commit": "5e741cab4b645547db84c777c7e1d623425d5d8b"
         }
       ],
       "owner_annotations": [
@@ -2817,6 +2846,14 @@
           "rationale": "p92 F15 lower2 Y supplies relay4/15 and stalk53a dual Y, C2:4 to windshield motor connector1 and explicit 6/4 and16/10,16/11 offpage branches. Completes windshield-specific feed evidence, F16 supply side bridge not series. p88 lower3 retained; no measured loads/rating.",
           "evidence_locator": "p92 O92-01–03",
           "origin_review_commit": "234c807a4fc0e4c26e45ff1934d033da2e735244"
+        },
+        {
+          "source_page": 93,
+          "source_revision": "TP3904202-P093-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "p93 physical F15 Y/F16 SB highlights and 2/4:4/15 Y,Y,3/12:3/53a Y,Y,6/1 connector1 Y corroborate p92 windshield feed at documentary physical level. No numbered F15 tap, installed rating or current.",
+          "evidence_locator": "p93 distribution,3/12,6/1 panels",
+          "origin_review_commit": "5e741cab4b645547db84c777c7e1d623425d5d8b"
         }
       ]
     },
@@ -3308,6 +3345,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "X feed in parking illustration reiterates p90; no additional complete key matrix, resistance, crank transient or threshold measurement.",
           "evidence_locator": "printed p92 schematic and switch matrix; P006-D01 comparison"
+        },
+        {
+          "source_page": 93,
+          "source_revision": "TP3904202-P093-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "X SB and two 30 R labels repeat p91; no new switch state, resistance or transients.",
+          "evidence_locator": "printed p93 physical illustrations; P006-D01 comparison"
         }
       ]
     },
@@ -3767,6 +3811,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Relay schematic and motor connector numbers do not establish fitted equipment or mating orientation.",
           "evidence_locator": "printed p92 schematic and switch matrix; P006-D03 comparison"
+        },
+        {
+          "source_page": 93,
+          "source_revision": "TP3904202-P093-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Physical pictures do not establish actual fitted equipment or mating orientation.",
+          "evidence_locator": "printed p93 physical illustrations; P006-D03 comparison"
         }
       ]
     },
@@ -4182,6 +4233,14 @@
           "rationale": "p92 full six schematic numeric aliases 1/31 SB,2/J BL-Y,3/86 BL-R,4/15 Y,5/31b OR,6/S W; five physical aliases p91 corroborated and omitted5 assigned at schematic level. Actual socket, orientation and OEM part not verified.",
           "evidence_locator": "p92 relay2/4; p91 physical list",
           "origin_review_commit": "234c807a4fc0e4c26e45ff1934d033da2e735244"
+        },
+        {
+          "source_page": 93,
+          "source_revision": "TP3904202-P093-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "p93 complete physical 2/4 list 1/31 SB,2/J BL-Y,3/86 BL-R,4/15 Y,Y,5/31b OR,6/S W. Completes p91 physical omission5, corroborates p92 schematic. p91 two BL-R at3/86 vs p93 single retained. Actual installed part/socket orientation and physical continuity unverified.",
+          "evidence_locator": "p93 2/4 panel; p91 and p92",
+          "origin_review_commit": "5e741cab4b645547db84c777c7e1d623425d5d8b"
         }
       ]
     },
@@ -4515,6 +4574,14 @@
           "rationale": "p92 relay movable S contact depicted toward31b, separate15 fixed contact, J/86/31 control block and external5/31b OR to motor connector4. New external park circuit; no measured switching, delay, control algorithm, electrical rating or internal dynamic model. Prior 2/37 conflict unaffected.",
           "evidence_locator": "p92 O92-03–04",
           "origin_review_commit": "234c807a4fc0e4c26e45ff1934d033da2e735244"
+        },
+        {
+          "source_page": 93,
+          "source_revision": "TP3904202-P093-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "p93 physical5/31b OR and six aliases corroborate p92 relay schematic; p91 3/86 dual BL-R vs p93 single. No proof of internal dynamic timing, rating, relay algorithm or actual coil/contact behavior; existing2/37 conflict unchanged.",
+          "evidence_locator": "p93 2/4 printed list; p92 O92-03–04",
+          "origin_review_commit": "5e741cab4b645547db84c777c7e1d623425d5d8b"
         }
       ]
     },
@@ -4953,6 +5020,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Washer location leaders do not prove body/market harness or fitted option.",
           "evidence_locator": "printed p91 physical illustration; P008-D01 comparison"
+        },
+        {
+          "source_page": 93,
+          "source_revision": "TP3904202-P093-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Washer alternative location leaders do not identify actual body/market harness.",
+          "evidence_locator": "printed p93 physical illustrations; P008-D01 comparison"
         }
       ]
     },
@@ -5396,6 +5470,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Colors and connector numbering do not establish gauge, shielding, bundle dimensions or routing geometry.",
           "evidence_locator": "printed p92 schematic and switch matrix; P008-D02 comparison"
+        },
+        {
+          "source_page": 93,
+          "source_revision": "TP3904202-P093-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Connector shape and colors do not establish cable dimensions, conductor gauge or shielding.",
+          "evidence_locator": "printed p93 physical illustrations; P008-D02 comparison"
         }
       ]
     },
@@ -6998,6 +7079,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "31/16 motor ground and other returns not C1:24.",
           "evidence_locator": "printed p92 schematic and switch matrix; P009-D05 comparison"
+        },
+        {
+          "source_page": 93,
+          "source_revision": "TP3904202-P093-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Auxiliary ground pictures not C1:24 ground.",
+          "evidence_locator": "printed p93 physical illustrations; P009-D05 comparison"
         }
       ],
       "thematic_cross_audits": [
@@ -8246,6 +8334,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C2:4–7 and18 schematic functions do not prove actual profile or orientation.",
           "evidence_locator": "printed p92 schematic and switch matrix; P010-D01 comparison"
+        },
+        {
+          "source_page": 93,
+          "source_revision": "TP3904202-P093-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C2 wiper labels do not determine actual profile or mating orientation.",
+          "evidence_locator": "printed p93 physical illustrations; P010-D01 comparison"
         }
       ]
     },
@@ -8631,6 +8726,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C2:4–7/18 and C3:17 not C2:10 or C3:7.",
           "evidence_locator": "printed p92 schematic and switch matrix; P004-D06 comparison"
+        },
+        {
+          "source_page": 93,
+          "source_revision": "TP3904202-P093-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C2:4–7/18 and C3:17 not C2:10/C3:7.",
+          "evidence_locator": "printed p93 physical illustrations; P004-D06 comparison"
         }
       ],
       "thematic_cross_audits": [
@@ -9016,6 +9118,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C2 wiper paths not :9/:25 color assignments.",
           "evidence_locator": "printed p92 schematic and switch matrix; P011-D01 comparison"
+        },
+        {
+          "source_page": 93,
+          "source_revision": "TP3904202-P093-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C2 wiper labels not :9/:25 color discrepancies.",
+          "evidence_locator": "printed p93 physical illustrations; P011-D01 comparison"
         }
       ]
     },
@@ -9401,6 +9510,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No C2:20/:21 temperature sensor.",
           "evidence_locator": "printed p92 schematic and switch matrix; P011-D02 comparison"
+        },
+        {
+          "source_page": 93,
+          "source_revision": "TP3904202-P093-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C2 wiper labels not :20/:21 ECT.",
+          "evidence_locator": "printed p93 physical illustrations; P011-D02 comparison"
         }
       ],
       "thematic_cross_audits": [
@@ -9798,6 +9914,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No starter, generator D+ or amplifier route.",
           "evidence_locator": "printed p92 schematic and switch matrix; P011-D03 comparison"
+        },
+        {
+          "source_page": 93,
+          "source_revision": "TP3904202-P093-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No C2 starter, D+ or amplifier routes.",
+          "evidence_locator": "printed p93 physical illustrations; P011-D03 comparison"
         }
       ],
       "thematic_cross_audits": [
@@ -10186,6 +10309,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No C2 OBD/ICM links.",
           "evidence_locator": "printed p92 schematic and switch matrix; P011-D04 comparison"
+        },
+        {
+          "source_page": 93,
+          "source_revision": "TP3904202-P093-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No C2 OBD/ICM paths.",
+          "evidence_locator": "printed p93 physical illustrations; P011-D04 comparison"
         }
       ],
       "thematic_cross_audits": [
@@ -10577,6 +10707,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Washer turbo alternatives at C3:17 do not establish C2:32/:33 or actual installed options.",
           "evidence_locator": "printed p92 schematic and switch matrix; P011-D05 comparison"
+        },
+        {
+          "source_page": 93,
+          "source_revision": "TP3904202-P093-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C2 wiper labels not :32/:33 or actual engine options.",
+          "evidence_locator": "printed p93 physical illustrations; P011-D05 comparison"
         }
       ]
     },
@@ -10934,6 +11071,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C2 endpoints not mating side or measured continuity.",
           "evidence_locator": "printed p92 schematic and switch matrix; P011-D06 comparison"
+        },
+        {
+          "source_page": 93,
+          "source_revision": "TP3904202-P093-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C2 perspective does not establish actual mating side or continuity.",
+          "evidence_locator": "printed p93 physical illustrations; P011-D06 comparison"
         }
       ]
     },
@@ -11277,6 +11421,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C3:17 washer branch not :7/:9 RSR topology.",
           "evidence_locator": "printed p92 schematic and switch matrix; P012-D01 comparison"
+        },
+        {
+          "source_page": 93,
+          "source_revision": "TP3904202-P093-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C3:17 not :7/:9 RSR topology.",
+          "evidence_locator": "printed p93 physical illustrations; P012-D01 comparison"
         }
       ],
       "thematic_cross_audits": [
@@ -11621,6 +11772,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No C3:6/:24/:5/:7 LH diagnostic or coil paths.",
           "evidence_locator": "printed p92 schematic and switch matrix; P012-D02 comparison"
+        },
+        {
+          "source_page": 93,
+          "source_revision": "TP3904202-P093-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C3:17 not :6/:24/:5/:7 diagnostic or coil paths.",
+          "evidence_locator": "printed p93 physical illustrations; P012-D02 comparison"
         }
       ],
       "thematic_cross_audits": [
@@ -11986,6 +12144,13 @@
           "rationale": "p92 C3:17 BL-R dashed route from stalk P marked B230FT USA/CDN, distinct relay86 dashed route marked D24TIC,B200FT,B230FT/GT EU/OS; C2:18 alternate. Corroborates p12 market/engine assignments; no merge of alternatives or :12/:30 color resolution, actual fitment pending.",
           "evidence_locator": "p92 O92-06–08; p12 row17",
           "origin_review_commit": "234c807a4fc0e4c26e45ff1934d033da2e735244"
+        },
+        {
+          "source_page": 93,
+          "source_revision": "TP3904202-P093-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C3:17 BL-R repeats p91 and p92; no new :12/:30 color or conditional variant mapping.",
+          "evidence_locator": "printed p93 physical illustrations; P012-D03 comparison"
         }
       ]
     },
@@ -12301,6 +12466,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C3:17 schematic branches not actual orientation, continuity or safe electrical limits.",
           "evidence_locator": "printed p92 schematic and switch matrix; P012-D04 comparison"
+        },
+        {
+          "source_page": 93,
+          "source_revision": "TP3904202-P093-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C3 perspective not actual orientation, fitted continuity or safe electrical limits.",
+          "evidence_locator": "printed p93 physical illustrations; P012-D04 comparison"
         }
       ]
     },
@@ -12671,6 +12843,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C3:17 washer paths not LH/IAC/MAF/HO2S heater routes.",
           "evidence_locator": "printed p92 schematic and switch matrix; P012-D05 comparison"
+        },
+        {
+          "source_page": 93,
+          "source_revision": "TP3904202-P093-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C3:17 washer not LH/IAC/MAF/HO2S heater routes.",
+          "evidence_locator": "printed p93 physical illustrations; P012-D05 comparison"
         }
       ]
     },
@@ -13328,6 +13507,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "31/16 and auxiliary relay grounds not C51 EZK20 or C132 shield paths.",
           "evidence_locator": "printed p92 schematic and switch matrix; P014-D02 comparison"
+        },
+        {
+          "source_page": 93,
+          "source_revision": "TP3904202-P093-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Auxiliary grounds not C51 EZK20 or C132 shield/ground.",
+          "evidence_locator": "printed p93 physical illustrations; P014-D02 comparison"
         }
       ]
     },
@@ -14876,6 +15062,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Combined washer31/1,31/2 return repeats p90 alternatives; no new RSR/fan/ABS ground allocation or loaded impedance.",
           "evidence_locator": "printed p92 schematic and switch matrix; P020-D01 comparison"
+        },
+        {
+          "source_page": 93,
+          "source_revision": "TP3904202-P093-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "31/1 and31/2 physical locations repeat p91; no new RSR/fan/ABS or measured impedance.",
+          "evidence_locator": "printed p93 physical illustrations; P020-D01 comparison"
         }
       ]
     },
@@ -15588,6 +15781,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Relay31→31/31→31/10 repeats p90; no new individual pump conductor, measured drop or stall cause evidence.",
           "evidence_locator": "printed p92 schematic and switch matrix; P021-D01 comparison"
+        },
+        {
+          "source_page": 93,
+          "source_revision": "TP3904202-P093-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "31/31 and31/10 physical locations repeat p91; no individual shared pump conductor or voltage-drop evidence.",
+          "evidence_locator": "printed p93 physical illustrations; P021-D01 comparison"
         }
       ]
     },
@@ -18053,6 +18253,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Relay2/4:4/15 alias is not component4/15 ignition amplifier.",
           "evidence_locator": "printed p92 schematic and switch matrix; P034-D02 comparison"
+        },
+        {
+          "source_page": 93,
+          "source_revision": "TP3904202-P093-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "2/4:4/15 alias not ignition amplifier component4/15.",
+          "evidence_locator": "printed p93 physical illustrations; P034-D02 comparison"
         }
       ],
       "thematic_cross_audits": [
@@ -18529,6 +18736,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C2 wiper routes not EZK5/6 supply or C2:9 thresholds.",
           "evidence_locator": "printed p92 schematic and switch matrix; P034-D06 comparison"
+        },
+        {
+          "source_page": 93,
+          "source_revision": "TP3904202-P093-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C2 wiper labels not EZK5/6 or C2:9 thresholds.",
+          "evidence_locator": "printed p93 physical illustrations; P034-D06 comparison"
         }
       ],
       "thematic_cross_audits": [
@@ -18612,6 +18826,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Relay alias4/15 and auxiliary ground nodes not amplifier shield or sensor return properties.",
           "evidence_locator": "printed p92 schematic and switch matrix; P034-D07 comparison"
+        },
+        {
+          "source_page": 93,
+          "source_revision": "TP3904202-P093-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Auxiliary grounds and relay alias not EZK/amp sensor or shield properties.",
+          "evidence_locator": "printed p93 physical illustrations; P034-D07 comparison"
         }
       ]
     },
@@ -18685,6 +18906,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Relay alias4/15 not ignition amplifier pin3 or shield.",
           "evidence_locator": "printed p92 schematic and switch matrix; P035-D01 comparison"
+        },
+        {
+          "source_page": 93,
+          "source_revision": "TP3904202-P093-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Relay alias4/15 not ignition amplifier pin3 or shield.",
+          "evidence_locator": "printed p93 physical illustrations; P035-D01 comparison"
         }
       ],
       "thematic_cross_audits": [
@@ -19005,6 +19233,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No C2:32 BN or NA/turbo EZK feed.",
           "evidence_locator": "printed p92 schematic and switch matrix; P035-D02 comparison"
+        },
+        {
+          "source_page": 93,
+          "source_revision": "TP3904202-P093-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No C2:32 BN or NA/turbo supply evidence.",
+          "evidence_locator": "printed p93 physical illustrations; P035-D02 comparison"
         }
       ]
     },
@@ -19362,6 +19597,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No EZK5 C2:32/:9 or F1 ports/measurement.",
           "evidence_locator": "printed p92 schematic and switch matrix; P036-D03 comparison"
+        },
+        {
+          "source_page": 93,
+          "source_revision": "TP3904202-P093-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No EZK5 C2:32/:9 or F1 taps/measurements.",
+          "evidence_locator": "printed p93 physical illustrations; P036-D03 comparison"
         }
       ],
       "thematic_cross_audits": [
@@ -19694,6 +19936,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No tachometer or 5/1:A terminal identification.",
           "evidence_locator": "printed p92 schematic and switch matrix; P036-D04 comparison"
+        },
+        {
+          "source_page": 93,
+          "source_revision": "TP3904202-P093-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No tachometer or 5/1:A evidence.",
+          "evidence_locator": "printed p93 physical illustrations; P036-D04 comparison"
         }
       ]
     },
@@ -19769,6 +20018,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Relay2/4 alias4/15 unrelated to turbo ignition amplifier fitted hardware.",
           "evidence_locator": "printed p92 schematic and switch matrix; P037-D01 comparison"
+        },
+        {
+          "source_page": 93,
+          "source_revision": "TP3904202-P093-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Relay2/4 alias4/15 not turbo ignition amplifier hardware.",
+          "evidence_locator": "printed p93 physical illustrations; P037-D01 comparison"
         }
       ]
     },
@@ -20083,6 +20339,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "15/1 and two ignition30 R feeds repeat prior topology, no generator/starter cable/gauge/lug or loaded drop.",
           "evidence_locator": "printed p92 schematic and switch matrix; P040-D01 comparison"
+        },
+        {
+          "source_page": 93,
+          "source_revision": "TP3904202-P093-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "15/1 three R leads repeat earlier physical illustrations; no generator/starter cable gauge, lugs or loaded drop.",
+          "evidence_locator": "printed p93 physical illustrations; P040-D01 comparison"
         }
       ]
     },
@@ -20509,6 +20772,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No alternator terminal/hardware evidence.",
           "evidence_locator": "printed p92 schematic and switch matrix; P041-D01 comparison"
+        },
+        {
+          "source_page": 93,
+          "source_revision": "TP3904202-P093-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C2 wiper labels not alternator terminal or hardware.",
+          "evidence_locator": "printed p93 physical illustrations; P041-D01 comparison"
         }
       ]
     },
@@ -21854,6 +22124,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "New separate motor ground31/16, but no new shared-conductor impedance or lighting/fan/pump disturbance correlation.",
           "evidence_locator": "printed p92 schematic and switch matrix; P046-D05 comparison"
+        },
+        {
+          "source_page": 93,
+          "source_revision": "TP3904202-P093-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Repeated front/central ground pictures; no measured shared impedance or correlated lighting/fan/pump disturbance.",
+          "evidence_locator": "printed p93 physical illustrations; P046-D05 comparison"
         }
       ]
     },
@@ -22379,6 +22656,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Wiper schematic not actual headlight relay/connector fitment.",
           "evidence_locator": "printed p92 schematic and switch matrix; P047-D01 comparison"
+        },
+        {
+          "source_page": 93,
+          "source_revision": "TP3904202-P093-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Wiper relay and connector pictures not actual headlamp equipment or continuity.",
+          "evidence_locator": "printed p93 physical illustrations; P047-D01 comparison"
         }
       ],
       "owner_annotations": [
@@ -25355,6 +25639,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Washer grounds not headlamp ground pin differences, F17 taps or monitor thresholds.",
           "evidence_locator": "printed p92 schematic and switch matrix; P054-D03 comparison"
+        },
+        {
+          "source_page": 93,
+          "source_revision": "TP3904202-P093-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No USA/European headlamp pin differences, F17 or monitor threshold.",
+          "evidence_locator": "printed p93 physical illustrations; P054-D03 comparison"
         }
       ],
       "owner_annotations": [
@@ -25580,6 +25871,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No actual USA headlamp part or harness evidence.",
           "evidence_locator": "printed p92 schematic and switch matrix; P055-D01 comparison"
+        },
+        {
+          "source_page": 93,
+          "source_revision": "TP3904202-P093-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No actual USA lighting part or installed harness evidence.",
+          "evidence_locator": "printed p93 physical illustrations; P055-D01 comparison"
         }
       ],
       "owner_annotations": [
@@ -26208,6 +26506,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No independent Canadian lighting audit or safe electrical input design.",
           "evidence_locator": "printed p92 schematic and switch matrix; P056-D03 comparison"
+        },
+        {
+          "source_page": 93,
+          "source_revision": "TP3904202-P093-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No Canadian lighting independent segment audit or input safety evidence.",
+          "evidence_locator": "printed p93 physical illustrations; P056-D03 comparison"
         }
       ]
     },
@@ -26414,6 +26719,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "3/12 wiper matrix not Canadian headlight switch count or orientation.",
           "evidence_locator": "printed p92 schematic and switch matrix; P057-D01 comparison"
+        },
+        {
+          "source_page": 93,
+          "source_revision": "TP3904202-P093-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "3/12 wiper switch not Canadian headlamp switch connector or fitted hardware.",
+          "evidence_locator": "printed p93 physical illustrations; P057-D01 comparison"
         }
       ],
       "owner_annotations": [
@@ -27861,6 +28173,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "B230FT washer routing and front grounds not position lamp terminal aliases.",
           "evidence_locator": "printed p92 schematic and switch matrix; P062-D01 comparison"
+        },
+        {
+          "source_page": 93,
+          "source_revision": "TP3904202-P093-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Front ground pictures not B230FT position lamp terminal aliases.",
+          "evidence_locator": "printed p93 physical illustrations; P062-D01 comparison"
         }
       ]
     },
@@ -29799,6 +30118,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Relay/stalk31b is distinct from 10/22 interior lamp return discrepancy.",
           "evidence_locator": "printed p92 schematic and switch matrix; P073-D01 comparison"
+        },
+        {
+          "source_page": 93,
+          "source_revision": "TP3904202-P093-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Relay/stalk31b distinct from 10/22 interior lamp return discrepancy.",
+          "evidence_locator": "printed p93 physical illustrations; P073-D01 comparison"
         }
       ]
     },
@@ -30894,6 +31220,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C2/C3 wiper branches not foglamp pins or actual hardware.",
           "evidence_locator": "printed p92 schematic and switch matrix; P080-D01 comparison"
+        },
+        {
+          "source_page": 93,
+          "source_revision": "TP3904202-P093-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C2/C3 washer/wiper labels not foglamp terminal variants.",
+          "evidence_locator": "printed p93 physical illustrations; P080-D01 comparison"
         }
       ]
     },
@@ -31772,6 +32105,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "15/1 and31/31 schematic references repeat prior; no actual unit count or F2/F9 tap geometry.",
           "evidence_locator": "printed p92 schematic and switch matrix; P087-D02 comparison"
+        },
+        {
+          "source_page": 93,
+          "source_revision": "TP3904202-P093-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "15/1 and31/31 pictures repeat earlier location references, no actual unit count or F2/F9 rail geometry.",
+          "evidence_locator": "printed p93 physical illustrations; P087-D02 comparison"
         }
       ]
     },
@@ -31839,6 +32179,14 @@
           "rationale": "p92 6/1 explicitly windshield motor; Y via 3/12:53a and C2:4 to motor connector1 with6/4 and horn references. Relay5/31b OR to motor4 and switch53 GR/53b GN-W now traced. F15 lower2 repeats p90 against p88 lower3; actual socket/tap, fitment and electrical ratings pending.",
           "evidence_locator": "p92 O92-01–04",
           "origin_review_commit": "234c807a4fc0e4c26e45ff1934d033da2e735244"
+        },
+        {
+          "source_page": 93,
+          "source_revision": "TP3904202-P093-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "p93 6/1 motor physical connector 1 Y,2 GR,3 GN-W,4 OR, C2:4–7 matching colors, complete 2/4 and3/12 alias lists corroborate p88 offpage6/1 and p92 feed. No numbered F15 tap or actual fitted continuity, ratings or safe measurement.",
+          "evidence_locator": "p93 6/1,C2,2/4,3/12 panels",
+          "origin_review_commit": "5e741cab4b645547db84c777c7e1d623425d5d8b"
         }
       ]
     },
@@ -31905,6 +32253,13 @@
           "rationale": "p92 Y junction on C2:4 to motor1 shows separate explicit offpage16/10,16/11 horn feed and6/4; confirms shared positive feed, no C2:17 return, SRS contact or load measurement.",
           "evidence_locator": "p92 O92-02",
           "origin_review_commit": "234c807a4fc0e4c26e45ff1934d033da2e735244"
+        },
+        {
+          "source_page": 93,
+          "source_revision": "TP3904202-P093-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C2:4 common feed corroborated earlier; no C2:17,3/37 or SRS return evidence.",
+          "evidence_locator": "printed p93 physical illustrations; P088-D02 comparison"
         }
       ]
     },
@@ -31964,6 +32319,14 @@
           "rationale": "p92 independent windshield schematic and matrix both label3/12 and show dual Y at53a. Further corroboration p90/91 against p89 raw3/2; retain source conflict until index, no global alias or physical crimp proof.",
           "evidence_locator": "p92 switch and matrix, O92-02",
           "origin_review_commit": "234c807a4fc0e4c26e45ff1934d033da2e735244"
+        },
+        {
+          "source_page": 93,
+          "source_revision": "TP3904202-P093-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "p93 explicit physical3/12 with all six aliases, dual Y at3/53a, corroborates p90/92 schematic and p91 physical identity against p89 raw3/2. Keep original label, no global alias. Index and actual two-lead terminal construction still pending.",
+          "evidence_locator": "p93 3/12 panel",
+          "origin_review_commit": "5e741cab4b645547db84c777c7e1d623425d5d8b"
         }
       ]
     },
@@ -32023,6 +32386,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Horn offpage positive feed only, no SRS/non-SRS return or ground geometry.",
           "evidence_locator": "printed p92 schematic and switch matrix; P089-D02 comparison"
+        },
+        {
+          "source_page": 93,
+          "source_revision": "TP3904202-P093-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No SRS/non-SRS horn return contact or ground picture.",
+          "evidence_locator": "printed p93 physical illustrations; P089-D02 comparison"
         }
       ]
     },
@@ -32076,6 +32446,13 @@
           "rationale": "p92 F15 lower printed2 Y repeats p90, p88 lower3 retained. F16 upper shared X feed confirmed, no actual tap mapping or determination if distinct taps vs numbering inconsistency.",
           "evidence_locator": "p92 O92-01; p88 O88-02; p90 O90-01",
           "origin_review_commit": "234c807a4fc0e4c26e45ff1934d033da2e735244"
+        },
+        {
+          "source_page": 93,
+          "source_revision": "TP3904202-P093-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "F15 Y/F16 SB location labels lack numbered outputs or underside bridge traces; p88 lower3 vs p90/92 lower2 unresolved.",
+          "evidence_locator": "printed p93 physical illustrations; P090-D01 comparison"
         }
       ]
     },
@@ -32130,6 +32507,14 @@
           "rationale": "p92 explicit all six relay aliases including newly external5/31b OR via C2:7 to motor4, 2/J BL-Y,6/S W,3/86 BL-R,4/15 Y,1/31 SB; identical five-position contact groups p90. Completes documentary function map, not installed pinout, timings, ratings or dynamic behavior.",
           "evidence_locator": "p92 O92-03–04 and matrix",
           "origin_review_commit": "234c807a4fc0e4c26e45ff1934d033da2e735244"
+        },
+        {
+          "source_page": 93,
+          "source_revision": "TP3904202-P093-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "p93 all six physical 2/4 aliases including5/31b OR and2/J BL-Y; 3/12 six physical aliases including previously omitted 1/53b GN-W,2/53 GR. p91 2/4:3/86 two BL-R vs p93 one explicitly retained; not actual socket mapping, dynamics or current evidence.",
+          "evidence_locator": "p93 2/4,3/12 panels",
+          "origin_review_commit": "5e741cab4b645547db84c777c7e1d623425d5d8b"
         }
       ]
     },
@@ -32187,6 +32572,13 @@
           "rationale": "p92 explicit C2:18 dashed washer command; C3:17 dashed B230FT USA/CDN from stalk P vs named D24TIC/B200FT/B230FT/GT EU/OS from relay86; combined washer SB ground31/1,31/2. Keep alternatives separate, shared 6/3,6/4 references not actual fitment. No motor ratings/impedance.",
           "evidence_locator": "p92 O92-06–08",
           "origin_review_commit": "234c807a4fc0e4c26e45ff1934d033da2e735244"
+        },
+        {
+          "source_page": 93,
+          "source_revision": "TP3904202-P093-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C2:18/C3:17 labels and washer location repeats previous evidence; no specific engine-branch selection, motor park dynamics or actual fitment.",
+          "evidence_locator": "printed p93 physical illustrations; P090-D03 comparison"
         }
       ]
     },
@@ -32231,6 +32623,14 @@
           "rationale": "p92 identifies formerly unlisted relay5 as31b OR, routed through C2:7 to6/1 connector4, and confirms other aliases. p91 headlamp-specific omission not evidence of vacant pin5. Actual physical six-cavity population, OEM part, timing/current unverified.",
           "evidence_locator": "p92 O92-03–04; p91 physical list",
           "origin_review_commit": "234c807a4fc0e4c26e45ff1934d033da2e735244"
+        },
+        {
+          "source_page": 93,
+          "source_revision": "TP3904202-P093-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "p93 physical 2/4:5/31b OR completes five-entry p91 list, confirms all six p92 schematic aliases; 3/86 BL-R count one vs two p91, 4/15 Y,Y same. No inferred universal crimp, socket population or electrical rating.",
+          "evidence_locator": "p93 2/4 panel; p91 physical list",
+          "origin_review_commit": "5e741cab4b645547db84c777c7e1d623425d5d8b"
         }
       ]
     },
@@ -32273,6 +32673,13 @@
           "rationale": "p92 washer6/2 BL-R command and SB combined31/1,31/2 reference, distinct C2:18 vs C3:17 engine/market alternate routes. Shared6/3,6/4 offpage references not proof of fitted option or C63/C64 mating continuity.",
           "evidence_locator": "p92 O92-06–08",
           "origin_review_commit": "234c807a4fc0e4c26e45ff1934d033da2e735244"
+        },
+        {
+          "source_page": 93,
+          "source_revision": "TP3904202-P093-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No C63/C64 pair in p93; washer location and colors repeat p91, no mating continuity.",
+          "evidence_locator": "printed p93 physical illustrations; P091-D02 comparison"
         }
       ]
     },
@@ -32310,7 +32717,16 @@
         "FINAL_TOPOLOGY"
       ],
       "requirement": "Confirm physical connector ID, mating orientation, ground location, motor park/braking contact sequence and electrical behavior; do not infer unprinted connector name or safe measurement.",
-      "reviews": []
+      "reviews": [
+        {
+          "source_page": 93,
+          "source_revision": "TP3904202-P093-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "p93 motor6/1 four-cavity connector illustration 1 Y,2 GR,3 GN-W,4 OR and C2:4 Y/5 GR/6 GN-W/7 OR corroborate p92 circuit; connector latch illustrated but no C identifier, separate SB or 31/16 label. Do not infer case-ground equivalence; fitted orientation, contact and dynamics unverified.",
+          "evidence_locator": "p93 6/1 and C2 panels; p92 O92-03,05",
+          "origin_review_commit": "5e741cab4b645547db84c777c7e1d623425d5d8b"
+        }
+      ]
     },
     {
       "id": "P092-D02",
@@ -32345,6 +32761,81 @@
         "FINAL_TOPOLOGY"
       ],
       "requirement": "Keep alternative dashed routes separate; establish actual B230FB and other B230 market fitment and individual wire continuity/ground. Shared offpage headlight motor references not proof of option installation.",
+      "reviews": [
+        {
+          "source_page": 93,
+          "source_revision": "TP3904202-P093-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C2:18/C3:17 BL-R and washer BL-R/SB physical labels corroborated by p91; no new engine-specific route or actual ground/fitment evidence.",
+          "evidence_locator": "printed p93 physical illustrations; P092-D02 comparison"
+        }
+      ]
+    },
+    {
+      "id": "P093-D01",
+      "origin_page": 93,
+      "issue": "2/4:3/86 BL-R single p93 vs dual p91, complete six physical aliases and 3/12 complete six physical aliases; variant-specific actual lead multiplicity",
+      "status": "PARTIAL",
+      "trigger_pages": [
+        94,
+        95,
+        136,
+        137,
+        148,
+        150,
+        168,
+        169,
+        170,
+        171
+      ],
+      "watch_terms": [
+        "2/4",
+        "3/12",
+        "53a",
+        "31b"
+      ],
+      "external_triggers": [
+        "OEM_PARTS",
+        "SERVICE_SPEC",
+        "BENCH",
+        "VEHICLE",
+        "FINAL_TOPOLOGY"
+      ],
+      "requirement": "Preserve differing printed lead counts, validate fitted relay/stalk part and terminal crimp/socket orientation; no inferred universal population or electrical timing/ratings.",
+      "reviews": []
+    },
+    {
+      "id": "P093-D02",
+      "origin_page": 93,
+      "issue": "6/1 physical 4-position connector with 1 Y/2 GR/3 GN-W/4 OR, missing separate SB/31/16 label relative to p92",
+      "status": "PARTIAL",
+      "trigger_pages": [
+        94,
+        95,
+        136,
+        137,
+        148,
+        150,
+        168,
+        169,
+        170,
+        171
+      ],
+      "watch_terms": [
+        "6/1",
+        "31/16",
+        "C2:5",
+        "C2:6",
+        "C2:7"
+      ],
+      "external_triggers": [
+        "OEM_PARTS",
+        "SERVICE_SPEC",
+        "BENCH",
+        "VEHICLE",
+        "FINAL_TOPOLOGY"
+      ],
+      "requirement": "Verify motor connector identifier and actual mating side, separately identify 31/16 physical ground and SB return. Do not equate case mounting with confirmed electrical ground; no safety approval.",
       "reviews": []
     }
   ],
