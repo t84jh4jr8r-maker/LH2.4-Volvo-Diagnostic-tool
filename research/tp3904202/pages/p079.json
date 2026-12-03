@@ -16,9 +16,10 @@
     "image": "CONFIRMED",
     "scope": "SHARED_FOGLIGHT_PHYSICAL_ILLUSTRATIONS_PROFILE_CONFLICT",
     "page_capture_closed": true,
-    "page_audit_complete": false,
+    "page_audit_complete": true,
     "topology_approved": false,
-    "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED"
+    "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
+    "audit_limit": "Document capture and mandatory review completed; source conflicts, actual fitment, electrical ratings and independent exhaustive coverage remain unresolved."
   },
   "topic": "Foglights physical illustrations",
   "source_locator": "Exact original 33042916 bytes SHA-256 verified, 173 PDF pages; PDF p81 full at 3x, four overlapping quadrants at 5x, switch panel PDF rectangle (214,671,438,804) at 9x inspected.",
@@ -269,6 +270,22 @@
     "2/49 highlighted near p7 M/2/23 position in similar illustration: compare complete later circuits, distribution board variants and OEM identification; no substitution or common circuit assumption."
   ],
   "deferred_reaudit": {
-    "pending": "NOT_YET_EXECUTED"
+    "reviewed": 94,
+    "partial_evidence": 23,
+    "conflict": 2,
+    "no_new_evidence": 69,
+    "new_items": 2,
+    "pending": 0,
+    "ledger_commit": "43a1fc8cf341c0082c42c411e077f1d6c932e3cb",
+    "gate_execution": "Original Python review_gate.py --self-test and 78/79 --check passed; original validator blob verified; 25 exact origin commits and original ledger formatting/history verified.",
+    "gate_execution_evidence": {
+      "checkout_commit": "a1f5da432d6c99a4af7fde10df0de2ec6a5b1cae",
+      "workflow_run_id": 47057927624,
+      "job_id": 144085879050,
+      "result": "success",
+      "url": "https://github.com/t84jh4jr8r-maker/LH2.4-Volvo-Diagnostic-tool/actions/runs/47057927624/job/144085879050",
+      "ledger_commit": "43a1fc8cf341c0082c42c411e077f1d6c932e3cb",
+      "ledger_blob": "b4bf0cb1739610dac6efb955c2307ecf47256835"
+    }
   }
 }
