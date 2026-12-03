@@ -1,0 +1,231 @@
+{
+  "schema_version": 2,
+  "record_id": "TP3904202-P103-R0",
+  "document": {
+    "id": "TP3904202",
+    "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
+    "printed_page": 103,
+    "pdf_page_1_based": 105
+  },
+  "runtime_changes": false,
+  "vehicle_connection_approved": false,
+  "next": {
+    "printed_page": 104
+  },
+  "status": {
+    "image": "CONFIRMED",
+    "scope": "PRE_ROUTED_TOWING_HOOK_SHARED_CHASSIS_PHYSICAL_ILLUSTRATIONS",
+    "page_capture_closed": true,
+    "page_audit_complete": false,
+    "topology_approved": false,
+    "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
+    "audit_limit": "Source capture only; original Python gate and origin reviews pending. Actual equipment, electrical validation and independent exhaustive coverage remain unapproved."
+  },
+  "topic": "Pre-routed wiring for towing hook physical illustrations",
+  "source_locator": "Original SHA-256 and 173 pages verified; printed103/PDF105/fitz104,596x842pt; full 2x and four 5x crops (45,50,440,240),(440,50,590,500),(45,235,225,800),(220,450,590,805); direct p6 and p9 comparison.",
+  "panels": [
+    {
+      "id": "3/1",
+      "finding": "Ignition lock perspective: two 30 R labels; 15R BL-R; two 15I BL-R labels as actually printed, contrary to p6 physical and p102 schematic BL-Y. Do not equate 15I and15R, which have different key-state functions in p6."
+    },
+    {
+      "id": "15/1",
+      "finding": "Six R leads depicted from distribution block with mounting ears; no numbered outlets, cable gauge or internal construction."
+    },
+    {
+      "id": "central electrical unit",
+      "finding": "2/37,7/75,2/36 highlighted on top view; 11/12,11/2,11/4,11/5,11/7,11/21,11/22,11/9 fuse callouts. 15/2 and31/31 underside leaders. No 11/3 callout despite p102 F3 feed; 11/5 callout does not prove substitution. No numbered fuse taps or relay terminals."
+    },
+    {
+      "id": "C166",
+      "finding": "Console location arrow and perspective connector: 8 BL-R (GR),7 SB (W). No starter-side5/6 or3/4 labels, no actual mating side or continuity."
+    },
+    {
+      "id": "C1",
+      "finding": "Perspective: 5 SB,7 GN twice,8 BL-GN,14 BL-GN,15 GR,25 GN-R,26 W,27 GR,28 Y-BN. Raw25 GN-R conflicts with p9 row25 W-SB and p102 C1:25 W-SB; p9 row29 GN-R is a separate function. Do not renumber or infer correction."
+    },
+    {
+      "id": "C2",
+      "finding": "13 GN twice, no other labeled terminals. Duplicate leaders not proof of exact double crimp."
+    },
+    {
+      "id": "31/10",
+      "finding": "Body ground attachment with multiple leads and ground symbol, no individual conductor IDs or measured common impedance."
+    },
+    {
+      "id": "D5",
+      "finding": "Ten numbered leader labels: 1 GN,2 VO-W,3 SB,4 BL,5 GR,6 Y-BN,7 W,8 GR-SB,9 W-SB,10 BL-GN. All agree p102 D5 end. No actual installed trailer interface, standardized socket pinout, mating-side orientation or ratings."
+    },
+    {
+      "id": "C15,3/10",
+      "finding": "Upper gearbox view highlighted C15 connector and 3/10 switch; lower selector mechanism alternate illustration with 3/10 leader. No terminal numerals, lead colors, exact gearbox models or contact states in this panel."
+    },
+    {
+      "id": "C7",
+      "finding": "1 Y-BN,2 GN-Y on connector perspective; p102 brake branch corroboration."
+    },
+    {
+      "id": "3/2,3/7",
+      "finding": "Dashboard left of wheel, rotary 3/2 and separate fog switch 3/7; 3/2 physical 4 Y-W,3 R,7 W,1 BL-Y. 3/7 list 3 SB,5 GR,GR,6 Y; separate rear fog pictogram. No 2 or5 on rotary view and no exact contact matrix."
+    },
+    {
+      "id": "3/6,3/5",
+      "finding": "Hazard control lever and stalk physical view; 3/5 labels 5(L) GN twice,4(R) BL-GN,3(49a) Y,6(30) R,8(49) W,9(15) BL-GN,10(31) SB. 3/6 no separate terminal numerals. Identical BL-GN on R and15 is not shared node."
+    },
+    {
+      "id": "3/9",
+      "finding": "Two blade contacts, upper Y-BN, lower GN-Y in physical orientation; no cavity numbers. Do not infer switched-state timing or interchange physical upper/lower with schematic orientation."
+    },
+    {
+      "id": "sedan overview",
+      "finding": "Red panel location leaders only; no separate rear lamp or rear ground enlargement, no estate-specific routing or exact dimensions."
+    }
+  ],
+  "terminal_labels": {
+    "3/1": {
+      "30": [
+        "R",
+        "R"
+      ],
+      "15R": "BL-R",
+      "15I": [
+        "BL-R",
+        "BL-R"
+      ]
+    },
+    "15/1": [
+      "R",
+      "R",
+      "R",
+      "R",
+      "R",
+      "R"
+    ],
+    "C166": {
+      "7": "SB (W)",
+      "8": "BL-R (GR)"
+    },
+    "C1": {
+      "5": "SB",
+      "7": [
+        "GN",
+        "GN"
+      ],
+      "8": "BL-GN",
+      "14": "BL-GN",
+      "15": "GR",
+      "25": "GN-R",
+      "26": "W",
+      "27": "GR",
+      "28": "Y-BN"
+    },
+    "C2": {
+      "13": [
+        "GN",
+        "GN"
+      ]
+    },
+    "D5": {
+      "1": "GN",
+      "2": "VO-W",
+      "3": "SB",
+      "4": "BL",
+      "5": "GR",
+      "6": "Y-BN",
+      "7": "W",
+      "8": "GR-SB",
+      "9": "W-SB",
+      "10": "BL-GN"
+    },
+    "C7": {
+      "1": "Y-BN",
+      "2": "GN-Y"
+    },
+    "3/2": {
+      "1": "BL-Y",
+      "3": "R",
+      "4": "Y-W",
+      "7": "W"
+    },
+    "3/7": {
+      "3": "SB",
+      "5": [
+        "GR",
+        "GR"
+      ],
+      "6": "Y"
+    },
+    "3/5": {
+      "5(L)": [
+        "GN",
+        "GN"
+      ],
+      "4(R)": "BL-GN",
+      "3(49a)": "Y",
+      "6(30)": "R",
+      "8(49)": "W",
+      "9(15)": "BL-GN",
+      "10(31)": "SB"
+    },
+    "3/9": [
+      "Y-BN",
+      "GN-Y"
+    ],
+    "C15,3/10": "location only",
+    "3/6": "control illustration only",
+    "2/37,7/75,2/36,15/2,31/31,31/10": "location only"
+  },
+  "source_conflicts": [
+    {
+      "id": "O103-C01",
+      "finding": "C1:25 GN-R versus p9/p102 W-SB; D5:9 W-SB agrees p102; p9 C1:29 GN-R is distinct. Do not silently fix label, merge with C1:29 or select actual conductor."
+    },
+    {
+      "id": "O103-C02",
+      "finding": "3/1 15I BL-R twice versus p6 physical BL-Y twice and p102 schematic BL-Y; 15R BL-R agrees. Keep 15I and15R distinct key-state paths. No actual wire identification from color alone."
+    },
+    {
+      "id": "O103-C03",
+      "finding": "11/5 location label present and 11/3 absent despite p102 F3 D5:9 supply. Physical position drawing is not internal wiring and cannot resolve F3/F5 or F12 taps."
+    },
+    {
+      "id": "O103-C04",
+      "finding": "D5:4 BL versus C1:8 BL-GN retained, both directly corroborated by p103 physical leaders. No intermediate lamp connector geometry or actual color transition proved."
+    }
+  ],
+  "cross_references": [
+    {
+      "page": 6,
+      "finding": "3/1 physical 15I BL-Y twice; separate key-state table."
+    },
+    {
+      "page": 9,
+      "finding": "C1:25 W-SB towing position9; C1:29 GN-R separate functions; other towing C1 labels agree."
+    },
+    {
+      "page": 19,
+      "finding": "C7 document reference; physical colors only here."
+    },
+    {
+      "page": 68,
+      "finding": "C166 reverse7/8; F12 taps not resolved."
+    },
+    {
+      "page": 86,
+      "finding": "Turn/hazard 49a Y and aliases; not a full contact matrix."
+    },
+    {
+      "page": 102,
+      "finding": "D5 10/10 colors, C1:25 and ignition 15I conflicts; F3 versus p103 location list, C166 reverse, 3/7, brake and direction switch evidence."
+    }
+  ],
+  "diagnostic_implications": [
+    "D5 preparation not proof of actual trailer socket; no load or connection approval.",
+    "C1:25 color conflict and ignition 15I/15R color conflict prevent wire selection solely by color. Do not merge separate nets.",
+    "Physical leader layout cannot establish internal contacts, connector orientation, branch impedance or monitor thresholds."
+  ],
+  "unresolved_items": [
+    "Actual D5 fitment, C1:25 and3/1:15I color discrepancies, F3/F5 panel relevance and F12 physical taps, C166/C15 physical orientation and transmission configuration.",
+    "Independent exhaustive segment coverage, ratings, actual continuity, bench and vehicle verification."
+  ]
+}
