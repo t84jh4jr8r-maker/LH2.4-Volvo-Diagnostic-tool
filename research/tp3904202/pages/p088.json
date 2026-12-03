@@ -1,0 +1,155 @@
+{
+  "schema_version": 2,
+  "record_id": "TP3904202-P088-R0",
+  "document": {
+    "id": "TP3904202",
+    "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
+    "printed_page": 88,
+    "pdf_page_1_based": 90
+  },
+  "runtime_changes": false,
+  "vehicle_connection_approved": false,
+  "next": {
+    "printed_page": 89
+  },
+  "status": {
+    "image": "CONFIRMED",
+    "scope": "SHARED_HORN_CIRCUIT_WITH_SRS_ALTERNATIVE",
+    "page_capture_closed": true,
+    "page_audit_complete": false,
+    "topology_approved": false,
+    "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
+    "audit_limit": "Source capture only; mandatory prior ledger disposition and original Python gate pending."
+  },
+  "topic": "Horn",
+  "source_locator": "Verified original PDF SHA-256, 173 pages, 33042916 bytes; printed88/PDF90/fitz89; 596x842pt. Full 3x; 6x crops (35,70,315,435),(235,85,530,460),(90,270,330,430),(95,485,510,805); 12x distribution crop (315,280,485,355).",
+  "depicted_state": {
+    "main": "Ignition key pointer at 0, battery R supply red to ignition30; downstream X supply not highlighted, both non-SRS horn buttons depicted open. Separate (SRS) four-contact illustration with R stub.",
+    "insets": [
+      {
+        "caption": "Horn sounding",
+        "finding": "Key pointer toward I; red active supply from battery via 15/1, 3/1 X, F15 upper bridge and F15 element to 2/4 terminal region and 3/12, C2:4, both horn Y leads and both offpage branches. Left non-SRS button drawn closed, right open. Negative return not red; SRS R stub not highlighted. No complete key-state/contact matrix, timing or measured voltage. Dashed 6/4 branch in main is retained as conditional despite solid red in inset."
+      }
+    ]
+  },
+  "nets": [
+    {
+      "id": "O88-01",
+      "path": "1/1 battery positive R→15/1 distribution (single block with two R outputs)→two 3/1:30 R feeds; battery negative heavy line to unnumbered ground symbol. No starter or generator conductors drawn; no ground point ID assigned."
+    },
+    {
+      "id": "O88-02",
+      "path": "3/1:X SB→11/16 upper printed1→explicit common supply bridge to11/15 upper printed1; F15 lower printed3 Y→2/4 bottom terminal region labeled 15 inside and 4 on diagonal external lead. F16 lower not connected to horn path; no F16 series fuse inference. p4 F15 document25A/F16 document30A, no rating printed p88."
+    },
+    {
+      "id": "O88-03",
+      "path": "F15:3 Y to common external point at 2/4:15, diagonal lead marked4 Y continues downward/left to 3/12:53a (numeric3 printed). 12x crop shows vertical F15 lead and diagonal outgoing conductor meet at same exterior terminal region; no internal wiper relay switching element depicted, preserve raw 15/4 notation as document terminal alias candidate; do not assume a series coil/contact. 3/12:53a/3 similarly depicted as common connection point to C2:4 Y, not a demonstrated internal switch conduction path."
+    },
+    {
+      "id": "O88-04",
+      "path": "3/12:53a/3 Y→C2:4 Y→circled junction with Y leads to 16/10 and16/11 separately plus solid Y offpage 6/1 and dashed Y offpage 6/4. Two separate horn feeds in parallel at positive junction; 6/1 and6/4 references not resolved into unseen motor circuits; actual 6/4 option scope and terminal not printed. No numeric horn terminals."
+    },
+    {
+      "id": "O88-05",
+      "path": "16/10 and16/11 negative BL-SB leads join second circled junction→C2:17 BL-SB→unnumbered circular contact/brush-like illustration→SB lead to top connection of non-SRS 3/37 wheel switch. Two horn contacts depicted parallel to unnumbered ground symbols, one left shown closed in horn sounding inset. Exact brush/slip contact design, fitted grounding hardware and current capacity not established."
+    },
+    {
+      "id": "O88-06",
+      "path": "Alternative 3/37 wheel diagram marked (SRS): separate R wire stub above left upper button to common depicted branch connecting four buttons (two upper and two lower) with individual ground symbols. R lead ends offpage without explicit join to C2:17/BL-SB/SB in this sheet; no SRS squib or airbag activation circuit identified. Do not assign R to horn return or connect/probe SRS harness on this basis. No automatic equivalence to non-SRS contact reel/ground route."
+    }
+  ],
+  "terminal_labels": {
+    "3/1": {
+      "30": [
+        "R",
+        "R"
+      ],
+      "X": "SB"
+    },
+    "11/15": {
+      "1": "X common supply bridge",
+      "3": "Y"
+    },
+    "11/16": {
+      "1": "SB X common supply bridge",
+      "lower": "not traced"
+    },
+    "2/4": {
+      "15/4": "Y external common terminal region, raw 15 inside/4 diagonal"
+    },
+    "3/12": {
+      "53a/3": "Y common terminal region"
+    },
+    "C2": {
+      "4": "Y",
+      "17": "BL-SB"
+    },
+    "16/10": [
+      "Y",
+      "BL-SB"
+    ],
+    "16/11": [
+      "Y",
+      "BL-SB"
+    ],
+    "6/1": "Y solid offpage",
+    "6/4": "Y dashed offpage",
+    "3/37 non-SRS": "SB common button feed via unnumbered contact; ground symbols",
+    "3/37 SRS": "R stub, separate four-button view"
+  },
+  "source_conflicts": [
+    {
+      "id": "O88-C01",
+      "finding": "2/4 p7 slot C windshield wiper intermittent relay; horn sheet shows only shared external 15/4 Y terminal region, not a dedicated horn relay or internal switched conduction. 3/12 53a/3 same external region; p89 and wash/wipe dedicated sheets required."
+    },
+    {
+      "id": "O88-C02",
+      "finding": "Main 6/4 branch dashed; horn sounding inset highlights both offpage branches solid red. Retain main conditionality, no universal installation or motor actuation inference."
+    },
+    {
+      "id": "O88-C03",
+      "finding": "Non-SRS BL-SB to unnumbered contact then SB to two buttons; SRS R stub separate with four buttons and no drawn join to C2:17. No physical SRS continuity or airbag circuit claim."
+    }
+  ],
+  "cross_references": [
+    {
+      "page": 4,
+      "finding": "3/1:X SB to11/16 upper1 and F14–16 common feed bus documented; p88 specifically F16 upper1→F15 upper1 bridge and F15 lower3 Y. p4 F15 25A/F16 30A document rating, not fitted. p88 only F15/F16 drawn."
+    },
+    {
+      "page": 5,
+      "finding": "F15 horn, windshield/headlight wash-wipe and power seat relay allocation; F16 HVAC, no F16 series feed to horn. Shared supply branch not proof every option installed."
+    },
+    {
+      "page": 7,
+      "finding": "2/4 slot C intermittent windshield wiper relay; p88 external 15/4 region does not demonstrate internal relay contact path."
+    },
+    {
+      "page": 11,
+      "finding": "EZK DI C2:4 Y Horn+, windshield wiper motor pos1, headlight wiper motor not USA/CDN; C2:17 BL-SB Horn-. p88 explicit parallel Y/BL-SB horn network corroborates target-profile table. p10 REX and p11 diesel columns excluded as target evidence."
+    },
+    {
+      "page": 40,
+      "finding": "15/1 single distribution block, two separate R feeds to ignition30 consistent with battery supply architecture, no conductor gauge or loaded drop."
+    },
+    {
+      "page": 87,
+      "finding": "Prior 15/1 repeated location labels not proof of two units; p88 single block drawn with two outputs, does not verify actual physical unit count or internal taps."
+    }
+  ],
+  "diagnostic_implications": [
+    "Conditional X supply loss or F15 open could affect both horns and shared documented wash/wipe feed; F16 loss alone not sufficient to infer horn supply interruption. Differentiate common upstream X supply vs individual F15 and downstream return, not a proven fault rule.",
+    "Two horn loads share positive and switched negative branches; single horn failure vs both failure offers conditional isolation of local vs shared path, no current/threshold specification or approved measurement.",
+    "Do not treat SB X feed as ground because of color; C2:17 BL-SB is switched horn return, not verified constant ground. No SRS wiring instrumentation or approval.",
+    "F15 and horn/wiper common feed disturbance is not proof of LH/EZK engine shutdown; no measured common supply impedance or AW inhibitor relation."
+  ],
+  "unresolved_items": [
+    "2/4 15/4 and 3/12 53a/3 raw aliases and exact external branch/connector orientation; p89 and wash/wipe dedicated diagrams; internal switching and actual hardware unverified.",
+    "6/1 and dashed 6/4 offpage function, terminal and market option scope; SRS vs non-SRS exact horn return, unnumbered brush/contact and ground point identification; no airbag interface inference.",
+    "X contact state outside illustrated 0/I, installed fuse/tap continuity and current, horn electrical ratings and transients, independent segment audit, bench/vehicle approval."
+  ],
+  "deferred_reaudit": {
+    "status": "PENDING",
+    "gate_execution": "Not executed; no sequential completion claim."
+  }
+}
