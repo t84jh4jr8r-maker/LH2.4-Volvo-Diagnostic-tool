@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "id": "TP3904202-CLOSURE-AUDIT-075-C",
+  "base_commit": "31cc278c52a8c559b64ef2b23e437e8a4ec82cb6",
+  "document": {
+    "id": "TP3904202",
+    "sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
+    "physical_pages": 173,
+    "printed_offset": 2
+  },
+  "scope": "Targeted original raster reinspection of p11,22,34,40,98,99,114,115 with 7x crops of OBD connector; p98/99/114/115 lookahead only. Sequential next 76.",
+  "runtime_changes": false,
+  "vehicle_connection_approved": false,
+  "findings": [
+    {
+      "id": "P011-D04",
+      "decision": "RESOLVED_DOCUMENT",
+      "source_pages": [
+        11,
+        22,
+        34,
+        98,
+        99
+      ],
+      "locator": "p98 17/11 A/B full connector schematic; p99 C2 panel and module illustrations; p11 C2 rows11/12/23/25/28; p22 LH12; p34 EZK1",
+      "finding": "OBD A2 connects LH4/23:12 via C2:25 and NA C3:24 GN-W or FT/GT C3:6 GN-GR (p98 dashed variants). A6 Y-R to EZK4/10:1. A4 BL via C2:28 is switched supply branch; A8 SB to 31/2. Other drawn connections: A3 BL-P via C2:12/C155:7 to 4/16:31; B2 Y to cruise4/3:14; B5 GR-OR via C2:11/C11:3 to 4/9:29; B6 BL-W via C2:23/C157:4/C158:4 to 4/29A:4, branch to 17/14 GN as shown. A5 4/42 and alternate A2 4/25 are out-of-scope ignition/fuel-system profiles, not target assignments. C2:26/28/29/37 ICM links corroborated in p34 (EZK3/6/17/4).",
+      "limits": "Document endpoint scope closed; actual pin orientation, population, communication protocol, drive direction, timing, input impedance and electrical behavior not verified. C2:25 p99 GN-R vs p98 GN-GR turbo color difference registered separately. Existing P022-D08/P034-D05 and new residual gate retain electrical validation. No protocol inferred."
+    },
+    {
+      "id": "P014-D01",
+      "decision": "RESOLVED_DOCUMENT",
+      "source_pages": [
+        22,
+        34,
+        114,
+        115
+      ],
+      "locator": "p22/p34 7/16 dual-element symbol; p114 7/7 and 5/1A:7/8; p115 C51 and C2 panels",
+      "finding": "Engine management ECT7/16 has two distinct drawn elements with common case earth: pin1 GR-W via C54:4 to LH13 and pin2 R-SB via C51:7 to EZK2. Separate cluster ECT7/7 pin1 Y-W via C51:1/C2:20 to 5/1A:8; pin2 Y-SB via C51:8/C2:21 to 5/1A:7. No merging of sensors or their returns. p115 physically illustrates separate C51:1 and :8 wires.",
+      "limits": "Identity/endpoints resolved on paper only. Actual sensor part, resistance-temperature curves, pullups, case-ground impedance, accuracy and input-loading remain in P011-D02 and new residual ECT gate. Not a physical closure."
+    },
+    {
+      "id": "P022-D08",
+      "decision": "DOCUMENT_SUBCLAIM_RESOLVED",
+      "source_pages": [
+        22,
+        34,
+        98,
+        114
+      ],
+      "locator": "p34 EZK3/C2:26 and p22 LH22/C3:11 branch; p114 5/1C:9 and E connector table; p98 A2/A6",
+      "finding": "EZK3 BN-W via C2:26 branches to 5/1C:9 and via C3:11 to LH22. p114 lists both control-module endpoints on C:9; this is not tachometer A:6 (coil1 R-W in p34). LH12 and EZK1 diagnostic pins go to distinct A2 and A6. E cluster speed-derived branch listed separately for cruise/ECC/OD/MFI. Circuit connectivity only, not proof of payload or protocol.",
+      "limits": "Signal semantic, timing, waveform, input loading and module-specific behavior remain unresolved."
+    },
+    {
+      "id": "P034-D05",
+      "decision": "DOCUMENT_SUBCLAIM_RESOLVED",
+      "source_pages": [
+        22,
+        34,
+        114
+      ],
+      "locator": "p34 EZK3/4/8/17 and left interconnect; p114 C:9",
+      "finding": "Four connections: EZK3↔LH22 BN-W through C2:26/C3:11 with C:9 branch; EZK4↔LH28 GR-R through C2:37/C3:19; EZK17↔LH1 Y-GR through C2:29/C3:18; EZK8↔LH25 Y through C50:7/C55:2. Preserve raw arrows in p34; no new electrical direction/semantic assertion. C:9 not coil tachometer A:6.",
+      "limits": "Do not infer logic levels, payload, protocol, timing or input impedance; no runtime implementation."
+    },
+    {
+      "id": "P011-D03",
+      "decision": "DOCUMENT_SUBCLAIM_RESOLVED",
+      "source_pages": [
+        11,
+        34,
+        40,
+        114
+      ],
+      "locator": "p11 C2 rows1/22/24/27/28, p34 coil/amplifier, p40 D+, p114 C:16",
+      "finding": "C2:22 R is generator D+ via C51:4 to cluster C:16 per p40 and p114. C2:27 R-W is shared coil1/amplifier1/tachometer A:6 circuit per p34. C2:28 BL is shared switched feed to EZK6/amplifier4/OBD A4, not coil1. C2:1 starter50 and :24 service socket distinct in p11; previous p42/43 evidence retains inhibitor distinction.",
+      "limits": "D+ p41 color conflict, actual rotation, transient voltages and safe front-end remain open."
+    },
+    {
+      "id": "P040-D02",
+      "decision": "DOCUMENT_PROFILE_PREFERRED_CONFLICT_RETAINED",
+      "source_pages": [
+        11,
+        40,
+        114
+      ],
+      "locator": "p11 C2:22 row; p40 generator D+ R path; p114 5/1C:16 Generator D+ (R)",
+      "finding": "Three independent diagram/table locations support R wire document candidate via C51:4/C2:22 to cluster C:16. D+ and D- distinct; p40 D- BL to 31/26. Existing p41 BL label ambiguity not erased. No diesel W/R-W path transferred to B230.",
+      "limits": "Physical terminal orientation, fitted color, regulator behavior, excitation current and transient specifications remain open."
+    },
+    {
+      "id": "P012-D01",
+      "decision": "DOCUMENT_PROFILE_PREFERRED_CONFLICT_RETAINED",
+      "source_pages": [
+        22
+      ],
+      "locator": "p22 upper 2/23 relay pins1/2/3/4 and lower 2/12 pins1/2/3/4; C3:7/9",
+      "finding": "p22 NA schematic independently shows C3:7 BN at battery positive distribution node/F1, C3:9 BL-Y connected to fuel relay 2/23:2 and LH9/MAF5. RSR2 and RSR4 are R battery-fed branches; RSR3 GN-R load output, RSR1 control. Do not join BL-Y switched node to battery B+ based on conflicting p12 table. Use separate net identifiers in document candidate.",
+      "limits": "p12 conflicting labels retained, actual relay pinout/current and physical net continuity not resolved."
+    }
+  ],
+  "new_issues": [
+    {
+      "id": "P075-C-D01",
+      "origin_page": 11,
+      "issue": "OBD C2:25 turbo wire color p98 GN-GR vs p99 GN-R; NA GN-W remains separately shown",
+      "status": "CONFLICT",
+      "trigger_pages": [
+        98,
+        99
+      ],
+      "watch_terms": [
+        "C2:25",
+        "17/11"
+      ],
+      "external_triggers": [
+        "VEHICLE",
+        "FINAL_TOPOLOGY"
+      ],
+      "requirement": "Preserve exact color text; determine fitted wire using original physical harness or applicable OEM correction, not color-only mapping."
+    },
+    {
+      "id": "P075-C-D02",
+      "origin_page": 11,
+      "issue": "OBD A/B actual fitted sockets, line voltage, waveform, loading and diagnostic protocol",
+      "status": "OPEN",
+      "trigger_pages": [
+        98,
+        99
+      ],
+      "watch_terms": [
+        "17/11",
+        "OBD"
+      ],
+      "external_triggers": [
+        "OEM_SPEC",
+        "BENCH",
+        "VEHICLE"
+      ],
+      "requirement": "Verify module-specific electrical and protocol specifications, passive front-end and physical population before implementation; no active drive or hookup approval. Residual of document-only closure P011-D04."
+    },
+    {
+      "id": "P075-C-D03",
+      "origin_page": 14,
+      "issue": "Engine-management ECT 7/16 dual element characteristics and distinct cluster ECT7/7 electrical validation",
+      "status": "OPEN",
+      "trigger_pages": [
+        114,
+        115
+      ],
+      "watch_terms": [
+        "7/16",
+        "7/7",
+        "ECT"
+      ],
+      "external_triggers": [
+        "OEM_SPEC",
+        "BENCH",
+        "VEHICLE"
+      ],
+      "requirement": "Verify target part numbers, R-T curves, individual bias circuits, common case ground, unpowered and fault behavior, loading and accuracy. Residual of document-only closure P014-D01."
+    }
+  ]
+}
