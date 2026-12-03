@@ -16,10 +16,10 @@
     "image": "CONFIRMED",
     "scope": "SHARED_HORN_PHYSICAL_ILLUSTRATIONS_WITH_SRS_ALTERNATIVE",
     "page_capture_closed": true,
-    "page_audit_complete": false,
+    "page_audit_complete": true,
     "topology_approved": false,
     "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
-    "audit_limit": "Document capture and mandatory review recorded; original Python gate pending. Actual fitment, independent exhaustive coverage and topology not approved."
+    "audit_limit": "Document capture and mandatory review completed. Actual fitted market and equipment, physical/electrical validation, independent exhaustive coverage and topology remain unapproved."
   },
   "topic": "Horn physical illustrations",
   "source_locator": "Original PDF SHA-256 verified; 173 pages; printed89/PDF91/fitz90, 596x842 pt. Full 3x and four 6x crops (25,55,330,425),(280,55,585,425),(25,400,330,820),(280,400,585,820); p88 original image revisited.",
@@ -167,6 +167,15 @@
     "new_items": 2,
     "pending": 0,
     "origin_review_commit": "cb6b5bb7fa60b530437ef87a422d2f6bc08d77c8",
-    "gate_execution": "Original Python gate not yet executed; completion pending."
+    "gate_execution": "Original Python review_gate.py --self-test and 89 --check passed on exact checkout; 47 due entries (8 partial, 39 no new evidence), prior 235 entries and 3335 reviews preserved, 8 origin links verified, prior p88 baseline gate rechecked. Cumulative regression queue remains separate: 2085 candidate reviews across 55 pages; p87 R2 has 83, p88 R1 has 51, p89 zero.",
+    "ledger_commit": "825dc8b969ba0101a3d4803a7e8eac977104c59c",
+    "gate_execution_evidence": {
+      "checkout_commit": "0de0d69eca3fce401d4bd592a9ea37caae100b7f",
+      "workflow_run_id": 47086949805,
+      "job_id": 144185456093,
+      "result": "success",
+      "url": "https://github.com/t84jh4jr8r-maker/LH2.4-Volvo-Diagnostic-tool/actions/runs/47086949805/job/144185456093",
+      "ledger_blob": "68a4dfa39092cbcf5cb0487910e7d0931963de61"
+    }
   }
 }
