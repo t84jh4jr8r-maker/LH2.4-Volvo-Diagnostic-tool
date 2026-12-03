@@ -15,11 +15,62 @@
   "status": {
     "image": "CONFIRMED",
     "scope": "COMBINED_INSTRUMENT_PHYSICAL_ILLUSTRATIONS_SHARED_B230",
-    "page_capture_closed": false,
-    "page_audit_complete": false,
+    "page_capture_closed": true,
+    "page_audit_complete": true,
     "topology_approved": false,
     "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
-    "audit_limit": "126 R0 reviews integrated, 27 origin pages annotated, 5 new deferred items; original Python gate pending. Independent exhaustive and installed topology/electrical verification not approved."
+    "audit_limit": "Original Python source gate passed at fixed snapshot; 126 candidates and prior evidence preservation validated. Independent exhaustive topology, electrical ratings and fitment unapproved. 1314 separate regression candidates across 27 amended origins, including 143 for p114 revision; no blanket inheritance.",
+    "final_source_gate": {
+      "source_revision": "TP3904202-P115-R0",
+      "checkout_commit": "76bddede0e6feb3d0f1c381086a5c0ddd267a1f6",
+      "ledger_blob": "2d038d7eb4e02e9356223f706f33146564bb92b4",
+      "gate_blob": "bd6662a6b9981314161321bb96382b3c562e2af2",
+      "pending_reviews": 0,
+      "workflow_run_id": 47169585417,
+      "job_id": 144478940337,
+      "review_counts": {
+        "PARTIAL_EVIDENCE": 49,
+        "NO_NEW_EVIDENCE": 77
+      },
+      "new_items": 5,
+      "origin_review_commits": [
+        "dc1966d2a8dd3e9026e1ba0f7994a18f50b5cd87",
+        "eb7a7773561bec50d66edceed118888f71df27a3"
+      ],
+      "prior_revision_regression": {
+        "scope": "27 amended origin pages; separate source-revision debt, not circuit defect count",
+        "counts": {
+          "5": 7,
+          "8": 9,
+          "9": 13,
+          "10": 7,
+          "11": 14,
+          "12": 25,
+          "14": 15,
+          "19": 13,
+          "20": 32,
+          "21": 23,
+          "30": 32,
+          "41": 34,
+          "46": 39,
+          "58": 60,
+          "70": 14,
+          "76": 46,
+          "78": 93,
+          "87": 96,
+          "104": 87,
+          "105": 70,
+          "107": 80,
+          "108": 93,
+          "109": 88,
+          "110": 45,
+          "111": 57,
+          "112": 79,
+          "114": 143
+        },
+        "total": 1314
+      }
+    }
   },
   "topic": "Combined instrument — physical illustrations (p114 counterpart)",
   "source_locator": "Original PDF SHA256 verified, 173 pages, p115/PDF117/fitz116, 596x842pt. Whole 2.5x and four overlapping 5x quadrant images inspected.",
@@ -363,8 +414,8 @@
     "ledger_reviews": 5810,
     "canonical_ledger_changed": true,
     "origin_pages_changed": true,
-    "candidate_detection": "126 R0 JS candidates individually recorded; original Python gate pending",
-    "original_python_115_check": "NOT_RUN",
+    "candidate_detection": "Original Python gate returned zero on integrated R0 snapshot; 126 reviews linked and preserved.",
+    "original_python_115_check": "PASS on pinned 76bddede0e6feb3d0f1c381086a5c0ddd267a1f6",
     "pending_candidates": [],
     "source_revision": "TP3904202-P115-R0",
     "review_audit_commit": "80b372e45e6c07ad39cd6506812c7d7d5a42c526",
