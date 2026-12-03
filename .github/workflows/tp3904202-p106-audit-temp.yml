@@ -1,0 +1,78 @@
+name: TP3904202 p106 original gate
+on:
+  push:
+    branches: [research/tp3904202-page-audit]
+    paths: ['.github/workflows/tp3904202-p106-audit-temp.yml']
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: bfc14d3dfdf0ee7daf3ac0eff55cd1118a9c6216
+          fetch-depth: 0
+      - name: Original gate and evidence preservation
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = "bfc14d3dfdf0ee7daf3ac0eff55cd1118a9c6216"
+          test "$(git rev-parse HEAD:research/tp3904202/review_gate.py)" = "bd6662a6b9981314161321bb96382b3c562e2af2"
+          git merge-base --is-ancestor 8c67b18c106d873ab4492ac6aec2faa26f207f3d HEAD
+          python research/tp3904202/review_gate.py --self-test
+          python research/tp3904202/review_gate.py 106 --check
+          python - <<'PY'
+          import json,subprocess,pathlib,collections,sys
+          root=pathlib.Path("research/tp3904202")
+          base="8c67b18c106d873ab4492ac6aec2faa26f207f3d"
+          def read(rev,p): return json.loads(subprocess.check_output(["git","show",f"{rev}:{p}"]))
+          old=read(base,root/"deferred_review.json")
+          new=json.loads((root/"deferred_review.json").read_text())
+          entries={e["id"]:e for e in new["entries"]}
+          assert len(old["entries"])==273 and len(entries)==276
+          assert len(new["entries"])==len(entries)
+          for e in old["entries"]:
+              n=entries[e["id"]]
+              assert all(n[k]==v for k,v in e.items() if k not in ("reviews","status")),e["id"]
+              assert n["reviews"][:len(e["reviews"])]==e["reviews"],e["id"]
+          rs=[(e,r) for e in new["entries"] for r in e["reviews"] if r["source_page"]==106]
+          assert len(rs)==74 and len({e["id"] for e,r in rs})==74
+          counts=collections.Counter(r["outcome"] for e,r in rs)
+          assert counts=={"NO_NEW_EVIDENCE":40,"PARTIAL_EVIDENCE":31,"CONFLICT":3},counts
+          for e,r in rs:
+              if r["outcome"]=="NO_NEW_EVIDENCE": continue
+              path=root/"pages"/f'p{e["origin_page"]:03}.json'
+              origin=read(r["origin_review_commit"],path)
+              assert any(x["id"]==e["id"] and x["source_page"]==106 and x["source_revision"]==r["source_revision"] and x["outcome"]==r["outcome"] and x["finding"]==r["rationale"] and x["evidence_locator"]==r["evidence_locator"] for x in origin["deferred_reaudit"]),e["id"]
+          paths=subprocess.check_output(["git","diff","--name-only",base,"HEAD"],text=True).splitlines()
+          for p in paths:
+              if p.startswith(str(root/"pages")) and not p.endswith("p106.json"):
+                  a=read(base,p); b=json.loads(pathlib.Path(p).read_text())
+                  for k,v in a.items():
+                      if k not in ("record_id","deferred_reaudit","deferred_reaudit_prior_summary","deferred_reaudit_prior_summary_history"):
+                          assert b[k]==v,(p,k)
+                  if isinstance(a.get("deferred_reaudit"),list):
+                      assert b["deferred_reaudit"][:len(a["deferred_reaudit"])]==a["deferred_reaudit"],p
+                  elif isinstance(a.get("deferred_reaudit"),dict):
+                      assert b["deferred_reaudit_prior_summary"]==a["deferred_reaudit"],p
+          p=json.loads((root/"pages/p106.json").read_text())
+          assert len(p["nets"])==7 and len(p["source_conflicts"])==2
+          assert p["terminal_labels"]["7/75"]["5/S"]=="Y-SB USA/CDN output"
+          assert p["terminal_labels"]["7/75"]["10/54L"]=="Y-R EU/OS left+extra"
+          assert p["vehicle_connection_approved"] is False and p["runtime_changes"] is False
+          assert any(r["source_page"]==106 and r["outcome"]=="PARTIAL_EVIDENCE" for r in entries["P104-D05"]["reviews"])
+          assert entries["P104-D05"]["status"] not in ("RESOLVED","CLOSED")
+          sys.path.insert(0,str(root))
+          import review_gate as g
+          assert not g.queue(old,read(base,root/"pages/p105.json"),105)
+          print("PRIOR P105 BASELINE PASS; 273 entries and 4529 reviews preserved; 34 origin links verified",counts)
+          backlog=[]
+          for f in sorted((root/"pages").glob("p*.json")):
+              page=json.loads(f.read_text()); n=page["document"]["printed_page"]
+              if n<=106:
+                  pending=g.queue(new,page,n)
+                  if pending: backlog.append((n,len(pending)))
+          print("Cumulative regression candidate queue:",sum(c for n,c in backlog),"across",len(backlog),"pages")
+          print("Ledger blob",subprocess.check_output(["git","rev-parse","HEAD:research/tp3904202/deferred_review.json"],text=True).strip())
+          PY
