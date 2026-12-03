@@ -16,10 +16,10 @@
     "image": "CONFIRMED",
     "scope": "TAILGATE_WASH_WIPE_ESTATE_PHYSICAL_ILLUSTRATIONS",
     "page_capture_closed": true,
-    "page_audit_complete": false,
+    "page_audit_complete": true,
     "topology_approved": false,
     "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
-    "audit_limit": "Document capture recorded; mandatory review and original Python gate pending. Actual fitted estate equipment, connector orientation, electrical validation and independent exhaustive coverage not approved."
+    "audit_limit": "Document capture and mandatory review completed. Actual fitted estate/market/engine equipment, physical/electrical validation, independent exhaustive coverage and topology remain unapproved."
   },
   "topic": "Tailgate wash/wipe physical illustrations",
   "source_locator": "Original PDF SHA-256 and 173 pages verified; printed95/PDF97/fitz96, 596x842pt; full 3x and 6x crops (45,50,405,335),(395,50,585,365),(40,380,580,660),(45,665,580,815),(425,525,580,665).",
@@ -223,6 +223,15 @@
     "no_new_evidence": 72,
     "new_items": 2,
     "ledger_commit": "2637b6c3a3a90b57ad5d504f23baecb37436be07",
-    "gate_execution": "Original Python gate execution pending; no approval."
+    "gate_execution": "Original Python review_gate.py --self-test (6 assertions) and 95 --check passed on exact checkout; 83 mandatory reviews (11 partial,72 no new evidence), prior 249 entries and 3695 reviews preserved, 11 origin links verified, p94 baseline gate rechecked. Separate cumulative regression queue: 2398 candidates across 60 pages; p87 83,p88 60,p89 47,p90 65,p91 54,p92 56,p93 zero,p94 79 after revision,p95 zero.",
+    "pending": 0,
+    "gate_execution_evidence": {
+      "checkout_commit": "c8e043f4b885a3d5cf916273c19d200a9fa8e571",
+      "workflow_run_id": 47100514585,
+      "job_id": 144232722196,
+      "result": "success",
+      "url": "https://github.com/t84jh4jr8r-maker/LH2.4-Volvo-Diagnostic-tool/actions/runs/47100514585/job/144232722196",
+      "ledger_blob": "4da5ed6057f0fecaa6b493d037541bf785e65f1b"
+    }
   }
 }
