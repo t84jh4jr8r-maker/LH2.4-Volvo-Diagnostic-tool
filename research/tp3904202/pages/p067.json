@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "record_id": "TP3904202-P067-R0",
+  "record_id": "TP3904202-P067-R1",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -100,5 +100,15 @@
   "source_limit": "Physical illustrations corroborate pin5 third output and component IDs, not actual fitment, orientation, electrical ratings or continuity.",
   "unresolved_items": [
     "Installed 7/75 variant and part number, actual extra lamp and towing configuration, body connector orientation/continuity."
+  ],
+  "deferred_reaudit": [
+    {
+      "id": "P067-D01",
+      "source_page": 104,
+      "source_revision": "TP3904202-P104-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "p104 lower explicit10/54L Y-R confirms left role but p67 raw10/54 preserved. No C22/C24/C25/C27 or specific North American physical housing/fitment.",
+      "evidence_locator": "printed p104 original upper schematic and lower pin legend; P067-D01 comparison"
+    }
   ]
 }
