@@ -33,7 +33,7 @@
     },
     {
       "id": "FG03",
-      "path": "GR-R highlighted branch from 11/2 region through 11/7:1 to :2 then 2/2:1/30; 11/7:3 shown without attached wire in this view. Exact fuse/tap numbers in 11/2 require physical companion and p4/p5 comparison."
+      "path": "GR-R highlighted branch from distribution region through F7 (11/7):1 to :2 then 2/2:1/30; :3 drawn without external lead. 11/2 (F2) adjacent drawn feed is not evidence F2 is upstream of F7. p4 F7 region-dependent source paths and p5 front/rear foglight function corroborate load association. Exact upstream tap mapping retained for companion review."
     },
     {
       "id": "FG04",
@@ -132,11 +132,26 @@
   ],
   "unresolved_items": [
     "3/7 full state matrix and 2/2/2/37/2/50 physical cavity orientation, suppression polarity, load ratings and timing.",
-    "11/2 exact fuse element/tap and 11/7 physical connector/terminal identity; p79/p4/p5 comparison.",
+    "F7 upstream supply tap and F2 relationship, physical terminal mapping and installed rating; no F2→F7 series claim.",
     "C1:15, C2:8, C3:13, D5:2 physical continuity, sedan/estate fitment, actual lamp power and ground drops.",
-    "Independent exhaustive segment validation, bench and vehicle verification; no safe input approval."
+    "Independent exhaustive segment validation, bench and vehicle verification; no safe input approval.",
+    "p79 preliminary physical companion conflict: 2/34, 2/49 vs p78 2/2, and 3/7:6 Y vs W-SB; do not auto-correct or merge profiles."
   ],
   "deferred_reaudit": {
     "pending": "NOT_YET_EXECUTED"
-  }
+  },
+  "cross_references": [
+    {
+      "page": 4,
+      "finding": "F7 has region-dependent GR-R supply paths; F17–22 distribution shown. No new fuse rating inferred from p78."
+    },
+    {
+      "page": 5,
+      "finding": "F7 front foglights and rear foglights except USA/Canada; F22 European front foglight relay; F19 USA/CDN front foglight relay; F18 Japan/Taiwan/Saudi front fog lights; F25 rear foglights USA/Canada/Japan or Nordic/NL/B disconnectable low beam. Do not conflate market-specific circuits."
+    },
+    {
+      "page": 79,
+      "finding": "LOOKAHEAD ONLY: distribution illustration labels 2/34 and 2/49, not schematic 2/2; 3/7:6 Y versus p78 W-SB and :5 two GR leads. Separate documentation conflict; full p79 sequential audit still required."
+    }
+  ]
 }
