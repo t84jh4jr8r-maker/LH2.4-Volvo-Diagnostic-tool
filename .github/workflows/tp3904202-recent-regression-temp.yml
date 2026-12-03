@@ -1,0 +1,26 @@
+name: TP3904202 recent revision regression gate
+on:
+  push:
+    branches:
+      - research/tp3904202-p109-p113-integration
+    paths:
+      - '.github/workflows/tp3904202-recent-regression-temp.yml'
+permissions:
+  contents: write
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 0
+      - name: Verify current p107–113 revision gates
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD^)" = f4c689a4845f66a2f17c2222090cb6b7d3a0a041
+          python research/tp3904202/staging/revalidate_p107_p113_once.py
+          git diff --exit-code
+          git fetch origin refs/heads/research/tp3904202-p109-p113-integration
+          test "$(git rev-parse FETCH_HEAD)" = "${GITHUB_SHA}"
+          git push origin HEAD:refs/heads/research/tp3904202-p109-p113-integration
