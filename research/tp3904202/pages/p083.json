@@ -15,11 +15,11 @@
   "status": {
     "image": "CONFIRMED",
     "scope": "SHARED_FOGLIGHTS_USA_CANADA_PHYSICAL_COMPARISON_ONLY",
-    "page_capture_closed": false,
-    "page_audit_complete": false,
+    "page_capture_closed": true,
+    "page_audit_complete": true,
     "topology_approved": false,
     "target": "NORTH_AMERICAN_COMPARISON_NOT_KOREAN_DEFAULT",
-    "audit_limit": "Full image and six overlapping enlarged regions plus bottom strip inspected. Mandatory review and original gate pending."
+    "audit_limit": "Document capture and mandatory review completed. Actual fitted market, physical/electrical validation, independent exhaustive coverage and topology remain unapproved."
   },
   "topic": "Foglights, USA, Canada — companion physical illustrations following p82 (no independent heading on p83)",
   "source_locator": "Original PDF SHA-256 verified, 173 pages, printed83/PDF85/fitz84, 596x842 points. Full 3x; 6x crops (50,65,310,445),(300,65,565,445),(50,435,335,780),(320,435,565,780),(210,615,425,780),(300,65,565,250); 7x bottom (45,670,570,810).",
@@ -237,9 +237,17 @@
     "partial_evidence": 18,
     "no_new_evidence": 81,
     "new_items": 1,
-    "pending": "PYTHON_GATE_PENDING",
+    "pending": 0,
     "origin_review_commit": "0b0dcd630da935b8d3e6cd28d7f81d634618c96d",
     "ledger_commit": "a643d7438abf03c3090faaa1c818f151f3935fae",
-    "gate_execution": "Original Python gate pending on exact checkout."
+    "gate_execution": "Original Python review_gate.py --self-test and 83 --check passed on exact checkout; prior ledger 225 entries and 2871 reviews preserved; 10 prior pages preserve raw sources; 18 exact origin links verified. Prior baseline p82 gate independently rechecked; regression queue separate and not cleared.",
+    "gate_execution_evidence": {
+      "checkout_commit": "f59c63b53bf6ecffe141584780b4e8593d1fc31b",
+      "workflow_run_id": 47071493464,
+      "job_id": 144131793422,
+      "result": "success",
+      "url": "https://github.com/t84jh4jr8r-maker/LH2.4-Volvo-Diagnostic-tool/actions/runs/47071493464/job/144131793422",
+      "ledger_blob": "66f4232b2491142ba6da0208047030315d138b68"
+    }
   }
 }
