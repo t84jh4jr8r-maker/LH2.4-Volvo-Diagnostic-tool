@@ -15,11 +15,11 @@
   "status": {
     "image": "CONFIRMED",
     "scope": "SHARED_FOGLIGHTS_NAMED_MARKET_PHYSICAL_ILLUSTRATIONS",
-    "page_capture_closed": false,
-    "page_audit_complete": false,
+    "page_capture_closed": true,
+    "page_audit_complete": true,
     "topology_approved": false,
     "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
-    "audit_limit": "Full page and overlapping enlarged regions inspected. Mandatory ledger review, origin revisions and final Python gate not yet complete; not an approved checkpoint."
+    "audit_limit": "Document capture and mandatory review completed. Actual fitted market, source conflicts, physical and electrical validation, independent exhaustive coverage and topology remain unapproved."
   },
   "topic": "Foglights physical illustrations following p80 Japan, Saudi Arabia, Taiwan and Overseas",
   "source_locator": "Exact PDF 33042916 bytes, SHA-256 verified, 173 pages; printed81/PDF83/fitz82. Full 3x and overlapping 5x regions (65,75,302,440), (290,75,560,440), (65,435,330,765), (320,435,560,765); 9x switch crop (208,630,422,765) and distribution crop (300,75,555,245), PDF point coordinates. Actual page contains no independent market heading; attribution is by preceding p80.",
@@ -236,8 +236,17 @@
     "partial_evidence": 13,
     "no_new_evidence": 87,
     "new_items": 2,
-    "pending": "PYTHON_GATE_PENDING",
+    "pending": 0,
     "origin_review_commit": "a6cbd253d1b80da6b45a2caf70967143fd412fd5",
-    "gate_execution": "Original Python gate pending on exact commit; page remains open."
+    "gate_execution": "Original Python review_gate.py --self-test and 81 --check passed on exact checkout; prior ledger 221 entries and 2667 reviews preserved, 7 prior pages preserve raw sources, 13 exact origin links verified. Prior-page regression queue separate and not cleared.",
+    "ledger_commit": "cb686d7af332ade15879a5b71d10f4853a0ee213",
+    "gate_execution_evidence": {
+      "checkout_commit": "cb0a8d9ccee435c8883f0c58b7de8fad68b021ad",
+      "workflow_run_id": 47065010690,
+      "job_id": 144109650657,
+      "result": "success",
+      "url": "https://github.com/t84jh4jr8r-maker/LH2.4-Volvo-Diagnostic-tool/actions/runs/47065010690/job/144109650657",
+      "ledger_blob": "c7c732227bb51387941b837897bacfeb5560ea85"
+    }
   }
 }
