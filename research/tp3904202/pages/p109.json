@@ -19,7 +19,23 @@
     "page_audit_complete": false,
     "topology_approved": false,
     "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
-    "audit_limit": "Local source capture only. p108 audit not yet closed at last remote read; full ledger review, original Python gate and remote publication pending. No independent exhaustive coverage, physical/electrical verification or installed topology approval."
+    "audit_limit": "Owner authorized continuation. R0 source snapshot passed unchanged original gate after all 86 reviews were recorded and 34 origin links verified. R1 includes later p110 evidence; current revision queue 87 remains separate and is not approved. Actual fitment, independent exhaustive topology and all electrical/physical validation remain unapproved.",
+    "prior_source_gate": {
+      "workflow_run_id": 47156327984,
+      "job_id": 144431237793,
+      "url": "https://github.com/t84jh4jr8r-maker/LH2.4-Volvo-Diagnostic-tool/actions/runs/47156327984/job/144431237793",
+      "gate_blob": "bd6662a6b9981314161321bb96382b3c562e2af2",
+      "self_test": "6/6",
+      "pending_reviews": 0,
+      "source_revision": "TP3904202-P109-R0",
+      "checkout_commit": "9f64230a81ed47ab394568ffc66944f7c8df88bd",
+      "ledger_blob": "2ac3942db0ef4ce531790c097d4ac4931c70748c",
+      "reviews": 86,
+      "partial": 34,
+      "no_new": 52,
+      "new_items": 3
+    },
+    "current_revision_pending": 87
   },
   "topic": "Bulb malfunction indicator with brake monitor — physical illustrations (heading inherited from facing schematic p108)",
   "source_locator": "Exact original PDF SHA and 173 pages verified; printed109/PDF111/fitz110,596x842pt. Whole page render 2.5x; 6x crops (50,55,290,240),(300,55,410,245),(420,55,578,365),(215,247,350,360),(395,505,575,805),(45,655,386,805).",
