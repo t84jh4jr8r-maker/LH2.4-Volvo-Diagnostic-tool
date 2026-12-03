@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "record_id": "TP3904202-P104-R0",
+  "record_id": "TP3904202-P104-R1",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -164,7 +164,41 @@
     "Warning output electrical behavior, winding construction, threshold/timing, bulb wattage, LED compatibility, failure discrimination and safe input loading.",
     "31/31 and2/4 shared ground physical geometry and impedance, 5/1 connector viewing side and actual continuity; independent exhaustive topology audit."
   ],
-  "deferred_reaudit": {
+  "deferred_reaudit": [
+    {
+      "id": "P104-D01",
+      "source_page": 105,
+      "source_revision": "TP3904202-P105-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "Round 7/75 housing and K/1,31/8 labels identified in central unit; no3/4/5 labels or actual part number. Generic and variant-specific pin5 functions remain separate.",
+      "evidence_locator": "printed p105 physical panels; P104-D01 comparison"
+    },
+    {
+      "id": "P104-D02",
+      "source_page": 105,
+      "source_revision": "TP3904202-P105-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "10/88 pictogram, cluster C:15 BL-Y, module K/1 BL-Y and31/8 SB physical labels corroborated; no actual sensing threshold, timing, contact or bulb-fault behavior.",
+      "evidence_locator": "printed p105 physical panels; P104-D02 comparison"
+    },
+    {
+      "id": "P104-D03",
+      "source_page": 105,
+      "source_revision": "TP3904202-P105-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "Physical D:4 BL-R and C:15 BL-Y on different cluster connectors, K/1 BL-Y and31/8 SB, 2/4:31/1 SB,SB, underside31/31 and31/10 body attachment corroborate p104; actual continuity, orientation, impedance and safety unverified.",
+      "evidence_locator": "printed p105 physical panels; P104-D03 comparison"
+    },
+    {
+      "id": "P104-D05",
+      "source_page": 105,
+      "source_revision": "TP3904202-P105-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "Cluster rear D:4 and C:15 distinct connectors and module K/1 and31/8 identified; 10/88 pictogram separate. Supports documentary observation-point separation for native versus observer-induced false assertion/suppression tests, but no actual error signal or bench outcome established; no input connection authorized.",
+      "evidence_locator": "printed p105 physical panels; P104-D05 comparison"
+    }
+  ],
+  "deferred_reaudit_prior_summary": {
     "reviewed": 58,
     "automatic_candidates": 58,
     "partial_evidence": 17,
