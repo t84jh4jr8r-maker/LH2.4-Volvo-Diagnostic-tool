@@ -16,10 +16,25 @@
     "image": "CONFIRMED",
     "scope": "SEAT_BELT_REMINDER_FLASHER_DOCUMENT_PROFILE",
     "page_capture_closed": true,
-    "page_audit_complete": false,
+    "page_audit_complete": true,
     "topology_approved": false,
     "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
-    "audit_limit": "Standalone source capture; p108 and p109 sequential work in progress on canonical branch. No ledger disposition or original current Python gate approval. Do not advance canonical checkpoint until predecessor and final gate are verified."
+    "audit_limit": "Document capture and mandatory source-page reviews passed unchanged original gate on fixed snapshot. Prior-revision cumulative reaudits remain open; actual equipment, independent exhaustive coverage, installed topology and physical/electrical validation remain unapproved. Earlier deferred_reaudit object is preserved as historical staging metadata, not current status.",
+    "final_source_gate": {
+      "workflow_run_id": 47156327984,
+      "job_id": 144431237793,
+      "url": "https://github.com/t84jh4jr8r-maker/LH2.4-Volvo-Diagnostic-tool/actions/runs/47156327984/job/144431237793",
+      "gate_blob": "bd6662a6b9981314161321bb96382b3c562e2af2",
+      "self_test": "6/6",
+      "pending_reviews": 0,
+      "source_revision": "TP3904202-P110-R0",
+      "checkout_commit": "5b2fe753b708e2e4468410b090df8670c932d585",
+      "ledger_blob": "5fb2a11457dbf80ef50e759df5fb2bcb6cebf530",
+      "reviews": 45,
+      "partial": 19,
+      "no_new": 26,
+      "new_items": 3
+    }
   },
   "topic": "Seat belt reminder",
   "source_locator": "Original PDF 33,042,916 bytes, SHA-256 verified, 173 pages; fitz index 111. Full page at 4x, upper and lower crops at 8x inspected. Printed condition: Ignition ON / Seat belt driver's side not on. p111 and later not analyzed.",
