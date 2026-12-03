@@ -662,6 +662,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Ground attachment illustrated, no shield terminations.",
           "evidence_locator": "printed p71 31/10"
+        },
+        {
+          "source_page": 72,
+          "source_revision": "TP3904202-P072-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Body light ground only; no shield or ECU sensor return evidence.",
+          "evidence_locator": "printed p72 IL09–10"
         }
       ]
     },
@@ -1821,6 +1828,14 @@
           "rationale": "F5 physical location corroborates p70 protected lighting supply; no further load or current values.",
           "evidence_locator": "printed p71 11/5",
           "origin_review_commit": "5b62d36b0edcfaaaa164b55729dfdabd7c73ccf2"
+        },
+        {
+          "source_page": 72,
+          "source_revision": "TP3904202-P072-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "F5 protected outputs 3/4 separately trace four warning lamps and 10/22 constant feed; no current or complete F5 load inventory.",
+          "evidence_locator": "printed p72 IL01–03",
+          "origin_review_commit": "ad64e7ac4c3b34c1323995b38f0db60c6bdcddea"
         }
       ]
     },
@@ -3809,6 +3824,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p69 physical panels: C1:5 reverse-lamp feed only; no additional evidence for C1 actual fitment, viewing orientation and continuity; preserve prior status.",
           "evidence_locator": "p69 original physical panels"
+        },
+        {
+          "source_page": 72,
+          "source_revision": "TP3904202-P072-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C1:13/29/30 drawn but actual connector fitment, orientation and measured continuity not established.",
+          "evidence_locator": "printed p72 IL03–04,08"
         }
       ]
     },
@@ -3944,6 +3966,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p69 physical panels: C1:5 reverse-lamp feed only; no additional evidence for C1 dash rows not proof of vacant cavities; preserve prior status.",
           "evidence_locator": "p69 original physical panels"
+        },
+        {
+          "source_page": 72,
+          "source_revision": "TP3904202-P072-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No evidence of vacant C1 cavities.",
+          "evidence_locator": "printed p72 IL03–04,08"
         }
       ]
     },
@@ -4120,6 +4149,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p69 physical panels: C1:5 reverse-lamp feed only; no additional evidence for C1 fuel sender/primer pump pins 9,16,17; preserve prior status.",
           "evidence_locator": "p69 original physical panels"
+        },
+        {
+          "source_page": 72,
+          "source_revision": "TP3904202-P072-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C1:9/16/17 not drawn; rear ground commonality does not identify these pins.",
+          "evidence_locator": "printed p72 IL09"
         }
       ]
     },
@@ -4270,6 +4306,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p69 physical panels: C1:5 reverse-lamp feed only; no additional evidence for C1 speedometer sensor pins 11,12; preserve prior status.",
           "evidence_locator": "p69 original physical panels"
+        },
+        {
+          "source_page": 72,
+          "source_revision": "TP3904202-P072-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No C1:11/12 or speed sensor pair.",
+          "evidence_locator": "printed p72 IL03–04,08"
         }
       ]
     },
@@ -4614,6 +4657,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No C1:24 mapping.",
           "evidence_locator": "printed p71 31/10"
+        },
+        {
+          "source_page": 72,
+          "source_revision": "TP3904202-P072-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No C1:24; body-light ground is distinct evidence.",
+          "evidence_locator": "printed p72 IL09"
         }
       ]
     },
@@ -4803,6 +4853,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p69 physical panels: C1:5 reverse-lamp feed only; no additional evidence for C1 rear heater/window load pins 10,50,51,53; preserve prior status.",
           "evidence_locator": "p69 original physical panels"
+        },
+        {
+          "source_page": 72,
+          "source_revision": "TP3904202-P072-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No C1:10/50/51/53 or heater/window paths.",
+          "evidence_locator": "printed p72 IL03–04,08"
         }
       ]
     },
@@ -4835,7 +4892,7 @@
         "speaker"
       ],
       "requirement": "Preserve body/market alternatives",
-      "status": "OPEN",
+      "status": "PARTIAL",
       "reviews": [
         {
           "source_page": 12,
@@ -4976,6 +5033,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p69 physical panels: C1:5 reverse-lamp feed only; no additional evidence for C1 multiple functions pins 29,35,36,38,41; preserve prior status.",
           "evidence_locator": "p69 original physical panels"
+        },
+        {
+          "source_page": 72,
+          "source_revision": "TP3904202-P072-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "C1:29 GN-R feed branches to C150:3 left rear warning light and C21:2 interior lamp terminal30; trunk/antenna and other listed pins unresolved.",
+          "evidence_locator": "printed p72 IL03",
+          "origin_review_commit": "ad64e7ac4c3b34c1323995b38f0db60c6bdcddea"
         }
       ]
     },
@@ -5124,6 +5189,14 @@
           "rationale": "C1:5 SB and D5:8 GR-SB physical callouts corroborate p68; sedan lamp pin3 SB feed and pin5 SB return distinguish same-color nodes.",
           "evidence_locator": "C1, D5, sedan lamp panels",
           "origin_review_commit": "fa016cf863d765349f32d2b5e5cde2106e433a88"
+        },
+        {
+          "source_page": 72,
+          "source_revision": "TP3904202-P072-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "C1:13 W-SB driver switch signal to C21:1 and :30 BN-SB common door signal to C21:4, :29 supply traced. Voltage/loading remain unmeasured.",
+          "evidence_locator": "printed p72 IL03–04,08",
+          "origin_review_commit": "ad64e7ac4c3b34c1323995b38f0db60c6bdcddea"
         }
       ]
     },
@@ -5390,6 +5463,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p63 North American physical panels: C2:14 W and C3:4 GR lighting context only; no evidence concerning C2 profile separation and connector viewing orientation; retain origin status.",
           "evidence_locator": "p63 physical panels and distribution list"
+        },
+        {
+          "source_page": 72,
+          "source_revision": "TP3904202-P072-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C2:34/35 body-light paths do not select engine profile or viewing side.",
+          "evidence_locator": "printed p72 IL04,08"
         }
       ]
     },
@@ -5663,6 +5743,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p63 North American physical panels: C2:14 W and C3:4 GR lighting context only; no evidence concerning C2:10 and C3:7 branch selection; retain origin status.",
           "evidence_locator": "p63 physical panels and distribution list"
+        },
+        {
+          "source_page": 72,
+          "source_revision": "TP3904202-P072-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No C2:10 or C3:7 engine branch.",
+          "evidence_locator": "printed p72 IL02,04,08"
         }
       ]
     },
@@ -5918,6 +6005,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p63 North American physical panels: C2:14 W and C3:4 GR lighting context only; no evidence concerning EZK C2 pin 9 second BN marking and pin 25 color variants; retain origin status.",
           "evidence_locator": "p63 physical panels and distribution list"
+        },
+        {
+          "source_page": 72,
+          "source_revision": "TP3904202-P072-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No C2:9/25 engine wire labels.",
+          "evidence_locator": "printed p72 IL04,08"
         }
       ]
     },
@@ -6191,6 +6285,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p63 North American physical panels: C2:14 W and C3:4 GR lighting context only; no evidence concerning C2 pins 20/21 temperature sensor identity; retain origin status.",
           "evidence_locator": "p63 physical panels and distribution list"
+        },
+        {
+          "source_page": 72,
+          "source_revision": "TP3904202-P072-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No C2:20/21 temperature sensor.",
+          "evidence_locator": "printed p72 IL04,08"
         }
       ]
     },
@@ -6457,6 +6558,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p63 North American physical panels: C2:14 W and C3:4 GR lighting context only; no evidence concerning C2 starter, generator D+ and power amplifier routes; retain origin status.",
           "evidence_locator": "p63 physical panels and distribution list"
+        },
+        {
+          "source_page": 72,
+          "source_revision": "TP3904202-P072-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No starter, D+ or amplifier circuit through C2.",
+          "evidence_locator": "printed p72 IL04,08"
         }
       ]
     },
@@ -6715,6 +6823,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p63 North American physical panels: C2:14 W and C3:4 GR lighting context only; no evidence concerning C2 OBD A/B and ICM links; retain origin status.",
           "evidence_locator": "p63 physical panels and distribution list"
+        },
+        {
+          "source_page": 72,
+          "source_revision": "TP3904202-P072-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No OBD/ICM C2 link.",
+          "evidence_locator": "printed p72 IL04,08"
         }
       ]
     },
@@ -6968,6 +7083,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p63 North American physical panels: C2:14 W and C3:4 GR lighting context only; no evidence concerning C2 pins 32/33 turbo/other branch and fitted options; retain origin status.",
           "evidence_locator": "p63 physical panels and distribution list"
+        },
+        {
+          "source_page": 72,
+          "source_revision": "TP3904202-P072-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No C2:32/33 or engine option selection.",
+          "evidence_locator": "printed p72 IL04,08"
         }
       ]
     },
@@ -7209,6 +7331,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p63 North American physical panels: C2:14 W and C3:4 GR lighting context only; no evidence concerning C2 viewing side and installed continuity; retain origin status.",
           "evidence_locator": "p63 physical panels and distribution list"
+        },
+        {
+          "source_page": 72,
+          "source_revision": "TP3904202-P072-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C2 schematic not proof of physical viewing side or continuity.",
+          "evidence_locator": "printed p72 IL04,08"
         }
       ]
     },
@@ -7454,6 +7583,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p63 North American physical panels: C2:14 W and C3:4 GR lighting context only; no evidence concerning C3:7 and C3:9 apparent RSR terminal 2 overlap; identify target topology; retain origin status.",
           "evidence_locator": "p63 physical panels and distribution list"
+        },
+        {
+          "source_page": 72,
+          "source_revision": "TP3904202-P072-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No C3:7/9 RSR paths; prior conflict remains.",
+          "evidence_locator": "printed p72 IL02,05,08"
         }
       ]
     },
@@ -7685,6 +7821,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p63 North American physical panels: C2:14 W and C3:4 GR lighting context only; no evidence concerning C3:6 and C3:24 LH12 diagnostic path vs coil15; C3:5/7 LH30 engine variant; retain origin status.",
           "evidence_locator": "p63 physical panels and distribution list"
+        },
+        {
+          "source_page": 72,
+          "source_revision": "TP3904202-P072-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No C3:5/6/7/24 engine paths.",
+          "evidence_locator": "printed p72 IL02,05,08"
         }
       ]
     },
@@ -7929,6 +8072,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p63 North American physical panels: C2:14 W and C3:4 GR lighting context only; no evidence concerning C3 pins 12 and 30 multiple wire color labels; national/engine conditions at 15/17; retain origin status.",
           "evidence_locator": "p63 physical panels and distribution list"
+        },
+        {
+          "source_page": 72,
+          "source_revision": "TP3904202-P072-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "C3:30 BN-SB common door signal and switch-side BL-SB/BN-SB/W-SB alternatives documented. C3:12/15/17 not resolved.",
+          "evidence_locator": "printed p72 IL08",
+          "origin_review_commit": "ad64e7ac4c3b34c1323995b38f0db60c6bdcddea"
         }
       ]
     },
@@ -8142,6 +8293,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p63 North American physical panels: C2:14 W and C3:4 GR lighting context only; no evidence concerning C3 physical orientation, fitment, continuity and safe electrical limits; retain origin status.",
           "evidence_locator": "p63 physical panels and distribution list"
+        },
+        {
+          "source_page": 72,
+          "source_revision": "TP3904202-P072-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C3:29/30/31 schematic does not establish actual orientation, loading or safe connection.",
+          "evidence_locator": "printed p72 IL02,05,08"
         }
       ]
     },
@@ -8414,6 +8572,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p63 North American physical panels: C2:14 W and C3:4 GR lighting context only; no evidence concerning C3 LH endpoints, IAC, MAF and HO2S heater shared context; retain origin status.",
           "evidence_locator": "p63 physical panels and distribution list"
+        },
+        {
+          "source_page": 72,
+          "source_revision": "TP3904202-P072-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No C3 LH/MAF/IAC/HO2S endpoints.",
+          "evidence_locator": "printed p72 IL02,05,08"
         }
       ]
     },
@@ -8915,6 +9080,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No C51/C132 or EZK sensor shield evidence.",
           "evidence_locator": "printed p71 31/10"
+        },
+        {
+          "source_page": 72,
+          "source_revision": "TP3904202-P072-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No C51/C132 or EZK/sensor shield ground.",
+          "evidence_locator": "printed p72 IL09–10"
         }
       ]
     },
@@ -9783,7 +9955,7 @@
         "C150"
       ],
       "requirement": "Resolve exact diagram paths and variants; physical continuity, currents and safe connection require separate evidence.",
-      "status": "OPEN",
+      "status": "PARTIAL",
       "reviews": [
         {
           "source_page": 70,
@@ -9799,6 +9971,14 @@
           "rationale": "C144:1 two GN-R leads drawn; corroborates p18 pin listing and p70 branch, no installed orientation or other color variant proof.",
           "evidence_locator": "printed p71 C144",
           "origin_review_commit": "5b62d36b0edcfaaaa164b55729dfdabd7c73ccf2"
+        },
+        {
+          "source_page": 72,
+          "source_revision": "TP3904202-P072-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "C143/C144:1 GN-R :2 W-SB and C149/C150:3 feed :4 switch return documented, including right rear BL-SB/W-SB variation. Orientation/fitment unverified.",
+          "evidence_locator": "printed p72 IL02–07",
+          "origin_review_commit": "ad64e7ac4c3b34c1323995b38f0db60c6bdcddea"
         }
       ]
     },
@@ -9839,6 +10019,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C144:1 is warning-light feed, no window or power-mirror motor circuit evidence.",
           "evidence_locator": "printed p71 C144"
+        },
+        {
+          "source_page": 72,
+          "source_revision": "TP3904202-P072-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Door warning-light paths distinct from power window and mirror motors; no motor supply or ground trace.",
+          "evidence_locator": "printed p72 IL02–07"
         }
       ]
     },
@@ -10495,6 +10682,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p69 physical panels: estate 31/11,31/12 and sedan31/13 lamp grounds corroborate earlier allocations; no actual fuel-pump return topology or impedance measurement.",
           "evidence_locator": "p69 original physical panels"
+        },
+        {
+          "source_page": 72,
+          "source_revision": "TP3904202-P072-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "10/22 return via C21:3 to 31/13 or 31/11 as printed; independently corroborates rear ground allocation. Body variant and physical pump conductor relationship unverified.",
+          "evidence_locator": "printed p72 IL09",
+          "origin_review_commit": "ad64e7ac4c3b34c1323995b38f0db60c6bdcddea"
         }
       ]
     },
@@ -10864,6 +11059,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p69 physical panels: estate 31/11,31/12 and sedan31/13 lamp grounds corroborate earlier allocations; no actual fuel-pump return topology or impedance measurement.",
           "evidence_locator": "p69 original physical panels"
+        },
+        {
+          "source_page": 72,
+          "source_revision": "TP3904202-P072-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "Interior assembly ground through C21:3 to 31/13 or 31/11 independently documented. p22 primer-pump return shares endpoint only; no measured shared impedance.",
+          "evidence_locator": "printed p72 IL09",
+          "origin_review_commit": "ad64e7ac4c3b34c1323995b38f0db60c6bdcddea"
         }
       ]
     },
@@ -12440,6 +12643,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p69 physical panels: C1:5 reverse-lamp feed only; no additional evidence for C1:24 ground31/6 and conditioned speedometer E output vs raw sensor pair; preserve prior status.",
           "evidence_locator": "p69 original physical panels"
+        },
+        {
+          "source_page": 72,
+          "source_revision": "TP3904202-P072-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No C1:24 or speedometer output evidence.",
+          "evidence_locator": "printed p72 IL03–04,08"
         }
       ]
     },
@@ -13094,6 +13304,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p63 North American physical panels: C2:14 W and C3:4 GR lighting context only; no evidence concerning EZK5 permanent and EZK6 switched supply fuse ports, C2:9 alternatives, physical continuity and thresholds; retain origin status.",
           "evidence_locator": "p63 physical panels and distribution list"
+        },
+        {
+          "source_page": 72,
+          "source_revision": "TP3904202-P072-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No EZK supply or C2:9 in this diagram.",
+          "evidence_locator": "printed p72 IL04,08"
         }
       ],
       "thematic_cross_audits": [
@@ -13395,6 +13612,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p63 North American physical panels: C2:14 W and C3:4 GR lighting context only; no evidence concerning C2:32 BN illustrated without corresponding NA p34 route; exact profile and fitment; retain origin status.",
           "evidence_locator": "p63 physical panels and distribution list"
+        },
+        {
+          "source_page": 72,
+          "source_revision": "TP3904202-P072-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No C2:32 BN or engine profile evidence.",
+          "evidence_locator": "printed p72 IL04,08"
         }
       ]
     },
@@ -13640,6 +13864,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p63 North American physical panels: C2:14 W and C3:4 GR lighting context only; no evidence concerning Turbo EZK5 C2:32 vs NA C2:9, F1 printed ports, actual supply and ground measurement; retain origin status.",
           "evidence_locator": "p63 physical panels and distribution list"
+        },
+        {
+          "source_page": 72,
+          "source_revision": "TP3904202-P072-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No turbo EZK5/C2:32 or NA C2:9.",
+          "evidence_locator": "printed p72 IL04,08"
         }
       ]
     },
@@ -13822,6 +14053,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p63 North American physical panels: C2:14 W and C3:4 GR lighting context only; no evidence concerning Turbo tach branch p36 raw 5/1:A no terminal numeral; dedicated cluster circuit required; retain origin status.",
           "evidence_locator": "p63 physical panels and distribution list"
+        },
+        {
+          "source_page": 72,
+          "source_revision": "TP3904202-P072-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No tachometer 5/1:A circuit.",
+          "evidence_locator": "printed p72 IL04,08"
         }
       ]
     },
@@ -14056,6 +14294,14 @@
           "rationale": "15/1 distribution block depicted with two R leads; not generator/starter cable or measured drop evidence.",
           "evidence_locator": "printed p71 15/1",
           "origin_review_commit": "5b62d36b0edcfaaaa164b55729dfdabd7c73ccf2"
+        },
+        {
+          "source_page": 72,
+          "source_revision": "TP3904202-P072-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "1/1 R via 15/1 to F2/F5 input bridge corroborates distribution; no generator/starter cable gauge or loaded drop.",
+          "evidence_locator": "printed p72 IL01",
+          "origin_review_commit": "ad64e7ac4c3b34c1323995b38f0db60c6bdcddea"
         }
       ]
     },
@@ -14353,6 +14599,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p63 North American physical panels: C2:14 W and C3:4 GR lighting context only; no evidence concerning Alternator physical label association, actual terminal orientation and fitted hardware; no D24TIC cross-profile mapping; retain origin status.",
           "evidence_locator": "p63 physical panels and distribution list"
+        },
+        {
+          "source_page": 72,
+          "source_revision": "TP3904202-P072-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No alternator label association; prior conflict remains.",
+          "evidence_locator": "printed p72 IL01,04,08"
         }
       ]
     },
@@ -15589,6 +15842,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p63 North American physical panels: 2/37 standard coil alias corroboration and corrected pin3 feed tracked under P058-D01/P060-D02; no physical polarity/rating or exact installed hardware evidence.",
           "evidence_locator": "p63 physical panels and distribution list"
+        },
+        {
+          "source_page": 72,
+          "source_revision": "TP3904202-P072-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C2/C3 interior-light wiring not headlamp hardware or market orientation evidence.",
+          "evidence_locator": "printed p72 IL04–08"
         }
       ],
       "owner_annotations": [
@@ -17422,6 +17682,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p63 North American physical panels: parking lamp view, not proof of full beam/DIM-DIP switch matrix, installed equipment, stalk rating or actual headlamp pinout.",
           "evidence_locator": "p63 physical panels and distribution list"
+        },
+        {
+          "source_page": 72,
+          "source_revision": "TP3904202-P072-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No USA headlamp/stalk/relay hardware or routing evidence.",
+          "evidence_locator": "printed p72 IL04–08"
         }
       ],
       "owner_annotations": [
@@ -17806,6 +18073,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p63 North American physical panels: parking lamp view, not proof of full beam/DIM-DIP switch matrix, installed equipment, stalk rating or actual headlamp pinout.",
           "evidence_locator": "p63 physical panels and distribution list"
+        },
+        {
+          "source_page": 72,
+          "source_revision": "TP3904202-P072-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No Canadian headlamp switch housing or variant evidence.",
+          "evidence_locator": "printed p72 IL04–08"
         }
       ],
       "owner_annotations": [
@@ -18183,6 +18457,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p69 physical panels: reverse lamp SB feed and return are different from tail lamp R/BN-W; cannot resolve tail carrier color conflict.",
           "evidence_locator": "p69 original physical panels"
+        },
+        {
+          "source_page": 72,
+          "source_revision": "TP3904202-P072-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Door warning-light paths do not resolve rear tail lamp carrier color conflict.",
+          "evidence_locator": "printed p72 IL03,08"
         }
       ]
     },
@@ -18432,6 +18713,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p69 physical panels: market/body alternative and connector illustrations are not evidence of actual target fitment, orientation, conductor gauge or physical continuity.",
           "evidence_locator": "p69 original physical panels"
+        },
+        {
+          "source_page": 72,
+          "source_revision": "TP3904202-P072-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "31/13 or 31/11 references not body selection or rear carrier/plate-lamp continuity proof.",
+          "evidence_locator": "printed p72 IL09"
         }
       ]
     },
@@ -18548,6 +18836,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p69 physical panels: D5:8 GR-SB is a separate reverse-lamp towing function, not proof of D5:5/7 tail or D5:6 brake routes, fitted towing hardware or bulb monitor performance.",
           "evidence_locator": "p69 original physical panels"
+        },
+        {
+          "source_page": 72,
+          "source_revision": "TP3904202-P072-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No F25/D5/C1:26/27 or Canadian stalk contact evidence.",
+          "evidence_locator": "printed p72 IL03,08"
         }
       ]
     },
@@ -18686,6 +18981,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p69 physical panels: market/body alternative and connector illustrations are not evidence of actual target fitment, orientation, conductor gauge or physical continuity.",
           "evidence_locator": "p69 original physical panels"
+        },
+        {
+          "source_page": 72,
+          "source_revision": "TP3904202-P072-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No North American lamp carrier evidence or actual body fitment.",
+          "evidence_locator": "printed p72 IL09"
         }
       ]
     },
@@ -18993,6 +19295,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p69 physical panels: D5:8 GR-SB is a separate reverse-lamp towing function, not proof of D5:5/7 tail or D5:6 brake routes, fitted towing hardware or bulb monitor performance.",
           "evidence_locator": "p69 original physical panels"
+        },
+        {
+          "source_page": 72,
+          "source_revision": "TP3904202-P072-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No F4 brake/towing/extra lamp circuit.",
+          "evidence_locator": "printed p72 IL03,08"
         }
       ]
     },
@@ -19092,6 +19401,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p69 physical panels: confirms F12 position and same-color SB supply/ground labels, no actual voltage, switch current, fuse rating or market/towing fitment measurement.",
           "evidence_locator": "p69 original physical panels"
+        },
+        {
+          "source_page": 72,
+          "source_revision": "TP3904202-P072-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No F12 reverse-lamp path or SB switch/ground discrimination specific to reverse circuit.",
+          "evidence_locator": "printed p72 IL03,08"
         }
       ],
       "thematic_cross_audits": [
@@ -19303,6 +19619,14 @@
           "rationale": "C144:1 two GN-R leads corroborate branch and F5 location. No downstream 5/1C:1 or warning light topology established. p70 annotated.",
           "evidence_locator": "printed p71 C144 and 11/5",
           "origin_review_commit": "5b62d36b0edcfaaaa164b55729dfdabd7c73ccf2"
+        },
+        {
+          "source_page": 72,
+          "source_revision": "TP3904202-P072-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "C144:1 GN-R through C72:1 to 10/30 warning lamp, return C144:2 to 3/31; p70 annotated. 5/1C:1 remains unresolved.",
+          "evidence_locator": "printed p72 IL02,04",
+          "origin_review_commit": "ad64e7ac4c3b34c1323995b38f0db60c6bdcddea"
         }
       ]
     },
@@ -19334,8 +19658,81 @@
           "rationale": "Separate plunger switch and bulb physical depiction corroborates p70 switching arrangement. No actual key-off current, rating or threshold.",
           "evidence_locator": "printed p71 3/36 and 10/29",
           "origin_review_commit": "5b62d36b0edcfaaaa164b55729dfdabd7c73ccf2"
+        },
+        {
+          "source_page": 72,
+          "source_revision": "TP3904202-P072-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "F5 shared constant supply corroborated but no glove/vanity switch details or current measurements added.",
+          "evidence_locator": "printed p72 IL01–03"
         }
       ]
+    },
+    {
+      "id": "P072-D01",
+      "issue": "10/22 interior-light control block, T/TK distinct inputs, mode positions, central load and timing",
+      "status": "PARTIAL",
+      "trigger_pages": [
+        73
+      ],
+      "watch_terms": [
+        "10/22",
+        "C21",
+        "TK"
+      ],
+      "external_triggers": [
+        "OEM_PARTS",
+        "BENCH",
+        "VEHICLE"
+      ],
+      "requirement": "Compare later operating-state drawings; verify actual component and timing, voltage thresholds and input limits before implementation.",
+      "origin_page": 72,
+      "reviews": []
+    },
+    {
+      "id": "P072-D02",
+      "issue": "Dual door contacts and ECC alternate inline symbol, actual color variant and grounds",
+      "status": "PARTIAL",
+      "trigger_pages": [
+        73
+      ],
+      "watch_terms": [
+        "3/31",
+        "3/32",
+        "3/33",
+        "3/34",
+        "C21",
+        "ECC"
+      ],
+      "external_triggers": [
+        "OEM_PARTS",
+        "VEHICLE",
+        "BENCH"
+      ],
+      "requirement": "Trace both contact sets and ECC-specific alternate path; actual switch continuity, grounds, installed option and electrical limits remain unverified.",
+      "origin_page": 72,
+      "reviews": []
+    },
+    {
+      "id": "P072-D03",
+      "issue": "Interior lighting F5 key-off load and rear ground common endpoint with LH primer pump",
+      "status": "PARTIAL",
+      "trigger_pages": [
+        73
+      ],
+      "watch_terms": [
+        "10/22",
+        "11/5",
+        "31/13",
+        "31/11"
+      ],
+      "external_triggers": [
+        "BENCH",
+        "VEHICLE"
+      ],
+      "requirement": "Verify actual ground/body configuration, loaded drop, pump supply and return, actual lamp/current draw; no causal stall or current threshold without measurement.",
+      "origin_page": 72,
+      "reviews": []
     }
   ],
   "scope_reference": "scope.json",
