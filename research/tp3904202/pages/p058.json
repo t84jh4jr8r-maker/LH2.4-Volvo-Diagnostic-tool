@@ -199,7 +199,7 @@
   "unresolved_items": [
     "2/37 coil label/physical socket conflict; actual diode/suppression polarity and part number.",
     "3/59 internal circuit, command range and motor feedback/current/angle characteristics; exact fitted option and ground/splice geometry.",
-    "Off-page 5/1B:1,5/1A:5,11/21:2 and 11/25 region independent tracing; full visual segment audit and safety design."
+    "p76 resolves document illumination endpoints 5/1B:1,5/1A:5,11/21:2 and 3/59:2/4; F25 region/fitment and independent complete segment audit still pending."
   ],
   "deferred_reaudit": [
     {
@@ -233,6 +233,14 @@
       "outcome": "PARTIAL_EVIDENCE",
       "finding": "p63 2/86 Y-W and4/85 SB match p61. Preserve p58/59 conflict.",
       "evidence_locator": "distribution list"
+    }
+  ],
+  "cross_references": [
+    {
+      "page": 76,
+      "source_revision": "TP3904202-P076-R0",
+      "finding": "IP04/05/08 establish 3/59:4 W from F21:2 shared supply also feeding 5/1A:5, and 3/59:2 BL common controlled illumination return to 5/1B:1. Dashed option preserved. Relay 2/37 on p76 explicitly 2/86 Y-W,4/85 SB; conflicting raw p58/59 labels retained. No additional motor control transfer function, F25 fitment or physical orientation verified.",
+      "annotation_type": "CROSS_REFERENCE_ONLY_ORIGINAL_SOURCE_REVISION_UNCHANGED"
     }
   ]
 }
