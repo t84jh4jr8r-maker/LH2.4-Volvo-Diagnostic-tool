@@ -1500,6 +1500,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No shield termination or measured ground impedance. Claim: Shield terminations and grounding. Retain existing status and external evidence requirements.",
           "evidence_locator": "printed p115 physical panels A–S and comparison p114"
+        },
+        {
+          "source_page": 116,
+          "source_revision": "TP3904202-P116-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "Twisted pair BN-W/GN-W with no explicit braid/drain symbol; A2 separate reference and D2 via rectangular passive to internal S−. No fitted shield or impedance.",
+          "evidence_locator": "printed p116 S116-03,05",
+          "origin_review_commit": "74eacdaeafdff154c68d0b165ab0530dcc23fbae"
         }
       ]
     },
@@ -1841,6 +1849,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Physical perspective only, no connector symbol or terminal contact construction validation. Claim: Target harness routing and equipment. Retain existing status and external evidence requirements.",
           "evidence_locator": "printed p115 physical panels A–S and comparison p114"
+        },
+        {
+          "source_page": 116,
+          "source_revision": "TP3904202-P116-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No physical terminal construction, seal type or mating-face proof. Claim: Target harness routing and equipment. Retain existing status and external evidence requirements.",
+          "evidence_locator": "printed p116 S116-01–07, speedometer-only schematic"
         }
       ]
     },
@@ -3609,6 +3624,13 @@
           "rationale": "11/2 and11/5 physical positions shown, 11/41 separately on rear cluster; installed fuse rating unknown.",
           "evidence_locator": "printed p115 panels I",
           "origin_review_commit": "dc1966d2a8dd3e9026e1ba0f7994a18f50b5cd87"
+        },
+        {
+          "source_page": 116,
+          "source_revision": "TP3904202-P116-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Fuse11/41 shown but rating and installed type absent. Claim: Installed fuse values and equipment. Retain existing status and external evidence requirements.",
+          "evidence_locator": "printed p116 S116-01–07, speedometer-only schematic"
         }
       ]
     },
@@ -4233,6 +4255,14 @@
           "rationale": "Physical F2/F5 and 11/41 distinguish central fuse board and cluster fuse; no load/tap rating.",
           "evidence_locator": "printed p115 panels I,B",
           "origin_review_commit": "dc1966d2a8dd3e9026e1ba0f7994a18f50b5cd87"
+        },
+        {
+          "source_page": 116,
+          "source_revision": "TP3904202-P116-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "15R BL-R→D4→11/41→19/3+ explicit; no fuse value or installed rating.",
+          "evidence_locator": "printed p116 S116-01,02",
+          "origin_review_commit": "74eacdaeafdff154c68d0b165ab0530dcc23fbae"
         }
       ]
     },
@@ -4991,6 +5021,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "15R feed visible; no ignition switch contact matrix, resistance, thresholds or fitted orientation. Reviewed specific claim: Switch contact resistance, thresholds and crank transients. Preserve prior status and external evidence requirements.",
           "evidence_locator": "printed p114 connector legend and upper/lower/external schematic regions"
+        },
+        {
+          "source_page": 116,
+          "source_revision": "TP3904202-P116-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "15R active depiction only; no contact resistance, crank states or full switch truth table. Claim: Switch contact resistance, thresholds and crank transients. Retain existing status and external evidence requirements.",
+          "evidence_locator": "printed p116 S116-01–07, speedometer-only schematic"
         }
       ]
     },
@@ -7373,6 +7410,13 @@
           "rationale": "Sedan overview shows front/dash/sill/rear routing only, no estate or exact installed market.",
           "evidence_locator": "printed p115 panels S",
           "origin_review_commit": "dc1966d2a8dd3e9026e1ba0f7994a18f50b5cd87"
+        },
+        {
+          "source_page": 116,
+          "source_revision": "TP3904202-P116-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No body overview, actual harness geometry or wire gauge; only functional twisted pair and seal. Claim: Target body and market harness. Retain existing status and external evidence requirements.",
+          "evidence_locator": "printed p116 S116-01–07, speedometer-only schematic"
         }
       ]
     },
@@ -8080,6 +8124,13 @@
           "rationale": "Physical connector perspectives and body route, no wire gauge, shielding or full mating-face verification.",
           "evidence_locator": "printed p115 panels B,D,F,L,P,Q,R,S",
           "origin_review_commit": "dc1966d2a8dd3e9026e1ba0f7994a18f50b5cd87"
+        },
+        {
+          "source_page": 116,
+          "source_revision": "TP3904202-P116-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No body overview, actual harness geometry or wire gauge; only functional twisted pair and seal. Claim: Cable bundle, connectors, wire gauge and shielding. Retain existing status and external evidence requirements.",
+          "evidence_locator": "printed p116 S116-01–07, speedometer-only schematic"
         }
       ]
     },
@@ -8578,6 +8629,14 @@
           "rationale": "C1 physical 9 GR-W and16 BN selected leads; orientation and actual continuity unverified.",
           "evidence_locator": "printed p115 panels R",
           "origin_review_commit": "dc1966d2a8dd3e9026e1ba0f7994a18f50b5cd87"
+        },
+        {
+          "source_page": 116,
+          "source_revision": "TP3904202-P116-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "C1:11/12 sensor pair and :24 reference explicitly traced, no physical orientation or actual continuity.",
+          "evidence_locator": "printed p116 S116-05,06",
+          "origin_review_commit": "74eacdaeafdff154c68d0b165ab0530dcc23fbae"
         }
       ]
     },
@@ -8984,6 +9043,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Only fuel sender C1:9/16 selected; no other cited C1 circuits, cavity vacancy or physical continuity. Claim: C1 dash rows not proof of vacant cavities. Retain existing status and external evidence requirements.",
           "evidence_locator": "printed p115 physical panels A–S and comparison p114"
+        },
+        {
+          "source_page": 116,
+          "source_revision": "TP3904202-P116-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Only C1:11/12/24 drawn; no unrelated sender, heater, lighting or other cited C1 pins. Claim: C1 dash rows not proof of vacant cavities. Retain existing status and external evidence requirements.",
+          "evidence_locator": "printed p116 S116-01–07, speedometer-only schematic"
         }
       ]
     },
@@ -9433,6 +9499,13 @@
           "rationale": "C1:9 GR-W/:16 BN and C93:2 GR-W/:3 BN, sender6/33 variants agree p114; C93:1/4 pump not shown, no curve.",
           "evidence_locator": "printed p115 panels L,M,R",
           "origin_review_commit": "dc1966d2a8dd3e9026e1ba0f7994a18f50b5cd87"
+        },
+        {
+          "source_page": 116,
+          "source_revision": "TP3904202-P116-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Only C1:11/12/24 drawn; no unrelated sender, heater, lighting or other cited C1 pins. Claim: C1 fuel sender/primer pump pins 9,16,17. Retain existing status and external evidence requirements.",
+          "evidence_locator": "printed p116 S116-01–07, speedometer-only schematic"
         }
       ],
       "thematic_cross_audits": [
@@ -9874,6 +9947,14 @@
           "rationale": "D1 S+/D2 S− physical alias, C1:11/12 not shown; raw input distinct from E, no actual continuity.",
           "evidence_locator": "printed p115 panels B",
           "origin_review_commit": "dc1966d2a8dd3e9026e1ba0f7994a18f50b5cd87"
+        },
+        {
+          "source_page": 116,
+          "source_revision": "TP3904202-P116-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "C1:11 BN-W to D2 and sealed connector1 BN sensor side; C1:12 GN-W to D1 and connector2; winding7/33. D2 passive to S− and A2 reference. Document subclaim clarified, specs open.",
+          "evidence_locator": "printed p116 S116-03–07",
+          "origin_review_commit": "74eacdaeafdff154c68d0b165ab0530dcc23fbae"
         }
       ],
       "thematic_cross_audits": [
@@ -10646,6 +10727,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Only fuel sender C1:9/16 selected; no other cited C1 circuits, cavity vacancy or physical continuity. Claim: C1 pin 24 ground. Retain existing status and external evidence requirements.",
           "evidence_locator": "printed p115 physical panels A–S and comparison p114"
+        },
+        {
+          "source_page": 116,
+          "source_revision": "TP3904202-P116-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "A2 BN-GR→C1:24→31/6 explicitly drawn, S− internal junction same drawn node as A2 but D2 separated by unnumbered passive. No loaded return measurement.",
+          "evidence_locator": "printed p116 S116-03,05",
+          "origin_review_commit": "74eacdaeafdff154c68d0b165ab0530dcc23fbae"
         }
       ],
       "thematic_cross_audits": [
@@ -11144,6 +11233,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Only fuel sender C1:9/16 selected; no other cited C1 circuits, cavity vacancy or physical continuity. Claim: C1 rear heater/window load pins 10,50,51,53. Retain existing status and external evidence requirements.",
           "evidence_locator": "printed p115 physical panels A–S and comparison p114"
+        },
+        {
+          "source_page": 116,
+          "source_revision": "TP3904202-P116-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Only C1:11/12/24 drawn; no unrelated sender, heater, lighting or other cited C1 pins. Claim: C1 rear heater/window load pins 10,50,51,53. Retain existing status and external evidence requirements.",
+          "evidence_locator": "printed p116 S116-01–07, speedometer-only schematic"
         }
       ]
     },
@@ -11594,6 +11690,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Only fuel sender C1:9/16 selected; no other cited C1 circuits, cavity vacancy or physical continuity. Claim: C1 multiple functions pins 29,35,36,38,41. Retain existing status and external evidence requirements.",
           "evidence_locator": "printed p115 physical panels A–S and comparison p114"
+        },
+        {
+          "source_page": 116,
+          "source_revision": "TP3904202-P116-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Only C1:11/12/24 drawn; no unrelated sender, heater, lighting or other cited C1 pins. Claim: C1 multiple functions pins 29,35,36,38,41. Retain existing status and external evidence requirements.",
+          "evidence_locator": "printed p116 S116-01–07, speedometer-only schematic"
         }
       ]
     },
@@ -12044,6 +12147,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Only fuel sender C1:9/16 selected; no other cited C1 circuits, cavity vacancy or physical continuity. Claim: Remaining C1 endpoints, voltage and loading. Retain existing status and external evidence requirements.",
           "evidence_locator": "printed p115 physical panels A–S and comparison p114"
+        },
+        {
+          "source_page": 116,
+          "source_revision": "TP3904202-P116-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Only C1:11/12/24 drawn; no unrelated sender, heater, lighting or other cited C1 pins. Claim: Remaining C1 endpoints, voltage and loading. Retain existing status and external evidence requirements.",
+          "evidence_locator": "printed p116 S116-01–07, speedometer-only schematic"
         }
       ]
     },
@@ -19001,6 +19111,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C51:1/2/8 only; no EZK/knock/amplifier grounds. Claim: C51 EZK20 ground and C132 amplifier/knock sensor ground/shield distinctions. Retain existing status and external evidence requirements.",
           "evidence_locator": "printed p115 physical panels A–S and comparison p114"
+        },
+        {
+          "source_page": 116,
+          "source_revision": "TP3904202-P116-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No C51, amplifier or knock/ECT ground. Claim: C51 EZK20 ground and C132 amplifier/knock sensor ground/shield distinctions. Retain existing status and external evidence requirements.",
+          "evidence_locator": "printed p116 S116-01–07, speedometer-only schematic"
         }
       ]
     },
@@ -21095,6 +21212,14 @@
           "rationale": "D2 S− distinct from D3− in physical inset; no 31/6 physical trace, A2 reference unchanged.",
           "evidence_locator": "printed p115 panels B",
           "origin_review_commit": "dc1966d2a8dd3e9026e1ba0f7994a18f50b5cd87"
+        },
+        {
+          "source_page": 116,
+          "source_revision": "TP3904202-P116-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "A2/C1:24/31/6 reference path and D2 series passive to internal S−; D1 independent. No ABS wheel-sensor merge or shared return impedance.",
+          "evidence_locator": "printed p116 S116-03,05",
+          "origin_review_commit": "74eacdaeafdff154c68d0b165ab0530dcc23fbae"
         }
       ],
       "thematic_cross_audits": [
@@ -24869,6 +24994,14 @@
           "rationale": "D1 S+,D2 S−,D3−,D4+ explicit aliases; E location separate, no transfer characteristics or proof S− is chassis ground.",
           "evidence_locator": "printed p115 panels B",
           "origin_review_commit": "dc1966d2a8dd3e9026e1ba0f7994a18f50b5cd87"
+        },
+        {
+          "source_page": 116,
+          "source_revision": "TP3904202-P116-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "Raw 7/33 pair C1:11/12→D2/D1 and A2/C1:24/31/6, D2 series resistor symbol. E conditioned output absent from this functional page; preserve p30 output path and E count discrepancy.",
+          "evidence_locator": "printed p116 S116-02–07",
+          "origin_review_commit": "74eacdaeafdff154c68d0b165ab0530dcc23fbae"
         }
       ],
       "thematic_cross_audits": [
@@ -27820,6 +27953,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No turbo ICM supply or A:6 pin number individually shown; p114 legend retained. Claim: Turbo tach branch p36 raw 5/1:A no terminal numeral; dedicated cluster circuit required. Retain existing status and external evidence requirements.",
           "evidence_locator": "printed p115 physical panels A–S and comparison p114"
+        },
+        {
+          "source_page": 116,
+          "source_revision": "TP3904202-P116-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No tach coil terminal or turbo circuit. Claim: Turbo tach branch p36 raw 5/1:A no terminal numeral; dedicated cluster circuit required. Retain existing status and external evidence requirements.",
+          "evidence_locator": "printed p116 S116-01–07, speedometer-only schematic"
         }
       ]
     },
@@ -28503,6 +28643,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Battery/distribution15/1 and switch shown; no B+ starter lug/cable path or loaded voltage drop. Reviewed specific claim: B230 generator B+ to starter30 and battery, separate distribution15/1; fitted cable gauge, lugs and loaded drop. Preserve prior status and external evidence requirements.",
           "evidence_locator": "printed p114 connector legend and upper/lower/external schematic regions"
+        },
+        {
+          "source_page": 116,
+          "source_revision": "TP3904202-P116-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Battery/distribution and switched supply only, no charging circuit, B+ cable or measured drop. Claim: B230 generator B+ to starter30 and battery, separate distribution15/1; fitted cable gauge, lugs and loaded drop. Retain existing status and external evidence requirements.",
+          "evidence_locator": "printed p116 S116-01–07, speedometer-only schematic"
         }
       ]
     },
@@ -38659,6 +38806,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C1 sender and C9 parking brake only; no rear lighting or F21/22. Claim: Sedan tail lamp supply color p60 R/BN-W versus p61 R-W lamp carrier labels; cross-body branches and exact carrier terminals. Retain existing status and external evidence requirements.",
           "evidence_locator": "printed p115 physical panels A–S and comparison p114"
+        },
+        {
+          "source_page": 116,
+          "source_revision": "TP3904202-P116-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No rear light loads; C1 sensor pins unrelated. Claim: Sedan tail lamp supply color p60 R/BN-W versus p61 R-W lamp carrier labels; cross-body branches and exact carrier terminals. Retain existing status and external evidence requirements.",
+          "evidence_locator": "printed p116 S116-01–07, speedometer-only schematic"
         }
       ]
     },
@@ -39574,6 +39728,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Sedan overview and C1 sender only; no rear lamp carrier. Claim: Actual body variant, C1/C22/C25 orientation and rear lamp carrier, plate lamp and ground continuity. Retain existing status and external evidence requirements.",
           "evidence_locator": "printed p115 physical panels A–S and comparison p114"
+        },
+        {
+          "source_page": 116,
+          "source_revision": "TP3904202-P116-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No rear lamp body or carrier. Claim: Actual body variant, C1/C22/C25 orientation and rear lamp carrier, plate lamp and ground continuity. Retain existing status and external evidence requirements.",
+          "evidence_locator": "printed p116 S116-01–07, speedometer-only schematic"
         }
       ]
     },
@@ -40193,6 +40354,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No North American front lamp or F25/stalk/towing branch. Claim: USA/Canada F25 absence from function drawing, D5/C1:26/27 absent and 3/2 CDN switch inset contact matrix. Retain existing status and external evidence requirements.",
           "evidence_locator": "printed p115 physical panels A–S and comparison p114"
+        },
+        {
+          "source_page": 116,
+          "source_revision": "TP3904202-P116-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No North American light/stalk/towing branch. Claim: USA/Canada F25 absence from function drawing, D5/C1:26/27 absent and 3/2 CDN switch inset contact matrix. Retain existing status and external evidence requirements.",
+          "evidence_locator": "printed p116 S116-01–07, speedometer-only schematic"
         }
       ]
     },
@@ -40772,6 +40940,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No North American rear carrier or ground. Claim: Physical North American lamp carriers, C1/C22/C25 connectors, orientation, ground and actual body/market fitment. Retain existing status and external evidence requirements.",
           "evidence_locator": "printed p115 physical panels A–S and comparison p114"
+        },
+        {
+          "source_page": 116,
+          "source_revision": "TP3904202-P116-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No rear lamp carrier or physical ground. Claim: Physical North American lamp carriers, C1/C22/C25 connectors, orientation, ground and actual body/market fitment. Retain existing status and external evidence requirements.",
+          "evidence_locator": "printed p116 S116-01–07, speedometer-only schematic"
         }
       ]
     },
@@ -42065,6 +42240,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No extra brake lamp or C1:28/F4 path. Claim: North American brake circuit C1:28/D5 omission, fuse4 supply, actual towing and extra lamp installation, independent circuit audit. Retain existing status and external evidence requirements.",
           "evidence_locator": "printed p115 physical panels A–S and comparison p114"
+        },
+        {
+          "source_page": 116,
+          "source_revision": "TP3904202-P116-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No extra brake lamp or brake fuse. Claim: North American brake circuit C1:28/D5 omission, fuse4 supply, actual towing and extra lamp installation, independent circuit audit. Retain existing status and external evidence requirements.",
+          "evidence_locator": "printed p116 S116-01–07, speedometer-only schematic"
         }
       ]
     },
@@ -42661,6 +42843,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No reverse lamp/shift-lock path. Claim: Reverse lamp feed from F12 15R, SB switched feed vs SB ground; market/body and optional D5:8 branch. Retain existing status and external evidence requirements.",
           "evidence_locator": "printed p115 physical panels A–S and comparison p114"
+        },
+        {
+          "source_page": 116,
+          "source_revision": "TP3904202-P116-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No reverse/shift-lock branch; 15R cluster feed only. Claim: Reverse lamp feed from F12 15R, SB switched feed vs SB ground; market/body and optional D5:8 branch. Retain existing status and external evidence requirements.",
+          "evidence_locator": "printed p116 S116-01–07, speedometer-only schematic"
         }
       ],
       "thematic_cross_audits": [
@@ -43023,6 +43212,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No reverse/shift-lock branch; 15R cluster feed does not show shift-lock current or causality. Reviewed specific claim: Shared 15R supply and shift-lock coil/start-node loading; contact short/backfeed versus isolated open and mechanical/hydraulic load alternatives. Preserve prior status and external evidence requirements.",
           "evidence_locator": "printed p114 connector legend and upper/lower/external schematic regions"
+        },
+        {
+          "source_page": 116,
+          "source_revision": "TP3904202-P116-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No reverse/shift-lock branch; 15R cluster feed only. Claim: Shared 15R supply and shift-lock coil/start-node loading; contact short/backfeed versus isolated open and mechanical/hydraulic load alternatives. Retain existing status and external evidence requirements.",
+          "evidence_locator": "printed p116 S116-01–07, speedometer-only schematic"
         }
       ],
       "thematic_cross_audits": [
@@ -46115,6 +46311,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No stalk56a or estate carrier leads. Claim: Estate rear foglamp GR lead multiplicity p81 left10/53 one/right10/46 two versus p79 left two/right one; p81 sedan left solid GR only versus p79 dashed GR branch. Retain existing status and external evidence requirements.",
           "evidence_locator": "printed p115 physical panels A–S and comparison p114"
+        },
+        {
+          "source_page": 116,
+          "source_revision": "TP3904202-P116-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No rear fog/stalk/carrier leads. Claim: Estate rear foglamp GR lead multiplicity p81 left10/53 one/right10/46 two versus p79 left two/right one; p81 sedan left solid GR only versus p79 dashed GR branch. Retain existing status and external evidence requirements.",
+          "evidence_locator": "printed p116 S116-01–07, speedometer-only schematic"
         }
       ]
     },
@@ -47699,6 +47902,13 @@
           "rationale": "31/31 underside strip and31/10 body location, F2/F5 physical positions; no socket taps, distribution15/1 construction.",
           "evidence_locator": "printed p115 panels G,I",
           "origin_review_commit": "eb7a7773561bec50d66edceed118888f71df27a3"
+        },
+        {
+          "source_page": 116,
+          "source_revision": "TP3904202-P116-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No physical distribution unit, rail or socket geometry. Claim: 15/1 repeated dashed location references, actual physical distribution unit/branch arrangement and F2/F9 rail/socket geometry. Retain existing status and external evidence requirements.",
+          "evidence_locator": "printed p116 S116-01–07, speedometer-only schematic"
         }
       ]
     },
@@ -51126,6 +51336,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "15R BL-R cluster feed shown, no new 15I label or physical F3/F5/F12 socket taps. Reviewed specific claim: 3/1 physical 15I BL-R twice versus p6/p102 BL-Y; 15R BL-R agrees. Preserve prior status and external evidence requirements.",
           "evidence_locator": "printed p114 connector legend and upper/lower/external schematic regions"
+        },
+        {
+          "source_page": 116,
+          "source_revision": "TP3904202-P116-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "15R BL-R only, no 15I conflict resolution. Claim: 3/1 physical 15I BL-R twice versus p6/p102 BL-Y; 15R BL-R agrees. Retain existing status and external evidence requirements.",
+          "evidence_locator": "printed p116 S116-01–07, speedometer-only schematic"
         }
       ]
     },
@@ -51772,6 +51989,13 @@
           "rationale": "D4+ and D3− physical inset, ground strip and body attachment; no C:15 lead, no return impedance.",
           "evidence_locator": "printed p115 panels B,G,I",
           "origin_review_commit": "eb7a7773561bec50d66edceed118888f71df27a3"
+        },
+        {
+          "source_page": 116,
+          "source_revision": "TP3904202-P116-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No bulb-failure lamp/monitor or diode bus; D4 supply only, no actual observer impact on warning. Claim: Warning supply D:4, return K/C:15 and module8 local ground, shared 2/4/31/31/31/10 reference and safe non-invasive observation. Retain existing status and external evidence requirements.",
+          "evidence_locator": "printed p116 S116-01–07, speedometer-only schematic"
         }
       ]
     },
@@ -52042,6 +52266,13 @@
           "rationale": "10/88 optical location distinct from 10/87/83/84; D physical supply/reference aliases and rear 11/41 support test design only. No observer effect measured.",
           "evidence_locator": "printed p115 panels A,B",
           "origin_review_commit": "eb7a7773561bec50d66edceed118888f71df27a3"
+        },
+        {
+          "source_page": 116,
+          "source_revision": "TP3904202-P116-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No bulb-failure lamp/monitor or diode bus; D4 supply only, no actual observer impact on warning. Claim: False bulb-failure assertion or suppression at instrument cluster 5/1 C:15 / 7/75 K: native module/wiring defect versus diagnostic observer loading, leakage, backfeed or ground-reference fault. Retain existing status and external evidence requirements.",
+          "evidence_locator": "printed p116 S116-01–07, speedometer-only schematic"
         }
       ]
     },
@@ -52255,6 +52486,13 @@
           "rationale": "10/88 front icon and rear C/D connector locations, D4+ inset corroboration; no C15 individual pin, exact PCB path or actual holder continuity.",
           "evidence_locator": "printed p115 panels A,B",
           "origin_review_commit": "eb7a7773561bec50d66edceed118888f71df27a3"
+        },
+        {
+          "source_page": 116,
+          "source_revision": "TP3904202-P116-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No physical warning holder/connector or 2/4 return/distribution construction. Claim: Physical cluster D:4/C:15 and 7/75 K/1,31/8, actual mating side/cavity orientation, fitted module/cluster identity and warning bulb holder/PCB path. Retain existing status and external evidence requirements.",
+          "evidence_locator": "printed p116 S116-01–07, speedometer-only schematic"
         }
       ]
     },
@@ -52474,6 +52712,13 @@
           "rationale": "31/31 underside strip and31/10 body attachment corroborated; 2/4 and15/1 lead count absent.",
           "evidence_locator": "printed p115 panels G,I",
           "origin_review_commit": "eb7a7773561bec50d66edceed118888f71df27a3"
+        },
+        {
+          "source_page": 116,
+          "source_revision": "TP3904202-P116-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No physical warning holder/connector or 2/4 return/distribution construction. Claim: 2/4:31/1 two SB leads, central31/31 strip and31/10 multi-lead attachment; 15/1 three R depicted vs p103 six R; actual physical branch/rail and ground termination. Retain existing status and external evidence requirements.",
+          "evidence_locator": "printed p116 S116-01–07, speedometer-only schematic"
         }
       ]
     },
@@ -52964,6 +53209,13 @@
           "rationale": "10/88 icon and C/D connector locations, D4+; no K raw BLY or C15 wire shown.",
           "evidence_locator": "printed p115 panels A,B",
           "origin_review_commit": "eb7a7773561bec50d66edceed118888f71df27a3"
+        },
+        {
+          "source_page": 116,
+          "source_revision": "TP3904202-P116-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No K/C15 or warning lamp wire. Claim: K/1 raw BLY versus C:15 BL-Y and p106 BL-Y; highlighted 10/88 rear holder, actual cluster PCB and module/connector mating side. Retain existing status and external evidence requirements.",
+          "evidence_locator": "printed p116 S116-01–07, speedometer-only schematic"
         }
       ]
     },
@@ -53419,6 +53671,13 @@
           "rationale": "D4+ and D3− physical polarity, 31/31 and31/10 location; no S/5/F12/F4 or actual observer fault.",
           "evidence_locator": "printed p115 panels B,G,I",
           "origin_review_commit": "eb7a7773561bec50d66edceed118888f71df27a3"
+        },
+        {
+          "source_page": 116,
+          "source_revision": "TP3904202-P116-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No brake-monitor-specific supply or warning states. Claim: Separate D:4 ignition supply, F12:1/3→15/9→S/5 protected input, F4 permanent brake supply and separate31/10 vs31/13 return; false warning/clear under supply or observer faults. Retain existing status and external evidence requirements.",
+          "evidence_locator": "printed p116 S116-01–07, speedometer-only schematic"
         }
       ]
     },
@@ -53472,6 +53731,13 @@
           "rationale": "Physical 10/88 icon and cluster C/D locations, D4+ inset; no module, brake switch or C7 wiring.",
           "evidence_locator": "printed p115 panels A,B",
           "origin_review_commit": "eb7a7773561bec50d66edceed118888f71df27a3"
+        },
+        {
+          "source_page": 116,
+          "source_revision": "TP3904202-P116-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No brake monitor, F4/F12 or false-warning measurement. Claim: Physical 10/88 holder, D:4 and C:15 connector, C7:1/2, C1:3/4 and unnumbered 3/9 leads; exact fitted parts. Retain existing status and external evidence requirements.",
+          "evidence_locator": "printed p116 S116-01–07, speedometer-only schematic"
         }
       ]
     },
@@ -53605,6 +53871,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No F4/F12 or15/9 physical locations. Claim: F4/F12 physical locations and separate 15/9,31/31 rails,31/10 attachment and selective 15/1 leads. Retain existing status and external evidence requirements.",
           "evidence_locator": "printed p115 physical panels A–S and comparison p114"
+        },
+        {
+          "source_page": 116,
+          "source_revision": "TP3904202-P116-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No brake monitor, F4/F12 or false-warning measurement. Claim: F4/F12 physical locations and separate 15/9,31/31 rails,31/10 attachment and selective 15/1 leads. Retain existing status and external evidence requirements.",
+          "evidence_locator": "printed p116 S116-01–07, speedometer-only schematic"
         }
       ]
     },
@@ -53736,6 +54009,13 @@
           "rationale": "Separate optical 10/88, charging and brake warning icons; supports optical reference only, no actual false warning.",
           "evidence_locator": "printed p115 panels A,B",
           "origin_review_commit": "eb7a7773561bec50d66edceed118888f71df27a3"
+        },
+        {
+          "source_page": 116,
+          "source_revision": "TP3904202-P116-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No brake monitor, F4/F12 or false-warning measurement. Claim: Native and observer-induced 10/88 warning assertion/suppression and safe physical monitoring. Retain existing status and external evidence requirements.",
+          "evidence_locator": "printed p116 S116-01–07, speedometer-only schematic"
         }
       ]
     },
@@ -54323,6 +54603,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No 2/36/2/5, C29 or F9/F10 labels; ground31/10/31/31 only, no new belt profile evidence. Claim: 31/9,31/10,31/31, F9/F10 physical socket taps and 15/1 distribution. Retain existing status and external evidence requirements.",
           "evidence_locator": "printed p115 physical panels A–S and comparison p114"
+        },
+        {
+          "source_page": 116,
+          "source_revision": "TP3904202-P116-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No F9/F10 belt circuit or physical central ground strip. Claim: 31/9,31/10,31/31, F9/F10 physical socket taps and 15/1 distribution. Retain existing status and external evidence requirements.",
+          "evidence_locator": "printed p116 S116-01–07, speedometer-only schematic"
         }
       ]
     },
@@ -54677,6 +54964,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No C1:26 W-SB or B7 variant, 2/5, door or buckle paths. Claim: C1:26 W-SB-adjacent annotation versus p9 W towing, and B:7 BL-GN (GN) variant. Retain existing status and external evidence requirements.",
           "evidence_locator": "printed p115 physical panels A–S and comparison p114"
+        },
+        {
+          "source_page": 116,
+          "source_revision": "TP3904202-P116-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No C1:26 or B7 variant; only C1:11/12/24. Claim: C1:26 W-SB-adjacent annotation versus p9 W towing, and B:7 BL-GN (GN) variant. Retain existing status and external evidence requirements.",
+          "evidence_locator": "printed p116 S116-01–07, speedometer-only schematic"
         }
       ]
     },
@@ -54813,6 +55107,13 @@
           "rationale": "A/B/C/D/E/L physical locations, D inset; E no count, 5/3 and D7 new physical labels without pinout/function; C12 unresolved.",
           "evidence_locator": "printed p115 panels B",
           "origin_review_commit": "eb7a7773561bec50d66edceed118888f71df27a3"
+        },
+        {
+          "source_page": 116,
+          "source_revision": "TP3904202-P116-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No E output, warning rail/diode bus, rheostat or optical warnings depicted; speedometer-only circuit. Claim: Cluster connector E 1-pin legend vs E1/E2 drawing and dot; C:12 omission, fitted cluster/cavity orientation and options. Retain existing status and external evidence requirements.",
+          "evidence_locator": "printed p116 S116-01–07, speedometer-only schematic"
         }
       ]
     },
@@ -54854,6 +55155,13 @@
           "rationale": "11/41,4/4,10/96 physical labels; 10/74/91 shared location and blank lamp between10/82/80. No internal rail/diode or ratings.",
           "evidence_locator": "printed p115 panels A,B",
           "origin_review_commit": "eb7a7773561bec50d66edceed118888f71df27a3"
+        },
+        {
+          "source_page": 116,
+          "source_revision": "TP3904202-P116-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No E output, warning rail/diode bus, rheostat or optical warnings depicted; speedometer-only circuit. Claim: Internal warning rail, 11/41 fuse, 4/4 RHEO and 4/5 HIC, 10/74/91 and blank lamp alternatives. Retain existing status and external evidence requirements.",
+          "evidence_locator": "printed p116 S116-01–07, speedometer-only schematic"
         }
       ]
     },
@@ -54896,6 +55204,14 @@
           "rationale": "D1 S+/D2 S−, 7/7 and fuel sender physical locations and pairs; no coil A6 transient, E transfer or calibration.",
           "evidence_locator": "printed p115 panels A,B,C,L,M,P,Q,R",
           "origin_review_commit": "eb7a7773561bec50d66edceed118888f71df27a3"
+        },
+        {
+          "source_page": 116,
+          "source_revision": "TP3904202-P116-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "7/33 winding/toothed target, twist, sealed connector, internal D2 passive and D1 direct S+ documented; no waveform, calibration, safe observer or E transfer.",
+          "evidence_locator": "printed p116 S116-02–07",
+          "origin_review_commit": "74eacdaeafdff154c68d0b165ab0530dcc23fbae"
         }
       ]
     },
@@ -54982,6 +55298,13 @@
           "rationale": "Distinct warning icons, D physical polarity, rear connector labels support bench optical baseline; no native or observer-induced effect proved.",
           "evidence_locator": "printed p115 panels A,B",
           "origin_review_commit": "eb7a7773561bec50d66edceed118888f71df27a3"
+        },
+        {
+          "source_page": 116,
+          "source_revision": "TP3904202-P116-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No E output, warning rail/diode bus, rheostat or optical warnings depicted; speedometer-only circuit. Claim: False assertion/suppression of bulb, brake, charging, oil, MIL and belt warnings under native faults or diagnostic observer. Retain existing status and external evidence requirements.",
+          "evidence_locator": "printed p116 S116-01–07, speedometer-only schematic"
         }
       ]
     },
@@ -55024,6 +55347,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No internal diode/test bus in physical illustration; optical locations only, preserve p114 topology uncertainty. Claim: Candidate internal diode test bus and 10/87 D+ lamp-check path, diode orientation and exact branch topology. Retain existing status and external evidence requirements.",
           "evidence_locator": "printed p115 physical panels A–S and comparison p114"
+        },
+        {
+          "source_page": 116,
+          "source_revision": "TP3904202-P116-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No E output, warning rail/diode bus, rheostat or optical warnings depicted; speedometer-only circuit. Claim: Candidate internal diode test bus and 10/87 D+ lamp-check path, diode orientation and exact branch topology. Retain existing status and external evidence requirements.",
+          "evidence_locator": "printed p116 S116-01–07, speedometer-only schematic"
         }
       ]
     },
@@ -55106,6 +55436,14 @@
           "rationale": "D4+/D3− and S+/S− physical labels, 11/41 location, separate31/31 and31/10; no E count or actual D2 passive, supply/ground ratings.",
           "evidence_locator": "printed p115 panels B,G,I",
           "origin_review_commit": "eb7a7773561bec50d66edceed118888f71df27a3"
+        },
+        {
+          "source_page": 116,
+          "source_revision": "TP3904202-P116-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "D4→11/41→19/3+ and A2→internal S− junction/31/6, D2 separated by rectangle explicitly drawn. D3 and E absent; no part values or full internal circuit proof.",
+          "evidence_locator": "printed p116 S116-02,03,05",
+          "origin_review_commit": "74eacdaeafdff154c68d0b165ab0530dcc23fbae"
         }
       ]
     },
@@ -55138,7 +55476,15 @@
         "FINAL_TOPOLOGY"
       ],
       "requirement": "Verify actual cluster part, connector face, pin population, E count and D7/5/3 function; no universal pin map.",
-      "reviews": []
+      "reviews": [
+        {
+          "source_page": 116,
+          "source_revision": "TP3904202-P116-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No E/D7 identity, washer/other sender or optical warning mapping on this page. Claim: E pin count, D7/5/3 identity and fitted connector orientation. Retain existing status and external evidence requirements.",
+          "evidence_locator": "printed p116 S116-01–07, speedometer-only schematic"
+        }
+      ]
     },
     {
       "id": "P115-D02",
@@ -55168,7 +55514,16 @@
         "FINAL_TOPOLOGY"
       ],
       "requirement": "Verify differential/common mode and actual return, power transient, E transfer, fuse rating and safe observer qualification.",
-      "reviews": []
+      "reviews": [
+        {
+          "source_page": 116,
+          "source_revision": "TP3904202-P116-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "Physical D1 S+/D2 S− aliases now reconciled with internal D2 series passive and A2/S− junction. D3 not shown, E separate unknown. No rated signal or electrical qualification.",
+          "evidence_locator": "printed p116 S116-02–07",
+          "origin_review_commit": "74eacdaeafdff154c68d0b165ab0530dcc23fbae"
+        }
+      ]
     },
     {
       "id": "P115-D03",
@@ -55200,7 +55555,15 @@
         "FINAL_TOPOLOGY"
       ],
       "requirement": "Resolve market and engine profile, exact color and continuity; no merge with turbo ICM5 or LH12.",
-      "reviews": []
+      "reviews": [
+        {
+          "source_page": 116,
+          "source_revision": "TP3904202-P116-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No E/D7 identity, washer/other sender or optical warning mapping on this page. Claim: C3:24 R-SB vs p12 BL-W and C2:32 variant distinction. Retain existing status and external evidence requirements.",
+          "evidence_locator": "printed p116 S116-01–07, speedometer-only schematic"
+        }
+      ]
     },
     {
       "id": "P115-D04",
@@ -55234,7 +55597,15 @@
         "FINAL_TOPOLOGY"
       ],
       "requirement": "Verify fitted part, sensor curve and switch state matrix, input loading and actual wiring.",
-      "reviews": []
+      "reviews": [
+        {
+          "source_page": 116,
+          "source_revision": "TP3904202-P116-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No E/D7 identity, washer/other sender or optical warning mapping on this page. Claim: Sender/switch physical location versus electrical behavior and actual fitment. Retain existing status and external evidence requirements.",
+          "evidence_locator": "printed p116 S116-01–07, speedometer-only schematic"
+        }
+      ]
     },
     {
       "id": "P115-D05",
@@ -55267,6 +55638,130 @@
         "FINAL_TOPOLOGY"
       ],
       "requirement": "Verify optical baseline, exact PCB rail/diode topology, actual lamp options and safe powered/unpowered observer bench matrix. SRS excluded.",
+      "reviews": [
+        {
+          "source_page": 116,
+          "source_revision": "TP3904202-P116-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No E/D7 identity, washer/other sender or optical warning mapping on this page. Claim: Optical warning positions, illumination and native vs observer interference. Retain existing status and external evidence requirements.",
+          "evidence_locator": "printed p116 S116-01–07, speedometer-only schematic"
+        }
+      ]
+    },
+    {
+      "id": "P116-D01",
+      "origin_page": 116,
+      "issue": "7/33 sensor part, winding, waveform and calibration",
+      "status": "PARTIAL",
+      "trigger_pages": [
+        117,
+        136,
+        137,
+        168,
+        169,
+        170,
+        171
+      ],
+      "watch_terms": [
+        "7/33",
+        "speedometer",
+        "tripmeter"
+      ],
+      "external_triggers": [
+        "OEM_SPEC",
+        "PART_NUMBER",
+        "BENCH",
+        "VEHICLE",
+        "FINAL_TOPOLOGY"
+      ],
+      "requirement": "Verify actual pickup and toothed target part, resistance, inductance, amplitude/frequency, air gap and pulse/km calibration.",
+      "reviews": []
+    },
+    {
+      "id": "P116-D02",
+      "origin_page": 116,
+      "issue": "D2 series passive and internal S−/A2 junction, observer loading",
+      "status": "PARTIAL",
+      "trigger_pages": [
+        117,
+        136,
+        137,
+        168,
+        169,
+        170,
+        171
+      ],
+      "watch_terms": [
+        "5/1",
+        "7/33",
+        "speedometer"
+      ],
+      "external_triggers": [
+        "OEM_SPEC",
+        "PART_NUMBER",
+        "BENCH",
+        "VEHICLE",
+        "FINAL_TOPOLOGY"
+      ],
+      "requirement": "Verify exact resistor value/function and installed PCB topology; qualify differential/common-mode loading without grounding D2.",
+      "reviews": []
+    },
+    {
+      "id": "P116-D03",
+      "origin_page": 116,
+      "issue": "Sealed connector and twisted pair with BN-W→BN transition, 31/6",
+      "status": "PARTIAL",
+      "trigger_pages": [
+        117,
+        136,
+        137,
+        168,
+        169,
+        170,
+        171
+      ],
+      "watch_terms": [
+        "C1",
+        "7/33",
+        "31/6"
+      ],
+      "external_triggers": [
+        "OEM_SPEC",
+        "PART_NUMBER",
+        "BENCH",
+        "VEHICLE",
+        "FINAL_TOPOLOGY"
+      ],
+      "requirement": "Identify seal connector and fitted orientation, wire specs and continuity; measure reference impedance.",
+      "reviews": []
+    },
+    {
+      "id": "P116-D04",
+      "origin_page": 116,
+      "issue": "D4/11/41 supply, speed/trip and E conditioned output",
+      "status": "PARTIAL",
+      "trigger_pages": [
+        117,
+        136,
+        137,
+        168,
+        169,
+        170,
+        171
+      ],
+      "watch_terms": [
+        "11/41",
+        "5/1",
+        "speedometer"
+      ],
+      "external_triggers": [
+        "OEM_SPEC",
+        "PART_NUMBER",
+        "BENCH",
+        "VEHICLE",
+        "FINAL_TOPOLOGY"
+      ],
+      "requirement": "Verify rated transient and supply, separate D3/E relationship, observer powered/unpowered and fault bench matrix.",
       "reviews": []
     }
   ],
