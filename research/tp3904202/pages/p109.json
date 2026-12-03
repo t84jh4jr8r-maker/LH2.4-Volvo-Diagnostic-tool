@@ -1,0 +1,250 @@
+{
+  "schema_version": 2,
+  "record_id": "TP3904202-P109-R0",
+  "document": {
+    "id": "TP3904202",
+    "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
+    "printed_page": 109,
+    "pdf_page_1_based": 111
+  },
+  "runtime_changes": false,
+  "vehicle_connection_approved": false,
+  "next": {
+    "printed_page": 110
+  },
+  "status": {
+    "image": "CONFIRMED",
+    "scope": "BULB_MALFUNCTION_INDICATOR_WITH_BRAKE_MONITOR_PHYSICAL_ILLUSTRATIONS",
+    "page_capture_closed": true,
+    "page_audit_complete": false,
+    "topology_approved": false,
+    "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
+    "audit_limit": "Local source capture only. p108 audit not yet closed at last remote read; full ledger review, original Python gate and remote publication pending. No independent exhaustive coverage, physical/electrical verification or installed topology approval."
+  },
+  "topic": "Bulb malfunction indicator with brake monitor — physical illustrations (heading inherited from facing schematic p108)",
+  "source_locator": "Exact original PDF SHA and 173 pages verified; printed109/PDF111/fitz110,596x842pt. Whole page render 2.5x; 6x crops (50,55,290,240),(300,55,410,245),(420,55,578,365),(215,247,350,360),(395,505,575,805),(45,655,386,805).",
+  "panels": [
+    {
+      "id": "P109-A",
+      "region": "upper left",
+      "component": "5/1,10/88",
+      "raw": [
+        "D:4 BL-R",
+        "C:15 BL-Y",
+        "10/88"
+      ],
+      "finding": "Rear cluster with four drawn multipin connector housings. D:4 leader to short central connector and C:15 to long lower-right connector. 10/88 leader identifies red-highlighted holder in lower row beneath left-end region of long connector, slightly to right of C:15 lead entry; pictogram exclamation inside bulb with radial rays. Same selected holder as p107; highlight is not actual part color. No PCB trace, mating side, cavity numbering geometry, bulb rating or cluster version."
+    },
+    {
+      "id": "P109-B",
+      "region": "upper center",
+      "component": "3/1",
+      "raw": [
+        "30 R",
+        "30 R",
+        "15R BL-R"
+      ],
+      "finding": "Two separately labelled 30 contacts and one 15R contact on circular connector; lock assembly shown separately. No 15I or 50 markings; no switch-state matrix, fitted connector numbering or bridge proof."
+    },
+    {
+      "id": "P109-C",
+      "region": "upper right",
+      "component": "15/1",
+      "raw": [
+        "R",
+        "R",
+        "R"
+      ],
+      "finding": "Distribution box with two mounting ears and three selected red leads. Dashed locator to right dash and separate dashed 15/1 left locator. Not evidence of two simultaneously fitted units, actual lead count or internal common rail geometry."
+    },
+    {
+      "id": "P109-D",
+      "region": "right middle",
+      "component": "31/10",
+      "raw": [
+        "31/10"
+      ],
+      "finding": "Multi-lead body ground attachment, ground icon and arrow, adjacent fasteners, right lower footwell location. Individual conductor colours and attachment positions not assigned; no loaded voltage drop or shared impedance verified."
+    },
+    {
+      "id": "P109-E",
+      "region": "middle above dash",
+      "component": "C7",
+      "raw": [
+        "1 Y-BN",
+        "2 GN-Y"
+      ],
+      "finding": "Rectangular connector with latch and two selected lead entries. C7:1 Y-BN; C7:2 GN-Y. p19 lists eight cavities; p109 only identifies two, not all cavity labels or mating-face orientation. Solid locator near steering column. No assignment of C7:3-8 from this image."
+    },
+    {
+      "id": "P109-F",
+      "region": "middle",
+      "component": "dashboard overview",
+      "raw": [
+        "15/1"
+      ],
+      "finding": "LHD illustration. Solid red location leaders from cluster, ignition, C7, C1, 3/9, 31/10 and central unit to depicted cabin regions. Two dashed 15/1 position leaders. These are location guides, not wiring, contact paths or simultaneous fitted-location evidence."
+    },
+    {
+      "id": "P109-G",
+      "region": "lower left",
+      "component": "C1",
+      "raw": [
+        "3 Y-R",
+        "4 Y"
+      ],
+      "finding": "Rectangular grid connector with step and end-latch features; two selected leads at labelled positions. No C1:18 shown, unlike p107. Absence of label is not proof of absence of conductor/cavity. No rear lamp part number, mating orientation or load identity."
+    },
+    {
+      "id": "P109-H",
+      "region": "lower center",
+      "component": "3/9",
+      "raw": [
+        "Y-BN",
+        "GN-Y"
+      ],
+      "finding": "Plunger-style brake-light switch with two drawn terminals and respective lead colours; arrow indicates highlighted mount at brake pedal linkage. No terminal numbers printed in p109; do not infer from perspective. Distinguish brake lamp switch from cruise brake-pedal switch and AW P-shift lock components. No adjustment/contact timing/hysteresis or current rating."
+    },
+    {
+      "id": "P109-I",
+      "region": "lower right upper view",
+      "component": "7/75,2/4,11/4,11/12",
+      "raw": [
+        "7/75",
+        "2/4",
+        "11/4",
+        "11/12"
+      ],
+      "finding": "Round 7/75 and rectangular 2/4 highlighted separately. F4 highlighted in rear/upper fuse row in depicted perspective, F12 highlighted at left end of front/lower row. No module terminal aliases, wire colours, fuse ratings or tap numbers on this panel. p4 document rates both 15 A; p5 F4 brake lights/P-shift lock, F12 multiple loads including brake monitor; not installed fuse verification."
+    },
+    {
+      "id": "P109-J",
+      "region": "lower right underside view",
+      "component": "15/9,31/31",
+      "raw": [
+        "15/9",
+        "31/31"
+      ],
+      "finding": "Short red rail labelled 15/9 adjacent to round socket and rectangular sockets; separate long dark rail 31/31. No numbered taps or socket cavities. Different supply and return structures; no physical conductor continuity, fuse terminal geometry, current or resistance confirmed."
+    }
+  ],
+  "terminal_labels": {
+    "5/1": {
+      "D:4": "BL-R",
+      "C:15": "BL-Y"
+    },
+    "10/88": "specific rear holder highlighted with leader and warning pictogram",
+    "3/1": {
+      "30": [
+        "R",
+        "R"
+      ],
+      "15R": "BL-R"
+    },
+    "15/1": [
+      "R",
+      "R",
+      "R"
+    ],
+    "31/10": "multi-lead body ground attachment",
+    "C7": {
+      "1": "Y-BN",
+      "2": "GN-Y"
+    },
+    "C1": {
+      "3": "Y-R",
+      "4": "Y"
+    },
+    "3/9": {
+      "unlabelled_terminal_leads": [
+        "Y-BN",
+        "GN-Y"
+      ]
+    },
+    "7/75": "round module location only",
+    "2/4": "rectangular relay location only",
+    "11/4": "highlighted fuse location only",
+    "11/12": "highlighted fuse location only",
+    "15/9": "short supply rail underside",
+    "31/31": "long ground rail underside"
+  },
+  "source_discrepancies": [
+    {
+      "id": "O109-C01",
+      "finding": "p109 does not show C1:18 or 7/75 S/5 Y-SB of p107; no proof conductor absent or variant fitted. p108 schematic provides contextual circuit roles, not physical module identity."
+    },
+    {
+      "id": "O109-C02",
+      "finding": "p109 C1:3/4 corroborates wire identity only. Existing p64/66 versus p30/106/108 rear lamp component ID reversal remains unresolved; neither 10/43 nor 10/50 shown."
+    },
+    {
+      "id": "O109-C03",
+      "finding": "p109 omits module K/1 and 31/8 labels shown p105/107; cannot independently resolve p107 BLY notation or pin5/S function."
+    }
+  ],
+  "cross_references": [
+    {
+      "page": 4,
+      "finding": "Existing P004-R36 F4 GN-Y and F12 BL-R, 15 A each as document rating; p109 physical locations, not terminal geometry. 15/9 and 31/31 rails are distinct."
+    },
+    {
+      "page": 5,
+      "finding": "P005-R39 F4 brake lights/P-shift lock, F12 brake monitor and other shared circuits; p109 does not prove load current or fuse fitment."
+    },
+    {
+      "page": 19,
+      "finding": "P019-R8 C7 table eight positions; selected 1/2 colours match. C7:3-8 functions not independently shown."
+    },
+    {
+      "page": 30,
+      "finding": "P030-R7 CR01 and CR06 document F4 to C7:2 to 3/9 to C7:1 to 7/75:9 and additional branches; selected physical labels match; no terminal orientation or branch proof from p109."
+    },
+    {
+      "page": 65,
+      "finding": "P065-R2 C7 and 3/9 selected colours match. Raw 10/54 and C1:18/28 not present on p109."
+    },
+    {
+      "page": 67,
+      "finding": "P067-R3 C7 and 3/9 colours match; market-specific S/5 not shown on p109."
+    },
+    {
+      "page": 105,
+      "finding": "P105-R2 selected cluster, ignition, distributor and ground locations match; 10/88 holder specifically indicated here. Dual SB 2/4:31/1 not reprinted."
+    },
+    {
+      "page": 107,
+      "finding": "P107-R0 same cluster warning-holder location and C1:3/4 lead colours. p107 additional C1:18 and monitor pin labels absent on p109; no profile merge."
+    },
+    {
+      "page": 108,
+      "finding": "Original facing schematic read only, not separately audited: ignition ON warning lit; brake pedal pressed warning goes out if fault-free. C7:2 GN-Y feed and C7:1 Y-BN output, C1:3 Y-R and :4 Y, 15/9, 31/31, F4 and F12 correspond to physical illustrations; p109 does not establish internal relay/monitor state."
+    }
+  ],
+  "diagnostic_implications": [
+    "Keep F4 brake-load and F12 warning/monitor supply paths separately observable; simultaneous supply loss may affect other shared systems. No unverified voltage threshold or fuse replacement advice.",
+    "Separate 3/9 mechanical state, switch feed and output, 7/75 branch load current, 10/88 optical state and actual cluster path; C7:1 can be shared by other functions. No intervention, injection or bridging.",
+    "Retain P104-D05: distinguish native warning assertion/suppression from observer leakage, backfeed, reference ground offset, input capacitance, unpowered clamp and sequencing effects. Compare exact healthy profile and actual faults with observer disconnected/powered/unpowered and validated bench single-fault cases. Observe D:4, C:15/K, actual local ground, warning optical/current state and branch current only after approved safe design.",
+    "Initial lit state before brake application may be native behavior in p108 profile; do not classify it as bulb defect or observer interference without known profile/state history.",
+    "No selected 7/75 terminal or pin5 direction inferred; no identification of failed individual bulb from aggregate warning. Actual thresholds, internal winding and timing remain unverified.",
+    "No physical ground-tap continuity from 31/31 and 31/10 locations; do not merge instrument/power return with arbitrary diagnostic ground or USB ground."
+  ],
+  "unresolved_items": [
+    "Installed monitor/cluster part numbers and exact profile; C1/C7 mating orientation and actual continuity, 3/9 terminal numbering and contact function/timing; no actual rear lamp ID resolution.",
+    "F4/F12 socket tap geometry, 15/9 rail and 31/31/31/10 actual ground taps/impedance; actual 15/1 selected lead count and branch mapping.",
+    "P104-D05 false warning/suppression and safe channel electrical specifications, bench/vehicle evidence outstanding."
+  ],
+  "deferred_reaudit": {
+    "reviewed": 0,
+    "pending": "UNVERIFIED",
+    "gate_execution": "NOT_RUN_ON_CURRENT_REMOTE_LEDGER",
+    "publication": "LOCAL_STAGING_ONLY",
+    "remote_base_observed": "c206abff3cd1bb88bd5c4867e1b6ef9f9ae896b4",
+    "reason": "p108 exists but page_audit_complete=false; preserve ordered workflow and avoid conflict with concurrent updates. Re-fetch latest ledger, all origin records and exact gate before publication.",
+    "gate_self_test": {
+      "git_blob_sha": "bd6662a6b9981314161321bb96382b3c562e2af2",
+      "exit_code": 0,
+      "stdout": "6 synthetic assertions passed",
+      "limit": "Original gate code matches remote p107 baseline; not p109 ledger check."
+    }
+  }
+}
