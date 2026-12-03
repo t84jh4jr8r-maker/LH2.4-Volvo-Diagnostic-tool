@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "record_id": "TP3904202-P064-R0",
+  "record_id": "TP3904202-P064-R1",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -170,5 +170,39 @@
     "Actual fitted brake monitor variant and additional lamp configuration; pin10 designation p64/p65, exact rated load and monitor threshold.",
     "Actual brake switch contact timing, resistance, fuse rating, pedal travel, wiring current, safe non-invasive observation; no inference of P-shift or cruise activation from lamp state alone.",
     "C27/C25 physical connector identity, (Y) condition, D5 installed wiring, independent segment coverage and physical continuity."
+  ],
+  "deferred_reaudit": [
+    {
+      "id": "P064-D01",
+      "source_page": 66,
+      "source_revision": "TP3904202-P066-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "Dedicated p66 repeats p64 left10/50 Y-R and right10/43 Y; contradicts p30 raw IDs. Keep existing conflict pending component list and later dedicated drawings.",
+      "evidence_locator": "NA66-03,05"
+    },
+    {
+      "id": "P064-D01",
+      "source_page": 67,
+      "source_revision": "TP3904202-P067-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "Both body panels show left10/50 Y-R, right10/43 Y, supporting p64–66. Not a physical vehicle verification; p30 discrepancy retained.",
+      "evidence_locator": "sedan and estate lamp panels"
+    },
+    {
+      "id": "P064-D03",
+      "source_page": 66,
+      "source_revision": "TP3904202-P066-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "p66 three winding drawing and dedicated output5/S Y-SB → C1:18 → extra brake lamp; p64 extra lamp sourced from left monitored branch. Distinct variants; no D5:6/C1:28 shown in p66. Actual fitted variant and rated thresholds remain unresolved.",
+      "evidence_locator": "NA66-02,04"
+    },
+    {
+      "id": "P064-D03",
+      "source_page": 67,
+      "source_revision": "TP3904202-P067-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "Physical 7/75 list 5/S Y-SB and C1:18 Y-SB confirms dedicated extra lamp route; raw 10/54 vs schematic 54L retained. No actual part number or physical measurements.",
+      "evidence_locator": "7/75 and C1 panels"
+    }
   ]
 }
