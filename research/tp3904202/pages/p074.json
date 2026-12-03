@@ -1,0 +1,135 @@
+{
+  "schema_version": 2,
+  "record_id": "TP3904202-P074-R0",
+  "document": {
+    "id": "TP3904202",
+    "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
+    "printed_page": 74,
+    "pdf_page_1_based": 76
+  },
+  "runtime_changes": false,
+  "vehicle_connection_approved": false,
+  "next": {
+    "printed_page": 75
+  },
+  "status": {
+    "image": "CONFIRMED",
+    "scope": "SHARED_BODY_TRUNK_LIGHT_4DOOR_5DOOR",
+    "page_capture_closed": true,
+    "page_audit_complete": false,
+    "topology_approved": false,
+    "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED"
+  },
+  "topic": "Trunk light",
+  "source_locator": "Original PDF SHA-256 verified, 173 pages; physical p76 full 240 dpi render 1987x2807 and native-resolution left detail; upper-left/lower-left labeled diagrams and right-side operating states inspected.",
+  "components": [
+    "1/1",
+    "15/1",
+    "11/2",
+    "11/5",
+    "C1",
+    "C21",
+    "C98",
+    "10/22",
+    "10/25",
+    "3/35",
+    "10/24",
+    "3/78",
+    "31/11",
+    "31/13"
+  ],
+  "nets": [
+    {
+      "id": "TL01",
+      "path": "1/1 positive R → 15/1 R → common input bridge 11/2:1 and 11/5 → 11/5:3 GN-R → C1:29 GN-R. F2 is not series protection; no ignition switch in this path."
+    },
+    {
+      "id": "TL02",
+      "path": "C1:29 GN-R branches to C21:2 GN-R → 10/22; C98:1 GN-R is shown at junction with two drawn incoming GN-R routes. Retain branches; no physical parallel-conductor assumption.",
+      "scope": "Both body variants as drawn."
+    },
+    {
+      "id": "TL03",
+      "path": "5-door (*) C98:1 GN-R → 10/25 lamp element → integral selector drawn on W-SB branch → 3/35 open contact (lid shut) → unnumbered local body earth. Separate selector contact SB → C98:4 SB → splice/ground 31/11.",
+      "limit": "SB ground branch is shown but not selected in the two illustrated operating states. Exact selector detents, manual-on/off functions, contact ratings and physical continuity unverified."
+    },
+    {
+      "id": "TL04",
+      "path": "4-door (**) 11/5:3 via C1:29 and GN-R network with C21:2 and C98:1 → 10/24:1 GN-R; lamp symbol and series internal contact shown → 10/24:2 GN-R → 3/78:1 contact → 3/78:8 SB → 31/13.",
+      "limit": "3/78 motor symbol terminals 6 and 7 drawn separately; no motor supply or coupling logic inferred. GN-R on lamp return before ground switch is not an unconditional battery feed."
+    }
+  ],
+  "states": [
+    {
+      "caption": "Trunk lid shut all lights off",
+      "five_door": "10/25 selector drawn toward W-SB; 3/35 open; lamp off",
+      "four_door": "10/24 internal series contact drawn closed; 3/78:1–8 open; lamp off"
+    },
+    {
+      "caption": "Trunk open",
+      "five_door": "3/35 closed to unnumbered local ground, 10/25 illuminated; SB via C98:4 branch not highlighted",
+      "four_door": "3/78:1–8 closed; 10/24 illuminated; SB return to rear ground"
+    }
+  ],
+  "terminal_labels": {
+    "11/5": {
+      "3": "GN-R"
+    },
+    "C1": {
+      "29": "GN-R"
+    },
+    "C21": {
+      "2": "GN-R"
+    },
+    "C98": {
+      "1": "GN-R",
+      "4": "SB (5-door branch)"
+    },
+    "10/24": {
+      "1": "GN-R",
+      "2": "GN-R"
+    },
+    "3/78": {
+      "1": "GN-R",
+      "6": "motor terminal, wire not depicted",
+      "7": "motor terminal, wire not depicted",
+      "8": "SB"
+    },
+    "3/35": {
+      "unnumbered": "W-SB and local ground symbol"
+    },
+    "10/25": {
+      "unnumbered": "GN-R feed, W-SB switched return, SB alternative ground"
+    }
+  },
+  "cross_references": [
+    {
+      "page": 9,
+      "finding": "C1:29 listed trunk light, interior light and left rear door warning light; p74 independently traces trunk branch and C21:2 continuation. Antenna endpoint still unresolved."
+    },
+    {
+      "page": 72,
+      "finding": "C1:29 and C21:2 GN-R feed to 10/22 corroborated; p74 adds C98:1 and body-specific trunk lamp paths."
+    },
+    {
+      "page": 21,
+      "finding": "31/13 listed trunk lighting and LH primer pump; p74 four-door return at 31/13. p20/22 rear estate alternative 31/11 relevant to 5-door; distinguish 5-door lamp selector SB branch from 3/35 local earth."
+    },
+    {
+      "page": 70,
+      "finding": "Shared F5 battery-fed lighting load; no evidence resolving 5/1C:1 continuation."
+    }
+  ],
+  "diagnostic_implications": [
+    "Separate 4-door and 5-door models; do not transfer 3/78 pin assignments to 3/35 or conflate 10/24 with 10/25.",
+    "Key-off battery draw from stuck trunk switch or selector is plausible, not a measured current or diagnosed actual vehicle fault. In 4-door, GN-R at 10/24:2 can be a switched return; do not infer constant source by wire color.",
+    "Rear ground 31/13 is a documented common endpoint for 4-door trunk light and LH primer pump; 5-door 31/11 branch is separate from local lid-switch earth. Shared endpoint does not prove same individual conductor or stall causation.",
+    "No active fault injection, thresholds, runtime changes, or connection approval."
+  ],
+  "unresolved_items": [
+    "Actual 4/5-door fitment, exact part and connector orientation, C98 physical branch mapping; p75 physical panels to review.",
+    "10/25 selector detents and switch 3/35 local ground identity; 10/24 internal contact and 3/78 motor terminals/relationship; later lock diagrams and OEM data.",
+    "Installed F5 rating, lamp load and parasitic draw; rear ground impedance and physical pump correlation. 5/1C:1 remains open."
+  ],
+  "deferred_reaudit": "Pending."
+}
