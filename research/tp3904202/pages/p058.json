@@ -1,0 +1,204 @@
+{
+  "schema_version": 2,
+  "record_id": "TP3904202-P058-R0",
+  "document": {
+    "id": "TP3904202",
+    "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
+    "printed_page": 58,
+    "pdf_page_1_based": 60
+  },
+  "runtime_changes": false,
+  "vehicle_connection_approved": false,
+  "next": {
+    "printed_page": 59
+  },
+  "status": {
+    "image": "CONFIRMED",
+    "scope": "EUROPEAN_OPTION_GERMANY_DOCUMENT_ASSOCIATION",
+    "page_capture_closed": false,
+    "page_audit_complete": false,
+    "topology_approved": false,
+    "target": "OWNER_EUROPEAN_GLASS_HEADLAMP_BASELINE_OPTION_UNVERIFIED"
+  },
+  "topic": "Beam width control (headlamp adjustment)",
+  "source_locator": "Verified original SHA-256 and 173 pages, physical p60, enlarged main diagram and lower operational illustration",
+  "components": [
+    "6/38",
+    "6/39",
+    "3/59",
+    "10/70",
+    "10/66",
+    "C2",
+    "C3",
+    "31/1",
+    "31/2",
+    "31/10",
+    "31/31",
+    "3/2",
+    "16/1",
+    "1/1",
+    "15/1",
+    "15/2",
+    "2/37",
+    "3/1",
+    "3/5",
+    "7/75",
+    "11/19",
+    "11/20",
+    "11/25",
+    "11/21",
+    "5/1"
+  ],
+  "circuits": [
+    {
+      "id": "BW01",
+      "topic": "Left adjustment motor",
+      "traces": [
+        "6/38:1 GN-BN → C2:3 wheel-housing side branch",
+        "6/38:2 GR → C2:15 → 3/59:1",
+        "6/38:3 BN → junction with lamp4 SB → 31/2",
+        "10/70:2 GN → C2:3 wheel-housing side branch",
+        "C2:3 instrument-panel side GN → 11/19 low beam feed"
+      ],
+      "note": "p59 shows GN and GN-BN on same C2:3 wheel-side cavity. Fused low-beam supply shared on diagram; no physical splice location or current rating.",
+      "source": {
+        "printed_page": 58,
+        "region": "Left adjustment motor"
+      },
+      "runtime_enabled": false
+    },
+    {
+      "id": "BW02",
+      "topic": "Right adjustment motor",
+      "traces": [
+        "6/39:1 GN-BN → C3:2 wheel-housing side branch",
+        "6/39:2 GR → C3:16 → 3/59:1",
+        "6/39:3 BN (BN-SB) → junction with lamp4 SB → 31/1",
+        "10/66:2 GN-W → C3:2 wheel-housing side branch",
+        "C3:2 instrument-panel side GN-W → 11/20 low beam feed"
+      ],
+      "note": "BN-SB parenthetical retained; exact condition unknown. p59 confirms two leads at C3:2 wheel side. Do not treat actuator signal as ECU input.",
+      "source": {
+        "printed_page": 58,
+        "region": "Right adjustment motor"
+      },
+      "runtime_enabled": false
+    },
+    {
+      "id": "BW03",
+      "topic": "Adjustment switch 3/59",
+      "traces": [
+        "3/59:1 GR lead A → C2:15 → 6/38:2",
+        "3/59:1 GR lead B → C3:16 → 6/39:2",
+        "3/59:2 BL → off-page 5/1B:1",
+        "3/59:4 W → junction → 11/21:2",
+        "3/59:4 W → same junction → 5/1A:5",
+        "3/59:3 SB → 31/31 → 31/10"
+      ],
+      "note": "Internal coil-like and lamp symbols drawn; no verified potentiometer law, feedback topology, PWM, voltage or current specification. p59 switch shows dial 0–5, with intermediate numbers; physical positions/angle not inferred.",
+      "source": {
+        "printed_page": 58,
+        "region": "Adjustment switch 3/59"
+      },
+      "runtime_enabled": false
+    },
+    {
+      "id": "BW04",
+      "topic": "Permanent supply",
+      "traces": [
+        "1/1:+ R → 15/1",
+        "1/1:- → unnumbered ground symbol",
+        "15/1 R → 2/37:30 via junction",
+        "15/1 R → 3/1:30 lead A",
+        "15/1 R → 3/1:30 lead B",
+        "15/1 R → 15/2 rail → 3/2:3"
+      ],
+      "note": "Functional traces only, not independently audited atomic edges.",
+      "source": {
+        "printed_page": 58,
+        "region": "Permanent supply"
+      },
+      "runtime_enabled": false
+    },
+    {
+      "id": "BW05",
+      "topic": "Light switch and relay",
+      "traces": [
+        "3/1:15I BL-Y → 3/2:1",
+        "11/25 upper/lower connection region referenced on BL-Y route; compact tap orientation not independently verified",
+        "3/2:3 R → 15/2",
+        "3/2:7 W → 2/37:87",
+        "3/2:4 Y-W → 16/1:6 → 2/37:85 as printed",
+        "2/37:86 as printed SB → 31/31",
+        "2/37:87b Y → 3/5:56"
+      ],
+      "note": "p58 and p59 reverse the printed 85/86 coil labels vs p46/47/54/55/56/57. Preserve as source conflict; do not choose canonical DIN/cavity polarity or assume interchangeability. F25 compact geometry not resolved by this page.",
+      "source": {
+        "printed_page": 58,
+        "region": "Light switch and relay"
+      },
+      "runtime_enabled": false
+    },
+    {
+      "id": "BW06",
+      "topic": "Low beam monitor and shared supply",
+      "traces": [
+        "3/5:56b Y-W → 3/2:5 reference → 7/75:56B/6",
+        "7/75:56BL/2 GN → 11/19 → C2:3",
+        "7/75:56BR/7 GN-W → 11/20 → C3:2",
+        "31/31 SB → 31/10"
+      ],
+      "note": "Lower operational illustration highlights both motor supply paths and GR command branches; does not establish a numerical motor command, movement or threshold.",
+      "source": {
+        "printed_page": 58,
+        "region": "Low beam monitor and shared supply"
+      },
+      "runtime_enabled": false
+    }
+  ],
+  "motor_pinout": {
+    "6/38": {
+      "1": "GN-BN",
+      "2": "GR",
+      "3": "BN"
+    },
+    "6/39": {
+      "1": "GN-BN",
+      "2": "GR",
+      "3": "BN (BN-SB)"
+    }
+  },
+  "switch_pinout": {
+    "3/59": {
+      "1": [
+        "GR",
+        "GR"
+      ],
+      "2": "BL",
+      "3": "SB",
+      "4": "W"
+    }
+  },
+  "relay_labels_raw": {
+    "2/37": {
+      "30": "R",
+      "85": "Y-W",
+      "86": "SB",
+      "87": "W",
+      "87b": "Y"
+    }
+  },
+  "source_conflicts": [
+    {
+      "id": "P058-D01",
+      "observation": "p58 labels coil 85 Y-W,86 SB and p59 lists 86/2 SB,85/4 Y-W; p46/47 and other beam diagrams list opposite colors on same numbered aliases.",
+      "disposition": "CONFLICT; no canonical merge or polarity assumption"
+    }
+  ],
+  "market_basis": "p11 C2:3 and :15 and p12 C3:2 and :16 tables associate beam width control with Germany. Owner Korean official-import European glass headlamp baseline does not prove this option installed.",
+  "unresolved_items": [
+    "2/37 coil label/physical socket conflict; actual diode/suppression polarity and part number.",
+    "3/59 internal circuit, command range and motor feedback/current/angle characteristics; exact fitted option and ground/splice geometry.",
+    "Off-page 5/1B:1,5/1A:5,11/21:2 and 11/25 region independent tracing; full visual segment audit and safety design."
+  ]
+}
