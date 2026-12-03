@@ -1,0 +1,45 @@
+name: Temporary TP3904202 p102 original gate
+on:
+  push:
+    branches: [research/tp3904202-page-audit]
+    paths: ['.github/workflows/tp3904202-p102-audit-temp.yml']
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 71e9501b6d7ea12017d78113e40fc1cdbb3b0356
+          fetch-depth: 0
+      - name: Original Python gates and exact evidence
+        run: |
+          git rev-parse HEAD
+          git ls-tree HEAD research/tp3904202/review_gate.py
+          git merge-base --is-ancestor 48f441c78ef89729be9477f881c48c4840009e07 HEAD
+          python research/tp3904202/review_gate.py --self-test
+          python research/tp3904202/review_gate.py 102 --check
+          python - <<'PY'
+          import sys,json,subprocess,collections,pathlib
+          r=pathlib.Path('research/tp3904202')
+          sys.path.insert(0,str(r))
+          import review_gate as g
+          l=json.loads((r/'deferred_review.json').read_text())
+          old=json.loads(subprocess.check_output(['git','show','0da39d6adce68c20833d69e8d7e2941bbff5ed7e:research/tp3904202/deferred_review.json']))
+          p101=json.loads(subprocess.check_output(['git','show','0da39d6adce68c20833d69e8d7e2941bbff5ed7e:research/tp3904202/pages/p101.json']))
+          assert not g.queue(old,p101,101)
+          assert len(l['entries'])==len(old['entries'])+3
+          for a,b in zip(old['entries'],l['entries']):
+              assert a['id']==b['id'] and b['reviews'][:len(a['reviews'])]==a['reviews']
+          reviews=[(e,v) for e in l['entries'] for v in e['reviews'] if v['source_page']==102 and v['source_revision']=='TP3904202-P102-R0']
+          for e,v in reviews:
+              if v['outcome']=='NO_NEW_EVIDENCE': continue
+              path=f"research/tp3904202/pages/p{e['origin_page']:03d}.json"
+              a=json.loads(subprocess.check_output(['git','show',v['origin_review_commit']+':'+path]))
+              assert any(x['id']==e['id'] and x['source_page']==102 and x['source_revision']==v['source_revision'] and x['outcome']==v['outcome'] and x['finding']==v['rationale'] for x in a['deferred_reaudit'])
+          pages=sorted((r/'pages').glob('p*.json'))
+          assert [int(x.stem[1:]) for x in pages]==list(range(1,103))
+          queues={int(x.stem[1:]):len(g.queue(l,json.loads(x.read_text()),int(x.stem[1:]))) for x in pages}
+          print('AUDIT_RESULT',json.dumps(dict(entries=len(l['entries']),reviews=sum(len(e['reviews']) for e in l['entries']),outcomes=collections.Counter(v['outcome'] for e,v in reviews),origin_links=sum('origin_review_commit' in v for e,v in reviews),regression_total=sum(queues.values()),regression_pages=sum(v>0 for v in queues.values()),latest={k:v for k,v in queues.items() if k>=87})))
+          PY
