@@ -16,10 +16,10 @@
     "image": "CONFIRMED",
     "scope": "BULB_MALFUNCTION_INDICATOR_EXTRA_BRAKE_LIGHT_DOCUMENT_PROFILES",
     "page_capture_closed": true,
-    "page_audit_complete": false,
+    "page_audit_complete": true,
     "topology_approved": false,
     "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
-    "audit_limit": "Original source capture; mandatory reaudits and original Python gate pending. Actual fitment, electrical behavior and independent exhaustive coverage unapproved."
+    "audit_limit": "Document capture and mandatory review completed. Actual equipment, physical/electrical validation, independent exhaustive coverage and installed topology remain unapproved."
   },
   "topic": "Bulb malfunction indicator for cars with extra brake light",
   "source_locator": "Original PDF SHA verified; 173 pages; printed106/PDF108/fitz107,596x842pt. Full 3x; 5x crops (40,80,560,310),(40,300,560,500),(40,490,560,760); 10x (90,315,285,500); 8x (110,410,550,550).",
@@ -187,5 +187,24 @@
     "10/43 versus10/50 identifier reversal p66/p106; verify component index and body/market physical carrier before canonical assignment.",
     "Exact extra-lamp connector identifier and continuity, EU/OS branch tap, rear31/13 actual grounding; no rating or electrical approval.",
     "P104-D05 profile-specific healthy load baseline, false assertion/suppression, observer influence and bench acceptance not executed."
-  ]
+  ],
+  "deferred_reaudit": {
+    "reviewed": 74,
+    "automatic_candidates": 74,
+    "partial_evidence": 31,
+    "conflict": 3,
+    "no_new_evidence": 40,
+    "new_items": 3,
+    "ledger_commit": "bfc14d3dfdf0ee7daf3ac0eff55cd1118a9c6216",
+    "pending": 0,
+    "gate_execution": "Original Python self-test (6 assertions) and 106 --check passed on exact checkout. Prior 273 entries and 4529 reviews retained, 34 origin links verified, prior p105 baseline gate passed. Separate cumulative queue 3448 candidates across 78 pages. P104-D05 partial evidence and unresolved status verified.",
+    "gate_execution_evidence": {
+      "checkout_commit": "bfc14d3dfdf0ee7daf3ac0eff55cd1118a9c6216",
+      "workflow_run_id": 47145843088,
+      "job_id": 144393502254,
+      "result": "success",
+      "url": "https://github.com/t84jh4jr8r-maker/LH2.4-Volvo-Diagnostic-tool/actions/runs/47145843088/job/144393502254",
+      "ledger_blob": "70ceda9205207a1cde2d75859a54894180b3fdd1"
+    }
+  }
 }
