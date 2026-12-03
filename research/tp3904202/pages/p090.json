@@ -1,0 +1,284 @@
+{
+  "schema_version": 2,
+  "record_id": "TP3904202-P090-R0",
+  "document": {
+    "id": "TP3904202",
+    "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
+    "printed_page": 90,
+    "pdf_page_1_based": 92
+  },
+  "runtime_changes": false,
+  "vehicle_connection_approved": false,
+  "next": {
+    "printed_page": 91
+  },
+  "status": {
+    "image": "CONFIRMED",
+    "scope": "HEADLIGHT_WASH_WIPE_SHARED_EUROPEAN_PROFILE_WITH_ENGINE_VARIANTS",
+    "page_capture_closed": true,
+    "page_audit_complete": false,
+    "topology_approved": false,
+    "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
+    "audit_limit": "Source capture only; sequential re-audit and original Python gate pending."
+  },
+  "topic": "Headlight wash/wipe",
+  "source_locator": "Verified original SHA-256, 173 pages, printed90/PDF92/fitz91, 596x842 pt; full image and four enlarged quadrants; 14x relay crop (325,410,402,484); 12x distribution crop (287,472,465,564).",
+  "depicted_state": {
+    "caption": "Wiper motors in parking cycle",
+    "finding": "Red external paths: battery R to15/1 and both ignition30 leads, ignition X SB to F16/F15 upper supply bridge, F15 element and lower outlet, Y to relay15 and C3:15/right motor53a, relay exterior Y branch to switch53a/C2:4/left motor53a. Red does not extend to motor windings or all internal contact paths. Ignition key arrow depicted toward operating sector; no exact numbered key position inferred from drawing. 3/12 internal link 53/31b consistent with position0; no timing inference. Relay movable contact at S–31b and upper 15 fixed contact separate in illustration; electronic control block depicted, internal algorithm unverified."
+  },
+  "nets": [
+    {
+      "id": "O90-01",
+      "segments": [
+        "1/1 positive→15/1 R",
+        "15/1→3/1:30 R (two separate lines)",
+        "1/1 negative→unnumbered ground symbol",
+        "3/1:X→11/16 upper SB",
+        "11/16 upper→11/15 upper drawn supply bridge",
+        "11/15 lower printed2→Y branch to 2/4:15/4 and C3:15"
+      ],
+      "note": "F15 rating25A and F16 rating30A from p4 only; F16 element not in series. p88 F15 lower printed3 vs p90 lower2; preserve distinct tap notation, no physical geometry confirmed. No supply terminal numerals visible here."
+    },
+    {
+      "id": "O90-02",
+      "segments": [
+        "F15:2 Y→2/4:15 (external numeric4 appears on adjacent lower lead region)",
+        "2/4:15 external common Y→3/12:53a numeric3",
+        "3/12:3 Y→C2:4 Y→junction→C63:2 Y→6/4:53a",
+        "F15:2 Y→C3:15 Y→C64:2 Y→6/3:53a"
+      ],
+      "note": "Left/right permanent park feeds share F15 but separate depicted branches. 2/4 exterior feed is not proof of series relay switching. p90 confirms p88 common feed and p89 two Y at53a(3)."
+    },
+    {
+      "id": "O90-03",
+      "segments": [
+        "3/12:P numeric4 BL-R→C2:18 BL-R→junction→C63:1 (BL-R harness side, R motor side)→6/4:53",
+        "3/12:4 second BL-R lead→2/4:86 region (vertical lead)",
+        "2/4:86 region diagonal BL-R→C3:17 BL-R→junction→C64:1 (BL-R harness side, R motor side)→6/3:53"
+      ],
+      "note": "At relay86 the two drawn external leads meet; retain separate lead paths. Numeric3 appears below86 near diagonal lead; exact cavity number verify p91/93. Right and left motor command color transition at connectors not a short to battery R."
+    },
+    {
+      "id": "O90-04",
+      "segments": [
+        "3/12:J numeric5 BL-Y→2/4 upper J-like control entry (external numeral faint; candidate5, not confirmed)",
+        "3/12:31b numeric6 W→2/4:S numeric6",
+        "3/12:53b numeric1 open external endpoint on this sheet",
+        "3/12:53 numeric2 open external endpoint on this sheet"
+      ],
+      "note": "Open endpoint in this function sheet does not establish absent installed wire. Relay labels S,31b,15,86,31; upper control terminal label/numeral not sharp. Relay 31b contact node internal in p90; no separate external lead traced. No invented pinout."
+    },
+    {
+      "id": "O90-05",
+      "segments": [
+        "2/4:31 numeric1 candidate SB→31/31 ground rail",
+        "31/31→31/10 SB"
+      ],
+      "note": "p90 rail ground shared documented reference with LH main pump p22; physical individual conductor and impedance not verified. Do not equate common return with stall causality."
+    },
+    {
+      "id": "O90-06",
+      "segments": [
+        "6/4:31 SB→C63:3 SB→junction→31/2 SB",
+        "6/3:31 SB→C64:3 SB→junction→31/1 SB"
+      ],
+      "note": "C64 ground contact drawn separately from signal contacts1/2 but same connector ID. Distinct ground allocation. Motor symbols contain M, internal park/changeover contact and other small elements; exact internal electrical ratings, position/dynamics and diode or switch behavior not inferred from raster."
+    },
+    {
+      "id": "O90-07",
+      "segments": [
+        "6/2 unnumbered left terminal→dashed BL-R→left C63:1 harness-side junction",
+        "6/2 unnumbered right terminal→dashed SB→left ground31/2 junction"
+      ],
+      "profile": "Left-side washer branch depicted with dashed leads; separate named-engine alternate routes in O90-08. B230FB candidate based on p11 non-FT/GT note, actual fitment unverified."
+    },
+    {
+      "id": "O90-08",
+      "segments": [
+        "6/2 same left terminal→alternate dashed route around lower label D24TIC, B200FT, B230FT/GT→right C64:1 harness-side BL-R junction",
+        "6/2 same right terminal→alternate dashed SB route marked D24TIC, B200FT, B230FT/GT→right ground31/1 junction"
+      ],
+      "profile": "Explicit engine conditional alternate, D24TIC excluded, B200FT and B230FT/GT tracked separate from B230FB. Do not electrically combine both dashed return or command routes, and do not interpret crossings of solid Y/BL-R and dashed lines without junction as connections."
+    }
+  ],
+  "terminal_labels": {
+    "3/1": {
+      "30": [
+        "R",
+        "R"
+      ],
+      "X": "SB"
+    },
+    "11/15": {
+      "upper": "unnumbered common supply",
+      "lower_printed": "2 (p88 printed3)"
+    },
+    "11/16": {
+      "upper": "unnumbered common supply",
+      "lower": "not traced"
+    },
+    "3/12": {
+      "1": "53b external open on sheet",
+      "2": "53 external open on sheet",
+      "3": "+53a Y",
+      "4": "P BL-R x2",
+      "5": "J BL-Y",
+      "6": "31b W"
+    },
+    "2/4": {
+      "15": "Y x2 common external region; numeric4 candidate/corroborated p88",
+      "31": "SB; numeric1 candidate",
+      "86": "BL-R x2 common region; numeric3 candidate",
+      "S": "W; numeric6 visible",
+      "31b": "internal contact node, external not traced",
+      "upper": "J-like control entry BL-Y; external numeral faint, candidate5 unverified"
+    },
+    "C2": {
+      "4": "Y",
+      "18": "BL-R"
+    },
+    "C3": {
+      "15": "Y",
+      "17": "BL-R"
+    },
+    "C63": {
+      "1": "BL-R→R",
+      "2": "Y",
+      "3": "SB"
+    },
+    "C64": {
+      "1": "BL-R→R",
+      "2": "Y",
+      "3": "SB (separate drawing)"
+    },
+    "6/3,6/4": {
+      "31": "SB",
+      "53": "R",
+      "53a": "Y"
+    },
+    "6/2": {
+      "terminals": "unnumbered BL-R command and SB return, alternate dashed paths"
+    },
+    "31/31": "SB→31/10"
+  },
+  "switch_matrix": {
+    "component": "3/12",
+    "caption": "Interconnected junctions at different positions of switch 3/12",
+    "positions": {
+      "0": [
+        [
+          "53",
+          "31b"
+        ]
+      ],
+      "1": [
+        [
+          "+53a",
+          "53"
+        ]
+      ],
+      "2": [
+        [
+          "+53a",
+          "53b"
+        ]
+      ],
+      "3": [
+        [
+          "+53a",
+          "J"
+        ],
+        [
+          "53",
+          "31b"
+        ]
+      ],
+      "4": [
+        [
+          "+53a",
+          "P"
+        ],
+        [
+          "53",
+          "31b"
+        ]
+      ]
+    },
+    "note": "Each array is separate electrically interconnected group per red vertical link; groups in positions3/4 not merged. 0 neutral, 1/2 downward positions, 3 upward, 4 inward/toward stalk direction pictogram; no dwell times, rated contact currents or transition overlap stated."
+  },
+  "source_conflicts": [
+    {
+      "id": "O90-C01",
+      "finding": "p90 3/12 schematic AND explicit matrix caption plus 53a numeric3 resolve strong documentary identity evidence against p89 raw3/2 washer/wiper panel. Preserve p89 raw label; 3/12 is canonical candidate for this function; no global alias 3/2→3/12. Index/p91/p93 corroboration still requested; no physical fitment inference."
+    },
+    {
+      "id": "O90-C02",
+      "finding": "p88 F15 lower printed3 vs p90 printed2, both Y function routes; p4 fuse diagram only unlabeled F15 ports. Distinct outlet/tap numbers retained, no assumption of identical physical cavity or contradiction in common fused supply."
+    },
+    {
+      "id": "O90-C03",
+      "finding": "p90 relay2/4 upper small label/numeric not fully legible; 86 lower numeric3 and31 numeric1 candidate, 15/4 corroborated p88, S6 clear. 31b internal node no external path shown; no exact socket table until p91/93."
+    }
+  ],
+  "cross_references": [
+    {
+      "page": 4,
+      "finding": "F14–16 common supply; p90 F15/F16 upper bridge and F15 lower printed2. p4 rating F15 25A/F16 30A."
+    },
+    {
+      "page": 5,
+      "finding": "F15 horn/wash-wipe allocation; F16 HVAC separately fused."
+    },
+    {
+      "page": 6,
+      "finding": "X switched SB and two 30 R; parking-cycle depicted powered, no complete ignition-state or crank-drop measurement."
+    },
+    {
+      "page": 7,
+      "finding": "2/4 intermittent windshield wiper relay, internal control and changeover now depicted."
+    },
+    {
+      "page": 11,
+      "finding": "EZK C2:4 Y and18 BL-R, headlight wiper not USA/CDN; p11 :18 windshield washer non-FT/GT agrees left alternate candidate. Do not borrow REX/diesel configuration."
+    },
+    {
+      "page": 12,
+      "finding": "C3:15 Y non-USA/CDN headlight wiper vs W-SB LH/Regina26 USA/CDN distinct market reuse; :17 BL-R headlight and conditional washer branches. p90 explicit right motor route and named-engine pump alternate."
+    },
+    {
+      "page": 20,
+      "finding": "6/3 right motor31→31/1 and6/4 left motor31→31/2; explicit conditional washer motor return variants. No change to RSR/fan/ABS allocation."
+    },
+    {
+      "page": 21,
+      "finding": "2/4:31→31/31→31/10; common documented point with main LH pump from p22, not shared individual conductor or measured impedance."
+    },
+    {
+      "page": 46,
+      "finding": "3/2 is headlight switch, distinct from 3/12 wiper; p89 raw conflicting label only."
+    },
+    {
+      "page": 88,
+      "finding": "F15 Y supply and 3/12:53a/3, 2/4:15/4 shared regions; p90 actual6/4 motor identity, relay schematic and terminal matrix; 6/1 windshield motor deferred."
+    },
+    {
+      "page": 89,
+      "finding": "3/12 explicit twice plus 53a/3 confirms wiper function identity, 3/2 raw pictorial label preserved."
+    }
+  ],
+  "diagnostic_implications": [
+    "Separate common X/F15 feed, permanent park supply Y and switched wash command BL-R, ground 31/1/2, relay return31/10. No runtime or safe probe approval.",
+    "C3:15 market-specific reuse is critical: European headlight wiper Y vs USA/CDN LH/Regina26 W-SB, never merge by cavity alone. Korean glass-headlamp import user evidence supports European candidate, not proof of installed washer option.",
+    "Possible common ground disturbance on documented main pump/relay point is a hypothesis requiring loaded voltage-drop measurement and safe fixture design; no causal engine stall rule. Washer motor branches conditional by engine, not parallel returns."
+  ],
+  "unresolved_items": [
+    "Physical 2/4 socket map and internal timing/current/transient specifications; exact upper control marking, 31b external use and motor park internals; p91/92/93.",
+    "F15 lower2 vs p88 lower3 exact physical tap/continuity and installed fuse rating; 6/1 windshield motor still not traced; actual variant and market fitment.",
+    "6/2 dashed left/right conditional routing and fitted washer hardware; actual return impedance, safe measurement limits and independent segment coverage. No vehicle/SRS connection."
+  ],
+  "deferred_reaudit": {
+    "status": "PENDING",
+    "gate_execution": "Not executed; no completion claim."
+  }
+}
