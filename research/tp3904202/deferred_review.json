@@ -648,6 +648,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p69 physical panels: rear lighting returns only, no shield or engine ground topology evidence.",
           "evidence_locator": "p69 original physical panels"
+        },
+        {
+          "source_page": 70,
+          "source_revision": "TP3904202-P070-R1",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "GL06 identifies a body lighting return; no shield termination or sensor ground evidence.",
+          "evidence_locator": "printed p70 GL06"
         }
       ]
     },
@@ -1567,6 +1574,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p68 reversing lamp schematic: F12 printed circuit/location only, no fitted fuse rating.",
           "evidence_locator": "p68 original full render and enlarged upper/rear/C15 crops"
+        },
+        {
+          "source_page": 70,
+          "source_revision": "TP3904202-P070-R1",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "GL01 establishes the drawn F5 feed, not the installed fuse value or equipped load set.",
+          "evidence_locator": "printed p70 GL01"
         }
       ]
     },
@@ -1763,6 +1777,14 @@
           "rationale": "F12/11/12 supplies reversing switch via 3/1:15R BL-R, fuse terminal1 supply and terminal3 output, then C166:8. Actual ratings, current and other F12 loads not established by this function view.",
           "evidence_locator": "RV01–02",
           "origin_review_commit": "6de69b846459fbabc4de2124155b4ef9b07ecefc"
+        },
+        {
+          "source_page": 70,
+          "source_revision": "TP3904202-P070-R1",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "GL01–GL05 independently trace F5 protected feed to glove and vanity lights and two continuation branches. F2 is upstream bridge, not a series fuse. Current and remaining loads not established.",
+          "evidence_locator": "printed p70 GL01–GL05",
+          "origin_review_commit": "bf8299a5e6aeff8337985eff9bab0a387a31d78e"
         }
       ]
     },
@@ -2436,6 +2458,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p67 USA/Canada physical panels: body and market comparison does not establish actual installed connector orientation, option, part numbers, wire geometry or continuity; Korean brake monitor profile remains unverified.",
           "evidence_locator": "p67 original physical panels"
+        },
+        {
+          "source_page": 70,
+          "source_revision": "TP3904202-P070-R1",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No installed equipment or physical connector orientation proved by schematic.",
+          "evidence_locator": "printed p70 GL02–GL04"
         }
       ]
     },
@@ -3519,6 +3548,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p68 reversing lamp schematic: market/body alternative and connector illustrations are not evidence of actual target fitment, orientation, conductor gauge or physical continuity.",
           "evidence_locator": "p68 original full render and enlarged upper/rear/C15 crops"
+        },
+        {
+          "source_page": 70,
+          "source_revision": "TP3904202-P070-R1",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "C301/C302 cavity 1 GN-R and 2 SB and C144:1 branch identified; unnamed cavities 1/2 wire transitions shown. Harness geometry, gauge, shielding and actual pin view unresolved.",
+          "evidence_locator": "printed p70 GL02–GL04",
+          "origin_review_commit": "bf8299a5e6aeff8337985eff9bab0a387a31d78e"
         }
       ]
     },
@@ -4505,6 +4542,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p69 physical panels: C1:5 reverse-lamp feed only; no additional evidence for C1 pin 24 ground; preserve prior status.",
           "evidence_locator": "p69 original physical panels"
+        },
+        {
+          "source_page": 70,
+          "source_revision": "TP3904202-P070-R1",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No C1:24 or its ground conductor depicted.",
+          "evidence_locator": "printed p70 GL06"
         }
       ]
     },
@@ -8792,6 +8836,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p69 physical panels: rear lighting returns only, no shield or engine ground topology evidence.",
           "evidence_locator": "p69 original physical panels"
+        },
+        {
+          "source_page": 70,
+          "source_revision": "TP3904202-P070-R1",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No C51/C132 EZK, amplifier or sensor shield circuit depicted.",
+          "evidence_locator": "printed p70 GL06"
         }
       ]
     },
@@ -9661,7 +9712,15 @@
       ],
       "requirement": "Resolve exact diagram paths and variants; physical continuity, currents and safe connection require separate evidence.",
       "status": "OPEN",
-      "reviews": []
+      "reviews": [
+        {
+          "source_page": 70,
+          "source_revision": "TP3904202-P070-R1",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C144:1 GN-R agrees with p18 warning-light listing and adds a feed-branch connection; does not establish actual door connector orientation or color variant.",
+          "evidence_locator": "printed p70 GL02"
+        }
+      ]
     },
     {
       "id": "P018-D02",
@@ -9686,7 +9745,15 @@
       ],
       "requirement": "Resolve exact diagram paths and variants; physical continuity, currents and safe connection require separate evidence.",
       "status": "OPEN",
-      "reviews": []
+      "reviews": [
+        {
+          "source_page": 70,
+          "source_revision": "TP3904202-P070-R1",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C144:1 warning-light supply is distinct from p18 window and motorized mirror circuits; no C1/C3 links or motor supply/return added.",
+          "evidence_locator": "printed p70 GL02"
+        }
+      ]
     },
     {
       "id": "P019-D01",
@@ -10554,6 +10621,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p63 North American physical panels: lamp ground allocation repeats earlier comparison; no common return impedance or pump disturbance evidence.",
           "evidence_locator": "p63 physical panels and distribution list"
+        },
+        {
+          "source_page": 70,
+          "source_revision": "TP3904202-P070-R1",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "GL06 independently establishes glove and vanity lighting returns joined before 31/10. p22 main pump path uses C102:1 and 31/31 to 31/10; common endpoint, not proof of common individual conductor or impedance.",
+          "evidence_locator": "printed p70 GL06",
+          "origin_review_commit": "bf8299a5e6aeff8337985eff9bab0a387a31d78e"
         }
       ]
     },
@@ -13849,6 +13924,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p69 physical panels: 15/1 permanent distribution shown, no alternator/starter path or loaded drop.",
           "evidence_locator": "p69 original physical panels"
+        },
+        {
+          "source_page": 70,
+          "source_revision": "TP3904202-P070-R1",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "GL01 independently shows 1/1 positive R through 15/1 to F5 input distribution; no generator/starter path or fitted gauge/lug/drop evidence added.",
+          "evidence_locator": "printed p70 GL01",
+          "origin_review_commit": "bf8299a5e6aeff8337985eff9bab0a387a31d78e"
         }
       ]
     },
@@ -15075,6 +15158,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p63 North American physical panels: lamp ground allocation repeats earlier comparison; no common return impedance or pump disturbance evidence.",
           "evidence_locator": "p63 physical panels and distribution list"
+        },
+        {
+          "source_page": 70,
+          "source_revision": "TP3904202-P070-R1",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "GL06 adds explicit lighting return junction at 31/10, corroborating p21 allocation. Physical common-cause ground defect candidate only; no measured drop, current correlation or stall threshold.",
+          "evidence_locator": "printed p70 GL06",
+          "origin_review_commit": "bf8299a5e6aeff8337985eff9bab0a387a31d78e"
         }
       ]
     },
@@ -17503,6 +17594,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p67 USA/Canada physical panels: independent function comparison does not constitute exhaustive verification of earlier lighting circuit or measured electrical limits.",
           "evidence_locator": "p67 original physical panels"
+        },
+        {
+          "source_page": 70,
+          "source_revision": "TP3904202-P070-R1",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Generic cabin lighting drawing adds no Canada-specific socket or safe input design evidence.",
+          "evidence_locator": "printed p70 GL02–GL06"
         }
       ]
     },
@@ -19006,6 +19104,72 @@
           "finding": "Shared 15R supply and shift-lock coil/start-node loading; contact short/backfeed versus isolated open and mechanical/hydraulic load alternatives"
         }
       ]
+    },
+    {
+      "id": "P070-D01",
+      "issue": "Glove compartment unnamed connector cavities 1/2, physical housing and installed vanity options",
+      "status": "OPEN",
+      "trigger_pages": [
+        71
+      ],
+      "watch_terms": [
+        "10/29",
+        "3/36",
+        "C301",
+        "C302",
+        "10/114",
+        "10/115"
+      ],
+      "external_triggers": [
+        "VEHICLE",
+        "OEM_PARTS",
+        "BENCH"
+      ],
+      "requirement": "Resolve physical connector identity, cavity orientation, option fitment and actual continuity; do not infer housing identity from cavity numbers.",
+      "origin_page": 70,
+      "reviews": []
+    },
+    {
+      "id": "P070-D02",
+      "issue": "F5 continuation to 5/1C:1 and C144:1 warning light branch",
+      "status": "PARTIAL",
+      "trigger_pages": [
+        71
+      ],
+      "watch_terms": [
+        "5/1C:1",
+        "C144",
+        "11/5"
+      ],
+      "external_triggers": [
+        "FINAL_TOPOLOGY",
+        "VEHICLE"
+      ],
+      "requirement": "Trace downstream circuits and separate branch vs series connectors; verify actual continuity and fitted load.",
+      "origin_page": 70,
+      "reviews": []
+    },
+    {
+      "id": "P070-D03",
+      "issue": "Battery-fed glove/vanity lighting switch and key-off parasitic draw",
+      "status": "PARTIAL",
+      "trigger_pages": [
+        71
+      ],
+      "watch_terms": [
+        "10/29",
+        "3/36",
+        "10/114",
+        "10/115",
+        "11/5"
+      ],
+      "external_triggers": [
+        "BENCH",
+        "VEHICLE"
+      ],
+      "requirement": "Verify lamp wattage, fuse fitment, actual switch behavior and key-off current without asserting threshold or approving active fault injection.",
+      "origin_page": 70,
+      "reviews": []
     }
   ],
   "scope_reference": "scope.json",
