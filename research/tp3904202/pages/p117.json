@@ -1,0 +1,222 @@
+{
+  "schema_version": 2,
+  "record_id": "TP3904202-P117-R0",
+  "document": {
+    "id": "TP3904202",
+    "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
+    "printed_page": 117,
+    "pdf_page_1_based": 119
+  },
+  "runtime_changes": false,
+  "vehicle_connection_approved": false,
+  "next": {
+    "printed_page": 118
+  },
+  "status": {
+    "image": "CONFIRMED",
+    "scope": "SPEEDOMETER_AND_TRIPMETER_PHYSICAL_ILLUSTRATIONS_SHARED_B230",
+    "page_capture_closed": true,
+    "page_audit_complete": false,
+    "topology_approved": false,
+    "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
+    "audit_limit": "Original Python gate and cumulative review linkage pending; independent exhaustive and physical validation unapproved."
+  },
+  "topic": "Speedometer and tripmeter — physical illustrations",
+  "source_locator": "Verified original PDF 33042916 bytes, 173 pages; printed117/PDF119/fitz118; full 2.5x and four overlapping 4x crops directly inspected.",
+  "components": [
+    [
+      "15/1",
+      "distribution unit"
+    ],
+    [
+      "3/1",
+      "ignition switch"
+    ],
+    [
+      "5/1",
+      "combined instrument rear view"
+    ],
+    [
+      "11/41",
+      "cluster fuse"
+    ],
+    [
+      "C1",
+      "harness connector"
+    ],
+    [
+      "31/6",
+      "body reference ground"
+    ],
+    [
+      "7/33",
+      "speedometer sensor"
+    ],
+    [
+      "UNNUMBERED_ENCLOSURE",
+      "inline twisted-pair enclosure; p116 Seal candidate, not independently numbered"
+    ]
+  ],
+  "physical_panels": [
+    {
+      "locator": "upper left",
+      "component": "15/1",
+      "leads": [
+        "R",
+        "R",
+        "R"
+      ],
+      "finding": "Three visible R leads and two mount ears. Dashed location leader to far cowl area; separate dashed 15/1 label near near-side cowl. Selective drawing; no assertion of count of installed units, taps, or simultaneous leads."
+    },
+    {
+      "locator": "upper center",
+      "component": "3/1",
+      "leads": [
+        [
+          "30",
+          "R"
+        ],
+        [
+          "30",
+          "R"
+        ],
+        [
+          "15R",
+          "BL-R"
+        ]
+      ],
+      "finding": "Switch rear/contact illustration plus separate lock assembly; other visible holes unnumbered, no full pin or state map. Red location leader toward steering area."
+    },
+    {
+      "locator": "upper right",
+      "component": "5/1",
+      "leads": [
+        [
+          "A:2",
+          "BN-GR"
+        ],
+        [
+          "D:4",
+          "BL-R"
+        ],
+        [
+          "D:2",
+          "BN-W"
+        ],
+        [
+          "D:1",
+          "GN-W"
+        ]
+      ],
+      "finding": "Rear instrument drawing; A:2 leader to upper-left plug; D leads to smaller central connector. 11/41 callout at upper rear. Unlabelled D:3 and E not interpreted as unpopulated; no PCB connectivity derived."
+    },
+    {
+      "locator": "bottom left",
+      "component": "C1",
+      "leads": [
+        [
+          "11",
+          "BN-W"
+        ],
+        [
+          "12",
+          "GN-W"
+        ],
+        [
+          "24",
+          "BN-GR"
+        ]
+      ],
+      "finding": "Perspective of contact grid and labelled positions; face/mating side and mirror orientation require fitted verification."
+    },
+    {
+      "locator": "bottom center",
+      "component": "31/6",
+      "leads": [],
+      "finding": "Ring terminal depicted near lower side body/door-aperture region, separate ground-symbol callout; no printed color/terminal count/torque. Red location leader not conductor."
+    },
+    {
+      "locator": "middle right",
+      "component": "UNNUMBERED_ENCLOSURE",
+      "leads": [
+        [
+          "upper",
+          "BN-W"
+        ],
+        [
+          "upper",
+          "GN-W"
+        ],
+        [
+          "lower",
+          "BN"
+        ],
+        [
+          "lower",
+          "GN-W"
+        ]
+      ],
+      "finding": "Two twisted leads above and below enclosure; BN-W to BN transition corroborates p116. No cavity numbers, enclosure part ID, circuitry or shield shown."
+    },
+    {
+      "locator": "bottom right",
+      "component": "7/33",
+      "leads": [
+        [
+          "unnumbered",
+          "BN"
+        ],
+        [
+          "unnumbered",
+          "GN-W"
+        ]
+      ],
+      "finding": "Two terminal posts, mounting flange and cylindrical pickup; adjacent small loop/tag-like graphic not identified as a third electrical lead or drain. No terminal numbering or electrical rating."
+    }
+  ],
+  "routing_observations": [
+    "Central sedan illustration has red route along cowl, front side body, sill and rear wheel region; panel location leaders and red route graphics are not individual electrically identified nets.",
+    "Twisted pair drawn either side of unnumbered enclosure to 7/33; no explicit shield or twist pitch.",
+    "15/1 dashed location references are not electrical branching proof."
+  ],
+  "cross_references": [
+    {
+      "page": 116,
+      "finding": "Exact seven labelled A/D/C1 wire/terminal pairs, two switch30 and15R, sensor color transition agree. p116 supplies electrical paths and seal cavity numbers not repeated here."
+    },
+    {
+      "page": 114,
+      "finding": "Physical D1/D2/D4/A2 and 11/41 corroboration only; no internal resistor value or E count."
+    },
+    {
+      "page": 115,
+      "finding": "D connector physical aliases preserved; this sheet does not depict D3 or E."
+    },
+    {
+      "page": 9,
+      "finding": "C1:11/:12/:24 physical identification corroboration."
+    },
+    {
+      "page": 20,
+      "finding": "31/6 location drawing corroborates reference point identity, not its loaded impedance."
+    },
+    {
+      "page": 30,
+      "finding": "Raw pair remains separate from conditioned E output; E omitted from this physical sheet."
+    }
+  ],
+  "diagnostic_implications": [
+    "Distinguish raw pair and conditioned outputs; never hard-ground D2 or infer direct D2–A2 short. Use p116 internal passive topology, not p117 red leaders, for electrical inference.",
+    "Connector corrosion, harness flex, ring terminal return drop and pickup attachment are candidate fault locations. No assumed sensor waveform or exact axle tooth calibration.",
+    "Sealed enclosure not authorized for opening, and no new vehicle connection, pulse injection or electrical design approval."
+  ],
+  "unresolved_items": [
+    "P117-D01: Physical enclosure/7/33 terminal and seal identity, installed orientation, harness routing, actual connector continuity and cable geometry; distinguish adjacent loop/tag graphic from electrical conductor.",
+    "P117-D02: 5/1/C1 physical mating orientation and 31/6 ring terminal fitment, actual distribution lead count, fitted fuse value; preserve p116 electrical topology and no E/D3 vacancy inference."
+  ],
+  "sequential_review_disposition": {
+    "base_commit": "def5b6874d2a250ae4065d7a0516654736009d41",
+    "canonical_ledger_changed": false,
+    "pending_candidates": "To be computed from original gate; no closure."
+  }
+}
