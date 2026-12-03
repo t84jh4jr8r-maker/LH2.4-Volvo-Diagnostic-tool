@@ -1,0 +1,1846 @@
+{
+  "schema_version": 2,
+  "record_id": "TP3904202-P114-R0",
+  "document": {
+    "id": "TP3904202",
+    "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
+    "printed_page": 114,
+    "pdf_page_1_based": 116
+  },
+  "runtime_changes": false,
+  "vehicle_connection_approved": false,
+  "next": {
+    "printed_page": 115
+  },
+  "status": {
+    "image": "CONFIRMED",
+    "scope": "COMBINED_INSTRUMENT_SHARED_B230_AND_OPTION_SEPARATION",
+    "page_capture_closed": false,
+    "page_audit_complete": false,
+    "topology_approved": false,
+    "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
+    "audit_limit": "Preliminary source transcription and candidate review queue only; independent segment audit, prior origin amendments, canonical ledger and original Python gate pending."
+  },
+  "topic": "Combined instrument — warning lamps, connector legend and partially populated internal/external circuit",
+  "source_locator": "Original PDF 33042916 bytes SHA256 verified, 173 physical pages; printed114/PDF116/fitz115, 596x842pt; full 2.5x and five 5x regions inspected.",
+  "connector_legend": {
+    "5/1A": {
+      "declared_pins": 8,
+      "pins": {
+        "1": "Right turn signal BL-GN",
+        "2": "Reference ground, ground connector left A-post BN-GR",
+        "3": "-",
+        "4": "-",
+        "5": "Instrument and control lighting W",
+        "6": "Ignition coil socket 1 or generator socket W R-W; generator W diesel variant excluded",
+        "7": "Engine coolant temp. (ECT) sensor Y-SB",
+        "8": "Engine coolant temp. (ECT) sensor Y-W"
+      }
+    },
+    "5/1B": {
+      "declared_pins": 12,
+      "pins": {
+        "1": "Instrument and control lighting BL",
+        "2": "Brake fluid level sensor VO",
+        "3": "Parking brake switch BN",
+        "4": "ABS GN",
+        "5": "-",
+        "6": "Seat belt reminder Y",
+        "7": "Seat belt reminder BL-GN",
+        "8": "Relay glow plug system pos.1 OR (excluded diesel)",
+        "9": "-",
+        "10": "Pressure sensor turbodiesel Y-R (excluded diesel)",
+        "11": "-",
+        "12": "Crash sensor SRS pos.3 BN-SB (reference only; no connection)"
+      }
+    },
+    "5/1C": {
+      "declared_pins": 18,
+      "pins": {
+        "1": "Supply 30+ GN-R",
+        "2": "Left turn signal GN",
+        "3": "Fuel level sensor GR-W",
+        "4": "Fuel level sensor BN",
+        "5": "Rheostat adjustment pos.2 GN-BN",
+        "6": "-",
+        "7": "-",
+        "8": "-",
+        "9": "Control module (MFI) fuel system pos.22, control module (DI) ignition system pos.3 BN-W",
+        "10": "-",
+        "11": "Relay exhaust temp. sensor W (actual application unverified)",
+        "12": "NOT_LISTED in legend; not a dash or evidence of vacancy",
+        "13": "Washer fluid level sensor BL-W/R-SB",
+        "14": "Foglight switch pos.5 GR",
+        "15": "Bulb malfunction indicator pos.1 BL-Y",
+        "16": "Generator D+ R",
+        "17": "Oil pressure sensor SB",
+        "18": "High beam BL-W"
+      }
+    },
+    "5/1D": {
+      "declared_pins": 4,
+      "pins": {
+        "1": "Sensor speedometer GN-W",
+        "2": "Sensor speedometer BN-W",
+        "3": "Ground connection rail in el. dist. unit BN",
+        "4": "Supply 15+ BL-R"
+      }
+    },
+    "5/1E": {
+      "declared_pins": 1,
+      "raw": "Digital socket, cruise control (GN-OR), control module ECC (Y), O/D relay (aut.)/control module (MFI) fuel system (VO-W/VO-W)",
+      "note": "Legend E 1-pin; drawing left boundary appears to show E with two numbered terminals 2 and 1, junction. Do not assume two physical pins or universal short; verify p115 and cluster family. Printed alternatives retained."
+    },
+    "5/1L": {
+      "declared_pins": 2,
+      "pins": {
+        "1": "Overdrive relay (man.) pos.9 Y-GR",
+        "2": "Overdrive relay (man.) USA/CDN pos.5 / Overdrive relay (aut.) pos.5 Y-R/Y-R"
+      }
+    }
+  },
+  "lamp_legend": {
+    "10/74": "Exhaust gas temperature",
+    "10/75": "Turbodiesel charge pressure (excluded)",
+    "10/76": "Diesel preheating (excluded)",
+    "10/77": "SRS (reference only; no connection)",
+    "10/78": "Seat belts",
+    "10/79": "Overdrive aut./gearshift indicator",
+    "10/80": "Overdrive man.",
+    "10/82": "ABS",
+    "10/83": "Parking brake",
+    "10/84": "Brake warning",
+    "10/85": "High beam",
+    "10/86": "Oil pressure",
+    "10/87": "Charging",
+    "10/88": "Bulb malfunction indicator",
+    "10/89": "Rear foglights",
+    "10/90": "Washer fluid level",
+    "10/91": "Service indicator",
+    "10/92": "Trailer",
+    "10/93": "MIL",
+    "10/94": "Right turn signal",
+    "10/95": "Left turn signal"
+  },
+  "components": [
+    [
+      "5/1",
+      "combined instrument"
+    ],
+    [
+      "19/1",
+      "temperature gauge"
+    ],
+    [
+      "19/2",
+      "tachometer"
+    ],
+    [
+      "19/3",
+      "speedometer with dashed CHIME box"
+    ],
+    [
+      "19/4",
+      "clock"
+    ],
+    [
+      "19/5",
+      "fuel gauge"
+    ],
+    [
+      "4/4",
+      "RHEO"
+    ],
+    [
+      "4/5",
+      "HIC"
+    ],
+    [
+      "10/96",
+      "five illumination lamp symbols across top"
+    ],
+    [
+      "11/41",
+      "internal fuse symbol on D:4 feed, rating unverified"
+    ],
+    [
+      "15/1",
+      "battery distribution"
+    ],
+    [
+      "3/1",
+      "ignition switch"
+    ],
+    [
+      "11/2",
+      "central fuse upper bridge reference"
+    ],
+    [
+      "11/5",
+      "fuse with lower tap4 GN-R"
+    ],
+    [
+      "3/70",
+      "rheostat dial"
+    ],
+    [
+      "7/7",
+      "cluster ECT sender"
+    ],
+    [
+      "6/33-1",
+      "fuel level sensor variant"
+    ],
+    [
+      "6/33-2",
+      "fuel level sensor variant"
+    ],
+    [
+      "7/4",
+      "brake fluid level switch"
+    ],
+    [
+      "3/47",
+      "parking brake switch"
+    ],
+    [
+      "7/6",
+      "oil pressure switch"
+    ],
+    [
+      "7/5",
+      "washer fluid level sensor"
+    ]
+  ],
+  "paths": [
+    [
+      "battery+",
+      "R",
+      "15/1"
+    ],
+    [
+      "15/1",
+      "two R leads",
+      "3/1"
+    ],
+    [
+      "15/1",
+      "R",
+      "11/2 and 11/5 upper depicted bridge"
+    ],
+    [
+      "11/5:4",
+      "GN-R",
+      "5/1 C:1"
+    ],
+    [
+      "5/1 C:1",
+      "internal red trace",
+      "19/4 clock"
+    ],
+    [
+      "3/1:15R",
+      "BL-R via circled splice",
+      "5/1 D:4"
+    ],
+    [
+      "5/1 D:4",
+      "11/41",
+      "internal red supply rail; individual branch continuity to be independently audited"
+    ],
+    [
+      "5/1 D:3",
+      "BN",
+      "31/31"
+    ],
+    [
+      "31/31",
+      "SB",
+      "31/10"
+    ],
+    [
+      "5/1 A:7",
+      "Y-SB",
+      "C2:21"
+    ],
+    [
+      "C2:21",
+      "Y-SB",
+      "C51:8"
+    ],
+    [
+      "C51:8",
+      "Y-SB",
+      "7/7:2"
+    ],
+    [
+      "5/1 A:8",
+      "Y-W",
+      "C2:20"
+    ],
+    [
+      "C2:20",
+      "Y-W",
+      "C51:1"
+    ],
+    [
+      "C51:1",
+      "Y-W",
+      "7/7:1"
+    ],
+    [
+      "5/1 C:3",
+      "GR-W",
+      "C1:9"
+    ],
+    [
+      "C1:9",
+      "GR-W",
+      "C93:2"
+    ],
+    [
+      "C93:2",
+      "GR-W",
+      "6/33-1,6/33-2 upper terminal"
+    ],
+    [
+      "5/1 C:4",
+      "BN",
+      "C1:16"
+    ],
+    [
+      "C1:16",
+      "BN",
+      "C93:3"
+    ],
+    [
+      "C93:3",
+      "BN",
+      "6/33-1,6/33-2 lower terminal"
+    ],
+    [
+      "5/1 C:5",
+      "GN-BN",
+      "3/70:2"
+    ],
+    [
+      "5/1 B:2",
+      "VO",
+      "C2:19"
+    ],
+    [
+      "C2:19",
+      "VO",
+      "7/4:1"
+    ],
+    [
+      "7/4:2",
+      "SB through circled inline mark",
+      "31/2"
+    ],
+    [
+      "5/1 B:3",
+      "BN",
+      "C9:2"
+    ],
+    [
+      "C9:2",
+      "BN",
+      "3/47 to unnumbered ground"
+    ],
+    [
+      "5/1 C:17",
+      "SB",
+      "C2:18"
+    ],
+    [
+      "C2:18",
+      "SB",
+      "C51:2"
+    ],
+    [
+      "C51:2",
+      "SB",
+      "7/6 to unnumbered ground"
+    ],
+    [
+      "5/1 C:13",
+      "dashed R-SB",
+      "C2:32 candidate; small numeral requires independent recheck"
+    ],
+    [
+      "5/1 C:13",
+      "alternate dashed R-SB (BL-W)",
+      "C3:24 candidate; small numeral requires independent recheck"
+    ],
+    [
+      "washer variant branches",
+      "R-SB / R-SB (BL-W)",
+      "7/5:1"
+    ],
+    [
+      "7/5:2",
+      "dashed SB alternate ground paths",
+      "31/1 or 31/2"
+    ]
+  ],
+  "observations": [
+    "All 45 nominal pins across A8 B12 C18 D4 E1 L2 enumerated by connector size; C12 omitted, other dash rows preserved, E drawing/legend discrepancy open. No terminal orientation or actual fitted pinout inferred.",
+    "5/1 C:9 BN-W is ECU/EZK connection, not coil tach; A:6 R-W is coil1 or excluded generator W. No waveform, amplitude, encoding or direction deduced from legend alone.",
+    "D:1/D:2 speedometer S input pair shown at 19/3 with +/− marking; do not assign a chassis ground to either sensor lead or merge with conditioned E output. D:3 distribution ground distinct from A:2 reference ground.",
+    "Temperature gauge 19/1 has two signal connections and supply; 7/7 is drawn as two-terminal sender, no curve or current given. 7/16 engine management sender not drawn on p114.",
+    "10/87 charge lamp, 10/88 bulb malfunction lamp, 10/86 oil lamp, other warnings show distinct inputs and a shared supply; diode symbols appear at several warning paths. No assumed polarity, common fault, lamp test truth table, diode OR netlist or exact electrical values until independent trace review.",
+    "10/74 through 10/95 list omits 10/81. Lower row includes empty circles; physical bulbs or vacant positions not determined. 10/74 and 10/91 share adjacent printed location label; exact installed alternative unresolved.",
+    "B:6/B:7 lamp branch separate from SRS 4/5 HIC and 10/77; no SRS monitoring or electrical connection permitted.",
+    "No external ECU, EZK, speed sensor, coil, bulb failure module or alternator actually drawn in lower external circuit; connector legend and prior pages only support their associations. Red marks are graphic emphasis not measured potential.",
+    "Dashed variant circuits, unnumbered ground symbols, circled marks and junctions retained without assigning hidden splices or zero impedance. 11/41 rating and 4/4,4/5 internal specifications unknown."
+  ],
+  "cross_references": [
+    {
+      "page": 11,
+      "finding": "C2:20/21 now directly shown to cluster 7/7, not management 7/16."
+    },
+    {
+      "page": 14,
+      "finding": "C51:1/8 now traced; C51:7 management ECT pos.2 remains independent."
+    },
+    {
+      "page": 22,
+      "finding": "C:9 BN-W and E VO-W associations corroborated; 7/16 separate. No signal semantics."
+    },
+    {
+      "page": 30,
+      "finding": "A:2 reference ground and E GN-OR cruise output corroborated; E 1-pin legend versus drawing open."
+    },
+    {
+      "page": 34,
+      "finding": "A:6 coil terminal1 R-W and C:9 BN-W distinct; no transient values."
+    },
+    {
+      "page": 36,
+      "finding": "A:6 legend is supporting evidence for turbo A offpage label, exact fitted topology not proven."
+    },
+    {
+      "page": 40,
+      "finding": "C:16 D+ R and D:4 BL-R corroborate; generator W diesel excluded. p41 D+ color conflict not physically resolved."
+    },
+    {
+      "page": 76,
+      "finding": "A:5 W/B:1 BL and C:5 GN-BN rheostat legend; no transfer characteristic."
+    },
+    {
+      "page": 104,
+      "finding": "D:4 switched feed and C:15 BL-Y monitor pos.1 confirmed by legend; 10/88 distinct."
+    },
+    {
+      "page": 108,
+      "finding": "No brake-monitor-specific internal module or timing in p114; false-warning observer risk remains."
+    },
+    {
+      "page": 112,
+      "finding": "B:6 Y/B:7 BL-GN corroborate color only; Korea 2/5 vs general 2/36 roles remain separate."
+    }
+  ],
+  "diagnostic_implications": [
+    "Separate 7/7 and 7/16 live channels and temperature disagreement hypotheses; reference and measurement load must be qualified.",
+    "Never connect coil1 A:6 to general-purpose input; primary transient, fault tolerance, common mode and unpowered behavior not qualified.",
+    "Do not directly monitor SRS circuits. Distinguish optical warning, terminal electrical state, common supply drop, local ground and native module condition. C:15 observer leakage/backfeed can alter warning behavior; do not inject or force ground.",
+    "Separate raw D:1/2, conditioned E output, C:9 control link, A:6 tach. No guessed speed pulse count, protocol or E pin mapping.",
+    "Do not use lamp labels to identify market-specific fitted relay, automatic/manual overdrive or actual warning logic."
+  ],
+  "unresolved_items": [
+    "P114 candidate: E legend/drawing pin count, actual cluster part, orientation, C:12 omission, source of speed output and profile mapping.",
+    "P114 candidate: internal 11/41 feed, diode network and exact warning lamp rail and branches, 4/4/4/5 electrical specifications, 10/74/91 alternatives.",
+    "P114 candidate: 7/7 curve, excitation and observer loading; fuel sender variant resistance, speedometer input and output signal specs; A:6 transient qualification.",
+    "P114 candidate: washer alternative C2/C3 exact small cavity numbers and ground assignment, brake/oil switch state and rating, actual fitment.",
+    "P114 candidate: false assertion/suppression of bulb, brake, charge, oil and MIL warning due to observer, common rails or native faults; independent topology and FMEA/bench/vehicle verification pending."
+  ],
+  "sequential_review_disposition": {
+    "base_commit": "fa985295db3a051c2c2724013adc55f00bb4dc58",
+    "ledger_blob": "7ae8b5bb818b8f7b7bb125b1db9f637c6b21b16d",
+    "ledger_entries": 298,
+    "ledger_reviews": 5543,
+    "canonical_ledger_changed": false,
+    "origin_pages_changed": false,
+    "candidate_detection": "JS candidate detection only; not original Python gate",
+    "original_python_113_check": "prior p113 record reports passed, not rerun in current turn",
+    "original_python_114_check": "NOT_RUN",
+    "pending_candidates": [
+      {
+        "id": "P001-D02",
+        "origin_page": 1,
+        "issue": "Installed market/equipment variants",
+        "status": "PARTIAL",
+        "reasons": [
+          "identifier_or_keyword:variant"
+        ]
+      },
+      {
+        "id": "P002-D03",
+        "origin_page": 2,
+        "issue": "Shield terminations and grounding",
+        "status": "PARTIAL",
+        "reasons": [
+          "identifier_or_keyword:ground"
+        ]
+      },
+      {
+        "id": "P004-D05",
+        "origin_page": 4,
+        "issue": "Independent exhaustive segment-to-image coverage",
+        "status": "OPEN",
+        "reasons": [
+          "identifier_or_keyword:netlist"
+        ]
+      },
+      {
+        "id": "P005-D01",
+        "origin_page": 5,
+        "issue": "Installed fuse values and equipment",
+        "status": "PARTIAL",
+        "reasons": [
+          "identifier_or_keyword:fuse"
+        ]
+      },
+      {
+        "id": "P005-D02",
+        "origin_page": 5,
+        "issue": "Fuse-load association vs paths and current",
+        "status": "PARTIAL",
+        "reasons": [
+          "identifier_or_keyword:fuse"
+        ]
+      },
+      {
+        "id": "P006-D01",
+        "origin_page": 6,
+        "issue": "Switch contact resistance, thresholds and crank transients",
+        "status": "CONFLICT",
+        "reasons": [
+          "identifier_or_keyword:3/1",
+          "identifier_or_keyword:15R"
+        ]
+      },
+      {
+        "id": "P006-D03",
+        "origin_page": 6,
+        "issue": "Installed equipment and orientation",
+        "status": "PARTIAL",
+        "reasons": [
+          "identifier_or_keyword:relay",
+          "identifier_or_keyword:orientation"
+        ]
+      },
+      {
+        "id": "P007-D01",
+        "origin_page": 7,
+        "issue": "Installed relay part numbers and socket pins",
+        "status": "PARTIAL",
+        "reasons": [
+          "identifier_or_keyword:relay"
+        ]
+      },
+      {
+        "id": "P008-D02",
+        "origin_page": 8,
+        "issue": "Cable bundle, connectors, wire gauge and shielding",
+        "status": "PARTIAL",
+        "reasons": [
+          "identifier_or_keyword:connector"
+        ]
+      },
+      {
+        "id": "P008-D03",
+        "origin_page": 8,
+        "issue": "Two ABS callouts and installed position",
+        "status": "PARTIAL",
+        "reasons": [
+          "identifier_or_keyword:ABS"
+        ]
+      },
+      {
+        "id": "P009-D01",
+        "origin_page": 9,
+        "issue": "C1 actual fitment, viewing orientation and continuity",
+        "status": "PARTIAL",
+        "reasons": [
+          "identifier_or_keyword:C1"
+        ]
+      },
+      {
+        "id": "P009-D02",
+        "origin_page": 9,
+        "issue": "C1 dash rows not proof of vacant cavities",
+        "status": "OPEN",
+        "reasons": [
+          "identifier_or_keyword:C1"
+        ]
+      },
+      {
+        "id": "P009-D03",
+        "origin_page": 9,
+        "issue": "C1 fuel sender/primer pump pins 9,16,17",
+        "status": "RESOLVED_DOCUMENT",
+        "reasons": [
+          "scheduled_cross_reference",
+          "identifier_or_keyword:C1",
+          "identifier_or_keyword:fuel gauge"
+        ]
+      },
+      {
+        "id": "P009-D04",
+        "origin_page": 9,
+        "issue": "C1 speedometer sensor pins 11,12",
+        "status": "PARTIAL",
+        "reasons": [
+          "scheduled_cross_reference",
+          "identifier_or_keyword:C1",
+          "identifier_or_keyword:speedometer"
+        ]
+      },
+      {
+        "id": "P009-D05",
+        "origin_page": 9,
+        "issue": "C1 pin 24 ground",
+        "status": "PARTIAL",
+        "reasons": [
+          "identifier_or_keyword:C1",
+          "identifier_or_keyword:ground"
+        ]
+      },
+      {
+        "id": "P009-D06",
+        "origin_page": 9,
+        "issue": "C1 rear heater/window load pins 10,50,51,53",
+        "status": "PARTIAL",
+        "reasons": [
+          "identifier_or_keyword:C1"
+        ]
+      },
+      {
+        "id": "P009-D07",
+        "origin_page": 9,
+        "issue": "C1 multiple functions pins 29,35,36,38,41",
+        "status": "PARTIAL",
+        "reasons": [
+          "identifier_or_keyword:C1"
+        ]
+      },
+      {
+        "id": "P009-D08",
+        "origin_page": 9,
+        "issue": "Remaining C1 endpoints, voltage and loading",
+        "status": "CONFLICT",
+        "reasons": [
+          "identifier_or_keyword:C1"
+        ]
+      },
+      {
+        "id": "P010-D01",
+        "origin_page": 10,
+        "issue": "C2 profile separation and connector viewing orientation",
+        "status": "PARTIAL",
+        "reasons": [
+          "identifier_or_keyword:C2"
+        ]
+      },
+      {
+        "id": "P004-D06",
+        "origin_page": 4,
+        "issue": "C2:10 and C3:7 branch selection",
+        "status": "RESOLVED_DOCUMENT",
+        "reasons": [
+          "identifier_or_keyword:C2",
+          "identifier_or_keyword:C3"
+        ]
+      },
+      {
+        "id": "P011-D01",
+        "origin_page": 11,
+        "issue": "EZK C2 pin 9 second BN marking and pin 25 color variants",
+        "status": "CONFLICT",
+        "reasons": [
+          "identifier_or_keyword:C2"
+        ]
+      },
+      {
+        "id": "P011-D02",
+        "origin_page": 11,
+        "issue": "C2 pins 20/21 temperature sensor identity",
+        "status": "PARTIAL",
+        "reasons": [
+          "scheduled_cross_reference",
+          "identifier_or_keyword:ECT",
+          "identifier_or_keyword:C2"
+        ]
+      },
+      {
+        "id": "P011-D03",
+        "origin_page": 11,
+        "issue": "C2 starter, generator D+ and power amplifier routes",
+        "status": "PARTIAL",
+        "reasons": [
+          "identifier_or_keyword:C2",
+          "identifier_or_keyword:Generator D+"
+        ]
+      },
+      {
+        "id": "P011-D04",
+        "origin_page": 11,
+        "issue": "C2 OBD A/B and ICM links",
+        "status": "RESOLVED_DOCUMENT",
+        "reasons": [
+          "identifier_or_keyword:C2"
+        ]
+      },
+      {
+        "id": "P011-D05",
+        "origin_page": 11,
+        "issue": "C2 pins 32/33 turbo/other branch and fitted options",
+        "status": "PARTIAL",
+        "reasons": [
+          "identifier_or_keyword:C2"
+        ]
+      },
+      {
+        "id": "P011-D06",
+        "origin_page": 11,
+        "issue": "C2 viewing side and installed continuity",
+        "status": "PARTIAL",
+        "reasons": [
+          "identifier_or_keyword:C2"
+        ]
+      },
+      {
+        "id": "P012-D01",
+        "origin_page": 12,
+        "issue": "C3:7 and C3:9 apparent RSR terminal 2 overlap; identify target topology",
+        "status": "CONFLICT",
+        "reasons": [
+          "identifier_or_keyword:C3"
+        ]
+      },
+      {
+        "id": "P012-D02",
+        "origin_page": 12,
+        "issue": "C3:6 and C3:24 LH12 diagnostic path vs coil15; C3:5/7 LH30 engine variant",
+        "status": "RESOLVED_DOCUMENT",
+        "reasons": [
+          "identifier_or_keyword:C3"
+        ]
+      },
+      {
+        "id": "P012-D03",
+        "origin_page": 12,
+        "issue": "C3 pins 12 and 30 multiple wire color labels; national/engine conditions at 15/17",
+        "status": "PARTIAL",
+        "reasons": [
+          "identifier_or_keyword:C3"
+        ]
+      },
+      {
+        "id": "P012-D04",
+        "origin_page": 12,
+        "issue": "C3 physical orientation, fitment, continuity and safe electrical limits",
+        "status": "OPEN",
+        "reasons": [
+          "identifier_or_keyword:C3"
+        ]
+      },
+      {
+        "id": "P012-D05",
+        "origin_page": 12,
+        "issue": "C3 LH endpoints, IAC, MAF and HO2S heater shared context",
+        "status": "PARTIAL",
+        "reasons": [
+          "identifier_or_keyword:C3"
+        ]
+      },
+      {
+        "id": "P014-D01",
+        "origin_page": 14,
+        "issue": "C51 ECT :1/:8 versus fuel/ignition :7; sensor identity and endpoints",
+        "status": "RESOLVED_DOCUMENT",
+        "reasons": [
+          "scheduled_cross_reference",
+          "identifier_or_keyword:C51",
+          "identifier_or_keyword:ECT"
+        ]
+      },
+      {
+        "id": "P014-D02",
+        "origin_page": 14,
+        "issue": "C51 EZK20 ground and C132 amplifier/knock sensor ground/shield distinctions",
+        "status": "PARTIAL",
+        "reasons": [
+          "identifier_or_keyword:C51",
+          "identifier_or_keyword:ground"
+        ]
+      },
+      {
+        "id": "P014-D06",
+        "origin_page": 14,
+        "issue": "Connector orientation, actual electrical levels and continuity",
+        "status": "OPEN",
+        "reasons": [
+          "identifier_or_keyword:C51"
+        ]
+      },
+      {
+        "id": "P016-D02",
+        "origin_page": 16,
+        "issue": "Turbo C154 fan pressure and relay control topology",
+        "status": "PARTIAL",
+        "reasons": [
+          "identifier_or_keyword:pressure sensor"
+        ]
+      },
+      {
+        "id": "P017-D02",
+        "origin_page": 17,
+        "issue": "NA C154 fan low/high and A/C pressure paths, actual operating states",
+        "status": "PARTIAL",
+        "reasons": [
+          "identifier_or_keyword:pressure sensor"
+        ]
+      },
+      {
+        "id": "P019-D02",
+        "origin_page": 19,
+        "issue": "C9 heated seat, illumination, parking brake and actual shared ground",
+        "status": "PARTIAL",
+        "reasons": [
+          "scheduled_cross_reference",
+          "identifier_or_keyword:C9"
+        ]
+      },
+      {
+        "id": "P020-D01",
+        "origin_page": 20,
+        "issue": "31/1 and 31/2 parenthetical RSR/fan/ABS ground variants",
+        "status": "PARTIAL",
+        "reasons": [
+          "identifier_or_keyword:31/1",
+          "identifier_or_keyword:31/2"
+        ]
+      },
+      {
+        "id": "P020-D03",
+        "origin_page": 20,
+        "issue": "31/6 ABS/speedometer/cruise and separate sensor return",
+        "status": "PARTIAL",
+        "reasons": [
+          "scheduled_cross_reference"
+        ]
+      },
+      {
+        "id": "P021-D01",
+        "origin_page": 21,
+        "issue": "31/10 main LH pump and shared load ground, no common conductor assumption",
+        "status": "PARTIAL",
+        "reasons": [
+          "identifier_or_keyword:31/10",
+          "identifier_or_keyword:31/31"
+        ]
+      },
+      {
+        "id": "P022-D01",
+        "origin_page": 22,
+        "issue": "Independent exhaustive visual segment inventory and canonical executable edge model; p22 R0 is functional chains only",
+        "status": "OPEN",
+        "reasons": [
+          "identifier_or_keyword:netlist"
+        ]
+      },
+      {
+        "id": "P022-D08",
+        "origin_page": 22,
+        "issue": "LH/EZK signal semantics and instrument/offpage endpoints; no protocol inferred",
+        "status": "PARTIAL",
+        "reasons": [
+          "scheduled_cross_reference"
+        ]
+      },
+      {
+        "id": "P024-D01",
+        "origin_page": 24,
+        "issue": "Independent full segment inventory and canonical turbo executable edge model",
+        "status": "PARTIAL",
+        "reasons": [
+          "identifier_or_keyword:netlist"
+        ]
+      },
+      {
+        "id": "P028-D08",
+        "origin_page": 28,
+        "issue": "Independent annotated visual completeness review of 29 manually transcribed fan edges",
+        "status": "OPEN",
+        "reasons": [
+          "identifier_or_keyword:netlist"
+        ]
+      },
+      {
+        "id": "P030-D02",
+        "origin_page": 30,
+        "issue": "C1:24 ground31/6 and conditioned speedometer E output vs raw sensor pair",
+        "status": "PARTIAL",
+        "reasons": [
+          "scheduled_cross_reference",
+          "identifier_or_keyword:C1"
+        ]
+      },
+      {
+        "id": "P032-D01",
+        "origin_page": 32,
+        "issue": "Cruise printed speed threshold and SET time behavior; exact 0.5 s and tolerances undefined",
+        "status": "OPEN",
+        "reasons": [
+          "identifier_or_keyword:cruise control"
+        ]
+      },
+      {
+        "id": "P034-D03",
+        "origin_page": 34,
+        "issue": "Coil 20/1 terminals15 and1, primary transient, tach 5/1A:6 and safe measurement front end",
+        "status": "PARTIAL",
+        "reasons": [
+          "scheduled_cross_reference"
+        ]
+      },
+      {
+        "id": "P034-D05",
+        "origin_page": 34,
+        "issue": "EZK3/4/8/17 and LH22/28/25/1 signal semantics, direction, timing and amplitude",
+        "status": "PARTIAL",
+        "reasons": [
+          "scheduled_cross_reference"
+        ]
+      },
+      {
+        "id": "P034-D06",
+        "origin_page": 34,
+        "issue": "EZK5 permanent and EZK6 switched supply fuse ports, C2:9 alternatives, physical continuity and thresholds",
+        "status": "PARTIAL",
+        "reasons": [
+          "identifier_or_keyword:C2"
+        ]
+      },
+      {
+        "id": "P035-D02",
+        "origin_page": 35,
+        "issue": "C2:32 BN illustrated without corresponding NA p34 route; exact profile and fitment",
+        "status": "PARTIAL",
+        "reasons": [
+          "identifier_or_keyword:C2"
+        ]
+      },
+      {
+        "id": "P036-D03",
+        "origin_page": 36,
+        "issue": "Turbo EZK5 C2:32 vs NA C2:9, F1 printed ports, actual supply and ground measurement",
+        "status": "PARTIAL",
+        "reasons": [
+          "identifier_or_keyword:C2"
+        ]
+      },
+      {
+        "id": "P036-D04",
+        "origin_page": 36,
+        "issue": "Turbo tach branch p36 raw 5/1:A no terminal numeral; dedicated cluster circuit required",
+        "status": "OPEN",
+        "reasons": [
+          "scheduled_cross_reference",
+          "identifier_or_keyword:5/1",
+          "identifier_or_keyword:C2"
+        ]
+      },
+      {
+        "id": "P040-D01",
+        "origin_page": 40,
+        "issue": "B230 generator B+ to starter30 and battery, separate distribution15/1; fitted cable gauge, lugs and loaded drop",
+        "status": "PARTIAL",
+        "reasons": [
+          "identifier_or_keyword:15/1"
+        ]
+      },
+      {
+        "id": "P040-D02",
+        "origin_page": 40,
+        "issue": "D+ R via C51:4/C2:22 to cluster C:16 and 15R D:4 warning lamp diode; p41 BL label conflict",
+        "status": "CONFLICT",
+        "reasons": [
+          "scheduled_cross_reference",
+          "identifier_or_keyword:10/87",
+          "identifier_or_keyword:C51"
+        ]
+      },
+      {
+        "id": "P041-D01",
+        "origin_page": 41,
+        "issue": "Alternator physical label association, actual terminal orientation and fitted hardware; no D24TIC cross-profile mapping",
+        "status": "CONFLICT",
+        "reasons": [
+          "identifier_or_keyword:C51",
+          "identifier_or_keyword:C2"
+        ]
+      },
+      {
+        "id": "P046-D02",
+        "origin_page": 46,
+        "issue": "High beam F17/18 compact junction, F17 terminal labels and indicator10/85 fused vs feed side; independent pixel trace",
+        "status": "PARTIAL",
+        "reasons": [
+          "scheduled_cross_reference",
+          "identifier_or_keyword:10/85"
+        ]
+      },
+      {
+        "id": "P046-D05",
+        "origin_page": 46,
+        "issue": "Front and central ground allocation vs shared-conductor impedance and correlated lighting/fan/pump disturbance",
+        "status": "PARTIAL",
+        "reasons": [
+          "identifier_or_keyword:31/1",
+          "identifier_or_keyword:31/2",
+          "identifier_or_keyword:31/10",
+          "identifier_or_keyword:31/31"
+        ]
+      },
+      {
+        "id": "P047-D01",
+        "origin_page": 47,
+        "issue": "Actual fitted lighting relay/connector orientation, physical continuity and market-specific hardware",
+        "status": "CONFLICT",
+        "reasons": [
+          "identifier_or_keyword:C2",
+          "identifier_or_keyword:C3"
+        ]
+      },
+      {
+        "id": "P048-D03",
+        "origin_page": 48,
+        "issue": "F17 lower-side indicator branch established in p46/48 drawings; physical socket alias2/3 and loaded continuity remain unverified",
+        "status": "PARTIAL",
+        "reasons": [
+          "scheduled_cross_reference",
+          "identifier_or_keyword:10/85"
+        ]
+      },
+      {
+        "id": "P050-D02",
+        "origin_page": 50,
+        "issue": "UK F17 printed lower conductor aliases 2 indicator,3 left lamp; actual socket orientation and continuity",
+        "status": "PARTIAL",
+        "reasons": [
+          "scheduled_cross_reference",
+          "identifier_or_keyword:10/85"
+        ]
+      },
+      {
+        "id": "P054-D01",
+        "origin_page": 54,
+        "issue": "USA direct 56a BL-W high-beam load feed vs European 2/50 coil command; actual market/stalk rating and installed profile",
+        "status": "PARTIAL",
+        "reasons": [
+          "scheduled_cross_reference"
+        ]
+      },
+      {
+        "id": "P054-D03",
+        "origin_page": 54,
+        "issue": "USA lamp three-terminal ground3 vs European ground4, F17 socket taps, monitor thresholds and independent segment audit",
+        "status": "PARTIAL",
+        "reasons": [
+          "scheduled_cross_reference",
+          "identifier_or_keyword:31/1",
+          "identifier_or_keyword:31/2"
+        ]
+      },
+      {
+        "id": "P055-D01",
+        "origin_page": 55,
+        "issue": "USA fitted lamp, stalk and relay part numbers, physical connector viewing side and harness routing",
+        "status": "OPEN",
+        "reasons": [
+          "identifier_or_keyword:C2",
+          "identifier_or_keyword:C3"
+        ]
+      },
+      {
+        "id": "P056-D02",
+        "origin_page": 56,
+        "issue": "Canada direct high-beam load path, 2/37 coil state during automatic low beam, stalk rating, fuse/monitor electrical behavior",
+        "status": "PARTIAL",
+        "reasons": [
+          "scheduled_cross_reference"
+        ]
+      },
+      {
+        "id": "P056-D03",
+        "origin_page": 56,
+        "issue": "Independent complete Canadian segment audit and safe non-invasive input design; physical ground and socket mapping",
+        "status": "OPEN",
+        "reasons": [
+          "identifier_or_keyword:31/1",
+          "identifier_or_keyword:31/2",
+          "identifier_or_keyword:31/10"
+        ]
+      },
+      {
+        "id": "P057-D01",
+        "origin_page": 57,
+        "issue": "Canada actual switch five labeled positions/six leads, housing orientation, part numbers and harness routing",
+        "status": "OPEN",
+        "reasons": [
+          "identifier_or_keyword:C2",
+          "identifier_or_keyword:C3"
+        ]
+      },
+      {
+        "id": "P058-D02",
+        "origin_page": 58,
+        "issue": "6/38 and 6/39 motor supply/command, 3/59 internal circuit and dial electrical transfer, installed option",
+        "status": "PARTIAL",
+        "reasons": [
+          "scheduled_cross_reference"
+        ]
+      },
+      {
+        "id": "P058-D03",
+        "origin_page": 58,
+        "issue": "3/59 off-page 5/1B:1 BL, 5/1A:5 W, 11/21:2 W, F25 region and independent complete diagram audit",
+        "status": "PARTIAL",
+        "reasons": [
+          "scheduled_cross_reference"
+        ]
+      },
+      {
+        "id": "P060-D01",
+        "origin_page": 60,
+        "issue": "Sedan tail lamp supply color p60 R/BN-W versus p61 R-W lamp carrier labels; cross-body branches and exact carrier terminals",
+        "status": "CONFLICT",
+        "reasons": [
+          "identifier_or_keyword:C1"
+        ]
+      },
+      {
+        "id": "P060-D03",
+        "origin_page": 60,
+        "issue": "Tail winding 7/75 terminals12–15, F21/F22 numbered taps, left/right front and plate feed and D5 option",
+        "status": "PARTIAL",
+        "reasons": [
+          "identifier_or_keyword:C9"
+        ]
+      },
+      {
+        "id": "P061-D01",
+        "origin_page": 61,
+        "issue": "Actual body variant, C1/C22/C25 orientation and rear lamp carrier, plate lamp and ground continuity",
+        "status": "PARTIAL",
+        "reasons": [
+          "identifier_or_keyword:C1"
+        ]
+      },
+      {
+        "id": "P062-D01",
+        "origin_page": 62,
+        "issue": "USA/Canada B230FT front position lamp parenthetical ground terminal2 vs standard3 and actual fitted hardware",
+        "status": "OPEN",
+        "reasons": [
+          "identifier_or_keyword:31/1",
+          "identifier_or_keyword:31/2"
+        ]
+      },
+      {
+        "id": "P062-D02",
+        "origin_page": 62,
+        "issue": "USA/Canada F25 absence from function drawing, D5/C1:26/27 absent and 3/2 CDN switch inset contact matrix",
+        "status": "PARTIAL",
+        "reasons": [
+          "identifier_or_keyword:C1"
+        ]
+      },
+      {
+        "id": "P063-D01",
+        "origin_page": 63,
+        "issue": "Physical North American lamp carriers, C1/C22/C25 connectors, orientation, ground and actual body/market fitment",
+        "status": "OPEN",
+        "reasons": [
+          "identifier_or_keyword:C1"
+        ]
+      },
+      {
+        "id": "P066-D02",
+        "origin_page": 66,
+        "issue": "North American brake circuit C1:28/D5 omission, fuse4 supply, actual towing and extra lamp installation, independent circuit audit",
+        "status": "PARTIAL",
+        "reasons": [
+          "identifier_or_keyword:C1"
+        ]
+      },
+      {
+        "id": "P068-D02",
+        "origin_page": 68,
+        "issue": "Reverse lamp feed from F12 15R, SB switched feed vs SB ground; market/body and optional D5:8 branch",
+        "status": "PARTIAL",
+        "reasons": [
+          "identifier_or_keyword:C1"
+        ]
+      },
+      {
+        "id": "P068-D05",
+        "origin_page": 68,
+        "issue": "Shared 15R supply and shift-lock coil/start-node loading; contact short/backfeed versus isolated open and mechanical/hydraulic load alternatives",
+        "status": "PARTIAL",
+        "reasons": [
+          "identifier_or_keyword:15R"
+        ]
+      },
+      {
+        "id": "P070-D02",
+        "origin_page": 70,
+        "issue": "F5 continuation to 5/1C:1 and C144:1 warning light branch",
+        "status": "PARTIAL",
+        "reasons": [
+          "identifier_or_keyword:11/5"
+        ]
+      },
+      {
+        "id": "P070-D03",
+        "origin_page": 70,
+        "issue": "Battery-fed glove/vanity lighting switch and key-off parasitic draw",
+        "status": "PARTIAL",
+        "reasons": [
+          "identifier_or_keyword:11/5"
+        ]
+      },
+      {
+        "id": "P072-D02",
+        "origin_page": 72,
+        "issue": "Dual door contacts and ECC alternate inline symbol, actual color variant and grounds",
+        "status": "CONFLICT",
+        "reasons": [
+          "identifier_or_keyword:ECC"
+        ]
+      },
+      {
+        "id": "P072-D03",
+        "origin_page": 72,
+        "issue": "Interior lighting F5 key-off load and rear ground common endpoint with LH primer pump",
+        "status": "PARTIAL",
+        "reasons": [
+          "identifier_or_keyword:11/5"
+        ]
+      },
+      {
+        "id": "P075-C-D03",
+        "origin_page": 14,
+        "issue": "Engine-management ECT 7/16 dual element characteristics and distinct cluster ECT7/7 electrical validation",
+        "status": "OPEN",
+        "reasons": [
+          "scheduled_cross_reference",
+          "identifier_or_keyword:7/16",
+          "identifier_or_keyword:7/7",
+          "identifier_or_keyword:ECT"
+        ]
+      },
+      {
+        "id": "P076-D01",
+        "origin_page": 76,
+        "issue": "Instrument illumination 3/70 and 4/4 controlled return BL, actual transfer law and safe input loading",
+        "status": "PARTIAL",
+        "reasons": [
+          "scheduled_cross_reference",
+          "identifier_or_keyword:3/70",
+          "identifier_or_keyword:4/4",
+          "identifier_or_keyword:10/96"
+        ]
+      },
+      {
+        "id": "P076-D02",
+        "origin_page": 76,
+        "issue": "C9/C139/D1 conditional illumination branches and physical fitting, climate/seat option identification",
+        "status": "PARTIAL",
+        "reasons": [
+          "identifier_or_keyword:C9"
+        ]
+      },
+      {
+        "id": "P078-D01",
+        "origin_page": 78,
+        "issue": "Foglight relay 2/2 schematic versus preliminary p79 physical 2/34 and 2/49 identifiers/terminal functions",
+        "status": "CONFLICT",
+        "reasons": [
+          "identifier_or_keyword:foglights"
+        ]
+      },
+      {
+        "id": "P078-D02",
+        "origin_page": 78,
+        "issue": "3/7 switch p78:6 W-SB vs preliminary p79:6 Y, :5 GR branches and full state matrix",
+        "status": "CONFLICT",
+        "reasons": [
+          "identifier_or_keyword:foglights"
+        ]
+      },
+      {
+        "id": "P078-D04",
+        "origin_page": 78,
+        "issue": "C1:15, C2:8, C3:13, D5:2 foglight paths and sedan/estate ground/indicator fitment",
+        "status": "PARTIAL",
+        "reasons": [
+          "scheduled_cross_reference",
+          "identifier_or_keyword:10/89"
+        ]
+      },
+      {
+        "id": "P079-D02",
+        "origin_page": 79,
+        "issue": "2/49 location leader near apparent p7 M fuel-pump relay position; exact slot/function and board variant unknown",
+        "status": "OPEN",
+        "reasons": [
+          "scheduled_cross_reference"
+        ]
+      },
+      {
+        "id": "P080-D01",
+        "origin_page": 80,
+        "issue": "Named p80 market front foglamp pins1/2 versus p78/p79 pins3/4; exact lamp hardware/connector cavity and body fitment",
+        "status": "PARTIAL",
+        "reasons": [
+          "identifier_or_keyword:C2",
+          "identifier_or_keyword:C3"
+        ]
+      },
+      {
+        "id": "P080-D03",
+        "origin_page": 80,
+        "issue": "Scope of p80 'Overseas' and actual Korean foglight specification; 2/2 presence outside p7 USA/Canada slot note",
+        "status": "OPEN",
+        "reasons": [
+          "identifier_or_keyword:foglights"
+        ]
+      },
+      {
+        "id": "P081-D01",
+        "origin_page": 81,
+        "issue": "3/5 56a/2 BL physical label versus p80 56a BL-W function diagram in named-market foglight profile",
+        "status": "CONFLICT",
+        "reasons": [
+          "identifier_or_keyword:BL-W",
+          "identifier_or_keyword:foglights"
+        ]
+      },
+      {
+        "id": "P081-D02",
+        "origin_page": 81,
+        "issue": "Estate rear foglamp GR lead multiplicity p81 left10/53 one/right10/46 two versus p79 left two/right one; p81 sedan left solid GR only versus p79 dashed GR branch",
+        "status": "PARTIAL",
+        "reasons": [
+          "identifier_or_keyword:C1",
+          "identifier_or_keyword:foglights"
+        ]
+      },
+      {
+        "id": "P082-D01",
+        "origin_page": 82,
+        "issue": "USA/CDN F19 output printed2 GN to fog relay2/2:86 and printed3 GN to left low beam10/70; actual tap geometry, low-beam gating and safe electrical behavior",
+        "status": "PARTIAL",
+        "reasons": [
+          "identifier_or_keyword:foglights"
+        ]
+      },
+      {
+        "id": "P082-D02",
+        "origin_page": 82,
+        "issue": "2/2 raw changeover movable-contact graphic toward 87a while red 87 path and caption indicate front lamps on",
+        "status": "PARTIAL",
+        "reasons": [
+          "identifier_or_keyword:foglights"
+        ]
+      },
+      {
+        "id": "P083-D01",
+        "origin_page": 83,
+        "issue": "USA/CDN p83 physical stalk 3/5:56a/2 BL vs p82 schematic 56a BL-W; repeated color discrepancy also in p80/81 named-market pair",
+        "status": "CONFLICT",
+        "reasons": [
+          "identifier_or_keyword:BL-W",
+          "identifier_or_keyword:foglights"
+        ]
+      },
+      {
+        "id": "P084-D01",
+        "origin_page": 84,
+        "issue": "USA/CDN rear-only F25 feed from 2/37:86 command branch; 3/7 only6/5/3 drawn; actual rear-only switch hardware and fault-state behavior unverified",
+        "status": "PARTIAL",
+        "reasons": [
+          "identifier_or_keyword:10/89",
+          "identifier_or_keyword:foglights"
+        ]
+      },
+      {
+        "id": "P085-D01",
+        "origin_page": 85,
+        "issue": "Same USA/CDN market p83 combined physical estate GR left1/right2 vs p85 rear-only left2/right1; p85 matches p79, no actual option/cavity mapping",
+        "status": "CONFLICT",
+        "reasons": [
+          "identifier_or_keyword:foglights"
+        ]
+      },
+      {
+        "id": "P086-D01",
+        "origin_page": 86,
+        "issue": "2/36 turn/hazard flasher dedicated p86 49/49a/31 versus p7 slot G wording 'Headlight flasher'; numeric4/3/2 aliases and actual hardware",
+        "status": "CONFLICT",
+        "reasons": [
+          "identifier_or_keyword:turn signal"
+        ]
+      },
+      {
+        "id": "P086-D02",
+        "origin_page": 86,
+        "issue": "F2 permanent and F9 ignition-linked switch inputs; F2/F6 and F9/F10 supply-side bridges, identical BL-GN colors on distinct switch15 and R nodes",
+        "status": "PARTIAL",
+        "reasons": [
+          "identifier_or_keyword:11/2"
+        ]
+      },
+      {
+        "id": "P087-D02",
+        "origin_page": 87,
+        "issue": "15/1 repeated dashed location references, actual physical distribution unit/branch arrangement and F2/F9 rail/socket geometry",
+        "status": "PARTIAL",
+        "reasons": [
+          "identifier_or_keyword:15/1",
+          "identifier_or_keyword:31/31",
+          "identifier_or_keyword:11/2"
+        ]
+      },
+      {
+        "id": "P088-D02",
+        "origin_page": 88,
+        "issue": "C2:4 Y and C2:17 BL-SB two horn parallel circuit; SRS R stub vs non-SRS contact/brush SB path and unnumbered grounds",
+        "status": "PARTIAL",
+        "reasons": [
+          "identifier_or_keyword:SRS"
+        ]
+      },
+      {
+        "id": "P089-D02",
+        "origin_page": 89,
+        "issue": "SRS and non-SRS horn column BL-SB versus wheel-side R/SB and unnumbered ground; actual contact geometry and fitted variant",
+        "status": "PARTIAL",
+        "reasons": [
+          "identifier_or_keyword:SRS"
+        ]
+      },
+      {
+        "id": "P090-D03",
+        "origin_page": 90,
+        "issue": "6/2 washer dashed left C63:1/31/2 versus named-engine right C64:1/31/1, C2:4/:18 and C3:15/:17 market-specific routing, 6/3 and6/4 parking contacts",
+        "status": "PARTIAL",
+        "reasons": [
+          "identifier_or_keyword:C2:18"
+        ]
+      },
+      {
+        "id": "P091-D02",
+        "origin_page": 91,
+        "issue": "C63/C64 both sides numbered 1 BL-R to R,2 Y,3 SB; 6/2 dashed location alternatives and actual mating/continuity",
+        "status": "PARTIAL",
+        "reasons": [
+          "identifier_or_keyword:C2:18"
+        ]
+      },
+      {
+        "id": "P092-D02",
+        "origin_page": 92,
+        "issue": "6/2 washer command alternatives C2:18, C3:17 from P (B230FT USA/CDN), C3:17 from relay86 (D24TIC/B200FT/B230FT/GT EU/OS), combined ground31/1,31/2",
+        "status": "PARTIAL",
+        "reasons": [
+          "identifier_or_keyword:C2:18",
+          "identifier_or_keyword:31/1",
+          "identifier_or_keyword:31/2"
+        ]
+      },
+      {
+        "id": "P096-D02",
+        "origin_page": 96,
+        "issue": "3/8-1,3/8-2 combined block terminal3/DIN31 dual SB return from9/1 via31/31→31/10; identity and construction",
+        "status": "PARTIAL",
+        "reasons": [
+          "identifier_or_keyword:31/31",
+          "identifier_or_keyword:31/10"
+        ]
+      },
+      {
+        "id": "P098-D02",
+        "origin_page": 98,
+        "issue": "OBD A4 15R supply from F12/F13 upper1 bridge vs p4 F13 lower BL; A8 ground31/2 and physical input safety",
+        "status": "PARTIAL",
+        "reasons": [
+          "identifier_or_keyword:31/2"
+        ]
+      },
+      {
+        "id": "P100-D01",
+        "origin_page": 100,
+        "issue": "Anti-theft preparation D2/D3/D4 actual connector fitment, installed module and wiring option",
+        "status": "OPEN",
+        "reasons": [
+          "identifier_or_keyword:D4"
+        ]
+      },
+      {
+        "id": "P100-D03",
+        "origin_page": 100,
+        "issue": "F2/F5 preparation feed, F12 lower via15/9, D3 return vs31/31 and physical shared supply/ground",
+        "status": "PARTIAL",
+        "reasons": [
+          "identifier_or_keyword:11/2",
+          "identifier_or_keyword:11/5",
+          "identifier_or_keyword:31/31"
+        ]
+      },
+      {
+        "id": "P103-D02",
+        "origin_page": 103,
+        "issue": "3/1 physical 15I BL-R twice versus p6/p102 BL-Y; 15R BL-R agrees",
+        "status": "CONFLICT",
+        "reasons": [
+          "identifier_or_keyword:3/1",
+          "identifier_or_keyword:15R"
+        ]
+      },
+      {
+        "id": "P103-D03",
+        "origin_page": 103,
+        "issue": "11/5 panel callout and absent11/3 despite p102 D5:9 F3 feed; actual F3/F5 and F12 taps",
+        "status": "PARTIAL",
+        "reasons": [
+          "identifier_or_keyword:11/5"
+        ]
+      },
+      {
+        "id": "P104-D01",
+        "origin_page": 104,
+        "issue": "7/75 3/4/5 unlabeled external functions and generic winding representation versus variant-specific 5/S input/output",
+        "status": "CONFLICT",
+        "reasons": [
+          "scheduled_cross_reference",
+          "identifier_or_keyword:bulb malfunction indicator"
+        ]
+      },
+      {
+        "id": "P104-D02",
+        "origin_page": 104,
+        "issue": "Aggregate warning 10/88 K/1 contact behavior, branch winding characteristics, threshold, latency, symmetry and variant-specific false positives/negatives",
+        "status": "PARTIAL",
+        "reasons": [
+          "scheduled_cross_reference",
+          "identifier_or_keyword:10/88",
+          "identifier_or_keyword:bulb malfunction indicator"
+        ]
+      },
+      {
+        "id": "P104-D03",
+        "origin_page": 104,
+        "issue": "Warning supply D:4, return K/C:15 and module8 local ground, shared 2/4/31/31/31/10 reference and safe non-invasive observation",
+        "status": "PARTIAL",
+        "reasons": [
+          "scheduled_cross_reference",
+          "identifier_or_keyword:10/88",
+          "identifier_or_keyword:D:4",
+          "identifier_or_keyword:31/31",
+          "identifier_or_keyword:31/10"
+        ]
+      },
+      {
+        "id": "P104-D04",
+        "origin_page": 104,
+        "issue": "Module series winding/contact path as possible load-failure cause; distinguish upstream supply, internal series loss, downstream load and ground, monitor reporting fault",
+        "status": "PARTIAL",
+        "reasons": [
+          "identifier_or_keyword:bulb malfunction indicator"
+        ]
+      },
+      {
+        "id": "P104-D05",
+        "origin_page": 104,
+        "issue": "False bulb-failure assertion or suppression at instrument cluster 5/1 C:15 / 7/75 K: native module/wiring defect versus diagnostic observer loading, leakage, backfeed or ground-reference fault",
+        "status": "PARTIAL",
+        "reasons": [
+          "scheduled_cross_reference",
+          "identifier_or_keyword:10/88",
+          "identifier_or_keyword:D:4",
+          "identifier_or_keyword:bulb malfunction indicator"
+        ]
+      },
+      {
+        "id": "P105-D01",
+        "origin_page": 105,
+        "issue": "Physical cluster D:4/C:15 and 7/75 K/1,31/8, actual mating side/cavity orientation, fitted module/cluster identity and warning bulb holder/PCB path",
+        "status": "PARTIAL",
+        "reasons": [
+          "scheduled_cross_reference",
+          "identifier_or_keyword:5/1",
+          "identifier_or_keyword:10/88",
+          "identifier_or_keyword:D:4"
+        ]
+      },
+      {
+        "id": "P105-D02",
+        "origin_page": 105,
+        "issue": "2/4:31/1 two SB leads, central31/31 strip and31/10 multi-lead attachment; 15/1 three R depicted vs p103 six R; actual physical branch/rail and ground termination",
+        "status": "PARTIAL",
+        "reasons": [
+          "scheduled_cross_reference",
+          "identifier_or_keyword:31/31",
+          "identifier_or_keyword:31/10",
+          "identifier_or_keyword:15/1"
+        ]
+      },
+      {
+        "id": "P106-D01",
+        "origin_page": 106,
+        "issue": "Generic upper monitor pin5 common to3/4 versus lower5/S USA/CDN output and p66 third brake winding from9; actual part/variant and internal balance compensation",
+        "status": "CONFLICT",
+        "reasons": [
+          "scheduled_cross_reference",
+          "identifier_or_keyword:bulb malfunction indicator"
+        ]
+      },
+      {
+        "id": "P106-D03",
+        "origin_page": 106,
+        "issue": "EU/OS shared left+extra output10 versus USA/CDN separate5/S and rear31/13 return; false warning and genuine fault suppression under correct/incorrect extra lamp loads",
+        "status": "PARTIAL",
+        "reasons": [
+          "scheduled_cross_reference",
+          "identifier_or_keyword:10/88",
+          "identifier_or_keyword:bulb malfunction indicator"
+        ]
+      },
+      {
+        "id": "P107-D01",
+        "origin_page": 107,
+        "issue": "K/1 raw BLY versus C:15 BL-Y and p106 BL-Y; highlighted 10/88 rear holder, actual cluster PCB and module/connector mating side",
+        "status": "PARTIAL",
+        "reasons": [
+          "scheduled_cross_reference",
+          "identifier_or_keyword:10/88",
+          "identifier_or_keyword:D:4"
+        ]
+      },
+      {
+        "id": "P108-D01",
+        "origin_page": 108,
+        "issue": "Brake-monitor-specific startup warning illumination, healthy brake application extinction, release/reset/latch/timing and fitted profile",
+        "status": "PARTIAL",
+        "reasons": [
+          "scheduled_cross_reference",
+          "identifier_or_keyword:10/88",
+          "identifier_or_keyword:bulb malfunction indicator"
+        ]
+      },
+      {
+        "id": "P108-D02",
+        "origin_page": 108,
+        "issue": "7/75:5/S BL-R protected 15 rail input versus USA/CDN Y-SB output; upper3/SR and4/SL aliases unconnected, six load winding symbols versus generic p104/p106",
+        "status": "CONFLICT",
+        "reasons": [
+          "scheduled_cross_reference"
+        ]
+      },
+      {
+        "id": "P108-D03",
+        "origin_page": 108,
+        "issue": "Separate D:4 ignition supply, F12:1/3→15/9→S/5 protected input, F4 permanent brake supply and separate31/10 vs31/13 return; false warning/clear under supply or observer faults",
+        "status": "PARTIAL",
+        "reasons": [
+          "scheduled_cross_reference",
+          "identifier_or_keyword:D:4",
+          "identifier_or_keyword:31/10"
+        ]
+      },
+      {
+        "id": "P109-D01",
+        "origin_page": 109,
+        "issue": "Physical 10/88 holder, D:4 and C:15 connector, C7:1/2, C1:3/4 and unnumbered 3/9 leads; exact fitted parts",
+        "status": "PARTIAL",
+        "reasons": [
+          "scheduled_cross_reference",
+          "identifier_or_keyword:10/88",
+          "identifier_or_keyword:D:4"
+        ]
+      },
+      {
+        "id": "P109-D02",
+        "origin_page": 109,
+        "issue": "F4/F12 physical locations and separate 15/9,31/31 rails,31/10 attachment and selective 15/1 leads",
+        "status": "PARTIAL",
+        "reasons": [
+          "identifier_or_keyword:31/31",
+          "identifier_or_keyword:31/10",
+          "identifier_or_keyword:15/1"
+        ]
+      },
+      {
+        "id": "P109-D03",
+        "origin_page": 109,
+        "issue": "Native and observer-induced 10/88 warning assertion/suppression and safe physical monitoring",
+        "status": "PARTIAL",
+        "reasons": [
+          "scheduled_cross_reference",
+          "identifier_or_keyword:10/88",
+          "identifier_or_keyword:D:4",
+          "identifier_or_keyword:31/10"
+        ]
+      },
+      {
+        "id": "P110-D01",
+        "origin_page": 110,
+        "issue": "2/36 seat belt reminder versus Korea-listed 2/5 warning/key profile, fitted part and warning duration",
+        "status": "PARTIAL",
+        "reasons": [
+          "scheduled_cross_reference",
+          "identifier_or_keyword:10/78"
+        ]
+      },
+      {
+        "id": "P110-D02",
+        "origin_page": 110,
+        "issue": "3/6 (3/5) contact matrix, F9/F10 common supply bridge, 2/36 load-dependent timing and lamp characteristics",
+        "status": "PARTIAL",
+        "reasons": [
+          "identifier_or_keyword:10/78"
+        ]
+      },
+      {
+        "id": "P110-D03",
+        "origin_page": 110,
+        "issue": "B:6/B:7 C9:1 C29:3/4 3/44 return and distinct 31/9,31/10; false or suppressed safety warning under observer loading",
+        "status": "PARTIAL",
+        "reasons": [
+          "scheduled_cross_reference",
+          "identifier_or_keyword:31/10",
+          "identifier_or_keyword:10/78"
+        ]
+      },
+      {
+        "id": "P111-D01",
+        "origin_page": 111,
+        "issue": "2/36 general physical profile vs 2/5 Korea-listed fitted identity; C9/C29 mating orientation",
+        "status": "PARTIAL",
+        "reasons": [
+          "scheduled_cross_reference",
+          "identifier_or_keyword:10/78",
+          "identifier_or_keyword:C9"
+        ]
+      },
+      {
+        "id": "P111-D02",
+        "origin_page": 111,
+        "issue": "2/36 load timing, switch state matrix, B:6/B:7 electrical limits",
+        "status": "PARTIAL",
+        "reasons": [
+          "scheduled_cross_reference",
+          "identifier_or_keyword:10/78"
+        ]
+      },
+      {
+        "id": "P111-D03",
+        "origin_page": 111,
+        "issue": "31/9,31/10,31/31, F9/F10 physical socket taps and 15/1 distribution",
+        "status": "PARTIAL",
+        "reasons": [
+          "scheduled_cross_reference",
+          "identifier_or_keyword:31/10",
+          "identifier_or_keyword:31/31",
+          "identifier_or_keyword:15/1"
+        ]
+      },
+      {
+        "id": "P111-D05",
+        "origin_page": 111,
+        "issue": "False/suppressed belt or bulb malfunction warning, unintended flasher or restraint interaction from observer",
+        "status": "PARTIAL",
+        "reasons": [
+          "scheduled_cross_reference",
+          "identifier_or_keyword:10/78",
+          "identifier_or_keyword:10/88",
+          "identifier_or_keyword:C9"
+        ]
+      },
+      {
+        "id": "P112-D01",
+        "origin_page": 112,
+        "issue": "Korea 2/5 fitted part, slot B, complete terminal orientation and S/SU/GF2/GF/L behavior",
+        "status": "OPEN",
+        "reasons": [
+          "scheduled_cross_reference"
+        ]
+      },
+      {
+        "id": "P112-D02",
+        "origin_page": 112,
+        "issue": "p110 vs p112 B:6/B:7 and C9:1 signal route differences",
+        "status": "OPEN",
+        "reasons": [
+          "scheduled_cross_reference",
+          "identifier_or_keyword:10/78"
+        ]
+      },
+      {
+        "id": "P112-D03",
+        "origin_page": 112,
+        "issue": "F9 lower branches 3/4, F10 upper bridge, C1:13 C144:2 C2:35 and ground path construction",
+        "status": "OPEN",
+        "reasons": [
+          "identifier_or_keyword:31/31"
+        ]
+      },
+      {
+        "id": "P112-D04",
+        "origin_page": 112,
+        "issue": "False reminder, missing reminder, observer loading and separate key warning behavior",
+        "status": "OPEN",
+        "reasons": [
+          "scheduled_cross_reference",
+          "identifier_or_keyword:10/78"
+        ]
+      },
+      {
+        "id": "P113-D01",
+        "origin_page": 113,
+        "issue": "C1:26 W-SB-adjacent annotation versus p9 W towing, and B:7 BL-GN (GN) variant",
+        "status": "CONFLICT",
+        "reasons": [
+          "scheduled_cross_reference",
+          "identifier_or_keyword:C1",
+          "identifier_or_keyword:10/78"
+        ]
+      },
+      {
+        "id": "P113-D02",
+        "origin_page": 113,
+        "issue": "2/5 six labelled terminals and F9/F10 taps; actual socket, warning timing and electrical state matrix",
+        "status": "PARTIAL",
+        "reasons": [
+          "scheduled_cross_reference"
+        ]
+      },
+      {
+        "id": "P113-D03",
+        "origin_page": 113,
+        "issue": "Door switch and C1/C144 multiple W-SB labels, C29 latch return and distinct 31/9,31/10 grounds",
+        "status": "PARTIAL",
+        "reasons": [
+          "scheduled_cross_reference",
+          "identifier_or_keyword:31/10"
+        ]
+      }
+    ]
+  }
+}
