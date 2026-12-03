@@ -16,10 +16,10 @@
     "image": "CONFIRMED",
     "scope": "OBD_SHARED_CHASSIS_AND_LH_EZK_VARIANTS",
     "page_capture_closed": true,
-    "page_audit_complete": false,
+    "page_audit_complete": true,
     "topology_approved": false,
     "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
-    "audit_limit": "Document capture recorded; mandatory review and original Python gate pending. Actual socket fitment, electrical validation, independent exhaustive coverage and runtime topology remain unapproved."
+    "audit_limit": "Document capture and mandatory review completed. Actual fitted equipment, physical/electrical validation, independent exhaustive coverage and installed topology remain unapproved."
   },
   "topic": "On-board diagnosis (OBD)",
   "source_locator": "Original SHA-256 and 173-page count verified; printed98/PDF100/fitz99, 596x842pt. Full 3x, 7x crops (270,70,430,355),(195,295,555,545),(130,540,300,665),(35,560,465,805), 14x A6 crop (218,567,292,652).",
@@ -247,6 +247,15 @@
     "no_new_evidence": 56,
     "new_items": 3,
     "ledger_commit": "1074a4af71fcd036d6b6383b0b4a0081fc81d7ca",
-    "gate_execution": "Original Python gate pending; no approval."
+    "gate_execution": "Original Python review_gate.py --self-test (6 assertions) and 98 --check passed on exact checkout; 72 mandatory reviews (15 partial,1 conflict,56 no new evidence), prior 254 entries and 3820 reviews preserved, 16 origin links verified, p97 baseline gate rechecked. Separate cumulative regression queue: 2503 candidates across 63 pages; p87 83,p88 60,p89 47,p90 65,p91 54,p92 56,p93 zero,p94 79,p95 zero,p96 24,p97 24,p98 zero.",
+    "pending": 0,
+    "gate_execution_evidence": {
+      "checkout_commit": "df9a8d62b39fd55fe83173733e772aabaa7ce32a",
+      "workflow_run_id": 47106019321,
+      "job_id": 144251939123,
+      "result": "success",
+      "url": "https://github.com/t84jh4jr8r-maker/LH2.4-Volvo-Diagnostic-tool/actions/runs/47106019321/job/144251939123",
+      "ledger_blob": "8db699c782420b04ccb5cf66abea211047ce2a50"
+    }
   }
 }
