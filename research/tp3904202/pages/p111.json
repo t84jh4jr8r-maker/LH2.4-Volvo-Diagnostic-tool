@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "record_id": "TP3904202-P111-R0",
+  "record_id": "TP3904202-P111-R1",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -16,10 +16,10 @@
     "image": "CONFIRMED",
     "scope": "SEAT_BELT_REMINDER_PHYSICAL_ILLUSTRATIONS",
     "page_capture_closed": true,
-    "page_audit_complete": true,
+    "page_audit_complete": false,
     "topology_approved": false,
     "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
-    "audit_limit": "Original source-page gate passed on exact snapshot; independent exhaustive coverage, actual fitment, physical/electrical validation and installed topology remain unapproved.",
+    "audit_limit": "Prior source gate proof preserved; later source evidence updated this revision. Current-revision regression review not yet cleared. No physical or topology approval.",
     "final_source_gate": {
       "source_revision": "TP3904202-P111-R0",
       "checkout_commit": "a62cd4bcaabc6e1fd383ea201444a976c84cc04c",
@@ -242,7 +242,41 @@
     "P111-D04: Cross-page ledger integration including p109/110, original Python gate on exact canonical baseline plus origin revisions, and final remote verification pending.",
     "P111-D05: Confirm no induced false belt or bulb malfunction warning, no unintended flasher operation and no SRS interaction through input loading or fault condition. Separate bench tests and independent safe interface FMEA."
   ],
-  "deferred_reaudit": {
+  "deferred_reaudit": [
+    {
+      "id": "P111-D01",
+      "source_page": 112,
+      "source_revision": "TP3904202-P112-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "Named Korea-inclusive candidate and different module/cluster wiring; no installed 2/36 or 2/5, socket or mating orientation.",
+      "evidence_locator": "printed p112 2/5 and 10/78"
+    },
+    {
+      "id": "P111-D02",
+      "source_page": 112,
+      "source_revision": "TP3904202-P112-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "Profile roles and stated 4–8 s for ignition-on/unfastened only; no general flasher load/frequency or measured electrical limits.",
+      "evidence_locator": "printed p112 B:6/B:7,2/5"
+    },
+    {
+      "id": "P111-D03",
+      "source_page": 112,
+      "source_revision": "TP3904202-P112-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "F9 branch numbers and supply bridge, distinct ground path; no fitted continuity, resistance or physical tap orientation.",
+      "evidence_locator": "printed p112 F9/F10,31/31,31/10,31/9"
+    },
+    {
+      "id": "P111-D05",
+      "source_page": 112,
+      "source_revision": "TP3904202-P112-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "Profile-specific warning control and key/door/buckle signals support separate bench cases, not measured native/observer-induced false assertion/suppression or SRS coupling.",
+      "evidence_locator": "printed p112 10/78 and separate module inputs"
+    }
+  ],
+  "deferred_reaudit_prior_summary": {
     "state": "PENDING_CANONICAL_INTEGRATION",
     "baseline_commit": "6c3ea0fee458a8241c2caac957699c7c3c1f12d2",
     "baseline_ledger_blob": "d4840fe2ff9e8d80f3417880da9d726e853fcaae",
