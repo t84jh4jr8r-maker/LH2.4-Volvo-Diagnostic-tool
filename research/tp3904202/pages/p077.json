@@ -16,9 +16,10 @@
     "image": "CONFIRMED",
     "scope": "SHARED_INSTRUMENT_CONTROL_PANEL_LIGHTING_PHYSICAL_ILLUSTRATIONS",
     "page_capture_closed": true,
-    "page_audit_complete": false,
+    "page_audit_complete": true,
     "topology_approved": false,
-    "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED"
+    "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
+    "audit_limit": "Document capture and mandatory reviews completed; physical/electrical claims retained for future evidence."
   },
   "topic": "Instrument and control panel lights physical illustrations",
   "source_locator": "Exact original SHA-256 verified; physical p79 rendered at 230 dpi; top/bottom crops at 4x PDF coordinate scale inspected.",
@@ -186,6 +187,12 @@
     "2/37 source alias conflicts retained; no new evidence of actual fitted relay or part number."
   ],
   "deferred_reaudit": {
+    "reviewed": 51,
+    "partial_evidence": 22,
+    "no_new_evidence": 29,
+    "new_items": 0,
+    "pending": 0,
+    "ledger_commit": "490c41590534fe2635649a78e81e384ace7477bd",
     "gate_execution": "Equivalent connector predicate; Python CLI not executed."
   }
 }
