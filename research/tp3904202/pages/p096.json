@@ -1,0 +1,153 @@
+{
+  "schema_version": 2,
+  "record_id": "TP3904202-P096-R0",
+  "document": {
+    "id": "TP3904202",
+    "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
+    "printed_page": 96,
+    "pdf_page_1_based": 98
+  },
+  "runtime_changes": false,
+  "vehicle_connection_approved": false,
+  "next": {
+    "printed_page": 97
+  },
+  "status": {
+    "image": "CONFIRMED",
+    "scope": "CIGAR_LIGHTER_SHARED_CHASSIS_CIRCUIT",
+    "page_capture_closed": true,
+    "page_audit_complete": false,
+    "topology_approved": false,
+    "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
+    "audit_limit": "Document capture recorded; mandatory review and original Python gate pending. Physical/electrical validation, independent exhaustive coverage and installed topology not approved."
+  },
+  "topic": "Cigar lighter",
+  "source_locator": "Original PDF SHA-256 and 173 pages verified. Printed96/PDF98/fitz97, 596x842pt. Full 3x image; 6x upper-left, lower-left, lower-right crops; 12x distribution crop (88,288,255,354). Two function drawings.",
+  "depicted_states": [
+    {
+      "caption": "Cigar lighter",
+      "finding": "Upper-left drawing shows red battery B+ and both ignition terminal30 supply leads and internal feed, but X contact path, OR feed and heating element are not highlighted. Key graphic points upper-left near 0 sector. No independent numeric key state or socket voltage asserted; unhighlighted path does not prove zero voltage under all conditions."
+    },
+    {
+      "caption": "Cigar lighter pushed IN",
+      "finding": "Lower-right drawing repeats unlabeled components in same layout, with key graphic pointer horizontal right, red feed through 3/1 X, upper bridge, F14 and heating element. Return wires and central ground rail not red. Depicts energized heating element; no calibrated voltage/current, temperature, contact resistance, automatic pop-out time or socket accessory rating."
+    }
+  ],
+  "nets": [
+    {
+      "id": "O96-01",
+      "segments": [
+        "1/1 negative→unnumbered ground symbol",
+        "1/1 positive R→15/1",
+        "15/1→3/1 two separate 30 R feeds"
+      ],
+      "note": "No starter/alternator branches shown; do not infer that they are absent. Battery voltage not numerically printed."
+    },
+    {
+      "id": "O96-02",
+      "segments": [
+        "3/1:X SB→11/16 upper port printed1",
+        "11/16 upper common supply bridge→11/14 upper unnumbered port",
+        "11/14 lower port printed2 OR→9/1 center of spiral symbol"
+      ],
+      "note": "High-magnification crop confirms lower2. F16 lower side has no departing load in this drawing; not a series fuse in cigar lighter supply. F15 omitted from page-local bridge, not proof absent. F14 p4 rating15A only. p94 F14 lower4 OR is a different function drawing; retain separate page-local taps, no physical short/terminal equivalence."
+    },
+    {
+      "id": "O96-03",
+      "segments": [
+        "9/1 outer edge of spiral symbol→SB→common drawn terminal of block 3/8-1,3/8-2 labeled3/31",
+        "same terminal→separate SB→31/31 central ground rail",
+        "31/31 separate drawn exit SB→31/10"
+      ],
+      "note": "One labeled block with combined component IDs as printed; not two proven simultaneously fitted devices or two separately drawn terminals. Connector identity, exact physical splice/double crimp and installed orientation unknown. Ground-rail exit no numeric port label here; p4:6 retained separately. No relay in this dedicated current path."
+    }
+  ],
+  "terminal_labels": {
+    "1/1": {
+      "positive": "R",
+      "negative": "unnumbered ground"
+    },
+    "15/1": [
+      "R input",
+      "R output",
+      "R output"
+    ],
+    "3/1": {
+      "30": [
+        "R",
+        "R"
+      ],
+      "X": "SB"
+    },
+    "11/16": {
+      "upper_printed": "1",
+      "lower": "no external branch shown"
+    },
+    "11/14": {
+      "upper": "unnumbered",
+      "lower_printed": "2 OR"
+    },
+    "9/1": {
+      "center": "OR",
+      "outer": "SB",
+      "numeric_pins": "not printed"
+    },
+    "3/8-1,3/8-2": {
+      "3": "31 SB,SB drawn at common terminal"
+    },
+    "31/31": {
+      "incoming": "SB from 3/8-1,3/8-2:3/31",
+      "outgoing": "SB to31/10, unnumbered here"
+    },
+    "31/10": "body ground reference"
+  },
+  "source_conflicts": [
+    {
+      "id": "O96-C01",
+      "finding": "p96 F14 lower2 OR vs p94 lower4 OR for rear wiper. Preserve both raw output numerals and function-specific branches; may represent distinct physical outlets of common fused node but exact socket continuity and tap assignment unverified. Do not conflate with p88/p90 F15 lower3/2 issue."
+    },
+    {
+      "id": "O96-C02",
+      "finding": "p96 block printed 3/8-1,3/8-2 with one terminal numeric3 and DIN31; component index/physical evidence needed to identify block and actual variant or shared terminal construction. Do not assign switch function from assumption."
+    }
+  ],
+  "cross_references": [
+    {
+      "page": 4,
+      "finding": "F14 document15A, OR outgoing and X common F14–16 supply; p96 F14 lower2 destination now traced, no physical equivalence to p94 lower4."
+    },
+    {
+      "page": 5,
+      "finding": "F14 cigar lighter listed among multiple loads; p96 dedicated circuit."
+    },
+    {
+      "page": 6,
+      "finding": "3/1 terminal30 and X supply context; key graphics not quantitative state/contact thresholds."
+    },
+    {
+      "page": 21,
+      "finding": "31/10 lists cigar lighter, LH main pump and central rail. p96 dedicated return via block3/8-1,3/8-2:3/31 and31/31."
+    },
+    {
+      "page": 22,
+      "finding": "LH main pump6/31 return C102:1 SB to31/31→31/10; same documentary reference, not physical shared conductor proof."
+    },
+    {
+      "page": 94,
+      "finding": "F14 lower4 OR feeds 2/16 estate circuit, distinct p96 F14 lower2 OR→9/1."
+    },
+    {
+      "page": 95,
+      "finding": "F14 OR location only, no physical outlet numeral."
+    }
+  ],
+  "diagnostic_implications": [
+    "Cigar lighter socket is documented on X-switched F14, not verified as independent constant battery feed or safe diagnostic power source. No socket current/power rating inferred from fuse alone.",
+    "Preserve central ground dependency of cigar lighter and LH main pump as document-level shared reference. Correlation of loaded ground drop with stall remains unverified; do not deliberately inject faults on running vehicle.",
+    "Separate SB switched supply from SB return by terminal identity, not wire color. F14 load-specific output2 and output4 not silently merged into physical port."
+  ],
+  "unresolved_items": [
+    "F14 lower2 versus lower4 exact socket tap geometry and continuity; 3/8-1,3/8-2 identity, actual 3/31 terminal and dual SB construction; p97 physical illustration and component index.",
+    "9/1 socket physical terminal orientation and accessory rating; actual key state voltage, heating element resistance/current, automatic release and thermal behavior, input safety and independent exhaustive segment audit."
+  ]
+}
