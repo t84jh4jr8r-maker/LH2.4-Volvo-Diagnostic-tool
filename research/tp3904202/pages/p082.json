@@ -15,11 +15,11 @@
   "status": {
     "image": "CONFIRMED",
     "scope": "SHARED_FOGLIGHTS_USA_CANADA_COMPARISON_ONLY",
-    "page_capture_closed": false,
-    "page_audit_complete": false,
+    "page_capture_closed": true,
+    "page_audit_complete": true,
     "topology_approved": false,
     "target": "NORTH_AMERICAN_COMPARISON_NOT_KOREAN_DEFAULT",
-    "audit_limit": "Document capture pending original Python gate and ledger reviews; actual installed market, physical/electrical validation and independent exhaustive segment coverage unapproved."
+    "audit_limit": "Document capture and mandatory review completed. Actual fitted market, physical/electrical validation, independent exhaustive segment coverage and topology remain unapproved."
   },
   "topic": "Foglights, USA, Canada",
   "source_locator": "Verified original PDF 33042916 bytes SHA-256 82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6, 173 pages; printed82=PDF84=fitz83; full 3x, 6x overlapping crops PDF points (20,100,290,450),(110,315,275,455),(20,510,315,815),(255,260,560,560),(240,570,560,815).",
@@ -237,11 +237,20 @@
     "partial_evidence": 26,
     "no_new_evidence": 78,
     "new_items": 2,
-    "pending": "PYTHON_GATE_PENDING",
+    "pending": 0,
     "origin_review_commits": [
       "e5cce66d814a80f33bdcbc19f4e80a1606c68b5b",
       "46fb15f8cf2d5ad7466a75d8cdb491107a7283d9"
     ],
-    "gate_execution": "Original Python gate pending on exact commit."
+    "gate_execution": "Original Python review_gate.py --self-test and 82 --check passed on exact checkout; prior ledger 223 entries and 2767 reviews preserved; 15 prior pages preserve raw sources; 26 exact origin links verified. Prior baseline p81 gate independently rechecked; regression queue separate and not cleared.",
+    "ledger_commit": "a92658199f8cd625388d241c5396a98d9daff2f5",
+    "gate_execution_evidence": {
+      "checkout_commit": "f86c94fff56e7849d75792e2e38044f981057df0",
+      "workflow_run_id": 47067317116,
+      "job_id": 144117531539,
+      "result": "success",
+      "url": "https://github.com/t84jh4jr8r-maker/LH2.4-Volvo-Diagnostic-tool/actions/runs/47067317116/job/144117531539",
+      "ledger_blob": "b96481657d71a55c7374aac0cafbc53032919439"
+    }
   }
 }
