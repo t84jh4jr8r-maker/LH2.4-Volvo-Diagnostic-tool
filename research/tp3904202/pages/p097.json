@@ -1,0 +1,138 @@
+{
+  "schema_version": 2,
+  "record_id": "TP3904202-P097-R0",
+  "document": {
+    "id": "TP3904202",
+    "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
+    "printed_page": 97,
+    "pdf_page_1_based": 99
+  },
+  "runtime_changes": false,
+  "vehicle_connection_approved": false,
+  "next": {
+    "printed_page": 98
+  },
+  "status": {
+    "image": "CONFIRMED",
+    "scope": "CIGAR_LIGHTER_SHARED_CHASSIS_PHYSICAL_ILLUSTRATIONS",
+    "page_capture_closed": true,
+    "page_audit_complete": false,
+    "topology_approved": false,
+    "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
+    "audit_limit": "Document capture recorded; mandatory review and original Python gate pending. Actual fitted equipment, physical/electrical validation and independent exhaustive coverage not approved."
+  },
+  "topic": "Cigar lighter physical illustrations",
+  "source_locator": "Original PDF SHA-256 and 173 pages verified; printed97/PDF99/fitz98, 596x842pt. Full 3x and five 6x crops (45,50,460,225),(460,50,585,225),(40,245,545,455),(420,425,580,585),(40,575,580,815).",
+  "panels": [
+    {
+      "id": "3/8-1",
+      "finding": "Dashed-outline alternative switch panel. Front rocker depicts a rectangular window with three rising heat arrows and single circular indicator feature. Rear perspective housing shows one explicitly labeled conductor 3 SB. Candidate rear-window defogger-only switch based on pictogram and p21 listed heated rear window/door mirrors switch function; exact index wording and fitted part not established. Other cavities unnumbered, no vacancy inference."
+    },
+    {
+      "id": "3/8-2",
+      "finding": "Separate dashed-outline alternative switch panel. Front rocker depicts rectangular heated window and mirror-shaped heated pictograms side-by-side; two adjacent indicator features. Rear housing one explicitly labeled conductor 3 SB. Candidate combined rear-window/door-mirror heating switch from pictograms and p21 list; no proof both switches installed, internal contacts or indicator circuitry."
+    },
+    {
+      "id": "15/1",
+      "finding": "Single illustrated enclosed distribution block with two mounting ears/screw heads, three separate R leads, no numerical port labels or individual circuit mapping. Two dashed location references at opposite dashboard ends; exact fitted side/number of units and conductor gauge/continuity unverified."
+    },
+    {
+      "id": "dashboard overview",
+      "finding": "Both switch alternative panels have solid leaders to same red square at right of steering column; cigar lighter marked red at left of lower center console recess, distribution-unit leader to lower console; ignition leader to steering column with dashed portion; 15/1 dashed alternative ends. Generic illustrated gear lever not proof of transmission type. Location callouts are not harness traces, dimensions or simultaneous fitment."
+    },
+    {
+      "id": "31/10",
+      "finding": "Body ground plate with fastener and multiple illustrated lead terminals, ground-symbol arrow; no individual lead labels, common impedance or contact resistance measurement."
+    },
+    {
+      "id": "3/1",
+      "finding": "Mechanical ignition lock and connector face with X SB and two distinct30 R leads, other cavities unenumerated; exact mating side/contact matrix not established by illustration."
+    },
+    {
+      "id": "9/1",
+      "finding": "Cigar lighter cylindrical assembly with cigarette pictogram and SB and OR leads. No terminal numbers, socket mating view or explicit center/shell mapping in this physical panel; retain p96 schematic center OR/outer SB as circuit evidence, no assumed accessory rating or thermal behavior."
+    },
+    {
+      "id": "11/14,11/16,31/31",
+      "finding": "Two highlighted fuse positions with leaders labeled11/14 and11/16; intervening unhighlighted slot not numbered here. Separate underside distribution image highlights ground rail31/31. No wire colors or output terminal numbers on these fuse leaders, no F14 output2/4 confirmation, no bus continuity or rating printed."
+    }
+  ],
+  "terminal_labels": {
+    "3/8-1": {
+      "3": "SB"
+    },
+    "3/8-2": {
+      "3": "SB"
+    },
+    "15/1": [
+      "R",
+      "R",
+      "R"
+    ],
+    "3/1": {
+      "30": [
+        "R",
+        "R"
+      ],
+      "X": "SB"
+    },
+    "9/1": [
+      "SB",
+      "OR"
+    ],
+    "11/14": "highlighted fuse position only",
+    "11/16": "highlighted fuse position only",
+    "31/31": "underside rail location",
+    "31/10": "body ground attachment"
+  },
+  "source_conflicts": [
+    {
+      "id": "O97-C01",
+      "finding": "p96 combined IDs3/8-1,3/8-2 and common drawn terminal3/DIN31 with two SB paths versus p97 separate alternative switch panels each depicting one SB lead at terminal3. Physical illustration corroborates terminal/color but does not establish actual single/dual crimp or splice construction, or any series switch contact in lighter return."
+    },
+    {
+      "id": "O97-C02",
+      "finding": "p97 switch pictograms distinguish window-only and window/mirror candidate functions; formal index identity still pending. Both dashed panels lead to same dashboard location, not proof of simultaneous installation."
+    },
+    {
+      "id": "O97-C03",
+      "finding": "p97 F14 and F16 positions marked without output numerals. p96 F14 lower2 OR and p94 lower4 OR retain distinct page-local labels; no physical outlet geometry resolution."
+    }
+  ],
+  "cross_references": [
+    {
+      "page": 4,
+      "finding": "F14 and F16 distribution locations and central rail31/31; no actual port continuity."
+    },
+    {
+      "page": 5,
+      "finding": "F14 cigar lighter allocation and separate heated window/mirror loads; p97 switch ground illustration does not move heater power onto F14."
+    },
+    {
+      "page": 21,
+      "finding": "31/10 lists cigar lighter and switch heated rear window/door mirrors; p97 distinct switch pictograms and terminal3 SB."
+    },
+    {
+      "page": 22,
+      "finding": "Main LH pump ground through31/31→31/10 in p22; no individual common conductor proof."
+    },
+    {
+      "page": 94,
+      "finding": "F14 rear wiper outlet4 distinct from p96 outlet2; p97 no physical outlet numerals."
+    },
+    {
+      "page": 96,
+      "finding": "All illustrated components correspond to schematic labels; two alternative switch forms and physical lead colors corroborate 3/31 SB, 9/1 OR/SB, 3/1 X and 30. No switch contact series inference or actual fitted option."
+    }
+  ],
+  "diagnostic_implications": [
+    "Ground at switch terminal3 is documented, but the lighter return must not be modeled as switched by the heater rocker; p96 common terminal node and p97 single depicted SB per alternative do not establish physical splice geometry.",
+    "X-switched F14 lighter power remains separate from heater power circuits and from verified permanent battery supply. No safe accessory power or probe point approval.",
+    "Central ground and underside rail location evidence useful for future non-invasive diagnostic planning only; no loaded drop or pump stall causality."
+  ],
+  "unresolved_items": [
+    "Formal component index and later dedicated heated window/mirror circuits for 3/8-1 and3/8-2; actual alternative selection, connector orientation, single/dual SB crimp and contact behavior.",
+    "F14 output2 versus4 physical outlet geometry, 9/1 actual center/shell wiring and accessory rating, 15/1 fitted distribution location and terminal continuity.",
+    "31/10 attachment and31/31 common conductor resistance, electrical and thermal validation, independent exhaustive coverage."
+  ]
+}
