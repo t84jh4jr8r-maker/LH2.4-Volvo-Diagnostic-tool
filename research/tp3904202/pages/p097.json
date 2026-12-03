@@ -16,10 +16,10 @@
     "image": "CONFIRMED",
     "scope": "CIGAR_LIGHTER_SHARED_CHASSIS_PHYSICAL_ILLUSTRATIONS",
     "page_capture_closed": true,
-    "page_audit_complete": false,
+    "page_audit_complete": true,
     "topology_approved": false,
     "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
-    "audit_limit": "Document capture recorded; mandatory review and original Python gate pending. Actual fitted equipment, physical/electrical validation and independent exhaustive coverage not approved."
+    "audit_limit": "Document capture and mandatory review completed. Actual fitted equipment, physical/electrical validation, independent exhaustive coverage and installed topology remain unapproved."
   },
   "topic": "Cigar lighter physical illustrations",
   "source_locator": "Original PDF SHA-256 and 173 pages verified; printed97/PDF99/fitz98, 596x842pt. Full 3x and five 6x crops (45,50,460,225),(460,50,585,225),(40,245,545,455),(420,425,580,585),(40,575,580,815).",
@@ -142,6 +142,15 @@
     "no_new_evidence": 16,
     "new_items": 1,
     "ledger_commit": "586de67ca3493d7a4ba08fb796796e18dc89db24",
-    "gate_execution": "Original Python gate pending; no approval."
+    "gate_execution": "Original Python review_gate.py --self-test (6 assertions) and 97 --check passed on exact checkout; 20 mandatory reviews (4 partial,16 no new evidence), prior 253 entries and 3800 reviews preserved, 4 origin links verified, p96 baseline gate rechecked. Separate cumulative regression queue: 2421 candidates across 61 pages; p87 83,p88 60,p89 47,p90 65,p91 54,p92 56,p93 zero,p94 79,p95 zero,p96 22,p97 zero.",
+    "pending": 0,
+    "gate_execution_evidence": {
+      "checkout_commit": "9fc6a2e0e83191e3fb9a0030faf7ea04ab7757c7",
+      "workflow_run_id": 47103291081,
+      "job_id": 144242351103,
+      "result": "success",
+      "url": "https://github.com/t84jh4jr8r-maker/LH2.4-Volvo-Diagnostic-tool/actions/runs/47103291081/job/144242351103",
+      "ledger_blob": "6e5192829ba194a814c403ddbe3af2dc5892dfbd"
+    }
   }
 }
