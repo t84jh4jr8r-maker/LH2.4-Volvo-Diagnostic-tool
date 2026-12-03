@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "record_id": "TP3904202-P091-R0",
+  "record_id": "TP3904202-P091-R1",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -199,7 +199,25 @@
     "F15 lower2 vs3 physical taps, 6/2 engine variant actual routing, 6/1 windshield motor, motor park contact and actual equipment.",
     "3/12 component index and installed physical contact geometry, independent exhaustive coverage and electrical validation."
   ],
-  "deferred_reaudit": {
+  "deferred_reaudit": [
+    {
+      "id": "P091-D01",
+      "source_page": 92,
+      "source_revision": "TP3904202-P092-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "p92 identifies formerly unlisted relay5 as31b OR, routed through C2:7 to6/1 connector4, and confirms other aliases. p91 headlamp-specific omission not evidence of vacant pin5. Actual physical six-cavity population, OEM part, timing/current unverified.",
+      "evidence_locator": "p92 O92-03–04; p91 physical list"
+    },
+    {
+      "id": "P091-D02",
+      "source_page": 92,
+      "source_revision": "TP3904202-P092-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "p92 washer6/2 BL-R command and SB combined31/1,31/2 reference, distinct C2:18 vs C3:17 engine/market alternate routes. Shared6/3,6/4 offpage references not proof of fitted option or C63/C64 mating continuity.",
+      "evidence_locator": "p92 O92-06–08"
+    }
+  ],
+  "deferred_reaudit_prior_summary": {
     "reviewed": 56,
     "automatic_candidates": 54,
     "supplemental": 2,
