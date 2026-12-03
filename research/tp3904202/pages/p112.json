@@ -16,10 +16,10 @@
     "image": "CONFIRMED",
     "scope": "SEAT_BELT_REMINDER_WITH_IGNITION_KEY_WARNING_USA_CANADA_KOREA",
     "page_capture_closed": true,
-    "page_audit_complete": false,
+    "page_audit_complete": true,
     "topology_approved": false,
     "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
-    "audit_limit": "Prior source gate proof preserved; later source evidence updated this revision. Current-revision regression review not yet cleared. No physical or topology approval.",
+    "audit_limit": "Original source and current revision regression gates passed; no physical/electrical, independent exhaustive coverage or installed topology approval. Earlier global regression tracked separately.",
     "final_source_gate": {
       "source_revision": "TP3904202-P112-R0",
       "checkout_commit": "aeb88e8359bd6df633a87160bac65c1ed30dd4f5",
@@ -33,6 +33,22 @@
       },
       "new_items": 4,
       "origin_review_commit": "3a5c56b2d2c743ade8c8b08df98d2d01aaf9e8d9"
+    },
+    "final_revision_gate": {
+      "source_revision": "TP3904202-P112-R1",
+      "checkout_commit": "728ee2f657e72ccf02b9552157f365b630991c68",
+      "ledger_blob": "89c1266a50885fcf5a4e59a01d61f415d848c229",
+      "gate_blob": "bd6662a6b9981314161321bb96382b3c562e2af2",
+      "workflow_run_id": 47164570898,
+      "pending_reviews": 0,
+      "prior_source_gate_commit": "aeb88e8359bd6df633a87160bac65c1ed30dd4f5",
+      "source_fingerprint": "8af39723178ed5950eae3431c3d34fae8bb5287ea0da20b47bf1dd7e06d09e8f",
+      "reviewed": 79,
+      "origin_review_commit": "2702fdc0c1f06b74e864fc20d66296aa4be819cc",
+      "counts": {
+        "PARTIAL_EVIDENCE": 30,
+        "NO_NEW_EVIDENCE": 49
+      }
     }
   },
   "topic": "Seat belt reminder with ignition key warning, USA, Canada, Korea",
