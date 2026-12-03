@@ -1,0 +1,239 @@
+{
+  "schema_version": 2,
+  "record_id": "TP3904202-P082-R0",
+  "document": {
+    "id": "TP3904202",
+    "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
+    "printed_page": 82,
+    "pdf_page_1_based": 84
+  },
+  "runtime_changes": false,
+  "vehicle_connection_approved": false,
+  "next": {
+    "printed_page": 83
+  },
+  "status": {
+    "image": "CONFIRMED",
+    "scope": "SHARED_FOGLIGHTS_USA_CANADA_COMPARISON_ONLY",
+    "page_capture_closed": false,
+    "page_audit_complete": false,
+    "topology_approved": false,
+    "target": "NORTH_AMERICAN_COMPARISON_NOT_KOREAN_DEFAULT",
+    "audit_limit": "Document capture pending original Python gate and ledger reviews; actual installed market, physical/electrical validation and independent exhaustive segment coverage unapproved."
+  },
+  "topic": "Foglights, USA, Canada",
+  "source_locator": "Verified original PDF 33042916 bytes SHA-256 82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6, 173 pages; printed82=PDF84=fitz83; full 3x, 6x overlapping crops PDF points (20,100,290,450),(110,315,275,455),(20,510,315,815),(255,260,560,560),(240,570,560,815).",
+  "depicted_state": {
+    "raw_caption": "Switch 3/5 for high/low beam, in low-beam position and front foglights and rear foglights on. Both the front and rear foglights light up. (With switch 3/5 in high-beam position, only the rear foglights light up)",
+    "scope": "USA, Canada; both fog selections on. Caption and red paths support functional depiction; not full switch matrix or verified state under faults. 2/2 movable contact graphic drawn toward 87a while highlighted 87 output and caption indicate front lamps active; preserve raw symbol separately, not literal contact-state proof."
+  },
+  "nets": [
+    {
+      "id": "O82-01",
+      "path": "Battery 1/1 positive R to 15/1. Four R supply branches to 2/37:1/30, two 3/1:30 leads and 11/2 upper supply; further R to 15/2. Battery negative ground symbol unnumbered. 15/2 separate R path to 3/2:3 and GR-R path to F7 upper port1. No F2→F7 series assumption."
+    },
+    {
+      "id": "O82-02",
+      "path": "3/1:15I BL-Y to 3/2:1. 3/2:4 Y-W via 16/1:6 to 2/37:2/86; branch Y-W from coil-feed node to 11/25:2. 3/2:7 W to 2/37:3/87. 2/37:4/85 SB to 31/31. 2/37:5/87b Y to 3/5:56 (dual NO, not 87a). 3/2:3 R permanent feed; depicted switch graphic 1–4 highlighted, upper path7 shown red, not complete matrix. No numbered 2 at main switch in this view."
+    },
+    {
+      "id": "O82-03",
+      "path": "15/1 R to 11/2, lower port2 R to 3/5:30. 3/5:56a BL-W to F17/F18 common upper node (unhighlighted in depicted low-beam state), F17 lower printed3 BL-W to 10/68, F18 R-W to 10/64 (numeric tap not asserted); no separate 2/50 shown. 3/5:56b Y-W through 3/2:5 double-Y-W reference to 7/75:56B/6. 56BL/2 GN to F19, 56BR/7 GN-W to F20. F20 lower printed2 GN-W to 10/66."
+    },
+    {
+      "id": "O82-04",
+      "path": "F19 lower output drawn with two connected leads: lower left printed2 GN to 2/2:2/86 and lower right printed3 GN off-page to 10/70. Source crop confirms diagonal junction; both downstream branches shown energized. This is post-F19 left-low-beam-dependent coil supply; not the front foglamp load supply, not F18 high-beam coil feed p80 or F22 p78. Numbering denotes printed taps not verified socket geometry. F19 failure prediction conditional on exact depicted topology and absence of alternate feeds/faults."
+    },
+    {
+      "id": "O82-05",
+      "path": "15/2 GR-R to 11/7:1; :2 GR-R to 2/2:1/30. 2/2:2/86 GN from F19:2, :4/85 Y-R to 3/7:2; depicted lower switch contact reaches common ground 3/7:3 SB. 2/2:3/87 W-SB highlighted to lamps and switch1; :5/87a shown without external lead. Black movable contact points toward 87a, despite red active output and caption; retain drawing convention discrepancy, do not assert measured contact position or polarity suppression."
+    },
+    {
+      "id": "O82-06",
+      "path": "2/2:3/87 W-SB branch to 3/7:1 and C2:8, C2:8 branches to 10/5:1 and via W-SB to C3:13→10/6:1. Left lamp :2 SB through unnumbered junction symbol to 31/2; right :2 SB through unnumbered junction symbol to 31/1. Same printed 1/2 as p80, not p78/p79 3/4. No physical connector orientation/actual ground continuity."
+    },
+    {
+      "id": "O82-07",
+      "path": "2/37:86/16/1:6 Y-W node to F25:2; F25:1 Y to 3/7:6. Upper selected switch contact feeds 3/7:5 GR through internal right-hand red path; lamp symbols supplied from switch1 W-SB and rear branch; return 3/7:3 SB to 31/31. 3/7:2 Y-R lower contact to ground as depicted. Separate rear feed independent of F7 and F19 in ideal schematic. Exact all-position contact matrix unverified."
+    },
+    {
+      "id": "O82-08",
+      "path": "3/7:5 GR to 5/1 C:14 indicator 10/89, D:3 BN return to 31/31; second GR lead via C1:15 to sedan GR junction, both 10/53:6 and 10/46:6. Both sedan :5 SB through junction to 31/13. Estate alternative left10/53 upper feed stub (no numeric terminal or explicit C1 continuation drawn in estate subview), GR interlamp feed to right10/46, separate SB returns 31/11 left and 31/12 right. No D5 branch drawn; no inference of absent towing equipment. 31/31 SB to 31/10 (shown both at rail and ground bar); no measured common-conductor impedance."
+    }
+  ],
+  "terminal_labels": {
+    "3/1": {
+      "30": [
+        "R",
+        "R"
+      ],
+      "15I": "BL-Y"
+    },
+    "3/2": {
+      "1": "BL-Y",
+      "3": "R",
+      "4": "Y-W",
+      "5": [
+        "Y-W",
+        "Y-W"
+      ],
+      "7": "W"
+    },
+    "3/5": {
+      "30": "R",
+      "56": "Y",
+      "56a": "BL-W",
+      "56b": "Y-W"
+    },
+    "2/37": {
+      "1/30": "R",
+      "2/86": [
+        "Y-W",
+        "Y-W branch"
+      ],
+      "3/87": "W",
+      "4/85": "SB",
+      "5/87b": "Y"
+    },
+    "7/75": {
+      "56B/6": "Y-W",
+      "56BL/2": "GN",
+      "56BR/7": "GN-W"
+    },
+    "2/2": {
+      "1/30": "GR-R",
+      "2/86": "GN",
+      "3/87": "W-SB",
+      "4/85": "Y-R",
+      "5/87a": "no external lead drawn"
+    },
+    "3/7": {
+      "1": "W-SB",
+      "2": "Y-R",
+      "3": "SB",
+      "5": [
+        "GR",
+        "GR"
+      ],
+      "6": "Y"
+    },
+    "11/2": {
+      "2": "R to 3/5:30"
+    },
+    "11/7": {
+      "1": "GR-R",
+      "2": "GR-R"
+    },
+    "11/17": {
+      "3": "BL-W to 10/68"
+    },
+    "11/18": {
+      "output": "R-W to 10/64; numeral not asserted"
+    },
+    "11/19": {
+      "2": "GN to 2/2:86",
+      "3": "GN to 10/70"
+    },
+    "11/20": {
+      "2": "GN-W to 10/66"
+    },
+    "11/25": {
+      "1": "Y",
+      "2": "Y-W"
+    },
+    "C1": {
+      "15": "GR"
+    },
+    "C2": {
+      "8": "W-SB"
+    },
+    "C3": {
+      "13": "W-SB"
+    },
+    "10/5": {
+      "1": "W-SB",
+      "2": "SB"
+    },
+    "10/6": {
+      "1": "W-SB",
+      "2": "SB"
+    },
+    "5/1": {
+      "C:14": "GR",
+      "D:3": "BN"
+    },
+    "10/53 sedan": {
+      "5": "SB",
+      "6": "GR"
+    },
+    "10/46 sedan": {
+      "5": "SB",
+      "6": "GR"
+    }
+  },
+  "source_conflicts": [
+    {
+      "id": "O82-C01",
+      "finding": "p82 expressly USA/Canada low beam both fog sets on/high beam rear only, p80 opposite front gating; F19 vs F18, p78 F22. No global rule or Korean selection.",
+      "disposition": "DISTINCT_DOCUMENT_PROFILES"
+    },
+    {
+      "id": "O82-C02",
+      "finding": "p82 same front lamp terminal1/2 as p80 vs p78/79 3/4; p81 unnumbered; exact part and orientation unverified.",
+      "disposition": "PARTIAL_EVIDENCE"
+    },
+    {
+      "id": "O82-C03",
+      "finding": "p82 BL-W 56a consistent with p54/56 and p80, p81 physical BL remains unresolved; p82 not p81 market.",
+      "disposition": "PARTIAL_EVIDENCE"
+    },
+    {
+      "id": "O82-C04",
+      "finding": "2/2 graphical movable contact toward 87a despite red 87 path and illuminated lamp symbols; functional caption establishes state for both selected, not physical movement, suppression or timing.",
+      "disposition": "RAW_GRAPHIC_AND_CAPTION_RETAINED"
+    }
+  ],
+  "cross_references": [
+    {
+      "page": 5,
+      "finding": "F19 explicitly front foglight relay USA/CDN and left low beam; F25 rear foglights USA,Canada,Japan; F7 front foglights."
+    },
+    {
+      "page": 7,
+      "finding": "F slot 2/34 alternative 2/2 USA, Canada agrees with p82 component ID; p80 proves not globally exclusive."
+    },
+    {
+      "page": 54,
+      "finding": "USA direct BL-W 56a path and 7/75 low-beam branch corroborated; foglight-specific C2:8/C3:13 separate from headlamp C2:3/C3:2."
+    },
+    {
+      "page": 56,
+      "finding": "Canada direct high-beam and low-beam monitor paths agree; p82 does not depict automatic low-beam switch0 condition, cannot infer full matrix."
+    },
+    {
+      "page": 78,
+      "finding": "European F22 relay feed and 3/7:6 W-SB distinct; p82 F19 and independent F25/Y."
+    },
+    {
+      "page": 80,
+      "finding": "Same 2/2 external labels, F7 load, F25 rear path; different high/low gating and fuse tap."
+    },
+    {
+      "page": 81,
+      "finding": "Physical p81 BL vs p82 BL-W not same market. Estate alternate subview does not determine actual left/right lead multiplicity or dashed towing branch."
+    }
+  ],
+  "diagnostic_implications": [
+    "Document-only conditional: in USA/Canada both fog selections on and low beam, open F19 removes depicted left low-beam and front relay coil feed, potentially front foglights together; right low beam F20 and rear F25 separate; upstream faults may affect all. F7 load loss can leave rear indicator on; rear indicator 10/89 is not proof of front lamp current. No generalized runtime fault rules.",
+    "Do not infer Korean foglight market from European glass headlamp statement; p82 comparison only. No live probing, ratings, voltage thresholds or input approval."
+  ],
+  "unresolved_items": [
+    "F19:2/:3 actual socket geometry, fuse ratings/current, exact switch matrix and relay behavior/suppression, including symbol convention; p83 physical verification.",
+    "Actual market, fitted part/cavity orientation, towing and body configuration; no Korean default.",
+    "Independent segment audit and safe electrical/bench/vehicle validation not complete."
+  ],
+  "deferred_reaudit": {
+    "state": "PENDING",
+    "prior_head": "732a9eb5e1eb6fc793788d133e6fe9fc6f961f81"
+  }
+}
