@@ -16,9 +16,10 @@
     "image": "CONFIRMED",
     "scope": "SHARED_INSTRUMENT_CONTROL_PANEL_LIGHTING_MARKET_VARIANTS",
     "page_capture_closed": true,
-    "page_audit_complete": false,
+    "page_audit_complete": true,
     "topology_approved": false,
-    "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED"
+    "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
+    "audit_limit": "Document capture and mandatory review only; unresolved physical/electrical claims retained."
   },
   "topic": "Instrument and control panel lights",
   "source_locator": "Original PDF hash verified (173 pages). Physical p78 full 220 dpi; 5x upper/rheostat/right crops and 8x relay/central crops inspected.",
@@ -145,6 +146,12 @@
     "Market switch matrices, F25 applicability and 2/37 aliases; existing ledger entries retain evidence and residuals."
   ],
   "deferred_reaudit": {
+    "reviewed": 45,
+    "partial_evidence": 22,
+    "no_new_evidence": 23,
+    "new_items": 2,
+    "pending": 0,
+    "ledger_commit": "c1776bf656bff0dd19d9237696f57f7eee0fc431",
     "gate_execution": "Equivalent connector predicate; Python CLI not executed."
   }
 }
