@@ -16,10 +16,10 @@
     "image": "CONFIRMED",
     "scope": "OBD_SHARED_CHASSIS_AND_LH_EZK_PHYSICAL_ILLUSTRATIONS",
     "page_capture_closed": true,
-    "page_audit_complete": true,
+    "page_audit_complete": false,
     "topology_approved": false,
     "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
-    "audit_limit": "Document capture and mandatory review completed. Actual fitted equipment, physical/electrical validation, independent exhaustive coverage and installed topology remain unapproved."
+    "audit_limit": "Source capture and initial mandatory audit passed; final metadata gate pending. No topology or vehicle approval."
   },
   "topic": "On-board diagnosis (OBD) physical illustrations",
   "source_locator": "Verified original PDF SHA-256 and 173 pages; printed99/PDF101/fitz100, 596x842pt; full 3x and four 6x crops (0,35,310,430),(290,35,596,430),(0,400,310,842),(290,400,596,842).",
@@ -238,14 +238,14 @@
     "SRS, ABS, cruise, seat option fitment and C158 physical branching; independent exhaustive coverage and electrical safety."
   ],
   "deferred_reaudit": {
-    "reviewed": 68,
-    "automatic_candidates": 68,
+    "reviewed": 69,
+    "automatic_candidates": 69,
     "partial_evidence": 12,
     "conflict": 2,
-    "no_new_evidence": 54,
+    "no_new_evidence": 55,
     "new_items": 0,
-    "ledger_commit": "a92e64d2b2e4a758751afe3cb69d1c35ac2dbcac",
-    "gate_execution": "Original Python --self-test (6 assertions) and 99 --check passed on exact checkout; prior 257 entries and 3892 reviews preserved, 14 origin links verified, p98 pre-revision baseline gate passed, 1–99 page files present. Separate cumulative regression queue 2578 candidates across 64 pages, p98 R1 74, p99 zero.",
+    "ledger_commit": "843a7fab10b33399b2a419780d5107803ba614d4",
+    "gate_execution": "Original Python --self-test (6 assertions) and 99 --check passed on exact checkout; prior 257 entries and 3892 reviews preserved, 14 origin links verified, p98 pre-revision baseline gate passed, 1–99 page files present. Separate cumulative regression queue 2578 candidates across 64 pages, p98 R1 74, p99 zero. Final metadata added one revision-keyword trigger P001-D03, reviewed as no new production-change evidence; final gate rerun required.",
     "pending": 0,
     "gate_execution_evidence": {
       "checkout_commit": "a92e64d2b2e4a758751afe3cb69d1c35ac2dbcac",
