@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "record_id": "TP3904202-P046-R5",
+  "record_id": "TP3904202-P046-R6",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -434,6 +434,38 @@
       "outcome": "PARTIAL_EVIDENCE",
       "finding": "Canada ground3 SB to 31/1 right,31/2 left and relay/indicator via31/31→31/10; corroborates North American arrangement, not common return impedance.",
       "evidence_locator": "CA07"
+    },
+    {
+      "id": "P046-D03",
+      "source_page": 58,
+      "source_revision": "TP3904202-P058-R0",
+      "outcome": "CONFLICT",
+      "finding": "p58 2/37 coil labels 85 Y-W,86 SB opposite p46; both raw records retained. Unknown whether option-specific wiring or documentation inconsistency; no canonical merge.",
+      "evidence_locator": "BW05"
+    },
+    {
+      "id": "P046-D03",
+      "source_page": 59,
+      "source_revision": "TP3904202-P059-R0",
+      "outcome": "CONFLICT",
+      "finding": "p59 physical 86/2 SB,85/4 Y-W confirms p58 reading but contradicts p47 lead list. Actual fitted part and suppression polarity unverified.",
+      "evidence_locator": "2/37 panel"
+    },
+    {
+      "id": "P046-D04",
+      "source_page": 58,
+      "source_revision": "TP3904202-P058-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "Beam adjustment motor supply branches from fused low-beam C2:3/C3:2 downstream of 7/75 and F19/F20. Monitor current may include actuator load; no threshold or actual current inferred.",
+      "evidence_locator": "BW01,BW02,BW06"
+    },
+    {
+      "id": "P046-D05",
+      "source_page": 58,
+      "source_revision": "TP3904202-P058-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "Actuator ground BN joins each front lamp SB ground at 31/2 left and 31/1 right; controller3/59:3 SB central return. Additional load documented, no measured impedance.",
+      "evidence_locator": "BW01–BW03"
     }
   ],
   "corrections_R1": [
