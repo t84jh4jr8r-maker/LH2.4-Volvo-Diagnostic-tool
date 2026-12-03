@@ -104,6 +104,12 @@
       "source_revision": "TP3904202-P071-R0",
       "finding": "Later physical illustration supersedes GL04's document-level uncertainty about whether cavities 1/2 are in one housing: one unnamed two-cavity connector is drawn, with two GN-R leads at harness cavity 2, W-SB at cavity 1, and SB on both lamp-side cavities. Physical identity, orientation and actual continuity remain unverified. C144:1 double GN-R and C301/C302 pin labels corroborated. No downstream 5/1C:1 route or load measurements.",
       "annotation_type": "CROSS_REFERENCE_ONLY_ORIGINAL_SOURCE_REVISION_UNCHANGED"
+    },
+    {
+      "page": 72,
+      "source_revision": "TP3904202-P072-R0",
+      "finding": "IL02 and IL04 resolve the documentary C144:1 branch destination: GN-R via C72:1, R to 10/30 driver-door warning lamp, returning through C72:2 and C144:2 to switch 3/31 via C2:35; additional driver-door signal path C1:13/C21:1. No proof of 5/1C:1 internal function or physical fitment.",
+      "annotation_type": "CROSS_REFERENCE_ONLY_ORIGINAL_SOURCE_REVISION_UNCHANGED"
     }
   ],
   "diagnostic_implications": [
@@ -115,7 +121,7 @@
   "unresolved_items": [
     "See p71: one two-cavity housing documented; exact unnamed connector identity, physical cavity orientation, actual installed option/part numbers and continuity remain open.",
     "Fuse rating and fitted loads; current, voltage drop, wire gauge and physical continuity.",
-    "5/1C:1 internal function and C144 warning-lamp downstream route; later dedicated diagrams.",
+    "5/1C:1 internal function remains open; p72 traces C144 warning-lamp downstream path in the document, actual fitted continuity remains unverified.",
     "31/10 physical ground impedance and correlation to LH pump interruption; no quantitative threshold or causal approval."
   ],
   "deferred_reaudit": {
