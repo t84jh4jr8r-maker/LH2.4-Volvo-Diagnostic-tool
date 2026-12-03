@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "record_id": "TP3904202-P070-R1",
+  "record_id": "TP3904202-P070-R2",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -124,7 +124,25 @@
     "5/1C:1 internal function remains open; p72 traces C144 warning-lamp downstream path in the document, actual fitted continuity remains unverified.",
     "31/10 physical ground impedance and correlation to LH pump interruption; no quantitative threshold or causal approval."
   ],
-  "deferred_reaudit": {
+  "deferred_reaudit": [
+    {
+      "id": "P070-D02",
+      "source_page": 100,
+      "source_revision": "TP3904202-P100-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "p100 F5 lower GN-R branches to D3:1; 5/1C:1 and C144:1 not shown. Adds preparation branch association only, not physical tap or proof of other branch geometry.",
+      "evidence_locator": "p100 O100-01–08 and enlarged original; P070-D02 comparison"
+    },
+    {
+      "id": "P070-D03",
+      "source_page": 100,
+      "source_revision": "TP3904202-P100-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "p100 B+ rail includes F5 and D3 preparation feed; potential key-off supply candidate, no actual parasitic draw or glove/vanity switch condition measured.",
+      "evidence_locator": "p100 O100-01–08 and enlarged original; P070-D03 comparison"
+    }
+  ],
+  "deferred_reaudit_prior_summary": {
     "reviewed": 13,
     "partial_evidence": 5,
     "no_new_evidence": 8,
