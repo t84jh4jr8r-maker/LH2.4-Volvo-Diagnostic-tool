@@ -19,7 +19,7 @@
     "page_audit_complete": false,
     "topology_approved": false,
     "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
-    "audit_limit": "Source capture only; sequential re-audit and original Python gate pending."
+    "audit_limit": "Document capture and mandatory review recorded; original Python gate pending. Actual fitment, independent exhaustive coverage and topology not approved."
   },
   "topic": "Headlight wash/wipe",
   "source_locator": "Verified original SHA-256, 173 pages, printed90/PDF92/fitz91, 596x842 pt; full image and four enlarged quadrants; 14x relay crop (325,410,402,484); 12x distribution crop (287,472,465,564).",
@@ -278,7 +278,14 @@
     "6/2 dashed left/right conditional routing and fitted washer hardware; actual return impedance, safe measurement limits and independent segment coverage. No vehicle/SRS connection."
   ],
   "deferred_reaudit": {
-    "status": "PENDING",
-    "gate_execution": "Not executed; no completion claim."
+    "reviewed": 61,
+    "automatic_candidates": 60,
+    "supplemental": 1,
+    "partial_evidence": 10,
+    "no_new_evidence": 51,
+    "new_items": 3,
+    "pending": 0,
+    "origin_review_commit": "089024cce24e3af2b73a4faa874c44df5c8197ee",
+    "gate_execution": "Original Python gate not yet executed; completion pending."
   }
 }
