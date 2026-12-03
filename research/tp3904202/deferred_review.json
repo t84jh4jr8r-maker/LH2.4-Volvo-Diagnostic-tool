@@ -452,6 +452,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p53 DIM-DIP physical illustrations: lamp/lighting regulator grounds only; no new shield termination, EZK return, or RSR/fan/ABS variant evidence.",
           "evidence_locator": "p53 DIM-DIP physical panels"
+        },
+        {
+          "source_page": 54,
+          "source_revision": "TP3904202-P054-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p54 USA beam schematic: lamp/relay grounds only; no shield termination, EZK ground or RSR/fan/ABS profile evidence.",
+          "evidence_locator": "p54 USA main schematic and three operational illustrations"
+        },
+        {
+          "source_page": 55,
+          "source_revision": "TP3904202-P055-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p55 USA physical panels: lamp/relay grounds only; no shield termination, EZK ground or RSR/fan/ABS profile evidence.",
+          "evidence_locator": "p55 USA physical panels"
         }
       ]
     },
@@ -649,6 +663,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "15/2 rail illustrated, no physical continuity or impedance.",
           "evidence_locator": "printed p50 UK schematic"
+        },
+        {
+          "source_page": 54,
+          "source_revision": "TP3904202-P054-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p54 USA beam schematic: 15/2 distribution rail depicted, not physical continuity or resistance measurement.",
+          "evidence_locator": "p54 USA main schematic and three operational illustrations"
+        },
+        {
+          "source_page": 55,
+          "source_revision": "TP3904202-P055-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p55 USA physical panels: 15/2 distribution rail depicted, not physical continuity or resistance measurement.",
+          "evidence_locator": "p55 USA physical panels"
         }
       ]
     },
@@ -757,6 +785,22 @@
           "rationale": "DIM-DIP 3/2 physical leads 1 BL-Y,2 BL,4 Y; contrasts p51 UK 1/3/4/7 depiction. Separate function-specific view, not evidence of mutually exclusive hardware.",
           "evidence_locator": "3/2 and 2/3 panels",
           "origin_review_commit": "0c5dd4a02a6fd5c9ddec70e76cef9a6084d9cfc8"
+        },
+        {
+          "source_page": 54,
+          "source_revision": "TP3904202-P054-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "USA 3/2:4 Y-W via 16/1:6 to 2/37:86; 3/2:5 reference at 56b junction, no F25 drawn. Separate from UK p50/52 and Nordic p48; full matrix and target selection unknown.",
+          "evidence_locator": "US02,US04",
+          "origin_review_commit": "549b0d237a8c0f76a21554e35f0c296b420b9b35"
+        },
+        {
+          "source_page": 55,
+          "source_revision": "TP3904202-P055-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "USA four switch leads 1 BL-Y,3 R,4 Y-W,7 W corroborate p54; external terminal5 reference is not labeled in physical panel, not proof of empty cavity.",
+          "evidence_locator": "3/2 panel",
+          "origin_review_commit": "549b0d237a8c0f76a21554e35f0c296b420b9b35"
         }
       ]
     },
@@ -891,6 +935,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p53 DIM-DIP physical illustrations: ignition 15I appears in DIM-DIP lighting only; no 2/6 contact continuity or transient measurement.",
           "evidence_locator": "p53 DIM-DIP physical panels"
+        },
+        {
+          "source_page": 54,
+          "source_revision": "TP3904202-P054-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p54 USA beam schematic: 15I and 3/1 references are lighting context; no 2/6 continuity, ignition contact resistance or transient/threshold evidence.",
+          "evidence_locator": "p54 USA main schematic and three operational illustrations"
+        },
+        {
+          "source_page": 55,
+          "source_revision": "TP3904202-P055-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p55 USA physical panels: 15I and 3/1 references are lighting context; no 2/6 continuity, ignition contact resistance or transient/threshold evidence.",
+          "evidence_locator": "p55 USA physical panels"
         }
       ]
     },
@@ -915,6 +973,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No independent exhaustive source-image coverage verification.",
           "evidence_locator": "printed p22 circuit/illustration review"
+        },
+        {
+          "source_page": 54,
+          "source_revision": "TP3904202-P054-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p54 USA beam schematic: distinct lighting profile, not independent exhaustive visual/atomic edge audit or measured electrical ratings for the origin circuit.",
+          "evidence_locator": "p54 USA main schematic and three operational illustrations"
         }
       ]
     },
@@ -1016,6 +1081,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p52 function-specific DIM-DIP schematic: fuse numbers 11/19 and 11/20 do not establish installed ratings or equipment.",
           "evidence_locator": "p52 DIM-DIP schematic and activation table"
+        },
+        {
+          "source_page": 54,
+          "source_revision": "TP3904202-P054-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p54 USA beam schematic: fuse labels are not fitted fuse ratings or equipment proof.",
+          "evidence_locator": "p54 USA main schematic and three operational illustrations"
         }
       ]
     },
@@ -1166,6 +1238,14 @@
           "rationale": "DIM-DIP regulated output reaches 7/75 and both 11/19 and 11/20 low-beam branches, documenting another operating mode for the same fuse loads. No ratings/current.",
           "evidence_locator": "DD03–DD05",
           "origin_review_commit": "acf34b47da60eede6f255859240c035616987d9e"
+        },
+        {
+          "source_page": 54,
+          "source_revision": "TP3904202-P054-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "USA stalk56a BL-W directly feeds F17/F18 (no 2/50 shown), F19/F20 via 7/75. Load paths vary by market, fuse ratings and current unverified.",
+          "evidence_locator": "US04–US06",
+          "origin_review_commit": "8106ea6b775047a7eef7cee3c686172b60e75fe6"
         }
       ]
     },
@@ -1436,6 +1516,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p53 DIM-DIP physical illustrations: ignition II or terminal labels are not switch contact resistance, thresholds or crank transient evidence.",
           "evidence_locator": "p53 DIM-DIP physical panels"
+        },
+        {
+          "source_page": 54,
+          "source_revision": "TP3904202-P054-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p54 USA beam schematic: 15I and 3/1 references are lighting context; no 2/6 continuity, ignition contact resistance or transient/threshold evidence.",
+          "evidence_locator": "p54 USA main schematic and three operational illustrations"
+        },
+        {
+          "source_page": 55,
+          "source_revision": "TP3904202-P055-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p55 USA physical panels: 15I and 3/1 references are lighting context; no 2/6 continuity, ignition contact resistance or transient/threshold evidence.",
+          "evidence_locator": "p55 USA physical panels"
         }
       ]
     },
@@ -1706,6 +1800,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No evidence sufficient to resolve exact outstanding claim; retain previous evidence and physical gate.",
           "evidence_locator": "printed p50 UK schematic"
+        },
+        {
+          "source_page": 54,
+          "source_revision": "TP3904202-P054-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p54 USA beam schematic: depicted relay and connector labels do not establish fitted part number, orientation, physical continuity or target equipment.",
+          "evidence_locator": "p54 USA main schematic and three operational illustrations"
+        },
+        {
+          "source_page": 55,
+          "source_revision": "TP3904202-P055-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p55 USA physical panels: depicted relay and connector labels do not establish fitted part number, orientation, physical continuity or target equipment.",
+          "evidence_locator": "p55 USA physical panels"
         }
       ]
     },
@@ -1953,6 +2061,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No installed part number or physical socket orientation.",
           "evidence_locator": "printed p50 UK schematic"
+        },
+        {
+          "source_page": 54,
+          "source_revision": "TP3904202-P054-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p54 USA beam schematic: depicted relay and connector labels do not establish fitted part number, orientation, physical continuity or target equipment.",
+          "evidence_locator": "p54 USA main schematic and three operational illustrations"
         }
       ]
     },
@@ -2081,6 +2196,21 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p52 function-specific DIM-DIP schematic: 2/3 is DIM-DIP regulator, not the 2/37 or 2/50 relay; comparator mentions do not verify relay rating/contact behavior.",
           "evidence_locator": "p52 DIM-DIP schematic and activation table"
+        },
+        {
+          "source_page": 54,
+          "source_revision": "TP3904202-P054-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "USA 2/37 dual contact shown, no 2/50 high-beam relay depicted; stalk56a direct fuse feed. Do not transfer European relay-command semantics to USA. Ratings unverified.",
+          "evidence_locator": "US03–US04",
+          "origin_review_commit": "63bac0117bdfc45e303fb66f7b6a25a66db60a21"
+        },
+        {
+          "source_page": 55,
+          "source_revision": "TP3904202-P055-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p55 USA physical panels: physical illustration only corroborates p54; no new rating, loaded current or shared conductor impedance.",
+          "evidence_locator": "p55 USA physical panels"
         }
       ]
     },
@@ -3186,6 +3316,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p53 DIM-DIP physical illustrations: C2:3 GN and C3:2 GN-W are lighting leads only; no new evidence on C1 pin 24 ground. Existing profile/physical/conflict status retained.",
           "evidence_locator": "p53 DIM-DIP physical panels"
+        },
+        {
+          "source_page": 54,
+          "source_revision": "TP3904202-P054-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p54 USA beam schematic: C2:2/3 and C3:1/2 lighting leads only; no new evidence concerning C1 pin 24 ground; retain prior status.",
+          "evidence_locator": "p54 USA main schematic and three operational illustrations"
+        },
+        {
+          "source_page": 55,
+          "source_revision": "TP3904202-P055-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p55 USA physical panels: C2:2/3 and C3:1/2 lighting leads only; no new evidence concerning C1 pin 24 ground; retain prior status.",
+          "evidence_locator": "p55 USA physical panels"
         }
       ]
     },
@@ -3673,6 +3817,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p53 DIM-DIP physical illustrations: C2:3 GN and C3:2 GN-W are lighting leads only; no new evidence on C2 profile separation and connector viewing orientation. Existing profile/physical/conflict status retained.",
           "evidence_locator": "p53 DIM-DIP physical panels"
+        },
+        {
+          "source_page": 54,
+          "source_revision": "TP3904202-P054-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p54 USA beam schematic: C2:2/3 and C3:1/2 lighting leads only; no new evidence concerning C2 profile separation and connector viewing orientation; retain prior status.",
+          "evidence_locator": "p54 USA main schematic and three operational illustrations"
+        },
+        {
+          "source_page": 55,
+          "source_revision": "TP3904202-P055-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p55 USA physical panels: C2:2/3 and C3:1/2 lighting leads only; no new evidence concerning C2 profile separation and connector viewing orientation; retain prior status.",
+          "evidence_locator": "p55 USA physical panels"
         }
       ]
     },
@@ -3876,6 +4034,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p53 DIM-DIP physical illustrations: C2:3 GN and C3:2 GN-W are lighting leads only; no new evidence on C2:10 and C3:7 branch selection. Existing profile/physical/conflict status retained.",
           "evidence_locator": "p53 DIM-DIP physical panels"
+        },
+        {
+          "source_page": 54,
+          "source_revision": "TP3904202-P054-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p54 USA beam schematic: C2:2/3 and C3:1/2 lighting leads only; no new evidence concerning C2:10 and C3:7 branch selection; retain prior status.",
+          "evidence_locator": "p54 USA main schematic and three operational illustrations"
+        },
+        {
+          "source_page": 55,
+          "source_revision": "TP3904202-P055-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p55 USA physical panels: C2:2/3 and C3:1/2 lighting leads only; no new evidence concerning C2:10 and C3:7 branch selection; retain prior status.",
+          "evidence_locator": "p55 USA physical panels"
         }
       ]
     },
@@ -4061,6 +4233,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p53 DIM-DIP physical illustrations: C2:3 GN and C3:2 GN-W are lighting leads only; no new evidence on EZK C2 pin 9 second BN marking and pin 25 color variants. Existing profile/physical/conflict status retained.",
           "evidence_locator": "p53 DIM-DIP physical panels"
+        },
+        {
+          "source_page": 54,
+          "source_revision": "TP3904202-P054-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p54 USA beam schematic: C2:2/3 and C3:1/2 lighting leads only; no new evidence concerning EZK C2 pin 9 second BN marking and pin 25 color variants; retain prior status.",
+          "evidence_locator": "p54 USA main schematic and three operational illustrations"
+        },
+        {
+          "source_page": 55,
+          "source_revision": "TP3904202-P055-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p55 USA physical panels: C2:2/3 and C3:1/2 lighting leads only; no new evidence concerning EZK C2 pin 9 second BN marking and pin 25 color variants; retain prior status.",
+          "evidence_locator": "p55 USA physical panels"
         }
       ]
     },
@@ -4264,6 +4450,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p53 DIM-DIP physical illustrations: C2:3 GN and C3:2 GN-W are lighting leads only; no new evidence on C2 pins 20/21 temperature sensor identity. Existing profile/physical/conflict status retained.",
           "evidence_locator": "p53 DIM-DIP physical panels"
+        },
+        {
+          "source_page": 54,
+          "source_revision": "TP3904202-P054-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p54 USA beam schematic: C2:2/3 and C3:1/2 lighting leads only; no new evidence concerning C2 pins 20/21 temperature sensor identity; retain prior status.",
+          "evidence_locator": "p54 USA main schematic and three operational illustrations"
+        },
+        {
+          "source_page": 55,
+          "source_revision": "TP3904202-P055-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p55 USA physical panels: C2:2/3 and C3:1/2 lighting leads only; no new evidence concerning C2 pins 20/21 temperature sensor identity; retain prior status.",
+          "evidence_locator": "p55 USA physical panels"
         }
       ]
     },
@@ -4460,6 +4660,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p53 DIM-DIP physical illustrations: C2:3 GN and C3:2 GN-W are lighting leads only; no new evidence on C2 starter, generator D+ and power amplifier routes. Existing profile/physical/conflict status retained.",
           "evidence_locator": "p53 DIM-DIP physical panels"
+        },
+        {
+          "source_page": 54,
+          "source_revision": "TP3904202-P054-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p54 USA beam schematic: C2:2/3 and C3:1/2 lighting leads only; no new evidence concerning C2 starter, generator D+ and power amplifier routes; retain prior status.",
+          "evidence_locator": "p54 USA main schematic and three operational illustrations"
+        },
+        {
+          "source_page": 55,
+          "source_revision": "TP3904202-P055-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p55 USA physical panels: C2:2/3 and C3:1/2 lighting leads only; no new evidence concerning C2 starter, generator D+ and power amplifier routes; retain prior status.",
+          "evidence_locator": "p55 USA physical panels"
         }
       ]
     },
@@ -4648,6 +4862,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p53 DIM-DIP physical illustrations: C2:3 GN and C3:2 GN-W are lighting leads only; no new evidence on C2 OBD A/B and ICM links. Existing profile/physical/conflict status retained.",
           "evidence_locator": "p53 DIM-DIP physical panels"
+        },
+        {
+          "source_page": 54,
+          "source_revision": "TP3904202-P054-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p54 USA beam schematic: C2:2/3 and C3:1/2 lighting leads only; no new evidence concerning C2 OBD A/B and ICM links; retain prior status.",
+          "evidence_locator": "p54 USA main schematic and three operational illustrations"
+        },
+        {
+          "source_page": 55,
+          "source_revision": "TP3904202-P055-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p55 USA physical panels: C2:2/3 and C3:1/2 lighting leads only; no new evidence concerning C2 OBD A/B and ICM links; retain prior status.",
+          "evidence_locator": "p55 USA physical panels"
         }
       ]
     },
@@ -4831,6 +5059,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p53 DIM-DIP physical illustrations: C2:3 GN and C3:2 GN-W are lighting leads only; no new evidence on C2 pins 32/33 turbo/other branch and fitted options. Existing profile/physical/conflict status retained.",
           "evidence_locator": "p53 DIM-DIP physical panels"
+        },
+        {
+          "source_page": 54,
+          "source_revision": "TP3904202-P054-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p54 USA beam schematic: C2:2/3 and C3:1/2 lighting leads only; no new evidence concerning C2 pins 32/33 turbo/other branch and fitted options; retain prior status.",
+          "evidence_locator": "p54 USA main schematic and three operational illustrations"
+        },
+        {
+          "source_page": 55,
+          "source_revision": "TP3904202-P055-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p55 USA physical panels: C2:2/3 and C3:1/2 lighting leads only; no new evidence concerning C2 pins 32/33 turbo/other branch and fitted options; retain prior status.",
+          "evidence_locator": "p55 USA physical panels"
         }
       ]
     },
@@ -5002,6 +5244,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p53 DIM-DIP physical illustrations: C2:3 GN and C3:2 GN-W are lighting leads only; no new evidence on C2 viewing side and installed continuity. Existing profile/physical/conflict status retained.",
           "evidence_locator": "p53 DIM-DIP physical panels"
+        },
+        {
+          "source_page": 54,
+          "source_revision": "TP3904202-P054-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p54 USA beam schematic: C2:2/3 and C3:1/2 lighting leads only; no new evidence concerning C2 viewing side and installed continuity; retain prior status.",
+          "evidence_locator": "p54 USA main schematic and three operational illustrations"
+        },
+        {
+          "source_page": 55,
+          "source_revision": "TP3904202-P055-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p55 USA physical panels: C2:2/3 and C3:1/2 lighting leads only; no new evidence concerning C2 viewing side and installed continuity; retain prior status.",
+          "evidence_locator": "p55 USA physical panels"
         }
       ]
     },
@@ -5177,6 +5433,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p53 DIM-DIP physical illustrations: C2:3 GN and C3:2 GN-W are lighting leads only; no new evidence on C3:7 and C3:9 apparent RSR terminal 2 overlap; identify target topology. Existing profile/physical/conflict status retained.",
           "evidence_locator": "p53 DIM-DIP physical panels"
+        },
+        {
+          "source_page": 54,
+          "source_revision": "TP3904202-P054-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p54 USA beam schematic: C2:2/3 and C3:1/2 lighting leads only; no new evidence concerning C3:7 and C3:9 apparent RSR terminal 2 overlap; identify target topology; retain prior status.",
+          "evidence_locator": "p54 USA main schematic and three operational illustrations"
+        },
+        {
+          "source_page": 55,
+          "source_revision": "TP3904202-P055-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p55 USA physical panels: C2:2/3 and C3:1/2 lighting leads only; no new evidence concerning C3:7 and C3:9 apparent RSR terminal 2 overlap; identify target topology; retain prior status.",
+          "evidence_locator": "p55 USA physical panels"
         }
       ]
     },
@@ -5338,6 +5608,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p53 DIM-DIP physical illustrations: C2:3 GN and C3:2 GN-W are lighting leads only; no new evidence on C3:6 and C3:24 LH12 diagnostic path vs coil15; C3:5/7 LH30 engine variant. Existing profile/physical/conflict status retained.",
           "evidence_locator": "p53 DIM-DIP physical panels"
+        },
+        {
+          "source_page": 54,
+          "source_revision": "TP3904202-P054-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p54 USA beam schematic: C2:2/3 and C3:1/2 lighting leads only; no new evidence concerning C3:6 and C3:24 LH12 diagnostic path vs coil15; C3:5/7 LH30 engine variant; retain prior status.",
+          "evidence_locator": "p54 USA main schematic and three operational illustrations"
+        },
+        {
+          "source_page": 55,
+          "source_revision": "TP3904202-P055-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p55 USA physical panels: C2:2/3 and C3:1/2 lighting leads only; no new evidence concerning C3:6 and C3:24 LH12 diagnostic path vs coil15; C3:5/7 LH30 engine variant; retain prior status.",
+          "evidence_locator": "p55 USA physical panels"
         }
       ]
     },
@@ -5512,6 +5796,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p53 DIM-DIP physical illustrations: C2:3 GN and C3:2 GN-W are lighting leads only; no new evidence on C3 pins 12 and 30 multiple wire color labels; national/engine conditions at 15/17. Existing profile/physical/conflict status retained.",
           "evidence_locator": "p53 DIM-DIP physical panels"
+        },
+        {
+          "source_page": 54,
+          "source_revision": "TP3904202-P054-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p54 USA beam schematic: C2:2/3 and C3:1/2 lighting leads only; no new evidence concerning C3 pins 12 and 30 multiple wire color labels; national/engine conditions at 15/17; retain prior status.",
+          "evidence_locator": "p54 USA main schematic and three operational illustrations"
+        },
+        {
+          "source_page": 55,
+          "source_revision": "TP3904202-P055-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p55 USA physical panels: C2:2/3 and C3:1/2 lighting leads only; no new evidence concerning C3 pins 12 and 30 multiple wire color labels; national/engine conditions at 15/17; retain prior status.",
+          "evidence_locator": "p55 USA physical panels"
         }
       ]
     },
@@ -5655,6 +5953,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p53 DIM-DIP physical illustrations: C2:3 GN and C3:2 GN-W are lighting leads only; no new evidence on C3 physical orientation, fitment, continuity and safe electrical limits. Existing profile/physical/conflict status retained.",
           "evidence_locator": "p53 DIM-DIP physical panels"
+        },
+        {
+          "source_page": 54,
+          "source_revision": "TP3904202-P054-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p54 USA beam schematic: C2:2/3 and C3:1/2 lighting leads only; no new evidence concerning C3 physical orientation, fitment, continuity and safe electrical limits; retain prior status.",
+          "evidence_locator": "p54 USA main schematic and three operational illustrations"
+        },
+        {
+          "source_page": 55,
+          "source_revision": "TP3904202-P055-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p55 USA physical panels: C2:2/3 and C3:1/2 lighting leads only; no new evidence concerning C3 physical orientation, fitment, continuity and safe electrical limits; retain prior status.",
+          "evidence_locator": "p55 USA physical panels"
         }
       ]
     },
@@ -5857,6 +6169,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p53 DIM-DIP physical illustrations: C2:3 GN and C3:2 GN-W are lighting leads only; no new evidence on C3 LH endpoints, IAC, MAF and HO2S heater shared context. Existing profile/physical/conflict status retained.",
           "evidence_locator": "p53 DIM-DIP physical panels"
+        },
+        {
+          "source_page": 54,
+          "source_revision": "TP3904202-P054-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p54 USA beam schematic: C2:2/3 and C3:1/2 lighting leads only; no new evidence concerning C3 LH endpoints, IAC, MAF and HO2S heater shared context; retain prior status.",
+          "evidence_locator": "p54 USA main schematic and three operational illustrations"
+        },
+        {
+          "source_page": 55,
+          "source_revision": "TP3904202-P055-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p55 USA physical panels: C2:2/3 and C3:1/2 lighting leads only; no new evidence concerning C3 LH endpoints, IAC, MAF and HO2S heater shared context; retain prior status.",
+          "evidence_locator": "p55 USA physical panels"
         }
       ]
     },
@@ -6239,6 +6565,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p53 DIM-DIP physical illustrations: lamp/lighting regulator grounds only; no new shield termination, EZK return, or RSR/fan/ABS variant evidence.",
           "evidence_locator": "p53 DIM-DIP physical panels"
+        },
+        {
+          "source_page": 54,
+          "source_revision": "TP3904202-P054-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p54 USA beam schematic: lamp/relay grounds only; no shield termination, EZK ground or RSR/fan/ABS profile evidence.",
+          "evidence_locator": "p54 USA main schematic and three operational illustrations"
+        },
+        {
+          "source_page": 55,
+          "source_revision": "TP3904202-P055-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p55 USA physical panels: lamp/relay grounds only; no shield termination, EZK ground or RSR/fan/ABS profile evidence.",
+          "evidence_locator": "p55 USA physical panels"
         }
       ]
     },
@@ -7388,6 +7728,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p53 DIM-DIP physical illustrations: lamp/lighting regulator grounds only; no new shield termination, EZK return, or RSR/fan/ABS variant evidence.",
           "evidence_locator": "p53 DIM-DIP physical panels"
+        },
+        {
+          "source_page": 54,
+          "source_revision": "TP3904202-P054-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p54 USA beam schematic: lamp/relay grounds only; no shield termination, EZK ground or RSR/fan/ABS profile evidence.",
+          "evidence_locator": "p54 USA main schematic and three operational illustrations"
+        },
+        {
+          "source_page": 55,
+          "source_revision": "TP3904202-P055-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p55 USA physical panels: lamp/relay grounds only; no shield termination, EZK ground or RSR/fan/ABS profile evidence.",
+          "evidence_locator": "p55 USA physical panels"
         }
       ]
     },
@@ -7685,6 +8039,21 @@
           "rationale": "31/10 physical attachment and regulator SB pin1 illustrated; installed continuity/impedance unknown.",
           "evidence_locator": "31/10 and 2/3 panels",
           "origin_review_commit": "3272d9f4abd7c09b4f511be9f87bed3e5f30be1a"
+        },
+        {
+          "source_page": 54,
+          "source_revision": "TP3904202-P054-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "USA 2/37 and indicator return via 31/31→31/10; independent front lamp grounds 31/1 and 31/2. No common physical impedance evidence.",
+          "evidence_locator": "US07",
+          "origin_review_commit": "f15b4b2c56d57dd2d5d356da79cabaee532ac112"
+        },
+        {
+          "source_page": 55,
+          "source_revision": "TP3904202-P055-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p55 USA physical panels: physical illustration only corroborates p54; no new rating, loaded current or shared conductor impedance.",
+          "evidence_locator": "p55 USA physical panels"
         }
       ]
     },
@@ -7827,6 +8196,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Source does not establish the exact remaining claim; prior profile restrictions and physical-validation gate retained.",
           "evidence_locator": "printed p37 physical illustrations"
+        },
+        {
+          "source_page": 54,
+          "source_revision": "TP3904202-P054-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p54 USA beam schematic: distinct lighting profile, not independent exhaustive visual/atomic edge audit or measured electrical ratings for the origin circuit.",
+          "evidence_locator": "p54 USA main schematic and three operational illustrations"
         }
       ]
     },
@@ -8485,6 +8861,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Source does not establish the exact remaining claim; prior profile restrictions and physical-validation gate retained.",
           "evidence_locator": "printed p37 physical illustrations"
+        },
+        {
+          "source_page": 54,
+          "source_revision": "TP3904202-P054-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p54 USA beam schematic: distinct lighting profile, not independent exhaustive visual/atomic edge audit or measured electrical ratings for the origin circuit.",
+          "evidence_locator": "p54 USA main schematic and three operational illustrations"
         }
       ]
     },
@@ -9043,7 +9426,15 @@
       ],
       "requirement": "Use dedicated LH source and variant-specific physical evidence; no thresholds or hookup permission inferred.",
       "status": "OPEN",
-      "reviews": []
+      "reviews": [
+        {
+          "source_page": 54,
+          "source_revision": "TP3904202-P054-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p54 USA beam schematic: distinct lighting profile, not independent exhaustive visual/atomic edge audit or measured electrical ratings for the origin circuit.",
+          "evidence_locator": "p54 USA main schematic and three operational illustrations"
+        }
+      ]
     },
     {
       "id": "P029-D01",
@@ -9696,6 +10087,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p53 DIM-DIP physical illustrations: C2:3 GN and C3:2 GN-W are lighting leads only; no new evidence on EZK5 permanent and EZK6 switched supply fuse ports, C2:9 alternatives, physical continuity and thresholds. Existing profile/physical/conflict status retained.",
           "evidence_locator": "p53 DIM-DIP physical panels"
+        },
+        {
+          "source_page": 54,
+          "source_revision": "TP3904202-P054-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p54 USA beam schematic: C2:2/3 and C3:1/2 lighting leads only; no new evidence concerning EZK5 permanent and EZK6 switched supply fuse ports, C2:9 alternatives, physical continuity and thresholds; retain prior status.",
+          "evidence_locator": "p54 USA main schematic and three operational illustrations"
+        },
+        {
+          "source_page": 55,
+          "source_revision": "TP3904202-P055-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p55 USA physical panels: C2:2/3 and C3:1/2 lighting leads only; no new evidence concerning EZK5 permanent and EZK6 switched supply fuse ports, C2:9 alternatives, physical continuity and thresholds; retain prior status.",
+          "evidence_locator": "p55 USA physical panels"
         }
       ]
     },
@@ -9919,6 +10324,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p53 DIM-DIP physical illustrations: C2:3 GN and C3:2 GN-W are lighting leads only; no new evidence on C2:32 BN illustrated without corresponding NA p34 route; exact profile and fitment. Existing profile/physical/conflict status retained.",
           "evidence_locator": "p53 DIM-DIP physical panels"
+        },
+        {
+          "source_page": 54,
+          "source_revision": "TP3904202-P054-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p54 USA beam schematic: C2:2/3 and C3:1/2 lighting leads only; no new evidence concerning C2:32 BN illustrated without corresponding NA p34 route; exact profile and fitment; retain prior status.",
+          "evidence_locator": "p54 USA main schematic and three operational illustrations"
+        },
+        {
+          "source_page": 55,
+          "source_revision": "TP3904202-P055-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p55 USA physical panels: C2:2/3 and C3:1/2 lighting leads only; no new evidence concerning C2:32 BN illustrated without corresponding NA p34 route; exact profile and fitment; retain prior status.",
+          "evidence_locator": "p55 USA physical panels"
         }
       ]
     },
@@ -10094,6 +10513,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p53 DIM-DIP physical illustrations: C2:3 GN and C3:2 GN-W are lighting leads only; no new evidence on Turbo EZK5 C2:32 vs NA C2:9, F1 printed ports, actual supply and ground measurement. Existing profile/physical/conflict status retained.",
           "evidence_locator": "p53 DIM-DIP physical panels"
+        },
+        {
+          "source_page": 54,
+          "source_revision": "TP3904202-P054-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p54 USA beam schematic: C2:2/3 and C3:1/2 lighting leads only; no new evidence concerning Turbo EZK5 C2:32 vs NA C2:9, F1 printed ports, actual supply and ground measurement; retain prior status.",
+          "evidence_locator": "p54 USA main schematic and three operational illustrations"
+        },
+        {
+          "source_page": 55,
+          "source_revision": "TP3904202-P055-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p55 USA physical panels: C2:2/3 and C3:1/2 lighting leads only; no new evidence concerning Turbo EZK5 C2:32 vs NA C2:9, F1 printed ports, actual supply and ground measurement; retain prior status.",
+          "evidence_locator": "p55 USA physical panels"
         }
       ]
     },
@@ -10206,6 +10639,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p53 DIM-DIP physical illustrations: C2:3 GN and C3:2 GN-W are lighting leads only; no new evidence on Turbo tach branch p36 raw 5/1:A no terminal numeral; dedicated cluster circuit required. Existing profile/physical/conflict status retained.",
           "evidence_locator": "p53 DIM-DIP physical panels"
+        },
+        {
+          "source_page": 54,
+          "source_revision": "TP3904202-P054-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p54 USA beam schematic: C2:2/3 and C3:1/2 lighting leads only; no new evidence concerning Turbo tach branch p36 raw 5/1:A no terminal numeral; dedicated cluster circuit required; retain prior status.",
+          "evidence_locator": "p54 USA main schematic and three operational illustrations"
+        },
+        {
+          "source_page": 55,
+          "source_revision": "TP3904202-P055-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p55 USA physical panels: C2:2/3 and C3:1/2 lighting leads only; no new evidence concerning Turbo tach branch p36 raw 5/1:A no terminal numeral; dedicated cluster circuit required; retain prior status.",
+          "evidence_locator": "p55 USA physical panels"
         }
       ]
     },
@@ -10347,6 +10794,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p53 DIM-DIP physical illustrations: 15/1 distribution appears, but no generator-to-starter path, cable gauge or loaded drop evidence.",
           "evidence_locator": "p53 DIM-DIP physical panels"
+        },
+        {
+          "source_page": 54,
+          "source_revision": "TP3904202-P054-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p54 USA beam schematic: distribution 15/1 appears but no generator/starter path or loaded drop evidence.",
+          "evidence_locator": "p54 USA main schematic and three operational illustrations"
         }
       ]
     },
@@ -10574,6 +11028,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p53 DIM-DIP physical illustrations: C2:3 GN and C3:2 GN-W are lighting leads only; no new evidence on Alternator physical label association, actual terminal orientation and fitted hardware; no D24TIC cross-profile mapping. Existing profile/physical/conflict status retained.",
           "evidence_locator": "p53 DIM-DIP physical panels"
+        },
+        {
+          "source_page": 54,
+          "source_revision": "TP3904202-P054-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p54 USA beam schematic: C2:2/3 and C3:1/2 lighting leads only; no new evidence concerning Alternator physical label association, actual terminal orientation and fitted hardware; no D24TIC cross-profile mapping; retain prior status.",
+          "evidence_locator": "p54 USA main schematic and three operational illustrations"
+        },
+        {
+          "source_page": 55,
+          "source_revision": "TP3904202-P055-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p55 USA physical panels: C2:2/3 and C3:1/2 lighting leads only; no new evidence concerning Alternator physical label association, actual terminal orientation and fitted hardware; no D24TIC cross-profile mapping; retain prior status.",
+          "evidence_locator": "p55 USA physical panels"
         }
       ]
     },
@@ -10800,6 +11268,22 @@
           "rationale": "Two Y-W leads at stalk 56b/1 and three light switch leads corroborate the separate UK DIM-DIP drawing only.",
           "evidence_locator": "3/2 and 3/5 panels",
           "origin_review_commit": "02596928d7cb63cc3afe6e59d586c29ba3e082f4"
+        },
+        {
+          "source_page": 54,
+          "source_revision": "TP3904202-P054-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "USA retains 16/1:6 and 3/2:5 diagram references but stalk56a BL-W feeds F17/F18 directly, not 2/50 coil. Full switch matrix unknown.",
+          "evidence_locator": "US02–US04",
+          "origin_review_commit": "5ca47b603b9912250389c806a15d426a4a289766"
+        },
+        {
+          "source_page": 55,
+          "source_revision": "TP3904202-P055-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "USA stalk56a/5 BL-W and 56b/1 Y-W physical leads plus four switch leads corroborate profile; not full contact matrix.",
+          "evidence_locator": "3/5 and 3/2 panels",
+          "origin_review_commit": "5ca47b603b9912250389c806a15d426a4a289766"
         }
       ]
     },
@@ -10859,6 +11343,21 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No evidence sufficient to resolve exact outstanding claim; retain previous evidence and physical gate.",
           "evidence_locator": "printed p51 UK physical panels"
+        },
+        {
+          "source_page": 54,
+          "source_revision": "TP3904202-P054-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "USA F17 lower conductor shows printed 2 toward indicator and 3 toward left lamp; high-side F17/F18 source is stalk56a BL-W rather than 2/50:87. Corroborates fused indicator branch, not actual socket orientation or independent p46 coverage.",
+          "evidence_locator": "US05; enlarged fuse area",
+          "origin_review_commit": "5ca47b603b9912250389c806a15d426a4a289766"
+        },
+        {
+          "source_page": 55,
+          "source_revision": "TP3904202-P055-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p55 USA physical panels: physical distribution/cluster illustrations corroborate branch context but not numbered fuse socket taps or continuity beyond schematic.",
+          "evidence_locator": "p55 USA physical panels"
         }
       ]
     },
@@ -10925,6 +11424,22 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p52 function-specific DIM-DIP schematic: 2/3 is DIM-DIP regulator, not the 2/37 or 2/50 relay; comparator mentions do not verify relay rating/contact behavior.",
           "evidence_locator": "p52 DIM-DIP schematic and activation table"
+        },
+        {
+          "source_page": 54,
+          "source_revision": "TP3904202-P054-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "USA 2/37 retained; 2/50 absent from function drawing, stalk carries direct high-beam path. Do not import this profile as evidence of European relay rating or actual fitment.",
+          "evidence_locator": "US03–US04",
+          "origin_review_commit": "5ca47b603b9912250389c806a15d426a4a289766"
+        },
+        {
+          "source_page": 55,
+          "source_revision": "TP3904202-P055-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "USA physical distribution panel calls out 2/37 and 7/75, not 2/50; stalk56a BL-W corroborates comparator only.",
+          "evidence_locator": "distribution and 3/5 panels",
+          "origin_review_commit": "5ca47b603b9912250389c806a15d426a4a289766"
         }
       ]
     },
@@ -10999,6 +11514,21 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p53 DIM-DIP physical illustrations: labels corroborate previously drawn low-beam monitor but no new threshold, fuse/lamps rating or current evidence beyond p52.",
           "evidence_locator": "p53 DIM-DIP physical panels"
+        },
+        {
+          "source_page": 54,
+          "source_revision": "TP3904202-P054-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "USA same 7/75:6→:2/:7 winding paths to low beam F19/F20; no monitor threshold or current.",
+          "evidence_locator": "US06",
+          "origin_review_commit": "5ca47b603b9912250389c806a15d426a4a289766"
+        },
+        {
+          "source_page": 55,
+          "source_revision": "TP3904202-P055-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p55 USA physical panels: 7/75 labels repeat p54; no new winding threshold, current or rating evidence.",
+          "evidence_locator": "p55 USA physical panels"
         }
       ]
     },
@@ -11072,6 +11602,22 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p53 DIM-DIP physical illustrations: lamp grounds and regulator attachment illustrated, already captured in p52; no common-conductor impedance or disturbance evidence.",
           "evidence_locator": "p53 DIM-DIP physical panels"
+        },
+        {
+          "source_page": 54,
+          "source_revision": "TP3904202-P054-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "USA front lamp ground terminal3 SB (not European terminal4) to 31/1 right and 31/2 left; 31/31→31/10 relay/indicator retained. No measured common impedance.",
+          "evidence_locator": "US07",
+          "origin_review_commit": "5ca47b603b9912250389c806a15d426a4a289766"
+        },
+        {
+          "source_page": 55,
+          "source_revision": "TP3904202-P055-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "Both rear-view lamp diagrams corroborate terminal3 SB and dedicated front ground attachment; no physical return impedance measured.",
+          "evidence_locator": "lamp and ground panels",
+          "origin_review_commit": "5ca47b603b9912250389c806a15d426a4a289766"
         }
       ]
     },
@@ -11131,6 +11677,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p53 DIM-DIP physical illustrations: comparison captured, but independent exhaustive segment audit and measured electrical load/ground data still absent.",
           "evidence_locator": "p53 DIM-DIP physical panels"
+        },
+        {
+          "source_page": 54,
+          "source_revision": "TP3904202-P054-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p54 USA beam schematic: distinct lighting profile, not independent exhaustive visual/atomic edge audit or measured electrical ratings for the origin circuit.",
+          "evidence_locator": "p54 USA main schematic and three operational illustrations"
+        },
+        {
+          "source_page": 55,
+          "source_revision": "TP3904202-P055-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p55 USA physical panels: distinct lighting profile, not independent exhaustive visual/atomic edge audit or measured electrical ratings for the origin circuit.",
+          "evidence_locator": "p55 USA physical panels"
         }
       ]
     },
@@ -11193,6 +11753,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p53 DIM-DIP physical illustrations: function-specific UK lead depiction does not establish actual relay/connector orientation, continuity or part number.",
           "evidence_locator": "p53 DIM-DIP physical panels"
+        },
+        {
+          "source_page": 54,
+          "source_revision": "TP3904202-P054-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p54 USA beam schematic: depicted relay and connector labels do not establish fitted part number, orientation, physical continuity or target equipment.",
+          "evidence_locator": "p54 USA main schematic and three operational illustrations"
+        },
+        {
+          "source_page": 55,
+          "source_revision": "TP3904202-P055-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p55 USA physical panels: depicted relay and connector labels do not establish fitted part number, orientation, physical continuity or target equipment.",
+          "evidence_locator": "p55 USA physical panels"
         }
       ]
     },
@@ -11256,6 +11830,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p53 DIM-DIP physical illustrations: UK DIM-DIP is distinct from Nordic F25 automatic low beam; no new evidence of Nordic F25, 3/2 cavity population or fitted market selection.",
           "evidence_locator": "p53 DIM-DIP physical panels"
+        },
+        {
+          "source_page": 54,
+          "source_revision": "TP3904202-P054-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p54 USA beam schematic: USA comparator, no new Nordic F25/market selection or exact switch matrix/cavity evidence; 16/1:6 label does not prove internal path.",
+          "evidence_locator": "p54 USA main schematic and three operational illustrations"
+        },
+        {
+          "source_page": 55,
+          "source_revision": "TP3904202-P055-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p55 USA physical panels: USA comparator, no new Nordic F25/market selection or exact switch matrix/cavity evidence; 16/1:6 label does not prove internal path.",
+          "evidence_locator": "p55 USA physical panels"
         }
       ]
     },
@@ -11316,6 +11904,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p53 DIM-DIP physical illustrations: UK physical leads support p52 only; no new Nordic switch contact matrix or 16/1:6 evidence.",
           "evidence_locator": "p53 DIM-DIP physical panels"
+        },
+        {
+          "source_page": 54,
+          "source_revision": "TP3904202-P054-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p54 USA beam schematic: USA comparator, no new Nordic F25/market selection or exact switch matrix/cavity evidence; 16/1:6 label does not prove internal path.",
+          "evidence_locator": "p54 USA main schematic and three operational illustrations"
+        },
+        {
+          "source_page": 55,
+          "source_revision": "TP3904202-P055-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p55 USA physical panels: USA comparator, no new Nordic F25/market selection or exact switch matrix/cavity evidence; 16/1:6 label does not prove internal path.",
+          "evidence_locator": "p55 USA physical panels"
         }
       ]
     },
@@ -11360,6 +11962,21 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No evidence sufficient to resolve exact outstanding claim; retain previous evidence and physical gate.",
           "evidence_locator": "printed p51 UK physical panels"
+        },
+        {
+          "source_page": 54,
+          "source_revision": "TP3904202-P054-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "USA F17 lower conductor 2 indicator/3 left lamp supports branch arrangement, but feed comes from direct stalk56a; no measured socket continuity or Nordic-specific proof.",
+          "evidence_locator": "US05",
+          "origin_review_commit": "02d42023625277afe24eb28bafce2caf20e51dc9"
+        },
+        {
+          "source_page": 55,
+          "source_revision": "TP3904202-P055-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p55 USA physical panels: physical distribution/cluster illustrations corroborate branch context but not numbered fuse socket taps or continuity beyond schematic.",
+          "evidence_locator": "p55 USA physical panels"
         }
       ]
     },
@@ -11407,6 +12024,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p53 DIM-DIP physical illustrations: comparison captured, but independent exhaustive segment audit and measured electrical load/ground data still absent.",
           "evidence_locator": "p53 DIM-DIP physical panels"
+        },
+        {
+          "source_page": 54,
+          "source_revision": "TP3904202-P054-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p54 USA beam schematic: distinct lighting profile, not independent exhaustive visual/atomic edge audit or measured electrical ratings for the origin circuit.",
+          "evidence_locator": "p54 USA main schematic and three operational illustrations"
+        },
+        {
+          "source_page": 55,
+          "source_revision": "TP3904202-P055-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p55 USA physical panels: distinct lighting profile, not independent exhaustive visual/atomic edge audit or measured electrical ratings for the origin circuit.",
+          "evidence_locator": "p55 USA physical panels"
         }
       ]
     },
@@ -11451,6 +12082,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p53 DIM-DIP physical illustrations: UK DIM-DIP is distinct from Nordic F25 automatic low beam; no new evidence of Nordic F25, 3/2 cavity population or fitted market selection.",
           "evidence_locator": "p53 DIM-DIP physical panels"
+        },
+        {
+          "source_page": 54,
+          "source_revision": "TP3904202-P054-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p54 USA beam schematic: USA comparator, no new Nordic F25/market selection or exact switch matrix/cavity evidence; 16/1:6 label does not prove internal path.",
+          "evidence_locator": "p54 USA main schematic and three operational illustrations"
+        },
+        {
+          "source_page": 55,
+          "source_revision": "TP3904202-P055-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p55 USA physical panels: USA comparator, no new Nordic F25/market selection or exact switch matrix/cavity evidence; 16/1:6 label does not prove internal path.",
+          "evidence_locator": "p55 USA physical panels"
         }
       ]
     },
@@ -11496,6 +12141,20 @@
           "rationale": "3/2 pin4 Y, 2 BL and 1 BL-Y, plus 3/5:56b/1 dual Y-W corroborate p52; p51 UK full beam panel remains separately valid.",
           "evidence_locator": "3/2,3/5,2/3 panels",
           "origin_review_commit": "8259bad027897da97f6b9de1e2d52e093ef9af73"
+        },
+        {
+          "source_page": 54,
+          "source_revision": "TP3904202-P054-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p54 USA beam schematic: USA comparator only; no new UK/DIM-DIP fitment, regulator, internal switch matrix or independent verification evidence.",
+          "evidence_locator": "p54 USA main schematic and three operational illustrations"
+        },
+        {
+          "source_page": 55,
+          "source_revision": "TP3904202-P055-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p55 USA physical panels: USA comparator only; no new UK/DIM-DIP fitment, regulator, internal switch matrix or independent verification evidence.",
+          "evidence_locator": "p55 USA physical panels"
         }
       ]
     },
@@ -11517,7 +12176,7 @@
         "10/85"
       ],
       "requirement": "Keep UK profile separate; verify independent source and physical evidence before runtime or vehicle use.",
-      "status": "OPEN",
+      "status": "PARTIAL",
       "reviews": [
         {
           "source_page": 51,
@@ -11525,6 +12184,21 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Physical illustration reviewed and labels captured in p51; no resolution of actual fitted hardware, electrical ratings, contact matrix or socket continuity.",
           "evidence_locator": "p51 physical panels"
+        },
+        {
+          "source_page": 54,
+          "source_revision": "TP3904202-P054-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "USA F17 lower conductor printed 2 indicator and 3 left lamp corroborates diagram convention only; UK source and actual socket unchanged.",
+          "evidence_locator": "US05",
+          "origin_review_commit": "65c2a1e84f035021be127a66f5326e0a133bc0d6"
+        },
+        {
+          "source_page": 55,
+          "source_revision": "TP3904202-P055-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p55 USA physical panels: physical distribution/cluster illustrations corroborate branch context but not numbered fuse socket taps or continuity beyond schematic.",
+          "evidence_locator": "p55 USA physical panels"
         }
       ]
     },
@@ -11594,6 +12268,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p53 DIM-DIP physical illustrations: comparison captured, but independent exhaustive segment audit and measured electrical load/ground data still absent.",
           "evidence_locator": "p53 DIM-DIP physical panels"
+        },
+        {
+          "source_page": 54,
+          "source_revision": "TP3904202-P054-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p54 USA beam schematic: distinct lighting profile, not independent exhaustive visual/atomic edge audit or measured electrical ratings for the origin circuit.",
+          "evidence_locator": "p54 USA main schematic and three operational illustrations"
+        },
+        {
+          "source_page": 55,
+          "source_revision": "TP3904202-P055-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p55 USA physical panels: distinct lighting profile, not independent exhaustive visual/atomic edge audit or measured electrical ratings for the origin circuit.",
+          "evidence_locator": "p55 USA physical panels"
         }
       ]
     },
@@ -11626,6 +12314,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p53 DIM-DIP physical illustrations: function-specific UK lead depiction does not establish actual relay/connector orientation, continuity or part number.",
           "evidence_locator": "p53 DIM-DIP physical panels"
+        },
+        {
+          "source_page": 54,
+          "source_revision": "TP3904202-P054-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p54 USA beam schematic: depicted relay and connector labels do not establish fitted part number, orientation, physical continuity or target equipment.",
+          "evidence_locator": "p54 USA main schematic and three operational illustrations"
+        },
+        {
+          "source_page": 55,
+          "source_revision": "TP3904202-P055-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p55 USA physical panels: depicted relay and connector labels do not establish fitted part number, orientation, physical continuity or target equipment.",
+          "evidence_locator": "p55 USA physical panels"
         }
       ]
     },
@@ -11659,6 +12361,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "p53 2/3,3/2,3/5,7/75 and ground physical panels",
           "rationale": "Physical lead labels corroborate p52; no actual fitted hardware/coexistence, regulator thresholds/internal behavior, or independent measured/exhaustive segment validation. Requirement remains open."
+        },
+        {
+          "source_page": 54,
+          "source_revision": "TP3904202-P054-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p54 USA beam schematic: USA comparator only; no new UK/DIM-DIP fitment, regulator, internal switch matrix or independent verification evidence.",
+          "evidence_locator": "p54 USA main schematic and three operational illustrations"
+        },
+        {
+          "source_page": 55,
+          "source_revision": "TP3904202-P055-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p55 USA physical panels: USA comparator only; no new UK/DIM-DIP fitment, regulator, internal switch matrix or independent verification evidence.",
+          "evidence_locator": "p55 USA physical panels"
         }
       ]
     },
@@ -11712,6 +12428,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "p53 2/3,3/2,3/5,7/75 and ground physical panels",
           "rationale": "Physical lead labels corroborate p52; no actual fitted hardware/coexistence, regulator thresholds/internal behavior, or independent measured/exhaustive segment validation. Requirement remains open."
+        },
+        {
+          "source_page": 54,
+          "source_revision": "TP3904202-P054-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p54 USA beam schematic: USA comparator only; no new UK/DIM-DIP fitment, regulator, internal switch matrix or independent verification evidence.",
+          "evidence_locator": "p54 USA main schematic and three operational illustrations"
+        },
+        {
+          "source_page": 55,
+          "source_revision": "TP3904202-P055-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p55 USA physical panels: USA comparator only; no new UK/DIM-DIP fitment, regulator, internal switch matrix or independent verification evidence.",
+          "evidence_locator": "p55 USA physical panels"
         }
       ]
     },
@@ -11730,6 +12460,142 @@
         "3/2"
       ],
       "requirement": "Physical diagrams only; verify actual fitment and continuity.",
+      "status": "OPEN",
+      "reviews": [
+        {
+          "source_page": 54,
+          "source_revision": "TP3904202-P054-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p54 USA beam schematic: USA comparator only; no new UK/DIM-DIP fitment, regulator, internal switch matrix or independent verification evidence.",
+          "evidence_locator": "p54 USA main schematic and three operational illustrations"
+        },
+        {
+          "source_page": 55,
+          "source_revision": "TP3904202-P055-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p55 USA physical panels: USA comparator only; no new UK/DIM-DIP fitment, regulator, internal switch matrix or independent verification evidence.",
+          "evidence_locator": "p55 USA physical panels"
+        }
+      ]
+    },
+    {
+      "id": "P054-D01",
+      "origin_page": 54,
+      "issue": "USA direct 56a BL-W high-beam load feed vs European 2/50 coil command; actual market/stalk rating and installed profile",
+      "trigger_pages": [
+        56,
+        57,
+        58,
+        59,
+        114,
+        115
+      ],
+      "external_triggers": [
+        "VEHICLE",
+        "DATASHEET",
+        "BENCH"
+      ],
+      "watch_terms": [
+        "3/5",
+        "2/50",
+        "56a"
+      ],
+      "requirement": "Never merge direct load feed and coil command; verify actual current, contact rating and temperature/voltage drop.",
+      "status": "OPEN",
+      "reviews": [
+        {
+          "source_page": 55,
+          "source_revision": "TP3904202-P055-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "p55 lamp, stalk, switch and distribution panels",
+          "rationale": "Physical labels corroborate p54; no fitted market, contact ratings, full contact matrix, measured socket/ground continuity or independent segment audit. Requirement remains open."
+        }
+      ]
+    },
+    {
+      "id": "P054-D02",
+      "origin_page": 54,
+      "issue": "USA 3/2:5 and 16/1:6 bridge/reference physical continuity and full switch contact matrix",
+      "trigger_pages": [
+        56,
+        57,
+        58,
+        59,
+        60,
+        62
+      ],
+      "external_triggers": [
+        "VEHICLE",
+        "BENCH"
+      ],
+      "watch_terms": [
+        "3/2",
+        "16/1",
+        "3/5"
+      ],
+      "requirement": "Verify actual internal/external contacts and fitted market; no inferred empty cavity.",
+      "status": "OPEN",
+      "reviews": [
+        {
+          "source_page": 55,
+          "source_revision": "TP3904202-P055-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "p55 lamp, stalk, switch and distribution panels",
+          "rationale": "Physical labels corroborate p54; no fitted market, contact ratings, full contact matrix, measured socket/ground continuity or independent segment audit. Requirement remains open."
+        }
+      ]
+    },
+    {
+      "id": "P054-D03",
+      "origin_page": 54,
+      "issue": "USA lamp three-terminal ground3 vs European ground4, F17 socket taps, monitor thresholds and independent segment audit",
+      "trigger_pages": [
+        56,
+        57,
+        114,
+        115
+      ],
+      "external_triggers": [
+        "FINAL_TOPOLOGY",
+        "BENCH",
+        "VEHICLE"
+      ],
+      "watch_terms": [
+        "7/75",
+        "11/17",
+        "31/1",
+        "31/2"
+      ],
+      "requirement": "Separate connector profiles; independently verify all segments and physical measurements before runtime.",
+      "status": "OPEN",
+      "reviews": [
+        {
+          "source_page": 55,
+          "source_revision": "TP3904202-P055-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "p55 lamp, stalk, switch and distribution panels",
+          "rationale": "Physical labels corroborate p54; no fitted market, contact ratings, full contact matrix, measured socket/ground continuity or independent segment audit. Requirement remains open."
+        }
+      ]
+    },
+    {
+      "id": "P055-D01",
+      "origin_page": 55,
+      "issue": "USA fitted lamp, stalk and relay part numbers, physical connector viewing side and harness routing",
+      "trigger_pages": [
+        57
+      ],
+      "external_triggers": [
+        "VEHICLE",
+        "PART_NUMBER"
+      ],
+      "watch_terms": [
+        "3/5",
+        "3/2",
+        "C2",
+        "C3"
+      ],
+      "requirement": "Illustrations are not actual cavity population, fitment or continuity proof.",
       "status": "OPEN",
       "reviews": []
     }
