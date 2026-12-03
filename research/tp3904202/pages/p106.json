@@ -1,0 +1,191 @@
+{
+  "schema_version": 2,
+  "record_id": "TP3904202-P106-R0",
+  "document": {
+    "id": "TP3904202",
+    "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
+    "printed_page": 106,
+    "pdf_page_1_based": 108
+  },
+  "runtime_changes": false,
+  "vehicle_connection_approved": false,
+  "next": {
+    "printed_page": 107
+  },
+  "status": {
+    "image": "CONFIRMED",
+    "scope": "BULB_MALFUNCTION_INDICATOR_EXTRA_BRAKE_LIGHT_DOCUMENT_PROFILES",
+    "page_capture_closed": true,
+    "page_audit_complete": false,
+    "topology_approved": false,
+    "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
+    "audit_limit": "Original source capture; mandatory reaudits and original Python gate pending. Actual fitment, electrical behavior and independent exhaustive coverage unapproved."
+  },
+  "topic": "Bulb malfunction indicator for cars with extra brake light",
+  "source_locator": "Original PDF SHA verified; 173 pages; printed106/PDF108/fitz107,596x842pt. Full 3x; 5x crops (40,80,560,310),(40,300,560,500),(40,490,560,760); 10x (90,315,285,500); 8x (110,410,550,550).",
+  "caption": "Indicator lamp10/88 lights on bulb failure in brake lights, low beam, tail lights. Footnotes *) USA/CDN; **) EU/OS. Red highlight is supply and K conductor, not proof of contact closure or actual warning state.",
+  "nets": [
+    {
+      "id": "O106-01",
+      "segments": [
+        "1/1 positive R→15/1→3/1:30 R,R",
+        "1/1 negative→unnumbered ground",
+        "3/1:15R BL-R→circled junction→5/1 D:4→10/88→5/1 C:15 BL-Y→7/75:1 K"
+      ],
+      "note": "No numeric voltage or fuse explicitly drawn in warning supply; do not infer actual absence of protection."
+    },
+    {
+      "id": "O106-02",
+      "segments": [
+        "7/75:8 SB→2/4:31/1 region→31/31→31/10"
+      ],
+      "note": "Shared warning return; no series passage through wiper relay coils or contacts established; pin8 legend ground for indicator lamp, not all load grounds."
+    },
+    {
+      "id": "O106-03",
+      "segments": [
+        "Upper drawing terminal order 9,10,4,5,7,14,12,1,8,13,15,2,6,3,11",
+        "9→two winding-like paths→10,11",
+        "5→two winding-like paths→4,3",
+        "6→two winding-like paths→7,2",
+        "14→winding→12;15→winding→13",
+        "1 and8 separate central contact-like members, red reaches1"
+      ],
+      "note": "Eight winding-like symbols in generic upper graphic. Lower circular legend adds 5/S USA/CDN output; lower internal symbol differs, p66 shows three branches from9. Do not merge graphics or infer pin5 input from upper common junction. Actual internal architecture unresolved."
+    },
+    {
+      "id": "O106-04",
+      "segments": [
+        "7/75:11/54R Y→C1:4→10/50→SB→circled rear junction→31/13",
+        "7/75:10/54L Y-R→C1:3→10/43→SB→same rear junction→31/13"
+      ],
+      "note": "Raw p106 lamp identifiers reversed versus p66 where Y-R to10/50 and Y to10/43. Preserve raw IDs, wire and side aliases independently; p106 does not label lamp terminal numerals."
+    },
+    {
+      "id": "O106-05",
+      "profile": "USA/CDN (*)",
+      "segments": [
+        "7/75:5/S Y-SB→dashed *) branch→C1:18",
+        "C1:18 Y-SB→unnamed 2-position connector:1→10/19",
+        "10/19 SB→unnamed connector:2→circled junction→31/13"
+      ],
+      "note": "Separate external output, corroborates p66 three winding brake-specific graphic. Connector looks like p66 C24 but p106 does not label identifier. No simultaneous EU/OS branch assumption."
+    },
+    {
+      "id": "O106-06",
+      "profile": "EU/OS (**)",
+      "segments": [
+        "Y-R input-side conductor at C1:3→dashed **) Y-R branch→C1:18",
+        "C1:18 Y-SB→unnamed connector:1→10/19; return2 SB→31/13"
+      ],
+      "note": "Lower legend10 explicitly left brake and extra brake light EU/OS. Shared output10, not dedicated5. Actual balance compensation/winding turns, nominal lamp wattage and individual extra-lamp detectability unknown."
+    },
+    {
+      "id": "O106-07",
+      "segments": [
+        "Lower legend1/K BL-Y indicator",
+        "2/56bL GN left low beam",
+        "5/S Y-SB high-level brake light USA/CDN",
+        "6/56b Y-W turn signal/high-low beam switch (automatic low beam certain markets)",
+        "7/56bR GN-W right low beam",
+        "8/31 SB ground for indicator lamp",
+        "9/54S Y-BN brake light switch",
+        "10/54L Y-R left brake and extra brake EU/OS",
+        "11/54R Y right brake",
+        "12/58R BN-W tail",
+        "13/58L R tail",
+        "14/57R GR F22",
+        "15/57L W F21"
+      ],
+      "note": "3 and4 not externally assigned. Lower circular depiction differs from p104; do not infer actual contact orientation, pin5 universal role or internal winding polarity."
+    }
+  ],
+  "terminal_labels": {
+    "3/1": {
+      "30": [
+        "R",
+        "R"
+      ],
+      "15R": "BL-R"
+    },
+    "5/1": {
+      "D:4": "BL-R",
+      "C:15": "BL-Y"
+    },
+    "7/75": {
+      "3": "unassigned external",
+      "4": "unassigned external",
+      "1/K": "BL-Y",
+      "2/56bL": "GN",
+      "5/S": "Y-SB USA/CDN output",
+      "6/56b": "Y-W",
+      "7/56bR": "GN-W",
+      "8/31": "SB",
+      "9/54S": "Y-BN",
+      "10/54L": "Y-R EU/OS left+extra",
+      "11/54R": "Y",
+      "12/58R": "BN-W",
+      "13/58L": "R",
+      "14/57R": "GR",
+      "15/57L": "W"
+    },
+    "C1": {
+      "3": "Y-R",
+      "4": "Y",
+      "18": "Y-SB downstream; upstream variant Y-SB or Y-R"
+    },
+    "10/19 connector": {
+      "1": "Y-SB",
+      "2": "SB",
+      "identifier": "not printed"
+    },
+    "2/4": {
+      "31/1": "SB"
+    },
+    "31/13": "SB rear return",
+    "31/31": "SB",
+    "31/10": "SB"
+  },
+  "source_conflicts": [
+    {
+      "id": "O106-C01",
+      "finding": "Upper generic pin5 common to3/4, lower legend5/S output USA/CDN and p66 dedicated third winding from9. No canonical physical internal graph across drawings."
+    },
+    {
+      "id": "O106-C02",
+      "finding": "p106 Y-R/C1:3→10/43 and Y/C1:4→10/50, p66 Y-R→10/50 and Y→10/43. Preserve raw labels; side roles only by lower legend54L/54R and conductor, not component identifier globally."
+    }
+  ],
+  "cross_references": [
+    {
+      "page": 104,
+      "finding": "Warning supply, K, local ground and generic upper paths corroborated; 5 role now explicit for USA/CDN, not universal."
+    },
+    {
+      "page": 105,
+      "finding": "Physical D:4/C:15,K/1,31/8 corroborated; not actual continuity."
+    },
+    {
+      "page": 64,
+      "finding": "EU/OS shared output10 and extra branch; p64 D5 upstream not drawn here."
+    },
+    {
+      "page": 66,
+      "finding": "USA/CDN separate 5/S output; three brake windings from9 versus generic p106 upper, raw rear lamp IDs reversed."
+    }
+  ],
+  "diagnostic_implications": [
+    "Treat USA/CDN and EU/OS separate profiles; Korean actual installed part unverified.",
+    "EU/OS output10 serves left and extra lamps; balanced currents need not be equal; no simplistic I_L=I_R detector or exact warning threshold.",
+    "USA/CDN separate extra output does not by itself establish independent fault-identifying channel; K aggregate only.",
+    "False warning P104-D05: test healthy loads including correct extra brake lamp configuration and ground31/13; wrong module/load profile could alter detection; observe actual indicator optical state and K, D:4, G, branch currents with/without logger; no fault injection on vehicle.",
+    "Separate rear31/13 return from indicator31/10; common chassis not equipotential assumption.",
+    "p106 warning caption does not establish p108 startup check behavior for this profile."
+  ],
+  "unresolved_items": [
+    "Actual installed part and module variant; upper generic versus lower output5 and p66 three-winding discrepancy; 3/4 external function and winding turns/polarity/threshold.",
+    "10/43 versus10/50 identifier reversal p66/p106; verify component index and body/market physical carrier before canonical assignment.",
+    "Exact extra-lamp connector identifier and continuity, EU/OS branch tap, rear31/13 actual grounding; no rating or electrical approval.",
+    "P104-D05 profile-specific healthy load baseline, false assertion/suppression, observer influence and bench acceptance not executed."
+  ]
+}
