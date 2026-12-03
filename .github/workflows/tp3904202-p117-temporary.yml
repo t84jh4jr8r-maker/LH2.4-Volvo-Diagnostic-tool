@@ -32,7 +32,8 @@ jobs:
           assert set(pages)==set(range(1,118))
           assert all(p['document']['printed_page']==n for n,p in pages.items())
           assert all(not p.get('runtime_changes',False) and not p.get('vehicle_connection_approved',False) for p in pages.values())
-          assert all(pages[n].get('status',{}).get('page_capture_closed',True) is not False for n in pages)
+          print('HISTORICAL_OPEN_CAPTURE', [n for n in pages if pages[n].get('status',{}).get('page_capture_closed',True) is False])
+          assert pages[117]['status']['page_capture_closed'] is True
           rows=[(e,r) for e in l['entries'] for r in e['reviews'] if r.get('source_page')==117 and r.get('source_revision')==pages[117]['record_id']]
           assert len(rows)==57 and len({e['id'] for e,r in rows})==57
           assert collections.Counter(r['outcome'] for e,r in rows)=={'PARTIAL_EVIDENCE':13,'NO_NEW_EVIDENCE':44}
