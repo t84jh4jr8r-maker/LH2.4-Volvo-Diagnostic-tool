@@ -1,0 +1,188 @@
+{
+  "schema_version": 2,
+  "record_id": "TP3904202-P107-R0",
+  "document": {
+    "id": "TP3904202",
+    "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
+    "printed_page": 107,
+    "pdf_page_1_based": 109
+  },
+  "runtime_changes": false,
+  "vehicle_connection_approved": false,
+  "next": {
+    "printed_page": 108
+  },
+  "status": {
+    "image": "CONFIRMED",
+    "scope": "EXTRA_BRAKE_LIGHT_BULB_MONITOR_PHYSICAL_ILLUSTRATIONS",
+    "page_capture_closed": true,
+    "page_audit_complete": false,
+    "topology_approved": false,
+    "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
+    "audit_limit": "Original PDF inspected at full 3x and selected 7x; mandatory origin reviews and original gate pending. Actual fitment, continuity and electrical behavior unapproved."
+  },
+  "topic": "Bulb malfunction indicator for cars with extra brake light — physical illustrations",
+  "source_locator": "Original PDF SHA and 173 pages verified; printed107/PDF109/fitz108,596x842pt. Full 3x; 7x crops (48,50,177,245),(188,52,428,245),(440,50,576,245),(48,480,282,800),(290,657,575,800).",
+  "panels": [
+    {
+      "id": "P107-A",
+      "region": "upper left",
+      "component": "C1",
+      "raw": [
+        "3 Y-R",
+        "4 Y",
+        "18 Y-SB"
+      ],
+      "finding": "Three selected wires into rectangular grid housing with end latch/step features. Red locator left lower dash. Does not define mating face, unused cavities or upstream/downstream side. No 10/43,10/50,10/19 or extra lamp connector shown."
+    },
+    {
+      "id": "P107-B",
+      "region": "upper middle",
+      "component": "5/1,10/88",
+      "raw": [
+        "D:4 BL-R",
+        "C:15 BL-Y",
+        "10/88"
+      ],
+      "finding": "Rear cluster four connector drawings; D:4 short central connector, C:15 long lower right connector. 10/88 leader explicitly points to red highlighted holder in lower row directly below left-end area of long connector, slightly right of C:15 wire entry region; warning pictogram below. Physical document location only; actual cluster revision, PCB continuity, bulb type/rating and pin orientation unknown. Red is illustration highlight, not actual holder color."
+    },
+    {
+      "id": "P107-C",
+      "region": "upper right",
+      "component": "3/1",
+      "raw": [
+        "30 R",
+        "30 R",
+        "15R BL-R"
+      ],
+      "finding": "Two distinct labeled 30 positions and 15R on round switch connector; separate key/lock assembly. No 15I, contact-state or fitted pinout."
+    },
+    {
+      "id": "P107-D",
+      "region": "middle",
+      "component": "dashboard overview",
+      "raw": [
+        "15/1"
+      ],
+      "finding": "LHD overview; solid location leaders to C1 left lower dash, cluster, steering/ignition, central electrical unit and right lower footwell. Dashed 15/1 locators on left and right. Not electrical wires or proof of both locations installed."
+    },
+    {
+      "id": "P107-E",
+      "region": "lower left upper view",
+      "component": "7/75,2/4",
+      "raw": [
+        "K/1 BLY",
+        "S/5 Y-SB",
+        "31/8 SB",
+        "54L/10 Y-R",
+        "54R/11 Y",
+        "2/4 31/1 SB, SB"
+      ],
+      "finding": "7/75 round and 2/4 rectangular modules separately red-highlighted; five selected monitor aliases printed. Raw K color BLY without visible hyphen, candidate correspondence with p106 BL-Y and cluster C:15 BL-Y; preserve raw. 54L explicitly printed, unlike earlier 10/54 physical label p65/p67. No market heading at this location, actual module part number or numbered mating cavities. 2/4 dual SB not proof of double crimp."
+    },
+    {
+      "id": "P107-F",
+      "region": "lower left underside",
+      "component": "31/31",
+      "raw": [
+        "31/31"
+      ],
+      "finding": "Dark longitudinal ground strip in underside illustration; round socket also shown without numbered pin orientation. No individual tap identification, conductor geometry or continuity."
+    },
+    {
+      "id": "P107-G",
+      "region": "lower middle",
+      "component": "15/1",
+      "raw": [
+        "R",
+        "R",
+        "R"
+      ],
+      "finding": "Distribution box with two mounting ears, three selected R leads; p103 six shown, p105 three. Not proof of installed count or rail geometry."
+    },
+    {
+      "id": "P107-H",
+      "region": "lower right",
+      "component": "31/10",
+      "raw": [
+        "31/10"
+      ],
+      "finding": "Body ground multi-lead attachment, enlarged ground symbol and right footwell locator; individual wires unlabelled. No 31/13 rear ground shown."
+    }
+  ],
+  "terminal_labels": {
+    "C1": {
+      "3": "Y-R",
+      "4": "Y",
+      "18": "Y-SB"
+    },
+    "5/1": {
+      "D:4": "BL-R",
+      "C:15": "BL-Y"
+    },
+    "10/88": "specific rear holder highlighted with leader and warning pictogram",
+    "3/1": {
+      "30": [
+        "R",
+        "R"
+      ],
+      "15R": "BL-R"
+    },
+    "7/75": {
+      "K/1": "BLY",
+      "S/5": "Y-SB",
+      "31/8": "SB",
+      "54L/10": "Y-R",
+      "54R/11": "Y"
+    },
+    "2/4": {
+      "31/1": [
+        "SB",
+        "SB"
+      ]
+    },
+    "31/31": "underside strip",
+    "15/1": [
+      "R",
+      "R",
+      "R"
+    ],
+    "31/10": "body ground attachment"
+  },
+  "source_discrepancies": [
+    {
+      "id": "O107-C01",
+      "finding": "K/1 BLY raw versus p106 BL-Y and p107 cluster C:15 BL-Y. Candidate notation omission only, not established different conductor or confirmed equivalence; verify legend/continuity."
+    },
+    {
+      "id": "O107-C02",
+      "finding": "Physical 54L/10 explicit versus p65/p67 10/54 raw. C1:3 Y-R and4 Y corroborate conductor/side; no 10/43/10/50 endpoint IDs shown, p66/p106 reversal remains."
+    }
+  ],
+  "cross_references": [
+    {
+      "page": 106,
+      "finding": "C1:3/4/18, monitor S/5 and54L/10/54R/11 and warning/ground labels corroborated. No physical rear lamp IDs or unnamed connector identity."
+    },
+    {
+      "page": 105,
+      "finding": "Same selected warning supply and return/ground labels; p107 newly highlights 10/88 holder explicitly and adds C1 and three monitor load outputs."
+    },
+    {
+      "page": 66,
+      "finding": "Separate S/5 Y-SB agrees external USA/CDN output profile, but actual fitment, internal three-winding architecture and EU/OS shared10 not determined by physical drawing."
+    }
+  ],
+  "diagnostic_implications": [
+    "P104-D05: 10/88 holder highlighted, D:4 and C:15 separate connector and K/1 module labels support separating actual optical warning, cluster path and module output; no approved probe or bench outcome.",
+    "Compare known fitted profile, actual indicator current/optical state, branch current and synchronized D/K/G; no signal injection. Warning holder and pin locations are document candidates only.",
+    "S/5 Y-SB physical label not proof Korean vehicle has USA/CDN module or that 5 is universally output; p108 differs. Do not infer other pin functions from absent labels.",
+    "C1:18 Y-SB physical label does not settle upstream variant or identity of unnamed extra lamp connector.",
+    "No actual common impedance or double crimp confirmed; 31/13 not depicted."
+  ],
+  "unresolved_items": [
+    "Actual cluster/holder/PCB and connector orientation; raw BLY versus BL-Y; fitted 7/75 variant and S/5 role; no part number.",
+    "C1:3/4/18 mating side and rear component ID conflict 10/43/10/50, extra lamp connector identity unresolved.",
+    "15/1 branch geometry, actual dual SB termination and ground taps, safe observation and false warning test not executed."
+  ]
+}
