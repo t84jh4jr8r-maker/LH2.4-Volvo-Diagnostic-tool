@@ -16,9 +16,10 @@
     "image": "CONFIRMED",
     "scope": "SHARED_BODY_TRUNK_LIGHT_PHYSICAL_ILLUSTRATIONS",
     "page_capture_closed": true,
-    "page_audit_complete": false,
+    "page_audit_complete": true,
     "topology_approved": false,
-    "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED"
+    "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
+    "audit_limit": "Document capture and prior-annotation review complete only; no physical/topology approval."
   },
   "topic": "Trunk light physical illustrations",
   "source_locator": "Original PDF SHA-256 verified, 173 pages; physical p77 rendered at 240 dpi (1987x2807); native-resolution fuse/C21/C98 crops inspected.",
@@ -148,5 +149,13 @@
     "3/35 local ground contact identity and 10/25 selector detents; 3/78 motor 6/7 electrical mapping.",
     "Fuse rating, lamp load, measured key-off current and ground voltage drop, actual pump correlation."
   ],
-  "deferred_reaudit": "Pending."
+  "deferred_reaudit": {
+    "reviewed": 35,
+    "partial_evidence": 13,
+    "no_new_evidence": 22,
+    "new_items": 0,
+    "pending": 0,
+    "ledger_commit": "0dc219a7eccb79d587228f73096692a98dc15027",
+    "gate_execution": "Equivalent predicate evaluated in connector script; Python CLI not executed."
+  }
 }
