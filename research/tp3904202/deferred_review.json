@@ -31,7 +31,15 @@
       ],
       "requirement": "Document completeness",
       "status": "OPEN",
-      "reviews": []
+      "reviews": [
+        {
+          "source_page": 79,
+          "source_revision": "TP3904202-P079-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No end-matter or foldout is on p79; only foglight physical illustrations.",
+          "evidence_locator": "printed p79 relevant physical illustration and terminal labels"
+        }
+      ]
     },
     {
       "id": "P001-D02",
@@ -210,6 +218,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No actual market/option identification; selected illustrated leads not a full profile.",
           "evidence_locator": "printed p77 3/2,3/59"
+        },
+        {
+          "source_page": 78,
+          "source_revision": "TP3904202-P078-R1",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p78 R1 expressly removes European default classification; p7/p79 conflict leaves exact installed market/equipment unconfirmed.",
+          "evidence_locator": "printed p78 R1 corrected scope and relay diagram"
         }
       ],
       "owner_annotations": [
@@ -718,6 +733,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Body attachment only; no sensor shield or ECU return evidence.",
           "evidence_locator": "printed p77 31/10"
+        },
+        {
+          "source_page": 79,
+          "source_revision": "TP3904202-P079-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Body ground attachment drawings do not identify shield termination or shielding.",
+          "evidence_locator": "printed p79 relevant physical illustration and terminal labels"
         }
       ]
     },
@@ -772,7 +794,15 @@
       ],
       "requirement": "Component list",
       "status": "OPEN",
-      "reviews": []
+      "reviews": [
+        {
+          "source_page": 79,
+          "source_revision": "TP3904202-P079-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "2/34 and 2/49 raw component IDs are present, but no complete component dictionary is supplied.",
+          "evidence_locator": "printed p79 relevant physical illustration and terminal labels"
+        }
+      ]
     },
     {
       "id": "P003-D03",
@@ -1044,6 +1074,21 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed 15/2 physical pin continuity and resistance: p78 is a low-beam/both-foglights-on diagram. Matching references (15/2) identify shared components or other terminals, not new evidence for this specific unresolved claim. Existing status and external evidence requirements retained.",
           "evidence_locator": "printed p78 FG01–FG07 and market insets"
+        },
+        {
+          "source_page": 79,
+          "source_revision": "TP3904202-P079-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "15/2 and 31/31 underside location highlighted; no physical pin continuity or resistance.",
+          "evidence_locator": "printed p79 distribution panel",
+          "origin_review_commit": "e58a5d1449e5960dbd98875607c5fff7a00b2be2"
+        },
+        {
+          "source_page": 78,
+          "source_revision": "TP3904202-P078-R1",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Reviewed 15/2 physical pin continuity and resistance: p78 is a low-beam/both-foglights-on diagram. Matching references (15/2) identify shared components or other terminals, not new evidence for this specific unresolved claim. Existing status and external evidence requirements retained. R1 inheritance: source comparison against fixed R0 confirms this claim's relevant observations unchanged; only 2/37 contact5 alias and profile classification corrected. R0 result remains historical, not a new independent measurement.",
+          "evidence_locator": "printed p78 FG01–FG07 and market insets"
         }
       ]
     },
@@ -1251,6 +1296,22 @@
           "rationale": "p78 explicitly shows low-beam and both foglights on, with separate Nordic/NL/B and GB insets; not complete switch matrix or installed variant.",
           "evidence_locator": "printed p78 FG01; market insets",
           "origin_review_commit": "96e7ac5c18ba0e1ddbddfa88c6921a9d8b2c2413"
+        },
+        {
+          "source_page": 79,
+          "source_revision": "TP3904202-P079-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "Raw duplicate 4 at two distinct locations: one Y-W, other Y-W,Y-W. p49 labels the double lead 5; preserve conflict, no inferred cavity renumbering.",
+          "evidence_locator": "printed p79 3/2 switch 9x",
+          "origin_review_commit": "e58a5d1449e5960dbd98875607c5fff7a00b2be2"
+        },
+        {
+          "source_page": 78,
+          "source_revision": "TP3904202-P078-R1",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "p78 explicitly shows low-beam and both foglights on, with separate Nordic/NL/B and GB insets; not complete switch matrix or installed variant. R1 inheritance: source comparison against fixed R0 confirms this claim's relevant observations unchanged; only 2/37 contact5 alias and profile classification corrected. R0 result remains historical, not a new independent measurement.",
+          "evidence_locator": "printed p78 FG01; market insets",
+          "origin_review_commit": "96e7ac5c18ba0e1ddbddfa88c6921a9d8b2c2413"
         }
       ],
       "owner_annotations": [
@@ -1354,6 +1415,20 @@
           "source_revision": "TP3904202-P078-R0",
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p78 F25 is within European light switch context; Japan-specific F25 rear foglight routing is not shown or contradicted.",
+          "evidence_locator": "printed p78 FG01–FG07 and market insets"
+        },
+        {
+          "source_page": 79,
+          "source_revision": "TP3904202-P079-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "11/25 is a location pointer only; no Japan-specific feed/return topology.",
+          "evidence_locator": "printed p79 relevant physical illustration and terminal labels"
+        },
+        {
+          "source_page": 78,
+          "source_revision": "TP3904202-P078-R1",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p78 F25 is within European light switch context; Japan-specific F25 rear foglight routing is not shown or contradicted. R1 inheritance: source comparison against fixed R0 confirms this claim's relevant observations unchanged; only 2/37 contact5 alias and profile classification corrected. R0 result remains historical, not a new independent measurement.",
           "evidence_locator": "printed p78 FG01–FG07 and market insets"
         }
       ],
@@ -1555,6 +1630,20 @@
           "source_revision": "TP3904202-P078-R0",
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p78 does not depict 2/6 or provide its continuity/transient measurements.",
+          "evidence_locator": "printed p78 FG01–FG07 and market insets"
+        },
+        {
+          "source_page": 79,
+          "source_revision": "TP3904202-P079-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "3/1:15I lead is shown; no 2/6 contact or transient evidence.",
+          "evidence_locator": "printed p79 relevant physical illustration and terminal labels"
+        },
+        {
+          "source_page": 78,
+          "source_revision": "TP3904202-P078-R1",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p78 does not depict 2/6 or provide its continuity/transient measurements. R1 inheritance: source comparison against fixed R0 confirms this claim's relevant observations unchanged; only 2/37 contact5 alias and profile classification corrected. R0 result remains historical, not a new independent measurement.",
           "evidence_locator": "printed p78 FG01–FG07 and market insets"
         }
       ]
@@ -1799,6 +1888,20 @@
           "source_revision": "TP3904202-P078-R0",
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p78 labels F7/F22 and F17–20 but no installed amperage or equipment verification.",
+          "evidence_locator": "printed p78 FG01–FG07 and market insets"
+        },
+        {
+          "source_page": 79,
+          "source_revision": "TP3904202-P079-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Fuse labels 11/2,7,19,25,22 locate positions; no installed amperages or option fitment.",
+          "evidence_locator": "printed p79 relevant physical illustration and terminal labels"
+        },
+        {
+          "source_page": 78,
+          "source_revision": "TP3904202-P078-R1",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p78 labels F7/F22 and F17–20 but no installed amperage or equipment verification. R1 inheritance: source comparison against fixed R0 confirms this claim's relevant observations unchanged; only 2/37 contact5 alias and profile classification corrected. R0 result remains historical, not a new independent measurement.",
           "evidence_locator": "printed p78 FG01–FG07 and market insets"
         }
       ]
@@ -2060,6 +2163,22 @@
           "rationale": "F7 supplies foglamp load; F22 provides European relay-coil supply, not all foglamp current. F19/F18/F25 alternate markets remain separate; installed current/rating unknown.",
           "evidence_locator": "printed p78 FG03–FG06; p5 table",
           "origin_review_commit": "96e7ac5c18ba0e1ddbddfa88c6921a9d8b2c2413"
+        },
+        {
+          "source_page": 79,
+          "source_revision": "TP3904202-P079-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "Raw 11/2,11/7,11/19,11/25,11/22 labels and separate fuse positions corroborate association but not internal tap paths. p5 F22 European relay designation cannot settle p78 2/2 market conflict. No installed current/ampacity.",
+          "evidence_locator": "printed p79 distribution panel",
+          "origin_review_commit": "2d4d675b508e55ad35f5d6d62098eff90a3afd22"
+        },
+        {
+          "source_page": 78,
+          "source_revision": "TP3904202-P078-R1",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "F7 supplies the depicted foglamp load and F22 the depicted 2/2 coil. p5 identifies F22 as European front foglight relay supply, but p7 2/2 USA/Canada designation conflicts with p78; no installed profile/rating inferred. R0 audit retained verbatim in history; R1 independently re-evaluates the affected claim.",
+          "evidence_locator": "printed p78 FG01–FG04, R1 correction; p7 and p47/49 original comparison as applicable",
+          "origin_review_commit": "2d4d675b508e55ad35f5d6d62098eff90a3afd22"
         }
       ]
     },
@@ -2451,6 +2570,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "3/1 shows 30/15I routing only; no switch drop, crank event or contact-resistance values.",
           "evidence_locator": "printed p78 FG01–FG07 and market insets"
+        },
+        {
+          "source_page": 79,
+          "source_revision": "TP3904202-P079-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "3/1 two 30 R and one 15I BL-Y shown, no contact resistance, threshold or crank waveform.",
+          "evidence_locator": "printed p79 relevant physical illustration and terminal labels"
+        },
+        {
+          "source_page": 78,
+          "source_revision": "TP3904202-P078-R1",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "3/1 shows 30/15I routing only; no switch drop, crank event or contact-resistance values. R1 inheritance: source comparison against fixed R0 confirms this claim's relevant observations unchanged; only 2/37 contact5 alias and profile classification corrected. R0 result remains historical, not a new independent measurement.",
+          "evidence_locator": "printed p78 FG01–FG07 and market insets"
         }
       ]
     },
@@ -2812,6 +2945,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Perspective drawings do not establish actual installed equipment or viewing side.",
           "evidence_locator": "printed p77 physical panels"
+        },
+        {
+          "source_page": 79,
+          "source_revision": "TP3904202-P079-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Illustrations show nominal parts and perspective only, not fitted equipment or viewing direction.",
+          "evidence_locator": "printed p79 relevant physical illustration and terminal labels"
+        },
+        {
+          "source_page": 78,
+          "source_revision": "TP3904202-P078-R1",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p78 schematic and R1 corrections do not establish actual relay part fitment or connector orientation.",
+          "evidence_locator": "printed p78 R1 corrected scope and relay diagram"
         }
       ]
     },
@@ -3126,6 +3273,21 @@
           "rationale": "2/37 position and four terminal aliases listed; no fitted part number or verified socket orientation.",
           "evidence_locator": "printed p77 distribution",
           "origin_review_commit": "f68372dc72114e35973090caf235c5ae07cbfca2"
+        },
+        {
+          "source_page": 79,
+          "source_revision": "TP3904202-P079-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "2/34 and 2/49 physical terminal lists recorded; p7 F explicitly 2/34 or 2/2 USA/Canada. p79 2/49 leader near p7 M position is a drawing-location discrepancy candidate, no 2/23 interchange. Actual part numbers and fitment unverified.",
+          "evidence_locator": "printed p79 distribution panel; p7 F/M/N",
+          "origin_review_commit": "d84bd1304cd037bc370aa3968bcfd3bda81d8861"
+        },
+        {
+          "source_page": 78,
+          "source_revision": "TP3904202-P078-R1",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p78 2/2 and 2/37 aliases and R1 profile conflict are source observations only; no actual fitted relay part number/socket orientation.",
+          "evidence_locator": "printed p78 R1 corrected scope and relay diagram"
         }
       ]
     },
@@ -3356,6 +3518,22 @@
           "rationale": "2/37 numeric 2/86 Y-W and 4/85 SB corroborate p46/47; 2/2 numeric 2/86 GR and 4/85 Y-R demonstrate distinct relay role. p58/59 conflict and suppression/rating remain.",
           "evidence_locator": "printed p78 FG01,FG02,FG04",
           "origin_review_commit": "96e7ac5c18ba0e1ddbddfa88c6921a9d8b2c2413"
+        },
+        {
+          "source_page": 79,
+          "source_revision": "TP3904202-P079-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "2/34 seven labeled positions and 2/49 five differ from p78 2/2. No internal contact matrix/rating evidence; existing 2/37 conflict retained.",
+          "evidence_locator": "printed p79 2/34 and 2/49 lists",
+          "origin_review_commit": "d84bd1304cd037bc370aa3968bcfd3bda81d8861"
+        },
+        {
+          "source_page": 78,
+          "source_revision": "TP3904202-P078-R1",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "p78 2/37 numeric2/86 Y-W,4/85 SB; direct 12x crop corrects numeric5 to 87b Y, consistent with dual NO p46/47. 2/2 coil2/86 GR and4/85 Y-R distinct. p7 market distinction makes p78 profile unresolved; old coil-alias conflict persists. R0 audit retained verbatim in history; R1 independently re-evaluates the affected claim.",
+          "evidence_locator": "printed p78 FG01–FG04, R1 correction; p7 and p47/49 original comparison as applicable",
+          "origin_review_commit": "d84bd1304cd037bc370aa3968bcfd3bda81d8861"
         }
       ]
     },
@@ -3709,6 +3887,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Dashboard illustration is not verified actual market/body harness.",
           "evidence_locator": "printed p77 dashboard"
+        },
+        {
+          "source_page": 79,
+          "source_revision": "TP3904202-P079-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Sedan and estate are both drawn; no actual target body/market harness selection.",
+          "evidence_locator": "printed p79 relevant physical illustration and terminal labels"
         }
       ]
     },
@@ -4068,6 +4253,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Final gate also matches the word connector in gate metadata. p78 documents C1:15, C2:8 and C3:13 foglight paths but no new cable bundle construction, wire gauge, shielding or physical connector orientation evidence; existing partial status and external requirements retained.",
           "evidence_locator": "printed p78 FG05–FG07"
+        },
+        {
+          "source_page": 79,
+          "source_revision": "TP3904202-P079-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Selected wires and connectors are drawn; no new gauge, shielding, cable-bundle construction or actual connector viewing-side evidence.",
+          "evidence_locator": "printed p79 relevant physical illustration and terminal labels"
         }
       ]
     },
@@ -4298,6 +4490,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C1:15 schematic route corroborates table but gives no connector viewing side or vehicle continuity.",
           "evidence_locator": "printed p78 FG01–FG07 and market insets"
+        },
+        {
+          "source_page": 79,
+          "source_revision": "TP3904202-P079-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C1:15 marked, no connector viewing side or installed continuity.",
+          "evidence_locator": "printed p79 relevant physical illustration and terminal labels"
+        },
+        {
+          "source_page": 78,
+          "source_revision": "TP3904202-P078-R1",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C1:15 schematic route corroborates table but gives no connector viewing side or vehicle continuity. R1 inheritance: source comparison against fixed R0 confirms this claim's relevant observations unchanged; only 2/37 contact5 alias and profile classification corrected. R0 result remains historical, not a new independent measurement.",
+          "evidence_locator": "printed p78 FG01–FG07 and market insets"
         }
       ]
     },
@@ -4467,6 +4673,20 @@
           "source_revision": "TP3904202-P078-R0",
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C1:15 is a previously labeled occupied function; no evidence of actual vacant/dashed cavity population.",
+          "evidence_locator": "printed p78 FG01–FG07 and market insets"
+        },
+        {
+          "source_page": 79,
+          "source_revision": "TP3904202-P079-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Only C1:15 is marked; unmarked cavities cannot be classified vacant.",
+          "evidence_locator": "printed p79 relevant physical illustration and terminal labels"
+        },
+        {
+          "source_page": 78,
+          "source_revision": "TP3904202-P078-R1",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C1:15 is a previously labeled occupied function; no evidence of actual vacant/dashed cavity population. R1 inheritance: source comparison against fixed R0 confirms this claim's relevant observations unchanged; only 2/37 contact5 alias and profile classification corrected. R0 result remains historical, not a new independent measurement.",
           "evidence_locator": "printed p78 FG01–FG07 and market insets"
         }
       ]
@@ -4679,6 +4899,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed C1 fuel sender/primer pump pins 9,16,17: p78 is a low-beam/both-foglights-on diagram. Matching references (C1) identify shared components or other terminals, not new evidence for this specific unresolved claim. Existing status and external evidence requirements retained.",
           "evidence_locator": "printed p78 FG01–FG07 and market insets"
+        },
+        {
+          "source_page": 79,
+          "source_revision": "TP3904202-P079-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C1:15 foglight, not fuel sender/primer pump pins9,16,17; resolved claim not contradicted.",
+          "evidence_locator": "printed p79 relevant physical illustration and terminal labels"
+        },
+        {
+          "source_page": 78,
+          "source_revision": "TP3904202-P078-R1",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Reviewed C1 fuel sender/primer pump pins 9,16,17: p78 is a low-beam/both-foglights-on diagram. Matching references (C1) identify shared components or other terminals, not new evidence for this specific unresolved claim. Existing status and external evidence requirements retained. R1 inheritance: source comparison against fixed R0 confirms this claim's relevant observations unchanged; only 2/37 contact5 alias and profile classification corrected. R0 result remains historical, not a new independent measurement.",
+          "evidence_locator": "printed p78 FG01–FG07 and market insets"
         }
       ],
       "thematic_cross_audits": [
@@ -4881,6 +5115,20 @@
           "source_revision": "TP3904202-P078-R0",
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed C1 speedometer sensor pins 11,12: p78 is a low-beam/both-foglights-on diagram. Matching references (C1) identify shared components or other terminals, not new evidence for this specific unresolved claim. Existing status and external evidence requirements retained.",
+          "evidence_locator": "printed p78 FG01–FG07 and market insets"
+        },
+        {
+          "source_page": 79,
+          "source_revision": "TP3904202-P079-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C1:15 only; no raw speed sensor 11/12 data.",
+          "evidence_locator": "printed p79 relevant physical illustration and terminal labels"
+        },
+        {
+          "source_page": 78,
+          "source_revision": "TP3904202-P078-R1",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Reviewed C1 speedometer sensor pins 11,12: p78 is a low-beam/both-foglights-on diagram. Matching references (C1) identify shared components or other terminals, not new evidence for this specific unresolved claim. Existing status and external evidence requirements retained. R1 inheritance: source comparison against fixed R0 confirms this claim's relevant observations unchanged; only 2/37 contact5 alias and profile classification corrected. R0 result remains historical, not a new independent measurement.",
           "evidence_locator": "printed p78 FG01–FG07 and market insets"
         }
       ],
@@ -5285,6 +5533,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed C1 pin 24 ground: p78 is a low-beam/both-foglights-on diagram. Matching references (C1) identify shared components or other terminals, not new evidence for this specific unresolved claim. Existing status and external evidence requirements retained.",
           "evidence_locator": "printed p78 FG01–FG07 and market insets"
+        },
+        {
+          "source_page": 79,
+          "source_revision": "TP3904202-P079-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C1:15 GR, not C1:24 ground.",
+          "evidence_locator": "printed p79 relevant physical illustration and terminal labels"
+        },
+        {
+          "source_page": 78,
+          "source_revision": "TP3904202-P078-R1",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Reviewed C1 pin 24 ground: p78 is a low-beam/both-foglights-on diagram. Matching references (C1) identify shared components or other terminals, not new evidence for this specific unresolved claim. Existing status and external evidence requirements retained. R1 inheritance: source comparison against fixed R0 confirms this claim's relevant observations unchanged; only 2/37 contact5 alias and profile classification corrected. R0 result remains historical, not a new independent measurement.",
+          "evidence_locator": "printed p78 FG01–FG07 and market insets"
         }
       ],
       "thematic_cross_audits": [
@@ -5533,6 +5795,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed C1 rear heater/window load pins 10,50,51,53: p78 is a low-beam/both-foglights-on diagram. Matching references (C1) identify shared components or other terminals, not new evidence for this specific unresolved claim. Existing status and external evidence requirements retained.",
           "evidence_locator": "printed p78 FG01–FG07 and market insets"
+        },
+        {
+          "source_page": 79,
+          "source_revision": "TP3904202-P079-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C1:15, not rear heater/load pins10,50,51,53.",
+          "evidence_locator": "printed p79 relevant physical illustration and terminal labels"
+        },
+        {
+          "source_page": 78,
+          "source_revision": "TP3904202-P078-R1",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Reviewed C1 rear heater/window load pins 10,50,51,53: p78 is a low-beam/both-foglights-on diagram. Matching references (C1) identify shared components or other terminals, not new evidence for this specific unresolved claim. Existing status and external evidence requirements retained. R1 inheritance: source comparison against fixed R0 confirms this claim's relevant observations unchanged; only 2/37 contact5 alias and profile classification corrected. R0 result remains historical, not a new independent measurement.",
+          "evidence_locator": "printed p78 FG01–FG07 and market insets"
         }
       ]
     },
@@ -5745,6 +6021,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed C1 multiple functions pins 29,35,36,38,41: p78 is a low-beam/both-foglights-on diagram. Matching references (C1) identify shared components or other terminals, not new evidence for this specific unresolved claim. Existing status and external evidence requirements retained.",
           "evidence_locator": "printed p78 FG01–FG07 and market insets"
+        },
+        {
+          "source_page": 79,
+          "source_revision": "TP3904202-P079-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C1:15, not pins29,35,36,38,41.",
+          "evidence_locator": "printed p79 relevant physical illustration and terminal labels"
+        },
+        {
+          "source_page": 78,
+          "source_revision": "TP3904202-P078-R1",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Reviewed C1 multiple functions pins 29,35,36,38,41: p78 is a low-beam/both-foglights-on diagram. Matching references (C1) identify shared components or other terminals, not new evidence for this specific unresolved claim. Existing status and external evidence requirements retained. R1 inheritance: source comparison against fixed R0 confirms this claim's relevant observations unchanged; only 2/37 contact5 alias and profile classification corrected. R0 result remains historical, not a new independent measurement.",
+          "evidence_locator": "printed p78 FG01–FG07 and market insets"
         }
       ]
     },
@@ -5931,6 +6221,22 @@
           "source_revision": "TP3904202-P078-R0",
           "outcome": "PARTIAL_EVIDENCE",
           "rationale": "C1:15 GR rear foglight feed corroborates p9; rear lamp and cluster indication branches identified, physical continuity/load unverified.",
+          "evidence_locator": "printed p78 FG06; p9 C1:15 row",
+          "origin_review_commit": "96e7ac5c18ba0e1ddbddfa88c6921a9d8b2c2413"
+        },
+        {
+          "source_page": 79,
+          "source_revision": "TP3904202-P079-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "15 GR physical cavity label corroborates p78 and table; viewing side and actual continuity/current unverified.",
+          "evidence_locator": "printed p79 C1 panel",
+          "origin_review_commit": "4416e857d6750f5aaab47da32e5fc7876b12bbad"
+        },
+        {
+          "source_page": 78,
+          "source_revision": "TP3904202-P078-R1",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "C1:15 GR rear foglight feed corroborates p9; rear lamp and cluster indication branches identified, physical continuity/load unverified. R1 inheritance: source comparison against fixed R0 confirms this claim's relevant observations unchanged; only 2/37 contact5 alias and profile classification corrected. R0 result remains historical, not a new independent measurement.",
           "evidence_locator": "printed p78 FG06; p9 C1:15 row",
           "origin_review_commit": "96e7ac5c18ba0e1ddbddfa88c6921a9d8b2c2413"
         }
@@ -6219,6 +6525,21 @@
           "source_revision": "TP3904202-P078-R0",
           "outcome": "PARTIAL_EVIDENCE",
           "rationale": "C2:8 W-SB front foglamp route agrees with p11; physical orientation remains open.",
+          "evidence_locator": "printed p78 FG05; p11 C2:8 row",
+          "origin_review_commit": "96e7ac5c18ba0e1ddbddfa88c6921a9d8b2c2413"
+        },
+        {
+          "source_page": 79,
+          "source_revision": "TP3904202-P079-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C2:8 foglight physical label is shared-body evidence; no REX profile separation or viewing-side resolution.",
+          "evidence_locator": "printed p79 relevant physical illustration and terminal labels"
+        },
+        {
+          "source_page": 78,
+          "source_revision": "TP3904202-P078-R1",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "C2:8 W-SB front foglamp route agrees with p11; physical orientation remains open. R1 inheritance: source comparison against fixed R0 confirms this claim's relevant observations unchanged; only 2/37 contact5 alias and profile classification corrected. R0 result remains historical, not a new independent measurement.",
           "evidence_locator": "printed p78 FG05; p11 C2:8 row",
           "origin_review_commit": "96e7ac5c18ba0e1ddbddfa88c6921a9d8b2c2413"
         }
@@ -6515,6 +6836,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C2:8/C3:13 foglight conductors are separate from C2:10/C3:7 RSR supply; no change to resolved branch selection.",
           "evidence_locator": "printed p78 FG01–FG07 and market insets"
+        },
+        {
+          "source_page": 79,
+          "source_revision": "TP3904202-P079-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C2:8 and C3:13 not C2:10/C3:7 RSR branch.",
+          "evidence_locator": "printed p79 relevant physical illustration and terminal labels"
+        },
+        {
+          "source_page": 78,
+          "source_revision": "TP3904202-P078-R1",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C2:8/C3:13 foglight conductors are separate from C2:10/C3:7 RSR supply; no change to resolved branch selection. R1 inheritance: source comparison against fixed R0 confirms this claim's relevant observations unchanged; only 2/37 contact5 alias and profile classification corrected. R0 result remains historical, not a new independent measurement.",
+          "evidence_locator": "printed p78 FG01–FG07 and market insets"
         }
       ],
       "thematic_cross_audits": [
@@ -6809,6 +7144,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed EZK C2 pin 9 second BN marking and pin 25 color variants: p78 is a low-beam/both-foglights-on diagram. Matching references (C2) identify shared components or other terminals, not new evidence for this specific unresolved claim. Existing status and external evidence requirements retained.",
           "evidence_locator": "printed p78 FG01–FG07 and market insets"
+        },
+        {
+          "source_page": 79,
+          "source_revision": "TP3904202-P079-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C2:8 only; no pins9/25 alternative labels.",
+          "evidence_locator": "printed p79 relevant physical illustration and terminal labels"
+        },
+        {
+          "source_page": 78,
+          "source_revision": "TP3904202-P078-R1",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Reviewed EZK C2 pin 9 second BN marking and pin 25 color variants: p78 is a low-beam/both-foglights-on diagram. Matching references (C2) identify shared components or other terminals, not new evidence for this specific unresolved claim. Existing status and external evidence requirements retained. R1 inheritance: source comparison against fixed R0 confirms this claim's relevant observations unchanged; only 2/37 contact5 alias and profile classification corrected. R0 result remains historical, not a new independent measurement.",
+          "evidence_locator": "printed p78 FG01–FG07 and market insets"
         }
       ]
     },
@@ -7102,6 +7451,20 @@
           "source_revision": "TP3904202-P078-R0",
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed C2 pins 20/21 temperature sensor identity: p78 is a low-beam/both-foglights-on diagram. Matching references (C2) identify shared components or other terminals, not new evidence for this specific unresolved claim. Existing status and external evidence requirements retained.",
+          "evidence_locator": "printed p78 FG01–FG07 and market insets"
+        },
+        {
+          "source_page": 79,
+          "source_revision": "TP3904202-P079-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C2:8 only; no ECT20/21 identity.",
+          "evidence_locator": "printed p79 relevant physical illustration and terminal labels"
+        },
+        {
+          "source_page": 78,
+          "source_revision": "TP3904202-P078-R1",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Reviewed C2 pins 20/21 temperature sensor identity: p78 is a low-beam/both-foglights-on diagram. Matching references (C2) identify shared components or other terminals, not new evidence for this specific unresolved claim. Existing status and external evidence requirements retained. R1 inheritance: source comparison against fixed R0 confirms this claim's relevant observations unchanged; only 2/37 contact5 alias and profile classification corrected. R0 result remains historical, not a new independent measurement.",
           "evidence_locator": "printed p78 FG01–FG07 and market insets"
         }
       ],
@@ -7409,6 +7772,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed C2 starter, generator D+ and power amplifier routes: p78 is a low-beam/both-foglights-on diagram. Matching references (C2) identify shared components or other terminals, not new evidence for this specific unresolved claim. Existing status and external evidence requirements retained.",
           "evidence_locator": "printed p78 FG01–FG07 and market insets"
+        },
+        {
+          "source_page": 79,
+          "source_revision": "TP3904202-P079-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C2:8 only; no starter, D+ or power amplifier endpoints.",
+          "evidence_locator": "printed p79 relevant physical illustration and terminal labels"
+        },
+        {
+          "source_page": 78,
+          "source_revision": "TP3904202-P078-R1",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Reviewed C2 starter, generator D+ and power amplifier routes: p78 is a low-beam/both-foglights-on diagram. Matching references (C2) identify shared components or other terminals, not new evidence for this specific unresolved claim. Existing status and external evidence requirements retained. R1 inheritance: source comparison against fixed R0 confirms this claim's relevant observations unchanged; only 2/37 contact5 alias and profile classification corrected. R0 result remains historical, not a new independent measurement.",
+          "evidence_locator": "printed p78 FG01–FG07 and market insets"
         }
       ],
       "thematic_cross_audits": [
@@ -7705,6 +8082,20 @@
           "source_revision": "TP3904202-P078-R0",
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed C2 OBD A/B and ICM links: p78 is a low-beam/both-foglights-on diagram. Matching references (C2) identify shared components or other terminals, not new evidence for this specific unresolved claim. Existing status and external evidence requirements retained.",
+          "evidence_locator": "printed p78 FG01–FG07 and market insets"
+        },
+        {
+          "source_page": 79,
+          "source_revision": "TP3904202-P079-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C2:8 only; no OBD or ICM link evidence.",
+          "evidence_locator": "printed p79 relevant physical illustration and terminal labels"
+        },
+        {
+          "source_page": 78,
+          "source_revision": "TP3904202-P078-R1",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Reviewed C2 OBD A/B and ICM links: p78 is a low-beam/both-foglights-on diagram. Matching references (C2) identify shared components or other terminals, not new evidence for this specific unresolved claim. Existing status and external evidence requirements retained. R1 inheritance: source comparison against fixed R0 confirms this claim's relevant observations unchanged; only 2/37 contact5 alias and profile classification corrected. R0 result remains historical, not a new independent measurement.",
           "evidence_locator": "printed p78 FG01–FG07 and market insets"
         }
       ],
@@ -8006,6 +8397,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed C2 pins 32/33 turbo/other branch and fitted options: p78 is a low-beam/both-foglights-on diagram. Matching references (C2) identify shared components or other terminals, not new evidence for this specific unresolved claim. Existing status and external evidence requirements retained.",
           "evidence_locator": "printed p78 FG01–FG07 and market insets"
+        },
+        {
+          "source_page": 79,
+          "source_revision": "TP3904202-P079-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C2:8 only; no turbo pin32/33.",
+          "evidence_locator": "printed p79 relevant physical illustration and terminal labels"
+        },
+        {
+          "source_page": 78,
+          "source_revision": "TP3904202-P078-R1",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Reviewed C2 pins 32/33 turbo/other branch and fitted options: p78 is a low-beam/both-foglights-on diagram. Matching references (C2) identify shared components or other terminals, not new evidence for this specific unresolved claim. Existing status and external evidence requirements retained. R1 inheritance: source comparison against fixed R0 confirms this claim's relevant observations unchanged; only 2/37 contact5 alias and profile classification corrected. R0 result remains historical, not a new independent measurement.",
+          "evidence_locator": "printed p78 FG01–FG07 and market insets"
         }
       ]
     },
@@ -8267,6 +8672,22 @@
           "source_revision": "TP3904202-P078-R0",
           "outcome": "PARTIAL_EVIDENCE",
           "rationale": "C2:8 W-SB to 10/5:3 is documented, not measured physical orientation/continuity.",
+          "evidence_locator": "printed p78 FG05; p11 C2:8 row",
+          "origin_review_commit": "96e7ac5c18ba0e1ddbddfa88c6921a9d8b2c2413"
+        },
+        {
+          "source_page": 79,
+          "source_revision": "TP3904202-P079-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "8 W-SB indicated physically; no actual viewing orientation, continuity or cavity population verified.",
+          "evidence_locator": "printed p79 C2 panel",
+          "origin_review_commit": "92f5ca4782b64bb79a987a8dc3ef33ab745d1902"
+        },
+        {
+          "source_page": 78,
+          "source_revision": "TP3904202-P078-R1",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "C2:8 W-SB to 10/5:3 is documented, not measured physical orientation/continuity. R1 inheritance: source comparison against fixed R0 confirms this claim's relevant observations unchanged; only 2/37 contact5 alias and profile classification corrected. R0 result remains historical, not a new independent measurement.",
           "evidence_locator": "printed p78 FG05; p11 C2:8 row",
           "origin_review_commit": "96e7ac5c18ba0e1ddbddfa88c6921a9d8b2c2413"
         }
@@ -8535,6 +8956,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p78 C3:13 is unrelated to C3:7/9 RSR overlap; no conflict resolution.",
           "evidence_locator": "printed p78 FG01–FG07 and market insets"
+        },
+        {
+          "source_page": 79,
+          "source_revision": "TP3904202-P079-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C3:13 foglamp not RSR7/9; overlap unresolved.",
+          "evidence_locator": "printed p79 relevant physical illustration and terminal labels"
+        },
+        {
+          "source_page": 78,
+          "source_revision": "TP3904202-P078-R1",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p78 C3:13 is unrelated to C3:7/9 RSR overlap; no conflict resolution. R1 inheritance: source comparison against fixed R0 confirms this claim's relevant observations unchanged; only 2/37 contact5 alias and profile classification corrected. R0 result remains historical, not a new independent measurement.",
+          "evidence_locator": "printed p78 FG01–FG07 and market insets"
         }
       ],
       "thematic_cross_audits": [
@@ -8801,6 +9236,20 @@
           "source_revision": "TP3904202-P078-R0",
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed C3:6 and C3:24 LH12 diagnostic path vs coil15; C3:5/7 LH30 engine variant: p78 is a low-beam/both-foglights-on diagram. Matching references (C3) identify shared components or other terminals, not new evidence for this specific unresolved claim. Existing status and external evidence requirements retained.",
+          "evidence_locator": "printed p78 FG01–FG07 and market insets"
+        },
+        {
+          "source_page": 79,
+          "source_revision": "TP3904202-P079-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C3:13 not pins6,24,5,7; earlier OBD/coil/LH30 resolution unchanged.",
+          "evidence_locator": "printed p79 relevant physical illustration and terminal labels"
+        },
+        {
+          "source_page": 78,
+          "source_revision": "TP3904202-P078-R1",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Reviewed C3:6 and C3:24 LH12 diagnostic path vs coil15; C3:5/7 LH30 engine variant: p78 is a low-beam/both-foglights-on diagram. Matching references (C3) identify shared components or other terminals, not new evidence for this specific unresolved claim. Existing status and external evidence requirements retained. R1 inheritance: source comparison against fixed R0 confirms this claim's relevant observations unchanged; only 2/37 contact5 alias and profile classification corrected. R0 result remains historical, not a new independent measurement.",
           "evidence_locator": "printed p78 FG01–FG07 and market insets"
         }
       ],
@@ -9087,6 +9536,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed C3 pins 12 and 30 multiple wire color labels; national/engine conditions at 15/17: p78 is a low-beam/both-foglights-on diagram. Matching references (C3) identify shared components or other terminals, not new evidence for this specific unresolved claim. Existing status and external evidence requirements retained.",
           "evidence_locator": "printed p78 FG01–FG07 and market insets"
+        },
+        {
+          "source_page": 79,
+          "source_revision": "TP3904202-P079-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C3:13 only; no pins12/30 or option15/17.",
+          "evidence_locator": "printed p79 relevant physical illustration and terminal labels"
+        },
+        {
+          "source_page": 78,
+          "source_revision": "TP3904202-P078-R1",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Reviewed C3 pins 12 and 30 multiple wire color labels; national/engine conditions at 15/17: p78 is a low-beam/both-foglights-on diagram. Matching references (C3) identify shared components or other terminals, not new evidence for this specific unresolved claim. Existing status and external evidence requirements retained. R1 inheritance: source comparison against fixed R0 confirms this claim's relevant observations unchanged; only 2/37 contact5 alias and profile classification corrected. R0 result remains historical, not a new independent measurement.",
+          "evidence_locator": "printed p78 FG01–FG07 and market insets"
         }
       ]
     },
@@ -9320,6 +9783,22 @@
           "source_revision": "TP3904202-P078-R0",
           "outcome": "PARTIAL_EVIDENCE",
           "rationale": "C3:13 W-SB to 10/6:3 agrees with p12; physical orientation, continuity and loading remain open.",
+          "evidence_locator": "printed p78 FG05; p12 C3:13 row",
+          "origin_review_commit": "96e7ac5c18ba0e1ddbddfa88c6921a9d8b2c2413"
+        },
+        {
+          "source_page": 79,
+          "source_revision": "TP3904202-P079-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "13 W-SB indicated physically; no actual orientation, continuity or safe loading evidence.",
+          "evidence_locator": "printed p79 C3 panel",
+          "origin_review_commit": "e1f2277ce171d87fca12ac95c6b9288c02b87486"
+        },
+        {
+          "source_page": 78,
+          "source_revision": "TP3904202-P078-R1",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "C3:13 W-SB to 10/6:3 agrees with p12; physical orientation, continuity and loading remain open. R1 inheritance: source comparison against fixed R0 confirms this claim's relevant observations unchanged; only 2/37 contact5 alias and profile classification corrected. R0 result remains historical, not a new independent measurement.",
           "evidence_locator": "printed p78 FG05; p12 C3:13 row",
           "origin_review_commit": "96e7ac5c18ba0e1ddbddfa88c6921a9d8b2c2413"
         }
@@ -9614,6 +10093,20 @@
           "source_revision": "TP3904202-P078-R0",
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed C3 LH endpoints, IAC, MAF and HO2S heater shared context: p78 is a low-beam/both-foglights-on diagram. Matching references (C3) identify shared components or other terminals, not new evidence for this specific unresolved claim. Existing status and external evidence requirements retained.",
+          "evidence_locator": "printed p78 FG01–FG07 and market insets"
+        },
+        {
+          "source_page": 79,
+          "source_revision": "TP3904202-P079-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C3:13 foglight, no LH IAC/MAF/HO2S endpoints.",
+          "evidence_locator": "printed p79 relevant physical illustration and terminal labels"
+        },
+        {
+          "source_page": 78,
+          "source_revision": "TP3904202-P078-R1",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Reviewed C3 LH endpoints, IAC, MAF and HO2S heater shared context: p78 is a low-beam/both-foglights-on diagram. Matching references (C3) identify shared components or other terminals, not new evidence for this specific unresolved claim. Existing status and external evidence requirements retained. R1 inheritance: source comparison against fixed R0 confirms this claim's relevant observations unchanged; only 2/37 contact5 alias and profile classification corrected. R0 result remains historical, not a new independent measurement.",
           "evidence_locator": "printed p78 FG01–FG07 and market insets"
         }
       ]
@@ -10174,6 +10667,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No C51/C132 or EZK shield evidence.",
           "evidence_locator": "printed p77 31/10"
+        },
+        {
+          "source_page": 79,
+          "source_revision": "TP3904202-P079-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Body ground block illustrations do not identify C51/C132 engine/sensor shielding or ground conductors.",
+          "evidence_locator": "printed p79 relevant physical illustration and terminal labels"
         }
       ]
     },
@@ -11637,6 +12137,22 @@
           "rationale": "10/5:4 SB to 31/2 and 10/6:4 SB to 31/1 adds foglight-specific allocation; no change to RSR/fan/ABS variant or physical common impedance.",
           "evidence_locator": "printed p78 FG05",
           "origin_review_commit": "96e7ac5c18ba0e1ddbddfa88c6921a9d8b2c2413"
+        },
+        {
+          "source_page": 79,
+          "source_revision": "TP3904202-P079-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "10/5:4 SB to 31/2 and 10/6:4 SB to 31/1 drawn with physical ground blocks, no measured shared impedance or RSR/fan/ABS variant confirmation.",
+          "evidence_locator": "printed p79 front lamp ground panels",
+          "origin_review_commit": "bfe2797150696861889b6cd8e777b39aa7f478a1"
+        },
+        {
+          "source_page": 78,
+          "source_revision": "TP3904202-P078-R1",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "10/5:4 SB to 31/2 and 10/6:4 SB to 31/1 adds foglight-specific allocation; no change to RSR/fan/ABS variant or physical common impedance. R1 inheritance: source comparison against fixed R0 confirms this claim's relevant observations unchanged; only 2/37 contact5 alias and profile classification corrected. R0 result remains historical, not a new independent measurement.",
+          "evidence_locator": "printed p78 FG05",
+          "origin_review_commit": "96e7ac5c18ba0e1ddbddfa88c6921a9d8b2c2413"
         }
       ]
     },
@@ -11918,6 +12434,22 @@
           "rationale": "Sedan rear foglight grounds share 31/13 reference; estate drawing uses separate 31/11 and 31/12. No inference of primer pump conductor continuity.",
           "evidence_locator": "printed p78 FG06",
           "origin_review_commit": "96e7ac5c18ba0e1ddbddfa88c6921a9d8b2c2413"
+        },
+        {
+          "source_page": 79,
+          "source_revision": "TP3904202-P079-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "Sedan 31/13 location and estate 31/11 left,31/12 right separate; primer-pump conductor and body fitment not established.",
+          "evidence_locator": "printed p79 rear carrier/ground panels",
+          "origin_review_commit": "bfe2797150696861889b6cd8e777b39aa7f478a1"
+        },
+        {
+          "source_page": 78,
+          "source_revision": "TP3904202-P078-R1",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "Sedan rear foglight grounds share 31/13 reference; estate drawing uses separate 31/11 and 31/12. No inference of primer pump conductor continuity. R1 inheritance: source comparison against fixed R0 confirms this claim's relevant observations unchanged; only 2/37 contact5 alias and profile classification corrected. R0 result remains historical, not a new independent measurement.",
+          "evidence_locator": "printed p78 FG06",
+          "origin_review_commit": "96e7ac5c18ba0e1ddbddfa88c6921a9d8b2c2413"
         }
       ]
     },
@@ -12171,6 +12703,22 @@
           "rationale": "2/37,2/50,3/7 return and 10/89 D:3 use 31/31→31/10; shares documented main pump ground reference, not proven shared conductor or voltage drop.",
           "evidence_locator": "printed p78 FG04,FG06,FG07",
           "origin_review_commit": "96e7ac5c18ba0e1ddbddfa88c6921a9d8b2c2413"
+        },
+        {
+          "source_page": 79,
+          "source_revision": "TP3904202-P079-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "Physical multiple leads at 31/10 and 31/31 rail location corroborate earlier allocation; no identification of an individual common pump/foglight conductor or voltage drop.",
+          "evidence_locator": "printed p79 31/10 and distribution panels",
+          "origin_review_commit": "565bab827fad8e064435e06b6b3043563664b44c"
+        },
+        {
+          "source_page": 78,
+          "source_revision": "TP3904202-P078-R1",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "2/37,2/50,3/7 return and 10/89 D:3 use 31/31→31/10; shares documented main pump ground reference, not proven shared conductor or voltage drop. R1 inheritance: source comparison against fixed R0 confirms this claim's relevant observations unchanged; only 2/37 contact5 alias and profile classification corrected. R0 result remains historical, not a new independent measurement.",
+          "evidence_locator": "printed p78 FG04,FG06,FG07",
+          "origin_review_commit": "96e7ac5c18ba0e1ddbddfa88c6921a9d8b2c2413"
         }
       ]
     },
@@ -12349,6 +12897,22 @@
           "source_revision": "TP3904202-P078-R0",
           "outcome": "PARTIAL_EVIDENCE",
           "rationale": "Foglight sedan 31/13 versus estate 31/11 and 31/12 reinforces body-specific allocation; actual primer pump shared path not established.",
+          "evidence_locator": "printed p78 FG06",
+          "origin_review_commit": "96e7ac5c18ba0e1ddbddfa88c6921a9d8b2c2413"
+        },
+        {
+          "source_page": 79,
+          "source_revision": "TP3904202-P079-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "Rear ground locations corroborated for foglight bodies; primer-pump conductor impedance remains unverified.",
+          "evidence_locator": "printed p79 31/13 and estate carrier panels",
+          "origin_review_commit": "565bab827fad8e064435e06b6b3043563664b44c"
+        },
+        {
+          "source_page": 78,
+          "source_revision": "TP3904202-P078-R1",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "Foglight sedan 31/13 versus estate 31/11 and 31/12 reinforces body-specific allocation; actual primer pump shared path not established. R1 inheritance: source comparison against fixed R0 confirms this claim's relevant observations unchanged; only 2/37 contact5 alias and profile classification corrected. R0 result remains historical, not a new independent measurement.",
           "evidence_locator": "printed p78 FG06",
           "origin_review_commit": "96e7ac5c18ba0e1ddbddfa88c6921a9d8b2c2413"
         }
@@ -14097,6 +14661,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed C1:24 ground31/6 and conditioned speedometer E output vs raw sensor pair: p78 is a low-beam/both-foglights-on diagram. Matching references (C1) identify shared components or other terminals, not new evidence for this specific unresolved claim. Existing status and external evidence requirements retained.",
           "evidence_locator": "printed p78 FG01–FG07 and market insets"
+        },
+        {
+          "source_page": 79,
+          "source_revision": "TP3904202-P079-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C1:15 not C1:24 or speedometer signal; no cruise evidence.",
+          "evidence_locator": "printed p79 relevant physical illustration and terminal labels"
+        },
+        {
+          "source_page": 78,
+          "source_revision": "TP3904202-P078-R1",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Reviewed C1:24 ground31/6 and conditioned speedometer E output vs raw sensor pair: p78 is a low-beam/both-foglights-on diagram. Matching references (C1) identify shared components or other terminals, not new evidence for this specific unresolved claim. Existing status and external evidence requirements retained. R1 inheritance: source comparison against fixed R0 confirms this claim's relevant observations unchanged; only 2/37 contact5 alias and profile classification corrected. R0 result remains historical, not a new independent measurement.",
+          "evidence_locator": "printed p78 FG01–FG07 and market insets"
         }
       ],
       "thematic_cross_audits": [
@@ -14843,6 +15421,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed EZK5 permanent and EZK6 switched supply fuse ports, C2:9 alternatives, physical continuity and thresholds: p78 is a low-beam/both-foglights-on diagram. Matching references (C2) identify shared components or other terminals, not new evidence for this specific unresolved claim. Existing status and external evidence requirements retained.",
           "evidence_locator": "printed p78 FG01–FG07 and market insets"
+        },
+        {
+          "source_page": 79,
+          "source_revision": "TP3904202-P079-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C2:8 not EZK supply C2:9/28 or fuse terminals.",
+          "evidence_locator": "printed p79 relevant physical illustration and terminal labels"
+        },
+        {
+          "source_page": 78,
+          "source_revision": "TP3904202-P078-R1",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Reviewed EZK5 permanent and EZK6 switched supply fuse ports, C2:9 alternatives, physical continuity and thresholds: p78 is a low-beam/both-foglights-on diagram. Matching references (C2) identify shared components or other terminals, not new evidence for this specific unresolved claim. Existing status and external evidence requirements retained. R1 inheritance: source comparison against fixed R0 confirms this claim's relevant observations unchanged; only 2/37 contact5 alias and profile classification corrected. R0 result remains historical, not a new independent measurement.",
+          "evidence_locator": "printed p78 FG01–FG07 and market insets"
         }
       ],
       "thematic_cross_audits": [
@@ -15200,6 +15792,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed C2:32 BN illustrated without corresponding NA p34 route; exact profile and fitment: p78 is a low-beam/both-foglights-on diagram. Matching references (C2) identify shared components or other terminals, not new evidence for this specific unresolved claim. Existing status and external evidence requirements retained.",
           "evidence_locator": "printed p78 FG01–FG07 and market insets"
+        },
+        {
+          "source_page": 79,
+          "source_revision": "TP3904202-P079-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C2:8 not C2:32 BN alternative.",
+          "evidence_locator": "printed p79 relevant physical illustration and terminal labels"
+        },
+        {
+          "source_page": 78,
+          "source_revision": "TP3904202-P078-R1",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Reviewed C2:32 BN illustrated without corresponding NA p34 route; exact profile and fitment: p78 is a low-beam/both-foglights-on diagram. Matching references (C2) identify shared components or other terminals, not new evidence for this specific unresolved claim. Existing status and external evidence requirements retained. R1 inheritance: source comparison against fixed R0 confirms this claim's relevant observations unchanged; only 2/37 contact5 alias and profile classification corrected. R0 result remains historical, not a new independent measurement.",
+          "evidence_locator": "printed p78 FG01–FG07 and market insets"
         }
       ]
     },
@@ -15466,6 +16072,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed Turbo EZK5 C2:32 vs NA C2:9, F1 printed ports, actual supply and ground measurement: p78 is a low-beam/both-foglights-on diagram. Matching references (C2) identify shared components or other terminals, not new evidence for this specific unresolved claim. Existing status and external evidence requirements retained.",
           "evidence_locator": "printed p78 FG01–FG07 and market insets"
+        },
+        {
+          "source_page": 79,
+          "source_revision": "TP3904202-P079-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C2:8 not turbo EZK5 C2:32/NA C2:9 supply.",
+          "evidence_locator": "printed p79 relevant physical illustration and terminal labels"
+        },
+        {
+          "source_page": 78,
+          "source_revision": "TP3904202-P078-R1",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Reviewed Turbo EZK5 C2:32 vs NA C2:9, F1 printed ports, actual supply and ground measurement: p78 is a low-beam/both-foglights-on diagram. Matching references (C2) identify shared components or other terminals, not new evidence for this specific unresolved claim. Existing status and external evidence requirements retained. R1 inheritance: source comparison against fixed R0 confirms this claim's relevant observations unchanged; only 2/37 contact5 alias and profile classification corrected. R0 result remains historical, not a new independent measurement.",
+          "evidence_locator": "printed p78 FG01–FG07 and market insets"
         }
       ],
       "thematic_cross_audits": [
@@ -15699,6 +16319,20 @@
           "source_revision": "TP3904202-P078-R0",
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "5/1 C:14,D:3 identifies rear fog indicator only; no turbo tach A terminal data.",
+          "evidence_locator": "printed p78 FG01–FG07 and market insets"
+        },
+        {
+          "source_page": 79,
+          "source_revision": "TP3904202-P079-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No cluster or tach connector panel; C2:8 is foglight.",
+          "evidence_locator": "printed p79 relevant physical illustration and terminal labels"
+        },
+        {
+          "source_page": 78,
+          "source_revision": "TP3904202-P078-R1",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "5/1 C:14,D:3 identifies rear fog indicator only; no turbo tach A terminal data. R1 inheritance: source comparison against fixed R0 confirms this claim's relevant observations unchanged; only 2/37 contact5 alias and profile classification corrected. R0 result remains historical, not a new independent measurement.",
           "evidence_locator": "printed p78 FG01–FG07 and market insets"
         }
       ]
@@ -15988,6 +16622,13 @@
           "source_revision": "TP3904202-P078-R0",
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "15/1 supplies depicted lighting branches but alternator/starter B+ cable route and loaded drop are not measured or newly depicted.",
+          "evidence_locator": "printed p78 FG01–FG07 and market insets"
+        },
+        {
+          "source_page": 78,
+          "source_revision": "TP3904202-P078-R1",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "15/1 supplies depicted lighting branches but alternator/starter B+ cable route and loaded drop are not measured or newly depicted. R1 inheritance: source comparison against fixed R0 confirms this claim's relevant observations unchanged; only 2/37 contact5 alias and profile classification corrected. R0 result remains historical, not a new independent measurement.",
           "evidence_locator": "printed p78 FG01–FG07 and market insets"
         }
       ]
@@ -16323,6 +16964,20 @@
           "source_revision": "TP3904202-P078-R0",
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed Alternator physical label association, actual terminal orientation and fitted hardware; no D24TIC cross-profile mapping: p78 is a low-beam/both-foglights-on diagram. Matching references (C2) identify shared components or other terminals, not new evidence for this specific unresolved claim. Existing status and external evidence requirements retained.",
+          "evidence_locator": "printed p78 FG01–FG07 and market insets"
+        },
+        {
+          "source_page": 79,
+          "source_revision": "TP3904202-P079-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No alternator terminal label or D24 profile; C2:8 is lighting.",
+          "evidence_locator": "printed p79 relevant physical illustration and terminal labels"
+        },
+        {
+          "source_page": 78,
+          "source_revision": "TP3904202-P078-R1",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Reviewed Alternator physical label association, actual terminal orientation and fitted hardware; no D24TIC cross-profile mapping: p78 is a low-beam/both-foglights-on diagram. Matching references (C2) identify shared components or other terminals, not new evidence for this specific unresolved claim. Existing status and external evidence requirements retained. R1 inheritance: source comparison against fixed R0 confirms this claim's relevant observations unchanged; only 2/37 contact5 alias and profile classification corrected. R0 result remains historical, not a new independent measurement.",
           "evidence_locator": "printed p78 FG01–FG07 and market insets"
         }
       ]
@@ -16718,6 +17373,22 @@
           "rationale": "p78 illustrates 3/5 low beam, 3/2:4 Y-W via 16/1:6 and 3/2:5 reference at low-beam junction; one operating state only.",
           "evidence_locator": "printed p78 FG01,FG02; caption",
           "origin_review_commit": "96e7ac5c18ba0e1ddbddfa88c6921a9d8b2c2413"
+        },
+        {
+          "source_page": 79,
+          "source_revision": "TP3904202-P079-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "Stalk physical 56a/2 BL,56b/1 Y-W,56/7 Y,30/6 R. Main switch duplicate raw 4 labels conflict with p78 4/5 distinction; full contact matrix not established.",
+          "evidence_locator": "printed p79 3/2,3/5 panels",
+          "origin_review_commit": "7cd9ca169cc327ecdf1cefac9934b644ebef5542"
+        },
+        {
+          "source_page": 78,
+          "source_revision": "TP3904202-P078-R1",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "p78 illustrates 3/5 low beam, 3/2:4 Y-W via 16/1:6 and 3/2:5 reference at low-beam junction; one operating state only. R1 inheritance: source comparison against fixed R0 confirms this claim's relevant observations unchanged; only 2/37 contact5 alias and profile classification corrected. R0 result remains historical, not a new independent measurement.",
+          "evidence_locator": "printed p78 FG01,FG02; caption",
+          "origin_review_commit": "96e7ac5c18ba0e1ddbddfa88c6921a9d8b2c2413"
         }
       ]
     },
@@ -16972,6 +17643,22 @@
           "rationale": "2/37:5/87a Y is drawn toward 3/5:56 in this circuit, distinct from p60 parking-light output; 2/50:5 no external lead in p78. No physical cavity/rating inference.",
           "evidence_locator": "printed p78 FG01,FG02",
           "origin_review_commit": "96e7ac5c18ba0e1ddbddfa88c6921a9d8b2c2413"
+        },
+        {
+          "source_page": 79,
+          "source_revision": "TP3904202-P079-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "p78 2/37:5 raw DIN 87b (not 87a), dual NO as p46/47. p79 2/49:5/87a distinct. Earlier p78 audit's 87a is superseded; actual relay ratings and fitted contact/suppression unverified.",
+          "evidence_locator": "printed p79 distribution; p78 12x relay crop",
+          "origin_review_commit": "7cd9ca169cc327ecdf1cefac9934b644ebef5542"
+        },
+        {
+          "source_page": 78,
+          "source_revision": "TP3904202-P078-R1",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "R1 corrects p78 2/37:5/87b Y toward 3/5:56; p47/49 corroborate 87b and p78 crop shows two NO outputs. 2/50:5/87a no external lead in this view. No physical rating/timing inferred. R0 audit retained verbatim in history; R1 independently re-evaluates the affected claim.",
+          "evidence_locator": "printed p78 FG01–FG04, R1 correction; p7 and p47/49 original comparison as applicable",
+          "origin_review_commit": "7cd9ca169cc327ecdf1cefac9934b644ebef5542"
         }
       ]
     },
@@ -17162,6 +17849,21 @@
           "rationale": "p78 retains 7/75 low-beam winding paths to F19/20 and off-page lamps; no threshold or measured current.",
           "evidence_locator": "printed p78 FG02",
           "origin_review_commit": "96e7ac5c18ba0e1ddbddfa88c6921a9d8b2c2413"
+        },
+        {
+          "source_page": 79,
+          "source_revision": "TP3904202-P079-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "7/75 location shown, no low-beam winding terminals or ratings/thresholds.",
+          "evidence_locator": "printed p79 relevant physical illustration and terminal labels"
+        },
+        {
+          "source_page": 78,
+          "source_revision": "TP3904202-P078-R1",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "p78 retains 7/75 low-beam winding paths to F19/20 and off-page lamps; no threshold or measured current. R1 inheritance: source comparison against fixed R0 confirms this claim's relevant observations unchanged; only 2/37 contact5 alias and profile classification corrected. R0 result remains historical, not a new independent measurement.",
+          "evidence_locator": "printed p78 FG02",
+          "origin_review_commit": "96e7ac5c18ba0e1ddbddfa88c6921a9d8b2c2413"
         }
       ]
     },
@@ -17349,6 +18051,22 @@
           "rationale": "Foglamp specific front 31/1,31/2 and central 31/10 references mapped; no shared-conductor impedance or causal link with engine stall.",
           "evidence_locator": "printed p78 FG04–FG07",
           "origin_review_commit": "96e7ac5c18ba0e1ddbddfa88c6921a9d8b2c2413"
+        },
+        {
+          "source_page": 79,
+          "source_revision": "TP3904202-P079-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "Physical 31/1,31/2,31/10 and 31/31 locations illustrated; no actual shared impedance or stall causality.",
+          "evidence_locator": "printed p79 front ground and central distribution panels",
+          "origin_review_commit": "7cd9ca169cc327ecdf1cefac9934b644ebef5542"
+        },
+        {
+          "source_page": 78,
+          "source_revision": "TP3904202-P078-R1",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "Foglamp specific front 31/1,31/2 and central 31/10 references mapped; no shared-conductor impedance or causal link with engine stall. R1 inheritance: source comparison against fixed R0 confirms this claim's relevant observations unchanged; only 2/37 contact5 alias and profile classification corrected. R0 result remains historical, not a new independent measurement.",
+          "evidence_locator": "printed p78 FG04–FG07",
+          "origin_review_commit": "96e7ac5c18ba0e1ddbddfa88c6921a9d8b2c2413"
         }
       ]
     },
@@ -17527,6 +18245,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p78 is a different function diagram; it cannot independently establish exhaustive p46 segment coverage.",
           "evidence_locator": "printed p78 FG01–FG07 and market insets"
+        },
+        {
+          "source_page": 79,
+          "source_revision": "TP3904202-P079-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Different physical companion; no independent exhaustive p46 segment audit.",
+          "evidence_locator": "printed p79 relevant physical illustration and terminal labels"
+        },
+        {
+          "source_page": 78,
+          "source_revision": "TP3904202-P078-R1",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p78 is a different function diagram; it cannot independently establish exhaustive p46 segment coverage. R1 inheritance: source comparison against fixed R0 confirms this claim's relevant observations unchanged; only 2/37 contact5 alias and profile classification corrected. R0 result remains historical, not a new independent measurement.",
+          "evidence_locator": "printed p78 FG01–FG07 and market insets"
         }
       ]
     },
@@ -17698,6 +18430,21 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p78 function drawing supplies no fitted relay part number or cavity viewing orientation; lookahead p79 conflict not resolved.",
           "evidence_locator": "printed p78 FG01–FG07 and market insets"
+        },
+        {
+          "source_page": 79,
+          "source_revision": "TP3904202-P079-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "Foglight cavities8/13 shown separately from headlamp branches; p79 no 2/37 terminal table or actual viewing-side/fitment evidence. p78 source 87b agrees with p47, not 87a; p79 adds distinct 2/34 and 2/49 profile evidence.",
+          "evidence_locator": "printed p79 distribution, C2/C3, 3/5 panels",
+          "origin_review_commit": "163ca040ea464de517be60ca8245efb5bb492320"
+        },
+        {
+          "source_page": 78,
+          "source_revision": "TP3904202-P078-R1",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p78 function drawing supplies no fitted relay part number or cavity viewing orientation; lookahead p79 conflict not resolved. R1 inheritance: source comparison against fixed R0 confirms this claim's relevant observations unchanged; only 2/37 contact5 alias and profile classification corrected. R0 result remains historical, not a new independent measurement.",
+          "evidence_locator": "printed p78 FG01–FG07 and market insets"
         }
       ],
       "owner_annotations": [
@@ -17861,6 +18608,22 @@
           "rationale": "F25 and 15I shown with regional insets; p5 assigns Nordic/NL/B disconnectable low beam. Not evidence of exact installed market or contact matrix.",
           "evidence_locator": "printed p78 FG01; p4/p5",
           "origin_review_commit": "96e7ac5c18ba0e1ddbddfa88c6921a9d8b2c2413"
+        },
+        {
+          "source_page": 79,
+          "source_revision": "TP3904202-P079-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "p79 includes 11/25 and 3/2:2 BL-Y, unlike p49 :2 GR-R; no inference that this is the Nordic automatic-low-beam feed or fitted profile.",
+          "evidence_locator": "printed p79 distribution and 3/2 panels, p49 comparison",
+          "origin_review_commit": "7fb6bbf33428c1f42605bcd5429ab1f3c8360f58"
+        },
+        {
+          "source_page": 78,
+          "source_revision": "TP3904202-P078-R1",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "F25 and 15I shown with regional insets; p5 assigns Nordic/NL/B disconnectable low beam. Not evidence of exact installed market or contact matrix. R1 inheritance: source comparison against fixed R0 confirms this claim's relevant observations unchanged; only 2/37 contact5 alias and profile classification corrected. R0 result remains historical, not a new independent measurement.",
+          "evidence_locator": "printed p78 FG01; p4/p5",
+          "origin_review_commit": "96e7ac5c18ba0e1ddbddfa88c6921a9d8b2c2413"
         }
       ],
       "owner_annotations": [
@@ -18020,6 +18783,22 @@
           "source_revision": "TP3904202-P078-R0",
           "outcome": "PARTIAL_EVIDENCE",
           "rationale": "Explicit low-beam/both-foglights state offers additional documentary context; no complete switch states or internal 16/1 continuity inferred.",
+          "evidence_locator": "printed p78 FG01,FG02; caption",
+          "origin_review_commit": "96e7ac5c18ba0e1ddbddfa88c6921a9d8b2c2413"
+        },
+        {
+          "source_page": 79,
+          "source_revision": "TP3904202-P079-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "p79 raw 4 twice versus p49 distinct 4 and 5; :2 BL-Y versus p49 GR-R. Physical lead contrast, no full switch matrix or internal 16/1 path.",
+          "evidence_locator": "printed p79 3/2 panel and p49 original",
+          "origin_review_commit": "7fb6bbf33428c1f42605bcd5429ab1f3c8360f58"
+        },
+        {
+          "source_page": 78,
+          "source_revision": "TP3904202-P078-R1",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "Explicit low-beam/both-foglights state offers additional documentary context; no complete switch states or internal 16/1 continuity inferred. R1 inheritance: source comparison against fixed R0 confirms this claim's relevant observations unchanged; only 2/37 contact5 alias and profile classification corrected. R0 result remains historical, not a new independent measurement.",
           "evidence_locator": "printed p78 FG01,FG02; caption",
           "origin_review_commit": "96e7ac5c18ba0e1ddbddfa88c6921a9d8b2c2413"
         }
@@ -18261,6 +19040,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p78 does not provide independent exhaustive p48 segment audit or physical load/geometry measurements.",
           "evidence_locator": "printed p78 FG01–FG07 and market insets"
+        },
+        {
+          "source_page": 79,
+          "source_revision": "TP3904202-P079-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "7/75 and relays located only; no exhaustive p48 wiring coverage or electrical measurements.",
+          "evidence_locator": "printed p79 relevant physical illustration and terminal labels"
+        },
+        {
+          "source_page": 78,
+          "source_revision": "TP3904202-P078-R1",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p78 does not provide independent exhaustive p48 segment audit or physical load/geometry measurements. R1 inheritance: source comparison against fixed R0 confirms this claim's relevant observations unchanged; only 2/37 contact5 alias and profile classification corrected. R0 result remains historical, not a new independent measurement.",
+          "evidence_locator": "printed p78 FG01–FG07 and market insets"
         }
       ]
     },
@@ -18396,6 +19189,21 @@
           "source_revision": "TP3904202-P078-R0",
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed Regional light-switch six labeled terminals and two Y-W leads at5; actual connector orientation, cavity population and fitment: p78 is a low-beam/both-foglights-on diagram. Matching references (3/2) identify shared components or other terminals, not new evidence for this specific unresolved claim. Existing status and external evidence requirements retained.",
+          "evidence_locator": "printed p78 FG01–FG07 and market insets"
+        },
+        {
+          "source_page": 79,
+          "source_revision": "TP3904202-P079-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "p49 explicitly 5 Y-W,Y-W and 4 Y-W; p79 prints 4 twice at separate positions; p49 pin2 GR-R vs p79 BL-Y. Keep source raw and variant differences; do not silently substitute 5 for p79 printed 4.",
+          "evidence_locator": "printed p79 p49 original and p79 9x switch crop",
+          "origin_review_commit": "a9913ae61ad1a5c3054fdf511cb6867f4261f623"
+        },
+        {
+          "source_page": 78,
+          "source_revision": "TP3904202-P078-R1",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Reviewed Regional light-switch six labeled terminals and two Y-W leads at5; actual connector orientation, cavity population and fitment: p78 is a low-beam/both-foglights-on diagram. Matching references (3/2) identify shared components or other terminals, not new evidence for this specific unresolved claim. Existing status and external evidence requirements retained. R1 inheritance: source comparison against fixed R0 confirms this claim's relevant observations unchanged; only 2/37 contact5 alias and profile classification corrected. R0 result remains historical, not a new independent measurement.",
           "evidence_locator": "printed p78 FG01–FG07 and market insets"
         }
       ]
@@ -18533,6 +19341,20 @@
           "source_revision": "TP3904202-P078-R0",
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed UK 3/2:4→2/37:86 and stalk56b→7/75 direct; full internal contact matrix and actual market fitment: p78 is a low-beam/both-foglights-on diagram. Matching references (3/2, 3/5, 2/37) identify shared components or other terminals, not new evidence for this specific unresolved claim. Existing status and external evidence requirements retained.",
+          "evidence_locator": "printed p78 FG01–FG07 and market insets"
+        },
+        {
+          "source_page": 79,
+          "source_revision": "TP3904202-P079-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No GB-specific state or interconnect drawn on p79; p79 duplicate switch labels cannot settle UK matrix.",
+          "evidence_locator": "printed p79 relevant physical illustration and terminal labels"
+        },
+        {
+          "source_page": 78,
+          "source_revision": "TP3904202-P078-R1",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Reviewed UK 3/2:4→2/37:86 and stalk56b→7/75 direct; full internal contact matrix and actual market fitment: p78 is a low-beam/both-foglights-on diagram. Matching references (3/2, 3/5, 2/37) identify shared components or other terminals, not new evidence for this specific unresolved claim. Existing status and external evidence requirements retained. R1 inheritance: source comparison against fixed R0 confirms this claim's relevant observations unchanged; only 2/37 contact5 alias and profile classification corrected. R0 result remains historical, not a new independent measurement.",
           "evidence_locator": "printed p78 FG01–FG07 and market insets"
         }
       ],
@@ -18678,6 +19500,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "GB switch inset does not explicitly assign the drawn F25 to UK vehicle; p50 omission is not resolved.",
           "evidence_locator": "printed p78 FG01–FG07 and market insets"
+        },
+        {
+          "source_page": 79,
+          "source_revision": "TP3904202-P079-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "11/25 location without market-specific connection cannot settle p50 UK F25 absence.",
+          "evidence_locator": "printed p79 relevant physical illustration and terminal labels"
+        },
+        {
+          "source_page": 78,
+          "source_revision": "TP3904202-P078-R1",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "GB switch inset does not explicitly assign the drawn F25 to UK vehicle; p50 omission is not resolved. R1 inheritance: source comparison against fixed R0 confirms this claim's relevant observations unchanged; only 2/37 contact5 alias and profile classification corrected. R0 result remains historical, not a new independent measurement.",
+          "evidence_locator": "printed p78 FG01–FG07 and market insets"
         }
       ]
     },
@@ -18822,6 +19658,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed Independent exhaustive UK wiring segment audit and electrical load specifications: p78 is a low-beam/both-foglights-on diagram. Matching references (7/75, 2/50) identify shared components or other terminals, not new evidence for this specific unresolved claim. Existing status and external evidence requirements retained.",
           "evidence_locator": "printed p78 FG01–FG07 and market insets"
+        },
+        {
+          "source_page": 79,
+          "source_revision": "TP3904202-P079-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No exhaustive UK schematic coverage or load specification.",
+          "evidence_locator": "printed p79 relevant physical illustration and terminal labels"
+        },
+        {
+          "source_page": 78,
+          "source_revision": "TP3904202-P078-R1",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Reviewed Independent exhaustive UK wiring segment audit and electrical load specifications: p78 is a low-beam/both-foglights-on diagram. Matching references (7/75, 2/50) identify shared components or other terminals, not new evidence for this specific unresolved claim. Existing status and external evidence requirements retained. R1 inheritance: source comparison against fixed R0 confirms this claim's relevant observations unchanged; only 2/37 contact5 alias and profile classification corrected. R0 result remains historical, not a new independent measurement.",
+          "evidence_locator": "printed p78 FG01–FG07 and market insets"
         }
       ]
     },
@@ -18944,6 +19794,20 @@
           "source_revision": "TP3904202-P078-R0",
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed UK physical connector orientation and installed relay/switch/fuse part numbers: p78 is a low-beam/both-foglights-on diagram. Matching references (3/2, 2/37, 2/50) identify shared components or other terminals, not new evidence for this specific unresolved claim. Existing status and external evidence requirements retained.",
+          "evidence_locator": "printed p78 FG01–FG07 and market insets"
+        },
+        {
+          "source_page": 79,
+          "source_revision": "TP3904202-P079-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Generic physical illustration, no installed UK relay/fuse part number or viewing side.",
+          "evidence_locator": "printed p79 relevant physical illustration and terminal labels"
+        },
+        {
+          "source_page": 78,
+          "source_revision": "TP3904202-P078-R1",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Reviewed UK physical connector orientation and installed relay/switch/fuse part numbers: p78 is a low-beam/both-foglights-on diagram. Matching references (3/2, 2/37, 2/50) identify shared components or other terminals, not new evidence for this specific unresolved claim. Existing status and external evidence requirements retained. R1 inheritance: source comparison against fixed R0 confirms this claim's relevant observations unchanged; only 2/37 contact5 alias and profile classification corrected. R0 result remains historical, not a new independent measurement.",
           "evidence_locator": "printed p78 FG01–FG07 and market insets"
         }
       ]
@@ -19068,6 +19932,20 @@
           "source_revision": "TP3904202-P078-R0",
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p78 GB inset is not a DIM-DIP regulator depiction; no 2/3 fitment/coexistence evidence.",
+          "evidence_locator": "printed p78 FG01–FG07 and market insets"
+        },
+        {
+          "source_page": 79,
+          "source_revision": "TP3904202-P079-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No 2/3 DIM-DIP regulator panel or GB variant fitment; 3/2 labels differ but not proof of UK circuit.",
+          "evidence_locator": "printed p79 relevant physical illustration and terminal labels"
+        },
+        {
+          "source_page": 78,
+          "source_revision": "TP3904202-P078-R1",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p78 GB inset is not a DIM-DIP regulator depiction; no 2/3 fitment/coexistence evidence. R1 inheritance: source comparison against fixed R0 confirms this claim's relevant observations unchanged; only 2/37 contact5 alias and profile classification corrected. R0 result remains historical, not a new independent measurement.",
           "evidence_locator": "printed p78 FG01–FG07 and market insets"
         }
       ],
@@ -19248,6 +20126,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed Independent exhaustive p52 segment audit and regulator/monitor/fuse/ground physical measurements: p78 is a low-beam/both-foglights-on diagram. Matching references (7/75) identify shared components or other terminals, not new evidence for this specific unresolved claim. Existing status and external evidence requirements retained.",
           "evidence_locator": "printed p78 FG01–FG07 and market insets"
+        },
+        {
+          "source_page": 79,
+          "source_revision": "TP3904202-P079-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No DIM-DIP segment diagram or measured regulator/monitor limits.",
+          "evidence_locator": "printed p79 relevant physical illustration and terminal labels"
+        },
+        {
+          "source_page": 78,
+          "source_revision": "TP3904202-P078-R1",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Reviewed Independent exhaustive p52 segment audit and regulator/monitor/fuse/ground physical measurements: p78 is a low-beam/both-foglights-on diagram. Matching references (7/75) identify shared components or other terminals, not new evidence for this specific unresolved claim. Existing status and external evidence requirements retained. R1 inheritance: source comparison against fixed R0 confirms this claim's relevant observations unchanged; only 2/37 contact5 alias and profile classification corrected. R0 result remains historical, not a new independent measurement.",
+          "evidence_locator": "printed p78 FG01–FG07 and market insets"
         }
       ]
     },
@@ -19358,6 +20250,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed DIM-DIP regulator and switch physical connector orientation, actual cavity population, part numbers and routing: p78 is a low-beam/both-foglights-on diagram. Matching references (3/2) identify shared components or other terminals, not new evidence for this specific unresolved claim. Existing status and external evidence requirements retained.",
           "evidence_locator": "printed p78 FG01–FG07 and market insets"
+        },
+        {
+          "source_page": 79,
+          "source_revision": "TP3904202-P079-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No DIM-DIP physical regulator or GB connector fitment.",
+          "evidence_locator": "printed p79 relevant physical illustration and terminal labels"
+        },
+        {
+          "source_page": 78,
+          "source_revision": "TP3904202-P078-R1",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Reviewed DIM-DIP regulator and switch physical connector orientation, actual cavity population, part numbers and routing: p78 is a low-beam/both-foglights-on diagram. Matching references (3/2) identify shared components or other terminals, not new evidence for this specific unresolved claim. Existing status and external evidence requirements retained. R1 inheritance: source comparison against fixed R0 confirms this claim's relevant observations unchanged; only 2/37 contact5 alias and profile classification corrected. R0 result remains historical, not a new independent measurement.",
+          "evidence_locator": "printed p78 FG01–FG07 and market insets"
         }
       ]
     },
@@ -19428,6 +20334,20 @@
           "source_revision": "TP3904202-P078-R0",
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed USA direct 56a BL-W high-beam load feed vs European 2/50 coil command; actual market/stalk rating and installed profile: p78 is a low-beam/both-foglights-on diagram. Matching references (3/5, 2/50, 56a) identify shared components or other terminals, not new evidence for this specific unresolved claim. Existing status and external evidence requirements retained.",
+          "evidence_locator": "printed p78 FG01–FG07 and market insets"
+        },
+        {
+          "source_page": 79,
+          "source_revision": "TP3904202-P079-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "3/5 BL and 2/50 location belong to p79 foglight physical illustration; no USA direct high-beam path proof.",
+          "evidence_locator": "printed p79 relevant physical illustration and terminal labels"
+        },
+        {
+          "source_page": 78,
+          "source_revision": "TP3904202-P078-R1",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Reviewed USA direct 56a BL-W high-beam load feed vs European 2/50 coil command; actual market/stalk rating and installed profile: p78 is a low-beam/both-foglights-on diagram. Matching references (3/5, 2/50, 56a) identify shared components or other terminals, not new evidence for this specific unresolved claim. Existing status and external evidence requirements retained. R1 inheritance: source comparison against fixed R0 confirms this claim's relevant observations unchanged; only 2/37 contact5 alias and profile classification corrected. R0 result remains historical, not a new independent measurement.",
           "evidence_locator": "printed p78 FG01–FG07 and market insets"
         }
       ],
@@ -19547,6 +20467,20 @@
           "source_revision": "TP3904202-P078-R0",
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed USA 3/2:5 and 16/1:6 bridge/reference physical continuity and full switch contact matrix: p78 is a low-beam/both-foglights-on diagram. Matching references (3/2, 16/1, 3/5) identify shared components or other terminals, not new evidence for this specific unresolved claim. Existing status and external evidence requirements retained.",
+          "evidence_locator": "printed p78 FG01–FG07 and market insets"
+        },
+        {
+          "source_page": 79,
+          "source_revision": "TP3904202-P079-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "3/2 duplicate 4 and 3/5 leads do not settle USA-specific terminal5/16/1 bridge.",
+          "evidence_locator": "printed p79 relevant physical illustration and terminal labels"
+        },
+        {
+          "source_page": 78,
+          "source_revision": "TP3904202-P078-R1",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Reviewed USA 3/2:5 and 16/1:6 bridge/reference physical continuity and full switch contact matrix: p78 is a low-beam/both-foglights-on diagram. Matching references (3/2, 16/1, 3/5) identify shared components or other terminals, not new evidence for this specific unresolved claim. Existing status and external evidence requirements retained. R1 inheritance: source comparison against fixed R0 confirms this claim's relevant observations unchanged; only 2/37 contact5 alias and profile classification corrected. R0 result remains historical, not a new independent measurement.",
           "evidence_locator": "printed p78 FG01–FG07 and market insets"
         }
       ],
@@ -19681,6 +20615,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed USA lamp three-terminal ground3 vs European ground4, F17 socket taps, monitor thresholds and independent segment audit: p78 is a low-beam/both-foglights-on diagram. Matching references (7/75, 31/1, 31/2) identify shared components or other terminals, not new evidence for this specific unresolved claim. Existing status and external evidence requirements retained.",
           "evidence_locator": "printed p78 FG01–FG07 and market insets"
+        },
+        {
+          "source_page": 79,
+          "source_revision": "TP3904202-P079-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Foglight lamp ground4 is not USA headlamp ground3; no F17 taps or monitor ratings.",
+          "evidence_locator": "printed p79 relevant physical illustration and terminal labels"
+        },
+        {
+          "source_page": 78,
+          "source_revision": "TP3904202-P078-R1",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Reviewed USA lamp three-terminal ground3 vs European ground4, F17 socket taps, monitor thresholds and independent segment audit: p78 is a low-beam/both-foglights-on diagram. Matching references (7/75, 31/1, 31/2) identify shared components or other terminals, not new evidence for this specific unresolved claim. Existing status and external evidence requirements retained. R1 inheritance: source comparison against fixed R0 confirms this claim's relevant observations unchanged; only 2/37 contact5 alias and profile classification corrected. R0 result remains historical, not a new independent measurement.",
+          "evidence_locator": "printed p78 FG01–FG07 and market insets"
         }
       ],
       "owner_annotations": [
@@ -19801,6 +20749,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed USA fitted lamp, stalk and relay part numbers, physical connector viewing side and harness routing: p78 is a low-beam/both-foglights-on diagram. Matching references (3/5, 3/2, C2, C3) identify shared components or other terminals, not new evidence for this specific unresolved claim. Existing status and external evidence requirements retained.",
           "evidence_locator": "printed p78 FG01–FG07 and market insets"
+        },
+        {
+          "source_page": 79,
+          "source_revision": "TP3904202-P079-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No verified USA installed parts, actual cavity orientation or harness routing.",
+          "evidence_locator": "printed p79 relevant physical illustration and terminal labels"
+        },
+        {
+          "source_page": 78,
+          "source_revision": "TP3904202-P078-R1",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Reviewed USA fitted lamp, stalk and relay part numbers, physical connector viewing side and harness routing: p78 is a low-beam/both-foglights-on diagram. Matching references (3/5, 3/2, C2, C3) identify shared components or other terminals, not new evidence for this specific unresolved claim. Existing status and external evidence requirements retained. R1 inheritance: source comparison against fixed R0 confirms this claim's relevant observations unchanged; only 2/37 contact5 alias and profile classification corrected. R0 result remains historical, not a new independent measurement.",
+          "evidence_locator": "printed p78 FG01–FG07 and market insets"
         }
       ],
       "owner_annotations": [
@@ -19908,6 +20870,20 @@
           "source_revision": "TP3904202-P078-R0",
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p78 caption low beam plus foglights on is not the Canada ignition II automatic-low-beam test; no Canadian matrix.",
+          "evidence_locator": "printed p78 FG01–FG07 and market insets"
+        },
+        {
+          "source_page": 79,
+          "source_revision": "TP3904202-P079-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No Canadian automatic low-beam ignition II state; double Y-W printed at raw4 in p79, not confirmed Canada5.",
+          "evidence_locator": "printed p79 relevant physical illustration and terminal labels"
+        },
+        {
+          "source_page": 78,
+          "source_revision": "TP3904202-P078-R1",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p78 caption low beam plus foglights on is not the Canada ignition II automatic-low-beam test; no Canadian matrix. R1 inheritance: source comparison against fixed R0 confirms this claim's relevant observations unchanged; only 2/37 contact5 alias and profile classification corrected. R0 result remains historical, not a new independent measurement.",
           "evidence_locator": "printed p78 FG01–FG07 and market insets"
         }
       ],
@@ -20042,6 +21018,20 @@
           "source_revision": "TP3904202-P078-R0",
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed Canada direct high-beam load path, 2/37 coil state during automatic low beam, stalk rating, fuse/monitor electrical behavior: p78 is a low-beam/both-foglights-on diagram. Matching references (2/37, 3/5, 7/75) identify shared components or other terminals, not new evidence for this specific unresolved claim. Existing status and external evidence requirements retained.",
+          "evidence_locator": "printed p78 FG01–FG07 and market insets"
+        },
+        {
+          "source_page": 79,
+          "source_revision": "TP3904202-P079-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "2/37/7/75 locations and stalk labels are not a Canadian direct high-beam function diagram.",
+          "evidence_locator": "printed p79 relevant physical illustration and terminal labels"
+        },
+        {
+          "source_page": 78,
+          "source_revision": "TP3904202-P078-R1",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Reviewed Canada direct high-beam load path, 2/37 coil state during automatic low beam, stalk rating, fuse/monitor electrical behavior: p78 is a low-beam/both-foglights-on diagram. Matching references (2/37, 3/5, 7/75) identify shared components or other terminals, not new evidence for this specific unresolved claim. Existing status and external evidence requirements retained. R1 inheritance: source comparison against fixed R0 confirms this claim's relevant observations unchanged; only 2/37 contact5 alias and profile classification corrected. R0 result remains historical, not a new independent measurement.",
           "evidence_locator": "printed p78 FG01–FG07 and market insets"
         }
       ],
@@ -20183,6 +21173,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed Independent complete Canadian segment audit and safe non-invasive input design; physical ground and socket mapping: p78 is a low-beam/both-foglights-on diagram. Matching references (31/1, 31/2, 31/10, 7/75) identify shared components or other terminals, not new evidence for this specific unresolved claim. Existing status and external evidence requirements retained.",
           "evidence_locator": "printed p78 FG01–FG07 and market insets"
+        },
+        {
+          "source_page": 79,
+          "source_revision": "TP3904202-P079-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Physical ground locations do not establish Canadian segment coverage or safe input limits.",
+          "evidence_locator": "printed p79 relevant physical illustration and terminal labels"
+        },
+        {
+          "source_page": 78,
+          "source_revision": "TP3904202-P078-R1",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Reviewed Independent complete Canadian segment audit and safe non-invasive input design; physical ground and socket mapping: p78 is a low-beam/both-foglights-on diagram. Matching references (31/1, 31/2, 31/10, 7/75) identify shared components or other terminals, not new evidence for this specific unresolved claim. Existing status and external evidence requirements retained. R1 inheritance: source comparison against fixed R0 confirms this claim's relevant observations unchanged; only 2/37 contact5 alias and profile classification corrected. R0 result remains historical, not a new independent measurement.",
+          "evidence_locator": "printed p78 FG01–FG07 and market insets"
         }
       ]
     },
@@ -20284,6 +21288,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed Canada actual switch five labeled positions/six leads, housing orientation, part numbers and harness routing: p78 is a low-beam/both-foglights-on diagram. Matching references (3/2, 3/5, C2, C3) identify shared components or other terminals, not new evidence for this specific unresolved claim. Existing status and external evidence requirements retained.",
           "evidence_locator": "printed p78 FG01–FG07 and market insets"
+        },
+        {
+          "source_page": 79,
+          "source_revision": "TP3904202-P079-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p79 switch labels are profile-ambiguous and not actual Canadian part/fitment evidence.",
+          "evidence_locator": "printed p79 relevant physical illustration and terminal labels"
+        },
+        {
+          "source_page": 78,
+          "source_revision": "TP3904202-P078-R1",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Reviewed Canada actual switch five labeled positions/six leads, housing orientation, part numbers and harness routing: p78 is a low-beam/both-foglights-on diagram. Matching references (3/2, 3/5, C2, C3) identify shared components or other terminals, not new evidence for this specific unresolved claim. Existing status and external evidence requirements retained. R1 inheritance: source comparison against fixed R0 confirms this claim's relevant observations unchanged; only 2/37 contact5 alias and profile classification corrected. R0 result remains historical, not a new independent measurement.",
+          "evidence_locator": "printed p78 FG01–FG07 and market insets"
         }
       ],
       "owner_annotations": [
@@ -20349,6 +21367,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed Germany beam adjustment option: C2:3 GN/GN-BN and C2:15 GR endpoint/splice/installed continuity: p78 is a low-beam/both-foglights-on diagram. Matching references (3/59) identify shared components or other terminals, not new evidence for this specific unresolved claim. Existing status and external evidence requirements retained.",
           "evidence_locator": "printed p78 FG01–FG07 and market insets"
+        },
+        {
+          "source_page": 78,
+          "source_revision": "TP3904202-P078-R1",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Reviewed Germany beam adjustment option: C2:3 GN/GN-BN and C2:15 GR endpoint/splice/installed continuity: p78 is a low-beam/both-foglights-on diagram. Matching references (3/59) identify shared components or other terminals, not new evidence for this specific unresolved claim. Existing status and external evidence requirements retained. R1 inheritance: source comparison against fixed R0 confirms this claim's relevant observations unchanged; only 2/37 contact5 alias and profile classification corrected. R0 result remains historical, not a new independent measurement.",
+          "evidence_locator": "printed p78 FG01–FG07 and market insets"
         }
       ]
     },
@@ -20406,6 +21431,13 @@
           "source_revision": "TP3904202-P078-R0",
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed Germany beam adjustment option: C3:2 GN-W/GN-BN and C3:16 GR endpoint/splice/installed continuity: p78 is a low-beam/both-foglights-on diagram. Matching references (3/59) identify shared components or other terminals, not new evidence for this specific unresolved claim. Existing status and external evidence requirements retained.",
+          "evidence_locator": "printed p78 FG01–FG07 and market insets"
+        },
+        {
+          "source_page": 78,
+          "source_revision": "TP3904202-P078-R1",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Reviewed Germany beam adjustment option: C3:2 GN-W/GN-BN and C3:16 GR endpoint/splice/installed continuity: p78 is a low-beam/both-foglights-on diagram. Matching references (3/59) identify shared components or other terminals, not new evidence for this specific unresolved claim. Existing status and external evidence requirements retained. R1 inheritance: source comparison against fixed R0 confirms this claim's relevant observations unchanged; only 2/37 contact5 alias and profile classification corrected. R0 result remains historical, not a new independent measurement.",
           "evidence_locator": "printed p78 FG01–FG07 and market insets"
         }
       ]
@@ -20502,6 +21534,21 @@
           "rationale": "2/37:2/86 Y-W and :4/85 SB in p78 corroborates p46/47, not p58/59 reversed raw aliases. Keep existing CONFLICT.",
           "evidence_locator": "printed p78 FG01",
           "origin_review_commit": "96e7ac5c18ba0e1ddbddfa88c6921a9d8b2c2413"
+        },
+        {
+          "source_page": 79,
+          "source_revision": "TP3904202-P079-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p79 identifies 2/37 location without terminal list; no new 85/86 polarity evidence. p78 direct reinspection corrects pin5 87b only, not p58/59 coil-alias conflict.",
+          "evidence_locator": "printed p79 relevant physical illustration and terminal labels"
+        },
+        {
+          "source_page": 78,
+          "source_revision": "TP3904202-P078-R1",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "2/37:2/86 Y-W and :4/85 SB in p78 corroborates p46/47, not p58/59 reversed raw aliases. Keep existing CONFLICT. R1 inheritance: source comparison against fixed R0 confirms this claim's relevant observations unchanged; only 2/37 contact5 alias and profile classification corrected. R0 result remains historical, not a new independent measurement.",
+          "evidence_locator": "printed p78 FG01",
+          "origin_review_commit": "96e7ac5c18ba0e1ddbddfa88c6921a9d8b2c2413"
         }
       ]
     },
@@ -20557,6 +21604,13 @@
           "source_revision": "TP3904202-P078-R0",
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed 6/38 and 6/39 motor supply/command, 3/59 internal circuit and dial electrical transfer, installed option: p78 is a low-beam/both-foglights-on diagram. Matching references (3/59) identify shared components or other terminals, not new evidence for this specific unresolved claim. Existing status and external evidence requirements retained.",
+          "evidence_locator": "printed p78 FG01–FG07 and market insets"
+        },
+        {
+          "source_page": 78,
+          "source_revision": "TP3904202-P078-R1",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Reviewed 6/38 and 6/39 motor supply/command, 3/59 internal circuit and dial electrical transfer, installed option: p78 is a low-beam/both-foglights-on diagram. Matching references (3/59) identify shared components or other terminals, not new evidence for this specific unresolved claim. Existing status and external evidence requirements retained. R1 inheritance: source comparison against fixed R0 confirms this claim's relevant observations unchanged; only 2/37 contact5 alias and profile classification corrected. R0 result remains historical, not a new independent measurement.",
           "evidence_locator": "printed p78 FG01–FG07 and market insets"
         }
       ]
@@ -20646,6 +21700,21 @@
           "rationale": "3/59:3 SB is a junction reference at fog switch return and central ground; no leveling motor transfer or actual continuity.",
           "evidence_locator": "printed p78 FG04",
           "origin_review_commit": "96e7ac5c18ba0e1ddbddfa88c6921a9d8b2c2413"
+        },
+        {
+          "source_page": 79,
+          "source_revision": "TP3904202-P079-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "11/25 location only; no 3/59, cluster or 11/21 numbered tap evidence.",
+          "evidence_locator": "printed p79 relevant physical illustration and terminal labels"
+        },
+        {
+          "source_page": 78,
+          "source_revision": "TP3904202-P078-R1",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "3/59:3 SB is a junction reference at fog switch return and central ground; no leveling motor transfer or actual continuity. R1 inheritance: source comparison against fixed R0 confirms this claim's relevant observations unchanged; only 2/37 contact5 alias and profile classification corrected. R0 result remains historical, not a new independent measurement.",
+          "evidence_locator": "printed p78 FG04",
+          "origin_review_commit": "96e7ac5c18ba0e1ddbddfa88c6921a9d8b2c2413"
         }
       ]
     },
@@ -20696,6 +21765,13 @@
           "source_revision": "TP3904202-P078-R0",
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed Physical 3/59 and both adjustment motor connector orientation, part numbers, actual splice and target option: p78 is a low-beam/both-foglights-on diagram. Matching references (3/59) identify shared components or other terminals, not new evidence for this specific unresolved claim. Existing status and external evidence requirements retained.",
+          "evidence_locator": "printed p78 FG01–FG07 and market insets"
+        },
+        {
+          "source_page": 78,
+          "source_revision": "TP3904202-P078-R1",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Reviewed Physical 3/59 and both adjustment motor connector orientation, part numbers, actual splice and target option: p78 is a low-beam/both-foglights-on diagram. Matching references (3/59) identify shared components or other terminals, not new evidence for this specific unresolved claim. Existing status and external evidence requirements retained. R1 inheritance: source comparison against fixed R0 confirms this claim's relevant observations unchanged; only 2/37 contact5 alias and profile classification corrected. R0 result remains historical, not a new independent measurement.",
           "evidence_locator": "printed p78 FG01–FG07 and market insets"
         }
       ]
@@ -20831,6 +21907,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "rear foglight terminals6/5 are distinct from sedan tail feed R/BN-W vs R-W issue; no correction.",
           "evidence_locator": "printed p78 FG01–FG07 and market insets"
+        },
+        {
+          "source_page": 79,
+          "source_revision": "TP3904202-P079-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Foglight rear GR/SB leads, not sedan tail R/BN-W versus R-W issue.",
+          "evidence_locator": "printed p79 relevant physical illustration and terminal labels"
+        },
+        {
+          "source_page": 78,
+          "source_revision": "TP3904202-P078-R1",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "rear foglight terminals6/5 are distinct from sedan tail feed R/BN-W vs R-W issue; no correction. R1 inheritance: source comparison against fixed R0 confirms this claim's relevant observations unchanged; only 2/37 contact5 alias and profile classification corrected. R0 result remains historical, not a new independent measurement.",
+          "evidence_locator": "printed p78 FG01–FG07 and market insets"
         }
       ]
     },
@@ -20910,6 +22000,22 @@
           "rationale": "p78 2/37:3/87 W and :5/87a Y separately shown, so p60 parking W branch cannot be generalized to other relay contacts; physical fitment unverified.",
           "evidence_locator": "printed p78 FG01",
           "origin_review_commit": "96e7ac5c18ba0e1ddbddfa88c6921a9d8b2c2413"
+        },
+        {
+          "source_page": 79,
+          "source_revision": "TP3904202-P079-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "p79 identifies 2/37 without terminal list. p78 2/37:5 raw 87b Y, not earlier 87a, distinct from p60 W output3; does not reopen resolved p60 visual path correction.",
+          "evidence_locator": "printed p79 p79 distribution and p78 12x relay crop",
+          "origin_review_commit": "784b8efc74314b785d9455da81002a1f151d6fa6"
+        },
+        {
+          "source_page": 78,
+          "source_revision": "TP3904202-P078-R1",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "R1 corrects p78 2/37:5/87b Y (not 87a), output3/87 W separate; earlier p60 parking W path correction unchanged. No actual socket mapping. R0 audit retained verbatim in history; R1 independently re-evaluates the affected claim.",
+          "evidence_locator": "printed p78 FG01–FG04, R1 correction; p7 and p47/49 original comparison as applicable",
+          "origin_review_commit": "784b8efc74314b785d9455da81002a1f151d6fa6"
         }
       ],
       "document_correction": {
@@ -21039,6 +22145,21 @@
           "rationale": "F22 GR supplies fog relay coil in this circuit and D5:2 dashed VO-W is foglight-specific; does not establish tail monitor thresholds or trailer fitment.",
           "evidence_locator": "printed p78 FG04,FG07",
           "origin_review_commit": "96e7ac5c18ba0e1ddbddfa88c6921a9d8b2c2413"
+        },
+        {
+          "source_page": 79,
+          "source_revision": "TP3904202-P079-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "7/75 and 11/22 physical locations, not tail monitor12–15, numbered taps or D5 fitment.",
+          "evidence_locator": "printed p79 relevant physical illustration and terminal labels"
+        },
+        {
+          "source_page": 78,
+          "source_revision": "TP3904202-P078-R1",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "F22 GR supplies fog relay coil in this circuit and D5:2 dashed VO-W is foglight-specific; does not establish tail monitor thresholds or trailer fitment. R1 inheritance: source comparison against fixed R0 confirms this claim's relevant observations unchanged; only 2/37 contact5 alias and profile classification corrected. R0 result remains historical, not a new independent measurement.",
+          "evidence_locator": "printed p78 FG04,FG07",
+          "origin_review_commit": "96e7ac5c18ba0e1ddbddfa88c6921a9d8b2c2413"
         }
       ]
     },
@@ -21164,6 +22285,21 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed Actual body variant, C1/C22/C25 orientation and rear lamp carrier, plate lamp and ground continuity: p78 is a low-beam/both-foglights-on diagram. Matching references (C1, 31/13, 31/11, 31/12) identify shared components or other terminals, not new evidence for this specific unresolved claim. Existing status and external evidence requirements retained.",
           "evidence_locator": "printed p78 FG01–FG07 and market insets"
+        },
+        {
+          "source_page": 79,
+          "source_revision": "TP3904202-P079-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "Sedan 10/46 6 GR,5 SB and 10/53 6 solid/dashed GR,5 SB; estate two GR leads on left, one right, with separate 31/11,31/12. Body option and actual continuity unverified.",
+          "evidence_locator": "printed p79 rear lamp and C1 panels",
+          "origin_review_commit": "f5d06328198c0047686a909c3a40a19e6890cf1f"
+        },
+        {
+          "source_page": 78,
+          "source_revision": "TP3904202-P078-R1",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Reviewed Actual body variant, C1/C22/C25 orientation and rear lamp carrier, plate lamp and ground continuity: p78 is a low-beam/both-foglights-on diagram. Matching references (C1, 31/13, 31/11, 31/12) identify shared components or other terminals, not new evidence for this specific unresolved claim. Existing status and external evidence requirements retained. R1 inheritance: source comparison against fixed R0 confirms this claim's relevant observations unchanged; only 2/37 contact5 alias and profile classification corrected. R0 result remains historical, not a new independent measurement.",
+          "evidence_locator": "printed p78 FG01–FG07 and market insets"
         }
       ]
     },
@@ -21207,6 +22343,20 @@
           "source_revision": "TP3904202-P078-R0",
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p78 foglamp terminal4 grounds are not North American B230FT position-lamp terminal2/3 evidence.",
+          "evidence_locator": "printed p78 FG01–FG07 and market insets"
+        },
+        {
+          "source_page": 79,
+          "source_revision": "TP3904202-P079-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Foglight terminals3/4 and 31/1,31/2 are separate from USA/Canada B230FT position lamp ground2/3.",
+          "evidence_locator": "printed p79 relevant physical illustration and terminal labels"
+        },
+        {
+          "source_page": 78,
+          "source_revision": "TP3904202-P078-R1",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p78 foglamp terminal4 grounds are not North American B230FT position-lamp terminal2/3 evidence. R1 inheritance: source comparison against fixed R0 confirms this claim's relevant observations unchanged; only 2/37 contact5 alias and profile classification corrected. R0 result remains historical, not a new independent measurement.",
           "evidence_locator": "printed p78 FG01–FG07 and market insets"
         }
       ]
@@ -21337,6 +22487,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed USA/Canada F25 absence from function drawing, D5/C1:26/27 absent and 3/2 CDN switch inset contact matrix: p78 is a low-beam/both-foglights-on diagram. Matching references (3/2, 11/25, D5, C1) identify shared components or other terminals, not new evidence for this specific unresolved claim. Existing status and external evidence requirements retained.",
           "evidence_locator": "printed p78 FG01–FG07 and market insets"
+        },
+        {
+          "source_page": 79,
+          "source_revision": "TP3904202-P079-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "11/25 location, C1:15, and profile-ambiguous switch are not USA/Canada F25 function or D5/C1:26/27 evidence.",
+          "evidence_locator": "printed p79 relevant physical illustration and terminal labels"
+        },
+        {
+          "source_page": 78,
+          "source_revision": "TP3904202-P078-R1",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Reviewed USA/Canada F25 absence from function drawing, D5/C1:26/27 absent and 3/2 CDN switch inset contact matrix: p78 is a low-beam/both-foglights-on diagram. Matching references (3/2, 11/25, D5, C1) identify shared components or other terminals, not new evidence for this specific unresolved claim. Existing status and external evidence requirements retained. R1 inheritance: source comparison against fixed R0 confirms this claim's relevant observations unchanged; only 2/37 contact5 alias and profile classification corrected. R0 result remains historical, not a new independent measurement.",
+          "evidence_locator": "printed p78 FG01–FG07 and market insets"
         }
       ]
     },
@@ -21419,6 +22583,20 @@
           "source_revision": "TP3904202-P078-R0",
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed North American tail/plate independent segment audit, exact sedan cross-body carrier endpoints and fuse/monitor electrical behavior: p78 is a low-beam/both-foglights-on diagram. Matching references (7/75) identify shared components or other terminals, not new evidence for this specific unresolved claim. Existing status and external evidence requirements retained.",
+          "evidence_locator": "printed p78 FG01–FG07 and market insets"
+        },
+        {
+          "source_page": 79,
+          "source_revision": "TP3904202-P079-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "7/75/11/22 location only; no NA tail/plate full segment audit or electrical behavior.",
+          "evidence_locator": "printed p79 relevant physical illustration and terminal labels"
+        },
+        {
+          "source_page": 78,
+          "source_revision": "TP3904202-P078-R1",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Reviewed North American tail/plate independent segment audit, exact sedan cross-body carrier endpoints and fuse/monitor electrical behavior: p78 is a low-beam/both-foglights-on diagram. Matching references (7/75) identify shared components or other terminals, not new evidence for this specific unresolved claim. Existing status and external evidence requirements retained. R1 inheritance: source comparison against fixed R0 confirms this claim's relevant observations unchanged; only 2/37 contact5 alias and profile classification corrected. R0 result remains historical, not a new independent measurement.",
           "evidence_locator": "printed p78 FG01–FG07 and market insets"
         }
       ]
@@ -21524,6 +22702,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed Physical North American lamp carriers, C1/C22/C25 connectors, orientation, ground and actual body/market fitment: p78 is a low-beam/both-foglights-on diagram. Matching references (C1, 31/13) identify shared components or other terminals, not new evidence for this specific unresolved claim. Existing status and external evidence requirements retained.",
           "evidence_locator": "printed p78 FG01–FG07 and market insets"
+        },
+        {
+          "source_page": 79,
+          "source_revision": "TP3904202-P079-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Foglight carriers and C1:15 drawn; no actual North American C22/C25 orientation, body or market fitment.",
+          "evidence_locator": "printed p79 relevant physical illustration and terminal labels"
+        },
+        {
+          "source_page": 78,
+          "source_revision": "TP3904202-P078-R1",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Reviewed Physical North American lamp carriers, C1/C22/C25 connectors, orientation, ground and actual body/market fitment: p78 is a low-beam/both-foglights-on diagram. Matching references (C1, 31/13) identify shared components or other terminals, not new evidence for this specific unresolved claim. Existing status and external evidence requirements retained. R1 inheritance: source comparison against fixed R0 confirms this claim's relevant observations unchanged; only 2/37 contact5 alias and profile classification corrected. R0 result remains historical, not a new independent measurement.",
+          "evidence_locator": "printed p78 FG01–FG07 and market insets"
         }
       ]
     },
@@ -21582,6 +22774,20 @@
           "source_revision": "TP3904202-P078-R0",
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "10/53 and 10/46 are rear foglight illustrations here, not brake lamp identity conflict 10/43/10/50.",
+          "evidence_locator": "printed p78 FG01–FG07 and market insets"
+        },
+        {
+          "source_page": 79,
+          "source_revision": "TP3904202-P079-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "7/75 location and 10/46/53 foglamp carriers do not identify brake lamp 10/43/50.",
+          "evidence_locator": "printed p79 relevant physical illustration and terminal labels"
+        },
+        {
+          "source_page": 78,
+          "source_revision": "TP3904202-P078-R1",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "10/53 and 10/46 are rear foglight illustrations here, not brake lamp identity conflict 10/43/10/50. R1 inheritance: source comparison against fixed R0 confirms this claim's relevant observations unchanged; only 2/37 contact5 alias and profile classification corrected. R0 result remains historical, not a new independent measurement.",
           "evidence_locator": "printed p78 FG01–FG07 and market insets"
         }
       ]
@@ -21706,6 +22912,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed Brake monitor 7/75 input9 and outputs10/11, p64 additional brake lamp left-branch vs other monitor variants; D5 input-side optional lead: p78 is a low-beam/both-foglights-on diagram. Matching references (7/75, D5) identify shared components or other terminals, not new evidence for this specific unresolved claim. Existing status and external evidence requirements retained.",
           "evidence_locator": "printed p78 FG01–FG07 and market insets"
+        },
+        {
+          "source_page": 79,
+          "source_revision": "TP3904202-P079-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No brake monitor input9 or output10/11 circuit or D5 brake feed.",
+          "evidence_locator": "printed p79 relevant physical illustration and terminal labels"
+        },
+        {
+          "source_page": 78,
+          "source_revision": "TP3904202-P078-R1",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Reviewed Brake monitor 7/75 input9 and outputs10/11, p64 additional brake lamp left-branch vs other monitor variants; D5 input-side optional lead: p78 is a low-beam/both-foglights-on diagram. Matching references (7/75, D5) identify shared components or other terminals, not new evidence for this specific unresolved claim. Existing status and external evidence requirements retained. R1 inheritance: source comparison against fixed R0 confirms this claim's relevant observations unchanged; only 2/37 contact5 alias and profile classification corrected. R0 result remains historical, not a new independent measurement.",
+          "evidence_locator": "printed p78 FG01–FG07 and market insets"
         }
       ]
     },
@@ -21814,6 +23034,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed North American three-winding brake monitor 7/75:5/S dedicated extra brake lamp vs p64 two winding; actual Korean variant and monitor ratings: p78 is a low-beam/both-foglights-on diagram. Matching references (7/75) identify shared components or other terminals, not new evidence for this specific unresolved claim. Existing status and external evidence requirements retained.",
           "evidence_locator": "printed p78 FG01–FG07 and market insets"
+        },
+        {
+          "source_page": 79,
+          "source_revision": "TP3904202-P079-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "7/75 shown externally, no North American third winding or 5/S extra brake terminal.",
+          "evidence_locator": "printed p79 relevant physical illustration and terminal labels"
+        },
+        {
+          "source_page": 78,
+          "source_revision": "TP3904202-P078-R1",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Reviewed North American three-winding brake monitor 7/75:5/S dedicated extra brake lamp vs p64 two winding; actual Korean variant and monitor ratings: p78 is a low-beam/both-foglights-on diagram. Matching references (7/75) identify shared components or other terminals, not new evidence for this specific unresolved claim. Existing status and external evidence requirements retained. R1 inheritance: source comparison against fixed R0 confirms this claim's relevant observations unchanged; only 2/37 contact5 alias and profile classification corrected. R0 result remains historical, not a new independent measurement.",
+          "evidence_locator": "printed p78 FG01–FG07 and market insets"
         }
       ]
     },
@@ -21901,6 +23135,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed North American brake circuit C1:28/D5 omission, fuse4 supply, actual towing and extra lamp installation, independent circuit audit: p78 is a low-beam/both-foglights-on diagram. Matching references (C1, D5) identify shared components or other terminals, not new evidence for this specific unresolved claim. Existing status and external evidence requirements retained.",
           "evidence_locator": "printed p78 FG01–FG07 and market insets"
+        },
+        {
+          "source_page": 79,
+          "source_revision": "TP3904202-P079-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C1:15 foglight, not brake C1:28; no F4 or towing fitment.",
+          "evidence_locator": "printed p79 relevant physical illustration and terminal labels"
+        },
+        {
+          "source_page": 78,
+          "source_revision": "TP3904202-P078-R1",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Reviewed North American brake circuit C1:28/D5 omission, fuse4 supply, actual towing and extra lamp installation, independent circuit audit: p78 is a low-beam/both-foglights-on diagram. Matching references (C1, D5) identify shared components or other terminals, not new evidence for this specific unresolved claim. Existing status and external evidence requirements retained. R1 inheritance: source comparison against fixed R0 confirms this claim's relevant observations unchanged; only 2/37 contact5 alias and profile classification corrected. R0 result remains historical, not a new independent measurement.",
+          "evidence_locator": "printed p78 FG01–FG07 and market insets"
         }
       ]
     },
@@ -21932,6 +23180,20 @@
           "source_revision": "TP3904202-P078-R0",
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed Physical North American brake monitor and extra lamp connectors C22/C24/C25/C27, body-specific fitment and raw terminal10 alias: p78 is a low-beam/both-foglights-on diagram. Matching references (7/75) identify shared components or other terminals, not new evidence for this specific unresolved claim. Existing status and external evidence requirements retained.",
+          "evidence_locator": "printed p78 FG01–FG07 and market insets"
+        },
+        {
+          "source_page": 79,
+          "source_revision": "TP3904202-P079-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "7/75 location but no brake monitor connector terminals or carrier extras.",
+          "evidence_locator": "printed p79 relevant physical illustration and terminal labels"
+        },
+        {
+          "source_page": 78,
+          "source_revision": "TP3904202-P078-R1",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Reviewed Physical North American brake monitor and extra lamp connectors C22/C24/C25/C27, body-specific fitment and raw terminal10 alias: p78 is a low-beam/both-foglights-on diagram. Matching references (7/75) identify shared components or other terminals, not new evidence for this specific unresolved claim. Existing status and external evidence requirements retained. R1 inheritance: source comparison against fixed R0 confirms this claim's relevant observations unchanged; only 2/37 contact5 alias and profile classification corrected. R0 result remains historical, not a new independent measurement.",
           "evidence_locator": "printed p78 FG01–FG07 and market insets"
         }
       ]
@@ -22042,6 +23304,20 @@
           "source_revision": "TP3904202-P078-R0",
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "D5:2 dashed VO-W rear foglamp is a different path from reverse D5:8; no F12 or reverse feed evidence.",
+          "evidence_locator": "printed p78 FG01–FG07 and market insets"
+        },
+        {
+          "source_page": 79,
+          "source_revision": "TP3904202-P079-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C1:15 foglight, no reverse feed F12 or D5:8.",
+          "evidence_locator": "printed p79 relevant physical illustration and terminal labels"
+        },
+        {
+          "source_page": 78,
+          "source_revision": "TP3904202-P078-R1",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "D5:2 dashed VO-W rear foglamp is a different path from reverse D5:8; no F12 or reverse feed evidence. R1 inheritance: source comparison against fixed R0 confirms this claim's relevant observations unchanged; only 2/37 contact5 alias and profile classification corrected. R0 result remains historical, not a new independent measurement.",
           "evidence_locator": "printed p78 FG01–FG07 and market insets"
         }
       ],
@@ -22507,6 +23783,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p78 rear ground allocation is for foglights, not F5 interior feed or measured primer-pump shared return.",
           "evidence_locator": "printed p78 FG01–FG07 and market insets"
+        },
+        {
+          "source_page": 79,
+          "source_revision": "TP3904202-P079-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Rear physical body grounds are not F5 interior lamp feed or measured primer-pump shared impedance.",
+          "evidence_locator": "printed p79 relevant physical illustration and terminal labels"
+        },
+        {
+          "source_page": 78,
+          "source_revision": "TP3904202-P078-R1",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p78 rear ground allocation is for foglights, not F5 interior feed or measured primer-pump shared return. R1 inheritance: source comparison against fixed R0 confirms this claim's relevant observations unchanged; only 2/37 contact5 alias and profile classification corrected. R0 result remains historical, not a new independent measurement.",
+          "evidence_locator": "printed p78 FG01–FG07 and market insets"
         }
       ]
     },
@@ -22693,6 +23983,20 @@
           "source_revision": "TP3904202-P078-R0",
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p78 rear foglight body grounds do not establish trunk lamp F5 branch or shared pump impedance.",
+          "evidence_locator": "printed p78 FG01–FG07 and market insets"
+        },
+        {
+          "source_page": 79,
+          "source_revision": "TP3904202-P079-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Rear ground blocks do not establish trunk F5 or actual pump conductor.",
+          "evidence_locator": "printed p79 relevant physical illustration and terminal labels"
+        },
+        {
+          "source_page": 78,
+          "source_revision": "TP3904202-P078-R1",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p78 rear foglight body grounds do not establish trunk lamp F5 branch or shared pump impedance. R1 inheritance: source comparison against fixed R0 confirms this claim's relevant observations unchanged; only 2/37 contact5 alias and profile classification corrected. R0 result remains historical, not a new independent measurement.",
           "evidence_locator": "printed p78 FG01–FG07 and market insets"
         }
       ]
@@ -22882,7 +24186,16 @@
         "FINAL_TOPOLOGY"
       ],
       "requirement": "Preserve separate source drawings, review p79 labels and later market variants, reconcile exact part/socket without auto-aliasing; no physical approval.",
-      "reviews": []
+      "reviews": [
+        {
+          "source_page": 79,
+          "source_revision": "TP3904202-P079-R0",
+          "outcome": "CONFLICT",
+          "rationale": "2/34 seven labeled positions and 2/49 five versus p78 2/2; explicit p7 market distinction. Conflict maintained; no automatic target selection.",
+          "evidence_locator": "printed p79 distribution/p7",
+          "origin_review_commit": "1df3b815d6e13f305615e73d603b5a16bf1d82d5"
+        }
+      ]
     },
     {
       "id": "P078-D02",
@@ -22910,7 +24223,16 @@
         "VEHICLE"
       ],
       "requirement": "Retain raw labels and both-on state only; verify rear-only states, physical continuity and switch hardware.",
-      "reviews": []
+      "reviews": [
+        {
+          "source_page": 79,
+          "source_revision": "TP3904202-P079-R0",
+          "outcome": "CONFLICT",
+          "rationale": "p79:6 Y versus p78 W-SB, :5 two GR physical leads; no complete switch state matrix.",
+          "evidence_locator": "printed p79 3/7 panel at 9x",
+          "origin_review_commit": "1df3b815d6e13f305615e73d603b5a16bf1d82d5"
+        }
+      ]
     },
     {
       "id": "P078-D03",
@@ -22941,7 +24263,16 @@
         "VEHICLE"
       ],
       "requirement": "Review companion and alternate circuits; no F2→F7 series assumption, no installed rating or live input approval.",
-      "reviews": []
+      "reviews": [
+        {
+          "source_page": 79,
+          "source_revision": "TP3904202-P079-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "F2,F7,F19,F25,F22 positions highlighted; cannot infer F2 series upstream of F7 or actual fuse taps/ratings.",
+          "evidence_locator": "printed p79 distribution panel",
+          "origin_review_commit": "1df3b815d6e13f305615e73d603b5a16bf1d82d5"
+        }
+      ]
     },
     {
       "id": "P078-D04",
@@ -22977,6 +24308,77 @@
         "FINAL_TOPOLOGY"
       ],
       "requirement": "Document table agreement, keep dashed option and body variants separate; physical continuity, actual ground impedance, and lamp current not confirmed.",
+      "reviews": [
+        {
+          "source_page": 79,
+          "source_revision": "TP3904202-P079-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "C1:15 GR,C2:8 W-SB,C3:13 W-SB and front3/4 rear6/5 corroborated. Sedan 10/53:6 dashed GR and estate two GR left; D5 not drawn, no absence proof.",
+          "evidence_locator": "printed p79 C1,C2,C3 and front/rear panels",
+          "origin_review_commit": "1df3b815d6e13f305615e73d603b5a16bf1d82d5"
+        }
+      ]
+    },
+    {
+      "id": "P079-D01",
+      "origin_page": 79,
+      "issue": "3/2 raw duplicate numeral4 on separate single and double Y-W leads, and terminal2 BL-Y vs p49 GR-R",
+      "status": "CONFLICT",
+      "trigger_pages": [
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87
+      ],
+      "watch_terms": [
+        "3/2",
+        "11/25"
+      ],
+      "external_triggers": [
+        "OEM_PARTS",
+        "BENCH",
+        "VEHICLE",
+        "FINAL_TOPOLOGY"
+      ],
+      "requirement": "Retain both printed 4 labels and p49 distinct 4/5 evidence. Do not renumber/merge cavities without independent source; verify market, exact switch and matrix.",
+      "reviews": []
+    },
+    {
+      "id": "P079-D02",
+      "origin_page": 79,
+      "issue": "2/49 location leader near apparent p7 M fuel-pump relay position; exact slot/function and board variant unknown",
+      "status": "OPEN",
+      "trigger_pages": [
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        104,
+        105,
+        114,
+        115
+      ],
+      "watch_terms": [
+        "2/49",
+        "2/23",
+        "2/34",
+        "2/2"
+      ],
+      "external_triggers": [
+        "OEM_PARTS",
+        "BENCH",
+        "VEHICLE",
+        "FINAL_TOPOLOGY"
+      ],
+      "requirement": "Compare board drawing variants, complete function diagrams and component list; apparent nearby position is not confirmed shared cavity or common net. Never substitute relays or infer pump power interruption.",
       "reviews": []
     }
   ],
