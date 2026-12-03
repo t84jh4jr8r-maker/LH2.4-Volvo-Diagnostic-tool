@@ -13,13 +13,13 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: ebd4978d0ec5e63a6438863ecf38e09872f60466
+          ref: f3298b56b9d666aa57df53e043d7541ebb2ed1d3
           fetch-depth: 0
       - name: Exact original Python and append-only evidence validation
         shell: bash
         run: |
           set -euo pipefail
-          test "$(git rev-parse HEAD)" = "ebd4978d0ec5e63a6438863ecf38e09872f60466"
+          test "$(git rev-parse HEAD)" = "f3298b56b9d666aa57df53e043d7541ebb2ed1d3"
           test "$(git rev-parse HEAD:research/tp3904202/review_gate.py)" = "bd6662a6b9981314161321bb96382b3c562e2af2"
           python research/tp3904202/review_gate.py --self-test
           python research/tp3904202/review_gate.py 113 --check
