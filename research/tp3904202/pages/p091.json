@@ -19,7 +19,7 @@
     "page_audit_complete": false,
     "topology_approved": false,
     "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
-    "audit_limit": "Physical source capture; mandatory re-audit and original Python gate pending."
+    "audit_limit": "Document capture and candidate disposition recorded; original Python gate pending. Actual fitment, independent exhaustive coverage and topology not approved."
   },
   "topic": "Headlight wash/wipe physical illustrations",
   "source_locator": "Original PDF SHA-256 verified, 173 pages, printed91/PDF93/fitz92, 596x842pt; full 3x and 6x crops (20,40,330,445),(275,40,590,445),(20,395,330,825),(275,395,590,825).",
@@ -200,7 +200,14 @@
     "3/12 component index and installed physical contact geometry, independent exhaustive coverage and electrical validation."
   ],
   "deferred_reaudit": {
-    "status": "PENDING",
-    "gate_execution": "Not executed; no completion claim."
+    "reviewed": 56,
+    "automatic_candidates": 54,
+    "supplemental": 2,
+    "partial_evidence": 11,
+    "no_new_evidence": 45,
+    "new_items": 2,
+    "pending": 0,
+    "origin_review_commit": "53daa41ec021c2122ca678dfbb8c89fd06efbacb",
+    "gate_execution": "Original Python gate pending."
   }
 }
