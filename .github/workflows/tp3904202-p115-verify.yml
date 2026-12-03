@@ -13,13 +13,13 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: 76bddede0e6feb3d0f1c381086a5c0ddd267a1f6
+          ref: 75af012c674f3d0af84f2984437f6c00854bf798
           fetch-depth: 0
       - name: Original gate and append-only evidence verification
         shell: bash
         run: |
           set -euo pipefail
-          test "$(git rev-parse HEAD)" = "76bddede0e6feb3d0f1c381086a5c0ddd267a1f6"
+          test "$(git rev-parse HEAD)" = "75af012c674f3d0af84f2984437f6c00854bf798"
           test "$(git rev-parse HEAD:research/tp3904202/review_gate.py)" = "bd6662a6b9981314161321bb96382b3c562e2af2"
           python research/tp3904202/review_gate.py --self-test
           python research/tp3904202/review_gate.py 115 --check
