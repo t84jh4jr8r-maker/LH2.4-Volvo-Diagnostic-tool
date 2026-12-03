@@ -16,10 +16,10 @@
     "image": "CONFIRMED",
     "scope": "TAILGATE_WASH_WIPE_ESTATE_WITH_ENGINE_VARIANTS",
     "page_capture_closed": true,
-    "page_audit_complete": false,
+    "page_audit_complete": true,
     "topology_approved": false,
     "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
-    "audit_limit": "Document capture recorded; mandatory ledger review and original Python gate pending. Estate equipment not assumed on target sedan; actual fitted hardware, independent exhaustive coverage and electrical validation unapproved."
+    "audit_limit": "Document capture and mandatory review completed. Actual estate/market/engine equipment, physical/electrical validation, independent exhaustive coverage and topology remain unapproved."
   },
   "topic": "Tailgate wash/wipe",
   "source_locator": "Original SHA-256 and 173 pages verified; printed94/PDF96/fitz95, 596x842pt. Full 3x; 8x crop (20,35,240,230); 7x (45,150,400,400); 6x (300,360,540,580) and (35,590,540,810). Four illustrated states, labels concentrated in upper-left.",
@@ -232,6 +232,15 @@
     "no_new_evidence": 70,
     "new_items": 3,
     "ledger_commit": "44963198dd736ca7961ea43cc993e8d7abe1e379",
-    "gate_execution": "Original Python gate execution pending; no approval."
+    "gate_execution": "Original Python review_gate.py --self-test (6 assertions) and 94 --check passed on exact checkout; 79 mandatory reviews (9 partial,70 no new evidence), prior 246 entries and 3616 reviews preserved, 9 origin links verified, p93 baseline gate rechecked. Separate cumulative regression queue: 2316 candidates across 59 pages; p87 83,p88 60,p89 47,p90 65,p91 54,p92 56,p93 and p94 zero.",
+    "pending": 0,
+    "gate_execution_evidence": {
+      "checkout_commit": "a71b97f477c3f7ff2c41a6eedcba3c61aaa86540",
+      "workflow_run_id": 47099385030,
+      "job_id": 144228815610,
+      "result": "success",
+      "url": "https://github.com/t84jh4jr8r-maker/LH2.4-Volvo-Diagnostic-tool/actions/runs/47099385030/job/144228815610",
+      "ledger_blob": "0119c2b209f787fcf920b34d54418c3ef7c269e3"
+    }
   }
 }
