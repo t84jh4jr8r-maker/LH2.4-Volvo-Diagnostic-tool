@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "record_id": "TP3904202-P042-R0",
+  "record_id": "TP3904202-P042-R1",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -338,5 +338,23 @@
   "vehicle_connection_approved": false,
   "next": {
     "printed_page": 43
-  }
+  },
+  "deferred_reaudit": [
+    {
+      "id": "P042-D01",
+      "source_page": 68,
+      "source_revision": "TP3904202-P068-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "Reversing switch3/10 uses C166:7/8 separately from starter inhibitor3/40 C166:5/6 in p42. Reverse-position closure illustrated; actual combined AW assembly, P/N matrix, adjustment and contact relationships not established.",
+      "evidence_locator": "RV02 and mode illustrations"
+    },
+    {
+      "id": "P042-D01",
+      "source_page": 69,
+      "source_revision": "TP3904202-P069-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "Physical p69 shows gearbox-mounted and selector-area alternatives for 3/10; no exact fitted AW switch variant or relationship to 3/40 established.",
+      "evidence_locator": "3/10 and C15 panel"
+    }
+  ]
 }
