@@ -16,10 +16,24 @@
     "image": "CONFIRMED",
     "scope": "SEAT_BELT_REMINDER_PHYSICAL_ILLUSTRATIONS",
     "page_capture_closed": true,
-    "page_audit_complete": false,
+    "page_audit_complete": true,
     "topology_approved": false,
     "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
-    "audit_limit": "Independent p111 capture; canonical p109/p110 records and latest ledger integration pending. No sequential completion claim. Actual fitment, independent exhaustive topology, electrical ratings unverified."
+    "audit_limit": "Original source-page gate passed on exact snapshot; independent exhaustive coverage, actual fitment, physical/electrical validation and installed topology remain unapproved.",
+    "final_source_gate": {
+      "source_revision": "TP3904202-P111-R0",
+      "checkout_commit": "a62cd4bcaabc6e1fd383ea201444a976c84cc04c",
+      "ledger_blob": "7400f1ecacd46e1c869b53b30fc0b8c0327a5953",
+      "gate_blob": "bd6662a6b9981314161321bb96382b3c562e2af2",
+      "pending_reviews": 0,
+      "workflow_run_id": 47163505982,
+      "review_counts": {
+        "NO_NEW_EVIDENCE": 32,
+        "PARTIAL_EVIDENCE": 18
+      },
+      "new_items": 4,
+      "origin_review_commit": "e98422f2cc288a4b65ac0b1ce006bb2713a49710"
+    }
   },
   "topic": "Seat belt reminder physical illustrations",
   "source_locator": "Exact 33042916-byte original PDF SHA-256 verified, 173 pages. PDF page113 full 3x and three overlapping regions 6x visually inspected; p110 PDF page112 full 3x consulted only as cross-reference. Nine boxed panels plus central LHD cabin overview.",
