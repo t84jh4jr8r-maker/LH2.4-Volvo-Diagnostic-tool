@@ -15,11 +15,11 @@
   "status": {
     "image": "CONFIRMED",
     "scope": "SHARED_REAR_FOGLIGHTS_USA_CANADA_COMPARISON_ONLY",
-    "page_capture_closed": false,
-    "page_audit_complete": false,
+    "page_capture_closed": true,
+    "page_audit_complete": true,
     "topology_approved": false,
     "target": "NORTH_AMERICAN_COMPARISON_NOT_KOREAN_DEFAULT",
-    "audit_limit": "Original image and four overlapping enlarged regions inspected; mandatory audit and original gate pending."
+    "audit_limit": "Document capture and mandatory review completed. Actual fitted market, physical/electrical validation, independent exhaustive coverage and topology remain unapproved."
   },
   "topic": "Rear foglights (USA, Canada)",
   "source_locator": "Original PDF SHA-256 verified, 173 pages, printed84/PDF86/fitz85. Full 2.5x; 5x crops (15,65,310,465),(285,65,580,465),(15,440,310,825),(285,440,580,825), PDF point coordinates.",
@@ -183,8 +183,17 @@
     "partial_evidence": 12,
     "no_new_evidence": 66,
     "new_items": 1,
-    "pending": "PYTHON_GATE_PENDING",
+    "pending": 0,
     "origin_review_commit": "250a43407e44b5b7f2a33dc82e1884b74bad444c",
-    "gate_execution": "Original Python gate pending on exact checkout."
+    "gate_execution": "Original Python review_gate.py --self-test and 84 --check passed on exact checkout; prior ledger 226 entries and 2970 reviews preserved; 11 prior pages preserve raw sources; 12 exact origin links verified. Prior baseline p83 gate independently rechecked; regression queue separate and not cleared.",
+    "ledger_commit": "50705ff3081063c3c3f0e761e328af2a23fd64b2",
+    "gate_execution_evidence": {
+      "checkout_commit": "41d51a8d5069c1c3aa8b006ff6dc89ba65b5b19a",
+      "workflow_run_id": 47073173325,
+      "job_id": 144137529284,
+      "result": "success",
+      "url": "https://github.com/t84jh4jr8r-maker/LH2.4-Volvo-Diagnostic-tool/actions/runs/47073173325/job/144137529284",
+      "ledger_blob": "d7a54c1f175e66bb907780b927d799107cc6e00b"
+    }
   }
 }
