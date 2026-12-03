@@ -1,0 +1,237 @@
+{
+  "schema_version": 2,
+  "record_id": "TP3904202-P111-R0",
+  "document": {
+    "id": "TP3904202",
+    "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
+    "printed_page": 111,
+    "pdf_page_1_based": 113
+  },
+  "runtime_changes": false,
+  "vehicle_connection_approved": false,
+  "next": {
+    "printed_page": 112
+  },
+  "status": {
+    "image": "CONFIRMED",
+    "scope": "SEAT_BELT_REMINDER_PHYSICAL_ILLUSTRATIONS",
+    "page_capture_closed": true,
+    "page_audit_complete": false,
+    "topology_approved": false,
+    "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
+    "audit_limit": "Independent p111 capture; canonical p109/p110 records and latest ledger integration pending. No sequential completion claim. Actual fitment, independent exhaustive topology, electrical ratings unverified."
+  },
+  "topic": "Seat belt reminder physical illustrations",
+  "source_locator": "Exact 33042916-byte original PDF SHA-256 verified, 173 pages. PDF page113 full 3x and three overlapping regions 6x visually inspected; p110 PDF page112 full 3x consulted only as cross-reference. Nine boxed panels plus central LHD cabin overview.",
+  "panels": [
+    {
+      "id": "P111-A",
+      "region": "upper left",
+      "component": "5/1,10/78",
+      "raw": [
+        "B:7 BL-GN",
+        "B:6 Y",
+        "10/78"
+      ],
+      "finding": "Rear combined instrument view, two labeled leads at B connector; separate leader to highlighted bulb position and pictogram of seat belt reminder. Does not establish PCB trace, holder contacts, bulb wattage, connector mating face, full pin population or B:7 pull-up."
+    },
+    {
+      "id": "P111-B",
+      "region": "upper center",
+      "component": "2/36,11/9,11/10,31/31",
+      "raw": [
+        "2/31 SB",
+        "3/49a Y",
+        "4/49 W",
+        "11/9",
+        "11/10",
+        "31/31"
+      ],
+      "finding": "Highlighted tall flasher in upper electrical distribution illustration; two highlighted fuse positions. Lower separate view highlights longitudinal dark ground strip. Printed alias order numeric/DIN; no fuse tap or rating or internal rail conductor identity proven."
+    },
+    {
+      "id": "P111-C",
+      "region": "upper right",
+      "component": "15/1",
+      "raw": [
+        "R",
+        "R",
+        "R"
+      ],
+      "finding": "Rectangular power distribution housing, two mounting ears and three red leads depicted. Dashed location guide, not a wiring conductor or fixed lead count."
+    },
+    {
+      "id": "P111-D",
+      "region": "right upper middle",
+      "component": "31/10",
+      "raw": [
+        "31/10"
+      ],
+      "finding": "Multi-lead body ground attachment and ground symbol, right lower dashboard area in overview. No individual wire identities or common-conductor impedance."
+    },
+    {
+      "id": "P111-E",
+      "region": "left middle",
+      "component": "3/6 (3/5)",
+      "raw": [
+        "9 BL-GN",
+        "8 W",
+        "3 Y"
+      ],
+      "finding": "Hazard/turn control assembly view and selected physical connector positions. Parenthetical identifier preserved; no assignment of all contacts to one switch. Connector view orientation and unused terminals not established."
+    },
+    {
+      "id": "P111-F",
+      "region": "left lower middle",
+      "component": "C9",
+      "raw": [
+        "1 GN, BL-GN"
+      ],
+      "finding": "Selected cavity 1 of perspective connector. Both colors printed on single callout, not proof of two parallel wires on one side. p110 shows BL-GN cluster side and GN buckle side; p19 lists GN only. No full connector population or mating face proof."
+    },
+    {
+      "id": "P111-G",
+      "region": "right lower middle",
+      "component": "3/1",
+      "raw": [
+        "30 R",
+        "30 R",
+        "15I BL-Y"
+      ],
+      "finding": "Circular ignition switch rear and separate lock mechanism. Two individually illustrated 30 leads, one 15I lead in selective view. No complete state/contact matrix or physical orientation."
+    },
+    {
+      "id": "P111-H",
+      "region": "lower left",
+      "component": "C29",
+      "raw": [
+        "3 GN",
+        "4 SB"
+      ],
+      "finding": "Perspective connector with red location arrow toward seat base/side trim area. Two selected cavity labels; no complete pin population or proof of installed seat option."
+    },
+    {
+      "id": "P111-I",
+      "region": "lower center",
+      "component": "31/9",
+      "raw": [
+        "31/9"
+      ],
+      "finding": "Ground fastener and multiple leads at cabin/seat area. No individual termination identities, torque, resistance or conductor sizes."
+    },
+    {
+      "id": "P111-J",
+      "region": "lower right",
+      "component": "3/44",
+      "raw": [
+        "SB",
+        "GN"
+      ],
+      "finding": "Seat belt buckle and mounting eye with two labeled leads exiting near base. No numeric terminal labels, mechanical switch matrix, contact rating or SRS relationship proven."
+    },
+    {
+      "id": "P111-K",
+      "region": "central cabin overview",
+      "component": "location overview",
+      "raw": [
+        "15/1 dashed locator (left and right depicted)"
+      ],
+      "finding": "LHD dashboard, central tunnel, seat and lower cabin with red location pointers to cluster, central electrical unit, control stalk, C9, C29, 31/9, 3/44, 3/1 and 31/10. Dashed 15/1 pointers do not establish two independent housings, wires or electrical connectivity."
+    }
+  ],
+  "terminal_labels": {
+    "5/1": {
+      "B:6": "Y",
+      "B:7": "BL-GN"
+    },
+    "2/36": {
+      "2/31": "SB",
+      "3/49a": "Y",
+      "4/49": "W"
+    },
+    "3/6 (3/5)": {
+      "3": "Y",
+      "8": "W",
+      "9": "BL-GN"
+    },
+    "C9": {
+      "1": [
+        "GN",
+        "BL-GN"
+      ]
+    },
+    "C29": {
+      "3": "GN",
+      "4": "SB"
+    },
+    "3/1": {
+      "30": [
+        "R",
+        "R"
+      ],
+      "15I": "BL-Y"
+    },
+    "15/1": [
+      "R",
+      "R",
+      "R"
+    ],
+    "3/44": [
+      "SB",
+      "GN"
+    ],
+    "11/9": "position only",
+    "11/10": "position only",
+    "31/31": "ground strip illustration",
+    "31/10": "body ground illustration",
+    "31/9": "body ground illustration"
+  },
+  "source_conflicts": [
+    {
+      "id": "O111-C01",
+      "finding": "p7 slot G 2/36 wording Headlight flasher versus dedicated p86 turn/hazard and p110 seat belt reminder use of DIN49/49a/31. p111 repeats p87 numeric/DIN labels; same documented flasher role across functions, not a separate dedicated belt relay or evidence of installed part."
+    },
+    {
+      "id": "O111-C02",
+      "finding": "p103 15I BL-R twice versus p111 15I BL-Y, p6 BL-Y and p110 BL-Y. Retain p103 raw conflict. p111 single illustrated 15I lead does not establish fitted total."
+    },
+    {
+      "id": "O111-C03",
+      "finding": "p19 C9:1 GN versus p111 callout GN, BL-GN; p110 circuit shows BL-GN before C9 and GN after. Document context explains color transition candidate, not connector-side orientation or splice proof."
+    },
+    {
+      "id": "O111-C04",
+      "finding": "p103 15/1 six R leads vs p105 and p111 three R. Selective graphic, no actual lead count determination."
+    }
+  ],
+  "cross_references": [
+    "p110 depicted ignition ON and driver belt not on: supply 1/1→15/1→3/1:30→15I BL-Y→F10 upper bridge to F9 upper→F9 lower BL-GN→3/6 (3/5):9. No F10 fuse element in series with F9 path; p111 gives positions only.",
+    "p110 assembly 8 W→2/36:4/49, 2/36:3/49a Y→assembly3 and 5/1 B:6 via Y branch; 2/36:2/31 SB→31/31→31/10. Do not infer duty/frequency or activation logic from physical page.",
+    "p110 5/1 B:7 BL-GN→C9 (p111 cavity1)→GN→C29:3→3/44 buckle, return SB via C29:4→31/9. p110 drawn unfastened condition; not an exhaustive buckle-state/contact matrix. No connection to SRS established.",
+    "p19 C9:1 GN driver seat belt lock pos.3; p21 31/9 lists power seats, parking brake, heated seats and driver seat belt lock; 31/10 lists flasher, seat belt reminder relay and other loads. p111 corroborates selected physical locations, not common impedance.",
+    "p86/p87 2/36 4/49 W,3/49a Y,2/31 SB and combined control 9(15) BL-GN,8(49) W,3(49a) Y align. p86 separately uses 4(R) BL-GN right indicator; do not merge 4(R) with 9(15).",
+    "p6 15I state table excludes key III from listed supply; no transient or backfeed claim. p103 color conflict remains; p105 three R depiction repeats.",
+    "p112 named USA/Canada/Korea key-warning profile is not analyzed here; p111 base physical layout not assumed installed in Korean car."
+  ],
+  "diagnostic_implications": [
+    "Shared flasher observation: belt warning pulse and turn/hazard pulses may share a functional source in p110 profile. A pulse alone cannot identify requested function. No claim that indicator lamps necessarily flash during belt warning. Need observed ignition state, switch state, buckle state and isolated lamp path before attribution.",
+    "Keep supply BL-GN at switch9, BL-GN right indicator at switch4 (p86/87), and B:7 buckle return BL-GN as distinct circuit identities.",
+    "Monitor B:6 and B:7 independently only after input loading/backfeed analysis; a false belt warning or flasher malfunction is a plausible induced-fault hypothesis, not verified. Never inject test signals or bridge buckle/ground circuits on vehicle.",
+    "Separate 31/31→31/10 flasher return and 31/9 buckle return. Correlated fuel pump, cluster, lighting or seat-related symptoms are hypotheses requiring loaded voltage drop evidence; common body point is not proof of shared conductor resistance.",
+    "Do not equate seat belt reminder with bulb malfunction indicator 7/75 or SRS; separate functions even if shared distribution or cluster. No false-warning immunity approval.",
+    "Physical connector positions can guide future isolated bench mapping; no wire piercing, ECU pin injection, or live connection approval."
+  ],
+  "unresolved_items": [
+    "P111-D01: Actual Korean/target profile, buckle and cluster part numbers, 2/36 and 3/6 (3/5) fitted identity, C9/C29 mating orientation and installed continuity; compare p112/113, p114/115, component list and vehicle.",
+    "P111-D02: Actual flasher output frequency/duty/load dependence, internal switch state matrix, B:6/B:7 voltage/current and input loading/backfeed; bench then vehicle verification only.",
+    "P111-D03: 31/9 and 31/10 shared ground path, 31/31 rail geometry, fuse F9/F10 socket tap identification, 15/1 lead count and loaded drop; no physical proof.",
+    "P111-D04: Cross-page ledger integration including p109/110, original Python gate on exact canonical baseline plus origin revisions, and final remote verification pending.",
+    "P111-D05: Confirm no induced false belt or bulb malfunction warning, no unintended flasher operation and no SRS interaction through input loading or fault condition. Separate bench tests and independent safe interface FMEA."
+  ],
+  "deferred_reaudit": {
+    "state": "PENDING_CANONICAL_INTEGRATION",
+    "baseline_commit": "6c3ea0fee458a8241c2caac957699c7c3c1f12d2",
+    "baseline_ledger_blob": "d4840fe2ff9e8d80f3417880da9d726e853fcaae",
+    "note": "Do not mark ledger reviews complete or mutate canonical while adjacent pages are processed in parallel. Recompute actual candidate set from final record and latest ledger, preserving all prior review history."
+  }
+}
