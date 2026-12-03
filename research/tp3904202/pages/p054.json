@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "record_id": "TP3904202-P054-R0",
+  "record_id": "TP3904202-P054-R1",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -215,5 +215,55 @@
     "Actual installed market and connector fitment, exact 3/2 and 3/5 matrices, 16/1:6 and 3/2:5 physical paths.",
     "Stalk direct-load rating and heating, relay/monitor thresholds and timing, fuse values, independent exhaustive segment audit.",
     "No electrical threshold or vehicle connection approval."
+  ],
+  "deferred_reaudit": [
+    {
+      "id": "P054-D01",
+      "source_page": 56,
+      "source_revision": "TP3904202-P056-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "Canada repeats USA direct stalk56a BL-W to F17/F18 without 2/50; European relay-command signal must not be merged. Actual rating and fitment not established.",
+      "evidence_locator": "CA04–CA05"
+    },
+    {
+      "id": "P054-D01",
+      "source_page": 57,
+      "source_revision": "TP3904202-P057-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "Canada stalk56a/5 BL-W and 56b/1 Y-W corroborate North American direct-feed drawing; no actual load rating.",
+      "evidence_locator": "3/5 panel"
+    },
+    {
+      "id": "P054-D02",
+      "source_page": 56,
+      "source_revision": "TP3904202-P056-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "Canada depicts two Y-W leads at 3/2:5 in main switch box unlike separate reference in USA p54. 16/1:6 remains a reference without physical continuity proof.",
+      "evidence_locator": "CA02"
+    },
+    {
+      "id": "P054-D02",
+      "source_page": 57,
+      "source_revision": "TP3904202-P057-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "Canadian physical 3/2 panel explicitly shows two Y-W wires at5, unlike USA p55 four leads. No USA cavity/continuity proof.",
+      "evidence_locator": "3/2 panel"
+    },
+    {
+      "id": "P054-D03",
+      "source_page": 56,
+      "source_revision": "TP3904202-P056-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "Canada repeats North American lamp ground3 and low-beam monitor paths; F17 lower taps2/3 shown. No physical socket mapping, threshold or independent USA audit.",
+      "evidence_locator": "CA05–CA07"
+    },
+    {
+      "id": "P054-D03",
+      "source_page": 57,
+      "source_revision": "TP3904202-P057-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "Two physical lamp illustrations per side show ground3 SB; corroborates Canadian profile, not actual USA installed hardware.",
+      "evidence_locator": "lamp panels"
+    }
   ]
 }
