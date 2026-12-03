@@ -11,12 +11,12 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: '4906a159bebdb93283c7fe93825f4ad6dceba48a'
+          ref: '7bc283cad68d69cee760bf7ae5c83d1924155b6d'
       - name: Original gate and linked evidence
         shell: bash
         run: |
           set -euo pipefail
-          test "$(git rev-parse HEAD)" = '4906a159bebdb93283c7fe93825f4ad6dceba48a'
+          test "$(git rev-parse HEAD)" = '7bc283cad68d69cee760bf7ae5c83d1924155b6d'
           test "$(git hash-object research/tp3904202/review_gate.py)" = bd6662a6b9981314161321bb96382b3c562e2af2
           test "$(git hash-object research/tp3904202/deferred_review.json)" = a707ccec477a22f95b022796be26651f5d2604e0
           python research/tp3904202/review_gate.py --self-test
@@ -34,6 +34,7 @@ jobs:
           assert all(p['document']['printed_page']==n for n,p in pages.items())
           assert all(not p.get('runtime_changes',False) and not p.get('vehicle_connection_approved',False) for p in pages.values())
           assert pages[118]['status']['page_capture_closed'] is True
+          assert pages[118]['status']['page_audit_complete'] is True
           rows=[(e,r) for e in l['entries'] for r in e['reviews'] if r.get('source_page')==118 and r.get('source_revision')==pages[118]['record_id']]
           assert len(rows)==100 and len({e['id'] for e,r in rows})==100
           assert collections.Counter(r['outcome'] for e,r in rows)=={'PARTIAL_EVIDENCE':20,'NO_NEW_EVIDENCE':80}
