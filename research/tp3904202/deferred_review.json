@@ -2644,7 +2644,7 @@
         "starter"
       ],
       "requirement": "AW schematic",
-      "status": "PARTIAL",
+      "status": "RESOLVED_DOCUMENT",
       "reviews": [
         {
           "source_page": 10,
@@ -2712,6 +2712,22 @@
           "rationale": "Selector-associated 3/40 and C166:5 BL-GN/:6 P(W) physical labels corroborate p42; no P/N matrix or actual rotation evidence.",
           "evidence_locator": "3/40, C166, C2, C51 panels",
           "origin_review_commit": "b82ea9de6b002f1dd2a86270e8e8ffbd06bf43c5"
+        }
+      ],
+      "thematic_cross_audits": [
+        {
+          "id": "TP3904202-CLOSURE-AUDIT-075-A",
+          "commit": "6ec521137232ef0a297373d0d69a2a9420e3eee8",
+          "outcome": "RESOLVED_DOCUMENT",
+          "finding": "Terminal50 is a start request from 3/1, with upstream junction to C2:24 and service socket 17/1:1; automatic 3/40 contact in path from C166:6 to C166:5, C2:1, C51:5, starter50. Closure needed for starter energization; solenoid engagement and motor operation distinct. p6 shows terminal50 energized in III, not II. Request does not establish actual rotation.",
+          "source_pages": [
+            6,
+            42
+          ],
+          "evidence_locator": "p6 ignition output table; p42 upper circuit and three operation captions",
+          "limits": "P042-D01/D02 and P068-D03/D04/D05 retain fitted contact matrix, LH30 run-state semantics, alias discrepancies and measured thresholds. No global no-stall conclusion.",
+          "document_subclaim_status": "RESOLVED_DOCUMENT",
+          "lookahead_only": false
         }
       ]
     },
@@ -3156,7 +3172,7 @@
         "2/23"
       ],
       "requirement": "Variant-specific paths",
-      "status": "PARTIAL",
+      "status": "RESOLVED_DOCUMENT",
       "reviews": [
         {
           "source_page": 22,
@@ -3218,6 +3234,23 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Source does not establish the exact remaining claim; prior profile restrictions and physical-validation gate retained.",
           "evidence_locator": "printed p37 physical illustrations"
+        }
+      ],
+      "thematic_cross_audits": [
+        {
+          "id": "TP3904202-CLOSURE-AUDIT-075-A",
+          "commit": "6ec521137232ef0a297373d0d69a2a9420e3eee8",
+          "outcome": "RESOLVED_DOCUMENT",
+          "finding": "p7 E=2/13 fuel injection, M=2/23 fuel pump relay. p22 NA B230F/FB/FD/G uses 2/23, p24 FT/GT uses 2/13. RSR 2/12 separately drawn in both. Do not substitute positions or assign physical part numbers.",
+          "source_pages": [
+            7,
+            22,
+            24
+          ],
+          "evidence_locator": "p7 distribution positions E and M; p22 2/23; p24 2/13",
+          "limits": "P007-D01/D02, P022-D06 and P024-D02 retain physical parts, suppression, pinout electrical behavior and timing.",
+          "document_subclaim_status": "RESOLVED_DOCUMENT",
+          "lookahead_only": false
         }
       ]
     },
@@ -4172,7 +4205,7 @@
         "fuel gauge"
       ],
       "requirement": "Identify each endpoint separately",
-      "status": "PARTIAL",
+      "status": "RESOLVED_DOCUMENT",
       "reviews": [
         {
           "source_page": 20,
@@ -4354,6 +4387,24 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No C1:9/16/17 or actual primer pump path.",
           "evidence_locator": "printed p75 C1,31/11,31/13"
+        }
+      ],
+      "thematic_cross_audits": [
+        {
+          "id": "TP3904202-CLOSURE-AUDIT-075-A",
+          "commit": "6ec521137232ef0a297373d0d69a2a9420e3eee8",
+          "outcome": "RESOLVED_DOCUMENT",
+          "finding": "5/1C:3 GR-W → C1:9 → C93:2 → 6/33-1 or -2 sender. 5/1C:4 BN → C1:16 → C93:3 → sender. C1:17 P → C93:1 → LH primer pump via F11; C93:4 SB pump return separate. p115 independently labels C1:9/16 and C93:2/3.",
+          "source_pages": [
+            22,
+            24,
+            114,
+            115
+          ],
+          "evidence_locator": "p114 lower-right fuel gauge circuit and 5/1C table; p115 C1/C93/sender panels; p22/24 primer branch",
+          "limits": "Actual sender resistance curve, supply, installed parts and continuity not confirmed; P009-D01/D08 and rear ground issues retain physical gates. Do not assume C93:3 is chassis ground.",
+          "document_subclaim_status": "RESOLVED_DOCUMENT",
+          "lookahead_only": true
         }
       ]
     },
@@ -5806,7 +5857,7 @@
         "2/12"
       ],
       "requirement": "Separate turbo C2:10 from NA target and establish C3:7 path",
-      "status": "PARTIAL",
+      "status": "RESOLVED_DOCUMENT",
       "reviews": [
         {
           "source_page": 11,
@@ -6073,6 +6124,24 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No C2:10 or C3:7.",
           "evidence_locator": "printed p73 C2,C3"
+        }
+      ],
+      "thematic_cross_audits": [
+        {
+          "id": "TP3904202-CLOSURE-AUDIT-075-A",
+          "commit": "6ec521137232ef0a297373d0d69a2a9420e3eee8",
+          "outcome": "RESOLVED_DOCUMENT",
+          "finding": "NA C3:7 BN reaches battery-positive junction and F1. Turbo C2:10 BN reaches battery-positive junction and F1. Turbo C3:7 is LH30 start-related line, not B+. The two profiles must not be merged.",
+          "source_pages": [
+            11,
+            12,
+            22,
+            24
+          ],
+          "evidence_locator": "p11 C2 row10; p12 C3 row7; p22 top right C3:7 BN; p24 top right C2:10 BN and lower C3:7",
+          "limits": "p12 prints BN in row7 beside turbo LH30 while p24 draws P-W. Endpoint decision only, color discrepancy separate. P012-D01 RSR table conflict remains.",
+          "document_subclaim_status": "RESOLVED_DOCUMENT",
+          "lookahead_only": false
         }
       ]
     },
@@ -6629,6 +6698,25 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No C2:20/21.",
           "evidence_locator": "printed p73 C2"
+        }
+      ],
+      "thematic_cross_audits": [
+        {
+          "id": "TP3904202-CLOSURE-AUDIT-075-A",
+          "commit": "6ec521137232ef0a297373d0d69a2a9420e3eee8",
+          "outcome": "PARTIAL_EVIDENCE",
+          "finding": "7/7 instrument ECT sender pin2 Y-SB → C51:8 → C2:21 → 5/1A:7; pin1 Y-W → C51:1 → C2:20 → 5/1A:8. Separate from 7/16 LH/EZK engine ECT drawn in p22/34.",
+          "source_pages": [
+            11,
+            22,
+            34,
+            114,
+            115
+          ],
+          "evidence_locator": "p114 5/1A rows7/8 and lower-right circuit; p115 C2, C51 and 7/7 illustration",
+          "limits": "Service specifications and bench electrical properties remain unverified; leave overall PARTIAL with explicit document closure.",
+          "document_subclaim_status": "RESOLVED_DOCUMENT",
+          "lookahead_only": true
         }
       ]
     },
@@ -7985,7 +8073,7 @@
         "OBD"
       ],
       "requirement": "Trace variant-specific endpoints and record signal direction only with source.",
-      "status": "PARTIAL",
+      "status": "RESOLVED_DOCUMENT",
       "reviews": [
         {
           "source_page": 13,
@@ -8207,6 +8295,24 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No C3:5/6/7/24 engine paths.",
           "evidence_locator": "printed p73 C3"
+        }
+      ],
+      "thematic_cross_audits": [
+        {
+          "id": "TP3904202-CLOSURE-AUDIT-075-A",
+          "commit": "6ec521137232ef0a297373d0d69a2a9420e3eee8",
+          "outcome": "RESOLVED_DOCUMENT",
+          "finding": "NA LH12→C3:24 GN-W→C2:25→OBD A2; NA C3:6 BL→coil15; NA LH30 via C3:5 P-W. Turbo LH12 via C3:6 GN-GR→C2:25→A2, LH30 via C3:7 P-W in schematic; C3:24 washer-fluid function table, not turbo LH12. Endpoint assignment resolved without inferring direction, state threshold or physical color.",
+          "source_pages": [
+            12,
+            22,
+            24,
+            34
+          ],
+          "evidence_locator": "p12 C3 rows5,6,7,24; p22 lower LH12 and LH30; p24 lower LH12 and LH30; p34 coil15",
+          "limits": "p12 row7 color discrepancy tracked separately; p98/99 future recheck retained; P068-D03 retains exact 935 LH30 semantics.",
+          "document_subclaim_status": "RESOLVED_DOCUMENT",
+          "lookahead_only": false
         }
       ]
     },
@@ -20377,6 +20483,23 @@
           "rationale": "F5 port physically corroborated but no 5/1C:1 or C144 downstream evidence.",
           "evidence_locator": "printed p75 11/5"
         }
+      ],
+      "thematic_cross_audits": [
+        {
+          "id": "TP3904202-CLOSURE-AUDIT-075-A",
+          "commit": "6ec521137232ef0a297373d0d69a2a9420e3eee8",
+          "outcome": "PARTIAL_EVIDENCE",
+          "finding": "5/1C:1 is combined instrument terminal30+ GN-R, not ECU supply signal or unexplained load. p114 F5 supply to 5/1C:1 corroborates p70 continuation. C144:1 downstream warning-lamp path already established by p72.",
+          "source_pages": [
+            70,
+            72,
+            114
+          ],
+          "evidence_locator": "p114 5/1C row1 Supply 30+ GN-R and lower F5/clock supply drawing; p70 GL05; p72 IL02/04 prior reviewed",
+          "limits": "Physical continuity, fitted loads and final graph remain unverified; leave overall PARTIAL with explicit document closure.",
+          "document_subclaim_status": "RESOLVED_DOCUMENT",
+          "lookahead_only": true
+        }
       ]
     },
     {
@@ -20757,6 +20880,29 @@
           "origin_review_commit": "0e5b744230fb89ffc1f85e54dc5833d6238425dc"
         }
       ]
+    },
+    {
+      "id": "P075-A-D01",
+      "origin_page": 12,
+      "issue": "C3:7 turbo LH30 color in p12 row7 BN vs p24 schematic P-W; profile endpoint resolved separately",
+      "status": "CONFLICT",
+      "trigger_pages": [
+        98,
+        99,
+        132,
+        133
+      ],
+      "watch_terms": [
+        "C3:7",
+        "LH30"
+      ],
+      "external_triggers": [
+        "VEHICLE",
+        "OEM_935",
+        "FINAL_TOPOLOGY"
+      ],
+      "requirement": "Preserve exact original labels and verify fitted turbo color/segment before physical mapping. Do not apply turbo C3:7 to NA B230FB.",
+      "reviews": []
     }
   ],
   "scope_reference": "scope.json",
@@ -20842,5 +20988,14 @@
     "disposition": "OEM comparator JE establishes gear-engagement stall diagnostic relevance of LH30 P/N. Ordinary open alone not a direct RUN supply cutoff. False P/N in drive can impair idle load compensation; exact 935 behavior, physical fault causality and safe input design unverified.",
     "runtime_enabled": false,
     "vehicle_connection_approved": false
-  }
+  },
+  "closure_audit_references": [
+    {
+      "id": "TP3904202-CLOSURE-AUDIT-075-A",
+      "path": "closure_audit_p075_a.json",
+      "commit": "6ec521137232ef0a297373d0d69a2a9420e3eee8",
+      "scope": "targeted document claims; not sequential audit",
+      "next_printed_page": 76
+    }
+  ]
 }
