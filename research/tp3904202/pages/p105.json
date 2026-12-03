@@ -1,0 +1,164 @@
+{
+  "schema_version": 2,
+  "record_id": "TP3904202-P105-R0",
+  "document": {
+    "id": "TP3904202",
+    "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
+    "printed_page": 105,
+    "pdf_page_1_based": 107
+  },
+  "runtime_changes": false,
+  "vehicle_connection_approved": false,
+  "next": {
+    "printed_page": 106
+  },
+  "status": {
+    "image": "CONFIRMED",
+    "scope": "BULB_MALFUNCTION_INDICATOR_SHARED_CHASSIS_PHYSICAL_ILLUSTRATIONS",
+    "page_capture_closed": true,
+    "page_audit_complete": false,
+    "topology_approved": false,
+    "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
+    "audit_limit": "Full page and five 6x crops inspected; mandatory reaudits and original Python gate pending. Installed profile, continuity, electrical safety and independent exhaustive coverage unapproved."
+  },
+  "topic": "Bulb malfunction indicator — component locations and connector illustrations",
+  "source_locator": "Verified original SHA and 173 pages; printed105/PDF107/fitz106, 596x842pt. Full 3x image; 6x crops (50,55,330,245),(335,55,575,245),(50,512,282,804),(285,660,575,804),(60,300,545,520).",
+  "panels": [
+    {
+      "id": "P105-A",
+      "region": "upper left",
+      "component": "5/1,10/88",
+      "raw": [
+        "D:4 BL-R",
+        "C:15 BL-Y",
+        "10/88"
+      ],
+      "finding": "Rear of instrument cluster with four rectangular multi-contact connectors, other housings/fasteners and bulb-holder row; D:4 lead drawn to short middle connector; C:15 to long lower-right connector. 10/88 illustrated separately as exclamation in circular bulb-shaped warning pictogram with radial marks. No specific bulb holder identification or PCB trace, no pin numbering orientation, no mating-side view."
+    },
+    {
+      "id": "P105-B",
+      "region": "upper right",
+      "component": "3/1",
+      "raw": [
+        "30 R",
+        "30 R",
+        "15R BL-R"
+      ],
+      "finding": "Circular electrical switch connector shows separate labeled 30 positions and one 15R position; additional unlabelled cavities; separate key/lock assembly below. Not full switch pinout, no 15I annotation, no state/contact matrix."
+    },
+    {
+      "id": "P105-C",
+      "region": "center",
+      "component": "dashboard overview",
+      "raw": [
+        "15/1 (dashed left locator)"
+      ],
+      "finding": "Left-hand steering depiction; solid red leaders to cluster, steering-column/ignition area, center console and right lower footwell; dashed red location leaders for distribution at left and right. These are location pointers, not conductors or proof of two installed distribution units or RHD geometry."
+    },
+    {
+      "id": "P105-D",
+      "region": "lower left, top-side central electrical unit",
+      "component": "7/75,2/4",
+      "raw": [
+        "7/75 K/1 BL-Y",
+        "7/75 31/8 SB",
+        "2/4 31/1 SB, SB"
+      ],
+      "finding": "Round housing highlighted red in rear row and rectangular relay highlighted red separately; no inference of actual housing color or relay slot letter. 2/4:31/1 explicitly two SB leads; 7/75:31/8 single printed SB. Labels corroborate p104 but do not prove double crimp construction, same physical return conductor or module terminal orientation. Other pins/fuses unlabeled."
+    },
+    {
+      "id": "P105-E",
+      "region": "lower left, underside central electrical unit",
+      "component": "31/31",
+      "raw": [
+        "31/31"
+      ],
+      "finding": "Black longitudinal strip highlighted in underside socket/fuse layout; no individual ground tap identities, terminal counts, electrical continuity or resistance from graphic. Round socket pictured but no numbered cavities."
+    },
+    {
+      "id": "P105-F",
+      "region": "lower middle",
+      "component": "15/1",
+      "raw": [
+        "R",
+        "R",
+        "R"
+      ],
+      "finding": "Rectangular distribution housing with two mounting ears/screw symbols and three depicted red leads. p103 depicted six R leads in different function illustration; retain both selective views; cannot infer fitted lead count, different part or rail assignments."
+    },
+    {
+      "id": "P105-G",
+      "region": "lower right",
+      "component": "31/10",
+      "raw": [
+        "31/10"
+      ],
+      "finding": "Multi-lead body ground attachment next to body/fasteners, linked by solid red locator to right lower footwell in depicted LHD dash. Individual wires unlabeled; ground symbol enlarged. No actual torque, conductor mapping, voltage drop or shared resistance proven."
+    }
+  ],
+  "terminal_labels": {
+    "5/1": {
+      "D:4": "BL-R",
+      "C:15": "BL-Y"
+    },
+    "10/88": "warning pictogram",
+    "3/1": {
+      "30": [
+        "R",
+        "R"
+      ],
+      "15R": "BL-R"
+    },
+    "7/75": {
+      "K/1": "BL-Y",
+      "31/8": "SB"
+    },
+    "2/4": {
+      "31/1": [
+        "SB",
+        "SB"
+      ]
+    },
+    "15/1": [
+      "R",
+      "R",
+      "R"
+    ],
+    "31/31": "underside strip",
+    "31/10": "body ground attachment"
+  },
+  "cross_references": [
+    {
+      "page": 104,
+      "finding": "D:4, C:15, 7/75 K/1 and31/8,2/4 31/1,3/1 15R and30 labels corroborated; dual SB printed at 2/4:31/1 adds physical evidence; no actual continuity or output behavior."
+    },
+    {
+      "page": 103,
+      "finding": "Two 30 R and15R BL-R corroborated; no15I shown. p103 15/1 six R vs p105 three selected R not established contradiction."
+    },
+    {
+      "page": 91,
+      "finding": "2/4 31/1 alias corroborated; no 3/86 or other terminal multiplicity."
+    },
+    {
+      "page": 87,
+      "finding": "15/1 geometry and central 31/31 strip context; no rail/tap mapping."
+    },
+    {
+      "page": 21,
+      "finding": "31/10 physical attachment, shared ground context; no individual LH pump lead or causal link."
+    }
+  ],
+  "diagnostic_implications": [
+    "Documentary candidate observation sites 5/1 D:4, C:15,7/75 K/1,31/8 and local ground, not approved connection points.",
+    "If C:15 differs from K in synchronized validated same-reference observation, wiring/connector or measurement error possible; p105 does not prove equal voltages.",
+    "P104-D05 false-warning analysis: distinct D:4 supply, C:15/K and module local ground labels confirmed; inspect exact fitted connector/part, bench healthy load baseline and observer interference; no signal injection.",
+    "2/4 dual SB could support physical shared-return investigation, not evidence of series wiper relay or engine-stall causality.",
+    "Warning pictogram alone does not identify specific rear bulb holder. Verify cluster variant, PCB and actual terminal orientation before any probe."
+  ],
+  "unresolved_items": [
+    "Actual fitted module/cluster/relay identity, connector viewing side, numbered cavity orientation and harness continuity; 7/75 full variant pinmap and actual pin3/4/5 roles.",
+    "15/1 selected lead count vs p103 six leads, actual rail/branch mapping, 31/31 and31/10 ground/tap geometry, 2/4 dual SB actual termination and loaded impedance.",
+    "P104-D05 false assertion/suppression, observer leakage and loading, actual lamp state/current, electrical acceptance criteria remain unverified; no bench test or vehicle connection."
+  ]
+}
