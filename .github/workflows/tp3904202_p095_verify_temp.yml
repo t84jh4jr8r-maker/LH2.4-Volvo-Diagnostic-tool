@@ -1,0 +1,84 @@
+name: TP3904202 p95 temporary verification
+on:
+  push:
+    branches:
+      - research/tp3904202-page-audit
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Original gate and preservation
+        shell: bash
+        run: |
+          set -euo pipefail
+          git rev-parse HEAD
+          cd research/tp3904202
+          test "$(git hash-object review_gate.py)" = bd6662a6b9981314161321bb96382b3c562e2af2
+          python review_gate.py --self-test
+          python review_gate.py 95 --check
+          python - <<'PY'
+          import collections,json,pathlib,subprocess,review_gate
+          root='research/tp3904202/'
+          base='deee96c855c35749a9f603a7e545da60d42f8e52'
+          def old(path,sha=base):
+              return json.loads(subprocess.check_output(['git','show',sha+':'+root+path]))
+          def read(path):
+              b=pathlib.Path(path).read_bytes()
+              j=json.loads(b)
+              assert b==(json.dumps(j,ensure_ascii=False,indent=2)+'\n').encode(),path
+              return j
+          p=read('pages/p095.json')
+          l=read('deferred_review.json')
+          before=old('deferred_review.json')
+          assert not review_gate.queue(before,old('pages/p094.json'),94)
+          assert len(l['entries'])==251 and len(before['entries'])==249
+          assert {k:v for k,v in l.items() if k!='entries'}=={k:v for k,v in before.items() if k!='entries'}
+          count=collections.Counter()
+          origins=collections.Counter()
+          for a,b in zip(before['entries'],l['entries']):
+              assert {k:v for k,v in a.items() if k!='reviews'}=={k:v for k,v in b.items() if k!='reviews'},a['id']
+              assert b['reviews'][:len(a['reviews'])]==a['reviews'],a['id']
+              for x in b['reviews'][len(a['reviews']):]:
+                  assert x['source_page']==95 and x['source_revision']==p['record_id']
+                  count[x['outcome']]+=1
+                  if x['outcome']!='NO_NEW_EVIDENCE':
+                      n=b['origin_page'];origins[n]+=1
+                      path='pages/p%03d.json'%n
+                      op=old(path,x['origin_review_commit'])
+                      assert any(y['id']==b['id'] and y['source_page']==95 and y['source_revision']==p['record_id'] and y['finding']==x['rationale'] and y['evidence_locator']==x['evidence_locator'] for y in op['deferred_reaudit'])
+          assert count=={'PARTIAL_EVIDENCE':11,'NO_NEW_EVIDENCE':72},count
+          assert origins=={7:1,9:1,11:1,12:1,19:1,20:1,21:1,46:1,94:3}
+          for n in origins:
+              path='pages/p%03d.json'%n
+              a=old(path);b=read(path);new=b.pop('deferred_reaudit')
+              prior=a.pop('deferred_reaudit',[])
+              if isinstance(prior,dict):
+                  assert b.pop('deferred_reaudit_prior_summary')==prior
+                  prior=[]
+              assert new[:len(prior)]==prior and len(new)==len(prior)+origins[n]
+              assert int(b['record_id'].split('-R')[-1])==int(a['record_id'].split('-R')[-1])+1
+              b['record_id']=a['record_id']
+              assert a==b,path
+          assert [x['id'] for x in l['entries'][-2:]]==['P095-D01','P095-D02']
+          assert sum(len(x['reviews']) for x in l['entries'])==3778
+          assert not p['runtime_changes'] and not p['vehicle_connection_approved']
+          assert len(p['panels'])==14
+          assert p['terminal_labels']['2/16']['3']=='86 BL-Y,BL-Y'
+          assert p['terminal_labels']['2/16']['4']=='15 OR,OR'
+          assert p['terminal_labels']['3/13 unnumbered connector']['2']=='BL-Y'
+          assert p['terminal_labels']['C6']['2']=='Y-W'
+          paths=sorted(pathlib.Path('pages').glob('p*.json'))
+          assert [x.name for x in paths]==['p%03d.json'%n for n in range(1,96)]
+          pending={n:len(review_gate.queue(l,read('pages/p%03d.json'%n),n)) for n in range(1,96)}
+          print('p95 reviews',dict(count),'origin links',sum(origins.values()))
+          print('Regression pending',sum(pending.values()),'pages',sum(bool(v) for v in pending.values()),'latest',{n:v for n,v in pending.items() if n>=87})
+          print('Ledger status',dict(collections.Counter(x['status'] for x in l['entries'])))
+          print('Ledger blob',subprocess.check_output(['git','hash-object','deferred_review.json'],text=True).strip())
+          print('P95 blob',subprocess.check_output(['git','hash-object','pages/p095.json'],text=True).strip())
+          PY
