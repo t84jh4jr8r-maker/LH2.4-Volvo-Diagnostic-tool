@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "record_id": "TP3904202-P022-R7",
+  "record_id": "TP3904202-P022-R8",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -1031,6 +1031,22 @@
       "outcome": "PARTIAL_EVIDENCE",
       "finding": "F12 raw terminal1 from 15R BL-R, terminal3 BL-R to C166:8 reversing switch path documented. This function does not establish F13 or pump branch behavior, F12 rating, or crank transient behavior.",
       "evidence_locator": "RV01"
+    },
+    {
+      "id": "P022-D04",
+      "source_page": 98,
+      "source_revision": "TP3904202-P098-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "p98 15R BL-R enters F12 upper1; upper bridge to F13 upper1 BL→C2:28→A4. No passage through fuse elements on this branch. p4 lower BL output is separately drawn and not equated with p98 upper tap; no F11 or pump change, actual socket continuity and source impedance unverified.",
+      "evidence_locator": "p98 O98-01; p4 segment_netlist F13; p22 prior shared branch"
+    },
+    {
+      "id": "P022-D08",
+      "source_page": 98,
+      "source_revision": "TP3904202-P098-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "p98 confirms A2 LH4/23:12 via variant-specific C2:25/C3 ports and A6 EZK4/10:1, A4 supply, A8 separate ground. A6 also has excluded REX dashed alternate. No direction, line behavior or ECU inter-module signal semantics inferred.",
+      "evidence_locator": "p98 O98-01,02,04,05"
     }
   ],
   "diagnostic_notes": {
