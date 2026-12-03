@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "record_id": "TP3904202-P089-R0",
+  "record_id": "TP3904202-P089-R1",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -160,7 +160,17 @@
     "2/4 socket alias 15/4 and F15/F16 physical tap/bridge continuity, fitted ratings and 6/1/6/4 branch functions not shown here.",
     "SRS/non-SRS contact and ground geometry, actual horn ratings/current and installed variant; no SRS probing. Independent exhaustive coverage and bench/vehicle validation pending."
   ],
-  "deferred_reaudit": {
+  "deferred_reaudit": [
+    {
+      "id": "P089-D01",
+      "source_page": 90,
+      "source_revision": "TP3904202-P090-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "p90 repeats 3/12 in both schematic and matrix caption and explicitly shows numeric3/+53a Y exterior two-lead branch. Strong documentary reconciliation of p89 raw3/2 wiper panel to 3/12 functional candidate, no global 3/2 alias. Keep conflict open pending component index and physical p91/93; two-lead crimp/contact geometry still unverified.",
+      "evidence_locator": "p90 O90-02–04 and switch matrix; p89 raw lower-right panel"
+    }
+  ],
+  "deferred_reaudit_prior_summary": {
     "reviewed": 47,
     "partial_evidence": 8,
     "no_new_evidence": 39,
