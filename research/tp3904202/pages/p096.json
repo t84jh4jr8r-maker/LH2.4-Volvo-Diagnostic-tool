@@ -16,10 +16,10 @@
     "image": "CONFIRMED",
     "scope": "CIGAR_LIGHTER_SHARED_CHASSIS_CIRCUIT",
     "page_capture_closed": true,
-    "page_audit_complete": false,
+    "page_audit_complete": true,
     "topology_approved": false,
     "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
-    "audit_limit": "Document capture recorded; mandatory review and original Python gate pending. Physical/electrical validation, independent exhaustive coverage and installed topology not approved."
+    "audit_limit": "Document capture and mandatory review completed. Actual fitted hardware, physical/electrical validation, independent exhaustive coverage and installed topology remain unapproved."
   },
   "topic": "Cigar lighter",
   "source_locator": "Original PDF SHA-256 and 173 pages verified. Printed96/PDF98/fitz97, 596x842pt. Full 3x image; 6x upper-left, lower-left, lower-right crops; 12x distribution crop (88,288,255,354). Two function drawings.",
@@ -157,6 +157,15 @@
     "no_new_evidence": 17,
     "new_items": 2,
     "ledger_commit": "6b2bc745175e628d7c417af98fd18416b4629443",
-    "gate_execution": "Original Python gate pending; no approval."
+    "gate_execution": "Original Python review_gate.py --self-test (6 assertions) and 96 --check passed on exact checkout; 21 mandatory reviews (4 partial,17 no new evidence), prior 251 entries and 3779 reviews preserved, 4 origin links verified, p95 baseline gate rechecked. Separate cumulative regression queue: 2399 candidates across 60 pages; p87 83,p88 60,p89 47,p90 65,p91 54,p92 56,p93 zero,p94 79,p95 zero,p96 zero.",
+    "pending": 0,
+    "gate_execution_evidence": {
+      "checkout_commit": "288c077a9ab1f4c0f110ac5adad16d58f68568d1",
+      "workflow_run_id": 47101941268,
+      "job_id": 144237689725,
+      "result": "success",
+      "url": "https://github.com/t84jh4jr8r-maker/LH2.4-Volvo-Diagnostic-tool/actions/runs/47101941268/job/144237689725",
+      "ledger_blob": "75f64b53336da7430725084783139268dbc815bc"
+    }
   }
 }
