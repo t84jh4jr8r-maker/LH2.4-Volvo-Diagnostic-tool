@@ -1208,6 +1208,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Ground fasteners shown; no shield termination.",
           "evidence_locator": "printed p111 P111-D,I"
+        },
+        {
+          "source_page": 112,
+          "source_revision": "TP3904202-P112-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "Distinct documented module and buckle return endpoints; no shield or measured impedance.",
+          "evidence_locator": "printed p112 ground branches / 31/31,31/10,31/9 panels",
+          "origin_review_commit": "3a5c56b2d2c743ade8c8b08df98d2d01aaf9e8d9"
         }
       ]
     },
@@ -2594,6 +2602,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "15I is printed; 2/6 internal continuity and transients absent.",
           "evidence_locator": "printed p111 P111-G,B"
+        },
+        {
+          "source_page": 112,
+          "source_revision": "TP3904202-P112-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No 2/6 contact or transient evidence.",
+          "evidence_locator": "printed p112 3/1,2/5"
         }
       ]
     },
@@ -3565,6 +3580,14 @@
           "rationale": "Physical F9/F10 positions corroborate p110 feed context; no fuse socket mapping or current.",
           "evidence_locator": "printed p111 P111-B,E; p110 cross-reference",
           "origin_review_commit": "e98422f2cc288a4b65ac0b1ce006bb2713a49710"
+        },
+        {
+          "source_page": 112,
+          "source_revision": "TP3904202-P112-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "p112 shows the F9 protected supply split to B:7 lamp feed and 2/5:2/15 module feed, with two lower branch tap candidates and F10 supply-side bridge. No measured load current or fitted fuse rating. Physical tap labels require later evidence.",
+          "evidence_locator": "printed p112 paths 5–7; 11/9,11/10,2/5 and 5/1",
+          "origin_review_commit": "3a5c56b2d2c743ade8c8b08df98d2d01aaf9e8d9"
         }
       ]
     },
@@ -4192,6 +4215,14 @@
           "rationale": "15I BL-Y agrees p6 and p110, not p103 raw BL-R; no resistance or crank timing. Existing conflict retained.",
           "evidence_locator": "printed p111 P111-G",
           "origin_review_commit": "e98422f2cc288a4b65ac0b1ce006bb2713a49710"
+        },
+        {
+          "source_page": 112,
+          "source_revision": "TP3904202-P112-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "15I BL-Y and S Y-W separately labelled, two 30 R; no contact resistance/crank transient; p103 15I discrepancy retained.",
+          "evidence_locator": "printed p112 3/1",
+          "origin_review_commit": "3a5c56b2d2c743ade8c8b08df98d2d01aaf9e8d9"
         }
       ]
     },
@@ -4772,6 +4803,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Selective drawings cannot establish fitted equipment or mating orientation.",
           "evidence_locator": "printed p111 P111-B,G"
+        },
+        {
+          "source_page": 112,
+          "source_revision": "TP3904202-P112-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Selected switch labels do not identify installed mating orientation or equipment.",
+          "evidence_locator": "printed p112 3/1"
         }
       ]
     },
@@ -5735,6 +5773,14 @@
           "rationale": "p110 uses 2/36; p7 explicitly associates 2/5 with USA/Canada/Korea. Distinct candidates; no installed profile determination.",
           "evidence_locator": "printed p110 O110-03–05; p7 B/G; original schematic rechecked",
           "origin_review_commit": "e0e545da095fa391d3442dc188ae540cca4f4273"
+        },
+        {
+          "source_page": 112,
+          "source_revision": "TP3904202-P112-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "USA Canada Korea explicitly included, exact fitted equipment unresolved.",
+          "evidence_locator": "printed p112 p112 title and 2/5",
+          "origin_review_commit": "3a5c56b2d2c743ade8c8b08df98d2d01aaf9e8d9"
         }
       ]
     },
@@ -6215,6 +6261,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Generic LHD cabin not target market/body harness proof.",
           "evidence_locator": "printed p111 P111-K"
+        },
+        {
+          "source_page": 112,
+          "source_revision": "TP3904202-P112-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "Named market circuit and LHD depiction support candidate profile; body/harness fitment remains unverified.",
+          "evidence_locator": "printed p112 p112 title; p113 location",
+          "origin_review_commit": "3a5c56b2d2c743ade8c8b08df98d2d01aaf9e8d9"
         }
       ]
     },
@@ -6786,6 +6840,14 @@
           "rationale": "C9 and C29 selected positions documented; no wire gauge, complete bundle, shield or physical routing.",
           "evidence_locator": "printed p111 P111-F,H,K",
           "origin_review_commit": "e98422f2cc288a4b65ac0b1ce006bb2713a49710"
+        },
+        {
+          "source_page": 112,
+          "source_revision": "TP3904202-P112-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "Specific labelled warning/door connector routes and positions, no harness construction, wire gauge or shield.",
+          "evidence_locator": "printed p112 C1,C2,C144,C9,C29",
+          "origin_review_commit": "3a5c56b2d2c743ade8c8b08df98d2d01aaf9e8d9"
         }
       ]
     },
@@ -7175,6 +7237,14 @@
           "rationale": "C1 selected 3 Y-R and 4 Y in physical connector; no mating side or continuity.",
           "evidence_locator": "printed p109 panels G; original physical illustrations",
           "origin_review_commit": "0508bb3f77c6a4a5defe0a37266c258ed79e4215"
+        },
+        {
+          "source_page": 112,
+          "source_revision": "TP3904202-P112-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "C1:13 W-SB in door branch; no mating orientation or actual continuity.",
+          "evidence_locator": "printed p112 p112 C1:13",
+          "origin_review_commit": "3a5c56b2d2c743ade8c8b08df98d2d01aaf9e8d9"
         }
       ]
     },
@@ -7485,6 +7555,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Only C1:3/4 labelled; other cavities not determined.",
           "evidence_locator": "printed p109 panels G; original physical illustrations"
+        },
+        {
+          "source_page": 112,
+          "source_revision": "TP3904202-P112-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Selected callouts not proof of remaining cavity population.",
+          "evidence_locator": "printed p112 C1"
         }
       ]
     },
@@ -7836,6 +7913,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No C1:9/16/17 fuel sender or primer pump.",
           "evidence_locator": "printed p109 panels G; original physical illustrations"
+        },
+        {
+          "source_page": 112,
+          "source_revision": "TP3904202-P112-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No C1:9/16/17 sender or primer pump.",
+          "evidence_locator": "printed p112 C1"
         }
       ],
       "thematic_cross_audits": [
@@ -8179,6 +8263,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No C1:11/12 or speed signal.",
           "evidence_locator": "printed p109 panels G; original physical illustrations"
+        },
+        {
+          "source_page": 112,
+          "source_revision": "TP3904202-P112-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No C1:11/12 speed signal.",
+          "evidence_locator": "printed p112 C1"
         }
       ],
       "thematic_cross_audits": [
@@ -8820,6 +8911,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No C1:24 mapping.",
           "evidence_locator": "printed p111 P111-D,I"
+        },
+        {
+          "source_page": 112,
+          "source_revision": "TP3904202-P112-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No C1:24 ground.",
+          "evidence_locator": "printed p112 C1"
         }
       ],
       "thematic_cross_audits": [
@@ -9222,6 +9320,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No C1:10/50/51/53 rear heater.",
           "evidence_locator": "printed p109 panels G; original physical illustrations"
+        },
+        {
+          "source_page": 112,
+          "source_revision": "TP3904202-P112-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No C1:10/50/51/53 rear heater.",
+          "evidence_locator": "printed p112 C1"
         }
       ]
     },
@@ -9576,6 +9681,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No C1:29/35/36/38/41.",
           "evidence_locator": "printed p109 panels G; original physical illustrations"
+        },
+        {
+          "source_page": 112,
+          "source_revision": "TP3904202-P112-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No C1:29/35/36/38/41 endpoints.",
+          "evidence_locator": "printed p112 C1"
         }
       ]
     },
@@ -9924,6 +10036,14 @@
           "rationale": "C1:3/4 wire colors and selected physical labels corroborated, remaining endpoints and voltage/loading unresolved.",
           "evidence_locator": "printed p109 panels G; original physical illustrations",
           "origin_review_commit": "0508bb3f77c6a4a5defe0a37266c258ed79e4215"
+        },
+        {
+          "source_page": 112,
+          "source_revision": "TP3904202-P112-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "Documented W-SB door warning endpoint, no C1:26 or remaining endpoint/loading proof.",
+          "evidence_locator": "printed p112 p112 C1:13",
+          "origin_review_commit": "3a5c56b2d2c743ade8c8b08df98d2d01aaf9e8d9"
         }
       ]
     },
@@ -10368,6 +10488,14 @@
           "rationale": "C2 physical13 GN twice corroborates turn branch only; no mating face, installed continuity or engine profile mapping.",
           "evidence_locator": "printed p103 C2; P010-D01 comparison",
           "origin_review_commit": "7146a2fdc225db1debed834b262a9a8e48268c68"
+        },
+        {
+          "source_page": 112,
+          "source_revision": "TP3904202-P112-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "Door-switch W-SB connector cavity 35; not ECU pin. No universal C2 profile or mating-side assignment.",
+          "evidence_locator": "printed p112 C2:35",
+          "origin_review_commit": "3a5c56b2d2c743ade8c8b08df98d2d01aaf9e8d9"
         }
       ]
     },
@@ -10816,6 +10944,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C2:13 GN twice sole C2 label; no referenced engine/diagnostic/charging/starter/cluster pins or C3.",
           "evidence_locator": "printed p103 C2; P004-D06 comparison"
+        },
+        {
+          "source_page": 112,
+          "source_revision": "TP3904202-P112-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Only C2:35 here; no C2:10 or C3:7.",
+          "evidence_locator": "printed p112 C2"
         }
       ],
       "thematic_cross_audits": [
@@ -11266,6 +11401,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C2:13 GN twice sole C2 label; no referenced engine/diagnostic/charging/starter/cluster pins or C3.",
           "evidence_locator": "printed p103 C2; P011-D01 comparison"
+        },
+        {
+          "source_page": 112,
+          "source_revision": "TP3904202-P112-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No C2:9/25 BN or color variants.",
+          "evidence_locator": "printed p112 C2"
         }
       ]
     },
@@ -11714,6 +11856,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C2:13 GN twice sole C2 label; no referenced engine/diagnostic/charging/starter/cluster pins or C3.",
           "evidence_locator": "printed p103 C2; P011-D02 comparison"
+        },
+        {
+          "source_page": 112,
+          "source_revision": "TP3904202-P112-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No C2:20/21 temperature sensor.",
+          "evidence_locator": "printed p112 C2"
         }
       ],
       "thematic_cross_audits": [
@@ -12175,6 +12324,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C2:13 GN twice sole C2 label; no referenced engine/diagnostic/charging/starter/cluster pins or C3.",
           "evidence_locator": "printed p103 C2; P011-D03 comparison"
+        },
+        {
+          "source_page": 112,
+          "source_revision": "TP3904202-P112-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No starter, generator D+ or ignition amplifier route.",
+          "evidence_locator": "printed p112 C2"
         }
       ],
       "thematic_cross_audits": [
@@ -12628,6 +12784,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C2:13 GN twice sole C2 label; no referenced engine/diagnostic/charging/starter/cluster pins or C3.",
           "evidence_locator": "printed p103 C2; P011-D04 comparison"
+        },
+        {
+          "source_page": 112,
+          "source_revision": "TP3904202-P112-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No OBD A/B or ignition module links.",
+          "evidence_locator": "printed p112 C2"
         }
       ],
       "thematic_cross_audits": [
@@ -13084,6 +13247,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C2:13 GN twice sole C2 label; no referenced engine/diagnostic/charging/starter/cluster pins or C3.",
           "evidence_locator": "printed p103 C2; P011-D05 comparison"
+        },
+        {
+          "source_page": 112,
+          "source_revision": "TP3904202-P112-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No C2:32/33 turbo branch.",
+          "evidence_locator": "printed p112 C2"
         }
       ]
     },
@@ -13505,6 +13675,14 @@
           "rationale": "C2 physical13 GN twice corroborates turn branch only; no mating face, installed continuity or engine profile mapping.",
           "evidence_locator": "printed p103 C2; P011-D06 comparison",
           "origin_review_commit": "7146a2fdc225db1debed834b262a9a8e48268c68"
+        },
+        {
+          "source_page": 112,
+          "source_revision": "TP3904202-P112-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "C2:35 W-SB door warning in circuit, consistent with p11 table; no physical viewing side.",
+          "evidence_locator": "printed p112 p112 C2:35",
+          "origin_review_commit": "3a5c56b2d2c743ade8c8b08df98d2d01aaf9e8d9"
         }
       ]
     },
@@ -16290,6 +16468,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No C51/C132, EZK20 or amplifier/knock shield evidence.",
           "evidence_locator": "printed p111 P111-D,I"
+        },
+        {
+          "source_page": 112,
+          "source_revision": "TP3904202-P112-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No C51, C132, EZK20 or knock/amp shield.",
+          "evidence_locator": "printed p112 ground branches"
         }
       ]
     },
@@ -17265,6 +17450,14 @@
           "rationale": "p101 C143:6/5, C144:14/13/6/5 and C149/C150:2/1 numbered physical drawings corroborate p100 lock circuit labels. No actual mating orientation or fitted part.",
           "evidence_locator": "p101 original physical panels; P018-D01 comparison",
           "origin_review_commit": "d15f1107c44f2c1dcbd014e3d74face0c7fe5370"
+        },
+        {
+          "source_page": 112,
+          "source_revision": "TP3904202-P112-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "W-SB on driver A-post warning route; no passenger or crimp geometry.",
+          "evidence_locator": "printed p112 p112 C144:2",
+          "origin_review_commit": "3a5c56b2d2c743ade8c8b08df98d2d01aaf9e8d9"
         }
       ]
     },
@@ -17333,6 +17526,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Lock branches, not window or mirror supply/ground.",
           "evidence_locator": "p101 original physical illustrations; P018-D02 comparison"
+        },
+        {
+          "source_page": 112,
+          "source_revision": "TP3904202-P112-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Door warning W-SB only; no window/mirror feed or ground.",
+          "evidence_locator": "printed p112 C1,C144"
         }
       ]
     },
@@ -17519,6 +17719,14 @@
           "rationale": "C9:1 GN, BL-GN matches buckle return color transition; no heater/lighting/parking brake sharing proof.",
           "evidence_locator": "printed p111 P111-F; p110 cross-reference",
           "origin_review_commit": "e98422f2cc288a4b65ac0b1ce006bb2713a49710"
+        },
+        {
+          "source_page": 112,
+          "source_revision": "TP3904202-P112-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "GN buckle path from 2/5, distinct from other C9 functions; no shared conductor with heater/parking/illumination.",
+          "evidence_locator": "printed p112 C9:1",
+          "origin_review_commit": "3a5c56b2d2c743ade8c8b08df98d2d01aaf9e8d9"
         }
       ]
     },
@@ -18942,6 +19150,14 @@
           "rationale": "Flasher return via rail and body point corroborated; no pump return conductor common impedance.",
           "evidence_locator": "printed p111 P111-B,D; p110 cross-reference",
           "origin_review_commit": "e98422f2cc288a4b65ac0b1ce006bb2713a49710"
+        },
+        {
+          "source_page": 112,
+          "source_revision": "TP3904202-P112-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "Module return documents another load at ground location; no LH pump common wire or measured coupling.",
+          "evidence_locator": "printed p112 2/5:1/31,31/31,31/10",
+          "origin_review_commit": "3a5c56b2d2c743ade8c8b08df98d2d01aaf9e8d9"
         }
       ]
     },
@@ -18981,6 +19197,14 @@
           "rationale": "Buckle path GN/SB via C29 and ground31/9 corroborated; heater/power seat/parking brake conductor sharing unproven.",
           "evidence_locator": "printed p111 P111-H,I,J; p110 cross-reference",
           "origin_review_commit": "e98422f2cc288a4b65ac0b1ce006bb2713a49710"
+        },
+        {
+          "source_page": 112,
+          "source_revision": "TP3904202-P112-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "Buckle return corroborates p21; no shared wire with heater/power seat/parking brake.",
+          "evidence_locator": "printed p112 C29:4,31/9",
+          "origin_review_commit": "3a5c56b2d2c743ade8c8b08df98d2d01aaf9e8d9"
         }
       ]
     },
@@ -21329,6 +21553,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No C1:24 or speedometer E.",
           "evidence_locator": "printed p109 panels G; original physical illustrations"
+        },
+        {
+          "source_page": 112,
+          "source_revision": "TP3904202-P112-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No C1:24 or speedometer E.",
+          "evidence_locator": "printed p112 C1,5/1"
         }
       ],
       "thematic_cross_audits": [
@@ -22428,6 +22659,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C2:13 GN twice sole C2 label; no referenced engine/diagnostic/charging/starter/cluster pins or C3.",
           "evidence_locator": "printed p103 C2; P034-D06 comparison"
+        },
+        {
+          "source_page": 112,
+          "source_revision": "TP3904202-P112-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No EZK5/6 supply or C2:9.",
+          "evidence_locator": "printed p112 C2:35"
         }
       ],
       "thematic_cross_audits": [
@@ -23023,6 +23261,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C2:13 GN twice sole C2 label; no referenced engine/diagnostic/charging/starter/cluster pins or C3.",
           "evidence_locator": "printed p103 C2; P035-D02 comparison"
+        },
+        {
+          "source_page": 112,
+          "source_revision": "TP3904202-P112-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No C2:32 BN turbo alternative.",
+          "evidence_locator": "printed p112 C2:35"
         }
       ]
     },
@@ -23459,6 +23704,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C2:13 GN twice sole C2 label; no referenced engine/diagnostic/charging/starter/cluster pins or C3.",
           "evidence_locator": "printed p103 C2; P036-D03 comparison"
+        },
+        {
+          "source_page": 112,
+          "source_revision": "TP3904202-P112-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No turbo EZK5 or F1 supply.",
+          "evidence_locator": "printed p112 C2:35"
         }
       ],
       "thematic_cross_audits": [
@@ -23910,6 +24162,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "B:6/B:7 belt lamp only, no tach A pin.",
           "evidence_locator": "printed p111 P111-A"
+        },
+        {
+          "source_page": 112,
+          "source_revision": "TP3904202-P112-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Belt warning only; no tachometer A pin.",
+          "evidence_locator": "printed p112 5/1 B:6/B:7"
         }
       ]
     },
@@ -24462,6 +24721,14 @@
           "rationale": "Separate 15/1 illustration with three R leads; no charging current route change, gauge, lug or loaded drop.",
           "evidence_locator": "printed p111 P111-C,K",
           "origin_review_commit": "e98422f2cc288a4b65ac0b1ce006bb2713a49710"
+        },
+        {
+          "source_page": 112,
+          "source_revision": "TP3904202-P112-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "Two red 30 feeds from distribution, no charging/starter cable size or measured drop.",
+          "evidence_locator": "printed p112 p112 1/1,15/1,3/1",
+          "origin_review_commit": "3a5c56b2d2c743ade8c8b08df98d2d01aaf9e8d9"
         }
       ]
     },
@@ -24958,6 +25225,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C2:13 GN twice sole C2 label; no referenced engine/diagnostic/charging/starter/cluster pins or C3.",
           "evidence_locator": "printed p103 C2; P041-D01 comparison"
+        },
+        {
+          "source_page": 112,
+          "source_revision": "TP3904202-P112-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No alternator terminal or D24TIC cross-profile.",
+          "evidence_locator": "printed p112 C2:35"
         }
       ]
     },
@@ -26678,6 +26952,14 @@
           "rationale": "Ground rail and body attachment corroborated; no actual common impedance or symptom correlation.",
           "evidence_locator": "printed p111 P111-B,D",
           "origin_review_commit": "e98422f2cc288a4b65ac0b1ce006bb2713a49710"
+        },
+        {
+          "source_page": 112,
+          "source_revision": "TP3904202-P112-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "Separate rail/ground location documentation; no common impedance or lighting/fan/pump causality.",
+          "evidence_locator": "printed p112 31/31,31/10,31/9",
+          "origin_review_commit": "3a5c56b2d2c743ade8c8b08df98d2d01aaf9e8d9"
         }
       ]
     },
@@ -27322,6 +27604,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "3/2 four physical labels and 3/5 turn/hazard terminals only; no dedicated market heading, high/low beam aliases, switch5 double lead, 16/1, DIM-DIP regulator or state matrix.",
           "evidence_locator": "printed p103 3/2,3/5,distribution; P047-D01 comparison"
+        },
+        {
+          "source_page": 112,
+          "source_revision": "TP3904202-P112-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Seat belt/key warning, not lighting relay or exact fitted light connector.",
+          "evidence_locator": "printed p112 2/5,C2"
         }
       ],
       "owner_annotations": [
@@ -31116,6 +31405,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No US lamp part, viewing-side proof or installed routing.",
           "evidence_locator": "printed p111 P111-E"
+        },
+        {
+          "source_page": 112,
+          "source_revision": "TP3904202-P112-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No US headlamp/stalk/relay part or connector.",
+          "evidence_locator": "printed p112 C2:35"
         }
       ],
       "owner_annotations": [
@@ -32027,6 +32323,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Base illustration does not independently audit Canada or approve interface.",
           "evidence_locator": "printed p111 P111-D"
+        },
+        {
+          "source_page": 112,
+          "source_revision": "TP3904202-P112-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Korea-inclusive warning circuit, not independent Canadian lighting audit.",
+          "evidence_locator": "printed p112 31/10"
         }
       ]
     },
@@ -32310,6 +32613,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No Canada switch population, part or orientation.",
           "evidence_locator": "printed p111 P111-E"
+        },
+        {
+          "source_page": 112,
+          "source_revision": "TP3904202-P112-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No Canada headlight switch population or part.",
+          "evidence_locator": "printed p112 3/1"
         }
       ],
       "owner_annotations": [
@@ -33260,6 +33570,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Brake C1:3/4 only; no tail carrier R/BN-W or R-W.",
           "evidence_locator": "printed p109 panels G; original physical illustrations"
+        },
+        {
+          "source_page": 112,
+          "source_revision": "TP3904202-P112-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Door W-SB not tail lamp color or rear carrier.",
+          "evidence_locator": "printed p112 C1"
         }
       ]
     },
@@ -33674,6 +33991,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C9:1 belt path, no tail winding or D5 feed.",
           "evidence_locator": "printed p111 P111-F"
+        },
+        {
+          "source_page": 112,
+          "source_revision": "TP3904202-P112-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No 7/75:12-15 or F21/F22/D5 tail feed.",
+          "evidence_locator": "printed p112 C9,F9"
         }
       ]
     },
@@ -33948,6 +34272,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C1 selected brake leads only; no C22/C25 or installed tail/plate carrier.",
           "evidence_locator": "printed p109 panels G; original physical illustrations"
+        },
+        {
+          "source_page": 112,
+          "source_revision": "TP3904202-P112-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Door connector only; no rear carrier or C22/C25 body selection.",
+          "evidence_locator": "printed p112 C1"
         }
       ]
     },
@@ -34440,6 +34771,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No F25, C1:26/27, D5 or Canadian light switch.",
           "evidence_locator": "printed p109 panels G,I; original physical illustrations"
+        },
+        {
+          "source_page": 112,
+          "source_revision": "TP3904202-P112-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No C1:26/27, D5, F25 or Canadian light switch.",
+          "evidence_locator": "printed p112 p112 C1,F9"
         }
       ]
     },
@@ -34872,6 +35210,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No North American carrier or C22/C25; body market unverified.",
           "evidence_locator": "printed p109 panels G; original physical illustrations"
+        },
+        {
+          "source_page": 112,
+          "source_revision": "TP3904202-P112-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No North American rear lamp carriers.",
+          "evidence_locator": "printed p112 C1"
         }
       ]
     },
@@ -35563,6 +35908,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Round 7/75 location only, no 5/S terminal or winding; profile conflict unresolved.",
           "evidence_locator": "printed p109 panels I; original physical illustrations"
+        },
+        {
+          "source_page": 112,
+          "source_revision": "TP3904202-P112-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "2/5 key signal S is different component, not 7/75 brake-monitor S; no brake monitor selection from market heading.",
+          "evidence_locator": "printed p112 2/5:5/S"
         }
       ]
     },
@@ -35803,6 +36155,13 @@
           "rationale": "F4, brake switch and C1:3/4 selected physical labels; omission of C1:28/D5 does not establish absence or North American fitment.",
           "evidence_locator": "printed p109 panels E,G,H,I; original physical illustrations",
           "origin_review_commit": "b3917ee4b8ef8b36daa5fef96c13bf242ecb5fdd"
+        },
+        {
+          "source_page": 112,
+          "source_revision": "TP3904202-P112-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No brake C1:28/F4 or towing/extra lamp proof.",
+          "evidence_locator": "printed p112 C1"
         }
       ]
     },
@@ -36249,6 +36608,13 @@
           "rationale": "15R BL-R at 3/1 and F12/15/9 location corroborate supply context only; no reversing output or D5 route.",
           "evidence_locator": "printed p109 panels B,I,J; original physical illustrations",
           "origin_review_commit": "58b66f57654c6f802915b2be4753a0cc588bb122"
+        },
+        {
+          "source_page": 112,
+          "source_revision": "TP3904202-P112-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No reverse F12/15R or D5:8 feed.",
+          "evidence_locator": "printed p112 C1,3/1"
         }
       ],
       "thematic_cross_audits": [
@@ -36672,6 +37038,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "F5 label only; no glove/vanity/interior loads or rear grounds.",
           "evidence_locator": "printed p103 distribution; P070-D02 comparison"
+        },
+        {
+          "source_page": 112,
+          "source_revision": "TP3904202-P112-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Door warning W-SB at :2, not :1 or 5/1 C:1/F5 path.",
+          "evidence_locator": "printed p112 C144:2"
         }
       ],
       "thematic_cross_audits": [
@@ -36880,6 +37253,14 @@
           "rationale": "p101 3/32 BN-SB physical label differs from p100 BL-SB schematic branch; p73 shows W-SB and BN-SB two-lead arrangement. 3/31 and3/33 BN-SB,3/34 BL-SB and ground marks pictured; no exact contact selection, ECC or fitment.",
           "evidence_locator": "p101 original physical panels; P072-D02 comparison",
           "origin_review_commit": "9a2f32a56ff91cb4c92f9f2e55fb42e7d0d2fb11"
+        },
+        {
+          "source_page": 112,
+          "source_revision": "TP3904202-P112-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "W-SB door switch contact diagram with ground symbol; no actual full contact matrix or ECC alternative.",
+          "evidence_locator": "printed p112 p112 3/31",
+          "origin_review_commit": "3a5c56b2d2c743ade8c8b08df98d2d01aaf9e8d9"
         }
       ]
     },
@@ -37707,6 +38088,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C9:1 belt path, no illumination branch/option proof.",
           "evidence_locator": "printed p111 P111-F"
+        },
+        {
+          "source_page": 112,
+          "source_revision": "TP3904202-P112-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Buckle GN path, no C139/D1 illumination or climate/seat option.",
+          "evidence_locator": "printed p112 C9:1"
         }
       ]
     },
@@ -38584,6 +38972,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C2:13 only; no foglamp pins or C3.",
           "evidence_locator": "printed p103 C2; P080-D01 comparison"
+        },
+        {
+          "source_page": 112,
+          "source_revision": "TP3904202-P112-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No foglamp pins1/2 versus3/4.",
+          "evidence_locator": "printed p112 C2:35"
         }
       ]
     },
@@ -39088,6 +39483,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No rear foglamp GR leads or carrier.",
           "evidence_locator": "printed p109 panels G; original physical illustrations"
+        },
+        {
+          "source_page": 112,
+          "source_revision": "TP3904202-P112-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No estate/ sedan foglamp GR branch.",
+          "evidence_locator": "printed p112 C1"
         }
       ]
     },
@@ -39787,6 +40189,14 @@
           "rationale": "F9/F10 positions plus 9 BL-GN,8 W,3 Y corroborate ignition-linked path. No F2/F6 or physical rail proof; do not merge switch4(R) and9(15).",
           "evidence_locator": "printed p111 P111-B,E; p110 cross-reference",
           "origin_review_commit": "e98422f2cc288a4b65ac0b1ce006bb2713a49710"
+        },
+        {
+          "source_page": 112,
+          "source_revision": "TP3904202-P112-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "F9/F10 supply bridge and F9 lower separate 3/4 branches of this warning profile; no F2/F6 or switch R identity.",
+          "evidence_locator": "printed p112 F9/F10 15I",
+          "origin_review_commit": "3a5c56b2d2c743ade8c8b08df98d2d01aaf9e8d9"
         }
       ]
     },
@@ -40186,6 +40596,14 @@
           "rationale": "Repeated dashed 15/1 location and three R leads; no number of fitted units, F2/F9 tap geometry or exact branch assignment.",
           "evidence_locator": "printed p111 P111-B,C,K",
           "origin_review_commit": "e98422f2cc288a4b65ac0b1ce006bb2713a49710"
+        },
+        {
+          "source_page": 112,
+          "source_revision": "TP3904202-P112-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "Two red feeds and F9/F10 supply bridge, no dashed physical locators or F2 geometry on circuit page.",
+          "evidence_locator": "printed p112 p112 15/1,F9,F10",
+          "origin_review_commit": "3a5c56b2d2c743ade8c8b08df98d2d01aaf9e8d9"
         }
       ]
     },
@@ -41843,6 +42261,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Same ground labels, no cigar lighter terminal3 dual-return details.",
           "evidence_locator": "printed p111 P111-B,D"
+        },
+        {
+          "source_page": 112,
+          "source_revision": "TP3904202-P112-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No lighter 3/8/9/1 dual return or physical continuity.",
+          "evidence_locator": "printed p112 31/31,31/10"
         }
       ]
     },
@@ -42223,6 +42648,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No alarm preparation F2/F5/F12/D3 route.",
           "evidence_locator": "printed p111 P111-B"
+        },
+        {
+          "source_page": 112,
+          "source_revision": "TP3904202-P112-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No alarm F2/F5/F12/D3 route.",
+          "evidence_locator": "printed p112 31/31"
         }
       ]
     },
@@ -42358,6 +42790,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "F9 position only; no D5 pin10 or F3/tap conflict evidence.",
           "evidence_locator": "printed p111 P111-B"
+        },
+        {
+          "source_page": 112,
+          "source_revision": "TP3904202-P112-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "F9 warning branches not D5:10/F3 or towing load.",
+          "evidence_locator": "printed p112 F9,C1"
         }
       ]
     },
@@ -42558,6 +42997,14 @@
           "rationale": "15I BL-Y agrees p6 and p110 against p103 15I BL-R. No silent correction or actual harness proof.",
           "evidence_locator": "printed p111 P111-G",
           "origin_review_commit": "e98422f2cc288a4b65ac0b1ce006bb2713a49710"
+        },
+        {
+          "source_page": 112,
+          "source_revision": "TP3904202-P112-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "15I BL-Y corroborated, S Y-W distinct; p103 raw BL-R discrepancy remains.",
+          "evidence_locator": "printed p112 3/1",
+          "origin_review_commit": "3a5c56b2d2c743ade8c8b08df98d2d01aaf9e8d9"
         }
       ]
     },
@@ -42692,6 +43139,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No 7/75:3/4/5 or winding; no pin function assigned.",
           "evidence_locator": "printed p109 panels I,J; original physical illustrations"
+        },
+        {
+          "source_page": 112,
+          "source_revision": "TP3904202-P112-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No 7/75 monitor internal winding; 2/5:5/S is separate key signal.",
+          "evidence_locator": "printed p112 2/5:5/S"
         }
       ]
     },
@@ -42851,6 +43305,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "B:6/B:7 separate belt warning; no D:4, C:15, K or module8 path/monitor loading proof.",
           "evidence_locator": "printed p111 P111-A,B,D"
+        },
+        {
+          "source_page": 112,
+          "source_revision": "TP3904202-P112-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "10/78 B:6/B:7 distinct from bulb malfunction D:4/C:15/K; shared ground label not signal evidence.",
+          "evidence_locator": "printed p112 5/1,31/10"
         }
       ]
     },
@@ -43068,6 +43529,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Different warning lamp and B connector; no bulb monitor mating side or K/1 proof.",
           "evidence_locator": "printed p111 P111-A"
+        },
+        {
+          "source_page": 112,
+          "source_revision": "TP3904202-P112-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No bulb monitor K/1,31/8 or 10/88 PCB.",
+          "evidence_locator": "printed p112 5/1"
         }
       ]
     },
@@ -43148,6 +43616,14 @@
           "rationale": "31/31,31/10 and 15/1 three R illustration repeats; no 2/4 dual SB proof or actual physical branch count.",
           "evidence_locator": "printed p111 P111-B,C,D",
           "origin_review_commit": "e98422f2cc288a4b65ac0b1ce006bb2713a49710"
+        },
+        {
+          "source_page": 112,
+          "source_revision": "TP3904202-P112-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "Ground rail and distribution context corroborated; no 2/4 dual SB or actual lead count.",
+          "evidence_locator": "printed p112 31/31,31/10,15/1",
+          "origin_review_commit": "3a5c56b2d2c743ade8c8b08df98d2d01aaf9e8d9"
         }
       ]
     },
@@ -43205,6 +43681,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "7/75 physical location only; no 5/S function or internal balance.",
           "evidence_locator": "printed p109 panels I; original physical illustrations"
+        },
+        {
+          "source_page": 112,
+          "source_revision": "TP3904202-P112-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No 7/75 pin5 or brake-monitor winding; component identifier mandatory.",
+          "evidence_locator": "printed p112 2/5:5/S"
         }
       ]
     },
@@ -43456,6 +43939,13 @@
           "rationale": "Physical indicator and brake switch points corroborate p108 sequence observation locations; no timing, release/reset or actual healthy/fault response.",
           "evidence_locator": "printed p109 panels A,E,H; original physical illustrations",
           "origin_review_commit": "a4b749f28cbc43cbc507488ac8502a4cb7719023"
+        },
+        {
+          "source_page": 112,
+          "source_revision": "TP3904202-P112-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Belt warning timing distinct from bulb monitor ignition/brake reset.",
+          "evidence_locator": "printed p112 10/78"
         }
       ]
     },
@@ -43497,6 +43987,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "7/75 location and 15/9 rail, no S/5 or 3/4 terminal labels; input/output conflict remains.",
           "evidence_locator": "printed p109 panels I,J; original physical illustrations"
+        },
+        {
+          "source_page": 112,
+          "source_revision": "TP3904202-P112-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Key-in S on 2/5 not brake monitor 7/75 S; no 3/SR or 4/SL evidence.",
+          "evidence_locator": "printed p112 2/5:5/S"
         }
       ]
     },
@@ -43558,6 +44055,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "B:6/B:7 and 10/78 distinct; no F12/15/9/S or 10/88 response.",
           "evidence_locator": "printed p111 P111-A,B,D,I"
+        },
+        {
+          "source_page": 112,
+          "source_revision": "TP3904202-P112-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Distinct F9 warning circuit; no F12/15/9/S, F4, K or rear ground response.",
+          "evidence_locator": "printed p112 F9,10/78"
         }
       ]
     },
@@ -43643,6 +44147,14 @@
           "rationale": "Three selected R leads, dashed 15/1 locations and 31/31/31/10 locations corroborate distribution illustrations; no F4/F12 geometry or measured return.",
           "evidence_locator": "printed p111 P111-B,C,D,I,K",
           "origin_review_commit": "e98422f2cc288a4b65ac0b1ce006bb2713a49710"
+        },
+        {
+          "source_page": 112,
+          "source_revision": "TP3904202-P112-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "Distribution and ground layout/context corroboration; F4/F12 taps or measured drop not shown.",
+          "evidence_locator": "printed p112 15/1,31/31,31/10",
+          "origin_review_commit": "3a5c56b2d2c743ade8c8b08df98d2d01aaf9e8d9"
         }
       ]
     },
@@ -43693,6 +44205,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Separate belt warning and buckle, no native or observer-induced bulb malfunction response.",
           "evidence_locator": "printed p111 P111-A,B,J"
+        },
+        {
+          "source_page": 112,
+          "source_revision": "TP3904202-P112-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Separate belt warning; no 10/88 false assertion/suppression test.",
+          "evidence_locator": "printed p112 10/78,5/1 B"
         }
       ]
     },
@@ -43738,6 +44257,14 @@
           "rationale": "Physical 2/36 and 10/78 labels corroborate general profile only; no fitted Korean module, timing or 2/5 proof.",
           "evidence_locator": "printed p111 P111-A,B,E,J",
           "origin_review_commit": "e98422f2cc288a4b65ac0b1ce006bb2713a49710"
+        },
+        {
+          "source_page": 112,
+          "source_revision": "TP3904202-P112-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "Named Korean-inclusive key-warning profile distinct from 2/36; p112 printed ignition-on/unfastened 4–8 s, no fitted timer/other state proof.",
+          "evidence_locator": "printed p112 p112 title,2/5",
+          "origin_review_commit": "3a5c56b2d2c743ade8c8b08df98d2d01aaf9e8d9"
         }
       ]
     },
@@ -43782,6 +44309,14 @@
           "rationale": "4/49 W,3/49a Y,2/31 SB,9 BL-GN,8 W,3 Y and F9/F10 positions corroborate p110; no internal matrix, physical taps or duty/load ratings.",
           "evidence_locator": "printed p111 P111-B,E,G",
           "origin_review_commit": "e98422f2cc288a4b65ac0b1ce006bb2713a49710"
+        },
+        {
+          "source_page": 112,
+          "source_revision": "TP3904202-P112-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "Separate profile uses 2/5 rather than flasher/hazard switches; F9 branches and F10 bridge corroborate context, not 2/36 matrix or frequency.",
+          "evidence_locator": "printed p112 F9,F10,2/5",
+          "origin_review_commit": "3a5c56b2d2c743ade8c8b08df98d2d01aaf9e8d9"
         }
       ]
     },
@@ -43828,6 +44363,14 @@
           "rationale": "B:6 Y/B:7 BL-GN, C9:1 GN,BL-GN, C29:3 GN/4 SB, 3/44 leads and separate ground locations corroborate p110 physical branch; no polarity measurement or observer fault test.",
           "evidence_locator": "printed p111 P111-A,F,H,I,J,D",
           "origin_review_commit": "e98422f2cc288a4b65ac0b1ce006bb2713a49710"
+        },
+        {
+          "source_page": 112,
+          "source_revision": "TP3904202-P112-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "Different B:7 supply, B:6 module control and separate GF2 buckle input; grounds distinct, no electrical/observer response; cannot reuse generic pin function.",
+          "evidence_locator": "printed p112 B:6/B:7,C9,C29,3/44",
+          "origin_review_commit": "3a5c56b2d2c743ade8c8b08df98d2d01aaf9e8d9"
         }
       ]
     },
@@ -43864,7 +44407,16 @@
         "FINAL_TOPOLOGY"
       ],
       "requirement": "Verify exact fitted relay, switch, cluster and buckle parts, mating face and continuity; retain market distinctions.",
-      "reviews": []
+      "reviews": [
+        {
+          "source_page": 112,
+          "source_revision": "TP3904202-P112-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "Named Korea-inclusive candidate and different module/cluster wiring; no installed 2/36 or 2/5, socket or mating orientation.",
+          "evidence_locator": "printed p112 2/5 and 10/78",
+          "origin_review_commit": "3a5c56b2d2c743ade8c8b08df98d2d01aaf9e8d9"
+        }
+      ]
     },
     {
       "id": "P111-D02",
@@ -43899,7 +44451,16 @@
         "FINAL_TOPOLOGY"
       ],
       "requirement": "Bench fitted profile, all states, measured voltage/current/frequency/duty, input impedance/leakage and no active connection.",
-      "reviews": []
+      "reviews": [
+        {
+          "source_page": 112,
+          "source_revision": "TP3904202-P112-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "Profile roles and stated 4–8 s for ignition-on/unfastened only; no general flasher load/frequency or measured electrical limits.",
+          "evidence_locator": "printed p112 B:6/B:7,2/5",
+          "origin_review_commit": "3a5c56b2d2c743ade8c8b08df98d2d01aaf9e8d9"
+        }
+      ]
     },
     {
       "id": "P111-D03",
@@ -43934,7 +44495,16 @@
         "FINAL_TOPOLOGY"
       ],
       "requirement": "Verify exact taps, individual return conductor identities and loaded drop; no assumed shared impedance.",
-      "reviews": []
+      "reviews": [
+        {
+          "source_page": 112,
+          "source_revision": "TP3904202-P112-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "F9 branch numbers and supply bridge, distinct ground path; no fitted continuity, resistance or physical tap orientation.",
+          "evidence_locator": "printed p112 F9/F10,31/31,31/10,31/9",
+          "origin_review_commit": "3a5c56b2d2c743ade8c8b08df98d2d01aaf9e8d9"
+        }
+      ]
     },
     {
       "id": "P111-D05",
@@ -43971,6 +44541,138 @@
         "FINAL_TOPOLOGY"
       ],
       "requirement": "Separate native versus disconnected/powered/unpowered/fault observer states, optical/current behavior and isolated bench FMEA. No SRS or live vehicle hookup.",
+      "reviews": [
+        {
+          "source_page": 112,
+          "source_revision": "TP3904202-P112-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "Profile-specific warning control and key/door/buckle signals support separate bench cases, not measured native/observer-induced false assertion/suppression or SRS coupling.",
+          "evidence_locator": "printed p112 10/78 and separate module inputs",
+          "origin_review_commit": "3a5c56b2d2c743ade8c8b08df98d2d01aaf9e8d9"
+        }
+      ]
+    },
+    {
+      "id": "P112-D01",
+      "origin_page": 112,
+      "issue": "Korea 2/5 fitted part, slot B, complete terminal orientation and S/SU/GF2/GF/L behavior",
+      "status": "OPEN",
+      "trigger_pages": [
+        113,
+        114,
+        115,
+        136,
+        137,
+        168,
+        169,
+        170,
+        171
+      ],
+      "watch_terms": [
+        "2/5",
+        "GF2",
+        "GF/L",
+        "3/31",
+        "3/44"
+      ],
+      "external_triggers": [
+        "OEM_SPEC",
+        "PART_NUMBER",
+        "BENCH",
+        "VEHICLE",
+        "FINAL_TOPOLOGY"
+      ],
+      "requirement": "Verify part number, physical labels, key/ignition/door/buckle state matrix, timing and actual warning outputs; preserve raw clock text.",
+      "reviews": []
+    },
+    {
+      "id": "P112-D02",
+      "origin_page": 112,
+      "issue": "p110 vs p112 B:6/B:7 and C9:1 signal route differences",
+      "status": "OPEN",
+      "trigger_pages": [
+        113,
+        114,
+        115,
+        136,
+        137
+      ],
+      "watch_terms": [
+        "10/78",
+        "B:6",
+        "B:7",
+        "C9:1",
+        "2/36"
+      ],
+      "external_triggers": [
+        "OEM_SPEC",
+        "PART_NUMBER",
+        "BENCH",
+        "VEHICLE",
+        "FINAL_TOPOLOGY"
+      ],
+      "requirement": "Keep profiles separate. Verify cluster PCB, bulb current and actual harness continuity; no universal pin role.",
+      "reviews": []
+    },
+    {
+      "id": "P112-D03",
+      "origin_page": 112,
+      "issue": "F9 lower branches 3/4, F10 upper bridge, C1:13 C144:2 C2:35 and ground path construction",
+      "status": "OPEN",
+      "trigger_pages": [
+        113,
+        136,
+        137,
+        168,
+        169,
+        170,
+        171
+      ],
+      "watch_terms": [
+        "11/9",
+        "11/10",
+        "C1:13",
+        "C144:2",
+        "C2:35",
+        "31/9",
+        "31/31"
+      ],
+      "external_triggers": [
+        "OEM_SPEC",
+        "PART_NUMBER",
+        "BENCH",
+        "VEHICLE",
+        "FINAL_TOPOLOGY"
+      ],
+      "requirement": "Resolve numbered tap orientation, unnumbered door ground, inline glyph on SB lead below C29:4 and physical continuity. Do not infer common impedance.",
+      "reviews": []
+    },
+    {
+      "id": "P112-D04",
+      "origin_page": 112,
+      "issue": "False reminder, missing reminder, observer loading and separate key warning behavior",
+      "status": "OPEN",
+      "trigger_pages": [
+        113,
+        114,
+        115,
+        136,
+        137
+      ],
+      "watch_terms": [
+        "2/5",
+        "10/78",
+        "GF2",
+        "GF/L"
+      ],
+      "external_triggers": [
+        "OEM_SPEC",
+        "PART_NUMBER",
+        "BENCH",
+        "VEHICLE",
+        "FINAL_TOPOLOGY"
+      ],
+      "requirement": "Bench fitted profile for all key, ignition, door, buckle conditions; native vs observer powered/unpowered/fault, actual optical/acoustic response, electrical limits and FMEA before any vehicle hookup.",
       "reviews": []
     }
   ],
