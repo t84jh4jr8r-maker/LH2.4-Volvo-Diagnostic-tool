@@ -1071,6 +1071,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No shield termination shown; ground symbols do not specify shielding or physical continuity.",
           "evidence_locator": "printed p102 towing-hook schematic"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "31/10 body and31/31 central locations only; no shield or sensor/engine return termination detail.",
+          "evidence_locator": "printed p103 ground panels; P002-D03 comparison"
         }
       ]
     },
@@ -1612,6 +1619,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "15/2 distribution shown but no physical continuity or resistance measurement.",
           "evidence_locator": "printed p102 towing-hook schematic"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "15/2 and31/31 underside location; 15/1 six R leads, F2/F9 locations. No numbered sockets, rail continuity, impedance or physical branch proof.",
+          "evidence_locator": "printed p103 15/1 and central distribution; P004-D01 comparison",
+          "origin_review_commit": "7146a2fdc225db1debed834b262a9a8e48268c68"
         }
       ]
     },
@@ -1931,6 +1946,14 @@
           "rationale": "p102 3/2 generic, S/N/DK/FIN/NL/B and GB contact insets, 3/2:4 Y-W→16/1:6→2/37:86 and 3/2:1 BL-Y F25 region. Corroborates differentiated profiles; no complete matrix or fitted market.",
           "evidence_locator": "p102 towing-hook schematic; P004-D02 comparison",
           "origin_review_commit": "f0c267164c09058b919bd34d085670ce2ed124e3"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "3/2 1 BL-Y,3 R,4 Y-W,7 W; 3/5 turn-specific aliases only. No 16/1, switch5, full state matrix or market fitment.",
+          "evidence_locator": "printed p103 3/2,3/5; P004-D02 comparison",
+          "origin_review_commit": "7146a2fdc225db1debed834b262a9a8e48268c68"
         }
       ],
       "owner_annotations": [
@@ -2364,6 +2387,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "15I supply shown, but no 2/6 relay continuity or transient evidence.",
           "evidence_locator": "printed p102 towing-hook schematic"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "15I/15R labels only, no 2/6 or shift-lock coil, short/backfeed or transients.",
+          "evidence_locator": "printed p103 3/1,distribution; P004-D04 comparison"
         }
       ]
     },
@@ -2425,7 +2455,7 @@
         "equipment"
       ],
       "requirement": "Actual fitment",
-      "status": "OPEN",
+      "status": "PARTIAL",
       "reviews": [
         {
           "source_page": 22,
@@ -2776,6 +2806,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Fuse identifiers/taps do not establish installed ratings or equipment.",
           "evidence_locator": "printed p102 towing-hook schematic"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "Fuse labels 11/2,4,5,7,9,12,21,22; 11/3 absent although p102 D5:9 feed F3. Position only, no actual fuse rating, path or loading; no F5 substitution.",
+          "evidence_locator": "printed p103 central distribution; P005-D01 comparison",
+          "origin_review_commit": "7146a2fdc225db1debed834b262a9a8e48268c68"
         }
       ]
     },
@@ -3222,6 +3260,14 @@
           "rationale": "p102 D5:9 via F3 lower3/C1:25, D5:10 via F9 lower2/C1:14, F4 brake, F21/22 parking and F7 rear fog paths. No actual fuse ratings or loaded current.",
           "evidence_locator": "p102 towing-hook schematic; P005-D02 comparison",
           "origin_review_commit": "3a96d0168d7ba25b1c8c20ad08c44371d926582f"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "Fuse labels 11/2,4,5,7,9,12,21,22; 11/3 absent although p102 D5:9 feed F3. Position only, no actual fuse rating, path or loading; no F5 substitution.",
+          "evidence_locator": "printed p103 central distribution; P005-D02 comparison",
+          "origin_review_commit": "7146a2fdc225db1debed834b262a9a8e48268c68"
         }
       ]
     },
@@ -3309,7 +3355,7 @@
         "50"
       ],
       "requirement": "Separate static and dynamic properties",
-      "status": "PARTIAL",
+      "status": "CONFLICT",
       "reviews": [
         {
           "source_page": 10,
@@ -3777,6 +3823,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "3/1 supplies shown without resistance, threshold or crank-transient specification.",
           "evidence_locator": "printed p102 towing-hook schematic"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "CONFLICT",
+          "rationale": "Raw 15I BL-R twice contradicts p6 BL-Y twice and p102 BL-Y. 15R BL-R and two30 R agree. Keep functions separate; no resistance/threshold/transient evidence.",
+          "evidence_locator": "printed p103 3/1 and p6; P006-D01 comparison",
+          "origin_review_commit": "7146a2fdc225db1debed834b262a9a8e48268c68"
         }
       ]
     },
@@ -4292,6 +4346,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No actual ignition or relay part number, mating side or fitted equipment.",
           "evidence_locator": "p101 original physical illustrations; P006-D03 comparison"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "2/37,2/36,7/75 locations only; no terminal numerals, contacts, part numbers, coil aliases, timing or rating.",
+          "evidence_locator": "printed p103 distribution; P006-D03 comparison"
         }
       ]
     },
@@ -4422,6 +4483,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No starter inhibitor/start request circuit; C166:7/8 are reversing branches only.",
           "evidence_locator": "printed p102 towing-hook schematic"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C166:7/8 reverse only, no starter-side3/4 or5/6, terminal50 or3/40 start matrix; no rotation evidence.",
+          "evidence_locator": "printed p103 C166,3/10,3/1; P006-D05 comparison"
         }
       ],
       "thematic_cross_audits": [
@@ -4782,6 +4850,13 @@
           "rationale": "p101 identifies physical 2/7 relay position beside highlighted 11/2, no part number, terminal mapping or socket continuity.",
           "evidence_locator": "p101 original physical panels; P007-D01 comparison",
           "origin_review_commit": "6e03590af52d3dd448a9109465a13e7df54fd0af"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "2/37,2/36,7/75 locations only; no terminal numerals, contacts, part numbers, coil aliases, timing or rating.",
+          "evidence_locator": "printed p103 distribution; P007-D01 comparison"
         }
       ]
     },
@@ -5131,6 +5206,13 @@
           "rationale": "p102 2/37:30 R,85 SB,86 Y-W,87 W,87b no external conductor drawn; 2/36 49/4,49a/3,31/2. Documentary aliases only; no measured timing or capacity.",
           "evidence_locator": "p102 towing-hook schematic; P007-D02 comparison",
           "origin_review_commit": "4de3c97e9892a2e66ea020067532b72f65365c5b"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "2/37,2/36,7/75 locations only; no terminal numerals, contacts, part numbers, coil aliases, timing or rating.",
+          "evidence_locator": "printed p103 distribution; P007-D02 comparison"
         }
       ]
     },
@@ -5618,6 +5700,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Estate and sedan alternatives not fitted body/market harness determination.",
           "evidence_locator": "p101 original physical illustrations; P008-D01 comparison"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Sedan location leaders and connector views only; no target fitment, full harness routing, gauge or shield construction.",
+          "evidence_locator": "printed p103 overview; P008-D01 comparison"
         }
       ]
     },
@@ -6131,6 +6220,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No wire gauge, shielding, physical harness bundle or connector specifications.",
           "evidence_locator": "printed p102 towing-hook schematic"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Sedan location leaders and connector views only; no target fitment, full harness routing, gauge or shield construction.",
+          "evidence_locator": "printed p103 overview; P008-D02 comparison"
         }
       ]
     },
@@ -6207,7 +6303,7 @@
         "C1"
       ],
       "requirement": "Connector orientation and actual fitment",
-      "status": "OPEN",
+      "status": "PARTIAL",
       "reviews": [
         {
           "source_page": 18,
@@ -6481,6 +6577,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C1 electrical labels only, no actual orientation, continuity or fitted connector.",
           "evidence_locator": "printed p102 towing-hook schematic"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "Nine C1 labels shown, 7 GN twice; 25 color conflicts with p9. No mating-side or installed continuity.",
+          "evidence_locator": "printed p103 C1; P009-D01 comparison",
+          "origin_review_commit": "7146a2fdc225db1debed834b262a9a8e48268c68"
         }
       ]
     },
@@ -6756,6 +6860,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No evidence of vacant physical cavities from omitted schematic branches.",
           "evidence_locator": "printed p102 towing-hook schematic"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Selected C1 labels only; no dash rows or empty cavity evidence.",
+          "evidence_locator": "printed p103 C1; P009-D02 comparison"
         }
       ]
     },
@@ -7072,6 +7183,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No C1:9/16/17 sender or primer pump paths.",
           "evidence_locator": "printed p102 towing-hook schematic"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No C1:9/16/17 or fuel sender/pump circuit.",
+          "evidence_locator": "printed p103 C1; P009-D03 comparison"
         }
       ],
       "thematic_cross_audits": [
@@ -7380,6 +7498,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No C1:11/12 speed sensor paths.",
           "evidence_locator": "printed p102 towing-hook schematic"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No C1:11/12/24, speedometer, cruise or31/6.",
+          "evidence_locator": "printed p103 C1; P009-D04 comparison"
         }
       ],
       "thematic_cross_audits": [
@@ -7958,6 +8083,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No C1:24 or 31/6 ground path.",
           "evidence_locator": "printed p102 towing-hook schematic"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No C1:24 or31/6; 31/10 distinct.",
+          "evidence_locator": "printed p103 C1,31/10; P009-D05 comparison"
         }
       ],
       "thematic_cross_audits": [
@@ -8325,6 +8457,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No C1:10/50/51/53 rear heater or window supply.",
           "evidence_locator": "printed p102 towing-hook schematic"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No C1:10/50/51/53 or window/heater leads.",
+          "evidence_locator": "printed p103 C1; P009-D06 comparison"
         }
       ]
     },
@@ -8644,6 +8783,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No C1:29/35/36/38/41 function evidence.",
           "evidence_locator": "printed p102 towing-hook schematic"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C1:25 GN-R printed, not29; p9 row29 remains separate; no29/35/36/38/41.",
+          "evidence_locator": "printed p103 C1; P009-D07 comparison"
         }
       ]
     },
@@ -8660,7 +8806,7 @@
         "C1"
       ],
       "requirement": "Review any later explicit C1 occurrence and physical requirements",
-      "status": "PARTIAL",
+      "status": "CONFLICT",
       "reviews": [
         {
           "source_page": 22,
@@ -8952,6 +9098,14 @@
           "rationale": "p102 C1:5 SB,7 GN,8 BL-GN,14 BL-GN,15 GR,25 W-SB,26 W,27 GR,28 Y-BN paths to D5. No installed continuity, connector orientation or loading.",
           "evidence_locator": "p102 towing-hook schematic; P009-D08 comparison",
           "origin_review_commit": "660cd80501f135223d60bfbf762c82940098843b"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "CONFLICT",
+          "rationale": "C1:25 GN-R conflicts with p9 and p102 W-SB; D5:9 W-SB corroborates p102. Other C1 5/7/8/14/15/26/27/28 labels agree. No actual continuity/loading.",
+          "evidence_locator": "printed p103 C1,D5 and p9; P009-D08 comparison",
+          "origin_review_commit": "7146a2fdc225db1debed834b262a9a8e48268c68"
         }
       ]
     },
@@ -9388,6 +9542,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C2:13 turn branch only; no complete profile selection, orientation or actual continuity.",
           "evidence_locator": "printed p102 towing-hook schematic"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "C2 physical13 GN twice corroborates turn branch only; no mating face, installed continuity or engine profile mapping.",
+          "evidence_locator": "printed p103 C2; P010-D01 comparison",
+          "origin_review_commit": "7146a2fdc225db1debed834b262a9a8e48268c68"
         }
       ]
     },
@@ -9829,6 +9991,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No C2:10/C3:7 branch selection evidence.",
           "evidence_locator": "printed p102 towing-hook schematic"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C2:13 GN twice sole C2 label; no referenced engine/diagnostic/charging/starter/cluster pins or C3.",
+          "evidence_locator": "printed p103 C2; P004-D06 comparison"
         }
       ],
       "thematic_cross_audits": [
@@ -10272,6 +10441,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No C2:9/25 or second BN lead.",
           "evidence_locator": "printed p102 towing-hook schematic"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C2:13 GN twice sole C2 label; no referenced engine/diagnostic/charging/starter/cluster pins or C3.",
+          "evidence_locator": "printed p103 C2; P011-D01 comparison"
         }
       ]
     },
@@ -10713,6 +10889,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No C2:20/21 temperature sensor evidence.",
           "evidence_locator": "printed p102 towing-hook schematic"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C2:13 GN twice sole C2 label; no referenced engine/diagnostic/charging/starter/cluster pins or C3.",
+          "evidence_locator": "printed p103 C2; P011-D02 comparison"
         }
       ],
       "thematic_cross_audits": [
@@ -11167,6 +11350,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No starter, generator D+ or power amplifier C2 routes.",
           "evidence_locator": "printed p102 towing-hook schematic"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C2:13 GN twice sole C2 label; no referenced engine/diagnostic/charging/starter/cluster pins or C3.",
+          "evidence_locator": "printed p103 C2; P011-D03 comparison"
         }
       ],
       "thematic_cross_audits": [
@@ -11613,6 +11803,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No OBD A/B or ICM C2 routes.",
           "evidence_locator": "printed p102 towing-hook schematic"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C2:13 GN twice sole C2 label; no referenced engine/diagnostic/charging/starter/cluster pins or C3.",
+          "evidence_locator": "printed p103 C2; P011-D04 comparison"
         }
       ],
       "thematic_cross_audits": [
@@ -12062,6 +12259,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No C2:32/33 turbo/other branch evidence.",
           "evidence_locator": "printed p102 towing-hook schematic"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C2:13 GN twice sole C2 label; no referenced engine/diagnostic/charging/starter/cluster pins or C3.",
+          "evidence_locator": "printed p103 C2; P011-D05 comparison"
         }
       ]
     },
@@ -12078,7 +12282,7 @@
         "C2"
       ],
       "requirement": "Physical verification only; dash not proof of vacant cavity",
-      "status": "OPEN",
+      "status": "PARTIAL",
       "reviews": [
         {
           "source_page": 22,
@@ -12475,6 +12679,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C2:13 schematic label does not identify actual viewing side or continuity.",
           "evidence_locator": "printed p102 towing-hook schematic"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "C2 physical13 GN twice corroborates turn branch only; no mating face, installed continuity or engine profile mapping.",
+          "evidence_locator": "printed p103 C2; P011-D06 comparison",
+          "origin_review_commit": "7146a2fdc225db1debed834b262a9a8e48268c68"
         }
       ]
     },
@@ -15197,6 +15409,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No C51 EZK20/C132 amplifier/knock shield path.",
           "evidence_locator": "printed p102 towing-hook schematic"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "31/10 body and31/31 central locations only; no shield or sensor/engine return termination detail.",
+          "evidence_locator": "printed p103 ground panels; P014-D02 comparison"
         }
       ]
     },
@@ -16333,6 +16552,14 @@
           "rationale": "p102 F4 lower2 GN-Y→C7:2→3/9; Y-BN→C7:1→7/75:9 and D5:6. Brake lamp portion only; no cruise/AW bridge or clutch state.",
           "evidence_locator": "p102 towing-hook schematic; P019-D01 comparison",
           "origin_review_commit": "cb4f3e3106d1482cf096cfa1ae8c127f8785496f"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "C7:1 Y-BN,2 GN-Y and 3/9 blade leads corroborate brake lamp switch only. No cruise terminal, clutch bridge or shift-lock contact state.",
+          "evidence_locator": "printed p103 C7,3/9; P019-D01 comparison",
+          "origin_review_commit": "7146a2fdc225db1debed834b262a9a8e48268c68"
         }
       ]
     },
@@ -17686,6 +17913,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "31/31→31/10 reference only; main LH pump and measured shared load impedance absent.",
           "evidence_locator": "printed p102 towing-hook schematic"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "31/10 multi-lead body attachment and31/31 central underside location corroborated; no individual LH pump conductor, actual common resistance or load coupling.",
+          "evidence_locator": "printed p103 31/10 and distribution; P021-D01 comparison",
+          "origin_review_commit": "7146a2fdc225db1debed834b262a9a8e48268c68"
         }
       ]
     },
@@ -18289,6 +18524,13 @@
           "rationale": "p100 O100-02 shows distinct F12 lower BL-R→15/9→D3 switched preparation feed; p98 upper bridge OBD depiction remains distinct. No F11 numbered tap or pump path.",
           "evidence_locator": "p100 O100-01–08 and enlarged original; P022-D04 comparison",
           "origin_review_commit": "64e51d1b106e6ab297c89c2bbcde97d5b19b7909"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "F12 location only; no F13/F11, numbered ports, ECU/OBD branch or measured voltage.",
+          "evidence_locator": "printed p103 distribution; P022-D04 comparison"
         }
       ],
       "thematic_cross_audits": [
@@ -19665,6 +19907,14 @@
           "rationale": "p102 C7:2 GN-Y supply and C7:1 Y-BN switched brake-lamp path corroborate p64; no cruise module 4/3 inputs or AW/clutch state evidence.",
           "evidence_locator": "p102 towing-hook schematic; P030-D01 comparison",
           "origin_review_commit": "396a0d782a29943f2c3673ab0bfffe8c1a869c50"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "C7:1 Y-BN,2 GN-Y and 3/9 blade leads corroborate brake circuit only; no cruise/clutch/shift-lock mapping.",
+          "evidence_locator": "printed p103 original physical panels; P030-D01 comparison",
+          "origin_review_commit": "d6294feefc5b1d6de1a180df3008bfa6b12e9c07"
         }
       ],
       "thematic_cross_audits": [
@@ -19931,6 +20181,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No C1:24/31/6 or speedometer E/raw sensor pair.",
           "evidence_locator": "printed p102 towing-hook schematic"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No C1:11/12/24, speedometer, cruise or31/6.",
+          "evidence_locator": "printed p103 C1; P030-D02 comparison"
         }
       ],
       "thematic_cross_audits": [
@@ -20181,6 +20438,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No physical cruise connector or installed hardware.",
           "evidence_locator": "printed p102 towing-hook schematic"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C166 reverse pins only; no cruise module/connector.",
+          "evidence_locator": "printed p103 C166; P031-D01 comparison"
         }
       ],
       "thematic_cross_audits": [
@@ -20291,6 +20555,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "3/9 brake-lamp contact drawn, but no dual-input timing or actual fault discrimination.",
           "evidence_locator": "printed p102 towing-hook schematic"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "3/9 two blade leads; no dual-input timing, state or measured discrimination.",
+          "evidence_locator": "printed p103 3/9; P033-D01 comparison"
         }
       ]
     },
@@ -20981,6 +21252,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No EZK5/6 or C2:9 supply paths or thresholds.",
           "evidence_locator": "printed p102 towing-hook schematic"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C2:13 GN twice sole C2 label; no referenced engine/diagnostic/charging/starter/cluster pins or C3.",
+          "evidence_locator": "printed p103 C2; P034-D06 comparison"
         }
       ],
       "thematic_cross_audits": [
@@ -21569,6 +21847,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No C2:32 BN or NA p34 profile evidence.",
           "evidence_locator": "printed p102 towing-hook schematic"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C2:13 GN twice sole C2 label; no referenced engine/diagnostic/charging/starter/cluster pins or C3.",
+          "evidence_locator": "printed p103 C2; P035-D02 comparison"
         }
       ]
     },
@@ -21998,6 +22283,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "F1 depicted but no EZK5 C2:32/9 path or actual supply measurement.",
           "evidence_locator": "printed p102 towing-hook schematic"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C2:13 GN twice sole C2 label; no referenced engine/diagnostic/charging/starter/cluster pins or C3.",
+          "evidence_locator": "printed p103 C2; P036-D03 comparison"
         }
       ],
       "thematic_cross_audits": [
@@ -22386,6 +22678,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "5/1 lamp indicator branches only, no tach branch terminal.",
           "evidence_locator": "printed p102 towing-hook schematic"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C2:13 GN twice sole C2 label; no referenced engine/diagnostic/charging/starter/cluster pins or C3.",
+          "evidence_locator": "printed p103 C2; P036-D04 comparison"
         }
       ]
     },
@@ -22866,6 +23165,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "15/1 distribution drawn; no generator-to-starter30 cable/lug/gauge or loaded drop.",
           "evidence_locator": "printed p102 towing-hook schematic"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "15/1 six R leads and two30 R labels at3/1; no generator/starter cable lugs, gauge or loaded drop.",
+          "evidence_locator": "printed p103 original physical panels; P040-D01 comparison",
+          "origin_review_commit": "a80a032aff4e7ce4e52afef3c18bc3a2ac2b6a92"
         }
       ]
     },
@@ -23355,6 +23662,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No alternator physical label or terminal orientation.",
           "evidence_locator": "printed p102 towing-hook schematic"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C2:13 GN twice sole C2 label; no referenced engine/diagnostic/charging/starter/cluster pins or C3.",
+          "evidence_locator": "printed p103 C2; P041-D01 comparison"
         }
       ]
     },
@@ -23424,6 +23738,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C166 reversing branch only; no 3/40 P/N start-inhibit contact or AW adjustment.",
           "evidence_locator": "printed p102 towing-hook schematic"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C166:7/8 reverse only, no starter-side3/4 or5/6, terminal50 or3/40 start matrix; no rotation evidence.",
+          "evidence_locator": "printed p103 C166,3/10,3/1; P042-D01 comparison"
         }
       ],
       "thematic_cross_audits": [
@@ -23496,6 +23817,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No 17/1, LH30 request or starter50 topology/measurement.",
           "evidence_locator": "printed p102 towing-hook schematic"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C166:7/8 reverse only, no starter-side3/4 or5/6, terminal50 or3/40 start matrix; no rotation evidence.",
+          "evidence_locator": "printed p103 C166,3/10,3/1; P042-D02 comparison"
         }
       ],
       "thematic_cross_audits": [
@@ -23652,6 +23980,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No physical starter or inhibitor connector geometry or part number.",
           "evidence_locator": "printed p102 towing-hook schematic"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C166:7/8 reverse only, no starter-side3/4 or5/6, terminal50 or3/40 start matrix; no rotation evidence.",
+          "evidence_locator": "printed p103 C166,3/10,3/1; P043-D01 comparison"
         }
       ],
       "thematic_cross_audits": [
@@ -23953,6 +24288,14 @@
           "rationale": "p102 generic and two regional 3/2 contact insets, :4 Y-W→16/1:6→2/37:86, :1 BL-Y in F25 region; no complete 3/2 or 3/5 state matrix or installed variant.",
           "evidence_locator": "p102 towing-hook schematic; P046-D01 comparison",
           "origin_review_commit": "abba81123ce61a8ec0a4ff3a7386f498ee3b0764"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "3/2:1 BL-Y,3 R,4 Y-W,7 W and turn-specific 3/5 aliases; no16/1, switch5 or full contact matrix.",
+          "evidence_locator": "printed p103 original physical panels; P046-D01 comparison",
+          "origin_review_commit": "ab3563e1dfcffd33c6b0f4dc9cf224f434a40d0c"
         }
       ]
     },
@@ -24303,6 +24646,13 @@
           "rationale": "p102 2/37 DIN30 R,85 SB,86 Y-W,87 W,87b no external continuation. W branches to switch7 and F21/22; no coil/contact rating or timing.",
           "evidence_locator": "p102 towing-hook schematic; P046-D03 comparison",
           "origin_review_commit": "abba81123ce61a8ec0a4ff3a7386f498ee3b0764"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "2/37,2/36,7/75 locations only; no terminal numerals, contacts, part numbers, coil aliases, timing or rating.",
+          "evidence_locator": "printed p103 distribution; P046-D03 comparison"
         }
       ]
     },
@@ -24545,6 +24895,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "7/75 tail/brake windings only; no low-beam winding or measured threshold/current.",
           "evidence_locator": "printed p102 towing-hook schematic"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "7/75 location only; no winding terminals, market-specific circuit, threshold, independent segment coverage or loads.",
+          "evidence_locator": "printed p103 distribution; P046-D04 comparison"
         }
       ]
     },
@@ -24901,6 +25258,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Ground reference labels do not establish shared impedance or correlated lighting/fan/pump disturbance.",
           "evidence_locator": "printed p102 towing-hook schematic"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "31/10 body attachment and31/31 central underside location; no actual common impedance.",
+          "evidence_locator": "printed p103 original physical panels; P046-D05 comparison",
+          "origin_review_commit": "ab3563e1dfcffd33c6b0f4dc9cf224f434a40d0c"
         }
       ]
     },
@@ -25156,6 +25521,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Dedicated towing schematic does not independently exhaust p46 lighting segments or validate canonical graph.",
           "evidence_locator": "printed p102 towing-hook schematic"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Selected switch and monitor positions do not constitute independent lighting segment inventory or canonical graph.",
+          "evidence_locator": "printed p103 3/2,distribution; P046-D06 comparison"
         }
       ]
     },
@@ -25489,6 +25861,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No physical lighting relay/connector or installed market-specific hardware.",
           "evidence_locator": "printed p102 towing-hook schematic"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "3/2 four physical labels and 3/5 turn/hazard terminals only; no dedicated market heading, high/low beam aliases, switch5 double lead, 16/1, DIM-DIP regulator or state matrix.",
+          "evidence_locator": "printed p103 3/2,3/5,distribution; P047-D01 comparison"
         }
       ],
       "owner_annotations": [
@@ -25733,6 +26112,14 @@
           "rationale": "p102 3/2:1 BL-Y shown in compact F25 supply region and Scandinavian/GB insets. No explicit F25 output-number confirmation, installed fuse rating or regional selection.",
           "evidence_locator": "p102 towing-hook schematic; P048-D01 comparison",
           "origin_review_commit": "350a5cb7ec34806a8a862e1ba9c0679aa5ea6acc"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "3/2:1 BL-Y corroborated; no F25 or switch2 label, market selection or rating.",
+          "evidence_locator": "printed p103 original physical panels; P048-D01 comparison",
+          "origin_review_commit": "a9b32635b90b30fea23d661a57214139e8a661ab"
         }
       ],
       "owner_annotations": [
@@ -26003,6 +26390,14 @@
           "rationale": "p102 3/2:4 Y-W→16/1:6→2/37:86 independently corroborates branch; insets do not establish a complete live state matrix.",
           "evidence_locator": "p102 towing-hook schematic; P048-D02 comparison",
           "origin_review_commit": "350a5cb7ec34806a8a862e1ba9c0679aa5ea6acc"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "3/2 and 3/5 partial physical labels; no 16/1, full matrix or market fitment.",
+          "evidence_locator": "printed p103 original physical panels; P048-D02 comparison",
+          "origin_review_commit": "a9b32635b90b30fea23d661a57214139e8a661ab"
         }
       ]
     },
@@ -26327,6 +26722,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No independent complete p48 segment coverage or actual ratings/ground geometry.",
           "evidence_locator": "printed p102 towing-hook schematic"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "7/75 location only; no winding terminals, market-specific circuit, threshold, independent segment coverage or loads.",
+          "evidence_locator": "printed p103 distribution; P048-D04 comparison"
         }
       ]
     },
@@ -26541,6 +26943,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Switch insets are schematic, not physical terminal count, duplicate lead or viewing-side evidence.",
           "evidence_locator": "printed p102 towing-hook schematic"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "3/2 four physical labels and 3/5 turn/hazard terminals only; no dedicated market heading, high/low beam aliases, switch5 double lead, 16/1, DIM-DIP regulator or state matrix.",
+          "evidence_locator": "printed p103 3/2,3/5,distribution; P049-D01 comparison"
         }
       ]
     },
@@ -26784,6 +27193,13 @@
           "rationale": "p102 GB 3/2 inset and main :4 Y-W→16/1:6→2/37:86 corroborate documentary route; no UK-specific high/low beam switch56b continuation or fitted hardware.",
           "evidence_locator": "p102 towing-hook schematic; P050-D01 comparison",
           "origin_review_commit": "4a2e28c835ec1af218e4d9d4e79bfd606695d337"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "3/2 four physical labels and 3/5 turn/hazard terminals only; no dedicated market heading, high/low beam aliases, switch5 double lead, 16/1, DIM-DIP regulator or state matrix.",
+          "evidence_locator": "printed p103 3/2,3/5,distribution; P050-D01 comparison"
         }
       ],
       "owner_annotations": [
@@ -27191,6 +27607,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "GB inset alone does not exhaust UK wiring or specify loads.",
           "evidence_locator": "printed p102 towing-hook schematic"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "7/75 location only; no winding terminals, market-specific circuit, threshold, independent segment coverage or loads.",
+          "evidence_locator": "printed p103 distribution; P050-D04 comparison"
         }
       ]
     },
@@ -27398,6 +27821,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No physical UK switch/relay/fuse part numbers or orientation.",
           "evidence_locator": "printed p102 towing-hook schematic"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "3/2 four physical labels and 3/5 turn/hazard terminals only; no dedicated market heading, high/low beam aliases, switch5 double lead, 16/1, DIM-DIP regulator or state matrix.",
+          "evidence_locator": "printed p103 3/2,3/5,distribution; P051-D01 comparison"
         }
       ]
     },
@@ -27599,6 +28029,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No DIM-DIP 2/3 regulator or coexistence evidence.",
           "evidence_locator": "printed p102 towing-hook schematic"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "3/2 four physical labels and 3/5 turn/hazard terminals only; no dedicated market heading, high/low beam aliases, switch5 double lead, 16/1, DIM-DIP regulator or state matrix.",
+          "evidence_locator": "printed p103 3/2,3/5,distribution; P052-D01 comparison"
         }
       ],
       "owner_annotations": [
@@ -27827,6 +28264,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No independent p52 segment coverage or regulator/monitor measurements.",
           "evidence_locator": "printed p102 towing-hook schematic"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "7/75 location only; no winding terminals, market-specific circuit, threshold, independent segment coverage or loads.",
+          "evidence_locator": "printed p103 distribution; P052-D03 comparison"
         }
       ]
     },
@@ -28014,6 +28458,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No physical DIM-DIP connector or routing.",
           "evidence_locator": "printed p102 towing-hook schematic"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "3/2 four physical labels and 3/5 turn/hazard terminals only; no dedicated market heading, high/low beam aliases, switch5 double lead, 16/1, DIM-DIP regulator or state matrix.",
+          "evidence_locator": "printed p103 3/2,3/5,distribution; P053-D01 comparison"
         }
       ]
     },
@@ -28171,6 +28622,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No USA 56a load path or EU 2/50 high-beam command path.",
           "evidence_locator": "printed p102 towing-hook schematic"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "3/2 four physical labels and 3/5 turn/hazard terminals only; no dedicated market heading, high/low beam aliases, switch5 double lead, 16/1, DIM-DIP regulator or state matrix.",
+          "evidence_locator": "printed p103 3/2,3/5,distribution; P054-D01 comparison"
         }
       ],
       "owner_annotations": [
@@ -28397,6 +28855,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No USA-specific 3/2:5 bridge or complete contact matrix.",
           "evidence_locator": "printed p102 towing-hook schematic"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "3/2 four physical labels and 3/5 turn/hazard terminals only; no dedicated market heading, high/low beam aliases, switch5 double lead, 16/1, DIM-DIP regulator or state matrix.",
+          "evidence_locator": "printed p103 3/2,3/5,distribution; P054-D02 comparison"
         }
       ],
       "owner_annotations": [
@@ -28664,6 +29129,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No USA headlamp ground terminal3/4 or F17 tap/monitor threshold evidence.",
           "evidence_locator": "printed p102 towing-hook schematic"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "7/75 location only; no winding terminals, market-specific circuit, threshold, independent segment coverage or loads.",
+          "evidence_locator": "printed p103 distribution; P054-D03 comparison"
         }
       ],
       "owner_annotations": [
@@ -28945,6 +29417,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No USA fitted lamp/stalk/relay physical hardware.",
           "evidence_locator": "printed p102 towing-hook schematic"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "3/2 four physical labels and 3/5 turn/hazard terminals only; no dedicated market heading, high/low beam aliases, switch5 double lead, 16/1, DIM-DIP regulator or state matrix.",
+          "evidence_locator": "printed p103 3/2,3/5,distribution; P055-D01 comparison"
         }
       ],
       "owner_annotations": [
@@ -29158,6 +29637,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No Canadian-specific 3/2:5 double-Y-W/automatic-low-beam state evidence.",
           "evidence_locator": "printed p102 towing-hook schematic"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "3/2 four physical labels and 3/5 turn/hazard terminals only; no dedicated market heading, high/low beam aliases, switch5 double lead, 16/1, DIM-DIP regulator or state matrix.",
+          "evidence_locator": "printed p103 3/2,3/5,distribution; P056-D01 comparison"
         }
       ],
       "owner_annotations": [
@@ -29384,6 +29870,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No Canadian high-beam load or automatic-low-beam coil state evidence.",
           "evidence_locator": "printed p102 towing-hook schematic"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "7/75 location only; no winding terminals, market-specific circuit, threshold, independent segment coverage or loads.",
+          "evidence_locator": "printed p103 distribution; P056-D02 comparison"
         }
       ],
       "owner_annotations": [
@@ -29685,6 +30178,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No independent Canadian segment audit, physical socket map or safe input specification.",
           "evidence_locator": "printed p102 towing-hook schematic"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "7/75 location only; no winding terminals, market-specific circuit, threshold, independent segment coverage or loads.",
+          "evidence_locator": "printed p103 distribution; P056-D03 comparison"
         }
       ]
     },
@@ -29947,6 +30447,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No Canadian physical switch lead count or connector geometry.",
           "evidence_locator": "printed p102 towing-hook schematic"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "3/2 four physical labels and 3/5 turn/hazard terminals only; no dedicated market heading, high/low beam aliases, switch5 double lead, 16/1, DIM-DIP regulator or state matrix.",
+          "evidence_locator": "printed p103 3/2,3/5,distribution; P057-D01 comparison"
         }
       ],
       "owner_annotations": [
@@ -30283,6 +30790,13 @@
           "rationale": "p102 2/37:85 SB and86 Y-W corroborate p46/47-side aliases; do not resolve differing p58/59 labels or actual socket geometry.",
           "evidence_locator": "p102 towing-hook schematic; P058-D01 comparison",
           "origin_review_commit": "5bfdeae0fa89774e00fcbbfcb602c1604e75a3da"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "2/37,2/36,7/75 locations only; no terminal numerals, contacts, part numbers, coil aliases, timing or rating.",
+          "evidence_locator": "printed p103 distribution; P058-D01 comparison"
         }
       ]
     },
@@ -30520,6 +31034,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "3/59:3 reference only; no adjustment 5/1B:1,5/1A:5 or specified F21:2 continuation.",
           "evidence_locator": "printed p102 towing-hook schematic"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "F21 position only; no3/59, cluster endpoints or fuse tap numerals.",
+          "evidence_locator": "printed p103 distribution; P058-D03 comparison"
         }
       ]
     },
@@ -30832,6 +31353,13 @@
           "rationale": "p102 7/75:12 BN-W→10/44,10/52 and13 R→10/51,10/45 corroborate schematic groups. p61 R-W physical label conflict and body-specific carrier endpoints remain.",
           "evidence_locator": "p102 towing-hook schematic; P060-D01 comparison",
           "origin_review_commit": "804a175fb9c4011abda67e46181254d5768ce6dc"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No C1:1/2, tail lamp carrier or ground variants; towing labels not proof of body fitment.",
+          "evidence_locator": "printed p103 C1,overview; P060-D01 comparison"
         }
       ]
     },
@@ -30985,6 +31513,13 @@
           "rationale": "p102 2/37:87 W to switch7 and F21/22 bridge, 87b drawn without external continuation. Supports existing W branch, no terminal5 external W or actual socket fitment inferred.",
           "evidence_locator": "p102 towing-hook schematic; P060-D02 comparison",
           "origin_review_commit": "804a175fb9c4011abda67e46181254d5768ce6dc"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "2/37,2/36,7/75 locations only; no terminal numerals, contacts, part numbers, coil aliases, timing or rating.",
+          "evidence_locator": "printed p103 distribution; P060-D02 comparison"
         }
       ],
       "document_correction": {
@@ -31172,6 +31707,14 @@
           "rationale": "p102 7/75:14 GR→12 BN-W and15 W→13 R; D5:5 GR via C1:27 and D5:7 W via C1:26 on F22/F21 lower branches upstream of monitor. Numbered physical tap and load threshold remain unverified.",
           "evidence_locator": "p102 towing-hook schematic; P060-D03 comparison",
           "origin_review_commit": "804a175fb9c4011abda67e46181254d5768ce6dc"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "F21/F22 and7/75 positions, D5:5 GR/7 W and C1:27 GR/26 W corroborate preparation branches; no winding aliases, exact taps or loading.",
+          "evidence_locator": "printed p103 original physical panels; P060-D03 comparison",
+          "origin_review_commit": "79582dcb3eed6a9c957fe4f226e4d58ca40159d7"
         }
       ]
     },
@@ -31403,6 +31946,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Rear lamp branches and ground references only; no actual body/carrier, physical C22/C25 or installed continuity.",
           "evidence_locator": "printed p102 towing-hook schematic"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No C1:1/2, tail lamp carrier or ground variants; towing labels not proof of body fitment.",
+          "evidence_locator": "printed p103 C1,overview; P061-D01 comparison"
         }
       ]
     },
@@ -31609,7 +32159,7 @@
         "C1"
       ],
       "requirement": "No inference of empty cavities or absent equipment from omission. Verify market-specific actual wiring and full switch contacts.",
-      "status": "OPEN",
+      "status": "PARTIAL",
       "reviews": [
         {
           "source_page": 63,
@@ -31831,6 +32381,14 @@
           "rationale": "p102 dedicated towing sheet explicitly includes D5:5/7 and C1:27/26; F25 region and regional 3/2 insets shown. This does not establish their installation in USA/CDN p62 profile.",
           "evidence_locator": "p102 towing-hook schematic; P062-D02 comparison",
           "origin_review_commit": "eeb64dcc493232f1cae621d2886819dcbf8f60ea"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "C1:26 W,27 GR and D5 physical labels present in preparation profile; no USA/CDN-specific caption or F25, no actual North American fitment inference.",
+          "evidence_locator": "printed p103 original physical panels; P062-D02 comparison",
+          "origin_review_commit": "6c8a7d852ac570a09fc86c521c84da3159540edf"
         }
       ]
     },
@@ -31963,6 +32521,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No independent North American p62 audit, exact physical carrier endpoints or monitor/fuse measurements.",
           "evidence_locator": "printed p102 towing-hook schematic"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "7/75 location only; no winding terminals, market-specific circuit, threshold, independent segment coverage or loads.",
+          "evidence_locator": "printed p103 distribution; P062-D03 comparison"
         }
       ]
     },
@@ -32172,6 +32737,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No physical North American carrier or C22/C25 connector orientation.",
           "evidence_locator": "printed p102 towing-hook schematic"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No C1:1/2, tail lamp carrier or ground variants; towing labels not proof of body fitment.",
+          "evidence_locator": "printed p103 C1,overview; P063-D01 comparison"
         }
       ]
     },
@@ -32281,6 +32853,13 @@
           "rationale": "p102 7/75:10 Y-R→10/50,10/19 and11 Y→10/43 corroborate p64 component associations; no installed left/right physical carrier validation.",
           "evidence_locator": "p102 towing-hook schematic; P064-D01 comparison",
           "origin_review_commit": "0abbbef6943b13bb1222f7048b1a692151ea1d0f"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "7/75 location only; no10/43,10/50 or outputs.",
+          "evidence_locator": "printed p103 distribution; P064-D01 comparison"
         }
       ]
     },
@@ -32306,7 +32885,7 @@
         "11/4"
       ],
       "requirement": "Document independent signals and actual switch/contact timing, rated current, loaded voltage, pedal thresholds. Do not infer actual P-shift actuation or cruise cancellation solely from lamp state.",
-      "status": "OPEN",
+      "status": "PARTIAL",
       "reviews": [
         {
           "source_page": 65,
@@ -32336,6 +32915,14 @@
           "rationale": "p102 F4 lower2 GN-Y→C7:2→3/9; C7:1 Y-BN to monitor and D5. No cruise/AW input dynamics or switch contact timing.",
           "evidence_locator": "p102 towing-hook schematic; P064-D02 comparison",
           "origin_review_commit": "0abbbef6943b13bb1222f7048b1a692151ea1d0f"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "F4 location, C7:1 Y-BN/:2 GN-Y and3/9 blades corroborate brake circuit; no timing or AW signal mapping.",
+          "evidence_locator": "printed p103 original physical panels; P064-D02 comparison",
+          "origin_review_commit": "01f186264f4586252377b069e0dbcb85755c78f8"
         }
       ]
     },
@@ -32469,6 +33056,14 @@
           "rationale": "p102 7/75:9 Y-BN input branches to D5:6 before windings; :10 Y-R→10/50,10/19 and :11 Y→10/43. No fitted extra lamp or monitor threshold proof.",
           "evidence_locator": "p102 towing-hook schematic; P064-D03 comparison",
           "origin_review_commit": "0abbbef6943b13bb1222f7048b1a692151ea1d0f"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "C1:28 Y-BN and D5:6 Y-BN corroborate optional brake branch; 7/75 location only, no winding/load measurement.",
+          "evidence_locator": "printed p103 original physical panels; P064-D03 comparison",
+          "origin_review_commit": "01f186264f4586252377b069e0dbcb85755c78f8"
         }
       ]
     },
@@ -32647,6 +33242,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p102 two-winding monitor is not independent evidence of p66 three-winding fitment or Korean monitor ratings.",
           "evidence_locator": "printed p102 towing-hook schematic"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "7/75 location only; no winding terminals, market-specific circuit, threshold, independent segment coverage or loads.",
+          "evidence_locator": "printed p103 distribution; P066-D01 comparison"
         }
       ]
     },
@@ -32677,7 +33279,7 @@
         "11/4"
       ],
       "requirement": "Verify actual towing wiring, physical fuse and switch rating, complete segment inventory and non-invasive input safety; no cavity or absence inference from drawing omission.",
-      "status": "OPEN",
+      "status": "PARTIAL",
       "reviews": [
         {
           "source_page": 67,
@@ -32840,6 +33442,14 @@
           "rationale": "p102 towing preparation includes F4→3/9 via C7 and D5:6 via C1:28 upstream of monitor. Keep p66 North American omission distinct; no fitted towing/extra brake installation inferred.",
           "evidence_locator": "p102 towing-hook schematic; P066-D02 comparison",
           "origin_review_commit": "140dd2c37c6571ceb57d3808e68d7a3d36a11e38"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "C1:28 and D5:6 Y-BN, C7 and F4 present; not proof of North American brake configuration or actual equipment.",
+          "evidence_locator": "printed p103 original physical panels; P066-D02 comparison",
+          "origin_review_commit": "0cefae24a8718be5410b1ba38c9d504b09f64638"
         }
       ]
     },
@@ -32935,6 +33545,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No physical North American monitor or extra lamp connector fitment.",
           "evidence_locator": "printed p102 towing-hook schematic"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "7/75 location only; no winding terminals, market-specific circuit, threshold, independent segment coverage or loads.",
+          "evidence_locator": "printed p103 distribution; P067-D01 comparison"
         }
       ]
     },
@@ -32989,6 +33606,14 @@
           "rationale": "p102 C15:4 BL-R (GR),:3 SB (W) and C166:8/7 respectively; p68 C15 numerals uncertain. Documentary corroboration only; no actual AW/manual fitment, continuity or connector viewing side.",
           "evidence_locator": "p102 towing-hook schematic; P068-D01 comparison",
           "origin_review_commit": "924ed4d019afce17bf6702a7d77621645cc53892"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "C166:8 BL-R (GR),7 SB (W) explicitly; C15 and3/10 locations including alternate selector view; no C15 pin numerals, actual gearbox fitment or contact matrix.",
+          "evidence_locator": "printed p103 original physical panels; P068-D01 comparison",
+          "origin_review_commit": "fe05c039f899b80035882554fd66542e7ec8dcd9"
         }
       ],
       "thematic_cross_audits": [
@@ -33188,6 +33813,14 @@
           "rationale": "p102 F12 output label appears 2 at 15x (p68 printed3), BL-R→C166:8 and C166:7→C1:5 SB switched feed, D5:8 GR-SB. Keep page-local fuse tap labels separate; possible multiple taps, no actual continuity or ground inference.",
           "evidence_locator": "p102 towing-hook schematic; P068-D02 comparison",
           "origin_review_commit": "924ed4d019afce17bf6702a7d77621645cc53892"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "F12 location, C166 reverse7/8, C1:5 SB and D5:8 GR-SB corroborated; no numbered fuse tap; SB switched feed not ground.",
+          "evidence_locator": "printed p103 original physical panels; P068-D02 comparison",
+          "origin_review_commit": "fe05c039f899b80035882554fd66542e7ec8dcd9"
         }
       ],
       "thematic_cross_audits": [
@@ -33242,6 +33875,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C166/C15/3/10 labels are schematic, no actual orientation, physical carrier or continuity.",
           "evidence_locator": "printed p102 towing-hook schematic"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "C166 reverse7/8 labels and C15/3/10 locations corroborated, no actual mating side, continuity or gearbox configuration.",
+          "evidence_locator": "printed p103 original physical panels; P069-D01 comparison",
+          "origin_review_commit": "2e6f91022ebe968ac8c4b96cb9e73c72ef4b1fcf"
         }
       ],
       "thematic_cross_audits": [
@@ -33343,6 +33984,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C166:7/8 reversing route, not p132/p133 starter-side :5/6 versus :3/4 aliases.",
           "evidence_locator": "printed p102 towing-hook schematic"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C166:7/8 reverse only, no starter-side3/4 or5/6, terminal50 or3/40 start matrix; no rotation evidence.",
+          "evidence_locator": "printed p103 C166,3/10,3/1; P068-D04 comparison"
         }
       ],
       "thematic_cross_audits": [
@@ -33419,6 +34067,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "15R reverse supply only; no shift-lock coil/start-node path, short/backfeed or stall causality evidence.",
           "evidence_locator": "printed p102 towing-hook schematic"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "15I/15R labels only, no 2/6 or shift-lock coil, short/backfeed or transients.",
+          "evidence_locator": "printed p103 3/1,distribution; P068-D05 comparison"
         }
       ],
       "thematic_cross_audits": [
@@ -33534,6 +34189,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C144 lock pins only, no C144:1 or5/1C:1.",
           "evidence_locator": "p101 original physical illustrations; P070-D02 comparison"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "F5 label only; no glove/vanity/interior loads or rear grounds.",
+          "evidence_locator": "printed p103 distribution; P070-D02 comparison"
         }
       ],
       "thematic_cross_audits": [
@@ -33619,6 +34281,13 @@
           "rationale": "p100 B+ rail includes F5 and D3 preparation feed; potential key-off supply candidate, no actual parasitic draw or glove/vanity switch condition measured.",
           "evidence_locator": "p100 O100-01–08 and enlarged original; P070-D03 comparison",
           "origin_review_commit": "11b0eb478e8db47033e2f54ebd9f3393d8278afe"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "F5 label only; no glove/vanity/interior loads or rear grounds.",
+          "evidence_locator": "printed p103 distribution; P070-D03 comparison"
         }
       ]
     },
@@ -33894,6 +34563,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Rear ground references do not establish F5 interior lamp or primer pump physical common conductor.",
           "evidence_locator": "printed p102 towing-hook schematic"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "F5 label only; no glove/vanity/interior loads or rear grounds.",
+          "evidence_locator": "printed p103 distribution; P072-D03 comparison"
         }
       ]
     },
@@ -34713,6 +35389,14 @@
           "rationale": "p102 3/7:6 Y from F7 lower2, :5 GR and :3 SB, independently corroborating Y-input variant (p79/80/82) distinct from p78 W-SB relay feed. No universal fitment/state matrix.",
           "evidence_locator": "p102 towing-hook schematic; P078-D02 comparison",
           "origin_review_commit": "622c693c24656eb72a1e2b45cf40edebe021c252"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "3/7:3 SB,5 GR twice,6 Y agrees p102; p78 W-SB difference remains, no actual fitment or matrix.",
+          "evidence_locator": "printed p103 original physical panels; P078-D02 comparison",
+          "origin_review_commit": "edc406f68fd70cac79d3c43b4c2f52eed57cc5b6"
         }
       ]
     },
@@ -34813,6 +35497,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "F2/F9 highlighted; no F7/F22 fog load/control taps, ratings or timing.",
           "evidence_locator": "printed p87 distribution panel"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "F7/F22 position only, no fog relay, numbered taps, coil or timing.",
+          "evidence_locator": "printed p103 distribution; P078-D03 comparison"
         }
       ]
     },
@@ -34928,6 +35619,14 @@
           "rationale": "p102 C1:15 GR→dashed rear fog branches and D5:2 VO-W; 5/1(10/89) GR indicator branch. No C2:8/C3:13 front fog path or body fitment proof.",
           "evidence_locator": "p102 towing-hook schematic; P078-D04 comparison",
           "origin_review_commit": "622c693c24656eb72a1e2b45cf40edebe021c252"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "C1:15 GR and D5:2 VO-W corroborated; no rear lamp, rear ground or fitted branch.",
+          "evidence_locator": "printed p103 original physical panels; P078-D04 comparison",
+          "origin_review_commit": "edc406f68fd70cac79d3c43b4c2f52eed57cc5b6"
         }
       ]
     },
@@ -35038,6 +35737,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Schematic 3/2 insets do not resolve physical duplicate numeral4 or terminal2 wire-label conflict.",
           "evidence_locator": "printed p102 towing-hook schematic"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "3/2:4 single Y-W,1 BL-Y; no second4 or2, prior conflict unresolved.",
+          "evidence_locator": "printed p103 3/2; P079-D01 comparison"
         }
       ]
     },
@@ -35301,6 +36007,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No front fog lamp pins or physical hardware fitment.",
           "evidence_locator": "printed p102 towing-hook schematic"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C2:13 only; no foglamp pins or C3.",
+          "evidence_locator": "printed p103 C2; P080-D01 comparison"
         }
       ]
     },
@@ -35392,6 +36105,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p102 rear-fog F7 path distinct; no named-market F18 2/2 or F25 rear feed/state confirmation.",
           "evidence_locator": "printed p102 towing-hook schematic"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "3/7:6 Y and central positions only; no market-specific F18/F19/F25,2/2 or state logic.",
+          "evidence_locator": "printed p103 3/7,distribution; P080-D02 comparison"
         }
       ]
     },
@@ -35595,6 +36315,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No physical 3/5:56a/2 high-beam label or front fog function wire.",
           "evidence_locator": "printed p102 towing-hook schematic"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "3/5 turn/hazard aliases only; no56a or2 high-beam lead.",
+          "evidence_locator": "printed p103 3/5; P081-D01 comparison"
         }
       ]
     },
@@ -35713,6 +36440,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Dashed rear fog branches are schematic; no physical GR lead multiplicity or fitted body.",
           "evidence_locator": "printed p102 towing-hook schematic"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "C1:15 GR and D5:2 VO-W corroborated; no rear carrier or body-specific lead multiplicity.",
+          "evidence_locator": "printed p103 original physical panels; P081-D02 comparison",
+          "origin_review_commit": "73d802456d867c47b94825b82fd5a8ba68a6bbbf"
         }
       ]
     },
@@ -35791,6 +36526,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No F19 taps, 2/2:86 or left low-beam branch.",
           "evidence_locator": "printed p102 towing-hook schematic"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "3/7:6 Y and central positions only; no market-specific F18/F19/F25,2/2 or state logic.",
+          "evidence_locator": "printed p103 3/7,distribution; P082-D01 comparison"
         }
       ]
     },
@@ -35959,6 +36701,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No USA/CDN 56a/2 physical versus function wire color evidence.",
           "evidence_locator": "printed p102 towing-hook schematic"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "3/5 turn/hazard aliases only; no56a or2 high-beam lead.",
+          "evidence_locator": "printed p103 3/5; P083-D01 comparison"
         }
       ]
     },
@@ -36023,6 +36772,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p102 F7 rear fog feed not USA/CDN-specific F25 feed from 2/37:86; no fitted hardware or fault-state evidence.",
           "evidence_locator": "printed p102 towing-hook schematic"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "3/7:6 Y and central positions only; no market-specific F18/F19/F25,2/2 or state logic.",
+          "evidence_locator": "printed p103 3/7,distribution; P084-D01 comparison"
         }
       ]
     },
@@ -36157,6 +36913,14 @@
           "rationale": "p102 2/36 relay 49/4,49a/3 and31/2; 49 W,31 SB,49a color unclear. Corroborates turn/hazard function independently of p7 slot wording; no actual relay identity/timing.",
           "evidence_locator": "p102 towing-hook schematic; P086-D01 comparison",
           "origin_review_commit": "26985cb892415386b42757844572d0054ed51ec3"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "2/36 location and 3/5:3(49a) Y,8(49) W,10(31) SB; no relay terminals, actual part or timing.",
+          "evidence_locator": "printed p103 original physical panels; P086-D01 comparison",
+          "origin_review_commit": "e81c373b420cb98d1512923c1b05ec1acd12a7ed"
         }
       ]
     },
@@ -36230,6 +36994,14 @@
           "rationale": "p102 F2 lower2 R→switch30, F9 lower2 BL-GN→switch15 and separate C1:14/D5:10 branch. F9/F10 upper common and F1–F6 upper common depicted; right-turn BL-GN separate net.",
           "evidence_locator": "p102 towing-hook schematic; P086-D02 comparison",
           "origin_review_commit": "26985cb892415386b42757844572d0054ed51ec3"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "F2/F9 positions; 3/5 6(30) R,9(15) BL-GN,4(R) BL-GN distinct; 3(49a) Y,8(49) W and D5:10 BL-GN. No rail or shift-lock evidence.",
+          "evidence_locator": "printed p103 original physical panels; P086-D02 comparison",
+          "origin_review_commit": "e81c373b420cb98d1512923c1b05ec1acd12a7ed"
         }
       ]
     },
@@ -36305,6 +37077,14 @@
           "rationale": "p102 D2 left/right, C2:13 GN→10/13,10/15 and C1:7→10/54; C1:8 BL-GN→10/47, dashed10/16 branch, 3/7:3 SB→3/59:3 reference and central return. No actual market/body physical fitment or lamp terminal map.",
           "evidence_locator": "p102 towing-hook schematic; P086-D03 comparison",
           "origin_review_commit": "26985cb892415386b42757844572d0054ed51ec3"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "3/7:3 SB and2/36 location corroborated; no3/59, lamp variant or ground assignment.",
+          "evidence_locator": "printed p103 original physical panels; P086-D03 comparison",
+          "origin_review_commit": "e81c373b420cb98d1512923c1b05ec1acd12a7ed"
         }
       ]
     },
@@ -36364,6 +37144,14 @@
           "rationale": "p102 C1:7 and C2:13 GN left-turn branches; C1:8 BL-GN right-turn branch. No C3:3/32 physical lead multiplicity or splice placement proof.",
           "evidence_locator": "p102 towing-hook schematic; P087-D01 comparison",
           "origin_review_commit": "70769f9cc0cabcdf2ec1cbe660f1a977e8392803"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "C1:7 and C2:13 GN twice; no C3 pins, actual double crimp or mating side proof.",
+          "evidence_locator": "printed p103 original physical panels; P087-D01 comparison",
+          "origin_review_commit": "b30d0abf43362a2b8fadee17bde75484ab473a0f"
         }
       ]
     },
@@ -36371,7 +37159,7 @@
       "id": "P087-D02",
       "origin_page": 87,
       "issue": "15/1 repeated dashed location references, actual physical distribution unit/branch arrangement and F2/F9 rail/socket geometry",
-      "status": "OPEN",
+      "status": "PARTIAL",
       "trigger_pages": [
         88,
         128,
@@ -36506,6 +37294,14 @@
           "rationale": "p102 15/1→15/2 distribution and F2 upper supply, F9/F10 upper common and F2/F9 lower2 branches, 31/31 return. No physical fuse socket geometry or actual conductor continuity.",
           "evidence_locator": "p102 towing-hook schematic; P087-D02 comparison",
           "origin_review_commit": "70769f9cc0cabcdf2ec1cbe660f1a977e8392803"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "15/1 six R leads,15/2 and31/31 underside positions, F2/F9 locations; no numbered sockets, rail continuity or impedance.",
+          "evidence_locator": "printed p103 original physical panels; P087-D02 comparison",
+          "origin_review_commit": "b30d0abf43362a2b8fadee17bde75484ab473a0f"
         }
       ]
     },
@@ -36784,6 +37580,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "3/2 lighting switch shown, not p89 horn/wiper physical panel or duplicate 53a leads.",
           "evidence_locator": "printed p102 towing-hook schematic"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "3/2 rotary switch here; no3/12 or wiper aliases, no resolution of p89 misidentifier.",
+          "evidence_locator": "printed p103 3/2; P089-D01 comparison"
         }
       ]
     },
@@ -37787,6 +38590,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No 3/8 switch or 9/1 dual SB return construction.",
           "evidence_locator": "printed p102 towing-hook schematic"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "31/31 and31/10 locations only; no9/1 or3/8 return.",
+          "evidence_locator": "printed p103 ground panels; P096-D02 comparison"
         }
       ]
     },
@@ -37915,6 +38725,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No OBD A4/A8 path or physical input evidence; F12 reversing branch is a distinct schematic continuation.",
           "evidence_locator": "printed p102 towing-hook schematic"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "F12 location only; no F13/F11, numbered ports, ECU/OBD branch or measured voltage.",
+          "evidence_locator": "printed p103 distribution; P098-D02 comparison"
         }
       ]
     },
@@ -38079,6 +38896,13 @@
           "rationale": "p102 F2/F9 distribution, F12 15R reversing branch and 31/31→31/10 shown; no D3/15/9 or alarm F5 branch. Shared reference does not prove shared physical impedance or causal effect.",
           "evidence_locator": "p102 towing-hook schematic; P100-D03 comparison",
           "origin_review_commit": "28b0a158a6595f28354f1fdbd6cf1d23017eb35f"
+        },
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "F2/F5/F12 and31/31 locations only; no D3 or15/9 path.",
+          "evidence_locator": "printed p103 distribution; P100-D03 comparison"
         }
       ]
     },
@@ -38086,7 +38910,7 @@
       "id": "P102-D01",
       "origin_page": 102,
       "issue": "D5 ten-position towing preparation documentary labels versus actual fitted connector, D5:4 BL versus C1:8 BL-GN, branch and mating geometry",
-      "status": "OPEN",
+      "status": "CONFLICT",
       "trigger_pages": [
         103,
         168,
@@ -38105,13 +38929,22 @@
         "FINAL_TOPOLOGY"
       ],
       "requirement": "Verify physical connector/side, actual option, lead colors and continuation without equating internal D5 positions to any standardized trailer socket. Preserve p102 lamp-side color boundary.",
-      "reviews": []
+      "reviews": [
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "CONFLICT",
+          "rationale": "All ten D5 colors match p102, D5:4 BL and C1:8 BL-GN retained. C1:25 GN-R conflicts with p102/p9 W-SB; D5:9 W-SB unchanged. No actual fitment or intermediate geometry.",
+          "evidence_locator": "printed p103 original physical panels; P102-D01 comparison",
+          "origin_review_commit": "87053b932a43dc35d2e431ebb314c29e759e18b6"
+        }
+      ]
     },
     {
       "id": "P102-D02",
       "origin_page": 102,
       "issue": "D5:9 30+ F3 lower3 and D5:10 15I+ F9 lower2; D5:6 and :5/:7 branches upstream of 7/75, rear ground fitment and load capacity",
-      "status": "OPEN",
+      "status": "CONFLICT",
       "trigger_pages": [
         103,
         168,
@@ -38133,7 +38966,16 @@
         "FINAL_TOPOLOGY"
       ],
       "requirement": "Verify fitted fuse/socket, current capacity, physical shared return and monitor behavior; no trailer-load or vehicle-connection authorization from schematic.",
-      "reviews": []
+      "reviews": [
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "CONFLICT",
+          "rationale": "D5:9 W-SB and10 BL-GN corroborated; C1:25 GN-R conflicts with p102 W-SB. 11/3 absent,11/5 shown; no substitute feed or capacity inferred.",
+          "evidence_locator": "printed p103 original physical panels; P102-D02 comparison",
+          "origin_review_commit": "87053b932a43dc35d2e431ebb314c29e759e18b6"
+        }
+      ]
     },
     {
       "id": "P102-D03",
@@ -38162,6 +39004,105 @@
         "FINAL_TOPOLOGY"
       ],
       "requirement": "Retain page-local printed tap labels and verify actual distribution socket continuity and reversing connector orientation; separate starter-side alias conflict. No physical reconnection or current injection.",
+      "reviews": [
+        {
+          "source_page": 103,
+          "source_revision": "TP3904202-P103-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "C166 8 BL-R (GR),7 SB (W) corroborated; C15/3/10 location only and F12 no numbered taps. Prior tap discrepancy and actual continuity unresolved.",
+          "evidence_locator": "printed p103 original physical panels; P102-D03 comparison",
+          "origin_review_commit": "87053b932a43dc35d2e431ebb314c29e759e18b6"
+        }
+      ]
+    },
+    {
+      "id": "P103-D01",
+      "origin_page": 103,
+      "issue": "C1:25 GN-R physical versus p9/p102 W-SB and D5:9 W-SB; C1:29 GN-R separate",
+      "status": "CONFLICT",
+      "trigger_pages": [
+        104,
+        105,
+        136,
+        137,
+        168,
+        169,
+        170,
+        171
+      ],
+      "watch_terms": [
+        "C1:25",
+        "D5",
+        "towing hook"
+      ],
+      "external_triggers": [
+        "OEM_SPEC",
+        "VEHICLE",
+        "FINAL_TOPOLOGY"
+      ],
+      "requirement": "Verify actual connector orientation, color and continuity; do not renumber or merge C1:29.",
+      "reviews": []
+    },
+    {
+      "id": "P103-D02",
+      "origin_page": 103,
+      "issue": "3/1 physical 15I BL-R twice versus p6/p102 BL-Y; 15R BL-R agrees",
+      "status": "CONFLICT",
+      "trigger_pages": [
+        104,
+        105,
+        128,
+        130,
+        131,
+        132,
+        133,
+        136,
+        137,
+        148,
+        150
+      ],
+      "watch_terms": [
+        "3/1",
+        "15I",
+        "15R"
+      ],
+      "external_triggers": [
+        "OEM_SPEC",
+        "BENCH",
+        "VEHICLE",
+        "FINAL_TOPOLOGY"
+      ],
+      "requirement": "Retain both raw labels; verify key-state function, wire identity, continuity and safe observation. No 15I/15R merge.",
+      "reviews": []
+    },
+    {
+      "id": "P103-D03",
+      "origin_page": 103,
+      "issue": "11/5 panel callout and absent11/3 despite p102 D5:9 F3 feed; actual F3/F5 and F12 taps",
+      "status": "PARTIAL",
+      "trigger_pages": [
+        104,
+        105,
+        136,
+        137,
+        168,
+        169,
+        170,
+        171
+      ],
+      "watch_terms": [
+        "11/3",
+        "11/5",
+        "11/12",
+        "D5"
+      ],
+      "external_triggers": [
+        "OEM_SPEC",
+        "BENCH",
+        "VEHICLE",
+        "FINAL_TOPOLOGY"
+      ],
+      "requirement": "Verify physical distribution unit geometry and continuity; no fuse substitution or rating inferred.",
       "reviews": []
     }
   ],
