@@ -16,10 +16,24 @@
     "image": "CONFIRMED",
     "scope": "SEAT_BELT_REMINDER_WITH_IGNITION_KEY_WARNING_USA_CANADA_KOREA",
     "page_capture_closed": true,
-    "page_audit_complete": false,
+    "page_audit_complete": true,
     "topology_approved": false,
     "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
-    "audit_limit": "Isolated page capture based on p107 remote checkpoint; p108–111 absent at baseline. Mandatory cumulative review and original Python gate on integrated latest ledger pending; not sequential completion."
+    "audit_limit": "Original source-page gate passed on exact snapshot; independent exhaustive coverage, actual fitment, physical/electrical validation and installed topology remain unapproved.",
+    "final_source_gate": {
+      "source_revision": "TP3904202-P112-R0",
+      "checkout_commit": "aeb88e8359bd6df633a87160bac65c1ed30dd4f5",
+      "ledger_blob": "64d6525ebc0c71add870428426060b19e311ddaa",
+      "gate_blob": "bd6662a6b9981314161321bb96382b3c562e2af2",
+      "pending_reviews": 0,
+      "workflow_run_id": 47163505982,
+      "review_counts": {
+        "PARTIAL_EVIDENCE": 29,
+        "NO_NEW_EVIDENCE": 49
+      },
+      "new_items": 4,
+      "origin_review_commit": "3a5c56b2d2c743ade8c8b08df98d2d01aaf9e8d9"
+    }
   },
   "topic": "Seat belt reminder with ignition key warning, USA, Canada, Korea",
   "source_locator": "Exact original PDF 33042916 bytes, SHA256 verified,173 pages, printed112/PDF114/fitz113, 596x842pt; full 2x and 5x crops (220,160,420,430), (75,345,350,805).",
