@@ -16,10 +16,10 @@
     "image": "CONFIRMED",
     "scope": "SHARED_TURN_SIGNALS_HAZARD_WARNING_PHYSICAL_ILLUSTRATIONS",
     "page_capture_closed": true,
-    "page_audit_complete": false,
+    "page_audit_complete": true,
     "topology_approved": false,
     "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
-    "audit_limit": "Physical illustration capture only; sequential audit pending until full ledger re-audit, origin updates and original Python gate at exact checkout. Do not advance past p87 or infer actual vehicle fitment."
+    "audit_limit": "Document capture and mandatory review completed. Actual fitted market, physical/electrical validation, independent exhaustive coverage and topology remain unapproved."
   },
   "topic": "Turn signals and hazard warning flashers physical illustrations",
   "source_locator": "Exact original 33042916 bytes SHA-256 verified; 173 pages; printed87/PDF89/fitz88; 596x842 pt. Full 3x and 6x crops (40,65,400,310),(380,65,590,390),(40,570,355,813),(345,570,580,813) plus p86 full 3x.",
@@ -245,10 +245,24 @@
     "p7 wording vs dedicated p86/87 flasher identity; actual part number, socket mapping and internal technology; no frequency, load, duty cycle, thermal behavior or contact matrix.",
     "F2/F9 physical fuse tap orientation, shared F2/F6 or F9/F10 bridge continuity and 15/1 duplicated location labels; exact fitted ratings unverified.",
     "EU/OS repeater option and exact Korean-market target connectors, actual USA/CDN B230FT fitment, C1/C2 branching and C3 connector mating side; no complete harness splice geometry.",
-    "Required ledger queue, origin updates and original Python gate still pending; independent exhaustive image-to-segment validation, bench and vehicle verification remain unapproved."
+    "Independent exhaustive image-to-segment validation, bench and vehicle verification remain unapproved; cumulative earlier revision regression queue remains separate."
   ],
   "deferred_reaudit": {
-    "status": "PENDING",
-    "gate_execution": "Not executed at latest checkout for p87; no completion claim."
+    "reviewed": 84,
+    "partial_evidence": 10,
+    "no_new_evidence": 74,
+    "new_items": 2,
+    "pending": 0,
+    "origin_review_commit": "590258ac342279c64339b6e4239995a8e915b5f3",
+    "ledger_commit": "1e5db0540549160f92c7a761c8e0c869f5864755",
+    "gate_execution": "Original Python review_gate.py --self-test and 87 --check passed on exact checkout. 83 due items and 1 supplemental review; prior ledger 231 entries and 3215 reviews preserved; 6 prior pages preserve raw sources and 10 exact origin links verified. Prior baseline p86 gate rechecked; separate cumulative regression queue not cleared.",
+    "gate_execution_evidence": {
+      "checkout_commit": "f661898c7b418beadb9bf4af3d27c022c18eb97c",
+      "workflow_run_id": 47084248861,
+      "job_id": 144175916485,
+      "result": "success",
+      "url": "https://github.com/t84jh4jr8r-maker/LH2.4-Volvo-Diagnostic-tool/actions/runs/47084248861/job/144175916485",
+      "ledger_blob": "71bf2ad0dc786ceb5e1f370ba9ba0d82e97d313f"
+    }
   }
 }
