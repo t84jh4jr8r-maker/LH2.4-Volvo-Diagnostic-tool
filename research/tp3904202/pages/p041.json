@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "record_id": "TP3904202-P041-R0",
+  "record_id": "TP3904202-P041-R1",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -69,5 +69,15 @@
   "vehicle_connection_approved": false,
   "next": {
     "printed_page": 42
-  }
+  },
+  "deferred_reaudit": [
+    {
+      "id": "P041-D01",
+      "source_page": 115,
+      "source_revision": "TP3904202-P115-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "Cluster rear connector labels A/C/D only; no generator terminal labels. Physical cluster location corroboration, not alternator part or D+ continuity.",
+      "evidence_locator": "printed p115 panels B"
+    }
+  ]
 }
