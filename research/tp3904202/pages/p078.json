@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "record_id": "TP3904202-P078-R0",
+  "record_id": "TP3904202-P078-R1",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -14,11 +14,11 @@
   },
   "status": {
     "image": "CONFIRMED",
-    "scope": "SHARED_BODY_FOGLIGHTS_EUROPEAN_PROFILE_CANDIDATE",
+    "scope": "SHARED_BODY_FOGLIGHTS_DOCUMENT_PROFILE_CONFLICT",
     "page_capture_closed": true,
-    "page_audit_complete": true,
+    "page_audit_complete": false,
     "topology_approved": false,
-    "audit_limit": "Document extraction and mandatory ledger review completed; p79 lookahead source conflicts and physical/electrical claims remain open. No topology or runtime approval."
+    "audit_limit": "R0 document review passed; R1 corrects a source transcription and profile classification. R1 gate must be rerun before closure. Actual fitment and topology unapproved."
   },
   "topic": "Foglights",
   "source_locator": "Exact original SHA-256 matched; PDF p80 rendered at 3.5x, upper/lower/left 4x and switch/relay 8x crops inspected.",
@@ -26,7 +26,7 @@
   "nets": [
     {
       "id": "FG01",
-      "path": "1/1 R to 15/1; R distribution branches to 3/1 terminal30 twice, 3/2:3 via 15/2, 2/37:1/30, 2/50:1/30 and 11/2 region. 3/1 15I BL-Y via 11/25 and 3/2:1/2 depicted; 3/2:4 Y-W via 16/1:6 to 2/37:2/86. 3/2:7 W to 2/37:3/87; 2/37:4/85 SB to 31/31; 2/37:5/87a Y to 3/5:56. Preserve source aliases and regional insets."
+      "path": "1/1 R to 15/1; R distribution branches to 3/1 terminal30 twice, 3/2:3 via 15/2, 2/37:1/30, 2/50:1/30 and 11/2 region. 3/1 15I BL-Y via 11/25 and 3/2:1/2 depicted; 3/2:4 Y-W via 16/1:6 to 2/37:2/86. 3/2:7 W to 2/37:3/87; 2/37:4/85 SB to 31/31; 2/37:5/87b Y to 3/5:56. Preserve source aliases and regional insets."
     },
     {
       "id": "FG02",
@@ -83,7 +83,7 @@
       "2/86": "Y-W",
       "3/87": "W",
       "4/85": "SB",
-      "5/87a": "Y"
+      "5/87b": "Y"
     },
     "2/50": {
       "1/30": "R",
@@ -138,7 +138,76 @@
     "Independent exhaustive segment validation, bench and vehicle verification; no safe input approval.",
     "p79 preliminary physical companion conflict: 2/34, 2/49 vs p78 2/2, and 3/7:6 Y vs W-SB; do not auto-correct or merge profiles."
   ],
-  "deferred_reaudit": {
+  "deferred_reaudit": [
+    {
+      "id": "P078-D01",
+      "source_page": 79,
+      "source_revision": "TP3904202-P079-R0",
+      "outcome": "CONFLICT",
+      "finding": "2/34 seven labeled positions and 2/49 five versus p78 2/2; explicit p7 market distinction. Conflict maintained; no automatic target selection.",
+      "evidence_locator": "printed p79 distribution/p7"
+    },
+    {
+      "id": "P078-D02",
+      "source_page": 79,
+      "source_revision": "TP3904202-P079-R0",
+      "outcome": "CONFLICT",
+      "finding": "p79:6 Y versus p78 W-SB, :5 two GR physical leads; no complete switch state matrix.",
+      "evidence_locator": "printed p79 3/7 panel at 9x"
+    },
+    {
+      "id": "P078-D03",
+      "source_page": 79,
+      "source_revision": "TP3904202-P079-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "F2,F7,F19,F25,F22 positions highlighted; cannot infer F2 series upstream of F7 or actual fuse taps/ratings.",
+      "evidence_locator": "printed p79 distribution panel"
+    },
+    {
+      "id": "P078-D04",
+      "source_page": 79,
+      "source_revision": "TP3904202-P079-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "C1:15 GR,C2:8 W-SB,C3:13 W-SB and front3/4 rear6/5 corroborated. Sedan 10/53:6 dashed GR and estate two GR left; D5 not drawn, no absence proof.",
+      "evidence_locator": "printed p79 C1,C2,C3 and front/rear panels"
+    }
+  ],
+  "cross_references": [
+    {
+      "page": 4,
+      "finding": "F7 has region-dependent GR-R supply paths; F17–22 distribution shown. No new fuse rating inferred from p78."
+    },
+    {
+      "page": 5,
+      "finding": "F7 front foglights and rear foglights except USA/Canada; F22 European front foglight relay; F19 USA/CDN front foglight relay; F18 Japan/Taiwan/Saudi front fog lights; F25 rear foglights USA/Canada/Japan or Nordic/NL/B disconnectable low beam. Do not conflate market-specific circuits."
+    },
+    {
+      "page": 79,
+      "finding": "LOOKAHEAD ONLY: distribution illustration labels 2/34 and 2/49, not schematic 2/2; 3/7:6 Y versus p78 W-SB and :5 two GR leads. Separate documentation conflict; full p79 sequential audit still required."
+    },
+    {
+      "page": 79,
+      "finding": "Sequential audit now confirms p79 raw conflicts; p7 market condition verified from original. Corrections_R1 supersede earlier p78 transcriptions/market label, not unrelated source data."
+    }
+  ],
+  "corrections_R1": [
+    {
+      "id": "P078-R1-C01",
+      "previous_raw_transcription": {
+        "FG01": "1/1 R to 15/1; R distribution branches to 3/1 terminal30 twice, 3/2:3 via 15/2, 2/37:1/30, 2/50:1/30 and 11/2 region. 3/1 15I BL-Y via 11/25 and 3/2:1/2 depicted; 3/2:4 Y-W via 16/1:6 to 2/37:2/86. 3/2:7 W to 2/37:3/87; 2/37:4/85 SB to 31/31; 2/37:5/87a Y to 3/5:56. Preserve source aliases and regional insets.",
+        "2/37:5/87a": "Y"
+      },
+      "corrected_observation": "p78 original relay crop at 12x (PDF rect 82,229,153,276) reads 87b at numeric5; two contact outputs 87 and 87b from 30, not a changeover relay. p47/49 physical list independently corroborates 87b/5. 2/50 and 2/2 87a unchanged.",
+      "evidence_locator": "p78 2/37 box; p47/49 2/37 list"
+    },
+    {
+      "id": "P078-R1-C02",
+      "previous_scope": "SHARED_BODY_FOGLIGHTS_EUROPEAN_PROFILE_CANDIDATE",
+      "corrected_observation": "p7 F position explicitly labels 2/34 or 2/2 USA, Canada; p78 depicts 2/2 but European-type F22 and 2/50 circuitry, while p79 lists 2/34 and 2/49. Do not assign p78 as default European or categorically assign complete p78 drawing to North America. Profile conflict unresolved.",
+      "evidence_locator": "p7 relay table; p78 2/2; p79 distribution panel"
+    }
+  ],
+  "deferred_reaudit_prior_summary": {
     "reviewed": 88,
     "partial_evidence": 21,
     "no_new_evidence": 67,
@@ -155,19 +224,5 @@
       "ledger_format_restoration_commit": "2cce612325a51776243f596e29d471188f8cce61",
       "ledger_blob": "beec5d73a45b43c42bc92d61818da1b216088990"
     }
-  },
-  "cross_references": [
-    {
-      "page": 4,
-      "finding": "F7 has region-dependent GR-R supply paths; F17–22 distribution shown. No new fuse rating inferred from p78."
-    },
-    {
-      "page": 5,
-      "finding": "F7 front foglights and rear foglights except USA/Canada; F22 European front foglight relay; F19 USA/CDN front foglight relay; F18 Japan/Taiwan/Saudi front fog lights; F25 rear foglights USA/Canada/Japan or Nordic/NL/B disconnectable low beam. Do not conflate market-specific circuits."
-    },
-    {
-      "page": 79,
-      "finding": "LOOKAHEAD ONLY: distribution illustration labels 2/34 and 2/49, not schematic 2/2; 3/7:6 Y versus p78 W-SB and :5 two GR leads. Separate documentation conflict; full p79 sequential audit still required."
-    }
-  ]
+  }
 }
