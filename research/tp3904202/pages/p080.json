@@ -16,9 +16,10 @@
     "image": "CONFIRMED",
     "scope": "SHARED_FOGLIGHTS_JAPAN_SAUDI_ARABIA_TAIWAN_OVERSEAS_PROFILE",
     "page_capture_closed": true,
-    "page_audit_complete": false,
+    "page_audit_complete": true,
     "topology_approved": false,
-    "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED"
+    "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
+    "audit_limit": "Document extraction and mandatory review completed. Actual fitted market, physical and electrical validation, independent exhaustive segment coverage and topology remain unapproved."
   },
   "topic": "Foglights, Japan, Saudi Arabia, Taiwan and Overseas",
   "source_locator": "Original PDF 33042916 bytes SHA-256 matched and 173 pages verified; physical PDF p82 rendered at 3x and four overlapping quadrants at 5x; visually inspected title, contact states, distribution, front and rear paths.",
@@ -211,6 +212,20 @@
     "Independent segment-to-image audit and vehicle/bench validation remain unapproved."
   ],
   "deferred_reaudit": {
-    "pending": "NOT_YET_EXECUTED"
+    "reviewed": 96,
+    "partial_evidence": 26,
+    "no_new_evidence": 70,
+    "new_items": 3,
+    "pending": 0,
+    "ledger_commit": "e078d5433439d72ab03d6eafdc32aa7f9d44d498",
+    "gate_execution": "Original Python review_gate.py --self-test and 80 --check passed; original validator blob verified; 26 exact origin commits and original ledger formatting/history verified.",
+    "gate_execution_evidence": {
+      "checkout_commit": "4eeee711f856ae94cb3948c0b6034f2d3c69e95d",
+      "workflow_run_id": 47060111031,
+      "job_id": 144093199261,
+      "result": "success",
+      "url": "https://github.com/t84jh4jr8r-maker/LH2.4-Volvo-Diagnostic-tool/actions/runs/47060111031/job/144093199261",
+      "ledger_blob": "17aaccd3e6f74e0096820960efd8ed91b7f0d810"
+    }
   }
 }
