@@ -16,10 +16,26 @@
     "image": "CONFIRMED",
     "scope": "BULB_MALFUNCTION_INDICATOR_WITH_BRAKE_MONITOR_DOCUMENT_PROFILE",
     "page_capture_closed": true,
-    "page_audit_complete": false,
+    "page_audit_complete": true,
     "topology_approved": false,
     "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
-    "audit_limit": "Later evidence/revalidation updates require current-revision gate; earlier proof preserved. No physical or installed topology approval."
+    "audit_limit": "Original source and current revision regression gates passed; no physical/electrical, independent exhaustive coverage or installed topology approval. Earlier global regression tracked separately.",
+    "final_revision_gate": {
+      "source_revision": "TP3904202-P108-R4",
+      "checkout_commit": "efcf5709515af41a147fce39d25a627ccaa0223d",
+      "ledger_blob": "5709793445c15b0a9ff2f25c252b3d06820cca20",
+      "gate_blob": "bd6662a6b9981314161321bb96382b3c562e2af2",
+      "workflow_run_id": 47164570898,
+      "pending_reviews": 0,
+      "prior_source_gate_commit": "a72e96abb2d82af6681de39e4d44cdb42afc788b",
+      "source_fingerprint": "2719971b7c7d401ad14bacf6f070bb491ea8b9ab0f5d67f456be1bde8fc70ba4",
+      "reviewed": 92,
+      "origin_review_commit": "fd5e54a8a38ee909194b944ece2c235aa01662ab",
+      "counts": {
+        "NO_NEW_EVIDENCE": 49,
+        "PARTIAL_EVIDENCE": 43
+      }
+    }
   },
   "topic": "Bulb malfunction indicator with brake monitor",
   "source_locator": "Original PDF SHA verified; 173 pages; printed108/PDF110/fitz109,596x842pt. Full 3x; 6x crops (70,55,365,385),(20,620,520,795),(65,390,280,610).",
