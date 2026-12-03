@@ -1,0 +1,229 @@
+{
+  "schema_version": 2,
+  "record_id": "TP3904202-P046-R0",
+  "document": {
+    "id": "TP3904202",
+    "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
+    "printed_page": 46,
+    "pdf_page_1_based": 48
+  },
+  "runtime_changes": false,
+  "vehicle_connection_approved": false,
+  "next": {
+    "printed_page": 47
+  },
+  "topic": "High and low beam",
+  "status": {
+    "image": "CONFIRMED",
+    "scope": "Shared body electrical system",
+    "page_capture_closed": false,
+    "page_audit_complete": false,
+    "topology_approved": false,
+    "target": "DOCUMENT_PROFILE_CANDIDATE"
+  },
+  "components": [
+    "1/1",
+    "15/1",
+    "15/2",
+    "31/31",
+    "31/10",
+    "31/1",
+    "31/2",
+    "3/1",
+    "3/2",
+    "3/5",
+    "2/37",
+    "2/50",
+    "7/75",
+    "16/1:6",
+    "11/2",
+    "11/17",
+    "11/18",
+    "11/19",
+    "11/20",
+    "11/25",
+    "5/1",
+    "10/85",
+    "10/64",
+    "10/65",
+    "10/66",
+    "10/68",
+    "10/69",
+    "10/70",
+    "C2",
+    "C3"
+  ],
+  "circuits": [
+    {
+      "id": "L01",
+      "topic": "Permanent feeds",
+      "traces": [
+        "1/1:+ R → 15/1",
+        "15/1 R → 3/1:30 (two depicted leads)",
+        "15/1 R → 2/37:30",
+        "15/1 R → 11/2 → 3/5:30",
+        "15/1 R → 15/2 → 3/2:3",
+        "15/1 R → 2/50:1 (DIN30)"
+      ],
+      "note": "Keep separate drawn branches; no rating or actual cable geometry inferred.",
+      "source": {
+        "printed_page": 46,
+        "region": "Permanent feeds"
+      },
+      "runtime_enabled": false
+    },
+    {
+      "id": "L02",
+      "topic": "Ignition and headlamp switch",
+      "traces": [
+        "3/1:15I BL-Y → 11/25:1 side → 3/2:1 BL-Y",
+        "3/2:7 W → 2/37:87",
+        "3/2:4 Y-W → 16/1:6 → 2/37:86"
+      ],
+      "note": "p46 depicts 16/1:6 as an intermediate box with both Y-W leads, not internal state specification. F25 depicted; exact fuse form, market variants and switch contact matrix not determined.",
+      "source": {
+        "printed_page": 46,
+        "region": "Ignition and headlamp switch"
+      },
+      "runtime_enabled": false
+    },
+    {
+      "id": "L03",
+      "topic": "Headlamp relay 2/37",
+      "traces": [
+        "2/37:30 R → common of two drawn NO contacts",
+        "2/37:87 W → 3/2:7",
+        "2/37:87b Y → 3/5:56",
+        "2/37:86 Y-W → 16/1:6",
+        "2/37:85 SB → 31/31"
+      ],
+      "note": "p47 aliases 30/1,86/2,87/3,85/4,87b/5. Two mechanically linked contacts depicted; no timing/rating proof.",
+      "source": {
+        "printed_page": 46,
+        "region": "Headlamp relay 2/37"
+      },
+      "runtime_enabled": false
+    },
+    {
+      "id": "L04",
+      "topic": "Column switch 3/5",
+      "traces": [
+        "3/5:30 R from 11/2",
+        "3/5:56 Y from 2/37:87b",
+        "3/5:56a BL → 2/50:2 (DIN86)",
+        "3/5:56b Y-W → 3/2:5 → 7/75:56B/6"
+      ],
+      "note": "p47 physical aliases 56a/5,56b/1,56/7,30/6 as printed. Exact stalk latching and momentary contact matrix not extracted from this drawing; highlighted modes are separate evidence.",
+      "source": {
+        "printed_page": 46,
+        "region": "Column switch 3/5"
+      },
+      "runtime_enabled": false
+    },
+    {
+      "id": "L05",
+      "topic": "High-beam relay 2/50",
+      "traces": [
+        "2/50:1 DIN30 R → 15/1",
+        "2/50:2 DIN86 BL → 3/5:56a",
+        "2/50:4 DIN85 SB → 31/31",
+        "2/50:3 DIN87 BL-W → J_HIGH",
+        "2/50:5 DIN87a shown rest contact; no external conductor drawn"
+      ],
+      "note": "Changeover rest contact to 87a and energized contact to 87. p47 lists four leads; missing 87a lead is not evidence about actual cavity population.",
+      "source": {
+        "printed_page": 46,
+        "region": "High-beam relay 2/50"
+      },
+      "runtime_enabled": false
+    },
+    {
+      "id": "L06",
+      "topic": "High beam branches",
+      "traces": [
+        "J_HIGH BL-W → fuse 11/17 input-side junction with 11/18",
+        "11/17 lower-side BL-W → C2:2 → left lamp assembly terminal1",
+        "11/18 lower-side R-W → C3:1 → right lamp assembly terminal1",
+        "11/17 lower-side region BL-W → 5/1:C18 → 10/85",
+        "10/85 other side → 5/1:D3 BN → 31/31"
+      ],
+      "note": "The p46 F17/F18 junction and F17 terminal 2/3 labels are very compact; assignment of indicator to fused or feed side needs independent pixel trace; do not promote this chain to executable graph.",
+      "source": {
+        "printed_page": 46,
+        "region": "High beam branches"
+      },
+      "runtime_enabled": false
+    },
+    {
+      "id": "L07",
+      "topic": "Low beam and bulb monitor",
+      "traces": [
+        "3/5:56b Y-W → 3/2:5 → 7/75:56B/6",
+        "7/75:56BL/2 GN → 11/19 → C2:3 → left lamp terminal2",
+        "7/75:56BR/7 GN-W → 11/20 → C3:2 → right lamp terminal2"
+      ],
+      "note": "7/75 shows two sensing winding paths in this diagram; lamp failure detection behavior and threshold not specified. Fuse ratings not specified on p46.",
+      "source": {
+        "printed_page": 46,
+        "region": "Low beam and bulb monitor"
+      },
+      "runtime_enabled": false
+    },
+    {
+      "id": "L08",
+      "topic": "Ground returns",
+      "traces": [
+        "Left lamp assembly terminal4 SB → front junction → 31/2",
+        "Right lamp assembly terminal4 SB → front junction → 31/1",
+        "2/37:85 SB → 31/31",
+        "2/50:4 SB → 31/31",
+        "5/1:D3 BN → 31/31",
+        "31/31 SB → 31/10"
+      ],
+      "note": "p46 shows the ground rail and its 31/10 connection. Front grounds separate from central ground and fan motor31/64. No common conductor impedance or load current inference.",
+      "source": {
+        "printed_page": 46,
+        "region": "Ground returns"
+      },
+      "runtime_enabled": false
+    }
+  ],
+  "relay_aliases": {
+    "2/37": {
+      "1": "30",
+      "2": "86",
+      "3": "87",
+      "4": "85",
+      "5": "87b"
+    },
+    "2/50": {
+      "1": "30",
+      "2": "86",
+      "3": "87",
+      "4": "85",
+      "5": "87a (drawn on p46 only; not in p47 lead list)"
+    }
+  },
+  "mode_illustrations": [
+    {
+      "id": "HIGH_BEAM",
+      "source": "lower left",
+      "finding": "High beam illustration highlights headlamp relay, high-beam relay and indicator circuit; do not infer exact electrical switch state or transient timing from red highlighting alone."
+    },
+    {
+      "id": "LOW_BEAM",
+      "source": "lower center",
+      "finding": "Low beam illustration highlights 7/75 sensing branches and both low beam feeds."
+    },
+    {
+      "id": "FLASHER",
+      "source": "lower right",
+      "finding": "Headlight flasher illustration highlights permanent supply through 3/5:30 and high-beam relay path; indicator shown. Actual ignition-off enable depends on complete switch/market state matrix."
+    }
+  ],
+  "unresolved_items": [
+    "Independent segment-to-pixel coverage including compact fuse17/18 and indicator branch; exact F25 orientation and 3/2/3/5 contact matrices.",
+    "Actual relay/lamps ratings, current, voltage drop, bulb monitor sensitivity and installed market variant.",
+    "No physical common return impedance inferred for pressure switches and lighting. No runtime or vehicle approval."
+  ]
+}
