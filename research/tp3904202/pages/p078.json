@@ -16,9 +16,25 @@
     "image": "CONFIRMED",
     "scope": "SHARED_BODY_FOGLIGHTS_DOCUMENT_PROFILE_CONFLICT",
     "page_capture_closed": true,
-    "page_audit_complete": false,
+    "page_audit_complete": true,
     "topology_approved": false,
-    "audit_limit": "R0 document review passed; R1 corrects a source transcription and profile classification. R1 gate must be rerun before closure. Actual fitment and topology unapproved."
+    "audit_limit": "R1 corrections and mandatory review completed. Actual fitment, independent exhaustive segment coverage, physical/electrical validation and topology remain unapproved.",
+    "gate_execution_evidence": {
+      "checkout_commit": "a1f5da432d6c99a4af7fde10df0de2ec6a5b1cae",
+      "workflow_run_id": 47057927624,
+      "job_id": 144085879050,
+      "result": "success",
+      "url": "https://github.com/t84jh4jr8r-maker/LH2.4-Volvo-Diagnostic-tool/actions/runs/47057927624/job/144085879050",
+      "ledger_commit": "43a1fc8cf341c0082c42c411e077f1d6c932e3cb",
+      "ledger_blob": "b4bf0cb1739610dac6efb955c2307ecf47256835",
+      "reviewed": 90,
+      "partial_evidence": 21,
+      "no_new_evidence": 69,
+      "inherited_unchanged_claims": 83,
+      "reevaluated_claims": 4,
+      "new_matches": 3,
+      "pending": 0
+    }
   },
   "topic": "Foglights",
   "source_locator": "Exact original SHA-256 matched; PDF p80 rendered at 3.5x, upper/lower/left 4x and switch/relay 8x crops inspected.",
