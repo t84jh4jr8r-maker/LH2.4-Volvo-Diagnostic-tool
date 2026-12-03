@@ -6,8 +6,8 @@
   "baseline_ledger_blob": "7ae8b5bb818b8f7b7bb125b1db9f637c6b21b16d",
   "source_revision": "TP3904202-P114-R1",
   "source_page": 114,
-  "original_gate_status": "PENDING",
-  "method": "Direct original pixel inspection, prior record comparison and per-candidate disposition. Candidate match generated with JS; original Python gate not yet run. No resolved physical/installed status. Origin amendments and canonical ledger integration required.",
+  "original_gate_status": "PASS_ON_FIXED_SNAPSHOT",
+  "method": "Direct original pixel inspection, prior record comparison and per-candidate disposition. Candidate match generated with JS; original Python gate not yet run. No resolved physical/installed status. Origin amendments and canonical ledger integration required. Integrated canonical ledger and origin updates verified by original Python and append-only assertions.",
   "counts": {
     "total": 141,
     "partial": 40,
@@ -1706,5 +1706,57 @@
       "rationale": "B:7 BL-GN legend only; no parenthetical GN assignment, C1:26 W-SB geometry, 2/5/F9/F10, C29 or actual door/buckle return. Reviewed specific claim: Door switch and C1/C144 multiple W-SB labels, C29 latch return and distinct 31/9,31/10 grounds. Preserve prior status and external evidence requirements.",
       "retain_status": true
     }
-  ]
+  ],
+  "validation": {
+    "source_revision": "TP3904202-P114-R1",
+    "checkout_commit": "ebd4978d0ec5e63a6438863ecf38e09872f60466",
+    "ledger_blob": "41fdb974ed4148d3ba0c9d5c5b0980a54f62d05a",
+    "gate_blob": "bd6662a6b9981314161321bb96382b3c562e2af2",
+    "pending_reviews": 0,
+    "workflow_run_id": 47167811763,
+    "job_id": 144472624938,
+    "review_counts": {
+      "PARTIAL_EVIDENCE": 40,
+      "NO_NEW_EVIDENCE": 101
+    },
+    "new_items": 8,
+    "origin_review_commits": [
+      "7995ee7bd0705cd20a363e06a096f75d08400a1a",
+      "3c37793f49a6fb65a5916d397444d7862aaa27a5"
+    ],
+    "prior_revision_regression": {
+      "scope": "28 amended origin pages; separate from p114 source gate, not electrical defect count; existing prior-revision debt mixed with new annotation revisions; no blanket inheritance",
+      "counts": {
+        "5": 7,
+        "9": 13,
+        "11": 14,
+        "12": 25,
+        "14": 15,
+        "19": 13,
+        "20": 32,
+        "21": 23,
+        "22": 56,
+        "30": 31,
+        "34": 48,
+        "35": 49,
+        "36": 58,
+        "40": 32,
+        "46": 39,
+        "58": 60,
+        "70": 14,
+        "76": 46,
+        "78": 93,
+        "104": 85,
+        "105": 66,
+        "106": 75,
+        "107": 76,
+        "108": 92,
+        "109": 87,
+        "110": 45,
+        "111": 57,
+        "112": 79
+      },
+      "total": 1330
+    }
+  }
 }
