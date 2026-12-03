@@ -1,0 +1,237 @@
+{
+  "schema_version": 2,
+  "record_id": "TP3904202-P062-R0",
+  "document": {
+    "id": "TP3904202",
+    "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
+    "printed_page": 62,
+    "pdf_page_1_based": 64
+  },
+  "runtime_changes": false,
+  "vehicle_connection_approved": false,
+  "next": {
+    "printed_page": 63
+  },
+  "status": {
+    "image": "CONFIRMED",
+    "scope": "USA_CANADA_COMPARISON_ONLY",
+    "page_capture_closed": false,
+    "page_audit_complete": false,
+    "topology_approved": false,
+    "target": "KOREAN_OFFICIAL_IMPORT_MARKET_ELECTRICAL_FITMENT_UNVERIFIED"
+  },
+  "topic": "Parking lights, tail lights and number plate lights USA, Canada",
+  "source_locator": "Pinned original SHA-256 verified; 173 pages; physical p64, 2.5x page plus 5x relay/fuse crop",
+  "components": [
+    "1/1",
+    "15/1",
+    "15/2",
+    "3/1",
+    "3/2",
+    "16/1",
+    "2/37",
+    "7/75",
+    "11/21",
+    "11/22",
+    "C1",
+    "C2",
+    "C3",
+    "C9",
+    "C139",
+    "C22",
+    "C25",
+    "10/11",
+    "10/12",
+    "10/20",
+    "10/21",
+    "10/44",
+    "10/45",
+    "10/51",
+    "10/52",
+    "31/1",
+    "31/2",
+    "31/10",
+    "31/31",
+    "31/11",
+    "31/12",
+    "31/13"
+  ],
+  "circuits": [
+    {
+      "id": "NA62-01",
+      "topic": "Permanent and ignition supply",
+      "traces": [
+        "1/1:+ R → 15/1",
+        "1/1:- → unnumbered ground symbol",
+        "15/1 R → 3/1:30 twice",
+        "15/1 R → 2/37:1 (30)",
+        "15/1 R → 15/2 → 3/2:3",
+        "3/1:15I BL-Y → 3/2:1"
+      ],
+      "note": "No external F25 branch drawn on p62; p63 location labels 11/25, not proof of actual fuse fitment.",
+      "source": {
+        "printed_page": 62,
+        "region": "Permanent and ignition supply"
+      },
+      "runtime_enabled": false
+    },
+    {
+      "id": "NA62-02",
+      "topic": "Light switch and relay",
+      "traces": [
+        "3/2:4 Y-W → 16/1:6 → 2/37:2 (86)",
+        "3/2:7 W → 2/37:3 (87)",
+        "2/37:3 second W lead → common upper conductor F21/F22",
+        "2/37:4 (85) SB → 31/31 → 31/10",
+        "2/37:1 R → linked contact commons",
+        "2/37:5 lower contact depicted without external conductor"
+      ],
+      "note": "5x crop shows slanted fuse feed meets pin3 conductor, NOT pin5; p63 3/87 W,W corroborates. Reopened p60 7x crop shows same branch; earlier p60 pin5 transcription erroneous. No actual vacant cavity inference. 2/37 coil labels agree p47/61 and disagree p59.",
+      "source": {
+        "printed_page": 62,
+        "region": "Light switch and relay"
+      },
+      "runtime_enabled": false
+    },
+    {
+      "id": "NA62-03",
+      "topic": "Fuse and unmonitored loads",
+      "traces": [
+        "2/37:3 W → F21 and F22 upper common conductor",
+        "F21 lower W → 7/75:15 (57L)",
+        "F21 lower W → left front/plate junction",
+        "F22 lower GR → 7/75:14 (57R)",
+        "F22 lower GR → right front route with C9:3 and C139:1 side references"
+      ],
+      "note": "C9/C139 shown as side stubs on GR route, not verified serial connections. No D5/C1:26/:27 branches depicted unlike p60. Numeric fuse tap mapping and physical continuity not independently confirmed.",
+      "source": {
+        "printed_page": 62,
+        "region": "Fuse and unmonitored loads"
+      },
+      "runtime_enabled": false
+    },
+    {
+      "id": "NA62-04",
+      "topic": "Front position lamps",
+      "traces": [
+        "F21 W → C2:14 → 10/11:1",
+        "10/11:3 (2) SB → 31/2",
+        "F22 GR → C3:4 → 10/12:1",
+        "10/12:3 (2) SB → 31/1"
+      ],
+      "note": "Parentheses explicitly B230FT per printed legend: standard ground3, B230FT ground2. p63 physical panels corroborate; no target-market transfer or actual fitment proof.",
+      "source": {
+        "printed_page": 62,
+        "region": "Front position lamps"
+      },
+      "runtime_enabled": false
+    },
+    {
+      "id": "NA62-05",
+      "topic": "Tail monitor",
+      "traces": [
+        "7/75:15 (57L) W → winding → 7/75:13 (58L) R → C1:2",
+        "7/75:14 (57R) GR → winding → 7/75:12 (58R) BN-W → C1:1"
+      ],
+      "note": "Same terminal aliases as p60/61. No rated values or actual monitor thresholds.",
+      "source": {
+        "printed_page": 62,
+        "region": "Tail monitor"
+      },
+      "runtime_enabled": false
+    },
+    {
+      "id": "NA62-06",
+      "topic": "Sedan rear lamps",
+      "traces": [
+        "C1:2 R → branches toward both left and right rear assemblies as drawn",
+        "C1:1 BN-W → branches toward both left and right rear assemblies as drawn",
+        "10/51,10/52,10/44,10/45 supply terminal1 and return5 SB shown",
+        "Two separate SB return junctions → 31/13"
+      ],
+      "note": "Cross-body R/BN-W branches apparent; precise carrier-endpoint association remains unverified. p63 physical carrier callouts R-W conflict with schematic R/BN-W; do not normalize.",
+      "source": {
+        "printed_page": 62,
+        "region": "Sedan rear lamps"
+      },
+      "runtime_enabled": false
+    },
+    {
+      "id": "NA62-07",
+      "topic": "Sedan plate lamps",
+      "traces": [
+        "F21 W junction → C1:6 → unnumbered 2-pin connector1 W → parallel 10/20,10/21",
+        "Both plate lamp SB returns → connector2 → rear return junction → 31/13"
+      ],
+      "note": "Plate feed bypasses tail monitor; actual connector number not marked.",
+      "source": {
+        "printed_page": 62,
+        "region": "Sedan plate lamps"
+      },
+      "runtime_enabled": false
+    },
+    {
+      "id": "NA62-08",
+      "topic": "Estate alternative",
+      "traces": [
+        "Dashed C1:2 R continuation → 10/51 → SB → 31/11",
+        "Dashed C1:1 BN-W continuation → 10/44 → SB → 31/12",
+        "Dashed C1:6 W continuation → C22:2 → C25:1 → 10/20,10/21",
+        "Plate SB returns → C25:2 → C22:6 → left rear ground31/11"
+      ],
+      "note": "Separate body alternative, not simultaneous sedan load. No common conductor impedance measurement.",
+      "source": {
+        "printed_page": 62,
+        "region": "Estate alternative"
+      },
+      "runtime_enabled": false
+    }
+  ],
+  "relay_labels_raw": {
+    "2/37": {
+      "5": "no external conductor drawn",
+      "1/30": "R",
+      "2/86": "Y-W",
+      "3/87": [
+        "W",
+        "W"
+      ],
+      "4/85": "SB"
+    }
+  },
+  "monitor_pinout": {
+    "12/58R": "BN-W",
+    "13/58L": "R",
+    "14/57R": "GR",
+    "15/57L": "W"
+  },
+  "regional_switch_inset": {
+    "region": "CDN",
+    "observation": "Separate switch drawing includes 5 reference; exact contact matrix not established. No F25 branch drawn."
+  },
+  "variant_legend": "** ) ( ) B230FT; parenthetic front ground terminal2 instead of standard3.",
+  "regional_differences": [
+    "p62 lacks p60 D5 and C1:26/:27 branches; p63 C1 shows only1,2,6.",
+    "p62 no external F25 branch; p63 labels fuse location only.",
+    "Front lamp ground2 for B230FT in this USA/Canada diagram only. Owner's Korean European glass headlamp baseline preserved; do not infer all Korean market electrical equipment from lamp type."
+  ],
+  "source_conflicts": [
+    {
+      "id": "P058-D01",
+      "observation": "2/86 Y-W,4/85 SB corroborates p47/61; p59 reversed labels remain unresolved."
+    },
+    {
+      "id": "P060-D01",
+      "observation": "p63 sedan carrier R-W labels vs p62 schematic R and BN-W; estate and C1 labels agree."
+    },
+    {
+      "id": "P060-D02",
+      "observation": "Reopened p60 enlarged crop and p62 5x crop show two W leads at pin3, lower pin5 no external lead. Earlier p60 pin5 transcription error, not an actual source disagreement; installed socket and continuity still unverified."
+    }
+  ],
+  "unresolved_items": [
+    "Actual lamp variant, body market fitment, front B230FT grounding hardware, fuse tap physical mapping and rated loads.",
+    "Sedan individual carrier R-W discrepancy and exact cross-body endpoints.",
+    "Independent complete segment audit; no runtime/vehicle approval."
+  ]
+}
