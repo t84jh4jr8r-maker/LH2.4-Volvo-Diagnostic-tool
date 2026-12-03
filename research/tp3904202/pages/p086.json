@@ -1,0 +1,225 @@
+{
+  "schema_version": 2,
+  "record_id": "TP3904202-P086-R0",
+  "document": {
+    "id": "TP3904202",
+    "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
+    "printed_page": 86,
+    "pdf_page_1_based": 88
+  },
+  "runtime_changes": false,
+  "vehicle_connection_approved": false,
+  "next": {
+    "printed_page": 87
+  },
+  "status": {
+    "image": "CONFIRMED",
+    "scope": "SHARED_TURN_SIGNALS_HAZARD_WARNING_B230_WITH_NAMED_VARIANT",
+    "page_capture_closed": false,
+    "page_audit_complete": false,
+    "topology_approved": false,
+    "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
+    "audit_limit": "Full page, four overlapping crops and three detailed crops inspected; mandatory review pending."
+  },
+  "topic": "Turn signals and hazard warning flashers",
+  "source_locator": "Original PDF SHA-256 verified, 173 pages, printed86/PDF88/fitz87, 596x842 pt; full 3x, four 5x crops (10,45,315,450),(280,45,590,450),(10,425,315,830),(280,425,590,830); 9x crops (104,225,425,376),(137,60,395,245),(259,250,322,315).",
+  "depicted_state": {
+    "main": "Main diagram no turn/hazard caption, permanent R traces highlighted; contact graphic not complete state matrix.",
+    "insets": [
+      {
+        "caption": "Left turn signal on",
+        "finding": "Left front, dashed side repeater, cluster left arrow and left estate rear indicated, right not highlighted. Switched ignition supply highlighted."
+      },
+      {
+        "caption": "Right turn signal on",
+        "finding": "Right corresponding lamps/indicator, left not highlighted. Switched ignition supply highlighted."
+      },
+      {
+        "caption": "Hazard warning lights on",
+        "finding": "Both front/side/rear and both cluster arrows indicated. Permanent supply path highlighted; 15I branch not red. No frequency, duty cycle, current or measured ignition-off test."
+      }
+    ],
+    "raw_variant_note": "*) ( ) USA/CDN B230FT; applies to parenthetical front lamp terminal aliases, not entire diagram. Dashed side repeaters retained as depicted, exact option scope not printed."
+  },
+  "nets": [
+    {
+      "id": "O86-01",
+      "path": "1/1 battery positive R→15/1, two separate R branches to 3/1:30, two downward R branches: one to 15/2 rail, other to junction at upper F2 supply and F6 upper port1. R-SB from 15/2 also drawn into F6 upper port1 junction; record page-local common connection, no F6 fuse-element series in hazard path. F2 lower printed2 R→combined 3/5,3/6 assembly terminal30. No F6 downstream load drawn."
+    },
+    {
+      "id": "O86-02",
+      "path": "3/1:15I BL-Y→F10 upper port1, linked by local bridge to upper F9. F9 lower BL-GN→combined assembly terminal15 (distinct from same-color right lamp output R). F10 lower load not depicted. p4 orientation differs: lower supply/upper output in p4; page-relative labels not physical socket numbers. No F10 fuse-element series in F9 path; F9 load association p5 includes 2/6 and shift lock, no separate branches to those loads drawn here."
+    },
+    {
+      "id": "O86-03",
+      "path": "Combined 3/5,3/6 assembly external terminals top to bottom 49 W,31 SB,30 R,15 BL-GN,L GN,R BL-GN,49a Y. Upper hazard and lower turn control symbols in same assembly. Exact allocation of every internal contact to physical switch/stalk, full mode matrix and common feed selection measured behavior not verified; left/right/hazard inset functional states only."
+    },
+    {
+      "id": "O86-04",
+      "path": "Assembly49 W→2/36 flasher input49 (numeric4 appears at lower left of symbol); flasher output49a (numeric3) Y→assembly49a. Flasher31 (numeric2) SB→31/31. Internal two rectangular symbols and movable contact shown; not validated internal circuit, polarity, oscillation or current/thermal technology. Numeric4/3/2 small but legible at 9x; retain pending p87 physical cross-check."
+    },
+    {
+      "id": "O86-05",
+      "path": "Assembly31 SB through reference 3/7:3; onward SB with optional dashed reference 3/59:3 to 31/31. Dashed path and reference boxes retained; no inference that fog/beam-width switches must be installed in series for all markets. 5/1 D:3 BN separate rail return, 2/36:31 SB separate return, 31/31 SB to 31/10. Right repeater dashed SB also to 31/10. Shared ground point not common conductor impedance."
+    },
+    {
+      "id": "O86-06",
+      "path": "Assembly L GN→C2:13 GN junction, front10/13 feed2 (3), ground3 (2) SB to 31/2; optional dashed10/15 GN from C2:13 and SB to same left ground junction. C2:13→C1:7 GN via diagonal branch; 5/1 C:2 GN joins C1:7, cluster left indicator10/95. C1:7 GN continues rear left10/54. Parentheses USA/CDN B230FT only. No numeric side repeater/estate lamp pins."
+    },
+    {
+      "id": "O86-07",
+      "path": "Assembly R BL-GN→explicit multi-branch junction, 5/1 A:1 BL-GN right indicator10/94, C3:3 BL-GN front10/14 feed(3)2 ground(2)3 SB to31/1; dashed C3:32 BL-GN to10/16 with dashed SB to31/10; C1:8 BL-GN rear right10/47. Right lamp BL-GN node distinct from assembly terminal15 BL-GN despite same color; crossings without junction not connectivity."
+    },
+    {
+      "id": "O86-08",
+      "path": "Estate main drawing left10/54 GN and separate SB→31/11; right10/47 BL-GN and SB→31/12. Sedan alternative below via dashed continuation from corresponding rear supply paths: left10/54:3 GN, right10/47:3 BL-GN; both :5 SB to junction→31/13. Alternative body views, not parallel installed lamps. No towing branch shown; no assertion towing absent."
+    }
+  ],
+  "terminal_labels": {
+    "3/1": {
+      "30": [
+        "R",
+        "R"
+      ],
+      "15I": "BL-Y"
+    },
+    "3/5+3/6": {
+      "15": "BL-GN",
+      "30": "R",
+      "31": "SB",
+      "49": "W",
+      "L": "GN",
+      "R": "BL-GN",
+      "49a": "Y"
+    },
+    "2/36": {
+      "49/4": "W",
+      "49a/3": "Y",
+      "31/2": "SB"
+    },
+    "11/2": {
+      "2": "R to switch30",
+      "upper": "R common F6 supply junction"
+    },
+    "11/6": {
+      "1": "R-SB/R supply junction",
+      "lower": "not traced"
+    },
+    "11/9": {
+      "upper": "15I bridge from F10 upper",
+      "lower": "BL-GN to switch15"
+    },
+    "11/10": {
+      "1": "BL-Y 15I",
+      "lower": "not traced"
+    },
+    "C1": {
+      "7": "GN",
+      "8": "BL-GN"
+    },
+    "C2": {
+      "13": "GN"
+    },
+    "C3": {
+      "3": "BL-GN",
+      "32": "BL-GN dashed"
+    },
+    "5/1": {
+      "C:2": "GN to 10/95",
+      "A:1": "BL-GN to 10/94",
+      "D:3": "BN"
+    },
+    "10/13": {
+      "2(3)": "GN",
+      "3(2)": "SB"
+    },
+    "10/14": {
+      "(3)2": "BL-GN",
+      "(2)3": "SB"
+    },
+    "10/15": [
+      "GN dashed",
+      "SB dashed"
+    ],
+    "10/16": [
+      "BL-GN dashed",
+      "SB dashed"
+    ],
+    "10/54 sedan": {
+      "3": "GN",
+      "5": "SB"
+    },
+    "10/47 sedan": {
+      "3": "BL-GN",
+      "5": "SB"
+    },
+    "3/7:3": "SB reference",
+    "3/59:3": "SB dashed reference"
+  },
+  "source_conflicts": [
+    {
+      "id": "O86-C01",
+      "finding": "p7 slot G 2/36 function 'Headlight flasher' versus p86 dedicated turn/hazard flasher and DIN49/49a/31. Preserve original wording and dedicated circuit function, do not confuse with 2/37 headlight relay. Exact part/slot identity requires p87/index/parts."
+    },
+    {
+      "id": "O86-C02",
+      "finding": "F2/F6 common upper input in p86, F9/F10 upper common input; p4 shows fuse orientation reversed and 15/2 bridge details. No series fuse relationship or numeric physical tap assigned from diagram orientation."
+    },
+    {
+      "id": "O86-C03",
+      "finding": "Same BL-GN label on F9 output to terminal15 and right lamp terminalR paths; separate nodes. p86 dashed repeater branch and USA/CDN B230FT parenthetical front pins not generalized to target."
+    }
+  ],
+  "cross_references": [
+    {
+      "page": 4,
+      "finding": "p4 F9/F10 supply bridge and 3/1:15I, F9 BL-GN to2/6:2 corroborate shared supply context; p86 separate F9 output to turn switch15. F2/F6 supply topology cross-check needed across page-relative fuse orientations."
+    },
+    {
+      "page": 5,
+      "finding": "F2 hazard, F9 turn and shared shift-lock/2/6 load listing; F6 ECC and F10 rear heater/sunroof/mirror roles not series hazard/turn supplies."
+    },
+    {
+      "page": 7,
+      "finding": "Slot G 2/36 listed 'Headlight flasher'; p86 is dedicated directional/hazard circuit, source wording discrepancy retained."
+    },
+    {
+      "page": 9,
+      "finding": "C1:7 GN left rear, :8 BL-GN right rear agree."
+    },
+    {
+      "page": 11,
+      "finding": "C2:13 GN left turn in EZK profile agrees."
+    },
+    {
+      "page": 12,
+      "finding": "C3:3 BL-GN right turn; :32 side repeater agrees."
+    },
+    {
+      "page": 20,
+      "finding": "31/1 and31/2 front return and31/11,31/12,31/13 body-specific ground points."
+    },
+    {
+      "page": 21,
+      "finding": "31/10 right repeater plus central rail shared ground context; no common wire/causal pump-stall claim."
+    },
+    {
+      "page": 78,
+      "finding": "3/7:3 SB return reference; 3/59:3 optional dashed reference in p86, no installed switch continuity assumed."
+    }
+  ],
+  "diagnostic_implications": [
+    "Conditional on drawn topology: hazard operation can use permanent F2 feed independently of ignition-switched F9; turn-only failure with hazards functional may distinguish feed or switch branch from shared flasher/lamp fault. F2/F9 both failed or flasher fault not uniquely inferred; no runtime fault rules.",
+    "F9 shares documented functional allocation with P-shift lock and 2/6; loss of that supply could affect multiple functions, not proof of AW inhibitor or LH/EZK engine run cutoff. Lamp pulsation at shared ground point not proof of pump voltage disturbance; actual drop/measurement required.",
+    "Same-color BL-GN nodes and optional lamp pin variants require exact endpoint identification, not color-only connection. No input protection or vehicle connection approval."
+  ],
+  "unresolved_items": [
+    "2/36 exact installed part and slot, p7 wording, 49/49a/31 aliases, load/frequency/duty cycle, internal relay/electronic behavior and switch contact matrices; p87 physical view.",
+    "F2/F6 and F9/F10 precise socket tap geometry and supply bridges, actual fuse values and currents; check other p4/p5 circuits, AW shift-lock vs inhibitor separate.",
+    "Dashed repeater equipment, 3/7:3/3/59:3 ground references, actual market/body and connector continuity; independent segment audit, electrical safety, bench and vehicle validation."
+  ],
+  "deferred_reaudit": {
+    "state": "PENDING",
+    "prior_head": "43ac951b2ce6cea40747a17a5e611d4fabd7a690"
+  }
+}
