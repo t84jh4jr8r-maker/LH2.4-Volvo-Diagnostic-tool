@@ -16,9 +16,10 @@
     "image": "CONFIRMED",
     "scope": "SHARED_BODY_INTERIOR_LIGHTING_PHYSICAL_ILLUSTRATIONS",
     "page_capture_closed": true,
-    "page_audit_complete": false,
+    "page_audit_complete": true,
     "topology_approved": false,
-    "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED"
+    "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
+    "audit_limit": "Document capture and prior-annotation review complete only; unresolved discrepancies retained; no physical/topology approval."
   },
   "topic": "Interior lighting physical illustrations",
   "source_locator": "SHA-256 verified original PDF physical p75; 220 dpi full-page render (1822x2573) and native-resolution top/mid/bottom crops",
@@ -211,5 +212,13 @@
     "Actual standard/ECC assembly and inline device identity, timing, modes, internal function, part numbers, physical pin orientation and measured continuity.",
     "Installed body/ground variant, loaded impedance, key-off current, pump correlation and fuse rating."
   ],
-  "deferred_reaudit": "Pending."
+  "deferred_reaudit": {
+    "reviewed": 56,
+    "partial_evidence": 14,
+    "no_new_evidence": 42,
+    "new_items": 3,
+    "pending": 0,
+    "ledger_commit": "928a01018e765a073fb66bc73ebbfb8dd09616db",
+    "gate_execution": "Equivalent predicate evaluated in connector script; Python CLI not executed."
+  }
 }
