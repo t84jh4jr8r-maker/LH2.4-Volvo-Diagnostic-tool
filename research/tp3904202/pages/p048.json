@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "record_id": "TP3904202-P048-R2",
+  "record_id": "TP3904202-P048-R3",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -296,6 +296,14 @@
       "outcome": "PARTIAL_EVIDENCE",
       "finding": "UK DIM-DIP switch0/ignition II differs from Nordic F25 automatic low beam: 3/2:2 BL feeds 2/3:3 instead of p48 F25:2 GR-R to switch2. This is comparator only, not proof of Nordic state matrix.",
       "evidence_locator": "DD01–DD03; activation table"
+    },
+    {
+      "id": "P048-D03",
+      "source_page": 54,
+      "source_revision": "TP3904202-P054-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "USA F17 lower conductor 2 indicator/3 left lamp supports branch arrangement, but feed comes from direct stalk56a; no measured socket continuity or Nordic-specific proof.",
+      "evidence_locator": "US05"
     }
   ]
 }
