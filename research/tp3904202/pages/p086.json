@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "record_id": "TP3904202-P086-R0",
+  "record_id": "TP3904202-P086-R1",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -218,7 +218,33 @@
     "F2/F6 and F9/F10 precise socket tap geometry and supply bridges, actual fuse values and currents; check other p4/p5 circuits, AW shift-lock vs inhibitor separate.",
     "Dashed repeater equipment, 3/7:3/3/59:3 ground references, actual market/body and connector continuity; independent segment audit, electrical safety, bench and vehicle validation."
   ],
-  "deferred_reaudit": {
+  "deferred_reaudit": [
+    {
+      "id": "P086-D01",
+      "source_page": 87,
+      "source_revision": "TP3904202-P087-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "p87 physical 2/36 aliases explicitly 2/31 SB,3/49a Y,4/49 W confirm p86; dedicated flasher function corroborated, p7 slot G raw Headlight flasher discrepancy retained; actual slot/part, frequency, duty, load and internals remain unverified.",
+      "evidence_locator": "p87 2/36 distribution panel"
+    },
+    {
+      "id": "P086-D02",
+      "source_page": 87,
+      "source_revision": "TP3904202-P087-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "p87 11/2 and11/9 physical highlights; combined switch aliases 6(30) R,9(15) BL-GN,4(R) BL-GN,5(L) GN,3(49a) Y,8(49) W,10(31) SB distinguish same-color input and output. No supply bridge continuity, contact matrix or shift-lock/2/6 evidence.",
+      "evidence_locator": "p87 distribution and 3/5+3/6 panel"
+    },
+    {
+      "id": "P086-D03",
+      "source_page": 87,
+      "source_revision": "TP3904202-P087-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "p87 EU/OS 10/15 and10/16 repeater labels and SB leads to31/2 and31/10; explicit USA/CDN B230FT front-lamp pin reversals, body-specific rear grounds, sedan :3/:5. No 3/59:3 or3/7:3 reference routing shown, actual options and continuity unverified.",
+      "evidence_locator": "p87 front/repeater/rear panels"
+    }
+  ],
+  "deferred_reaudit_prior_summary": {
     "reviewed": 91,
     "partial_evidence": 9,
     "no_new_evidence": 82,
