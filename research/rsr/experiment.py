@@ -13,8 +13,8 @@ from statistics import median
 
 import numpy as np
 from .spice import Fixture, Simulator, netlist
-from .waveform import (ADC_MAX, CHANNELS, N_FRAMES, PERIOD_US, START_US, analyze,
-                       checksum, metadata, unpack)
+from .waveform import (ADC_MAX, CHANNELS, N_FRAMES, PERIOD_US, POSSIBLE_SUPPLY_DROP,
+                       START_US, SUPPLY_DROP, analyze, checksum, metadata, unpack)
 
 # Each stratum cycles through distinct scenarios; each trial draws new circuit/acquisition parameters.
 STRATA = {
@@ -129,12 +129,21 @@ def blind(capture_dir,output):
     output.write_text(json.dumps(results,separators=(",",":")))
 
 
+def _sag_verdict(positive, evaluated, detected):
+    if not evaluated:
+        return "abstain_positive" if positive else "abstain_negative"
+    if positive:
+        return "tp" if detected else "fn"
+    return "fp" if detected else "tn"
+
+
 def score(folder):
     key = json.loads((folder/"truth.json").read_text())
     findings = json.loads((folder/"blind.json").read_text())
     if {row["id"] for row in key}!=set(findings) or len(key)!=len(findings):
         raise ValueError("truth/capture mismatch")
-    counts,types,metrics,rows = Counter(),Counter(),Counter(),[]
+    counts, types, metrics, candidate_metrics = Counter(), Counter(), Counter(), Counter()
+    rows = []
     for case in key:
         f = findings[case["id"]]
         names = {obs["kind"] for obs in f["findings"]}
@@ -144,29 +153,29 @@ def score(folder):
         negative = label in {"normal","common_sag"}
         counts[f["status"]] += 1
         types.update(names)
-        detected = "load_correlated_supply_drop" in names
-        verdict = "out_of_scope"
+        detected = SUPPLY_DROP in names
+        candidate = POSSIBLE_SUPPLY_DROP in names
+        verdict = candidate_verdict = "out_of_scope"
         if topology=="na" and (positive or negative):
-            if f["status"]!="FIXTURE_WINDOW_EVALUATED":
-                verdict = "abstain_positive" if positive else "abstain_negative"
-            elif positive:
-                verdict = "tp" if detected else "fn"
-            else:
-                verdict = "fp" if detected else "tn"
+            evaluated = f["status"] == "FIXTURE_WINDOW_EVALUATED"
+            verdict = _sag_verdict(positive, evaluated, detected)
+            candidate_verdict = _sag_verdict(positive, evaluated, detected or candidate)
             metrics[verdict] += 1
+            candidate_metrics[candidate_verdict] += 1
         pulses = f["pulses"]
-        events = [e for e in f["findings"] if e["kind"]=="load_correlated_supply_drop"]
+        events = [e for e in f["findings"] if e["kind"] == SUPPLY_DROP]
         rows.append([case["id"],case["stratum"],label,topology,f["status"],f.get("reason",""),
                      "|".join(sorted(names)),verdict,len(pulses),
                      round(median([p["sag_v"] for p in pulses]),5) if pulses else "",
-                     events[2]["buffer_seq"][1] if len(events)>=3 else ""])
+                     events[2]["buffer_seq"][1] if len(events)>=3 else "", candidate_verdict])
     with (folder/"scores.csv").open("w",newline="") as stream:
         writer = csv.writer(stream)
         writer.writerow(["id","stratum","case","topology","status","reason","features","sag_score",
-                         "pulses","median_sag_v","third_event_postbuffer_seq"])
+                         "pulses","median_sag_v","third_event_postbuffer_seq","sag_score_including_candidates"])
         writer.writerows(rows)
     report = {"trials":len(key),"per_stratum":dict(Counter(r["stratum"] for r in key)),
-              "status":counts,"traces_with_feature":types,"na_increased_series_r_vs_normal_or_common_sag":metrics}
+              "status":counts,"traces_with_feature":types,"na_increased_series_r_vs_normal_or_common_sag":metrics,
+              "na_increased_series_r_vs_normal_or_common_sag_including_candidates":candidate_metrics}
     (folder/"summary.json").write_text(json.dumps(report,indent=2))
     print(json.dumps(report,indent=2))
 

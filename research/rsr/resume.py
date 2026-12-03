@@ -1,4 +1,4 @@
-"""Finish the frozen 600-case experiment with bounded, isolated ngspice calls."""
+"""Reproduce a 600-case experiment with bounded, isolated ngspice calls."""
 import argparse
 from concurrent.futures import ThreadPoolExecutor
 from dataclasses import asdict
@@ -13,8 +13,8 @@ from .experiment import STRATA, digitize, draw
 from .spice import Simulator, netlist
 
 BASE_SEED = 714253
-# This case stalls in Gear integration. Retain its seed, topology and parameters.
-TRAPEZOID_CASE = 914275
+# These trials time out with Gear. Preserve topology and parameters under trapezoidal integration.
+TRAPEZOID_CASES = {914275, 20461260, 20461296}
 
 
 def write_atomic(path, data):
@@ -26,7 +26,7 @@ def write_atomic(path, data):
 def case_setup(stratum, index, seed):
     scenario, fixture = draw(stratum, index, seed)
     original = netlist(fixture)
-    deck = original.replace("method=gear", "method=trap") if seed == TRAPEZOID_CASE else original
+    deck = original.replace("method=gear", "method=trap") if seed in TRAPEZOID_CASES else original
     case = hashlib.sha256(f"rsr-v1/{seed}".encode()).hexdigest()[:16]
     return case, scenario, fixture, original, deck
 
@@ -56,10 +56,10 @@ def recover(folder, stratum, index, seed):
             "capture_sha256": hashlib.sha256(payload).hexdigest()}
 
 
-def resume(folder, workers):
+def resume(folder, workers, *, seed=BASE_SEED):
     for name in ("captures", "decks"):
         (folder / name).mkdir(parents=True, exist_ok=True)
-    jobs = [(stratum, index, BASE_SEED + j * 100000 + index)
+    jobs = [(stratum, index, seed + j * 100000 + index)
             for j, stratum in enumerate(STRATA) for index in range(100)]
     with ThreadPoolExecutor(max_workers=workers) as pool:
         futures = [pool.submit(recover, folder, *job) for job in jobs]
@@ -74,10 +74,11 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("folder", type=Path)
     parser.add_argument("--workers", type=int, default=3)
+    parser.add_argument("--seed", type=int, default=BASE_SEED)
     parser.add_argument("--one", nargs=3, help=argparse.SUPPRESS)
     args = parser.parse_args()
     if args.one:
         stratum, index, seed = args.one
         solve(args.folder, stratum, int(index), int(seed))
     else:
-        resume(args.folder, args.workers)
+        resume(args.folder, args.workers, seed=args.seed)

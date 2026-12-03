@@ -4,10 +4,11 @@ import gzip
 import json
 from pathlib import Path
 
-from .waveform import analyze
+from .waveform import POSSIBLE_SUPPLY_DROP, SUPPLY_DROP, analyze
 
 MESSAGES = {
-    "load_correlated_supply_drop": "분사와 동기인 전원 경로 전압 강하. 접점·소켓·직렬 배선 후보",
+    SUPPLY_DROP: "분사와 동기인 전원 경로 전압 강하. 접점·소켓·직렬 배선 후보",
+    POSSIBLE_SUPPLY_DROP: "분사와 함께 반복되는 전압 강하. 전원 경로 추가 확인 후보",
     "lh9_low_with_lh21_low": "LH 21 저전압 중 LH 9 공급 저하. 해당 프로파일의 공급·제어·접지 경로 후보",
     "pump_control_voltage_high": "LH 20 제어 단자 전압 상승. 펌프 전류와 압력은 미관측",
     "ignition_low_or_key_off": "LH 35 저전압. 키 OFF 또는 점화 스위치 공급 저하",

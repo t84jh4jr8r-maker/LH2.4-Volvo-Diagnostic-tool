@@ -2,13 +2,15 @@
 from copy import deepcopy
 import unittest
 from unittest import SkipTest
+from unittest.mock import patch
 
 try:
     from .experiment import digitize
     from .spice import Fixture, Simulator, netlist
 except ImportError as exc:
     raise SkipTest(f"offline SPICE research dependencies: {exc}")
-from .waveform import CHANNELS, analyze, checksum, event_order
+from .inspect_capture import render
+from .waveform import CHANNELS, POSSIBLE_SUPPLY_DROP, SUPPLY_DROP, analyze, checksum, event_order
 
 
 class ResearchTest(unittest.TestCase):
@@ -18,8 +20,8 @@ class ResearchTest(unittest.TestCase):
         cls.base = cls.capture()
 
     @classmethod
-    def capture(cls, top="na", fault="normal", defect=None):
-        vectors = cls.sim.run(netlist(Fixture(topology=top,fault=fault)))
+    def capture(cls, top="na", fault="normal", defect=None, *, series_r=1.5):
+        vectors = cls.sim.run(netlist(Fixture(topology=top, fault=fault, series_r=series_r)))
         return digitize(vectors,top,13,defect)
 
     def test_partial_observation(self):
@@ -63,6 +65,32 @@ class ResearchTest(unittest.TestCase):
             obj = analyze(self.capture(fault=cause))
             self.assertEqual({x["kind"] for x in obj["findings"]},{"load_correlated_supply_drop"})
 
+    def test_small_repeated_sag_is_reported_as_a_candidate(self):
+        capture = self.capture(fault="contact_r", series_r=0.15)
+        report = analyze(capture)
+        self.assertEqual(report["status"], "FIXTURE_WINDOW_EVALUATED")
+        self.assertFalse(report["live_enabled"])
+        self.assertGreaterEqual(len(report["findings"]), 3)
+        self.assertEqual({entry["kind"] for entry in report["findings"]}, {POSSIBLE_SUPPLY_DROP})
+        self.assertIn("전원 경로 추가 확인 후보", render(capture))
+
+    def test_candidate_needs_three_sags_above_floor_that_recover(self):
+        pulses = analyze(self.base)["pulses"][:3]
+        for sag, residual, expected in (
+            (0.30, 0.0, set()),
+            (0.31, 0.35, set()),
+            (0.31, -0.35, set()),
+            (0.31, 0.0, {POSSIBLE_SUPPLY_DROP}),
+            (0.81, 0.0, {SUPPLY_DROP}),
+        ):
+            with self.subTest(sag=sag, residual=residual):
+                # The first two pulses qualify even for the original rule.
+                qualifying = [dict(pulse, sag_v=0.85, recovery_residual_v=0.0) for pulse in pulses[:2]]
+                trial = [*qualifying, dict(pulses[2], sag_v=sag, recovery_residual_v=residual)]
+                with patch(f"{__package__}.waveform.features", return_value=([1, 2, 3], trial)):
+                    report = analyze(self.base)
+                self.assertEqual({entry["kind"] for entry in report["findings"]}, expected)
+
     def test_supply_loss_with_missing_injection(self):
         for cause in ("contact_open","coil_open","lh9_open"):
             obj = analyze(self.capture(fault=cause))
@@ -87,6 +115,9 @@ class ResearchTest(unittest.TestCase):
         for cause in ("contact_r","feed_open","ballast_common_open"):
             obj = analyze(self.capture("turbo",cause))
             self.assertEqual(obj["reason"],"turbo_rsr_inference_locked")
+            self.assertTrue({SUPPLY_DROP, POSSIBLE_SUPPLY_DROP}.isdisjoint(
+                entry["kind"] for entry in obj["findings"]
+            ))
 
     def test_tied_edges(self):
         self.assertEqual(event_order(100,100),"overlap")

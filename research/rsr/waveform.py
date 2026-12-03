@@ -13,6 +13,9 @@ N_FRAMES = 636
 START_US = 100
 UNCERTAINTY_US = 56  # sample interval + bounded fixture jitter and channel offset
 SAG_V = 0.8  # predeclared discrimination target for the synthetic fixture only
+REVIEW_SAG_V = 0.30  # exploratory floor from the first synthetic holdout
+SUPPLY_DROP = "load_correlated_supply_drop"
+POSSIBLE_SUPPLY_DROP = "possible_load_correlated_supply_drop"
 ADC_MAX = 4095
 
 
@@ -153,10 +156,15 @@ def analyze(raw):
     if len(pulses)<3:
         result["reason"] = "insufficient_qualified_pulses"
         return result
-    repeated = [p for p in pulses if p["sag_v"]>SAG_V and abs(p["recovery_residual_v"])<0.35]
+    recovered = [p for p in pulses if abs(p["recovery_residual_v"]) < 0.35]
+    repeated = [p for p in recovered if p["sag_v"] > SAG_V]
+    finding_kind = SUPPLY_DROP
+    if len(repeated) < 3:
+        repeated = [p for p in recovered if p["sag_v"] > REVIEW_SAG_V]
+        finding_kind = POSSIBLE_SUPPLY_DROP
     if len(repeated)>=3:
         for p in repeated:
-            result["findings"].append({"kind":"load_correlated_supply_drop",
+            result["findings"].append({"kind":finding_kind,
                                        "interval_us":[p["on_us"],p["off_us"]],
                                        "uncertainty_us":UNCERTAINTY_US,"buffer_seq":p["buffer_seq"]})
     result["status"] = "FIXTURE_WINDOW_EVALUATED"
