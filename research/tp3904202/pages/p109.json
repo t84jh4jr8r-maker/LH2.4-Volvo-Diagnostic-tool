@@ -16,10 +16,10 @@
     "image": "CONFIRMED",
     "scope": "BULB_MALFUNCTION_INDICATOR_WITH_BRAKE_MONITOR_PHYSICAL_ILLUSTRATIONS",
     "page_capture_closed": true,
-    "page_audit_complete": false,
+    "page_audit_complete": true,
     "topology_approved": false,
     "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
-    "audit_limit": "Later evidence/revalidation updates require current-revision gate; earlier proof preserved. No physical or installed topology approval.",
+    "audit_limit": "Original source and current revision regression gates passed; no physical/electrical, independent exhaustive coverage or installed topology approval. Earlier global regression tracked separately.",
     "prior_source_gate": {
       "workflow_run_id": 47156327984,
       "job_id": 144431237793,
@@ -35,7 +35,23 @@
       "no_new": 52,
       "new_items": 3
     },
-    "current_revision_pending": 87
+    "current_revision_pending": 0,
+    "final_revision_gate": {
+      "source_revision": "TP3904202-P109-R7",
+      "checkout_commit": "2baae5d7ca2294ea22dd3c7a2daf895f5304397b",
+      "ledger_blob": "5a82c7c84f25625ddb8eb3d0bd3ff6f709c2f87a",
+      "gate_blob": "bd6662a6b9981314161321bb96382b3c562e2af2",
+      "workflow_run_id": 47164570898,
+      "pending_reviews": 0,
+      "prior_source_gate_commit": "9f64230a81ed47ab394568ffc66944f7c8df88bd",
+      "source_fingerprint": "cc03a768641e16c555dcf025cb475d4ce66ede346dbc27dd9819adadc6da241c",
+      "reviewed": 87,
+      "origin_review_commit": "41b5cfe2d592d7c5c4e88ac52de8001597cfc0d1",
+      "counts": {
+        "NO_NEW_EVIDENCE": 53,
+        "PARTIAL_EVIDENCE": 34
+      }
+    }
   },
   "topic": "Bulb malfunction indicator with brake monitor — physical illustrations (heading inherited from facing schematic p108)",
   "source_locator": "Exact original PDF SHA and 173 pages verified; printed109/PDF111/fitz110,596x842pt. Whole page render 2.5x; 6x crops (50,55,290,240),(300,55,410,245),(420,55,578,365),(215,247,350,360),(395,505,575,805),(45,655,386,805).",
