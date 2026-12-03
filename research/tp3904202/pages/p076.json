@@ -1,0 +1,150 @@
+{
+  "schema_version": 2,
+  "record_id": "TP3904202-P076-R0",
+  "document": {
+    "id": "TP3904202",
+    "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
+    "printed_page": 76,
+    "pdf_page_1_based": 78
+  },
+  "runtime_changes": false,
+  "vehicle_connection_approved": false,
+  "next": {
+    "printed_page": 77
+  },
+  "status": {
+    "image": "CONFIRMED",
+    "scope": "SHARED_INSTRUMENT_CONTROL_PANEL_LIGHTING_MARKET_VARIANTS",
+    "page_capture_closed": true,
+    "page_audit_complete": false,
+    "topology_approved": false,
+    "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED"
+  },
+  "topic": "Instrument and control panel lights",
+  "source_locator": "Original PDF hash verified (173 pages). Physical p78 full 220 dpi; 5x upper/rheostat/right crops and 8x relay/central crops inspected.",
+  "nets": [
+    {
+      "id": "IP01",
+      "path": "1/1 battery R → 15/1 distribution → 15/2 R → 3/2:3 R; 15/1 R separately to 3/1:30 two leads and 2/37:1 (30) through drawn splice."
+    },
+    {
+      "id": "IP02",
+      "path": "3/1:15I BL-Y → 3/2:1; 11/25 dashed alternative on BL-Y path; no terminal numbers on F25 here. Preserve dashed option, no universal market fitment."
+    },
+    {
+      "id": "IP03",
+      "path": "3/2:4 Y-W via branch 16/1:6 → 2/37:2 (86); relay coil return 2/37:4 (85) SB → 31/31 → 31/10. Contact supply 2/37:1 (30) R; two normally open contacts drawn; 2/37:3 (87) W node connects 3/2:7 and F21:1. Other contact endpoint not wired here. No assignment of omitted relay output.",
+      "limit": "Dedicated p76 labels 2/86 and 4/85; retain earlier conflicting source aliases."
+    },
+    {
+      "id": "IP04",
+      "path": "W from 2/37:3 to common upper feed of 11/21:1 and 11/22:1. F21:2 W → central splice; F22:2 GR → C9:3. Separate fused outputs."
+    },
+    {
+      "id": "IP05",
+      "path": "F21:2 W splice → 5/1A:5, 10/104 lamp, 3/70:1, 10/103, 10/36, 10/72, optional dashed 3/59:4, D1:3 → 4/6A:7 or 4/40:11, and 16/1:7. All W as drawn; not assertion every option installed."
+    },
+    {
+      "id": "IP06",
+      "path": "10/104 SB return joins 3/70:6 SB → splice → 31/10. 3/70:2 GN-BN → 5/1C:5, separate from 3/70:4 BL illumination-lamp return. 3/70 internal resistor/contact network and lamp drawn; exact transfer law unknown."
+    },
+    {
+      "id": "IP07",
+      "path": "5/1D:3 BN → 31/31 → 31/10; A:5 W feeds five drawn 10/96 lamps, B:1 BL common lamp-return rail connects internal 4/4 device, C:5 GN-BN connects 4/4. No internal transistor polarity, dimming waveform or direct B:1-to-earth assumption."
+    },
+    {
+      "id": "IP08",
+      "path": "BL common return splice → 5/1B:1; branches from 3/70:4, 10/103,10/36,10/72, dashed 3/59:2, D1:1 from 4/40:13 or 4/6A:16, 16/1:8, C139:3 and C9:6. The 10/104 direct SB return is distinct."
+    },
+    {
+      "id": "IP09",
+      "path": "F22:2 GR → C9:3 → GR 10/38; dashed GR to 10/39; C9:3 branch GR → C139:1 → dashed Y-W → 10/40. 10/40 dashed SB → C139:3 → BL common return. 10/38 and 10/39 dashed BL return alternatives/interconnection → C9:6 → BL common return. Preserve dashed edges and do not assume simultaneous installed loads."
+    }
+  ],
+  "market_insets": [
+    "Main 3/2 switch drawing unqualified except *) marker",
+    "S, N, DK, FIN, NL, B",
+    "GB",
+    "CDN"
+  ],
+  "terminal_labels": {
+    "2/37": {
+      "1": "30 R",
+      "2": "86 Y-W",
+      "3": "87 W",
+      "4": "85 SB"
+    },
+    "3/70": {
+      "1": "W",
+      "2": "GN-BN",
+      "4": "BL",
+      "6": "SB"
+    },
+    "5/1": {
+      "A:5": "W",
+      "B:1": "BL",
+      "C:5": "GN-BN",
+      "D:3": "BN"
+    },
+    "3/59": {
+      "2": "BL dashed",
+      "4": "W dashed"
+    },
+    "16/1": {
+      "6": "Y-W",
+      "7": "W",
+      "8": "BL"
+    },
+    "D1": {
+      "1": "BL",
+      "3": "W"
+    },
+    "C9": {
+      "3": "GR",
+      "6": "BL"
+    },
+    "C139": {
+      "1": "GR/Y-W dashed",
+      "3": "SB dashed/BL"
+    },
+    "11/21": {
+      "1": "W",
+      "2": "W"
+    },
+    "11/22": {
+      "1": "W",
+      "2": "GR"
+    }
+  },
+  "cross_references": [
+    {
+      "page": 58,
+      "finding": "3/59 illumination 4 W,2 BL, F21:2 supply and 5/1A:5/B:1 common rails now explicitly traced; 3/59 motor command and dial transfer not established."
+    },
+    {
+      "page": 60,
+      "finding": "F21/F22 common upper W feed and separate W/GR outputs corroborated; 7/75 tail windings and D5 not depicted here."
+    },
+    {
+      "page": 21,
+      "finding": "31/31 joins 31/10; additional illumination ground paths documented, no measured shared-conductor impedance with main pump."
+    },
+    {
+      "page": 46,
+      "finding": "2/37 coil pins2/86,4/85 support p61/p63 raw aliases; other profile differences remain unresolved."
+    }
+  ],
+  "diagnostic_implications": [
+    "BL is a shared controlled illumination return, not unconditional chassis earth. Do not ground it or infer PWM/analog characteristics from symbol.",
+    "Separate 10/104 direct SB return, cluster D:3 reference return and 5/1B:1 controlled return. Shared 31/10 endpoint with LH main pump is a documented correlation candidate, not proven stall mechanism.",
+    "Korean official-import European glass-headlamp target is owner-established; no automatic choice of S/N/DK/FIN/NL/B, GB or CDN switch subprofile from that fact alone."
+  ],
+  "unresolved_items": [
+    "Physical C9/C139/D1 and 3/70/4/4 connector orientation and actual option fitment; p77 physical panels first.",
+    "3/70/4/4 dimming transfer, actual load/voltage/current, internal topology and electrical input limits; require exact part/service data or bench.",
+    "Market switch matrices, F25 applicability and 2/37 aliases; existing ledger entries retain evidence and residuals."
+  ],
+  "deferred_reaudit": {
+    "gate_execution": "Equivalent connector predicate; Python CLI not executed."
+  }
+}
