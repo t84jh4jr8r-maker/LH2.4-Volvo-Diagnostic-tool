@@ -98,6 +98,12 @@
     {
       "page": 21,
       "finding": "31/10 lists vanity/glove lights and LH2.4 main pump. p70 independently confirms lighting return; p22 identifies separate pump path through C102:1 and 31/31."
+    },
+    {
+      "page": 71,
+      "source_revision": "TP3904202-P071-R0",
+      "finding": "Later physical illustration supersedes GL04's document-level uncertainty about whether cavities 1/2 are in one housing: one unnamed two-cavity connector is drawn, with two GN-R leads at harness cavity 2, W-SB at cavity 1, and SB on both lamp-side cavities. Physical identity, orientation and actual continuity remain unverified. C144:1 double GN-R and C301/C302 pin labels corroborated. No downstream 5/1C:1 route or load measurements.",
+      "annotation_type": "CROSS_REFERENCE_ONLY_ORIGINAL_SOURCE_REVISION_UNCHANGED"
     }
   ],
   "diagnostic_implications": [
@@ -107,7 +113,7 @@
     "No live tapping, induced faults, or runtime rules approved."
   ],
   "unresolved_items": [
-    "Unnamed connector identity/cavity orientation and actual installed option/part numbers.",
+    "See p71: one two-cavity housing documented; exact unnamed connector identity, physical cavity orientation, actual installed option/part numbers and continuity remain open.",
     "Fuse rating and fitted loads; current, voltage drop, wire gauge and physical continuity.",
     "5/1C:1 internal function and C144 warning-lamp downstream route; later dedicated diagrams.",
     "31/10 physical ground impedance and correlation to LH pump interruption; no quantitative threshold or causal approval."
