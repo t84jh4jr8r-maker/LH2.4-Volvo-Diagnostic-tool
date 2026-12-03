@@ -1,0 +1,75 @@
+name: TP3904202 p114 exact source gate
+on:
+  push:
+    branches:
+      - research/tp3904202-page-audit
+    paths:
+      - .github/workflows/tp3904202-p114-verify.yml
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ebd4978d0ec5e63a6438863ecf38e09872f60466
+          fetch-depth: 0
+      - name: Exact original Python and append-only evidence validation
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = "ebd4978d0ec5e63a6438863ecf38e09872f60466"
+          test "$(git rev-parse HEAD:research/tp3904202/review_gate.py)" = "bd6662a6b9981314161321bb96382b3c562e2af2"
+          python research/tp3904202/review_gate.py --self-test
+          python research/tp3904202/review_gate.py 113 --check
+          python research/tp3904202/review_gate.py 114 --check
+          python - <<'PY'
+          import json, subprocess
+          from pathlib import Path
+          from collections import Counter
+          root=Path("research/tp3904202")
+          oldsha="50368a68803dc72c8fb0e752faf45c06bef6a371"
+          def old(path,sha=oldsha):
+              return json.loads(subprocess.check_output(["git","show",f"{sha}:{path}"]))
+          def load(path):
+              return json.loads(Path(path).read_text())
+          ledger=root/"deferred_review.json"
+          a=old(ledger)
+          b=load(ledger)
+          assert all(a[k]==b[k] for k in a if k!="entries")
+          assert len(a["entries"])==298 and len(b["entries"])==306
+          counts=Counter()
+          for x,y in zip(a["entries"],b["entries"]):
+              assert all(x[k]==y[k] for k in x if k!="reviews")
+              assert y["reviews"][:len(x["reviews"])]==x["reviews"]
+              for r in y["reviews"][len(x["reviews"]):]:
+                  assert r["source_page"]==114 and r["source_revision"]=="TP3904202-P114-R1"
+                  counts[r["outcome"]]+=1
+                  if r["outcome"]=="PARTIAL_EVIDENCE":
+                      path=root/"pages"/f'p{x["origin_page"]:03d}.json'
+                      j=old(path,r["origin_review_commit"])
+                      assert any(v["id"]==x["id"] and v["source_revision"]==r["source_revision"] and v["finding"]==r["rationale"] for v in j["deferred_reaudit"])
+          assert counts=={"PARTIAL_EVIDENCE":40,"NO_NEW_EVIDENCE":101},counts
+          assert sum(len(x["reviews"]) for x in b["entries"])==5684
+          origins=[5,9,11,12,14,19,20,21,22,30,34,35,36,40,46,58,70,76,78,104,105,106,107,108,109,110,111,112]
+          for n in origins:
+              path=root/"pages"/f"p{n:03d}.json"
+              x,y=old(path),load(path)
+              assert all(x[k]==y[k] for k in x if k not in ("record_id","deferred_reaudit"))
+              assert y["deferred_reaudit"][:len(x.get("deferred_reaudit",[]))]==x.get("deferred_reaudit",[])
+          p=load(root/"pages/p114.json")
+          assert p["record_id"]=="TP3904202-P114-R1"
+          assert ["5/1 C:17","SB","C2:16"] in p["paths"]
+          assert all("C2:18" not in v for v in p["paths"])
+          assert not p["runtime_changes"] and not p["vehicle_connection_approved"] and not p["status"]["topology_approved"]
+          print("verified append-only ledger 298->306, 5543->5684; 40 origin-linked records; 28 preserved origin pages",dict(counts))
+          import sys
+          sys.path.insert(0,str(root))
+          import review_gate
+          queues={}
+          for n in origins:
+              page=load(root/"pages"/f"p{n:03d}.json")
+              queues[n]=len(review_gate.queue(b,page,n))
+          print("separate prior-revision regression queues (not p114 failures):",queues,"total",sum(queues.values()))
+          PY
