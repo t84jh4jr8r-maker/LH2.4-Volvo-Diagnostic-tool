@@ -15,11 +15,11 @@
   "status": {
     "image": "CONFIRMED",
     "scope": "SHARED_REAR_FOGLIGHTS_USA_CANADA_PHYSICAL_COMPARISON_ONLY",
-    "page_capture_closed": false,
-    "page_audit_complete": false,
+    "page_capture_closed": true,
+    "page_audit_complete": true,
     "topology_approved": false,
     "target": "NORTH_AMERICAN_COMPARISON_NOT_KOREAN_DEFAULT",
-    "audit_limit": "Full page and four enlarged overlapping regions reviewed; mandatory reviews and original gate pending."
+    "audit_limit": "Document capture and mandatory review completed. Actual fitted market, physical/electrical validation, independent exhaustive coverage and topology remain unapproved."
   },
   "topic": "Rear foglights (USA, Canada) — physical illustration following p84; no independent heading",
   "source_locator": "Original PDF SHA-256 verified, 173 pages, printed85/PDF87/fitz86, 596x842 pt. Full 3x and 5x crops (40,55,320,440),(280,55,570,440),(40,420,330,810),(280,420,570,810).",
@@ -204,9 +204,17 @@
     "partial_evidence": 11,
     "no_new_evidence": 65,
     "new_items": 1,
-    "pending": "PYTHON_GATE_PENDING",
+    "pending": 0,
     "origin_review_commit": "234ab71b620663761ed51bbf4b4bd77c9ed0e932",
     "ledger_commit": "64f170cfb4ac748494d9a82e5cf15a3464bfb1fa",
-    "gate_execution": "Original Python gate pending on exact checkout."
+    "gate_execution": "Original Python review_gate.py --self-test and 85 --check passed on exact checkout; prior ledger 227 entries and 3048 reviews preserved; 9 prior pages preserve raw sources; 11 exact origin links verified. Prior baseline p84 gate independently rechecked; regression queue separate and not cleared.",
+    "gate_execution_evidence": {
+      "checkout_commit": "c5ddeecd8fe9c126134d2113672376fd70203d47",
+      "workflow_run_id": 47074436433,
+      "job_id": 144141870572,
+      "result": "success",
+      "url": "https://github.com/t84jh4jr8r-maker/LH2.4-Volvo-Diagnostic-tool/actions/runs/47074436433/job/144141870572",
+      "ledger_blob": "1f09df6f085c2e7347c0c0aafaa40a471b6d513e"
+    }
   }
 }
