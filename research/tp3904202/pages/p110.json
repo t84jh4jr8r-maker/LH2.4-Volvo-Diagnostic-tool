@@ -1,0 +1,175 @@
+{
+  "schema_version": 2,
+  "record_id": "TP3904202-P110-R0",
+  "document": {
+    "id": "TP3904202",
+    "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
+    "printed_page": 110,
+    "pdf_page_1_based": 112
+  },
+  "runtime_changes": false,
+  "vehicle_connection_approved": false,
+  "next": {
+    "printed_page": 111
+  },
+  "status": {
+    "image": "CONFIRMED",
+    "scope": "SEAT_BELT_REMINDER_FLASHER_DOCUMENT_PROFILE",
+    "page_capture_closed": true,
+    "page_audit_complete": false,
+    "topology_approved": false,
+    "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
+    "audit_limit": "Standalone source capture; p108 and p109 sequential work in progress on canonical branch. No ledger disposition or original current Python gate approval. Do not advance canonical checkpoint until predecessor and final gate are verified."
+  },
+  "topic": "Seat belt reminder",
+  "source_locator": "Original PDF 33,042,916 bytes, SHA-256 verified, 173 pages; fitz index 111. Full page at 4x, upper and lower crops at 8x inspected. Printed condition: Ignition ON / Seat belt driver's side not on. p111 and later not analyzed.",
+  "nets": [
+    {
+      "id": "O110-01",
+      "path": "1/1 positive R → 15/1; two distinct R branches to two 3/1:30 labels. Battery negative ground symbol has no ground identifier here. Do not infer connector orientation or exact physical distribution terminals."
+    },
+    {
+      "id": "O110-02",
+      "path": "3/1:15I BL-Y → upper region of 11/10 and drawn same-side bridge to upper 11/9. 11/9 lower port2 BL-GN → 3/6 (3/5):9. 11/10 lower load not shown. No series traversal of F10 fuse element in F9 path; retain page-relative upper/lower labels rather than asserting socket geometry."
+    },
+    {
+      "id": "O110-03",
+      "path": "3/6 (3/5):8 W → 2/36 numeric4/DIN49 input. Red overlay through the switch 9-to-8 region in depicted state; complete internal contact matrix and individual switch allocation not established. p87 maps 9(15),8(49),3(49a); no other cavities assigned from p110."
+    },
+    {
+      "id": "O110-04",
+      "path": "2/36 numeric3/DIN49a → Y → 3/6 (3/5):3, same terminal branches separately via Y → 5/1 B:6. Both Y branches carry red patterned overlay. Do not treat these two branches as independent flasher outputs or assert a measured duty cycle. p2 graphical legend distinguishes voltage overlay from physical wire color; the patterned red line is not a second physical conductor."
+    },
+    {
+      "id": "O110-05",
+      "path": "2/36 numeric2/DIN31 SB → 31/31 ground rail → SB → 31/10. Internal rectangular switching/control symbols include square-wave-like depiction, not a validated internal circuit. No electrical frequency, polarity transfer, current rating, threshold, or timing specified."
+    },
+    {
+      "id": "O110-06",
+      "path": "Within 5/1 combined instrument, 10/78 seat belt warning lamp between B:6 and B:7. B:6 Y supply-side, B:7 BL-GN return-side → C9:1 (small printed numeral 1, corroborated by p19) → GN → C29:3 → GN → 3/44 driver belt lock/switch. B:7 is not drawn as a permanent ground or ECU input."
+    },
+    {
+      "id": "O110-07",
+      "path": "Other 3/44 lead SB → C29:4 → SB → explicit ground branch junction → SB → 31/9. 3/44 has no legible individual terminal numbers here; do not fabricate them or infer physical cavity orientation. Closed return path is the depicted unfastened condition, not measured resistance or complete fastened/unfastened transfer function."
+    }
+  ],
+  "terminal_labels": {
+    "1/1": {
+      "+": "R",
+      "-": "unlabeled ground symbol"
+    },
+    "15/1": [
+      "R battery",
+      "R to first 30",
+      "R to second 30"
+    ],
+    "3/1": {
+      "30": [
+        "R",
+        "R"
+      ],
+      "15I": "BL-Y"
+    },
+    "11/9": {
+      "2": "BL-GN",
+      "upper": "common supply bridge"
+    },
+    "11/10": {
+      "upper": "BL-Y + drawn bridge",
+      "lower": "not depicted downstream"
+    },
+    "3/6 (3/5)": {
+      "3": [
+        "Y to 2/36",
+        "Y to 5/1 B:6"
+      ],
+      "8": "W",
+      "9": "BL-GN"
+    },
+    "2/36": {
+      "4/49": "W",
+      "3/49a": "Y",
+      "2/31": "SB"
+    },
+    "31/31": [
+      "SB from 2/36",
+      "SB to 31/10"
+    ],
+    "5/1": {
+      "B:6": "Y",
+      "B:7": "BL-GN"
+    },
+    "C9": {
+      "1": "BL-GN/GN"
+    },
+    "C29": {
+      "3": "GN both sides",
+      "4": "SB both sides"
+    },
+    "3/44": [
+      "GN",
+      "SB"
+    ],
+    "31/9": "SB via branch junction",
+    "31/10": "SB from 31/31"
+  },
+  "cross_references": [
+    {
+      "page": 2,
+      "finding": "Separate printed color code Y from patterned red conditional voltage overlay; magnitude, pulse timing and load current not specified. Do not equate patterned line with a market option without context."
+    },
+    {
+      "page": 4,
+      "finding": "F9 15 A and F10 30 A document ratings (not measured); 15I BL-Y supply bus consistent. F10 element is not in series with F9 load in p110."
+    },
+    {
+      "page": 5,
+      "finding": "F9 listed turn signals, warning lights for seat belts, seat belt reminder, ignition key warning, bypass relay 15I, P-shift lock and optional towing hook. p110 establishes only pictured reminder path; does not show other downstream branches or prove common failure symptom."
+    },
+    {
+      "page": 7,
+      "finding": "Slot B 2/5 seat belt reminder/key warning explicitly USA, Canada, Korea. p110 depicts 2/36, not 2/5. Do not use p110 as default Korean installed configuration. Slot G 2/36 wording Headlight flasher remains raw conflict with p86/p87/p110 functional evidence; not proof of installed socket."
+    },
+    {
+      "page": 19,
+      "finding": "C9:1 GN row driver seat belt lock position3 supports BL-GN to GN transition on p110. C9:2 BN parking brake, :3 GR and :6 BL illumination, :8/:9 R-SB heater branches, :10 SB radio ground are distinct cavities, not a common net."
+    },
+    {
+      "page": 21,
+      "finding": "31/9 listed driver seat belt lock, power seats, parking brake and heated seats; p110 traces driver belt return. 31/10 lists flasher, warning relay, main LH pump and many loads; p110 traces flasher return. Shared endpoint is not shared wire resistance or evidence of engine stall."
+    },
+    {
+      "page": 86,
+      "finding": "Same F9 upper bridge to F10, 3/1 15I BL-Y, F9 lower BL-GN, 2/36 49 W/49a Y/31 SB. p86 turn/hazard diagram includes permanent F2 feed, not shown in p110; do not infer hazard-mode warning behavior."
+    },
+    {
+      "page": 87,
+      "finding": "Physical illustration raw 3/6+3/5 9(15) BL-GN,8(49) W,3(49a) Y and 2/36 4/49 W,3/49a Y,2/31 SB corroborate p110 numeric labels. p87 actual connector mating side/installed socket unverified."
+    },
+    {
+      "page": 103,
+      "finding": "p110 3/1:15I BL-Y repeats p6/p102/p86; p103 raw BL-R physical discrepancy retained."
+    }
+  ],
+  "diagnostic_implications": [
+    "Separate lamp pulse supply at B:6, switched load return B:7, C9:1 wire-color transition, C29:3/:4 buckle branch, 31/9 and 31/10. Same color BL-GN as F9 or right indicator is not net identity.",
+    "Conditional document hypotheses only: absent warning with turn/hazard functioning may implicate lamp branch, cluster, buckle switch or 31/9; warning and turn symptoms together may implicate shared flasher or feed/switch path. Neither symptom uniquely diagnoses components; no measured truth table or runtime rule.",
+    "Unfastened condition in p110 depicts lamp energized and 3/44 return path. Patterned red supply and square-wave-like flasher marking support conditional flashing interpretation, not pulse amplitude/duty/frequency or warning timing. Fastened state, hazard states and simultaneous turn loads are not depicted.",
+    "Because p7 explicitly lists Korea with 2/5, select installed market profile by exact wiring/part data, not European glass-headlamp baseline. Do not merge 2/5 and 2/36 profiles.",
+    "Monitoring inputs may alter flasher load or buckle return and falsely illuminate/suppress warning. An injected voltage, pull-up, pull-down, shared ground or unpowered leakage could change safety-warning behavior. No connection or probing recommendation until loading, fault behavior and input protection are independently verified.",
+    "Seat belt warning lamp 10/78 is distinct from bulb malfunction warning 10/88 and from SRS restraint circuitry; no inference of shared module or direct SRS connection. Preserve cluster cavity B:6/B:7, not C:15/D:4 of bulb monitor."
+  ],
+  "unresolved_items": [
+    "P110-D01 proposed: market fitment and 2/5 vs 2/36 profile, exact fitted relay and switch part numbers, warning duration and behavior. p111/112/113 or applicable document and physical confirmation; no new pages analyzed here.",
+    "P110-D02 proposed: 3/6 (3/5) complete contact matrix, F9/F10 rail/socket geometry, 2/36 internal timing/load response, actual 10/78 lamp characteristics and connector orientation. Bench and exact part data required.",
+    "P110-D03 proposed: 5/1 B:6/B:7, C9:1 BL-GN/GN, C29:3/:4, 3/44 contact state/resistance, 31/9/31/10 physical ground topology, installed harness and independent segment coverage. Quantify non-invasive loading and FMEA before vehicle connection."
+  ],
+  "deferred_reaudit": {
+    "reviewed": 0,
+    "partial_evidence": 0,
+    "no_new_evidence": 0,
+    "new_items": 0,
+    "pending": 42,
+    "gate_execution": "Connector candidate search on frozen pre-p109 ledger only; original Python current gate NOT executed; final queue must be recalculated against canonical post-p109 ledger."
+  }
+}
