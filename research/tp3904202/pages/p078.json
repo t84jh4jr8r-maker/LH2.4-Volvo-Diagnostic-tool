@@ -16,8 +16,9 @@
     "image": "CONFIRMED",
     "scope": "SHARED_BODY_FOGLIGHTS_EUROPEAN_PROFILE_CANDIDATE",
     "page_capture_closed": true,
-    "page_audit_complete": false,
-    "topology_approved": false
+    "page_audit_complete": true,
+    "topology_approved": false,
+    "audit_limit": "Document extraction and mandatory ledger review completed; p79 lookahead source conflicts and physical/electrical claims remain open. No topology or runtime approval."
   },
   "topic": "Foglights",
   "source_locator": "Exact original SHA-256 matched; PDF p80 rendered at 3.5x, upper/lower/left 4x and switch/relay 8x crops inspected.",
@@ -138,7 +139,13 @@
     "p79 preliminary physical companion conflict: 2/34, 2/49 vs p78 2/2, and 3/7:6 Y vs W-SB; do not auto-correct or merge profiles."
   ],
   "deferred_reaudit": {
-    "pending": "NOT_YET_EXECUTED"
+    "reviewed": 88,
+    "partial_evidence": 21,
+    "no_new_evidence": 67,
+    "new_items": 4,
+    "pending": 0,
+    "ledger_commit": "d2373adbe057fc2562331fb9a4c5035dfcc1654d",
+    "gate_execution": "Equivalent connector predicate; Python CLI not executed."
   },
   "cross_references": [
     {
