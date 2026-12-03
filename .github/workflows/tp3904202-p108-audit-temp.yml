@@ -11,13 +11,13 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: a72e96abb2d82af6681de39e4d44cdb42afc788b
+          ref: 07278780ddeb7caf2b9defc04b6ac5cff4994c4a
           fetch-depth: 0
       - name: Original gate and evidence preservation
         shell: bash
         run: |
           set -euo pipefail
-          test "$(git rev-parse HEAD)" = "a72e96abb2d82af6681de39e4d44cdb42afc788b"
+          test "$(git rev-parse HEAD)" = "07278780ddeb7caf2b9defc04b6ac5cff4994c4a"
           test "$(git rev-parse HEAD:research/tp3904202/review_gate.py)" = "bd6662a6b9981314161321bb96382b3c562e2af2"
           git merge-base --is-ancestor 48f441c78ef89729be9477f881c48c4840009e07 HEAD
           git merge-base --is-ancestor 6976e8ffe062948ec31cf6e89f8f3e4c4fdcefb9 HEAD
@@ -63,6 +63,7 @@ jobs:
               elif isinstance(a.get("deferred_reaudit"),dict):
                   assert b["deferred_reaudit_prior_summary"]==a["deferred_reaudit"],p
           p=json.loads((root/"pages/p108.json").read_text())
+          assert p["status"]["page_audit_complete"] is True
           assert len(p["nets"])==7 and len(p["source_conflicts"])==3 and len(p["depicted_states"])==2
           assert p["terminal_labels"]["7/75"]["5/S"]=="BL-R protected 15 rail input"
           assert p["terminal_labels"]["11/12"]=={"1":"BL-R feed","3":"BL-R to 15/9"}
