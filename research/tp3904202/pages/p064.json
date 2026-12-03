@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "record_id": "TP3904202-P064-R4",
+  "record_id": "TP3904202-P064-R5",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -259,6 +259,22 @@
       "outcome": "PARTIAL_EVIDENCE",
       "finding": "9/54S Y-BN common input with two windings to10/54L Y-R left and11/54R Y right. Lower legend confirms 54L; no D5 or extra lamp drawn, no installed current/threshold.",
       "evidence_locator": "printed p104 original upper schematic and lower pin legend; P064-D03 comparison"
+    },
+    {
+      "id": "P064-D01",
+      "source_page": 106,
+      "source_revision": "TP3904202-P106-R0",
+      "outcome": "CONFLICT",
+      "finding": "p106 lower10/54L Y-R left and11/54R Y right; upper Y-R C1:3→10/43 and Y C1:4→10/50, reversed component IDs versus p66 Y-R→10/50,Y→10/43. Preserve both raw ID mappings.",
+      "evidence_locator": "printed p106 upper schematic and lower 7/75 legend; P064-D01 comparison"
+    },
+    {
+      "id": "P064-D03",
+      "source_page": 106,
+      "source_revision": "TP3904202-P106-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "9/54S Y-BN input and10/54L Y-R,11/54R Y; EU/OS extra lamp feed branches from left-output Y-R to C1:18; USA/CDN alternative5/S Y-SB. D5 input tap not depicted; no load/current threshold.",
+      "evidence_locator": "printed p106 upper schematic and lower 7/75 legend; P064-D03 comparison"
     }
   ]
 }
