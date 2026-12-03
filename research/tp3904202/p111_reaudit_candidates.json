@@ -1,0 +1,763 @@
+{
+  "source_page": 111,
+  "source_revision": "TP3904202-P111-R0",
+  "source_commit": "36edd79a577e9cb8bbc884a015b4c8f00deed713",
+  "source_blob": "6fe8927230ecf2b255a20757be9d8dd76618caf0",
+  "baseline_ledger_blob": "d4840fe2ff9e8d80f3417880da9d726e853fcaae",
+  "scope": "PROVISIONAL_REAUDIT_CANDIDATES_NOT_LEDGER_REVIEWS",
+  "candidate_detection": "JS candidate matching; not replacement for original Python gate. Origin revisions, p109/p110 additions and latest canonical ledger must be reconciled before promotion.",
+  "count": 44,
+  "candidates": [
+    {
+      "id": "P002-D03",
+      "origin_page": 2,
+      "prior_status": "PARTIAL",
+      "matched": [
+        "ground"
+      ],
+      "scheduled": false,
+      "proposed_outcome": "NO_NEW_EVIDENCE",
+      "evidence_locator": "P111-D,I",
+      "rationale": "Ground fasteners shown; no shield termination.",
+      "external_evidence_still_required": [
+        "BENCH"
+      ]
+    },
+    {
+      "id": "P004-D04",
+      "origin_page": 4,
+      "prior_status": "PARTIAL",
+      "matched": [
+        "15I"
+      ],
+      "scheduled": false,
+      "proposed_outcome": "NO_NEW_EVIDENCE",
+      "evidence_locator": "P111-G,B",
+      "rationale": "15I is printed; 2/6 internal continuity and transients absent.",
+      "external_evidence_still_required": [
+        "BENCH",
+        "VEHICLE"
+      ]
+    },
+    {
+      "id": "P005-D01",
+      "origin_page": 5,
+      "prior_status": "PARTIAL",
+      "matched": [
+        "fuse"
+      ],
+      "scheduled": false,
+      "proposed_outcome": "NO_NEW_EVIDENCE",
+      "evidence_locator": "P111-B",
+      "rationale": "F9/F10 location highlighted; no ratings or fitted equipment.",
+      "external_evidence_still_required": [
+        "VEHICLE"
+      ]
+    },
+    {
+      "id": "P005-D02",
+      "origin_page": 5,
+      "prior_status": "PARTIAL",
+      "matched": [
+        "fuse"
+      ],
+      "scheduled": false,
+      "proposed_outcome": "PARTIAL_EVIDENCE",
+      "evidence_locator": "P111-B,E; p110 cross-reference",
+      "rationale": "Physical F9/F10 positions corroborate p110 feed context; no fuse socket mapping or current.",
+      "external_evidence_still_required": [
+        "BENCH",
+        "VEHICLE"
+      ]
+    },
+    {
+      "id": "P006-D01",
+      "origin_page": 6,
+      "prior_status": "CONFLICT",
+      "matched": [
+        "3/1",
+        "15I"
+      ],
+      "scheduled": false,
+      "proposed_outcome": "PARTIAL_EVIDENCE",
+      "evidence_locator": "P111-G",
+      "rationale": "15I BL-Y agrees p6 and p110, not p103 raw BL-R; no resistance or crank timing. Existing conflict retained.",
+      "external_evidence_still_required": [
+        "BENCH",
+        "VEHICLE"
+      ]
+    },
+    {
+      "id": "P006-D03",
+      "origin_page": 6,
+      "prior_status": "PARTIAL",
+      "matched": [
+        "relay",
+        "orientation"
+      ],
+      "scheduled": false,
+      "proposed_outcome": "NO_NEW_EVIDENCE",
+      "evidence_locator": "P111-B,G",
+      "rationale": "Selective drawings cannot establish fitted equipment or mating orientation.",
+      "external_evidence_still_required": [
+        "VEHICLE"
+      ]
+    },
+    {
+      "id": "P007-D01",
+      "origin_page": 7,
+      "prior_status": "PARTIAL",
+      "matched": [
+        "relay"
+      ],
+      "scheduled": false,
+      "proposed_outcome": "PARTIAL_EVIDENCE",
+      "evidence_locator": "P111-B",
+      "rationale": "2/36 aliases 2/31,3/49a,4/49 repeated. No OEM number or actual socket.",
+      "external_evidence_still_required": [
+        "SERVICE_SPEC",
+        "VEHICLE"
+      ]
+    },
+    {
+      "id": "P008-D01",
+      "origin_page": 8,
+      "prior_status": "OPEN",
+      "matched": [
+        "body"
+      ],
+      "scheduled": false,
+      "proposed_outcome": "NO_NEW_EVIDENCE",
+      "evidence_locator": "P111-K",
+      "rationale": "Generic LHD cabin not target market/body harness proof.",
+      "external_evidence_still_required": [
+        "VEHICLE"
+      ]
+    },
+    {
+      "id": "P008-D02",
+      "origin_page": 8,
+      "prior_status": "PARTIAL",
+      "matched": [
+        "connector"
+      ],
+      "scheduled": false,
+      "proposed_outcome": "PARTIAL_EVIDENCE",
+      "evidence_locator": "P111-F,H,K",
+      "rationale": "C9 and C29 selected positions documented; no wire gauge, complete bundle, shield or physical routing.",
+      "external_evidence_still_required": [
+        "SERVICE_SPEC",
+        "VEHICLE"
+      ]
+    },
+    {
+      "id": "P009-D05",
+      "origin_page": 9,
+      "prior_status": "PARTIAL",
+      "matched": [
+        "ground"
+      ],
+      "scheduled": false,
+      "proposed_outcome": "NO_NEW_EVIDENCE",
+      "evidence_locator": "P111-D,I",
+      "rationale": "No C1:24 mapping.",
+      "external_evidence_still_required": [
+        "BENCH"
+      ]
+    },
+    {
+      "id": "P014-D02",
+      "origin_page": 14,
+      "prior_status": "PARTIAL",
+      "matched": [
+        "ground"
+      ],
+      "scheduled": false,
+      "proposed_outcome": "NO_NEW_EVIDENCE",
+      "evidence_locator": "P111-D,I",
+      "rationale": "No C51/C132, EZK20 or amplifier/knock shield evidence.",
+      "external_evidence_still_required": [
+        "BENCH"
+      ]
+    },
+    {
+      "id": "P019-D02",
+      "origin_page": 19,
+      "prior_status": "PARTIAL",
+      "matched": [
+        "C9"
+      ],
+      "scheduled": false,
+      "proposed_outcome": "PARTIAL_EVIDENCE",
+      "evidence_locator": "P111-F; p110 cross-reference",
+      "rationale": "C9:1 GN, BL-GN matches buckle return color transition; no heater/lighting/parking brake sharing proof.",
+      "external_evidence_still_required": [
+        "BENCH"
+      ]
+    },
+    {
+      "id": "P021-D01",
+      "origin_page": 21,
+      "prior_status": "PARTIAL",
+      "matched": [
+        "31/10",
+        "31/31"
+      ],
+      "scheduled": false,
+      "proposed_outcome": "PARTIAL_EVIDENCE",
+      "evidence_locator": "P111-B,D; p110 cross-reference",
+      "rationale": "Flasher return via rail and body point corroborated; no pump return conductor common impedance.",
+      "external_evidence_still_required": [
+        "BENCH",
+        "VEHICLE"
+      ]
+    },
+    {
+      "id": "P021-D02",
+      "origin_page": 21,
+      "prior_status": "OPEN",
+      "matched": [
+        "31/9"
+      ],
+      "scheduled": false,
+      "proposed_outcome": "PARTIAL_EVIDENCE",
+      "evidence_locator": "P111-H,I,J; p110 cross-reference",
+      "rationale": "Buckle path GN/SB via C29 and ground31/9 corroborated; heater/power seat/parking brake conductor sharing unproven.",
+      "external_evidence_still_required": [
+        "BENCH"
+      ]
+    },
+    {
+      "id": "P036-D04",
+      "origin_page": 36,
+      "prior_status": "OPEN",
+      "matched": [
+        "5/1"
+      ],
+      "scheduled": false,
+      "proposed_outcome": "NO_NEW_EVIDENCE",
+      "evidence_locator": "P111-A",
+      "rationale": "B:6/B:7 belt lamp only, no tach A pin.",
+      "external_evidence_still_required": [
+        "BENCH"
+      ]
+    },
+    {
+      "id": "P040-D01",
+      "origin_page": 40,
+      "prior_status": "PARTIAL",
+      "matched": [
+        "15/1"
+      ],
+      "scheduled": false,
+      "proposed_outcome": "PARTIAL_EVIDENCE",
+      "evidence_locator": "P111-C,K",
+      "rationale": "Separate 15/1 illustration with three R leads; no charging current route change, gauge, lug or loaded drop.",
+      "external_evidence_still_required": [
+        "BENCH",
+        "VEHICLE"
+      ]
+    },
+    {
+      "id": "P046-D01",
+      "origin_page": 46,
+      "prior_status": "PARTIAL",
+      "matched": [
+        "3/5"
+      ],
+      "scheduled": false,
+      "proposed_outcome": "NO_NEW_EVIDENCE",
+      "evidence_locator": "P111-E",
+      "rationale": "Selected 3/6 (3/5) pins9/8/3; not lamp switch matrix.",
+      "external_evidence_still_required": [
+        "SERVICE_SPEC",
+        "BENCH",
+        "VEHICLE"
+      ]
+    },
+    {
+      "id": "P046-D05",
+      "origin_page": 46,
+      "prior_status": "PARTIAL",
+      "matched": [
+        "31/10",
+        "31/31"
+      ],
+      "scheduled": false,
+      "proposed_outcome": "PARTIAL_EVIDENCE",
+      "evidence_locator": "P111-B,D",
+      "rationale": "Ground rail and body attachment corroborated; no actual common impedance or symptom correlation.",
+      "external_evidence_still_required": [
+        "BENCH",
+        "VEHICLE"
+      ]
+    },
+    {
+      "id": "P048-D02",
+      "origin_page": 48,
+      "prior_status": "PARTIAL",
+      "matched": [
+        "3/5"
+      ],
+      "scheduled": false,
+      "proposed_outcome": "NO_NEW_EVIDENCE",
+      "evidence_locator": "P111-E",
+      "rationale": "No Nordic main switch state or 16/1:6.",
+      "external_evidence_still_required": [
+        "SERVICE_SPEC",
+        "BENCH"
+      ]
+    },
+    {
+      "id": "P050-D01",
+      "origin_page": 50,
+      "prior_status": "PARTIAL",
+      "matched": [
+        "3/5"
+      ],
+      "scheduled": false,
+      "proposed_outcome": "NO_NEW_EVIDENCE",
+      "evidence_locator": "P111-E",
+      "rationale": "No UK dim/main beam paths or contact matrix.",
+      "external_evidence_still_required": [
+        "SERVICE_SPEC",
+        "BENCH",
+        "VEHICLE"
+      ]
+    },
+    {
+      "id": "P054-D01",
+      "origin_page": 54,
+      "prior_status": "PARTIAL",
+      "matched": [
+        "3/5"
+      ],
+      "scheduled": false,
+      "proposed_outcome": "NO_NEW_EVIDENCE",
+      "evidence_locator": "P111-E",
+      "rationale": "No US high-beam load path, rating or installed profile.",
+      "external_evidence_still_required": [
+        "VEHICLE",
+        "DATASHEET",
+        "BENCH"
+      ]
+    },
+    {
+      "id": "P054-D02",
+      "origin_page": 54,
+      "prior_status": "PARTIAL",
+      "matched": [
+        "3/5"
+      ],
+      "scheduled": false,
+      "proposed_outcome": "NO_NEW_EVIDENCE",
+      "evidence_locator": "P111-E",
+      "rationale": "No 3/2:5 or16/1:6 continuity.",
+      "external_evidence_still_required": [
+        "VEHICLE",
+        "BENCH"
+      ]
+    },
+    {
+      "id": "P055-D01",
+      "origin_page": 55,
+      "prior_status": "OPEN",
+      "matched": [
+        "3/5"
+      ],
+      "scheduled": false,
+      "proposed_outcome": "NO_NEW_EVIDENCE",
+      "evidence_locator": "P111-E",
+      "rationale": "No US lamp part, viewing-side proof or installed routing.",
+      "external_evidence_still_required": [
+        "VEHICLE",
+        "PART_NUMBER"
+      ]
+    },
+    {
+      "id": "P056-D01",
+      "origin_page": 56,
+      "prior_status": "OPEN",
+      "matched": [
+        "3/5"
+      ],
+      "scheduled": false,
+      "proposed_outcome": "NO_NEW_EVIDENCE",
+      "evidence_locator": "P111-E",
+      "rationale": "No Canada automatic low beam or full matrix.",
+      "external_evidence_still_required": [
+        "VEHICLE",
+        "BENCH",
+        "DATASHEET"
+      ]
+    },
+    {
+      "id": "P056-D02",
+      "origin_page": 56,
+      "prior_status": "PARTIAL",
+      "matched": [
+        "3/5"
+      ],
+      "scheduled": false,
+      "proposed_outcome": "NO_NEW_EVIDENCE",
+      "evidence_locator": "P111-E",
+      "rationale": "No high beam load or low beam relay state.",
+      "external_evidence_still_required": [
+        "BENCH",
+        "VEHICLE",
+        "DATASHEET"
+      ]
+    },
+    {
+      "id": "P056-D03",
+      "origin_page": 56,
+      "prior_status": "OPEN",
+      "matched": [
+        "31/10"
+      ],
+      "scheduled": false,
+      "proposed_outcome": "NO_NEW_EVIDENCE",
+      "evidence_locator": "P111-D",
+      "rationale": "Base illustration does not independently audit Canada or approve interface.",
+      "external_evidence_still_required": [
+        "FINAL_TOPOLOGY",
+        "BENCH",
+        "VEHICLE"
+      ]
+    },
+    {
+      "id": "P057-D01",
+      "origin_page": 57,
+      "prior_status": "OPEN",
+      "matched": [
+        "3/5"
+      ],
+      "scheduled": false,
+      "proposed_outcome": "NO_NEW_EVIDENCE",
+      "evidence_locator": "P111-E",
+      "rationale": "No Canada switch population, part or orientation.",
+      "external_evidence_still_required": [
+        "VEHICLE",
+        "PART_NUMBER"
+      ]
+    },
+    {
+      "id": "P060-D03",
+      "origin_page": 60,
+      "prior_status": "PARTIAL",
+      "matched": [
+        "C9"
+      ],
+      "scheduled": false,
+      "proposed_outcome": "NO_NEW_EVIDENCE",
+      "evidence_locator": "P111-F",
+      "rationale": "C9:1 belt path, no tail winding or D5 feed.",
+      "external_evidence_still_required": [
+        "BENCH",
+        "VEHICLE",
+        "FINAL_TOPOLOGY"
+      ]
+    },
+    {
+      "id": "P076-D02",
+      "origin_page": 76,
+      "prior_status": "PARTIAL",
+      "matched": [
+        "C9"
+      ],
+      "scheduled": false,
+      "proposed_outcome": "NO_NEW_EVIDENCE",
+      "evidence_locator": "P111-F",
+      "rationale": "C9:1 belt path, no illumination branch/option proof.",
+      "external_evidence_still_required": [
+        "OEM_PARTS",
+        "VEHICLE",
+        "FINAL_TOPOLOGY"
+      ]
+    },
+    {
+      "id": "P081-D01",
+      "origin_page": 81,
+      "prior_status": "CONFLICT",
+      "matched": [
+        "3/5"
+      ],
+      "scheduled": false,
+      "proposed_outcome": "NO_NEW_EVIDENCE",
+      "evidence_locator": "P111-E",
+      "rationale": "No 56a/2 label; prior color conflict remains.",
+      "external_evidence_still_required": [
+        "OEM_PARTS",
+        "SERVICE_BULLETIN",
+        "BENCH",
+        "VEHICLE",
+        "FINAL_TOPOLOGY"
+      ]
+    },
+    {
+      "id": "P083-D01",
+      "origin_page": 83,
+      "prior_status": "CONFLICT",
+      "matched": [
+        "3/5"
+      ],
+      "scheduled": false,
+      "proposed_outcome": "NO_NEW_EVIDENCE",
+      "evidence_locator": "P111-E",
+      "rationale": "No 56a/2 label; prior US/CDN conflict remains.",
+      "external_evidence_still_required": [
+        "OEM_PARTS",
+        "SERVICE_BULLETIN",
+        "BENCH",
+        "VEHICLE",
+        "FINAL_TOPOLOGY"
+      ]
+    },
+    {
+      "id": "P086-D01",
+      "origin_page": 86,
+      "prior_status": "CONFLICT",
+      "matched": [
+        "2/36"
+      ],
+      "scheduled": false,
+      "proposed_outcome": "PARTIAL_EVIDENCE",
+      "evidence_locator": "P111-B,E; p110 cross-reference",
+      "rationale": "2/36 aliases match p86/87 and shared belt flasher function. p7 raw Headlight flasher conflict remains; actual part unknown.",
+      "external_evidence_still_required": [
+        "OEM_PARTS",
+        "SERVICE_BULLETIN",
+        "BENCH",
+        "VEHICLE",
+        "FINAL_TOPOLOGY"
+      ]
+    },
+    {
+      "id": "P086-D02",
+      "origin_page": 86,
+      "prior_status": "PARTIAL",
+      "matched": [
+        "11/9",
+        "11/10",
+        "3/6",
+        "2/36"
+      ],
+      "scheduled": false,
+      "proposed_outcome": "PARTIAL_EVIDENCE",
+      "evidence_locator": "P111-B,E; p110 cross-reference",
+      "rationale": "F9/F10 positions plus 9 BL-GN,8 W,3 Y corroborate ignition-linked path. No F2/F6 or physical rail proof; do not merge switch4(R) and9(15).",
+      "external_evidence_still_required": [
+        "OEM_PARTS",
+        "BENCH",
+        "VEHICLE",
+        "FINAL_TOPOLOGY"
+      ]
+    },
+    {
+      "id": "P086-D03",
+      "origin_page": 86,
+      "prior_status": "PARTIAL",
+      "matched": [
+        "2/36"
+      ],
+      "scheduled": false,
+      "proposed_outcome": "NO_NEW_EVIDENCE",
+      "evidence_locator": "P111-B",
+      "rationale": "No optional fog/repeater grounding or front lamp market aliases.",
+      "external_evidence_still_required": [
+        "OEM_PARTS",
+        "VEHICLE",
+        "BENCH",
+        "FINAL_TOPOLOGY"
+      ]
+    },
+    {
+      "id": "P087-D02",
+      "origin_page": 87,
+      "prior_status": "PARTIAL",
+      "matched": [
+        "15/1",
+        "31/31",
+        "11/9"
+      ],
+      "scheduled": false,
+      "proposed_outcome": "PARTIAL_EVIDENCE",
+      "evidence_locator": "P111-B,C,K",
+      "rationale": "Repeated dashed 15/1 location and three R leads; no number of fitted units, F2/F9 tap geometry or exact branch assignment.",
+      "external_evidence_still_required": [
+        "OEM_PARTS",
+        "BENCH",
+        "VEHICLE",
+        "FINAL_TOPOLOGY"
+      ]
+    },
+    {
+      "id": "P088-D02",
+      "origin_page": 88,
+      "prior_status": "PARTIAL",
+      "matched": [
+        "SRS"
+      ],
+      "scheduled": false,
+      "proposed_outcome": "NO_NEW_EVIDENCE",
+      "evidence_locator": "P111-J",
+      "rationale": "Buckle illustration, not horn/SRS steering-column circuit.",
+      "external_evidence_still_required": [
+        "OEM_PARTS",
+        "SERVICE_SPEC",
+        "BENCH",
+        "VEHICLE",
+        "FINAL_TOPOLOGY"
+      ]
+    },
+    {
+      "id": "P089-D02",
+      "origin_page": 89,
+      "prior_status": "PARTIAL",
+      "matched": [
+        "SRS"
+      ],
+      "scheduled": false,
+      "proposed_outcome": "NO_NEW_EVIDENCE",
+      "evidence_locator": "P111-J",
+      "rationale": "No horn contact or SRS variant evidence.",
+      "external_evidence_still_required": [
+        "OEM_PARTS",
+        "SERVICE_SPEC",
+        "BENCH",
+        "VEHICLE",
+        "FINAL_TOPOLOGY"
+      ]
+    },
+    {
+      "id": "P096-D02",
+      "origin_page": 96,
+      "prior_status": "PARTIAL",
+      "matched": [
+        "31/31",
+        "31/10"
+      ],
+      "scheduled": false,
+      "proposed_outcome": "NO_NEW_EVIDENCE",
+      "evidence_locator": "P111-B,D",
+      "rationale": "Same ground labels, no cigar lighter terminal3 dual-return details.",
+      "external_evidence_still_required": [
+        "VEHICLE",
+        "BENCH",
+        "FINAL_TOPOLOGY"
+      ]
+    },
+    {
+      "id": "P100-D03",
+      "origin_page": 100,
+      "prior_status": "PARTIAL",
+      "matched": [
+        "31/31"
+      ],
+      "scheduled": false,
+      "proposed_outcome": "NO_NEW_EVIDENCE",
+      "evidence_locator": "P111-B",
+      "rationale": "No alarm preparation F2/F5/F12/D3 route.",
+      "external_evidence_still_required": [
+        "OEM_SPEC",
+        "BENCH",
+        "VEHICLE",
+        "FINAL_TOPOLOGY"
+      ]
+    },
+    {
+      "id": "P102-D02",
+      "origin_page": 102,
+      "prior_status": "CONFLICT",
+      "matched": [
+        "11/9"
+      ],
+      "scheduled": false,
+      "proposed_outcome": "NO_NEW_EVIDENCE",
+      "evidence_locator": "P111-B",
+      "rationale": "F9 position only; no D5 pin10 or F3/tap conflict evidence.",
+      "external_evidence_still_required": [
+        "OEM_SPEC",
+        "BENCH",
+        "VEHICLE",
+        "FINAL_TOPOLOGY"
+      ]
+    },
+    {
+      "id": "P103-D02",
+      "origin_page": 103,
+      "prior_status": "CONFLICT",
+      "matched": [
+        "3/1",
+        "15I"
+      ],
+      "scheduled": false,
+      "proposed_outcome": "PARTIAL_EVIDENCE",
+      "evidence_locator": "P111-G",
+      "rationale": "15I BL-Y agrees p6 and p110 against p103 15I BL-R. No silent correction or actual harness proof.",
+      "external_evidence_still_required": [
+        "OEM_SPEC",
+        "BENCH",
+        "VEHICLE",
+        "FINAL_TOPOLOGY"
+      ]
+    },
+    {
+      "id": "P104-D03",
+      "origin_page": 104,
+      "prior_status": "PARTIAL",
+      "matched": [
+        "31/31",
+        "31/10"
+      ],
+      "scheduled": false,
+      "proposed_outcome": "NO_NEW_EVIDENCE",
+      "evidence_locator": "P111-A,B,D",
+      "rationale": "B:6/B:7 separate belt warning; no D:4, C:15, K or module8 path/monitor loading proof.",
+      "external_evidence_still_required": [
+        "OEM_SPEC",
+        "BENCH",
+        "VEHICLE",
+        "FINAL_TOPOLOGY"
+      ]
+    },
+    {
+      "id": "P105-D01",
+      "origin_page": 105,
+      "prior_status": "PARTIAL",
+      "matched": [
+        "5/1"
+      ],
+      "scheduled": false,
+      "proposed_outcome": "NO_NEW_EVIDENCE",
+      "evidence_locator": "P111-A",
+      "rationale": "Different warning lamp and B connector; no bulb monitor mating side or K/1 proof.",
+      "external_evidence_still_required": [
+        "OEM_SPEC",
+        "BENCH",
+        "VEHICLE",
+        "FINAL_TOPOLOGY"
+      ]
+    },
+    {
+      "id": "P105-D02",
+      "origin_page": 105,
+      "prior_status": "PARTIAL",
+      "matched": [
+        "31/31",
+        "31/10",
+        "15/1"
+      ],
+      "scheduled": false,
+      "proposed_outcome": "PARTIAL_EVIDENCE",
+      "evidence_locator": "P111-B,C,D",
+      "rationale": "31/31,31/10 and 15/1 three R illustration repeats; no 2/4 dual SB proof or actual physical branch count.",
+      "external_evidence_still_required": [
+        "OEM_SPEC",
+        "BENCH",
+        "VEHICLE",
+        "FINAL_TOPOLOGY"
+      ]
+    }
+  ]
+}
