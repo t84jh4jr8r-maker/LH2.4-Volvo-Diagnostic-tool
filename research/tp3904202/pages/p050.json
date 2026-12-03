@@ -1,0 +1,243 @@
+{
+  "schema_version": 2,
+  "record_id": "TP3904202-P050-R0",
+  "document": {
+    "id": "TP3904202",
+    "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
+    "printed_page": 50,
+    "pdf_page_1_based": 52
+  },
+  "runtime_changes": false,
+  "vehicle_connection_approved": false,
+  "next": {
+    "printed_page": 51
+  },
+  "topic": "High and low beam, Great Britain",
+  "status": {
+    "image": "CONFIRMED",
+    "scope": "GREAT_BRITAIN_COMPARISON_ONLY",
+    "page_capture_closed": false,
+    "page_audit_complete": false,
+    "topology_approved": false,
+    "target": "UNVERIFIED_MARKET_FITMENT"
+  },
+  "circuits": [
+    {
+      "id": "GB01",
+      "topic": "Permanent supply",
+      "traces": [
+        "1/1:+ R → 15/1",
+        "15/1 R → junction → 2/37:30",
+        "15/1 R → 3/1:30 lead A",
+        "15/1 R → 3/1:30 lead B",
+        "15/1 R → 11/2 input",
+        "11/2 output R → 3/5:30",
+        "15/1 R → 15/2 rail → 3/2:3",
+        "15/1 R → 2/50:1 (30)"
+      ],
+      "note": "Separate drawn branches, no current/rating or physical geometry inferred.",
+      "source": {
+        "printed_page": 50,
+        "region": "Permanent supply"
+      },
+      "runtime_enabled": false
+    },
+    {
+      "id": "GB02",
+      "topic": "UK light switch",
+      "traces": [
+        "3/1:15I BL-Y → 3/2:1 direct",
+        "3/2:3 R → 15/2",
+        "3/2:7 W → 2/37:87",
+        "3/2:4 Y-W → 2/37:86 direct"
+      ],
+      "note": "No F25 branch or 16/1:6 intermediate box drawn on this schematic. No external lead to switch2 shown. Do not infer actual empty cavity or fuse absence. No complete switch state table.",
+      "source": {
+        "printed_page": 50,
+        "region": "UK light switch"
+      },
+      "runtime_enabled": false
+    },
+    {
+      "id": "GB03",
+      "topic": "Headlight relay",
+      "traces": [
+        "2/37:30 R → common of linked NO contacts",
+        "2/37:87 W → 3/2:7",
+        "2/37:87b Y → 3/5:56",
+        "2/37:86 Y-W → 3/2:4",
+        "2/37:85 SB → 31/31"
+      ],
+      "note": "Printed relay terminals and mechanical linkage; actual behavior, ratings and timing unverified.",
+      "source": {
+        "printed_page": 50,
+        "region": "Headlight relay"
+      },
+      "runtime_enabled": false
+    },
+    {
+      "id": "GB04",
+      "topic": "Stalk",
+      "traces": [
+        "3/5:30 R from 11/2",
+        "3/5:56 Y from 2/37:87b",
+        "3/5:56a BL → 2/50:2 (86)",
+        "3/5:56b Y-W → 7/75:56B/6 direct"
+      ],
+      "note": "No external 3/2:5 branch depicted unlike p48. Three highlighted mode drawings not a full contact matrix.",
+      "source": {
+        "printed_page": 50,
+        "region": "Stalk"
+      },
+      "runtime_enabled": false
+    },
+    {
+      "id": "GB05",
+      "topic": "High beam relay",
+      "traces": [
+        "2/50:1 (30) R → 15/1",
+        "2/50:2 (86) BL → 3/5:56a",
+        "2/50:4 (85) SB → 31/31",
+        "2/50:3 (87) BL-W → J_HIGH_F17_F18",
+        "2/50:5 (87a) rest contact, no external lead drawn"
+      ],
+      "note": "No pin5 wire illustrated p51; no assumption about actual physical cavity.",
+      "source": {
+        "printed_page": 50,
+        "region": "High beam relay"
+      },
+      "runtime_enabled": false
+    },
+    {
+      "id": "GB06",
+      "topic": "High beam and indicator",
+      "traces": [
+        "J_HIGH_F17_F18 → 11/17 upper contact",
+        "J_HIGH_F17_F18 → 11/18 upper contact",
+        "11/17 lower conductor at printed 3 → BL-W → C2:2 → left lamp1",
+        "11/17 lower conductor at printed 2 → BL-W → 5/1:C18 → 10/85",
+        "11/18 lower conductor R-W → C3:1 → right lamp1",
+        "10/85 → 5/1:D3 BN → 31/31"
+      ],
+      "note": "Enlarged p50 lower crop shows 2 and 3 labels at common lower conductor of F17 (indicator and left beam respectively). Document-specific aliases only; not verified actual socket orientation. Crossings of indicator lead and relay output are not junctions.",
+      "source": {
+        "printed_page": 50,
+        "region": "High beam and indicator"
+      },
+      "runtime_enabled": false
+    },
+    {
+      "id": "GB07",
+      "topic": "Low beam monitor and lamps",
+      "traces": [
+        "3/5:56b Y-W → 7/75:56B/6",
+        "7/75:56BL/2 GN → 11/19 → C2:3 → left lamp2",
+        "7/75:56BR/7 GN-W → 11/20 → C3:2 → right lamp2"
+      ],
+      "note": "Two winding paths drawn. No sensor threshold or load rating.",
+      "source": {
+        "printed_page": 50,
+        "region": "Low beam monitor and lamps"
+      },
+      "runtime_enabled": false
+    },
+    {
+      "id": "GB08",
+      "topic": "Grounds",
+      "traces": [
+        "Left lamp assembly 10/68,69,70 terminal4 SB → 31/2",
+        "Right lamp assembly 10/64,65,66 terminal4 SB → 31/1",
+        "2/37:85 SB → 31/31",
+        "2/50:4 SB → 31/31",
+        "5/1:D3 BN → 31/31",
+        "31/31 SB → 31/10"
+      ],
+      "note": "Front lamp and central relay ground allocation; not proof of physical common conductor or impedance.",
+      "source": {
+        "printed_page": 50,
+        "region": "Grounds"
+      },
+      "runtime_enabled": false
+    }
+  ],
+  "components": [
+    "1/1",
+    "15/1",
+    "15/2",
+    "3/1",
+    "3/2",
+    "3/5",
+    "2/37",
+    "2/50",
+    "7/75",
+    "11/2",
+    "11/17",
+    "11/18",
+    "11/19",
+    "11/20",
+    "5/1",
+    "10/85",
+    "10/64",
+    "10/65",
+    "10/66",
+    "10/68",
+    "10/69",
+    "10/70",
+    "C2",
+    "C3",
+    "31/1",
+    "31/2",
+    "31/10",
+    "31/31"
+  ],
+  "switch_leads": {
+    "1": "BL-Y",
+    "3": "R",
+    "4": "Y-W",
+    "7": "W"
+  },
+  "relay_aliases": {
+    "2/37": {
+      "1": "30",
+      "2": "86",
+      "3": "87",
+      "4": "85",
+      "5": "87b"
+    },
+    "2/50": {
+      "1": "30",
+      "2": "86",
+      "3": "87",
+      "4": "85",
+      "5": "87a (schematic only)"
+    }
+  },
+  "mode_illustrations": [
+    {
+      "id": "HIGH_BEAM",
+      "source": "lower left",
+      "observation": "High beam lamps and indicator highlighted."
+    },
+    {
+      "id": "LOW_BEAM",
+      "source": "lower center",
+      "observation": "Low beam lamps and 7/75 winding paths highlighted."
+    },
+    {
+      "id": "FLASHER",
+      "source": "lower right",
+      "observation": "High beam flasher and indicator highlighted."
+    }
+  ],
+  "regional_differences": [
+    "No external F25 branch drawn unlike p48; p51 distribution picture still labels 11/25.",
+    "3/2:4 Y-W directly to 2/37:86, no 16/1:6 drawn.",
+    "3/5:56b directly to 7/75:56B/6, no external switch3/2:5 branch drawn.",
+    "Physical p51 light switch four leads match p47, not regional p49 six labeled positions."
+  ],
+  "unresolved_items": [
+    "Actual UK market fuse25 role or fitment, not established from physical location label; Korean target selection unverified.",
+    "Exact switch internal contact matrix, relay ratings/timing, lamp current, 7/75 sensing threshold and physical fuse socket orientation.",
+    "Independent complete segment coverage and measured continuity/voltage drop; no runtime approval."
+  ]
+}
