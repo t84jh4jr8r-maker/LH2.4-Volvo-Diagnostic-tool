@@ -1,0 +1,121 @@
+{
+  "schema_version": 2,
+  "record_id": "TP3904202-P071-R0",
+  "document": {
+    "id": "TP3904202",
+    "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
+    "printed_page": 71,
+    "pdf_page_1_based": 73
+  },
+  "runtime_changes": false,
+  "vehicle_connection_approved": false,
+  "next": {
+    "printed_page": 72
+  },
+  "status": {
+    "image": "CONFIRMED",
+    "scope": "SHARED_BODY_LIGHTING_PHYSICAL_ILLUSTRATIONS",
+    "page_capture_closed": true,
+    "page_audit_complete": false,
+    "topology_approved": false,
+    "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED"
+  },
+  "topic": "Glove compartment and vanity mirror lighting physical illustrations",
+  "source_locator": "SHA-256 verified original PDF physical p73 full-page 180 dpi rendering, upper-center connector panel additionally inspected at 4x",
+  "panels": [
+    {
+      "id": "10/115",
+      "finding": "Left-side vanity visor assembly as illustrated, GN-R and SB leads."
+    },
+    {
+      "id": "10/114",
+      "finding": "Right-side vanity visor assembly as illustrated, GN-R and SB leads."
+    },
+    {
+      "id": "3/36 and 10/29",
+      "finding": "Separate plunger switch and lamp assembly. One unnamed two-cavity mating connector illustrated. Upper harness cavity 2 has TWO GN-R leads drawn to the same cavity; cavity 1 W-SB. Lower cavity 2 SB to 3/36, second SB from switch to 10/29, lower cavity 1 SB to lamp return. No connector ID printed. Upper/lower views as drawn, not physical pin orientation verification."
+    },
+    {
+      "id": "C144",
+      "finding": "Cavity 1 with two GN-R leads illustrated; driver A-post assignment from p18. No downstream warning lamp route depicted."
+    },
+    {
+      "id": "C302",
+      "finding": "Two cavities; cavity 1 GN-R both sides, cavity 2 SB both sides."
+    },
+    {
+      "id": "C301",
+      "finding": "Two cavities; cavity 1 GN-R both sides, cavity 2 SB both sides."
+    },
+    {
+      "id": "11/5",
+      "finding": "Fuse position highlighted in electrical distribution unit; no rating printed in panel."
+    },
+    {
+      "id": "15/1",
+      "finding": "Distribution block with two R leads drawn; physical location guides shown by dashed leaders, not additional electrical nets."
+    },
+    {
+      "id": "31/10",
+      "finding": "Ground attachment with multiple wires at front cabin side panel; no cavity-specific electrical mapping or measured impedance."
+    },
+    {
+      "id": "dashboard",
+      "finding": "Left-hand-drive-style cabin drawing shows routing between visor/side areas, instrument panel, glove compartment, and centre console distribution. Routing highlights are approximate pictorial evidence, not a netlist or measured harness layout."
+    }
+  ],
+  "terminal_labels": {
+    "unnamed_glove_connector": {
+      "harness": {
+        "1": "W-SB",
+        "2": [
+          "GN-R",
+          "GN-R"
+        ]
+      },
+      "lamp_side": {
+        "1": "SB",
+        "2": "SB"
+      }
+    },
+    "C144": {
+      "1": [
+        "GN-R",
+        "GN-R"
+      ]
+    },
+    "C301": {
+      "1": "GN-R",
+      "2": "SB"
+    },
+    "C302": {
+      "1": "GN-R",
+      "2": "SB"
+    }
+  },
+  "cross_references": [
+    {
+      "page": 70,
+      "finding": "GL04 now corroborated as one two-cavity housing in the illustration; additional double GN-R at cavity 2. Exact connector ID and physical fitment remain unknown. GL02 C144:1 branch is corroborated by double GN-R depiction, not a series dependency. GL01 and GL06 physical fuse/ground positions corroborated."
+    },
+    {
+      "page": 18,
+      "finding": "C144 cavity 1 GN-R agrees with warning-light listing; no physical mating-side validation."
+    },
+    {
+      "page": 21,
+      "finding": "31/10 ground attachment corroborated; not a shared individual conductor claim with pump."
+    }
+  ],
+  "diagnostic_implications": [
+    "The two SB switch wires cannot be assumed to be grounds. Two GN-R leads at cavity 2 and C144:1 show physical branch candidates, not permission to tap or cut wires.",
+    "The plunger switch and bulb are separately depicted. A failed switch or lamp branch is not direct proof of an engine-stall cause. Ground-point commonality remains a candidate, not measured evidence.",
+    "No current, bulb rating, fuse rating, contact resistance, voltage-drop or parasitic draw threshold derived."
+  ],
+  "unresolved_items": [
+    "Exact unnamed connector ID, part number, mating-side orientation, actual installed continuity and equipment.",
+    "Downstream C144 and 5/1C:1 circuits; actual branch and harness geometry.",
+    "Electrical load values, key-off current, switch behavior, 31/10 ground drop; no physical validation."
+  ],
+  "deferred_reaudit": "Pending ledger gate."
+}
