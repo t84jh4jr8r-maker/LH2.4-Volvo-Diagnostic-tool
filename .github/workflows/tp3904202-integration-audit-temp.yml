@@ -1,0 +1,32 @@
+name: TP3904202 isolated integration audit
+on:
+  push:
+    branches:
+      - research/tp3904202-p109-p113-integration
+    paths:
+      - '.github/workflows/tp3904202-integration-audit-temp.yml'
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 3ff9d61f99c7a9a5c191b31ba29d0efca2ef9f07
+      - name: Original Python gate and immutable baseline check
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = 3ff9d61f99c7a9a5c191b31ba29d0efca2ef9f07
+          test "$(git hash-object research/tp3904202/review_gate.py)" = bd6662a6b9981314161321bb96382b3c562e2af2
+          test "$(git hash-object research/tp3904202/deferred_review.json)" = 57982ed789bc1e9115fac15fc8f474e2864f35be
+          python research/tp3904202/review_gate.py --self-test
+          for p in 107 108 109 110 111 112 113; do
+            rc=0
+            python research/tp3904202/review_gate.py "$p" --check > "/tmp/p$p.json" || rc=$?
+            echo "PAGE=$p ORIGINAL_GATE_EXIT=$rc"
+            python -c 'import json,sys; x=json.load(open(sys.argv[1])); print("PENDING",len(x["pending_reviews"])); print("IDS",",".join(i["id"] for i in x["pending_reviews"]))' "/tmp/p$p.json"
+            test "$rc" -le 1
+          done
+          echo 'Audit measurement only; nonzero page exit is not approval.'
