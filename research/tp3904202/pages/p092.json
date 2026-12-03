@@ -19,7 +19,7 @@
     "page_audit_complete": false,
     "topology_approved": false,
     "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
-    "audit_limit": "Source capture only; mandatory re-audit and original Python gate pending."
+    "audit_limit": "Document capture and candidate disposition recorded; original Python gate pending. Actual fitment, independent exhaustive coverage and topology not approved."
   },
   "topic": "Windshield wash/wipe",
   "source_locator": "Original PDF verified SHA-256 and 173 pages, printed92/PDF94/fitz93, 596x842pt; full 3x and four 6x crops (20,40,330,445),(275,40,596,445),(20,390,330,825),(275,390,596,825).",
@@ -281,7 +281,14 @@
     "Index reconciliation of raw p89 3/2, independent exhaustive segment and actual physical/electrical validation."
   ],
   "deferred_reaudit": {
-    "status": "PENDING",
-    "gate_execution": "Not executed; no completion claim."
+    "reviewed": 58,
+    "automatic_candidates": 56,
+    "supplemental": 2,
+    "partial_evidence": 13,
+    "no_new_evidence": 45,
+    "new_items": 2,
+    "pending": 0,
+    "origin_review_commit": "234c807a4fc0e4c26e45ff1934d033da2e735244",
+    "gate_execution": "Original Python gate pending."
   }
 }
