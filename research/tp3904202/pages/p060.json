@@ -1,0 +1,245 @@
+{
+  "schema_version": 2,
+  "record_id": "TP3904202-P060-R0",
+  "document": {
+    "id": "TP3904202",
+    "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
+    "printed_page": 60,
+    "pdf_page_1_based": 62
+  },
+  "runtime_changes": false,
+  "vehicle_connection_approved": false,
+  "next": {
+    "printed_page": 61
+  },
+  "status": {
+    "image": "CONFIRMED",
+    "scope": "EUROPEAN_GENERAL_WITH_REGIONAL_AND_BODY_VARIANTS",
+    "page_capture_closed": false,
+    "page_audit_complete": false,
+    "topology_approved": false,
+    "target": "OWNER_EUROPEAN_GLASS_HEADLAMP_BASELINE_EXACT_OPTION_UNVERIFIED"
+  },
+  "topic": "Parking lights, tail lights and number plate lights",
+  "source_locator": "Pinned PDF SHA-256 and 173 pages verified; physical p62; full diagram, 3x center and 6x fuse/monitor crop",
+  "components": [
+    "1/1",
+    "15/1",
+    "15/2",
+    "3/1",
+    "3/2",
+    "16/1",
+    "2/37",
+    "7/75",
+    "11/25",
+    "11/21",
+    "11/22",
+    "C1",
+    "C2",
+    "C3",
+    "C9",
+    "C139",
+    "D5",
+    "C22",
+    "C25",
+    "10/11",
+    "10/12",
+    "10/20",
+    "10/21",
+    "10/44",
+    "10/45",
+    "10/51",
+    "10/52",
+    "31/1",
+    "31/2",
+    "31/10",
+    "31/31",
+    "31/11",
+    "31/12",
+    "31/13"
+  ],
+  "circuits": [
+    {
+      "id": "PL01",
+      "topic": "Permanent and ignition supply",
+      "traces": [
+        "1/1:+ R → 15/1",
+        "1/1:- → unnumbered ground",
+        "15/1 R → 3/1:30 lead A",
+        "15/1 R → 3/1:30 lead B",
+        "15/1 R → 2/37:1",
+        "15/1 R → 15/2 rail → 3/2:3",
+        "3/1:15I BL-Y → 11/25 region → 3/2:1"
+      ],
+      "note": "F25 compact drawing not sufficient for physical socket mapping or exact continuity; regional switch subfigures separate.",
+      "source": {
+        "printed_page": 60,
+        "region": "Permanent and ignition supply"
+      },
+      "runtime_enabled": false
+    },
+    {
+      "id": "PL02",
+      "topic": "Light switch and linked relay",
+      "traces": [
+        "3/2:4 Y-W → 16/1:6 → 2/37:2",
+        "3/2:7 W → 2/37:3",
+        "2/37:4 SB → 31/31 → 31/10",
+        "2/37:1 R → linked contact common",
+        "2/37:5 W → F21/F22 common upper conductor"
+      ],
+      "note": "p60 numeric pins, p61 prints 1/30 R,2/86 Y-W,3/87 W,W,4/85 SB. Preserve exact raw W,W notation at pin3 alongside p60 distinct W traces at pins3 and5; p61 does not separately list pin5. Do not normalize or merge without physical continuity. p61 coil aliases corroborate p47, contradict p59.",
+      "source": {
+        "printed_page": 60,
+        "region": "Light switch and linked relay"
+      },
+      "runtime_enabled": false
+    },
+    {
+      "id": "PL03",
+      "topic": "Fuses 21 and 22 lower branches",
+      "traces": [
+        "2/37:5 W → common upper conductor 11/21 and 11/22",
+        "11/21 lower conductor W → 7/75:15 (57L)",
+        "11/21 lower conductor W → C1:26 → dashed D5:7",
+        "11/21 lower conductor W → left front/plate-light junction",
+        "11/22 lower conductor GR → 7/75:14 (57R)",
+        "11/22 lower conductor GR → C1:27 → dashed D5:5",
+        "11/22 lower conductor GR → C9:3 / C139:1 / right front branch"
+      ],
+      "note": "6x crop shows lower common conductor with multiple numbered taps; p61 lists F21:1/2/3 W, F22:2/3 GR; exact numeric alias association and C9/C139 branch stub orientation not approved; dashed D5 continuation not proof of fitted equipment.",
+      "source": {
+        "printed_page": 60,
+        "region": "Fuses 21 and 22 lower branches"
+      },
+      "runtime_enabled": false
+    },
+    {
+      "id": "PL04",
+      "topic": "Front position lamps",
+      "traces": [
+        "F21 lower W → junction → C2:14 W → 10/11:1",
+        "10/11:3 SB → ground eyelet → 31/2",
+        "F22 lower GR → C9:3 region → C139:1 region → C3:4 GR → 10/12:1",
+        "10/12:3 SB → ground eyelet → 31/1"
+      ],
+      "note": "C9 and C139 are drawn as side connector branches off GR route, not independently verified serial path; preserve original topology ambiguity. Plate feed shares left W branch, not monitored tail path.",
+      "source": {
+        "printed_page": 60,
+        "region": "Front position lamps"
+      },
+      "runtime_enabled": false
+    },
+    {
+      "id": "PL05",
+      "topic": "Tail lamp monitoring",
+      "traces": [
+        "F21 lower W → 7/75:15 (57L) → winding → 7/75:13 (58L) R → C1:2",
+        "F22 lower GR → 7/75:14 (57R) → winding → 7/75:12 (58R) BN-W → C1:1",
+        "C1:2 R → left rear lamp group",
+        "C1:1 BN-W → right rear lamp group"
+      ],
+      "note": "Two distinct winding paths observed. 58L/58R monitor downstream outputs; no monitor threshold or resistance/current specification.",
+      "source": {
+        "printed_page": 60,
+        "region": "Tail lamp monitoring"
+      },
+      "runtime_enabled": false
+    },
+    {
+      "id": "PL06",
+      "topic": "Sedan rear lamp assembly",
+      "traces": [
+        "C1:2 R branches to left rear lamp and right rear lamp assembly as drawn",
+        "C1:1 BN-W branches to left rear lamp and right rear lamp assembly as drawn",
+        "10/51,10/52,10/44,10/45 rear assemblies each show terminal1 supply and terminal5 SB return",
+        "Upper rear return conductor SB → junction → 31/13",
+        "Lower rear return conductor SB → separate junction → 31/13"
+      ],
+      "note": "Raw p60 drawing shows R and BN-W cross-body branches to both assemblies; don't infer exclusive left/right bulb monitoring from alias alone. p61 sedan physical panels label R-W rather than p60 R/BN-W; unresolved source discrepancy, exact individual lamp component endpoint mapping and bulb carrier orientation need crop and physical confirmation.",
+      "source": {
+        "printed_page": 60,
+        "region": "Sedan rear lamp assembly"
+      },
+      "runtime_enabled": false
+    },
+    {
+      "id": "PL07",
+      "topic": "Sedan number plate lamps",
+      "traces": [
+        "Left W junction → C1:6 W → unnumbered two-pin connector1 → 10/20 and 10/21 W feeds",
+        "10/20 and 10/21 SB → shared return → connector2 → rear ground31/13"
+      ],
+      "note": "Two bulbs parallel in drawing; actual connector number unmarked in sedan view, no threshold/rating.",
+      "source": {
+        "printed_page": 60,
+        "region": "Sedan number plate lamps"
+      },
+      "runtime_enabled": false
+    },
+    {
+      "id": "PL08",
+      "topic": "Estate body-specific tail/plate circuits",
+      "traces": [
+        "C1:2 R continuation → 10/51 tail lamp → SB → 31/11",
+        "C1:1 BN-W continuation → 10/44 tail lamp → SB → 31/12",
+        "C1:6 W continuation → C22:2 → C25:1 → 10/20 and 10/21",
+        "10/20 and 10/21 SB → junction → C25:2 → C22:6 → rear left SB junction → 31/11"
+      ],
+      "note": "Dashed upper continuation lines refer to estate alternative, not extra simultaneous sedan loads. Individual ground eyelets distinct; no common conductor impedance assumption.",
+      "source": {
+        "printed_page": 60,
+        "region": "Estate body-specific tail/plate circuits"
+      },
+      "runtime_enabled": false
+    }
+  ],
+  "relay_labels_raw": {
+    "2/37": {
+      "schematic": {
+        "1": "R",
+        "2": "Y-W",
+        "3": "W",
+        "4": "SB",
+        "5": "W"
+      },
+      "physical_p61": {
+        "1/30": "R",
+        "2/86": "Y-W",
+        "3/87": "W,W (raw)",
+        "4/85": "SB"
+      }
+    }
+  },
+  "monitor_pinout": {
+    "12/58R": "BN-W",
+    "13/58L": "R",
+    "14/57R": "GR",
+    "15/57L": "W"
+  },
+  "regional_switch_insets": [
+    {
+      "region": "S,N,DK,FIN,NL,B",
+      "observation": "Inset labels 1,2,3,4,5,7; internal drawn links preserved as illustration, not full state table."
+    },
+    {
+      "region": "GB",
+      "observation": "Separate inset shows labeled 1,2,3,4,5,7; do not assign target or infer complete state table."
+    }
+  ],
+  "source_conflicts": [
+    {
+      "id": "P058-D01",
+      "observation": "p61 2/86 Y-W,4/85 SB corroborates p47 and conflicts with p59 reversed aliases; not a physical resolution."
+    },
+    {
+      "id": "P060-D01",
+      "observation": "p60 rear sedan R and BN-W supply paths vs p61 R-W rear lamp panel labels. Preserve raw and verify exact body/bulb carrier profile; do not merge."
+    }
+  ],
+  "unresolved_items": [
+    "2/37 W,W pin3 physical notation vs p60 pin3/pin5 paths, prior coil alias conflict and installed part number.",
+    "Individual sedan lamp supply endpoint/cross-body path and physical R-W color discrepancy; C9/C139 exact branch path and F21/22 numbered taps.",
+    "F25 regional contact matrix, actual target option, load specifications, monitor electrical behavior and independent exhaustive segment verification."
+  ]
+}
