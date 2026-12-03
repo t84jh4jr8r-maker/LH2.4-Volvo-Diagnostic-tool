@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "record_id": "TP3904202-P080-R0",
+  "record_id": "TP3904202-P080-R1",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -211,7 +211,33 @@
     "No D5 drawn, towing option unresolved; ground impedance/causal link to pump unverified.",
     "Independent segment-to-image audit and vehicle/bench validation remain unapproved."
   ],
-  "deferred_reaudit": {
+  "deferred_reaudit": [
+    {
+      "id": "P080-D01",
+      "source_page": 81,
+      "source_revision": "TP3904202-P081-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "p81 depicts visibly different front lamp housing from p79 and W-SB/SB leads to 31/2 and 31/1; C2:8 and C3:13 labels match. No terminal numerals on p81 lamps; does not independently confirm p80 1/2 or permit mapping to p79 3/4.",
+      "evidence_locator": "printed p81 10/5,10/6,C2,C3 panels"
+    },
+    {
+      "id": "P080-D02",
+      "source_page": 81,
+      "source_revision": "TP3904202-P081-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "p81 2/2 30/1 GR-R,86/2 GN,87/3 W-SB,85/4 Y-R and F7/F18/F25 highlights plus switch6 Y corroborate p80 separation. No 87a/5 printed; no inferred vacant cavity. Full state matrix, actual tap geometry, current/rating and vehicle behavior unverified.",
+      "evidence_locator": "printed p81 distribution and 3/7 panels"
+    },
+    {
+      "id": "P080-D03",
+      "source_page": 81,
+      "source_revision": "TP3904202-P081-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "p81 physical illustration follows named-market p80 and shows 2/2 table/location, independently corroborating the named-market document profile. p81 has no separate market heading, does not establish Korean inclusion in Overseas or exact OEM fitted profile.",
+      "evidence_locator": "printed p81 p80 caption and p81 distribution panel"
+    }
+  ],
+  "deferred_reaudit_prior_summary": {
     "reviewed": 96,
     "partial_evidence": 26,
     "no_new_evidence": 70,
