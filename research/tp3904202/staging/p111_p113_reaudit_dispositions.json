@@ -698,8 +698,9 @@
           "source_page": 112,
           "source_revision": "TP3904202-P112-R0",
           "outcome": "PARTIAL_EVIDENCE",
-          "evidence_locator": "printed p112 F9,F10 and 2/5",
-          "rationale": "F9 supply to lamp and key-warning module on p112, p113 labels lower 3/4; no current or fitted fuse."
+          "evidence_locator": "printed p112 paths 5–7; 11/9,11/10,2/5 and 5/1",
+          "rationale": "p112 shows the F9 protected supply split to B:7 lamp feed and 2/5:2/15 module feed, with two lower branch tap candidates and F10 supply-side bridge. No measured load current or fitted fuse rating. Physical tap labels require later evidence.",
+          "prior_draft_rationale": "F9 supply to lamp and key-warning module on p112, p113 labels lower 3/4; no current or fitted fuse."
         },
         {
           "id": "P006-D01",
@@ -2540,5 +2541,10 @@
         }
       ]
     }
-  ]
+  ],
+  "sequential_correction": {
+    "reason": "Remove later p113 physical evidence from p112 disposition; preserve old rationale as staging history",
+    "source": "p112 paths and observations rechecked",
+    "runtime_changes": false
+  }
 }
