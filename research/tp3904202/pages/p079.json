@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "record_id": "TP3904202-P079-R0",
+  "record_id": "TP3904202-P079-R1",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -269,7 +269,17 @@
     "Independent exhaustive segment coverage remains unapproved.",
     "2/49 highlighted near p7 M/2/23 position in similar illustration: compare complete later circuits, distribution board variants and OEM identification; no substitution or common circuit assumption."
   ],
-  "deferred_reaudit": {
+  "deferred_reaudit": [
+    {
+      "id": "P079-D01",
+      "source_page": 80,
+      "source_revision": "TP3904202-P080-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "p80 explicitly separates 3/2:4 Y-W and 3/2:5 two Y-W low-beam reference, corroborating the existence of distinct labels in a function diagram. p79 raw duplicate4 and terminal2 BL-Y remain unchanged, not silently corrected; actual switch and fitted market unverified.",
+      "evidence_locator": "printed p80 O80-02, O80-04"
+    }
+  ],
+  "deferred_reaudit_prior_summary": {
     "reviewed": 94,
     "partial_evidence": 23,
     "conflict": 2,
