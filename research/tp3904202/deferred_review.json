@@ -824,6 +824,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Body ground wires and shared rail only; no shield/drain termination.",
           "evidence_locator": "printed p86 O86-05–08"
+        },
+        {
+          "source_page": 87,
+          "source_revision": "TP3904202-P087-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Body ground attachments and turn lamp return leads only; no shield or drain termination.",
+          "evidence_locator": "printed p87 31/1,31/2,31/10 panels"
         }
       ]
     },
@@ -1057,6 +1064,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Red location/route illustration not measured actual routing or fitted target equipment.",
           "evidence_locator": "printed p85 vehicle overviews"
+        },
+        {
+          "source_page": 87,
+          "source_revision": "TP3904202-P087-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Location overview is illustrative; no target-specific complete harness routing or equipment selection.",
+          "evidence_locator": "printed p87 vehicle overview"
         }
       ]
     },
@@ -1250,6 +1264,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "15/2 R-SB to F6 common input depiction, not physical pin continuity/resistance.",
           "evidence_locator": "printed p86 O86-01"
+        },
+        {
+          "source_page": 87,
+          "source_revision": "TP3904202-P087-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "15/2 rail is identified visually; no new physical pin continuity or resistance evidence.",
+          "evidence_locator": "printed p87 15/2 distribution underside"
         }
       ]
     },
@@ -2247,6 +2268,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Fuse paths without installed ratings or equipment confirmation.",
           "evidence_locator": "printed p86 O86-01–02"
+        },
+        {
+          "source_page": 87,
+          "source_revision": "TP3904202-P087-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "F2/F9 highlighted but neither installed fuse values nor fitment established.",
+          "evidence_locator": "printed p87 distribution panel"
         }
       ]
     },
@@ -2569,6 +2597,14 @@
           "rationale": "p86 dedicated paths F2 lower2 R→switch30 hazard permanent input, F9 lower BL-GN→switch15 ignition-linked input; F9/F10 and F2/F6 common supply-side junctions not series fuse loads. p5 F9 also lists 2/6 and P-shift lock; no separate routes to those loads in p86. No current or installed rating.",
           "evidence_locator": "printed p86 O86-01–04",
           "origin_review_commit": "0c39ea1c0d7124d9cfbacc7e5821753b1d0d0ff3"
+        },
+        {
+          "source_page": 87,
+          "source_revision": "TP3904202-P087-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "p87 distribution illustration labels F2 and F9 at separate physical positions, corroborating p86 permanent hazard and switched direction input paths; no F2/F6 or F9/F10 internal bridge continuity, installed rating or current evidence.",
+          "evidence_locator": "p87 11/2,11/9 distribution panel",
+          "origin_review_commit": "590258ac342279c64339b6e4239995a8e915b5f3"
         }
       ]
     },
@@ -3440,6 +3476,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Ignition switch schematic not installed orientation or actual fitted part.",
           "evidence_locator": "printed p86 O86-01–02"
+        },
+        {
+          "source_page": 87,
+          "source_revision": "TP3904202-P087-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Highlighted 2/36 layout and illustrated plugs do not establish actual installed equipment or orientation.",
+          "evidence_locator": "printed p87 distribution and connector panels"
         }
       ]
     },
@@ -3800,6 +3843,14 @@
           "rationale": "p86 2/36 is directional/hazard flasher with 49/4 W,49a/3 Y,31/2 SB apparent small printed aliases. p7 slot G name 'Headlight flasher' conflicts semantically with dedicated p86 function; preserve wording, no actual part/slot or socket verification.",
           "evidence_locator": "printed p86 O86-04",
           "origin_review_commit": "0c39ea1c0d7124d9cfbacc7e5821753b1d0d0ff3"
+        },
+        {
+          "source_page": 87,
+          "source_revision": "TP3904202-P087-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "p87 2/36 highlighted flasher and explicit 2/31 SB,3/49a Y,4/49 W confirm numeric aliases from p86; p7 slot G raw Headlight flasher wording preserved; installed part number and exact socket identity remain unverified.",
+          "evidence_locator": "p87 2/36 distribution panel; p86 O86-04",
+          "origin_review_commit": "590258ac342279c64339b6e4239995a8e915b5f3"
         }
       ]
     },
@@ -4101,6 +4152,14 @@
           "rationale": "2/36 internal diagram shows two rectangles and switching contact, 49 input W and49a output Y,31 SB rail return; numeric4/3/2 pending p87 cross-check. Not inferred conventional 85/86 relay or actual oscillation/ratings/timing.",
           "evidence_locator": "printed p86 O86-04",
           "origin_review_commit": "0c39ea1c0d7124d9cfbacc7e5821753b1d0d0ff3"
+        },
+        {
+          "source_page": 87,
+          "source_revision": "TP3904202-P087-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "p87 flasher terminal aliases 2/31 SB,3/49a Y,4/49 W explicitly confirm p86 reading; no conventional coil model, internal contact timing, frequency, duty cycle, load or rating established. Existing 2/37 conflict unaffected.",
+          "evidence_locator": "p87 2/36 terminal list",
+          "origin_review_commit": "590258ac342279c64339b6e4239995a8e915b5f3"
         }
       ]
     },
@@ -4504,6 +4563,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Body alternatives and B230FT footnote not proof actual harness or market.",
           "evidence_locator": "printed p86 O86-06–08"
+        },
+        {
+          "source_page": 87,
+          "source_revision": "TP3904202-P087-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "EU/OS and USA/CDN plus sedan/estate views are distinct candidate configurations; not fitted target market/body harness evidence.",
+          "evidence_locator": "printed p87 front/rear panels"
         }
       ]
     },
@@ -4905,6 +4971,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No gauge, shield, or actual harness routing/continuity.",
           "evidence_locator": "printed p85 vehicle overview/C1"
+        },
+        {
+          "source_page": 87,
+          "source_revision": "TP3904202-P087-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Connector leads illustrated, no cable bundle dimensions, conductor gauge or shield specification.",
+          "evidence_locator": "printed p87 C1,C2,C3 panels"
         }
       ]
     },
@@ -5198,6 +5271,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C1:7/8 schematic endpoints not actual connector mating side or continuity.",
           "evidence_locator": "printed p86 O86-06–07"
+        },
+        {
+          "source_page": 87,
+          "source_revision": "TP3904202-P087-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C1:7/8 depicted; no mating side, actual continuity or unused cavity population evidence.",
+          "evidence_locator": "printed p87 C1 panel"
         }
       ]
     },
@@ -5431,6 +5511,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Only C1:7/8 referenced; omitted cavities not proven empty.",
           "evidence_locator": "printed p86 O86-06–07"
+        },
+        {
+          "source_page": 87,
+          "source_revision": "TP3904202-P087-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C1:7/8 depicted; no mating side, actual continuity or unused cavity population evidence.",
+          "evidence_locator": "printed p87 C1 panel"
         }
       ]
     },
@@ -5705,6 +5792,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No C1:9/16/17 fuel sender/primer path.",
           "evidence_locator": "printed p86 O86-06–07"
+        },
+        {
+          "source_page": 87,
+          "source_revision": "TP3904202-P087-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C1:7/8 only; no C1:9/16/17 fuel sender or primer path.",
+          "evidence_locator": "printed p87 C1 panel"
         }
       ],
       "thematic_cross_audits": [
@@ -5971,6 +6065,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No C1:11/12 speedometer sensor polarity/waveform.",
           "evidence_locator": "printed p86 O86-06–07"
+        },
+        {
+          "source_page": 87,
+          "source_revision": "TP3904202-P087-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C1:7/8 only; no speedometer C1:11/12.",
+          "evidence_locator": "printed p87 C1 panel"
         }
       ],
       "thematic_cross_audits": [
@@ -6437,6 +6538,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No C1:24 ground.",
           "evidence_locator": "printed p86 O86-06–07"
+        },
+        {
+          "source_page": 87,
+          "source_revision": "TP3904202-P087-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C1:7/8 only; no C1:24 ground or raw/conditioned speed signal.",
+          "evidence_locator": "printed p87 C1 panel"
         }
       ],
       "thematic_cross_audits": [
@@ -6748,6 +6856,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "F10 common supply drawn but no heater/window load via C1:10/50/51/53.",
           "evidence_locator": "printed p86 O86-02,O86-06–07"
+        },
+        {
+          "source_page": 87,
+          "source_revision": "TP3904202-P087-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C1:7/8 turn feeds only; no heater/window 10/50/51/53.",
+          "evidence_locator": "printed p87 C1 panel"
         }
       ]
     },
@@ -7023,6 +7138,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No C1:29/35/36/38/41 branches.",
           "evidence_locator": "printed p86 O86-06–07"
+        },
+        {
+          "source_page": 87,
+          "source_revision": "TP3904202-P087-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C1:7/8 only; no 29/35/36/38/41 functions.",
+          "evidence_locator": "printed p87 C1 panel"
         }
       ]
     },
@@ -7283,6 +7405,14 @@
           "rationale": "C1:7 GN rear left10/54 and C1:8 BL-GN rear right10/47 now traced from left/right switch/cluster/front nodes, corroborate p9 table. No measured current/voltage or physical mating orientation.",
           "evidence_locator": "printed p86 O86-06,O86-07",
           "origin_review_commit": "0c39ea1c0d7124d9cfbacc7e5821753b1d0d0ff3"
+        },
+        {
+          "source_page": 87,
+          "source_revision": "TP3904202-P087-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "p87 C1:7 two GN upper-side leads/one lower-side lead and :8 one BL-GN each side corroborate p86 left/right turn routes; not physical splice geometry, mating-side proof or actual voltage/current.",
+          "evidence_locator": "p87 C1 panel",
+          "origin_review_commit": "590258ac342279c64339b6e4239995a8e915b5f3"
         }
       ]
     },
@@ -7621,6 +7751,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C2:13 shared turn lamp function; no REX/EZK architecture selection or actual connector orientation.",
           "evidence_locator": "printed p86 O86-06"
+        },
+        {
+          "source_page": 87,
+          "source_revision": "TP3904202-P087-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C2:13 turn lead illustration only; no installed connector profile selection, mating-side keying, continuity or vacant-cavity proof.",
+          "evidence_locator": "printed p87 C2 panel"
         }
       ]
     },
@@ -7964,6 +8101,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C2:13/C3:3/32 lighting, not C2:10/C3:7 engine branches.",
           "evidence_locator": "printed p86 O86-06–07"
+        },
+        {
+          "source_page": 87,
+          "source_revision": "TP3904202-P087-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C2:13 and C3:3/32 only; no C2:10/C3:7 branch.",
+          "evidence_locator": "printed p87 C2,C3 panels"
         }
       ],
       "thematic_cross_audits": [
@@ -8307,6 +8451,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No C2:9 BN/:25 color variant.",
           "evidence_locator": "printed p86 O86-06"
+        },
+        {
+          "source_page": 87,
+          "source_revision": "TP3904202-P087-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C2:13 only; no C2:9/25 BN/color evidence.",
+          "evidence_locator": "printed p87 C2 panel"
         }
       ]
     },
@@ -8650,6 +8801,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No C2:20/21 ECT/sender.",
           "evidence_locator": "printed p86 O86-06"
+        },
+        {
+          "source_page": 87,
+          "source_revision": "TP3904202-P087-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C2:13 only; no C2:20/21 temperature sensor.",
+          "evidence_locator": "printed p87 C2 panel"
         }
       ],
       "thematic_cross_audits": [
@@ -9005,6 +9163,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No C2 starter, D+ or power amplifier route.",
           "evidence_locator": "printed p86 O86-01,O86-06"
+        },
+        {
+          "source_page": 87,
+          "source_revision": "TP3904202-P087-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C2:13 only; no starter/generator D+ or amplifier routes, alternator terminal hardware.",
+          "evidence_locator": "printed p87 C2 panel"
         }
       ],
       "thematic_cross_audits": [
@@ -9351,6 +9516,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No C2 diagnostic A/B or ICM link.",
           "evidence_locator": "printed p86 O86-06"
+        },
+        {
+          "source_page": 87,
+          "source_revision": "TP3904202-P087-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C2:13 only; no OBD/ICM links.",
+          "evidence_locator": "printed p87 C2 panel"
         }
       ],
       "thematic_cross_audits": [
@@ -9700,6 +9872,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C2:13 only, no C2:32/33 turbo or other branch.",
           "evidence_locator": "printed p86 O86-06"
+        },
+        {
+          "source_page": 87,
+          "source_revision": "TP3904202-P087-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C2:13 only; no C2:32/33 or :32 BN evidence.",
+          "evidence_locator": "printed p87 C2 panel"
         }
       ]
     },
@@ -10015,6 +10194,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C2:13 logical path not physical viewing side/population/continuity.",
           "evidence_locator": "printed p86 O86-06"
+        },
+        {
+          "source_page": 87,
+          "source_revision": "TP3904202-P087-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C2:13 turn lead illustration only; no installed connector profile selection, mating-side keying, continuity or vacant-cavity proof.",
+          "evidence_locator": "printed p87 C2 panel"
         }
       ]
     },
@@ -10330,6 +10516,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No C3:7/9 RSR terminal2 overlap.",
           "evidence_locator": "printed p86 O86-07"
+        },
+        {
+          "source_page": 87,
+          "source_revision": "TP3904202-P087-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C3:3/32 turn leads only; no C3:7/9 RSR topology.",
+          "evidence_locator": "printed p87 C3 panel"
         }
       ],
       "thematic_cross_audits": [
@@ -10646,6 +10839,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No C3:6/24/5/7 LH diagnosis, coil15 or LH30 path.",
           "evidence_locator": "printed p86 O86-07"
+        },
+        {
+          "source_page": 87,
+          "source_revision": "TP3904202-P087-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C3:3/32 only; no C3:6/24 or :5/7 engine supply/diagnostic evidence.",
+          "evidence_locator": "printed p87 C3 panel"
         }
       ],
       "thematic_cross_audits": [
@@ -10980,6 +11180,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C3:3/32 not :12/30/15/17 variant endpoints.",
           "evidence_locator": "printed p86 O86-07"
+        },
+        {
+          "source_page": 87,
+          "source_revision": "TP3904202-P087-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C3:3/32 only; no :12/30 or :15/17 assignments.",
+          "evidence_locator": "printed p87 C3 panel"
         }
       ]
     },
@@ -11267,6 +11474,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C3:3/32 schematic paths not installed mating orientation/continuity/safe range.",
           "evidence_locator": "printed p86 O86-07"
+        },
+        {
+          "source_page": 87,
+          "source_revision": "TP3904202-P087-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C3:3/32 distinct physical labels; no installed mating-side, continuity or safe electrical ranges.",
+          "evidence_locator": "printed p87 C3 panel"
         }
       ]
     },
@@ -11609,6 +11823,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No LH IAC/MAF/HO2S heater endpoints.",
           "evidence_locator": "printed p86 O86-07"
+        },
+        {
+          "source_page": 87,
+          "source_revision": "TP3904202-P087-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C3:3/32 turn circuits only; no IAC, MAF, HO2S or LH endpoint evidence.",
+          "evidence_locator": "printed p87 C3 panel"
         }
       ]
     },
@@ -12224,6 +12445,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No C51 EZK20 or C132 amplifier/knock sensor shield distinction.",
           "evidence_locator": "printed p86 O86-05–08"
+        },
+        {
+          "source_page": 87,
+          "source_revision": "TP3904202-P087-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Body turn lamp grounds only; no C51 EZK20 or C132 signal/ground/shield information.",
+          "evidence_locator": "printed p87 ground panels"
         }
       ]
     },
@@ -13741,6 +13969,14 @@
           "rationale": "Front left10/13 SB and dashed repeater10/15 SB to31/2, front right10/14 SB to31/1; USA/CDN B230FT parenthetical feed3/ground2 vs standard feed2/ground3. Different from foglamp and position lamp pin functions. No RSR/fan/ABS fitment or common conductor proof.",
           "evidence_locator": "printed p86 O86-06,O86-07",
           "origin_review_commit": "0c39ea1c0d7124d9cfbacc7e5821753b1d0d0ff3"
+        },
+        {
+          "source_page": 87,
+          "source_revision": "TP3904202-P087-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "p87 front turn EU/OS 2 feed/3 SB and USA/CDN B230FT parenthetical reversed aliases, left repeater SB leader to31/2, separate right31/1 and left31/2 physical locations. No change to RSR/fan/ABS allocation or common conductor measurement.",
+          "evidence_locator": "p87 10/13,10/14,10/15,31/1,31/2 panels",
+          "origin_review_commit": "590258ac342279c64339b6e4239995a8e915b5f3"
         }
       ]
     },
@@ -14094,6 +14330,14 @@
           "rationale": "Rear turn lamp estate separate31/11 and31/12, sedan both terminal5 SB to31/13; different component IDs from foglamp despite shared body points. No primer-pump path or loaded impedance measurement.",
           "evidence_locator": "printed p86 O86-08",
           "origin_review_commit": "0c39ea1c0d7124d9cfbacc7e5821753b1d0d0ff3"
+        },
+        {
+          "source_page": 87,
+          "source_revision": "TP3904202-P087-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "p87 estate rear turn lamp carriers and separate 31/11 left,31/12 right grounds vs sedan 31/13; sedan turn lamp :3 feed and :5 SB shown independently. No primer-pump path or loaded impedance proof.",
+          "evidence_locator": "p87 rear carrier and ground panels",
+          "origin_review_commit": "590258ac342279c64339b6e4239995a8e915b5f3"
         }
       ]
     },
@@ -14414,6 +14658,14 @@
           "rationale": "31/10 explicitly receives dashed right side repeater SB and 31/31 central rail, with switch/flasher/cluster returns depicted separately. New turn/hazard load association, no proof same pump conductor, loaded drop or causal stall.",
           "evidence_locator": "printed p86 O86-05,O86-07",
           "origin_review_commit": "0c39ea1c0d7124d9cfbacc7e5821753b1d0d0ff3"
+        },
+        {
+          "source_page": 87,
+          "source_revision": "TP3904202-P087-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "p87 right EU/OS repeater10/16 SB lead to31/10 body attachment with multiple leads and 31/31 central rail illustration corroborate p86. Individual main pump conductor, loaded drop and causal stall remain unverified.",
+          "evidence_locator": "p87 10/16,31/10,31/31 panels",
+          "origin_review_commit": "590258ac342279c64339b6e4239995a8e915b5f3"
         }
       ]
     },
@@ -14660,6 +14912,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "31/13 rear turn ground only; no primer pump path or measured impedance.",
           "evidence_locator": "printed p86 O86-08"
+        },
+        {
+          "source_page": 87,
+          "source_revision": "TP3904202-P087-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Sedan rear lamp ground31/13 depicted; no new primer pump path or shared impedance.",
+          "evidence_locator": "printed p87 31/13 and rear carrier panels"
         }
       ]
     },
@@ -16469,6 +16728,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C1:7/8 turn lamps not C1:24 ground/speedometer signals.",
           "evidence_locator": "printed p86 O86-06–07"
+        },
+        {
+          "source_page": 87,
+          "source_revision": "TP3904202-P087-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C1:7/8 only; no C1:24 ground or raw/conditioned speed signal.",
+          "evidence_locator": "printed p87 C1 panel"
         }
       ],
       "thematic_cross_audits": [
@@ -17285,6 +17551,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No EZK5/6/F1 supply or C2:9 physical thresholds.",
           "evidence_locator": "printed p86 O86-01–02,O86-06"
+        },
+        {
+          "source_page": 87,
+          "source_revision": "TP3904202-P087-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C2:13 turn lead only; no C2:9/32, F1 port, EZK5/6 supply or measured thresholds.",
+          "evidence_locator": "printed p87 C2 panel"
         }
       ],
       "thematic_cross_audits": [
@@ -17691,6 +17964,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No C2:32 BN or NA EZK supply route.",
           "evidence_locator": "printed p86 O86-06"
+        },
+        {
+          "source_page": 87,
+          "source_revision": "TP3904202-P087-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C2:13 only; no C2:32/33 or :32 BN evidence.",
+          "evidence_locator": "printed p87 C2 panel"
         }
       ]
     },
@@ -18006,6 +18286,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No turbo C2:32 vs NA C2:9 or F1 supply measurement.",
           "evidence_locator": "printed p86 O86-06"
+        },
+        {
+          "source_page": 87,
+          "source_revision": "TP3904202-P087-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C2:13 turn lead only; no C2:9/32, F1 port, EZK5/6 supply or measured thresholds.",
+          "evidence_locator": "printed p87 C2 panel"
         }
       ],
       "thematic_cross_audits": [
@@ -18296,6 +18583,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "5/1 A:1 BL-GN explicitly right arrow lamp; does not identify p36 unnumbered tach A reference as same cavity.",
           "evidence_locator": "printed p86 O86-07"
+        },
+        {
+          "source_page": 87,
+          "source_revision": "TP3904202-P087-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "5/1 A:1 is right turn indicator branch, not evidence for turbo tach input numeral; C2:13 is turn feed.",
+          "evidence_locator": "printed p87 5/1,C2 panels"
         }
       ]
     },
@@ -18627,6 +18921,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Battery to15/1 branches; generator B+/starter30 path, lugs, gauge and drop not shown.",
           "evidence_locator": "printed p86 O86-01"
+        },
+        {
+          "source_page": 87,
+          "source_revision": "TP3904202-P087-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "15/1 dashed location labels repeated; no generator/starter B+ conductor size, lug or loaded voltage drop.",
+          "evidence_locator": "printed p87 vehicle overview 15/1 labels"
         }
       ]
     },
@@ -19011,6 +19312,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No alternator physical terminals or part evidence.",
           "evidence_locator": "printed p86 O86-01"
+        },
+        {
+          "source_page": 87,
+          "source_revision": "TP3904202-P087-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C2:13 only; no starter/generator D+ or amplifier routes, alternator terminal hardware.",
+          "evidence_locator": "printed p87 C2 panel"
         }
       ]
     },
@@ -19476,6 +19784,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "3/5+3/6 combined turn/hazard controls; no 3/2/beam 56 contact matrix or16/1:6.",
           "evidence_locator": "printed p86 O86-03"
+        },
+        {
+          "source_page": 87,
+          "source_revision": "TP3904202-P087-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Combined 3/5+3/6 turn/hazard terminal list only; no headlamp 3/2 or 16/1:6 or 56a/56b switch-state matrix.",
+          "evidence_locator": "printed p87 3/5+3/6 panel"
         }
       ]
     },
@@ -20306,6 +20621,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Ground locations and branches only; no measured shared impedance or correlation with fan/pump disturbance.",
           "evidence_locator": "printed p86 O86-05–08"
+        },
+        {
+          "source_page": 87,
+          "source_revision": "TP3904202-P087-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Ground points and turn lamp returns visually corroborated; no new common conductor impedance, correlated disturbance, safe inputs or independent headlamp segment verification.",
+          "evidence_locator": "printed p87 31/1,31/2,31/10,31/31 panels"
         }
       ]
     },
@@ -20775,6 +21097,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Turn flasher and turn lamp variants not actual installed headlamp connector/relay parts.",
           "evidence_locator": "printed p86 O86-04,O86-06–07"
+        },
+        {
+          "source_page": 87,
+          "source_revision": "TP3904202-P087-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Turn/hazard switch and connector views not evidence of installed headlamp relay, switch orientation, part numbers or high-beam wiring.",
+          "evidence_locator": "printed p87 3/5+3/6, C2,C3 and front lamp panels"
         }
       ],
       "owner_annotations": [
@@ -21224,6 +21553,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "15I turn feed not regional automatic low beam, no 3/2 state matrix/16/1:6 path.",
           "evidence_locator": "printed p86 O86-02–03"
+        },
+        {
+          "source_page": 87,
+          "source_revision": "TP3904202-P087-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Combined 3/5+3/6 turn/hazard terminal list only; no headlamp 3/2 or 16/1:6 or 56a/56b switch-state matrix.",
+          "evidence_locator": "printed p87 3/5+3/6 panel"
         }
       ]
     },
@@ -21934,6 +22270,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Turn/hazard terminals not UK 3/2/56b low-beam route or matrix.",
           "evidence_locator": "printed p86 O86-03"
+        },
+        {
+          "source_page": 87,
+          "source_revision": "TP3904202-P087-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Combined 3/5+3/6 turn/hazard terminal list only; no headlamp 3/2 or 16/1:6 or 56a/56b switch-state matrix.",
+          "evidence_locator": "printed p87 3/5+3/6 panel"
         }
       ],
       "owner_annotations": [
@@ -23216,6 +23559,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Combined 3/5+3/6 directional controls, no 56a high-beam load/2/50 comparison.",
           "evidence_locator": "printed p86 O86-03"
+        },
+        {
+          "source_page": 87,
+          "source_revision": "TP3904202-P087-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No 56a high-beam load/coil path, 2/37 state, stalk rating or lamp monitor behavior shown in turn illustration.",
+          "evidence_locator": "printed p87 3/5+3/6 panel"
         }
       ],
       "owner_annotations": [
@@ -23400,6 +23750,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No 3/2:5 or16/1:6 bridge continuity/full beam matrix.",
           "evidence_locator": "printed p86 O86-03"
+        },
+        {
+          "source_page": 87,
+          "source_revision": "TP3904202-P087-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Combined 3/5+3/6 turn/hazard terminal list only; no headlamp 3/2 or 16/1:6 or 56a/56b switch-state matrix.",
+          "evidence_locator": "printed p87 3/5+3/6 panel"
         }
       ],
       "owner_annotations": [
@@ -23583,6 +23940,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Front turn lamp variant ground2/3 not headlamp ground assignment or F17/monitor evidence.",
           "evidence_locator": "printed p86 O86-06–07"
+        },
+        {
+          "source_page": 87,
+          "source_revision": "TP3904202-P087-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Turn lamp ground pin variants separate from headlamp three/four-terminal assemblies; no F17 tap or monitor threshold.",
+          "evidence_locator": "printed p87 10/13,10/14 panels"
         }
       ],
       "owner_annotations": [
@@ -23766,6 +24130,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Turn lamp pin variants not actual installed USA headlamp/stalk/relay part.",
           "evidence_locator": "printed p86 O86-06–07"
+        },
+        {
+          "source_page": 87,
+          "source_revision": "TP3904202-P087-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Turn/hazard switch and connector views not evidence of installed headlamp relay, switch orientation, part numbers or high-beam wiring.",
+          "evidence_locator": "printed p87 3/5+3/6, C2,C3 and front lamp panels"
         }
       ],
       "owner_annotations": [
@@ -23937,6 +24308,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "15I turn supply not Canadian switch0 automatic low-beam state.",
           "evidence_locator": "printed p86 O86-02–03"
+        },
+        {
+          "source_page": 87,
+          "source_revision": "TP3904202-P087-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Combined 3/5+3/6 turn/hazard terminal list only; no headlamp 3/2 or 16/1:6 or 56a/56b switch-state matrix.",
+          "evidence_locator": "printed p87 3/5+3/6 panel"
         }
       ],
       "owner_annotations": [
@@ -24135,6 +24513,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "2/36 flasher not 2/37 headlamp coil or stalk load rating.",
           "evidence_locator": "printed p86 O86-03–04"
+        },
+        {
+          "source_page": 87,
+          "source_revision": "TP3904202-P087-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No 56a high-beam load/coil path, 2/37 state, stalk rating or lamp monitor behavior shown in turn illustration.",
+          "evidence_locator": "printed p87 3/5+3/6 panel"
         }
       ],
       "owner_annotations": [
@@ -24338,6 +24723,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No independent p56 segment audit or safe electrical design.",
           "evidence_locator": "printed p86 full drawing"
+        },
+        {
+          "source_page": 87,
+          "source_revision": "TP3904202-P087-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Ground points and turn lamp returns visually corroborated; no new common conductor impedance, correlated disturbance, safe inputs or independent headlamp segment verification.",
+          "evidence_locator": "printed p87 31/1,31/2,31/10,31/31 panels"
         }
       ]
     },
@@ -24502,6 +24894,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Combined turn/hazard switch schematic not actual Canada light switch housing/part.",
           "evidence_locator": "printed p86 O86-03"
+        },
+        {
+          "source_page": 87,
+          "source_revision": "TP3904202-P087-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Turn/hazard switch and connector views not evidence of installed headlamp relay, switch orientation, part numbers or high-beam wiring.",
+          "evidence_locator": "printed p87 3/5+3/6, C2,C3 and front lamp panels"
         }
       ],
       "owner_annotations": [
@@ -25301,6 +25700,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Sedan turn lamp :3 GN/BL-GN not tail R/BN-W versus R-W conflict.",
           "evidence_locator": "printed p86 O86-08"
+        },
+        {
+          "source_page": 87,
+          "source_revision": "TP3904202-P087-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Rear turn feeds GN/BL-GN only, not position lamp R/BN-W or R-W supply conflict.",
+          "evidence_locator": "printed p87 rear carrier,C1 panels"
         }
       ]
     },
@@ -25814,6 +26220,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Turn lamp body alternatives not actual C22/C25 tail/plate carrier orientation.",
           "evidence_locator": "printed p86 O86-08"
+        },
+        {
+          "source_page": 87,
+          "source_revision": "TP3904202-P087-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Rear turn carriers and body points depicted, no target actual body, C22/C25 or position/plate lamp continuity evidence.",
+          "evidence_locator": "printed p87 rear carrier,C1,ground panels"
         }
       ]
     },
@@ -25907,6 +26320,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Turn lamp 2/3 parenthetical variants, not same component as front position lamp; no actual fitted hardware.",
           "evidence_locator": "printed p86 O86-06–07"
+        },
+        {
+          "source_page": 87,
+          "source_revision": "TP3904202-P087-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "USA/CDN B230FT turn pin reversal explicit, separate from 10/11 and10/12 position-lamp pin evidence; actual fitted hardware unverified.",
+          "evidence_locator": "printed p87 10/13,10/14 panels"
         }
       ]
     },
@@ -26101,6 +26521,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No F25, D5 or C1:26/27 or Canadian auto light switch matrix.",
           "evidence_locator": "printed p86 O86-01–03,O86-08"
+        },
+        {
+          "source_page": 87,
+          "source_revision": "TP3904202-P087-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C1:7/8 only; no C1:26/27, D5 or F25/3/2 Canada contact matrix.",
+          "evidence_locator": "printed p87 C1 panel"
         }
       ]
     },
@@ -26393,6 +26820,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Rear turn schematic not North American tail/plate C22/C25 physical evidence.",
           "evidence_locator": "printed p86 O86-08"
+        },
+        {
+          "source_page": 87,
+          "source_revision": "TP3904202-P087-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Rear turn carriers and body points depicted, no target actual body, C22/C25 or position/plate lamp continuity evidence.",
+          "evidence_locator": "printed p87 rear carrier,C1,ground panels"
         }
       ]
     },
@@ -26966,6 +27400,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No brake C1:28,F4,D5 or additional brake lamp/towing proof.",
           "evidence_locator": "printed p86 O86-08"
+        },
+        {
+          "source_page": 87,
+          "source_revision": "TP3904202-P087-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C1:7/8 only; no C1:28/D5, F4, brake towing or extra lamp path.",
+          "evidence_locator": "printed p87 C1 panel"
         }
       ]
     },
@@ -27213,6 +27654,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Rear turn feed GN/BL-GN distinct from reverse SB feed/F12/15R; no D5:8.",
           "evidence_locator": "printed p86 O86-08"
+        },
+        {
+          "source_page": 87,
+          "source_revision": "TP3904202-P087-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C1:7/8 only; no reverse switch F12 or optional D5:8 path.",
+          "evidence_locator": "printed p87 C1 panel"
         }
       ],
       "thematic_cross_audits": [
@@ -27740,6 +28188,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No F5 interior lamp or primer pump loaded voltage drop.",
           "evidence_locator": "printed p86 O86-08"
+        },
+        {
+          "source_page": 87,
+          "source_revision": "TP3904202-P087-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Rear body points shown for turn lamps; no F5, interior/trunk light current or primer pump common conductor proof.",
+          "evidence_locator": "printed p87 rear carrier and ground panels"
         }
       ]
     },
@@ -27990,6 +28445,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No F5 trunk lamp current or actual pump voltage/ground impedance.",
           "evidence_locator": "printed p86 O86-08"
+        },
+        {
+          "source_page": 87,
+          "source_revision": "TP3904202-P087-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Rear body points shown for turn lamps; no F5, interior/trunk light current or primer pump common conductor proof.",
+          "evidence_locator": "printed p87 rear carrier and ground panels"
         }
       ]
     },
@@ -28239,6 +28701,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "2/36 flasher distinct from 2/2,2/34,2/49; no fog relay identity evidence.",
           "evidence_locator": "printed p86 O86-04"
+        },
+        {
+          "source_page": 87,
+          "source_revision": "TP3904202-P087-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Only 2/36 flasher highlighted; no 2/2,2/34 or2/49 fog relay identification.",
+          "evidence_locator": "printed p87 distribution panel"
         }
       ]
     },
@@ -28332,6 +28801,13 @@
           "rationale": "3/7:3 SB ground reference explicitly appears in turn/hazard assembly31 return path; optional 3/59:3 dashed reference retained. No inference of full fog-switch matrix, actual switch series ground continuity or resolution of p78/p79 terminal6 discrepancy.",
           "evidence_locator": "printed p86 O86-05",
           "origin_review_commit": "0c39ea1c0d7124d9cfbacc7e5821753b1d0d0ff3"
+        },
+        {
+          "source_page": 87,
+          "source_revision": "TP3904202-P087-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "3/5+3/6 shown, not 3/7 fog switch terminal6 color or full matrix.",
+          "evidence_locator": "printed p87 switch panel"
         }
       ]
     },
@@ -28425,6 +28901,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Turn/hazard F2/F9 not fog F7/F22 load/timing or actual rating.",
           "evidence_locator": "printed p86 O86-01–02"
+        },
+        {
+          "source_page": 87,
+          "source_revision": "TP3904202-P087-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "F2/F9 highlighted; no F7/F22 fog load/control taps, ratings or timing.",
+          "evidence_locator": "printed p87 distribution panel"
         }
       ]
     },
@@ -28525,6 +29008,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "3/7:3 ground reference but no fog C1:15,C2:8,C3:13,D5:2 path or 10/89 indicator.",
           "evidence_locator": "printed p86 O86-05–08"
+        },
+        {
+          "source_page": 87,
+          "source_revision": "TP3904202-P087-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Turn C1:7/8,C2:13,C3:3/32 not fog C1:15,C2:8,C3:13,D5:2; ground locations alone do not establish fog fitment.",
+          "evidence_locator": "printed p87 connector/rear panels"
         }
       ]
     },
@@ -28607,6 +29097,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Turn/hazard assembly terminals not 3/2 duplicate4/:2 light switch label conflict.",
           "evidence_locator": "printed p86 O86-03"
+        },
+        {
+          "source_page": 87,
+          "source_revision": "TP3904202-P087-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "3/5+3/6 terminal list, no 3/2 duplicate4 or terminal2 evidence.",
+          "evidence_locator": "printed p87 switch panel"
         }
       ]
     },
@@ -28691,6 +29188,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "2/36 function schematic not physical slot2/49 vs 2/23.",
           "evidence_locator": "printed p86 O86-04"
+        },
+        {
+          "source_page": 87,
+          "source_revision": "TP3904202-P087-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Highlighted relay 2/36 not 2/49 or M-slot verification.",
+          "evidence_locator": "printed p87 distribution panel"
         }
       ]
     },
@@ -28765,6 +29269,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Turn lamp pin variants distinct from front foglamp 1/2 vs3/4.",
           "evidence_locator": "printed p86 O86-06–07"
+        },
+        {
+          "source_page": 87,
+          "source_revision": "TP3904202-P087-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "10/13 and10/14 turn lamps not 10/5 and10/6 foglamp pin variants; no actual fitment.",
+          "evidence_locator": "printed p87 front lamp panels"
         }
       ]
     },
@@ -28842,6 +29353,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "F2/F9 turn/hazard supplies, no F18/F25 foglight state matrix.",
           "evidence_locator": "printed p86 O86-01–04"
+        },
+        {
+          "source_page": 87,
+          "source_revision": "TP3904202-P087-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No F18/F25/2/2/3/7 foglight paths or contact matrix.",
+          "evidence_locator": "printed p87 distribution/switch panels"
         }
       ]
     },
@@ -28918,6 +29436,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "USA/CDN B230FT footnote limited to turn lamp aliases; no Korean/Overseas foglight scope.",
           "evidence_locator": "printed p86 O86-06–07"
+        },
+        {
+          "source_page": 87,
+          "source_revision": "TP3904202-P087-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "EU/OS qualifier applies to turn panels only; no country enumeration for p80 or 2/2 fog fitment evidence.",
+          "evidence_locator": "printed p87 EU/OS front/repeater panels"
         }
       ]
     },
@@ -28989,6 +29514,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "3/5+3/6 combined turn assembly, no 56a BL vs BL-W beam label.",
           "evidence_locator": "printed p86 O86-03"
+        },
+        {
+          "source_page": 87,
+          "source_revision": "TP3904202-P087-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "3/5+3/6 turn aliases do not include 56a/2; BL versus BL-W headlamp conflict untouched.",
+          "evidence_locator": "printed p87 switch panel"
         }
       ]
     },
@@ -29065,6 +29597,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Rear turn GN/BL-GN, not foglamp GR lead multiplicity.",
           "evidence_locator": "printed p86 O86-08"
+        },
+        {
+          "source_page": 87,
+          "source_revision": "TP3904202-P087-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Rear turn 10/47 and10/54 GN/BL-GN, not fog 10/46 and10/53 GR lead counts; no fog option resolution.",
+          "evidence_locator": "printed p87 rear carrier panels"
         }
       ]
     },
@@ -29129,6 +29668,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No F19/2/2 front foglamp coil/left low beam tap evidence.",
           "evidence_locator": "printed p86 O86-01–04"
+        },
+        {
+          "source_page": 87,
+          "source_revision": "TP3904202-P087-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Only F2/F9 marked; no F19 printed2/3 or low-beam gating/safe electrical behavior.",
+          "evidence_locator": "printed p87 distribution panel"
         }
       ]
     },
@@ -29188,6 +29734,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "2/36 flasher contact distinct from 2/2 87a vs87 symbol conflict.",
           "evidence_locator": "printed p86 O86-04"
+        },
+        {
+          "source_page": 87,
+          "source_revision": "TP3904202-P087-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No 2/2 movable contact or fog state depiction.",
+          "evidence_locator": "printed p87 2/36 distribution panel"
         }
       ]
     },
@@ -29241,6 +29794,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No 3/5:56a BL/BL-W physical label.",
           "evidence_locator": "printed p86 O86-03"
+        },
+        {
+          "source_page": 87,
+          "source_revision": "TP3904202-P087-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "3/5+3/6 turn aliases do not include 56a/2; BL versus BL-W headlamp conflict untouched.",
+          "evidence_locator": "printed p87 switch panel"
         }
       ]
     },
@@ -29291,6 +29851,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "3/7:3 ground reference only; no F25 or 2/37:86 rear-fog supply or switch hardware.",
           "evidence_locator": "printed p86 O86-05"
+        },
+        {
+          "source_page": 87,
+          "source_revision": "TP3904202-P087-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No F25 rear-only feed or 3/7 switch hardware.",
+          "evidence_locator": "printed p87 distribution/switch panel"
         }
       ]
     },
@@ -29330,6 +29897,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Turn lamp 10/54 and10/47 branches distinct from foglamp GR lead-count conflict.",
           "evidence_locator": "printed p86 O86-08"
+        },
+        {
+          "source_page": 87,
+          "source_revision": "TP3904202-P087-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Rear turn 10/47 and10/54 GN/BL-GN, not fog 10/46 and10/53 GR lead counts; no fog option resolution.",
+          "evidence_locator": "printed p87 rear carrier panels"
         }
       ]
     },
@@ -29360,7 +29934,16 @@
         "FINAL_TOPOLOGY"
       ],
       "requirement": "Preserve source wording and dedicated functional context. Cross-check p87 physical aliases and actual relay slot/part, load/frequency/duty cycle, internal flasher behavior; no conventional relay coil substitution or actual hardware approval.",
-      "reviews": []
+      "reviews": [
+        {
+          "source_page": 87,
+          "source_revision": "TP3904202-P087-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "p87 physical 2/36 aliases explicitly 2/31 SB,3/49a Y,4/49 W confirm p86; dedicated flasher function corroborated, p7 slot G raw Headlight flasher discrepancy retained; actual slot/part, frequency, duty, load and internals remain unverified.",
+          "evidence_locator": "p87 2/36 distribution panel",
+          "origin_review_commit": "590258ac342279c64339b6e4239995a8e915b5f3"
+        }
+      ]
     },
     {
       "id": "P086-D02",
@@ -29394,7 +29977,16 @@
         "FINAL_TOPOLOGY"
       ],
       "requirement": "Verify actual fuse ports/bridges, switch matrix and optional shift-lock/2/6 routes separately; no color-only node merge, series fuse inference or engine-stall claim. No safe live input approval.",
-      "reviews": []
+      "reviews": [
+        {
+          "source_page": 87,
+          "source_revision": "TP3904202-P087-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "p87 11/2 and11/9 physical highlights; combined switch aliases 6(30) R,9(15) BL-GN,4(R) BL-GN,5(L) GN,3(49a) Y,8(49) W,10(31) SB distinguish same-color input and output. No supply bridge continuity, contact matrix or shift-lock/2/6 evidence.",
+          "evidence_locator": "p87 distribution and 3/5+3/6 panel",
+          "origin_review_commit": "590258ac342279c64339b6e4239995a8e915b5f3"
+        }
+      ]
     },
     {
       "id": "P086-D03",
@@ -29429,6 +30021,73 @@
         "FINAL_TOPOLOGY"
       ],
       "requirement": "Resolve exact fitted switch ground routing, side repeater scope and connector/terminal mapping; retain body/market alternatives, no installed continuity or common ground impedance inference.",
+      "reviews": [
+        {
+          "source_page": 87,
+          "source_revision": "TP3904202-P087-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "p87 EU/OS 10/15 and10/16 repeater labels and SB leads to31/2 and31/10; explicit USA/CDN B230FT front-lamp pin reversals, body-specific rear grounds, sedan :3/:5. No 3/59:3 or3/7:3 reference routing shown, actual options and continuity unverified.",
+          "evidence_locator": "p87 front/repeater/rear panels",
+          "origin_review_commit": "590258ac342279c64339b6e4239995a8e915b5f3"
+        }
+      ]
+    },
+    {
+      "id": "P087-D01",
+      "origin_page": 87,
+      "issue": "C1:7 and C2:13 illustrated GN lead multiplicity, C3:3/32 same-color distinct cavities, actual splice location and connector mating orientation",
+      "status": "PARTIAL",
+      "trigger_pages": [
+        88,
+        136,
+        137,
+        148,
+        150
+      ],
+      "watch_terms": [
+        "C1:7",
+        "C2:13",
+        "C3:3",
+        "C3:32"
+      ],
+      "external_triggers": [
+        "OEM_PARTS",
+        "BENCH",
+        "VEHICLE",
+        "FINAL_TOPOLOGY"
+      ],
+      "requirement": "Preserve depicted lead counts and distinct cavities; confirm installed harness branching and continuity without inferring splice geometry or safe probing from illustration.",
+      "reviews": []
+    },
+    {
+      "id": "P087-D02",
+      "origin_page": 87,
+      "issue": "15/1 repeated dashed location references, actual physical distribution unit/branch arrangement and F2/F9 rail/socket geometry",
+      "status": "OPEN",
+      "trigger_pages": [
+        88,
+        128,
+        130,
+        131,
+        136,
+        137,
+        148,
+        150
+      ],
+      "watch_terms": [
+        "15/1",
+        "15/2",
+        "31/31",
+        "11/2",
+        "11/9"
+      ],
+      "external_triggers": [
+        "OEM_PARTS",
+        "BENCH",
+        "VEHICLE",
+        "FINAL_TOPOLOGY"
+      ],
+      "requirement": "Distinguish location leaders from electrical paths; do not infer multiple distribution units, installed tap continuity or fuse rating without separate source/measurement.",
       "reviews": []
     }
   ],
