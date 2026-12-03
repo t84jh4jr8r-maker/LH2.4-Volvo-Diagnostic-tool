@@ -442,6 +442,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Red/black qualitative state drawing supplies no numeric voltage or electrical thresholds.",
           "evidence_locator": "printed p98 original circuit and limited identity lookahead; P002-D01 comparison"
+        },
+        {
+          "source_page": 100,
+          "source_revision": "TP3904202-P100-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Red voltage overlay is qualitative; no new numeric limit.",
+          "evidence_locator": "p100 original schematic; P002-D01 comparison"
         }
       ]
     },
@@ -479,6 +486,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Door lock endpoints do not establish full p138 circuit.",
           "evidence_locator": "printed p18 connector tables"
+        },
+        {
+          "source_page": 100,
+          "source_revision": "TP3904202-P100-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "p100 O100-05/07 adds document-level 2/7 central locking and door actuator preparation wiring; p2 example not full installed circuit; no actual relay timing or fitment.",
+          "evidence_locator": "p100 O100-01–08 and enlarged original; P002-D02 comparison",
+          "origin_review_commit": "8840f6033ae445343a5ff8b2ee1581c085fcd131"
         }
       ]
     },
@@ -1014,6 +1029,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No shield termination; 31/2 and SRS case ground not shield evidence.",
           "evidence_locator": "printed p99 original 6x physical panels; P002-D03 comparison"
+        },
+        {
+          "source_page": 100,
+          "source_revision": "TP3904202-P100-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Ground references shown but no shield conductors or shield termination.",
+          "evidence_locator": "p100 original schematic; P002-D03 comparison"
         }
       ]
     },
@@ -1051,6 +1073,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Not the p139 physical circuit example.",
           "evidence_locator": "printed p18 connector tables"
+        },
+        {
+          "source_page": 100,
+          "source_revision": "TP3904202-P100-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Circuit schematic only, no physical central locking location or harness geometry.",
+          "evidence_locator": "p100 original schematic; P003-D01 comparison"
         }
       ]
     },
@@ -2654,6 +2683,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "F12/F13 positions only; no rating or installed fuse.",
           "evidence_locator": "printed p99 original 6x physical panels; P005-D01 comparison"
+        },
+        {
+          "source_page": 100,
+          "source_revision": "TP3904202-P100-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "F2/F5/F12 present, no printed rating or actual installed fuse.",
+          "evidence_locator": "p100 original schematic; P005-D01 comparison"
         }
       ]
     },
@@ -3077,6 +3113,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No load route, current or upper/lower tap evidence.",
           "evidence_locator": "printed p99 original 6x physical panels; P005-D02 comparison"
+        },
+        {
+          "source_page": 100,
+          "source_revision": "TP3904202-P100-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "p100 O100-01/02 shows F2 supply to locking relay and D3 and F5 to D3, F12 switched branch via15/9. These are document load associations, not measured current, rating or physical tap.",
+          "evidence_locator": "p100 O100-01–08 and enlarged original; P005-D02 comparison",
+          "origin_review_commit": "6af3abc1344117adf1e43d558d8916b4dab9c277"
         }
       ]
     },
@@ -3618,6 +3662,13 @@
           "rationale": "3/1 round contact face explicitly identifies 15R BL-R; no contact resistance, full matrix or crank voltage.",
           "evidence_locator": "p99 original 6x physical panels; P006-D01 comparison",
           "origin_review_commit": "4317ae734f4f262ebd771732e9a0427d701e4e04"
+        },
+        {
+          "source_page": 100,
+          "source_revision": "TP3904202-P100-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "50 and15R paths shown without resistance, threshold, key-state matrix or crank transient measurement.",
+          "evidence_locator": "p100 original schematic; P006-D01 comparison"
         }
       ]
     },
@@ -4119,6 +4170,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No installed part numbers or actual orientation.",
           "evidence_locator": "printed p99 original 6x physical panels; P006-D03 comparison"
+        },
+        {
+          "source_page": 100,
+          "source_revision": "TP3904202-P100-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No installed ignition/relay hardware, part numbers or viewing side.",
+          "evidence_locator": "p100 original schematic; P006-D03 comparison"
         }
       ]
     },
@@ -4227,6 +4285,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No AW inhibitor, starter50 or crank request/rotation relationship shown.",
           "evidence_locator": "printed p88 physical circuit; P006-D05 comparison"
+        },
+        {
+          "source_page": 100,
+          "source_revision": "TP3904202-P100-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "p100 O100-06 independently depicts terminal50 and conditional C166/3/40 start-side path; 15R branch separately drawn. Confirms no new direct RUN interruption claim; no fitted contact state or rotation measurement.",
+          "evidence_locator": "p100 O100-01–08 and enlarged original; P006-D05 comparison",
+          "origin_review_commit": "8ea248f19921488cd9455c88b802d04123db5f00"
         }
       ],
       "thematic_cross_audits": [
@@ -4572,6 +4638,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No relay contact or part/socket data in p98; index heater timer relay identity not relay pin evidence.",
           "evidence_locator": "printed p98 original circuit and limited identity lookahead; P007-D01 comparison"
+        },
+        {
+          "source_page": 100,
+          "source_revision": "TP3904202-P100-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "2/7 schematic terminals only; no fitted relay part or socket geometry.",
+          "evidence_locator": "p100 original schematic; P007-D01 comparison"
         }
       ]
     },
@@ -5386,6 +5459,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No market/body harness selection.",
           "evidence_locator": "printed p99 original 6x physical panels; P008-D01 comparison"
+        },
+        {
+          "source_page": 100,
+          "source_revision": "TP3904202-P100-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Sedan/estate alternatives do not establish target fitted body/market harness.",
+          "evidence_locator": "p100 original schematic; P008-D01 comparison"
         }
       ]
     },
@@ -5878,6 +5958,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No wire gauge, shielding or exact routing.",
           "evidence_locator": "printed p99 original 6x physical panels; P008-D02 comparison"
+        },
+        {
+          "source_page": 100,
+          "source_revision": "TP3904202-P100-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No cable bundle dimensions, gauge, shield or physical route.",
+          "evidence_locator": "p100 original schematic; P008-D02 comparison"
         }
       ]
     },
@@ -6207,6 +6294,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C1:19/20 physical labels without stated viewing side or actual continuity.",
           "evidence_locator": "printed p95 physical illustrations; P009-D01 comparison"
+        },
+        {
+          "source_page": 100,
+          "source_revision": "TP3904202-P100-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C1 schematic numbered paths only, not physical fitment or viewing side.",
+          "evidence_locator": "p100 original schematic; P009-D01 comparison"
         }
       ]
     },
@@ -6461,6 +6555,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C1:19/20 shown; no evidence of actual dash-row population.",
           "evidence_locator": "printed p95 physical illustrations; P009-D02 comparison"
+        },
+        {
+          "source_page": 100,
+          "source_revision": "TP3904202-P100-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No evidence establishing any unlisted cavity vacant.",
+          "evidence_locator": "p100 original schematic; P009-D02 comparison"
         }
       ]
     },
@@ -6756,6 +6857,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C1:19/20 tailgate motor only, not sender or pump9/16/17.",
           "evidence_locator": "printed p95 physical illustrations; P009-D03 comparison"
+        },
+        {
+          "source_page": 100,
+          "source_revision": "TP3904202-P100-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C1:9/16/17 and pump/sender path absent.",
+          "evidence_locator": "p100 original schematic; P009-D03 comparison"
         }
       ],
       "thematic_cross_audits": [
@@ -7043,6 +7151,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C1:19/20, not speed sensor11/12.",
           "evidence_locator": "printed p95 physical illustrations; P009-D04 comparison"
+        },
+        {
+          "source_page": 100,
+          "source_revision": "TP3904202-P100-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C1:11/12 and speed sensor absent.",
+          "evidence_locator": "p100 original schematic; P009-D04 comparison"
         }
       ],
       "thematic_cross_audits": [
@@ -7600,6 +7715,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No C1:24 or 31/6.",
           "evidence_locator": "printed p99 original 6x physical panels; P009-D05 comparison"
+        },
+        {
+          "source_page": 100,
+          "source_revision": "TP3904202-P100-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C1:24 and31/6 not shown.",
+          "evidence_locator": "p100 original schematic; P009-D05 comparison"
         }
       ],
       "thematic_cross_audits": [
@@ -7946,6 +8068,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Index heater switch names not C1 heater/window load terminal/current evidence.",
           "evidence_locator": "printed p98 original circuit and limited identity lookahead; P009-D06 comparison"
+        },
+        {
+          "source_page": 100,
+          "source_revision": "TP3904202-P100-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C1:10/50/51/53 and heater path absent.",
+          "evidence_locator": "p100 original schematic; P009-D06 comparison"
         }
       ]
     },
@@ -8242,6 +8371,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C1:19/20 not multifunction29/35/36/38/41.",
           "evidence_locator": "printed p95 physical illustrations; P009-D07 comparison"
+        },
+        {
+          "source_page": 100,
+          "source_revision": "TP3904202-P100-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "p100 O100-07 confirms C1:38 R-W and41 BL-R central locking branches with actuator alternatives; no additional pin29/35/36 mapping.",
+          "evidence_locator": "p100 O100-01–08 and enlarged original; P009-D07 comparison",
+          "origin_review_commit": "f08de280b1cbf65a184f86f1a4521845e118170e"
         }
       ]
     },
@@ -8526,6 +8663,14 @@
           "rationale": "p95 C1 connector illustration labels19 OR and20 Y-W, corroborating p9 table and p94 estate motor paths. Physical viewing side, fitted continuity, voltage and loading unverified.",
           "evidence_locator": "p95 C1 panel",
           "origin_review_commit": "a9ec7239f4da1cf5f320af63da4bcfaa1a69df33"
+        },
+        {
+          "source_page": 100,
+          "source_revision": "TP3904202-P100-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "p100 C1:7 GN,8 BL-GN,30 BN-SB,31 BN-OR,38 R-W,41 BL-R endpoints corroborate p9 documentary entries; actual voltage/loading and continuity remain unknown.",
+          "evidence_locator": "p100 O100-01–08 and enlarged original; P009-D08 comparison",
+          "origin_review_commit": "f08de280b1cbf65a184f86f1a4521845e118170e"
         }
       ]
     },
@@ -8941,6 +9086,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C2 perspective lacks actual mating side and profile caption.",
           "evidence_locator": "printed p99 original 6x physical panels; P010-D01 comparison"
+        },
+        {
+          "source_page": 100,
+          "source_revision": "TP3904202-P100-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C2 shared prep pins only; no physical viewing side or fitted engine selection.",
+          "evidence_locator": "p100 original schematic; P010-D01 comparison"
         }
       ]
     },
@@ -9361,6 +9513,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C2:10 and C3:7 absent.",
           "evidence_locator": "printed p99 original 6x physical panels; P004-D06 comparison"
+        },
+        {
+          "source_page": 100,
+          "source_revision": "TP3904202-P100-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C2:10 and C3:7 absent.",
+          "evidence_locator": "p100 original schematic; P004-D06 comparison"
         }
       ],
       "thematic_cross_audits": [
@@ -9783,6 +9942,13 @@
           "rationale": "C2:25 raw GN-R (GN-W) conflicts with p98 GN-GR (GN-W); same p99 LH4/23:12 and C3:6 show GN-GR. C2:9 not shown; retain conflict, do not normalize.",
           "evidence_locator": "p99 original 6x physical panels; P011-D01 comparison",
           "origin_review_commit": "ae3a5adbf96a8d14ea98a7cd41cb4537bf731a15"
+        },
+        {
+          "source_page": 100,
+          "source_revision": "TP3904202-P100-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C2:9/25 absent, no BN/GN color issue evidence.",
+          "evidence_locator": "p100 original schematic; P011-D01 comparison"
         }
       ]
     },
@@ -10203,6 +10369,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C2:20/21 absent.",
           "evidence_locator": "printed p99 original 6x physical panels; P011-D02 comparison"
+        },
+        {
+          "source_page": 100,
+          "source_revision": "TP3904202-P100-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C2:20/21 absent.",
+          "evidence_locator": "p100 original schematic; P011-D02 comparison"
         }
       ],
       "thematic_cross_audits": [
@@ -10635,6 +10808,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No starter, generator or amplifier route.",
           "evidence_locator": "printed p99 original 6x physical panels; P011-D03 comparison"
+        },
+        {
+          "source_page": 100,
+          "source_revision": "TP3904202-P100-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "p100 O100-06 C2:1 BL-GN and C51:5 start-side terminal50 path corroborates starter candidate; no D+ or amplifier route, physical contact or actual signal behavior.",
+          "evidence_locator": "p100 O100-01–08 and enlarged original; P011-D03 comparison",
+          "origin_review_commit": "78687a1517cc13df518b3e6887065269978dca52"
         }
       ],
       "thematic_cross_audits": [
@@ -11060,6 +11241,13 @@
           "rationale": "C2:12 BL-P,23 BL-W,25 GN-R (GN-W),28 BL; physical OBD A/B assembly and EZK1 Y-R support p98. No C2:11 shown, no socket mapping change; GN-R conflict separate.",
           "evidence_locator": "p99 original 6x physical panels; P011-D04 comparison",
           "origin_review_commit": "ae3a5adbf96a8d14ea98a7cd41cb4537bf731a15"
+        },
+        {
+          "source_page": 100,
+          "source_revision": "TP3904202-P100-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No OBD A/B or ICM path.",
+          "evidence_locator": "p100 original schematic; P011-D04 comparison"
         }
       ],
       "thematic_cross_audits": [
@@ -11488,6 +11676,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C2:32/33 absent.",
           "evidence_locator": "printed p99 original 6x physical panels; P011-D05 comparison"
+        },
+        {
+          "source_page": 100,
+          "source_revision": "TP3904202-P100-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C2:32/33 absent.",
+          "evidence_locator": "p100 original schematic; P011-D05 comparison"
         }
       ]
     },
@@ -11880,6 +12075,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No actual C2 mating side, fitment or continuity.",
           "evidence_locator": "printed p99 original 6x physical panels; P011-D06 comparison"
+        },
+        {
+          "source_page": 100,
+          "source_revision": "TP3904202-P100-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C2 schematic only, actual viewing side and continuity absent.",
+          "evidence_locator": "p100 original schematic; P011-D06 comparison"
         }
       ]
     },
@@ -12258,6 +12460,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C3:7/9 absent; no RSR evidence.",
           "evidence_locator": "printed p99 original 6x physical panels; P012-D01 comparison"
+        },
+        {
+          "source_page": 100,
+          "source_revision": "TP3904202-P100-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C3:7/9 and RSR absent.",
+          "evidence_locator": "p100 original schematic; P012-D01 comparison"
         }
       ],
       "thematic_cross_audits": [
@@ -12641,6 +12850,13 @@
           "rationale": "C3:6 GN-GR and24 GN-W printed, LH4/23:12 GN-GR (GN-W); corroborates distinct p98 branches. Regina 4/25 excluded. No coil15 or LH30 evidence.",
           "evidence_locator": "p99 original 6x physical panels; P012-D02 comparison",
           "origin_review_commit": "d23aa9386f7cae6656b2bf997c3a8feebcf95a4b"
+        },
+        {
+          "source_page": 100,
+          "source_revision": "TP3904202-P100-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C3:6/24/5/7 and LH diagnostic/coil paths absent.",
+          "evidence_locator": "p100 original schematic; P012-D02 comparison"
         }
       ],
       "thematic_cross_audits": [
@@ -13041,6 +13257,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C3:12/30/15/17 absent.",
           "evidence_locator": "printed p99 original 6x physical panels; P012-D03 comparison"
+        },
+        {
+          "source_page": 100,
+          "source_revision": "TP3904202-P100-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "p100 O100-04 C3:30 BN-SB incoming and BL-SB outgoing to 3/32 and3/34; preserves side-specific color transition, no C3:12 or15/17 evidence.",
+          "evidence_locator": "p100 O100-01–08 and enlarged original; P012-D03 comparison",
+          "origin_review_commit": "7831fb392b2b3bcd083d00be1f21190f696f83b4"
         }
       ]
     },
@@ -13391,6 +13615,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No actual C3 orientation, continuity or electrical limits.",
           "evidence_locator": "printed p99 original 6x physical panels; P012-D04 comparison"
+        },
+        {
+          "source_page": 100,
+          "source_revision": "TP3904202-P100-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No physical C3 orientation, continuity or safe electrical limits.",
+          "evidence_locator": "p100 original schematic; P012-D04 comparison"
         }
       ]
     },
@@ -13796,6 +14027,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "LH diagnostic terminal12 only; no IAC, MAF or HO2S.",
           "evidence_locator": "printed p99 original 6x physical panels; P012-D05 comparison"
+        },
+        {
+          "source_page": 100,
+          "source_revision": "TP3904202-P100-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No LH, IAC, MAF or HO2S endpoints.",
+          "evidence_locator": "p100 original schematic; P012-D05 comparison"
         }
       ]
     },
@@ -13942,6 +14180,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C51:5 starter wire is distinct from ECT wires.",
           "evidence_locator": "printed p43 physical connector and location panels"
+        },
+        {
+          "source_page": 100,
+          "source_revision": "TP3904202-P100-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C51:5 only; no ECT or fuel/ignition C51:1/8/7 path.",
+          "evidence_locator": "p100 original schematic; P014-D01 comparison"
         }
       ],
       "thematic_cross_audits": [
@@ -14502,6 +14747,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No C51/C132 or EZK20/shield.",
           "evidence_locator": "printed p99 original 6x physical panels; P014-D02 comparison"
+        },
+        {
+          "source_page": 100,
+          "source_revision": "TP3904202-P100-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C51:5 start path, no EZK20 or C132 shield evidence.",
+          "evidence_locator": "p100 original schematic; P014-D02 comparison"
         }
       ]
     },
@@ -14949,6 +15201,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Source inspected; no evidence sufficient to establish the exact outstanding claim. Existing scope and physical-validation gate retained.",
           "evidence_locator": "printed p43 physical connector and location panels"
+        },
+        {
+          "source_page": 100,
+          "source_revision": "TP3904202-P100-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C51 schematic pin only, actual orientation/levels/continuity absent.",
+          "evidence_locator": "p100 original schematic; P014-D06 comparison"
         }
       ]
     },
@@ -15454,6 +15713,14 @@
           "rationale": "Shared C144(C143) 1 GN-R/2 W-SB and C150(C149) 3 GN-R/4 W-SB physical panels, C72–75 pin colors corroborated; C149 alternative and actual orientation remain open.",
           "evidence_locator": "printed p73 door connector panels",
           "origin_review_commit": "50b1453bb589774a47b67ba684fd6aa4f53b6888"
+        },
+        {
+          "source_page": 100,
+          "source_revision": "TP3904202-P100-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "p100 C144:13/14 and6/5, C143:6/5, C149/C150:2/1 central locking paths add schematic terminal associations, not physical viewing side or actual door connector orientation.",
+          "evidence_locator": "p100 O100-01–08 and enlarged original; P018-D01 comparison",
+          "origin_review_commit": "e067f4b933db11a9d9c0797aa0af35a40af4f6ae"
         }
       ]
     },
@@ -15508,6 +15775,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Warning lamp connections not window or power-mirror motor paths.",
           "evidence_locator": "printed p73 door connector panels"
+        },
+        {
+          "source_page": 100,
+          "source_revision": "TP3904202-P100-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Door lock paths only, no window or mirror power/ground.",
+          "evidence_locator": "p100 original schematic; P018-D02 comparison"
         }
       ]
     },
@@ -16102,6 +16376,14 @@
           "rationale": "31/2 body-edge location leader accompanies OBD assembly; no lug or individual RSR/fan/ABS ground mapping or impedance.",
           "evidence_locator": "p99 original 6x physical panels; P020-D01 comparison",
           "origin_review_commit": "8bc182ada7a1cc03af3848172330153033a46826"
+        },
+        {
+          "source_page": 100,
+          "source_revision": "TP3904202-P100-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "p100 O100-03 identifies separate front turn-lamp returns31/1 and31/2; 10/15 dashed joins31/2,10/16 dashed31/10; no RSR/fan/ABS actual conductor or impedance.",
+          "evidence_locator": "p100 O100-01–08 and enlarged original; P020-D01 comparison",
+          "origin_review_commit": "7a128c31a970e5a9b7cd91ed30e3442cb0a73a4b"
         }
       ]
     },
@@ -16479,6 +16761,14 @@
           "rationale": "p95 overview labels31/11 with leader to estate left rear side region; C22:6 SB and C25:2 SB physical panels corroborate p94 motor return. No enlarged 31/11 lug panel, no primer pump conductor or loaded drop proof.",
           "evidence_locator": "p95 rear estate overview and C22/C25 panels",
           "origin_review_commit": "93163cad8e4ea7d13e0aa6dc13a91601b69efb95"
+        },
+        {
+          "source_page": 100,
+          "source_revision": "TP3904202-P100-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "p100 O100-03/08 sedan carrier5 and3/78 return31/13 vs separate estate-style31/11 and31/12 returns; no primer-pump shared conductor or body selection proof.",
+          "evidence_locator": "p100 O100-01–08 and enlarged original; P020-D04 comparison",
+          "origin_review_commit": "7a128c31a970e5a9b7cd91ed30e3442cb0a73a4b"
         }
       ]
     },
@@ -16876,6 +17166,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "31/10 mentioned in separation/index context; p98 OBD return is31/2, not main pump common conductor evidence.",
           "evidence_locator": "printed p98 original circuit and limited identity lookahead; P021-D01 comparison"
+        },
+        {
+          "source_page": 100,
+          "source_revision": "TP3904202-P100-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "p100 O100-02 shows 31/31 rail to31/10 and D3:4 separately drawn to same31/10, relay2/7:2 via rail; no common physical impedance, LH pump measurements or load causality.",
+          "evidence_locator": "p100 O100-01–08 and enlarged original; P021-D01 comparison",
+          "origin_review_commit": "b1c233255d496a9178411b9002978b72e326f0d1"
         }
       ]
     },
@@ -17129,6 +17427,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Sedan rear lamp ground31/13 depicted; no new primer pump path or shared impedance.",
           "evidence_locator": "printed p87 31/13 and rear carrier panels"
+        },
+        {
+          "source_page": 100,
+          "source_revision": "TP3904202-P100-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "p100 sedan rear turn lamp returns and3/78 return to31/13; documentary common reference only, no actual primer pump conductor.",
+          "evidence_locator": "p100 O100-01–08 and enlarged original; P021-D03 comparison",
+          "origin_review_commit": "b1c233255d496a9178411b9002978b72e326f0d1"
         }
       ]
     },
@@ -17447,6 +17753,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "F12/F13 position only; no pump or fuse port.",
           "evidence_locator": "printed p99 original 6x physical panels; P022-D04 comparison"
+        },
+        {
+          "source_page": 100,
+          "source_revision": "TP3904202-P100-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "p100 O100-02 shows distinct F12 lower BL-R→15/9→D3 switched preparation feed; p98 upper bridge OBD depiction remains distinct. No F11 numbered tap or pump path.",
+          "evidence_locator": "p100 O100-01–08 and enlarged original; P022-D04 comparison",
+          "origin_review_commit": "64e51d1b106e6ab297c89c2bbcde97d5b19b7909"
         }
       ],
       "thematic_cross_audits": [
@@ -19060,6 +19374,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No C1:24 or speedometer E.",
           "evidence_locator": "printed p99 original 6x physical panels; P030-D02 comparison"
+        },
+        {
+          "source_page": 100,
+          "source_revision": "TP3904202-P100-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C1:24 and speedometer E absent.",
+          "evidence_locator": "p100 original schematic; P030-D02 comparison"
         }
       ],
       "thematic_cross_audits": [
@@ -19223,6 +19544,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Beam stalk3/5 paths not cruise-control switch/actuator circuit.",
           "evidence_locator": "printed p82 O82-03"
+        },
+        {
+          "source_page": 100,
+          "source_revision": "TP3904202-P100-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "3/40 is not 3/4; no cruise stalk circuit.",
+          "evidence_locator": "p100 original schematic; P030-D04 comparison"
         }
       ]
     },
@@ -19282,6 +19610,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Cruise perspective not actual mating side or continuity.",
           "evidence_locator": "printed p99 original 6x physical panels; P031-D01 comparison"
+        },
+        {
+          "source_page": 100,
+          "source_revision": "TP3904202-P100-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C166 start-side schematic not physical cruise hardware or orientation.",
+          "evidence_locator": "p100 original schematic; P031-D01 comparison"
         }
       ],
       "thematic_cross_audits": [
@@ -20054,6 +20389,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No EZK supply path or C2:9; F12/F13 position only.",
           "evidence_locator": "printed p99 original 6x physical panels; P034-D06 comparison"
+        },
+        {
+          "source_page": 100,
+          "source_revision": "TP3904202-P100-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No EZK5/6 or C2:9 supply.",
+          "evidence_locator": "p100 original schematic; P034-D06 comparison"
         }
       ],
       "thematic_cross_audits": [
@@ -20621,6 +20963,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C2:32 absent.",
           "evidence_locator": "printed p99 original 6x physical panels; P035-D02 comparison"
+        },
+        {
+          "source_page": 100,
+          "source_revision": "TP3904202-P100-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C2:32 absent.",
+          "evidence_locator": "p100 original schematic; P035-D02 comparison"
         }
       ]
     },
@@ -21029,6 +21378,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No EZK5, C2:32/9 or F1 port.",
           "evidence_locator": "printed p99 original 6x physical panels; P036-D03 comparison"
+        },
+        {
+          "source_page": 100,
+          "source_revision": "TP3904202-P100-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No C2:32/9, EZK5 or F1 port.",
+          "evidence_locator": "p100 original schematic; P036-D03 comparison"
         }
       ],
       "thematic_cross_audits": [
@@ -21396,6 +21752,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No tach/cluster5/1:A terminal.",
           "evidence_locator": "printed p99 original 6x physical panels; P036-D04 comparison"
+        },
+        {
+          "source_page": 100,
+          "source_revision": "TP3904202-P100-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "5/1A:1 BL-GN direction signal here, not tach input; no dedicated tach circuit.",
+          "evidence_locator": "p100 original schematic; P036-D04 comparison"
         }
       ]
     },
@@ -21855,6 +22218,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "15/1 three R leads only; no generator/starter/drop.",
           "evidence_locator": "printed p99 original 6x physical panels; P040-D01 comparison"
+        },
+        {
+          "source_page": 100,
+          "source_revision": "TP3904202-P100-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "15/1 distribution and starter50 shown, not alternator B+ or starter30 geometry/drop.",
+          "evidence_locator": "p100 original schematic; P040-D01 comparison"
         }
       ]
     },
@@ -21900,6 +22270,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Source inspected; no evidence sufficient to establish the exact outstanding claim. Existing scope and physical-validation gate retained.",
           "evidence_locator": "printed p43 physical connector and location panels"
+        },
+        {
+          "source_page": 100,
+          "source_revision": "TP3904202-P100-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C51:5 only; no D+ C51:4/C2:22 or warning diode.",
+          "evidence_locator": "p100 original schematic; P040-D02 comparison"
         }
       ],
       "thematic_cross_audits": [
@@ -22316,6 +22693,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No alternator terminals.",
           "evidence_locator": "printed p99 original 6x physical panels; P041-D01 comparison"
+        },
+        {
+          "source_page": 100,
+          "source_revision": "TP3904202-P100-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No alternator physical label or hardware.",
+          "evidence_locator": "p100 original schematic; P041-D01 comparison"
         }
       ]
     },
@@ -22362,6 +22746,14 @@
           "rationale": "Physical p69 shows gearbox-mounted and selector-area alternatives for 3/10; no exact fitted AW switch variant or relationship to 3/40 established.",
           "evidence_locator": "3/10 and C15 panel",
           "origin_review_commit": "1d5745951af37345b3ba87131b2adf6042b975fa"
+        },
+        {
+          "source_page": 100,
+          "source_revision": "TP3904202-P100-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "p100 O100-06 shows the start-side contact 3/40 and conditional connector fragments, without P/N selection matrix or fitted AW adjustment. No running feed interruption indicated.",
+          "evidence_locator": "p100 O100-01–08 and enlarged original; P042-D01 comparison",
+          "origin_review_commit": "03a0b81d2008164288eda3f067f78ca91274de5d"
         }
       ],
       "thematic_cross_audits": [
@@ -22412,6 +22804,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p69 physical panels: C166:7/8 reverse contacts are separate from C166:5/6 starter path or cruise inputs; no additional evidence of starter request voltage/transients or cruise hardware.",
           "evidence_locator": "p69 original physical panels"
+        },
+        {
+          "source_page": 100,
+          "source_revision": "TP3904202-P100-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "p100 terminal50 P→W side and downstream BL-GN side distinguished from 15R. p22 LH30 and 17/1 not depicted; no active probing, voltage or actual loading evidence.",
+          "evidence_locator": "p100 O100-01–08 and enlarged original; P042-D02 comparison",
+          "origin_review_commit": "03a0b81d2008164288eda3f067f78ca91274de5d"
         }
       ],
       "thematic_cross_audits": [
@@ -22447,6 +22847,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Physical panel corroborates labeled endpoints but does not settle actual electrical specification, continuity or selector contact states.",
           "evidence_locator": "p43 starter and automatic selector/connector panels"
+        },
+        {
+          "source_page": 100,
+          "source_revision": "TP3904202-P100-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "p100 6/25 terminal50, solenoid/contact, motor winding and unnumbered return schematic corroborates start actuator architecture only; no pull-in current, timing, hold or motor rotation measurement.",
+          "evidence_locator": "p100 O100-01–08 and enlarged original; P042-D03 comparison",
+          "origin_review_commit": "03a0b81d2008164288eda3f067f78ca91274de5d"
         }
       ]
     },
@@ -22474,6 +22882,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Physical panel corroborates labeled endpoints but does not settle actual electrical specification, continuity or selector contact states.",
           "evidence_locator": "p43 starter and automatic selector/connector panels"
+        },
+        {
+          "source_page": 100,
+          "source_revision": "TP3904202-P100-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Starter50 and unnumbered ground symbol only; no 30 cable/31/4 or measured voltage drop.",
+          "evidence_locator": "p100 original schematic; P042-D04 comparison"
         }
       ]
     },
@@ -22490,7 +22905,15 @@
       ],
       "requirement": "Use B230/AW-specific document and independent physical/electrical evidence; no bypass, active drive, or runtime/vehicle approval.",
       "status": "OPEN",
-      "reviews": []
+      "reviews": [
+        {
+          "source_page": 100,
+          "source_revision": "TP3904202-P100-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Preparation circuit is not independent complete starter audit.",
+          "evidence_locator": "p100 original schematic; P042-D05 comparison"
+        }
+      ]
     },
     {
       "id": "P043-D01",
@@ -22523,6 +22946,13 @@
           "rationale": "C166:7 SB(W),8 BL-R(GR) illustrated separately from p43:5/6 start-inhibit circuit; no physical mating orientation or fitted part number established.",
           "evidence_locator": "C166 panel",
           "origin_review_commit": "b34769827f8428c07a0a7ae4164cf6c78874b96d"
+        },
+        {
+          "source_page": 100,
+          "source_revision": "TP3904202-P100-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C166 and3/40 schematic only; no fitted hardware or mating side.",
+          "evidence_locator": "p100 original schematic; P043-D01 comparison"
         }
       ],
       "thematic_cross_audits": [
@@ -22802,6 +23232,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Wiper 3/12 matrix is separate from headlight 3/2 and3/5; no 16/1:6/3/2:5/F25 route.",
           "evidence_locator": "printed p90 circuit and switch matrix; P046-D01 comparison"
+        },
+        {
+          "source_page": 100,
+          "source_revision": "TP3904202-P100-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "3/5 direction/hazard portion; no headlamp 3/2,16/1:6 or F25 state matrix.",
+          "evidence_locator": "p100 original schematic; P046-D01 comparison"
         }
       ]
     },
@@ -23714,6 +24151,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "31/2 location only, no shared conductor impedance or load.",
           "evidence_locator": "printed p99 original 6x physical panels; P046-D05 comparison"
+        },
+        {
+          "source_page": 100,
+          "source_revision": "TP3904202-P100-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Common ground references alone give no shared conductor impedance or disturbance measurement.",
+          "evidence_locator": "p100 original schematic; P046-D05 comparison"
         }
       ]
     },
@@ -24274,6 +24718,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No lighting relay or lighting connector.",
           "evidence_locator": "printed p99 original 6x physical panels; P047-D01 comparison"
+        },
+        {
+          "source_page": 100,
+          "source_revision": "TP3904202-P100-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Direction signal and door circuits not fitted headlamp relay or market hardware evidence.",
+          "evidence_locator": "p100 original schematic; P047-D01 comparison"
         }
       ],
       "owner_annotations": [
@@ -24758,6 +25209,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "3/12 switch matrix not 3/2/3/5 contact matrix or 16/1:6 path.",
           "evidence_locator": "printed p90 circuit and switch matrix; P048-D02 comparison"
+        },
+        {
+          "source_page": 100,
+          "source_revision": "TP3904202-P100-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No 3/2 or high/low beam switch matrix.",
+          "evidence_locator": "p100 original schematic; P048-D02 comparison"
         }
       ]
     },
@@ -25503,6 +25961,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No UK headlight 3/2:4, 2/37:86 or stalk56b route.",
           "evidence_locator": "printed p90 circuit and switch matrix; P050-D01 comparison"
+        },
+        {
+          "source_page": 100,
+          "source_revision": "TP3904202-P100-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No UK DIM-DIP 56b or 2/37 connection.",
+          "evidence_locator": "p100 original schematic; P050-D01 comparison"
         }
       ],
       "owner_annotations": [
@@ -26834,6 +27299,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No 56a high-beam load/coil path, 2/37 state, stalk rating or lamp monitor behavior shown in turn illustration.",
           "evidence_locator": "printed p87 3/5+3/6 panel"
+        },
+        {
+          "source_page": 100,
+          "source_revision": "TP3904202-P100-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No USA high-beam feed or 56a coil path.",
+          "evidence_locator": "p100 original schematic; P054-D01 comparison"
         }
       ],
       "owner_annotations": [
@@ -27039,6 +27511,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No USA lighting 3/2:5 or 16/1:6; 3/12 contact groups do not apply.",
           "evidence_locator": "printed p90 circuit and switch matrix; P054-D02 comparison"
+        },
+        {
+          "source_page": 100,
+          "source_revision": "TP3904202-P100-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No 3/2:5 or16/1:6 bridge.",
+          "evidence_locator": "p100 original schematic; P054-D02 comparison"
         }
       ],
       "owner_annotations": [
@@ -27285,6 +27764,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No USA lamp, F17 or monitor.",
           "evidence_locator": "printed p99 original 6x physical panels; P054-D03 comparison"
+        },
+        {
+          "source_page": 100,
+          "source_revision": "TP3904202-P100-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No headlamp carrier ground3/4 or F17 evidence.",
+          "evidence_locator": "p100 original schematic; P054-D03 comparison"
         }
       ],
       "owner_annotations": [
@@ -27545,6 +28031,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No USA lighting hardware.",
           "evidence_locator": "printed p99 original 6x physical panels; P055-D01 comparison"
+        },
+        {
+          "source_page": 100,
+          "source_revision": "TP3904202-P100-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No USA headlamp physical panel or hardware.",
+          "evidence_locator": "p100 original schematic; P055-D01 comparison"
         }
       ],
       "owner_annotations": [
@@ -27737,6 +28230,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No Canadian automatic low beam, 3/2:5 or headlight contact matrix.",
           "evidence_locator": "printed p90 circuit and switch matrix; P056-D01 comparison"
+        },
+        {
+          "source_page": 100,
+          "source_revision": "TP3904202-P100-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No Canadian automatic low beam state or 3/2:5.",
+          "evidence_locator": "p100 original schematic; P056-D01 comparison"
         }
       ],
       "owner_annotations": [
@@ -27942,6 +28442,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No 56a high-beam load/coil path, 2/37 state, stalk rating or lamp monitor behavior shown in turn illustration.",
           "evidence_locator": "printed p87 3/5+3/6 panel"
+        },
+        {
+          "source_page": 100,
+          "source_revision": "TP3904202-P100-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No Canada high-beam load path or 2/37 timing.",
+          "evidence_locator": "p100 original schematic; P056-D02 comparison"
         }
       ],
       "owner_annotations": [
@@ -28222,6 +28729,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No Canadian lamp circuit or input limits.",
           "evidence_locator": "printed p99 original 6x physical panels; P056-D03 comparison"
+        },
+        {
+          "source_page": 100,
+          "source_revision": "TP3904202-P100-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No independent Canadian headlamp audit or safe input data.",
+          "evidence_locator": "p100 original schematic; P056-D03 comparison"
         }
       ]
     },
@@ -28463,6 +28977,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No Canadian lighting switch.",
           "evidence_locator": "printed p99 original 6x physical panels; P057-D01 comparison"
+        },
+        {
+          "source_page": 100,
+          "source_revision": "TP3904202-P100-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No Canada physical stalk or harness.",
+          "evidence_locator": "p100 original schematic; P057-D01 comparison"
         }
       ],
       "owner_annotations": [
@@ -29283,6 +29804,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C1:19/20 not sedan rear lamp colors.",
           "evidence_locator": "printed p95 physical illustrations; P060-D01 comparison"
+        },
+        {
+          "source_page": 100,
+          "source_revision": "TP3904202-P100-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Turn signal carrier branches only, no tail lamp supply color.",
+          "evidence_locator": "p100 original schematic; P060-D01 comparison"
         }
       ]
     },
@@ -29817,6 +30345,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C1/C22/C25 wiper physical labels not plate lamp fitment or orientation/continuity verification.",
           "evidence_locator": "printed p95 physical illustrations; P061-D01 comparison"
+        },
+        {
+          "source_page": 100,
+          "source_revision": "TP3904202-P100-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Rear direction signal body alternatives, no actual carrier/plate lamp physical fitment or C22/C25.",
+          "evidence_locator": "p100 original schematic; P061-D01 comparison"
         }
       ]
     },
@@ -29973,6 +30508,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No position lamp or ground terminal.",
           "evidence_locator": "printed p99 original 6x physical panels; P062-D01 comparison"
+        },
+        {
+          "source_page": 100,
+          "source_revision": "TP3904202-P100-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No front position lamp or USA/CDN B230FT ground terminal alias.",
+          "evidence_locator": "p100 original schematic; P062-D01 comparison"
         }
       ]
     },
@@ -30202,6 +30744,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C1:19/20 not F25 or C1:26/27 matrix.",
           "evidence_locator": "printed p95 physical illustrations; P062-D02 comparison"
+        },
+        {
+          "source_page": 100,
+          "source_revision": "TP3904202-P100-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No F25/D5/C1:26/27 or CDN 3/2 inset.",
+          "evidence_locator": "p100 original schematic; P062-D02 comparison"
         }
       ]
     },
@@ -30515,6 +31064,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Estate shared connector labels not actual North American carrier or mating side.",
           "evidence_locator": "printed p95 physical illustrations; P063-D01 comparison"
+        },
+        {
+          "source_page": 100,
+          "source_revision": "TP3904202-P100-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No North American-specific physical carrier/connector orientation.",
+          "evidence_locator": "p100 original schematic; P063-D01 comparison"
         }
       ]
     },
@@ -31123,6 +31679,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C1:19/20 not C1:28/D5 towing brake path.",
           "evidence_locator": "printed p95 physical illustrations; P066-D02 comparison"
+        },
+        {
+          "source_page": 100,
+          "source_revision": "TP3904202-P100-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No brake lamp C1:28/D5 or fuse4 towing branch.",
+          "evidence_locator": "p100 original schematic; P066-D02 comparison"
         }
       ]
     },
@@ -31243,6 +31806,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p69 physical panels: gearbox and selector switch locations shown and C166:7/8 colors confirmed, but exact C15 cavities, parenthetical variants and actual fitted AW configuration remain unverified.",
           "evidence_locator": "p69 original physical panels"
+        },
+        {
+          "source_page": 100,
+          "source_revision": "TP3904202-P100-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C166 and3/40 start-side path only, no reversing switch3/10 or C15.",
+          "evidence_locator": "p100 original schematic; P068-D01 comparison"
         }
       ],
       "thematic_cross_audits": [
@@ -31420,6 +31990,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "15R and F12 positions only, no reverse lamp or D5:8.",
           "evidence_locator": "printed p99 original 6x physical panels; P068-D02 comparison"
+        },
+        {
+          "source_page": 100,
+          "source_revision": "TP3904202-P100-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "F12 preparation feed is not reversing lamp output, no reverse SB/D5:8 path.",
+          "evidence_locator": "p100 original schematic; P068-D02 comparison"
         }
       ],
       "thematic_cross_audits": [
@@ -31453,7 +32030,15 @@
       ],
       "requirement": "Verify actual AW or manual switch assembly and adjustment, terminals, body-specific ground geometry and full segment inventory; no live vehicle connection approval.",
       "status": "PARTIAL",
-      "reviews": [],
+      "reviews": [
+        {
+          "source_page": 100,
+          "source_revision": "TP3904202-P100-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Schematic start preparation only, no physical C166/C15/3/10 reversing fitment.",
+          "evidence_locator": "p100 original schematic; P069-D01 comparison"
+        }
+      ],
       "thematic_cross_audits": [
         {
           "id": "AW70-AW71-INHIBITOR-STALL-AUDIT-20261203",
@@ -31530,6 +32115,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "p69 physical reversing switch and C166 panel re-reviewed",
           "rationale": "p69 corroborates reversing 7/8 wires and switch locations only; no LH30 logic, shift-lock C166 3/4 versus 5/6 resolution, or actual shared-feed electrical measurements."
+        },
+        {
+          "source_page": 100,
+          "source_revision": "TP3904202-P100-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "p100 original C166 terminal labels 6 and5 corroborate p132 schematic numeral pair, but p133 physical :3/:4 discrepancy remains. Page-local side colors and drawn alternatives not proof of physical mapping.",
+          "evidence_locator": "p100 O100-01–08 and enlarged original; P068-D04 comparison",
+          "origin_review_commit": "b1c6799d335eda0804ff385c782c122388272b43"
         }
       ],
       "thematic_cross_audits": [
@@ -31584,6 +32177,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No shift-lock/start node or load/backfeed.",
           "evidence_locator": "printed p99 original 6x physical panels; P068-D05 comparison"
+        },
+        {
+          "source_page": 100,
+          "source_revision": "TP3904202-P100-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "p100 distinct terminal50 start branch and 15R→F12→15/9 preparation branch support retaining separate circuit roles. No direct RUN interruption, short/backfeed, shift-lock load or stall causality demonstrated.",
+          "evidence_locator": "p100 O100-01–08 and enlarged original; P068-D05 comparison",
+          "origin_review_commit": "b1c6799d335eda0804ff385c782c122388272b43"
         }
       ],
       "thematic_cross_audits": [
@@ -31684,6 +32285,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "F5 port physically corroborated but no 5/1C:1 or C144 downstream evidence.",
           "evidence_locator": "printed p75 11/5"
+        },
+        {
+          "source_page": 100,
+          "source_revision": "TP3904202-P100-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "p100 F5 lower GN-R branches to D3:1; 5/1C:1 and C144:1 not shown. Adds preparation branch association only, not physical tap or proof of other branch geometry.",
+          "evidence_locator": "p100 O100-01–08 and enlarged original; P070-D02 comparison",
+          "origin_review_commit": "11b0eb478e8db47033e2f54ebd9f3393d8278afe"
         }
       ],
       "thematic_cross_audits": [
@@ -31761,6 +32370,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No glove/vanity switch or actual parasitic current measurement.",
           "evidence_locator": "printed p75 11/5"
+        },
+        {
+          "source_page": 100,
+          "source_revision": "TP3904202-P100-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "p100 B+ rail includes F5 and D3 preparation feed; potential key-off supply candidate, no actual parasitic draw or glove/vanity switch condition measured.",
+          "evidence_locator": "p100 O100-01–08 and enlarged original; P070-D03 comparison",
+          "origin_review_commit": "11b0eb478e8db47033e2f54ebd9f3393d8278afe"
         }
       ]
     },
@@ -31861,6 +32478,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "3/8-1,3/8-2 block 3/DIN31 is distinct from p72 door contact and ECC inline symbols; no door contact fitment or color evidence.",
           "evidence_locator": "printed p96 two function drawings; P072-D02 comparison"
+        },
+        {
+          "source_page": 100,
+          "source_revision": "TP3904202-P100-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "p100 O100-04 four paired door contacts3/31–34 and unnumbered grounds; C3:30 BN-SB to BL-SB split, 3/33 BN-SB. No ECC alternate or installed contact state proof.",
+          "evidence_locator": "p100 O100-01–08 and enlarged original; P072-D02 comparison",
+          "origin_review_commit": "d39c8d6595c086f7dd6c46bc04640f8f7aa332c4"
         }
       ]
     },
@@ -31998,6 +32623,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "31/11 leader and tailgate motor return not F5 key-off lamp or loaded pump drop.",
           "evidence_locator": "printed p95 physical illustrations; P072-D03 comparison"
+        },
+        {
+          "source_page": 100,
+          "source_revision": "TP3904202-P100-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "p100 F5 preparation feed and rear ground references corroborate separate documentary supply/ground groups, not interior-lamp current or shared primer-pump conductor.",
+          "evidence_locator": "p100 O100-01–08 and enlarged original; P072-D03 comparison",
+          "origin_review_commit": "d39c8d6595c086f7dd6c46bc04640f8f7aa332c4"
         }
       ]
     },
@@ -32110,6 +32743,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C21:2 supply only; no C3:30 conductor/color evidence.",
           "evidence_locator": "printed p75 C21"
+        },
+        {
+          "source_page": 100,
+          "source_revision": "TP3904202-P100-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "p100 C3:30 BN-SB incoming and BL-SB branches to3/32 and3/34 support p72 trunk and p73 color transition; retain raw p73 physical multiplicity, no actual crimp/continuity.",
+          "evidence_locator": "p100 O100-01–08 and enlarged original; P073-D02 comparison",
+          "origin_review_commit": "aff3fe42e5edcc9a279a7f28b09ed7d597424300"
         }
       ]
     },
@@ -32130,7 +32771,16 @@
       ],
       "requirement": "Resolve alternate label and exact separate switch contact assignment before vehicle mapping. Common BL-SB base agrees; physical wiring fault not established.",
       "origin_page": 73,
-      "reviews": []
+      "reviews": [
+        {
+          "source_page": 100,
+          "source_revision": "TP3904202-P100-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "p100 3/33 BN-SB schematic directly adds BN-SB variant evidence matching p73 parenthetical; p72 BL-SB (W-SB) remains verbatim, no universal fitted color.",
+          "evidence_locator": "p100 O100-01–08 and enlarged original; P073-D03 comparison",
+          "origin_review_commit": "aff3fe42e5edcc9a279a7f28b09ed7d597424300"
+        }
+      ]
     },
     {
       "id": "P074-D01",
@@ -32159,6 +32809,14 @@
           "rationale": "C98:1 two GN-R, C98:4 two SB, C21:2 two upper GN-R and one lower GN-R, and separate 10/24/25 housings illustrated. Exact actual branch destinations, orientation and fitment remain unverified; p74 annotated.",
           "evidence_locator": "printed p75 C98,C21,10/24,10/25",
           "origin_review_commit": "0e5b744230fb89ffc1f85e54dc5833d6238425dc"
+        },
+        {
+          "source_page": 100,
+          "source_revision": "TP3904202-P100-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "p100 O100-08 separate rear references10/24:2 and10/25:3 and corresponding contact branches; no C98 or physical orientation, body option not established.",
+          "evidence_locator": "p100 O100-01–08 and enlarged original; P074-D01 comparison",
+          "origin_review_commit": "b084b7a12ef9776b06bc2f2cbfe34edaa9362bf1"
         }
       ]
     },
@@ -32190,6 +32848,14 @@
           "rationale": "3/35 W-SB plunger and mounting eye; 10/25 three leads; 3/78:1 GN-R and :8 SB, 10/24:1/2 GN-R. No selector detents, motor 6/7 mapping, actual contact or numbered 3/35 earth verified.",
           "evidence_locator": "printed p75 3/35,10/25,3/78,10/24",
           "origin_review_commit": "0e5b744230fb89ffc1f85e54dc5833d6238425dc"
+        },
+        {
+          "source_page": 100,
+          "source_revision": "TP3904202-P100-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "p100 3/78 motor and linked contact1/8 and3/35 ground/contact depicted with separate rear lamp off-page references. No 10/25 internal selector state or actual fitment.",
+          "evidence_locator": "p100 O100-01–08 and enlarged original; P074-D02 comparison",
+          "origin_review_commit": "b084b7a12ef9776b06bc2f2cbfe34edaa9362bf1"
         }
       ]
     },
@@ -32311,6 +32977,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "31/11 leader not trunk lamp F5 load or pump voltage.",
           "evidence_locator": "printed p95 physical illustrations; P074-D03 comparison"
+        },
+        {
+          "source_page": 100,
+          "source_revision": "TP3904202-P100-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "p100 F5 preparation supply and rear ground31/13,31/11 shown in same page; no demonstrated direct lamp load path here or common conductor with primer pump.",
+          "evidence_locator": "p100 O100-01–08 and enlarged original; P074-D03 comparison",
+          "origin_review_commit": "b084b7a12ef9776b06bc2f2cbfe34edaa9362bf1"
         }
       ]
     },
@@ -33275,6 +33949,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No foglamp pins or equipment.",
           "evidence_locator": "printed p99 original 6x physical panels; P080-D01 comparison"
+        },
+        {
+          "source_page": 100,
+          "source_revision": "TP3904202-P100-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No market-specific foglamp terminals.",
+          "evidence_locator": "p100 original schematic; P080-D01 comparison"
         }
       ]
     },
@@ -33534,6 +34215,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No 3/5 stalk or 56a.",
           "evidence_locator": "printed p99 original 6x physical panels; P081-D01 comparison"
+        },
+        {
+          "source_page": 100,
+          "source_revision": "TP3904202-P100-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "3/5 L/R only, no 56a color/physical label.",
+          "evidence_locator": "p100 original schematic; P081-D01 comparison"
         }
       ]
     },
@@ -33631,6 +34319,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C1:19/20 and31/11 not GR fog lamp counts.",
           "evidence_locator": "printed p95 physical illustrations; P081-D02 comparison"
+        },
+        {
+          "source_page": 100,
+          "source_revision": "TP3904202-P100-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Rear direction signal GN/BL-GN paths, no GR foglamp lead multiplicity.",
+          "evidence_locator": "p100 original schematic; P081-D02 comparison"
         }
       ]
     },
@@ -33842,6 +34537,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No USA/CDN fog stalk color.",
           "evidence_locator": "printed p99 original 6x physical panels; P083-D01 comparison"
+        },
+        {
+          "source_page": 100,
+          "source_revision": "TP3904202-P100-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No 56a BL/BL-W or USA/CDN foglight evidence.",
+          "evidence_locator": "p100 original schematic; P083-D01 comparison"
         }
       ]
     },
@@ -33959,6 +34661,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Rear31/11 leader no new GR fog lamp lead count.",
           "evidence_locator": "printed p95 physical illustrations; P085-D01 comparison"
+        },
+        {
+          "source_page": 100,
+          "source_revision": "TP3904202-P100-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No rear foglamp GR wiring.",
+          "evidence_locator": "p100 original schematic; P085-D01 comparison"
         }
       ]
     },
@@ -34054,6 +34763,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "X F15/F16 supply bridge not 15I F2/F9 or BL-GN turn input/output; no shift-lock evidence.",
           "evidence_locator": "printed p88 physical circuit; P086-D02 comparison"
+        },
+        {
+          "source_page": 100,
+          "source_revision": "TP3904202-P100-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "p100 F2 permanent supply branch to2/7 and D3 and F5 common upper feed shown. 3/5 R BL-GN explicitly shown; no 3/5:15 terminal or F9/F10 bridge here, keep distinct.",
+          "evidence_locator": "p100 O100-01–08 and enlarged original; P086-D02 comparison",
+          "origin_review_commit": "24e8cc04a577d3bb91c35e701fbc66e64ac48d35"
         }
       ]
     },
@@ -34105,6 +34822,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Horn/SRS alternative not fog/repeater switch ground or turn-lamp terminal variants.",
           "evidence_locator": "printed p88 physical circuit; P086-D03 comparison"
+        },
+        {
+          "source_page": 100,
+          "source_revision": "TP3904202-P100-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "p100 10/13 and10/14 solid front turn lamps, dashed10/15 and10/16 repeaters, distinct31/1,31/2,31/10 returns, sedan and estate rear depictions; no USA/CDN fitted terminal aliases.",
+          "evidence_locator": "p100 O100-01–08 and enlarged original; P086-D03 comparison",
+          "origin_review_commit": "24e8cc04a577d3bb91c35e701fbc66e64ac48d35"
         }
       ]
     },
@@ -34140,6 +34865,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C2:4/:17 horn paths do not establish C1:7/C2:13 multiplicity or C3:3/:32 physical splices.",
           "evidence_locator": "printed p88 physical circuit; P087-D01 comparison"
+        },
+        {
+          "source_page": 100,
+          "source_revision": "TP3904202-P100-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "p100 C2:13 and C1:7 GN branch and separate C3:3/32 BL-GN paths corroborate p86/87 documentary branching; actual physical crimp, orientation and multiplicity not proven.",
+          "evidence_locator": "p100 O100-01–08 and enlarged original; P087-D01 comparison",
+          "origin_review_commit": "115ef9894bc757b4a2367e661b74b80a2478eb0e"
         }
       ]
     },
@@ -34258,6 +34991,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "15/1 three R leads no F2/F9 rail or installed arrangement.",
           "evidence_locator": "printed p99 original 6x physical panels; P087-D02 comparison"
+        },
+        {
+          "source_page": 100,
+          "source_revision": "TP3904202-P100-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "p100 15/1 B+ branch to F2/F5 upper rail plus 31/31 rail drawing supports document supply distinction; no F9 or fitted physical rail geometry.",
+          "evidence_locator": "p100 O100-01–08 and enlarged original; P087-D02 comparison",
+          "origin_review_commit": "115ef9894bc757b4a2367e661b74b80a2478eb0e"
         }
       ]
     },
@@ -35110,6 +35851,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No C2:18 or C3:17 washer variants.",
           "evidence_locator": "printed p99 original 6x physical panels; P092-D02 comparison"
+        },
+        {
+          "source_page": 100,
+          "source_revision": "TP3904202-P100-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Ground references only; no washer command or C2:18/C3:17.",
+          "evidence_locator": "p100 original schematic; P092-D02 comparison"
         }
       ]
     },
@@ -35333,6 +36081,13 @@
           "rationale": "p95 3/13 bracket shows separate SB ring terminal at31/63; 2/16 distribution underside31/31 and body31/10 shown separately. C25:2 SB motor return and C22:6 SB physical labels corroborate p94, 31/11 only overview leader. No actual contact resistance, shared conductor, loaded drop or fitment proof.",
           "evidence_locator": "p95 3/13/31/63,31/10,31/31,C25/6/32,C22 and estate overview",
           "origin_review_commit": "cbe2e2c01d51a9c39f7d1de56cbfa2dc0eadd13f"
+        },
+        {
+          "source_page": 100,
+          "source_revision": "TP3904202-P100-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "31/11 reference only, no 6/32 or C25/C22 rear motor path or impedance.",
+          "evidence_locator": "p100 original schematic; P094-D03 comparison"
         }
       ]
     },
@@ -35378,7 +36133,15 @@
       ],
       "requirement": "Verify actual estate equipment, attachment and return routing; distinguish schematic and physical location from loaded impedance; no claim of two pumps, shared pump ground conductor or stall causality. Linked P094-D01/D03.",
       "status": "PARTIAL",
-      "reviews": []
+      "reviews": [
+        {
+          "source_page": 100,
+          "source_revision": "TP3904202-P100-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No physical 31/63 or pump location.",
+          "evidence_locator": "p100 original schematic; P095-D02 comparison"
+        }
+      ]
     },
     {
       "id": "P096-D01",
@@ -35447,6 +36210,13 @@
           "rationale": "Limited component identity lookahead during p98: original PDF170 component list names 3/8-1 switch, heated rear window and 3/8-2 switch with timer relay, heated rear window/door mirrors. Corroborates p97 pictograms and formal names. No new fitted option, lighter return crimp, ground impedance or electrical evidence; later index sequential audit not claimed.",
           "evidence_locator": "p98 lookahead_index note; original PDF170 fitz169 list rows 3/8-1 and3/8-2",
           "origin_review_commit": "e29960f2d8ef1319fc76f84feb576bb0fe737ab9"
+        },
+        {
+          "source_page": 100,
+          "source_revision": "TP3904202-P100-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "31/31 and31/10 shown but no 3/8 switch,9/1 or dual SB construction.",
+          "evidence_locator": "p100 original schematic; P096-D02 comparison"
         }
       ]
     },
@@ -35553,6 +36323,14 @@
           "rationale": "3/1:15R BL-R, C2:28 BL, F12/F13 positions and 31/2 location corroborate component labels; no bridge/tap numerals, voltage, resistance or input safety.",
           "evidence_locator": "p99 original 6x physical panels; P098-D02 comparison",
           "origin_review_commit": "53b29b4059eacd425a134b778ea046b9dab87ae9"
+        },
+        {
+          "source_page": 100,
+          "source_revision": "TP3904202-P100-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "p100 O100-02 depicts F12 lower BL-R→15/9→D3:2 preparation feed, distinct from p98 OBD A4 BL leaving F13 upper bridge. Reinforces source-specific port distinction; no measured voltage, continuity or OBD input safety.",
+          "evidence_locator": "p100 original F12/15/9 detail and O100-02; p98 O98-01",
+          "origin_review_commit": "437442da2555b0a1a4e4674ab51d5c69a2ffb626"
         }
       ]
     },
@@ -35592,6 +36370,90 @@
           "origin_review_commit": "53b29b4059eacd425a134b778ea046b9dab87ae9"
         }
       ]
+    },
+    {
+      "id": "P100-D01",
+      "origin_page": 100,
+      "issue": "Anti-theft preparation D2/D3/D4 actual connector fitment, installed module and wiring option",
+      "status": "OPEN",
+      "trigger_pages": [
+        101,
+        168,
+        169,
+        170,
+        171
+      ],
+      "watch_terms": [
+        "D2",
+        "D3",
+        "D4",
+        "anti-theft alarm"
+      ],
+      "external_triggers": [
+        "OEM_SPEC",
+        "VEHICLE",
+        "FINAL_TOPOLOGY"
+      ],
+      "requirement": "Preserve pre-routed title and documentary connector paths, distinguish preparation from installed module. Verify physical identification, equipment and electrical specifications without actuator or starter intervention.",
+      "reviews": []
+    },
+    {
+      "id": "P100-D02",
+      "origin_page": 100,
+      "issue": "2/7 central locking and 3/14/3/78/3/35 conditional actuator/contact configuration and body variants",
+      "status": "PARTIAL",
+      "trigger_pages": [
+        101,
+        168,
+        169,
+        170,
+        171
+      ],
+      "watch_terms": [
+        "2/7",
+        "3/14",
+        "3/78",
+        "3/35",
+        "6/36",
+        "C79"
+      ],
+      "external_triggers": [
+        "OEM_SPEC",
+        "BENCH",
+        "VEHICLE",
+        "FINAL_TOPOLOGY"
+      ],
+      "requirement": "Cross-check dedicated locking and physical illustrations, body/option selection, terminal labels and actual contact dynamics; no commanded actuation approved.",
+      "reviews": []
+    },
+    {
+      "id": "P100-D03",
+      "origin_page": 100,
+      "issue": "F2/F5 preparation feed, F12 lower via15/9, D3 return vs31/31 and physical shared supply/ground",
+      "status": "PARTIAL",
+      "trigger_pages": [
+        101,
+        168,
+        169,
+        170,
+        171
+      ],
+      "watch_terms": [
+        "15/9",
+        "D3",
+        "11/2",
+        "11/5",
+        "11/12",
+        "31/31"
+      ],
+      "external_triggers": [
+        "OEM_SPEC",
+        "BENCH",
+        "VEHICLE",
+        "FINAL_TOPOLOGY"
+      ],
+      "requirement": "Verify physical fuse port geometry, fitted preparation and loaded supply/return topology, distinguish p98 OBD upper bridge. No inferred current, parasitic draw or running-stall causality.",
+      "reviews": []
     }
   ],
   "scope_reference": "scope.json",
