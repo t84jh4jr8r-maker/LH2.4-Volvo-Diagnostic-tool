@@ -233,7 +233,15 @@
     "Independent segment audit and safe electrical/bench/vehicle validation not complete."
   ],
   "deferred_reaudit": {
-    "state": "PENDING",
-    "prior_head": "732a9eb5e1eb6fc793788d133e6fe9fc6f961f81"
+    "reviewed": 104,
+    "partial_evidence": 26,
+    "no_new_evidence": 78,
+    "new_items": 2,
+    "pending": "PYTHON_GATE_PENDING",
+    "origin_review_commits": [
+      "e5cce66d814a80f33bdcbc19f4e80a1606c68b5b",
+      "46fb15f8cf2d5ad7466a75d8cdb491107a7283d9"
+    ],
+    "gate_execution": "Original Python gate pending on exact commit."
   }
 }
