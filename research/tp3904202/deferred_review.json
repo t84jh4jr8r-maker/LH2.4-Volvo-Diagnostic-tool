@@ -343,6 +343,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p68 reversing lamp schematic: 15R and reverse switch topology do not establish voltage limits, crank behavior, ignition contact resistance or 2/6 continuity.",
           "evidence_locator": "p68 original full render and enlarged upper/rear/C15 crops"
+        },
+        {
+          "source_page": 88,
+          "source_revision": "TP3904202-P088-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Red state tracing and DIN labels do not establish numeric voltage or transient limits.",
+          "evidence_locator": "printed p88 physical circuit; P002-D01 comparison"
         }
       ]
     },
@@ -831,6 +838,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Body ground attachments and turn lamp return leads only; no shield or drain termination.",
           "evidence_locator": "printed p87 31/1,31/2,31/10 panels"
+        },
+        {
+          "source_page": 88,
+          "source_revision": "TP3904202-P088-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Unnumbered horn ground symbols and contact drawing do not identify shielding or shield terminations.",
+          "evidence_locator": "printed p88 physical circuit; P002-D03 comparison"
         }
       ]
     },
@@ -1071,6 +1085,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Location overview is illustrative; no target-specific complete harness routing or equipment selection.",
           "evidence_locator": "printed p87 vehicle overview"
+        },
+        {
+          "source_page": 88,
+          "source_revision": "TP3904202-P088-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "SRS/non-SRS alternatives and offpage 6/4 do not establish target installed harness or complete routing.",
+          "evidence_locator": "printed p88 physical circuit; P003-D03 comparison"
         }
       ]
     },
@@ -2275,6 +2296,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "F2/F9 highlighted but neither installed fuse values nor fitment established.",
           "evidence_locator": "printed p87 distribution panel"
+        },
+        {
+          "source_page": 88,
+          "source_revision": "TP3904202-P088-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No ampere rating or installed fuse inventory printed; p4 document ratings remain distinct.",
+          "evidence_locator": "printed p88 physical circuit; P005-D01 comparison"
         }
       ]
     },
@@ -2605,6 +2633,14 @@
           "rationale": "p87 distribution illustration labels F2 and F9 at separate physical positions, corroborating p86 permanent hazard and switched direction input paths; no F2/F6 or F9/F10 internal bridge continuity, installed rating or current evidence.",
           "evidence_locator": "p87 11/2,11/9 distribution panel",
           "origin_review_commit": "590258ac342279c64339b6e4239995a8e915b5f3"
+        },
+        {
+          "source_page": 88,
+          "source_revision": "TP3904202-P088-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "p88 F15 printed1 supply and3 Y output from X SB via shared F16:1 bridge; F15 Y at external 2/4:15/4 and3/12:53a/3 region to C2:4 parallel horns and6/1, dashed6/4. Confirms dedicated horn/common wash-wipe feed; F16 not series element. No current or installed rating evidence.",
+          "evidence_locator": "p88 O88-02–04",
+          "origin_review_commit": "3ec0d211b9aa5f83d819a1ab04af16937348b7e7"
         }
       ]
     },
@@ -3059,6 +3095,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "15I/30 state-dependent supplies, no crank voltage, contact resistance or threshold.",
           "evidence_locator": "printed p86 O86-01–02, insets"
+        },
+        {
+          "source_page": 88,
+          "source_revision": "TP3904202-P088-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "p88 key0 main X not highlighted; key I horn sounding inset highlights X SB to F15/16 supply bridge. Documentary X operating-state corroboration only, not complete 0/I/II/III matrix, switch resistance, crank transients or threshold measurements.",
+          "evidence_locator": "p88 main and Horn sounding inset, O88-02",
+          "origin_review_commit": "3ec0d211b9aa5f83d819a1ab04af16937348b7e7"
         }
       ]
     },
@@ -3483,6 +3527,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Highlighted 2/36 layout and illustrated plugs do not establish actual installed equipment or orientation.",
           "evidence_locator": "printed p87 distribution and connector panels"
+        },
+        {
+          "source_page": 88,
+          "source_revision": "TP3904202-P088-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "2/4 terminal region and 3/12 contact drawing not actual installed orientation or hardware.",
+          "evidence_locator": "printed p88 physical circuit; P006-D03 comparison"
         }
       ]
     },
@@ -3584,6 +3635,13 @@
           "rationale": "Selector-associated 3/40 and C166:5 BL-GN/:6 P(W) physical labels corroborate p42; no P/N matrix or actual rotation evidence.",
           "evidence_locator": "3/40, C166, C2, C51 panels",
           "origin_review_commit": "b82ea9de6b002f1dd2a86270e8e8ffbd06bf43c5"
+        },
+        {
+          "source_page": 88,
+          "source_revision": "TP3904202-P088-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No AW inhibitor, starter50 or crank request/rotation relationship shown.",
+          "evidence_locator": "printed p88 physical circuit; P006-D05 comparison"
         }
       ],
       "thematic_cross_audits": [
@@ -3851,6 +3909,14 @@
           "rationale": "p87 2/36 highlighted flasher and explicit 2/31 SB,3/49a Y,4/49 W confirm numeric aliases from p86; p7 slot G raw Headlight flasher wording preserved; installed part number and exact socket identity remain unverified.",
           "evidence_locator": "p87 2/36 distribution panel; p86 O86-04",
           "origin_review_commit": "590258ac342279c64339b6e4239995a8e915b5f3"
+        },
+        {
+          "source_page": 88,
+          "source_revision": "TP3904202-P088-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "p88 2/4 external terminal region labeled15 and outgoing diagonal4, Y at same drawn exterior point; p7 slot C intermittent windshield wiper relay. Not a separate horn relay, no installed OEM part or socket mapping. p89 physical illustration pending.",
+          "evidence_locator": "p88 O88-03 and 12x distribution crop",
+          "origin_review_commit": "3ec0d211b9aa5f83d819a1ab04af16937348b7e7"
         }
       ]
     },
@@ -4570,6 +4636,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "EU/OS and USA/CDN plus sedan/estate views are distinct candidate configurations; not fitted target market/body harness evidence.",
           "evidence_locator": "printed p87 front/rear panels"
+        },
+        {
+          "source_page": 88,
+          "source_revision": "TP3904202-P088-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "SRS/non-SRS and dashed 6/4 variants not fitted market/body identification.",
+          "evidence_locator": "printed p88 physical circuit; P008-D01 comparison"
         }
       ]
     },
@@ -4978,6 +5051,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Connector leads illustrated, no cable bundle dimensions, conductor gauge or shield specification.",
           "evidence_locator": "printed p87 C1,C2,C3 panels"
+        },
+        {
+          "source_page": 88,
+          "source_revision": "TP3904202-P088-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Y and BL-SB colors and junctions only; no wire gauge, shielding or physical routing dimensions.",
+          "evidence_locator": "printed p88 physical circuit; P008-D02 comparison"
         }
       ]
     },
@@ -6545,6 +6625,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C1:7/8 only; no C1:24 ground or raw/conditioned speed signal.",
           "evidence_locator": "printed p87 C1 panel"
+        },
+        {
+          "source_page": 88,
+          "source_revision": "TP3904202-P088-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Horn unnumbered grounds not C1:24 ground circuit.",
+          "evidence_locator": "printed p88 physical circuit; P009-D05 comparison"
         }
       ],
       "thematic_cross_audits": [
@@ -7758,6 +7845,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C2:13 turn lead illustration only; no installed connector profile selection, mating-side keying, continuity or vacant-cavity proof.",
           "evidence_locator": "printed p87 C2 panel"
+        },
+        {
+          "source_page": 88,
+          "source_revision": "TP3904202-P088-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C2:4 and17 diagram confirms horn roles but does not identify installed C2 profile or viewing side.",
+          "evidence_locator": "printed p88 physical circuit; P010-D01 comparison"
         }
       ]
     },
@@ -8108,6 +8202,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C2:13 and C3:3/32 only; no C2:10/C3:7 branch.",
           "evidence_locator": "printed p87 C2,C3 panels"
+        },
+        {
+          "source_page": 88,
+          "source_revision": "TP3904202-P088-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C2:4 and17 only, no C2:10 or C3:7 branch selection.",
+          "evidence_locator": "printed p88 physical circuit; P004-D06 comparison"
         }
       ],
       "thematic_cross_audits": [
@@ -8458,6 +8559,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C2:13 only; no C2:9/25 BN/color evidence.",
           "evidence_locator": "printed p87 C2 panel"
+        },
+        {
+          "source_page": 88,
+          "source_revision": "TP3904202-P088-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C2:4 and17 horn circuits only, not C2:9/:25 colors.",
+          "evidence_locator": "printed p88 physical circuit; P011-D01 comparison"
         }
       ]
     },
@@ -8808,6 +8916,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C2:13 only; no C2:20/21 temperature sensor.",
           "evidence_locator": "printed p87 C2 panel"
+        },
+        {
+          "source_page": 88,
+          "source_revision": "TP3904202-P088-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C2:4 and17 horn circuits only, not ECT :20/:21.",
+          "evidence_locator": "printed p88 physical circuit; P011-D02 comparison"
         }
       ],
       "thematic_cross_audits": [
@@ -9170,6 +9285,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C2:13 only; no starter/generator D+ or amplifier routes, alternator terminal hardware.",
           "evidence_locator": "printed p87 C2 panel"
+        },
+        {
+          "source_page": 88,
+          "source_revision": "TP3904202-P088-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C2 horn leads only, no starter, D+ or power amplifier path.",
+          "evidence_locator": "printed p88 physical circuit; P011-D03 comparison"
         }
       ],
       "thematic_cross_audits": [
@@ -9523,6 +9645,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C2:13 only; no OBD/ICM links.",
           "evidence_locator": "printed p87 C2 panel"
+        },
+        {
+          "source_page": 88,
+          "source_revision": "TP3904202-P088-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C2 horn leads only, no OBD/ICM links.",
+          "evidence_locator": "printed p88 physical circuit; P011-D04 comparison"
         }
       ],
       "thematic_cross_audits": [
@@ -9879,6 +10008,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C2:13 only; no C2:32/33 or :32 BN evidence.",
           "evidence_locator": "printed p87 C2 panel"
+        },
+        {
+          "source_page": 88,
+          "source_revision": "TP3904202-P088-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C2:4 and17 only, no :32/:33 branch or fitted turbo options.",
+          "evidence_locator": "printed p88 physical circuit; P011-D05 comparison"
         }
       ]
     },
@@ -10201,6 +10337,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C2:13 turn lead illustration only; no installed connector profile selection, mating-side keying, continuity or vacant-cavity proof.",
           "evidence_locator": "printed p87 C2 panel"
+        },
+        {
+          "source_page": 88,
+          "source_revision": "TP3904202-P088-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C2:4 and17 schematic endpoints, not physical mating side or installed continuity.",
+          "evidence_locator": "printed p88 physical circuit; P011-D06 comparison"
         }
       ]
     },
@@ -12452,6 +12595,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Body turn lamp grounds only; no C51 EZK20 or C132 signal/ground/shield information.",
           "evidence_locator": "printed p87 ground panels"
+        },
+        {
+          "source_page": 88,
+          "source_revision": "TP3904202-P088-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Horn switch ground symbols not C51 EZK20 or C132 signal/shield grounds.",
+          "evidence_locator": "printed p88 physical circuit; P014-D02 comparison"
         }
       ]
     },
@@ -17558,6 +17708,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C2:13 turn lead only; no C2:9/32, F1 port, EZK5/6 supply or measured thresholds.",
           "evidence_locator": "printed p87 C2 panel"
+        },
+        {
+          "source_page": 88,
+          "source_revision": "TP3904202-P088-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "X horn feed and C2:4/17 not EZK5/6, C2:9 or actual thresholds.",
+          "evidence_locator": "printed p88 physical circuit; P034-D06 comparison"
         }
       ],
       "thematic_cross_audits": [
@@ -17971,6 +18128,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C2:13 only; no C2:32/33 or :32 BN evidence.",
           "evidence_locator": "printed p87 C2 panel"
+        },
+        {
+          "source_page": 88,
+          "source_revision": "TP3904202-P088-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No C2:32 BN or NA/turbo supply evidence.",
+          "evidence_locator": "printed p88 physical circuit; P035-D02 comparison"
         }
       ]
     },
@@ -18293,6 +18457,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C2:13 turn lead only; no C2:9/32, F1 port, EZK5/6 supply or measured thresholds.",
           "evidence_locator": "printed p87 C2 panel"
+        },
+        {
+          "source_page": 88,
+          "source_revision": "TP3904202-P088-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No C2:32/:9 EZK supply, F1 ports or loaded drop.",
+          "evidence_locator": "printed p88 physical circuit; P036-D03 comparison"
         }
       ],
       "thematic_cross_audits": [
@@ -18590,6 +18761,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "5/1 A:1 is right turn indicator branch, not evidence for turbo tach input numeral; C2:13 is turn feed.",
           "evidence_locator": "printed p87 5/1,C2 panels"
+        },
+        {
+          "source_page": 88,
+          "source_revision": "TP3904202-P088-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No tachometer or 5/1:A signal identification.",
+          "evidence_locator": "printed p88 physical circuit; P036-D04 comparison"
         }
       ]
     },
@@ -18928,6 +19106,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "15/1 dashed location labels repeated; no generator/starter B+ conductor size, lug or loaded voltage drop.",
           "evidence_locator": "printed p87 vehicle overview 15/1 labels"
+        },
+        {
+          "source_page": 88,
+          "source_revision": "TP3904202-P088-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "15/1 two R feeds corroborate previously drawn architecture; no B+ generator/starter cable, gauge, lug or loaded drop data.",
+          "evidence_locator": "printed p88 physical circuit; P040-D01 comparison"
         }
       ]
     },
@@ -19319,6 +19504,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C2:13 only; no starter/generator D+ or amplifier routes, alternator terminal hardware.",
           "evidence_locator": "printed p87 C2 panel"
+        },
+        {
+          "source_page": 88,
+          "source_revision": "TP3904202-P088-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C2:4 and17 horn circuits not alternator terminal or fitted hardware evidence.",
+          "evidence_locator": "printed p88 physical circuit; P041-D01 comparison"
         }
       ]
     },
@@ -21104,6 +21296,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Turn/hazard switch and connector views not evidence of installed headlamp relay, switch orientation, part numbers or high-beam wiring.",
           "evidence_locator": "printed p87 3/5+3/6, C2,C3 and front lamp panels"
+        },
+        {
+          "source_page": 88,
+          "source_revision": "TP3904202-P088-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No lighting relay or headlamp connector fitment; C2 horn circuit not lighting branch.",
+          "evidence_locator": "printed p88 physical circuit; P047-D01 comparison"
         }
       ],
       "owner_annotations": [
@@ -24137,6 +24336,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Turn/hazard switch and connector views not evidence of installed headlamp relay, switch orientation, part numbers or high-beam wiring.",
           "evidence_locator": "printed p87 3/5+3/6, C2,C3 and front lamp panels"
+        },
+        {
+          "source_page": 88,
+          "source_revision": "TP3904202-P088-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No USA lamp/stalk/relay parts or installed harness routing.",
+          "evidence_locator": "printed p88 physical circuit; P055-D01 comparison"
         }
       ],
       "owner_annotations": [
@@ -24901,6 +25107,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Turn/hazard switch and connector views not evidence of installed headlamp relay, switch orientation, part numbers or high-beam wiring.",
           "evidence_locator": "printed p87 3/5+3/6, C2,C3 and front lamp panels"
+        },
+        {
+          "source_page": 88,
+          "source_revision": "TP3904202-P088-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No Canada headlamp switch lead count or physical housing orientation.",
+          "evidence_locator": "printed p88 physical circuit; P057-D01 comparison"
         }
       ],
       "owner_annotations": [
@@ -29276,6 +29489,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "10/13 and10/14 turn lamps not 10/5 and10/6 foglamp pin variants; no actual fitment.",
           "evidence_locator": "printed p87 front lamp panels"
+        },
+        {
+          "source_page": 88,
+          "source_revision": "TP3904202-P088-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Horn C2:4/:17 unrelated to named-market foglamp terminals1/2 vs3/4.",
+          "evidence_locator": "printed p88 physical circuit; P080-D01 comparison"
         }
       ]
     },
@@ -29942,6 +30162,13 @@
           "rationale": "p87 physical 2/36 aliases explicitly 2/31 SB,3/49a Y,4/49 W confirm p86; dedicated flasher function corroborated, p7 slot G raw Headlight flasher discrepancy retained; actual slot/part, frequency, duty, load and internals remain unverified.",
           "evidence_locator": "p87 2/36 distribution panel",
           "origin_review_commit": "590258ac342279c64339b6e4239995a8e915b5f3"
+        },
+        {
+          "source_page": 88,
+          "source_revision": "TP3904202-P088-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "2/4 is distinct from 2/36; no turn flasher part, slot or numeric alias reconciliation.",
+          "evidence_locator": "printed p88 physical circuit; P086-D01 comparison"
         }
       ]
     },
@@ -29985,6 +30212,13 @@
           "rationale": "p87 11/2 and11/9 physical highlights; combined switch aliases 6(30) R,9(15) BL-GN,4(R) BL-GN,5(L) GN,3(49a) Y,8(49) W,10(31) SB distinguish same-color input and output. No supply bridge continuity, contact matrix or shift-lock/2/6 evidence.",
           "evidence_locator": "p87 distribution and 3/5+3/6 panel",
           "origin_review_commit": "590258ac342279c64339b6e4239995a8e915b5f3"
+        },
+        {
+          "source_page": 88,
+          "source_revision": "TP3904202-P088-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "X F15/F16 supply bridge not 15I F2/F9 or BL-GN turn input/output; no shift-lock evidence.",
+          "evidence_locator": "printed p88 physical circuit; P086-D02 comparison"
         }
       ]
     },
@@ -30029,6 +30263,13 @@
           "rationale": "p87 EU/OS 10/15 and10/16 repeater labels and SB leads to31/2 and31/10; explicit USA/CDN B230FT front-lamp pin reversals, body-specific rear grounds, sedan :3/:5. No 3/59:3 or3/7:3 reference routing shown, actual options and continuity unverified.",
           "evidence_locator": "p87 front/repeater/rear panels",
           "origin_review_commit": "590258ac342279c64339b6e4239995a8e915b5f3"
+        },
+        {
+          "source_page": 88,
+          "source_revision": "TP3904202-P088-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Horn/SRS alternative not fog/repeater switch ground or turn-lamp terminal variants.",
+          "evidence_locator": "printed p88 physical circuit; P086-D03 comparison"
         }
       ]
     },
@@ -30057,7 +30298,15 @@
         "FINAL_TOPOLOGY"
       ],
       "requirement": "Preserve depicted lead counts and distinct cavities; confirm installed harness branching and continuity without inferring splice geometry or safe probing from illustration.",
-      "reviews": []
+      "reviews": [
+        {
+          "source_page": 88,
+          "source_revision": "TP3904202-P088-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C2:4/:17 horn paths do not establish C1:7/C2:13 multiplicity or C3:3/:32 physical splices.",
+          "evidence_locator": "printed p88 physical circuit; P087-D01 comparison"
+        }
+      ]
     },
     {
       "id": "P087-D02",
@@ -30088,6 +30337,84 @@
         "FINAL_TOPOLOGY"
       ],
       "requirement": "Distinguish location leaders from electrical paths; do not infer multiple distribution units, installed tap continuity or fuse rating without separate source/measurement.",
+      "reviews": [
+        {
+          "source_page": 88,
+          "source_revision": "TP3904202-P088-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "p88 15/1 drawn as single distribution block with two R outputs to3/1:30, distinct from repeated dashed location labels in p87. F15/F16 printed1 supply bridge is separate from F2/F9 topology; actual distribution unit count, fuse taps and continuity remain unverified.",
+          "evidence_locator": "p88 O88-01–02; p87 overview",
+          "origin_review_commit": "3ec0d211b9aa5f83d819a1ab04af16937348b7e7"
+        }
+      ]
+    },
+    {
+      "id": "P088-D01",
+      "origin_page": 88,
+      "issue": "X/F15 shared horn and wash-wipe feed, 2/4:15/4 and 3/12:53a/3 common exterior regions, 6/1 and dashed6/4 branch identity",
+      "status": "PARTIAL",
+      "trigger_pages": [
+        89,
+        90,
+        91,
+        92,
+        93,
+        136,
+        137,
+        148,
+        150
+      ],
+      "watch_terms": [
+        "2/4",
+        "3/12",
+        "6/1",
+        "6/4",
+        "11/15",
+        "11/16",
+        "53a"
+      ],
+      "external_triggers": [
+        "OEM_PARTS",
+        "BENCH",
+        "VEHICLE",
+        "FINAL_TOPOLOGY"
+      ],
+      "requirement": "Reconcile physical terminal aliases and external branches against dedicated function sheets; no internal relay contact assumption, fitted fuse rating, measured current or safe input approval.",
+      "reviews": []
+    },
+    {
+      "id": "P088-D02",
+      "origin_page": 88,
+      "issue": "C2:4 Y and C2:17 BL-SB two horn parallel circuit; SRS R stub vs non-SRS contact/brush SB path and unnumbered grounds",
+      "status": "PARTIAL",
+      "trigger_pages": [
+        89,
+        90,
+        91,
+        92,
+        93,
+        136,
+        137,
+        148,
+        150
+      ],
+      "watch_terms": [
+        "3/37",
+        "16/10",
+        "16/11",
+        "C2:17",
+        "C2:4",
+        "horn",
+        "SRS"
+      ],
+      "external_triggers": [
+        "OEM_PARTS",
+        "SERVICE_SPEC",
+        "BENCH",
+        "VEHICLE",
+        "FINAL_TOPOLOGY"
+      ],
+      "requirement": "Identify exact physical horn return by variant without merging disconnected SRS stub or inferring squib topology; verify horn load, switch/contact capacity, ground, voltage/transients and safe observability. No SRS instrumentation approval.",
       "reviews": []
     }
   ],

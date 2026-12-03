@@ -19,7 +19,7 @@
     "page_audit_complete": false,
     "topology_approved": false,
     "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
-    "audit_limit": "Source capture only; mandatory prior ledger disposition and original Python gate pending."
+    "audit_limit": "Document capture and mandatory review recorded; original Python gate pending. Actual fitment, independent exhaustive coverage and topology not approved."
   },
   "topic": "Horn",
   "source_locator": "Verified original PDF SHA-256, 173 pages, 33042916 bytes; printed88/PDF90/fitz89; 596x842pt. Full 3x; 6x crops (35,70,315,435),(235,85,530,460),(90,270,330,430),(95,485,510,805); 12x distribution crop (315,280,485,355).",
@@ -149,7 +149,12 @@
     "X contact state outside illustrated 0/I, installed fuse/tap continuity and current, horn electrical ratings and transients, independent segment audit, bench/vehicle approval."
   ],
   "deferred_reaudit": {
-    "status": "PENDING",
-    "gate_execution": "Not executed; no sequential completion claim."
+    "reviewed": 36,
+    "partial_evidence": 4,
+    "no_new_evidence": 32,
+    "new_items": 2,
+    "pending": 0,
+    "origin_review_commit": "3ec0d211b9aa5f83d819a1ab04af16937348b7e7",
+    "gate_execution": "Original Python gate not yet executed; completion pending."
   }
 }
