@@ -1,0 +1,167 @@
+{
+  "schema_version": 2,
+  "record_id": "TP3904202-P104-R0",
+  "document": {
+    "id": "TP3904202",
+    "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
+    "printed_page": 104,
+    "pdf_page_1_based": 106
+  },
+  "runtime_changes": false,
+  "vehicle_connection_approved": false,
+  "next": {
+    "printed_page": 105
+  },
+  "status": {
+    "image": "CONFIRMED",
+    "scope": "BULB_MALFUNCTION_INDICATOR_SHARED_CHASSIS_DOCUMENT_PROFILE",
+    "page_capture_closed": true,
+    "page_audit_complete": false,
+    "topology_approved": false,
+    "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
+    "audit_limit": "Source capture; original gate and mandatory origin reaudits pending. Actual hardware and electrical verification not approved."
+  },
+  "topic": "Bulb malfunction indicator",
+  "source_locator": "Original PDF SHA and 173 pages verified; printed104/PDF106/fitz105,596x842pt; full 3x and 7x crops (145,205,470,460),(200,310,330,450),(65,525,510,720).",
+  "depicted_state": "Caption identifies warning lamp10/88 on failure in brake light, low beam or tail light circuits. Red path shows supply through lamp to 7/75:1, not numeric voltage/current or proof of electrical contact state or threshold.",
+  "nets": [
+    {
+      "id": "O104-01",
+      "segments": [
+        "1/1 positive R→15/1→3/1:30 twice R",
+        "1/1 negative→unnumbered ground",
+        "3/1:15R BL-R→circled junction→5/1 D:4→10/88→5/1 C:15 BL-Y→7/75:1"
+      ],
+      "note": "Separate cluster C:15 and D:4 terminals; 15R not 15I, no fuse in this depicted warning lamp path, do not conclude actual absence of protection."
+    },
+    {
+      "id": "O104-02",
+      "segments": [
+        "7/75:1 K BL-Y to warning lamp",
+        "7/75:8/31 SB via central region to 2/4:31/1 region→SB→31/31→31/10",
+        "2/4 coil/control/contact symbols shown, 31 and physical numeral1 near same corner; other 2/4 ports not labeled or connected externally here"
+      ],
+      "note": "Shared ground region depicted; not proof that warning lamp current passes in series through the wiper relay coil or contacts; actual common conductor/impedance unresolved."
+    },
+    {
+      "id": "O104-03",
+      "segments": [
+        "Upper drawing 7/75 printed terminals left-to-right 9,10,4,5,7,14,12,1,8,13,15,2,6,3,11 (staggered leader numbers)",
+        "9 common junction→winding→10 and separate winding→11",
+        "6 common junction→winding→7 and separate winding→2",
+        "14→winding→12;15→winding→13",
+        "5 common junction→winding→4 and separate winding→3",
+        "central two parallel contact-like bars with oval enclosure between 1 and8"
+      ],
+      "note": "Eight winding-like zigzag symbols; raw graphic transcription, no winding resistance, turns, polarity, threshold, reed hardware identity or load specification. Upper 3/4/5 circuit cannot be assigned from lower legend."
+    },
+    {
+      "id": "O104-04",
+      "segments": [
+        "Lower circular 7/75 legend 1 K BL-Y indicator lamp",
+        "2 56bL GN left low beam",
+        "6 56b Y-W turn/high-low beam switch (and automatic low beam Netherlands/Belgium)",
+        "7 56bR GN-W right low beam",
+        "8 31 SB ground for indicator lamp",
+        "9 54S Y-BN brake light switch",
+        "10 54L Y-R brake light left",
+        "11 54R Y brake light right",
+        "12 58R BN-W tail light",
+        "13 58L R tail light",
+        "14 57R GR fuse22",
+        "15 57L W fuse21"
+      ],
+      "note": "3,4,5 numbered in circular illustration without external legend labels. Do not infer vacant cavities. No physical viewing-side orientation or installed part."
+    }
+  ],
+  "terminal_labels": {
+    "3/1": {
+      "30": [
+        "R",
+        "R"
+      ],
+      "15R": "BL-R"
+    },
+    "5/1": {
+      "D:4": "BL-R",
+      "C:15": "BL-Y"
+    },
+    "7/75": {
+      "3": "upper winding output; lower legend unspecified",
+      "4": "upper winding output; lower legend unspecified",
+      "5": "upper common winding input; lower legend unspecified",
+      "1/K": "BL-Y",
+      "2/56bL": "GN",
+      "6/56b": "Y-W",
+      "7/56bR": "GN-W",
+      "8/31": "SB",
+      "9/54S": "Y-BN",
+      "10/54L": "Y-R",
+      "11/54R": "Y",
+      "12/58R": "BN-W",
+      "13/58L": "R",
+      "14/57R": "GR",
+      "15/57L": "W"
+    },
+    "2/4": {
+      "31/1": "SB"
+    },
+    "31/31": "SB",
+    "31/10": "SB"
+  },
+  "source_conflicts": [
+    {
+      "id": "O104-C01",
+      "finding": "Upper 7/75 5 common to 3/4 winding branches while lower diagram omits all external 3/4/5 descriptions. p66 USA/CDN 5/S Y-SB is separate additional brake lamp output from input9; do not merge the architectures or assign p104 pin5 same function."
+    },
+    {
+      "id": "O104-C02",
+      "finding": "p104 explicit10/54L Y-R versus p65/p67 raw physical10/54 label; documentary functional corroboration of p64/p66 schematic, preserve other raw labels."
+    },
+    {
+      "id": "O104-C03",
+      "finding": "2/4:31/1 shared ground region shown, not series warning circuit through intermittent relay or proof of actual common impedance."
+    }
+  ],
+  "cross_references": [
+    {
+      "page": 40,
+      "finding": "3/1 15R to cluster D:4 supply."
+    },
+    {
+      "page": 46,
+      "finding": "7/75 6,2,7 low beam path confirmed."
+    },
+    {
+      "page": 60,
+      "finding": "7/75 12–15 tail windings and aliases confirmed."
+    },
+    {
+      "page": 64,
+      "finding": "9,10,11 brake winding and left/right confirmed."
+    },
+    {
+      "page": 66,
+      "finding": "Distinct North American pin5/S third brake winding."
+    },
+    {
+      "page": 90,
+      "finding": "2/4:31 ground context, not functional coupling."
+    },
+    {
+      "page": 102,
+      "finding": "D5 optional upstream taps in prior circuit; not drawn here."
+    }
+  ],
+  "diagnostic_implications": [
+    "Lamp10/88 is aggregate warning, not per-bulb identity or digital diagnostic protocol; no DTC or ECU link established.",
+    "Candidate non-invasive observation 5/1 C:15/7/75:1 only after actual terminal, voltage, input load, transients, unpowered behavior and ground verified.",
+    "Do not infer failure threshold, pulse behavior, contact closure polarity or individual branch identity from red path alone; compare matched branch currents only as unverified diagnostic hypothesis.",
+    "No alternate variant substitution; no actuation or live measurement approval."
+  ],
+  "unresolved_items": [
+    "7/75 3/4/5 internal branch function, upper/lower graphic discrepancy, exact part number and market/option mapping; next physical page.",
+    "Warning output electrical behavior, winding construction, threshold/timing, bulb wattage, LED compatibility, failure discrimination and safe input loading.",
+    "31/31 and2/4 shared ground physical geometry and impedance, 5/1 connector viewing side and actual continuity; independent exhaustive topology audit."
+  ]
+}
