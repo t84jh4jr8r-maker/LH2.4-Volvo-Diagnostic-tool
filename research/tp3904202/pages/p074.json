@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "record_id": "TP3904202-P074-R0",
+  "record_id": "TP3904202-P074-R1",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -138,7 +138,33 @@
     "10/25 selector detents and switch 3/35 local ground identity; 10/24 internal contact and 3/78 motor terminals/relationship; later lock diagrams and OEM data.",
     "Installed F5 rating, lamp load and parasitic draw; rear ground impedance and physical pump correlation. 5/1C:1 remains open."
   ],
-  "deferred_reaudit": {
+  "deferred_reaudit": [
+    {
+      "id": "P074-D01",
+      "source_page": 100,
+      "source_revision": "TP3904202-P100-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "p100 O100-08 separate rear references10/24:2 and10/25:3 and corresponding contact branches; no C98 or physical orientation, body option not established.",
+      "evidence_locator": "p100 O100-01–08 and enlarged original; P074-D01 comparison"
+    },
+    {
+      "id": "P074-D02",
+      "source_page": 100,
+      "source_revision": "TP3904202-P100-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "p100 3/78 motor and linked contact1/8 and3/35 ground/contact depicted with separate rear lamp off-page references. No 10/25 internal selector state or actual fitment.",
+      "evidence_locator": "p100 O100-01–08 and enlarged original; P074-D02 comparison"
+    },
+    {
+      "id": "P074-D03",
+      "source_page": 100,
+      "source_revision": "TP3904202-P100-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "p100 F5 preparation supply and rear ground31/13,31/11 shown in same page; no demonstrated direct lamp load path here or common conductor with primer pump.",
+      "evidence_locator": "p100 O100-01–08 and enlarged original; P074-D03 comparison"
+    }
+  ],
+  "deferred_reaudit_prior_summary": {
     "reviewed": 30,
     "gate_matches": 29,
     "additional_manual_matches": 1,
