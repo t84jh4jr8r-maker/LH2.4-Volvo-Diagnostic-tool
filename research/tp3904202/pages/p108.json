@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "record_id": "TP3904202-P108-R2",
+  "record_id": "TP3904202-P108-R3",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -16,10 +16,10 @@
     "image": "CONFIRMED",
     "scope": "BULB_MALFUNCTION_INDICATOR_WITH_BRAKE_MONITOR_DOCUMENT_PROFILE",
     "page_capture_closed": true,
-    "page_audit_complete": true,
+    "page_audit_complete": false,
     "topology_approved": false,
     "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
-    "audit_limit": "Document capture and mandatory review completed. Actual equipment, physical/electrical validation, independent exhaustive coverage and installed topology remain unapproved."
+    "audit_limit": "Later evidence/revalidation updates require current-revision gate; earlier proof preserved. No physical or installed topology approval."
   },
   "topic": "Bulb malfunction indicator with brake monitor",
   "source_locator": "Original PDF SHA verified; 173 pages; printed108/PDF110/fitz109,596x842pt. Full 3x; 6x crops (70,55,365,385),(20,620,520,795),(65,390,280,610).",
@@ -238,6 +238,14 @@
       "id": "P108-D03",
       "source_page": 110,
       "source_revision": "TP3904202-P110-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "Separate flasher return via 31/31 to 31/10 and buckle return to 31/9 establish another documented load path at central ground. No F4/F12, 15/9, S/5 or D:4/K electrical response, common-conductor impedance or observer fault behavior.",
+      "evidence_locator": "printed p110 O110-05–07; original schematic rechecked"
+    },
+    {
+      "id": "P108-D03",
+      "source_page": 110,
+      "source_revision": "TP3904202-P110-R5",
       "outcome": "PARTIAL_EVIDENCE",
       "finding": "Separate flasher return via 31/31 to 31/10 and buckle return to 31/9 establish another documented load path at central ground. No F4/F12, 15/9, S/5 or D:4/K electrical response, common-conductor impedance or observer fault behavior.",
       "evidence_locator": "printed p110 O110-05–07; original schematic rechecked"
