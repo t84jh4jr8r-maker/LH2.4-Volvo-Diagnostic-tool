@@ -1,0 +1,216 @@
+{
+  "schema_version": 2,
+  "record_id": "TP3904202-P080-R0",
+  "document": {
+    "id": "TP3904202",
+    "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
+    "printed_page": 80,
+    "pdf_page_1_based": 82
+  },
+  "runtime_changes": false,
+  "vehicle_connection_approved": false,
+  "next": {
+    "printed_page": 81
+  },
+  "status": {
+    "image": "CONFIRMED",
+    "scope": "SHARED_FOGLIGHTS_JAPAN_SAUDI_ARABIA_TAIWAN_OVERSEAS_PROFILE",
+    "page_capture_closed": true,
+    "page_audit_complete": false,
+    "topology_approved": false,
+    "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED"
+  },
+  "topic": "Foglights, Japan, Saudi Arabia, Taiwan and Overseas",
+  "source_locator": "Original PDF 33042916 bytes SHA-256 matched and 173 pages verified; physical PDF p82 rendered at 3x and four overlapping quadrants at 5x; visually inspected title, contact states, distribution, front and rear paths.",
+  "depicted_state": {
+    "raw_caption": "Switch 3/5 for high/low beam, in high-beam position and front foglights and rear foglights on. Both the front and rear foglights light up. (With switch 3/5 in low-beam position, only the rear foglights light up)",
+    "scope": "Named market group only; caption assumes both foglight selections on. Not a complete switch state matrix or fitted Korean-market proof."
+  },
+  "nets": [
+    {
+      "id": "O80-01",
+      "path": "1/1 positive R to 15/1; four downward R branches to 2/37:1/30, two 3/1:30 feeds, and F2 upper supply; further R to 15/2 distribution. Negative battery symbol has ground symbol without numbered point in this view. 15/2 R to 3/2:3; separate distribution branch to F7 via GR-R. Do not merge F2 and F7 in series."
+    },
+    {
+      "id": "O80-02",
+      "path": "3/1:15I BL-Y to 3/2:1; 3/2:4 Y-W via 16/1:6 to 2/37:2/86, with separate Y-W branch from that coil-feed junction to 11/25:2. 3/2:7 W to 2/37:3/87. 2/37:4/85 SB to 31/31; 2/37:5/87b Y to 3/5:56; dual NO contact outputs, not 87a."
+    },
+    {
+      "id": "O80-03",
+      "path": "15/1 R supply to 11/2 element then lower printed port2 R to 3/5:30. In depicted high-beam state 3/5:56a BL-W feeds F17/F18 input network directly; no 2/50 drawn. 11/17 output BL-W off-page 10/68; 11/18 output R-W off-page 10/64, with separate GN branch at lower printed port3 toward 2/2:2/86. F18 is high-beam-dependent coil feed, not main front foglight lamp current."
+    },
+    {
+      "id": "O80-04",
+      "path": "3/5:56b Y-W via 3/2:5 reference (two Y-W branches at the reference) to 7/75:56B/6; monitor outputs 56BL/2 GN to 11/19 and 56BR/7 GN-W to 11/20. Low-beam paths not highlighted in depicted high-beam state. No downstream lamp paths drawn from F19/F20 in this view. Preserve numbered fuse ports as source labels, not physical socket orientations."
+    },
+    {
+      "id": "O80-05",
+      "path": "15/2 distribution GR-R to 11/7:1, fuse output :2 GR-R to 2/2:1/30. 2/2:2/86 GN from F18 lower tap; 2/2:4/85 Y-R to 3/7:2, selected lower contact returns via internal switch common to 3/7:3 SB and 31/31. 2/2:3/87 W-SB output highlighted; :5/87a no external lead drawn. Coil feed and lamp load supply distinct."
+    },
+    {
+      "id": "O80-06",
+      "path": "2/2:3/87 W-SB branches to 3/7:1 internal lamp supply and C2:8; W-SB interconnector branch from C2:8 to C3:13. C2:8 W-SB to 10/5:1, C3:13 W-SB to 10/6:1. Left 10/5:2 SB via drawn junction symbol to 31/2; right 10/6:2 SB via drawn junction symbol to 31/1. Raw front lamp pins1/2 differ from p78/p79 pins3/4; not interchangeable."
+    },
+    {
+      "id": "O80-07",
+      "path": "2/37 coil-feed Y-W junction to 11/25:2, through fuse to :1 Y, then 3/7:6. In depicted selection upper contact links :6 Y to :5 GR via switch internal right-hand path; 3/7:1 W-SB and the upper contact node feed two lamp symbols, common :3 SB return; lower :2 Y-R control contact selected. Rear feed is independent of 2/2:3 output in p80, unlike p78. Exact internal lamp ratings/other contact positions unverified."
+    },
+    {
+      "id": "O80-08",
+      "path": "3/7:5 GR branches to 5/1 C:14 indicator 10/89, D:3 BN to 31/31; other GR branch to C1:15 and rear lamps. Sedan GR feed junction branches to 10/53:6 and 10/46:6; both :5 SB joined at drawn junction to 31/13. Estate 10/53 to 10/46 GR shared feed, separate SB returns 31/11 left and 31/12 right; no numeric estate pins printed. D5 optional branch not drawn; not proof of nonfitment. Central ground 31/31 SB to 31/10, separate physical impedance unverified."
+    }
+  ],
+  "terminal_labels": {
+    "3/1": {
+      "30": [
+        "R",
+        "R"
+      ],
+      "15I": "BL-Y"
+    },
+    "3/2": {
+      "1": "BL-Y",
+      "3": "R",
+      "4": "Y-W",
+      "5": [
+        "Y-W",
+        "Y-W"
+      ],
+      "7": "W"
+    },
+    "3/5": {
+      "30": "R",
+      "56": "Y",
+      "56a": "BL-W",
+      "56b": "Y-W"
+    },
+    "2/37": {
+      "1/30": "R",
+      "2/86": [
+        "Y-W",
+        "Y-W branch"
+      ],
+      "3/87": "W",
+      "4/85": "SB",
+      "5/87b": "Y"
+    },
+    "7/75": {
+      "56B/6": "Y-W",
+      "56BL/2": "GN",
+      "56BR/7": "GN-W"
+    },
+    "2/2": {
+      "1/30": "GR-R",
+      "2/86": "GN",
+      "3/87": "W-SB",
+      "4/85": "Y-R",
+      "5/87a": "no external lead drawn"
+    },
+    "3/7": {
+      "1": "W-SB",
+      "2": "Y-R",
+      "3": "SB",
+      "5": "GR",
+      "6": "Y"
+    },
+    "11/25": {
+      "1": "Y",
+      "2": "Y-W"
+    },
+    "11/7": {
+      "1": "GR-R",
+      "2": "GR-R"
+    },
+    "11/18": {
+      "3": "GN branch and R-W output node; R-W own numeric tap not asserted"
+    },
+    "11/2": {
+      "2": "R to 3/5:30"
+    },
+    "C1": {
+      "15": "GR"
+    },
+    "C2": {
+      "8": "W-SB"
+    },
+    "C3": {
+      "13": "W-SB"
+    },
+    "10/5": {
+      "1": "W-SB",
+      "2": "SB"
+    },
+    "10/6": {
+      "1": "W-SB",
+      "2": "SB"
+    },
+    "5/1": {
+      "C:14": "GR",
+      "D:3": "BN"
+    },
+    "10/53 sedan": {
+      "5": "SB",
+      "6": "GR"
+    },
+    "10/46 sedan": {
+      "5": "SB",
+      "6": "GR"
+    }
+  },
+  "source_conflicts": [
+    {
+      "id": "O80-C01",
+      "finding": "p80 caption expressly identifies Japan/Saudi Arabia/Taiwan/Overseas yet uses 2/2. p7 F-slot text '2/2 USA, Canada instead' is not exhaustive worldwide usage; p78/p79 conflict remains, p80 does not establish 2/34 or 2/49 equivalence.",
+      "disposition": "PARTIAL_EVIDENCE; profile separation mandatory."
+    },
+    {
+      "id": "O80-C02",
+      "finding": "p80 3/7:6 Y via F25 corroborates p79 Y label but p78 W-SB is a different depicted architecture. p79 2/49:30/1 Y cannot be merged with p80 F25 output by color.",
+      "disposition": "PARTIAL_EVIDENCE, actual p79 profile and p78 discrepancy remain."
+    },
+    {
+      "id": "O80-C03",
+      "finding": "p80 front lamp 1/2 vs p78/p79 3/4. Same C2:8/C3:13 and wire colors do not prove identical lamp hardware or cavity mapping.",
+      "disposition": "CONFLICT or variant distinction pending p81/parts."
+    },
+    {
+      "id": "O80-C04",
+      "finding": "p80 3/5:56a BL-W direct feed vs p79 stalk BL, p78 2/50 coil BL. Raw profiles separate. 3/2:4 and :5 distinct in p80, p79 duplicate raw 4 unresolved.",
+      "disposition": "PARTIAL_EVIDENCE."
+    }
+  ],
+  "cross_references": [
+    {
+      "page": 5,
+      "finding": "F18 Japan/Taiwan/Saudi Arabia foglight function agrees with 2/2 coil supply; F25 rear foglights Japan agrees with independent rear path; p5 does not enumerate all Overseas countries."
+    },
+    {
+      "page": 7,
+      "finding": "2/2 explicit p80 use disproves exclusive USA/Canada global interpretation of F-slot text, not actual F-slot assignment."
+    },
+    {
+      "page": 78,
+      "finding": "F22 coil feed and switch6 W-SB differ from F18 and F25/Y; p80 front lamp pins1/2 differ from p78 3/4."
+    },
+    {
+      "page": 79,
+      "finding": "3/7:6 Y agrees, but 2/34 and 2/49 absent in p80 schematic, p79 physical front lamp3/4 differs."
+    }
+  ],
+  "diagnostic_implications": [
+    "For this depicted market profile with both fog switches on, loss of high-beam/F18 coil feed can extinguish front foglights while rear foglights remain supplied through F25; not a universal fault rule.",
+    "F7 main front load and F25 rear supply independently observable; a lit 10/89 is rear branch indication, not evidence of lamp current or front operation.",
+    "Korean official-import European glass headlamp owner baseline remains; 'Overseas' does not establish Korean foglight profile. No inference that profile must be Europe or this diagram.",
+    "No energized testing or actual safe input specification approved."
+  ],
+  "unresolved_items": [
+    "Actual 2/2/2/34/2/49 part and slot variants, suppression, contact rating, and full 3/7 matrix.",
+    "F2/F18/F25/F7 numbered taps, exact installed fuse ratings and continuity; p81 physical comparison.",
+    "Front lamp terminal1/2 vs3/4 actual part and harness; physical viewing orientation and market fitment.",
+    "No D5 drawn, towing option unresolved; ground impedance/causal link to pump unverified.",
+    "Independent segment-to-image audit and vehicle/bench validation remain unapproved."
+  ],
+  "deferred_reaudit": {
+    "pending": "NOT_YET_EXECUTED"
+  }
+}
