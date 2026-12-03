@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "record_id": "TP3904202-P061-R1",
+  "record_id": "TP3904202-P061-R2",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -138,5 +138,16 @@
     ],
     "source": "p60 R1, p62 expanded relay crop and p63 physical list",
     "finding": "The printed 3/87 W,W entry is consistent with p60 and p62: both W conductors originate at pin3; pin5 has no external conductor drawn. Previous p60 pin5 interpretation is superseded. Actual fitted relay/socket continuity and separate p58/59 coil alias conflict remain unverified."
-  }
+  },
+  "deferred_reaudit_prior_summary": null,
+  "deferred_reaudit": [
+    {
+      "id": "P061-D01",
+      "source_page": 79,
+      "source_revision": "TP3904202-P079-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "Sedan 10/46 6 GR,5 SB and 10/53 6 solid/dashed GR,5 SB; estate two GR leads on left, one right, with separate 31/11,31/12. Body option and actual continuity unverified.",
+      "evidence_locator": "printed p79 rear lamp and C1 panels"
+    }
+  ]
 }
