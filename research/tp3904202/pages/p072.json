@@ -177,6 +177,12 @@
     {
       "page": 21,
       "finding": "31/13 rear ground includes LH primer pump and interior lighting; p20/22 show 31/11 alternative. Shared endpoint not shared conductor proof."
+    },
+    {
+      "page": 73,
+      "source_revision": "TP3904202-P073-R0",
+      "finding": "Physical standard 10/22 GN-R 30, W-SB TK with inline device, SB T, BN 31 corroborate p72 C21 path; ECC four-wire alternate depicted. p72 return label 31B vs p73 31; p72 C3:30 BN-SB trunk vs p73 two BL-SB at cavity30; p72 3/33 BL-SB (W-SB) vs p73 BL-SB (BN-SB). Preserve original labels and unresolved variants; no physical pin remap. p73 is physical illustration, not additional operating-state schematic.",
+      "annotation_type": "CROSS_REFERENCE_ONLY_ORIGINAL_SOURCE_REVISION_UNCHANGED"
     }
   ],
   "diagnostic_implications": [
@@ -189,7 +195,8 @@
     "10/22 internal switch modes, electronic block/central load identity, timing and T/TK state behavior; compare subsequent operating-state drawings.",
     "ECC alternate path unnamed inline symbol and option selection, switch color variants and physical grounds.",
     "F5 installed load/ratings, parasitic draw and actual ground impedance; rear body variant and primer-pump correlation.",
-    "C144:1 p70 downstream traced; 5/1C:1 continuation remains open."
+    "C144:1 p70 downstream traced; 5/1C:1 continuation remains open.",
+    "p73 physical corroboration and three source-label discrepancies P073-X01–X03: see p073.json; timer operation still not established."
   ],
   "deferred_reaudit": {
     "reviewed": 47,
