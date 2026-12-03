@@ -211,7 +211,8 @@
   "deferred_requirements": [
     "p104 3/4/5 branch function and generic-vs-variant internal representation; p105–109, exact module documentation/bench",
     "K output behavior, current imbalance thresholds, winding physical identity and safe input design; actual part/bench",
-    "Cluster D:4/C:15 and shared ground 2/4/31/31/31/10 actual geometry/loaded drop; p105/107/109/114/115"
+    "Cluster D:4/C:15 and shared ground 2/4/31/31/31/10 actual geometry/loaded drop; p105/107/109/114/115",
+    "P104-D05: verify native and observer-induced false bulb failure signals at cluster C:15/K, including false suppression; exact profile and controlled bench comparison required."
   ],
   "notes": "The raw page record remains R0 to preserve already-written origin review links; this separate supplement explicitly distinguishes confirmed source observations, preliminary lookahead, and engineering hypotheses.",
   "observability_analysis": {
@@ -414,7 +415,8 @@
       "local return high resistance",
       "combined groups simultaneously active",
       "verified profile-specific startup/brake test",
-      "supply and temperature sweep within verified ratings"
+      "supply and temperature sweep within verified ratings",
+      "healthy-load false-warning discrimination, logger disconnected versus powered/unpowered/faulted observer under approved isolated fixture"
     ],
     "record_each": [
       "exact part number and variant",
@@ -436,5 +438,33 @@
     "job_id": 144346124755,
     "conclusion": "success",
     "limits": "Structural source and provenance checks only; no electrical or bench validation, no runtime changes and no vehicle connection approval."
+  },
+  "false_warning_validation": {
+    "id": "P104-D05",
+    "status": "UNVERIFIED",
+    "links": [
+      "P104-D02",
+      "P104-D03",
+      "P104-D04"
+    ],
+    "purpose": "Verify both native module/wiring false bulb-failure indication to cluster and observer-induced false assertion or suppression with all actual monitored loads healthy. No claim these faults have occurred.",
+    "source": "p104: 5/1 D:4 supply, 10/88 indicator, C:15 BL-Y to 7/75:1 K, 7/75:8 SB return. p108 startup indication is profile-specific and not a false warning by itself.",
+    "fault_hypotheses": [
+      "Module internal sensing/contact defect causing unintended K return path with matched healthy loads",
+      "K/C:15 wiring short to ground or leakage, connector moisture/contamination, intermittent contact",
+      "Healthy bulbs with wrong load ratings or unequal current due to supply/return resistance; not necessarily bulb failure",
+      "Logger input leakage to ground, excessive input capacitance, protection clamp conduction, powered/unpowered backfeed or ground offset could alter K potential or lamp current; actual susceptibility unverified",
+      "Observer channel failure, power sequencing or USB/ground coupling could falsely assert or suppress warning; actual susceptibility unverified"
+    ],
+    "bench_protocol": [
+      "Verify actual module variant, nominal loads, cluster indicator and ratings; establish independent healthy-load and optical indicator baseline with logger disconnected",
+      "Synchronize D:4, cluster C:15, module K, local return, indicator current/optical state and branch currents; differentiate assertion from actual bulb fault",
+      "Repeat identical cases with proposed observer connected and powered, unpowered, during power sequencing, and with permitted isolated single-fault fixture cases after design and FMEA approval",
+      "Compare warning state, transition time, lamp current, K potential and branch currents against disconnected baseline; verify no false assertion, suppression or changed detection within evidence-based measurement uncertainty",
+      "Include genuine bulb faults, symmetric faults, validated startup profile and other shared-load states; no vehicle fault injection"
+    ],
+    "acceptance": "No observation-induced change beyond validated uncertainty; no healthy-load false warning attributable to logger; genuine warning behavior preserved for verified module profile. Numeric thresholds and limits pending actual module evidence and bench characterization.",
+    "vehicle_connection_approved": false,
+    "bench_executed": false
   }
 }
