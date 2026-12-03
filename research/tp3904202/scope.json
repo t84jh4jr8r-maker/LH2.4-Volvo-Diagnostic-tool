@@ -17,5 +17,16 @@
     "REX-I DI"
   ],
   "mixed_pages": "Extract only in-scope or shared portions. Record excluded sections/page as intentional skip, not verified. Existing historical records retained but excluded from target graph. Review unresolved ledger items according to scope; no automatic vehicle approval.",
-  "deferred_policy": "Review all due source-page and identifier matches, log scope-based exclusions explicitly; update earlier pages if in-scope evidence changes them."
+  "deferred_policy": "Review all due source-page and identifier matches, log scope-based exclusions explicitly; update earlier pages if in-scope evidence changes them.",
+  "market_headlamp_baseline": {
+    "id": "OWNER-KR-HEADLAMP-20261203",
+    "date": "2026-12-03",
+    "evidence_type": "OWNER_STATEMENT",
+    "statement_ko": "한국 정식 수입 볼보 940은 유리 헤드램프를 장착한 유럽형 940이었으며 미국형 또는 캐나다형 헤드램프 사양이 아니었다.",
+    "statement_en": "Owner states that officially imported Korean-market Volvo 940s used European-type glass headlamps, not USA or Canadian headlamp specifications.",
+    "target_policy": "Prioritize European headlamp architecture for the official Korean import target; p54–57 USA/Canada headlamp circuits remain comparison-only and must not be used as the default Korean target pinout or load/relay topology.",
+    "limits": "Owner-confirmed research baseline, not independently verified OEM homologation or vehicle wiring/part number evidence. Exact European subvariant (general, Nordic, UK or other market option), installed lamp connector pinout, relay, switch, fuses and continuity remain unverified. Do not generalize headlamp classification to other market-dependent vehicle systems or privately imported vehicles.",
+    "runtime_changes": false,
+    "vehicle_connection_approved": false
+  }
 }
