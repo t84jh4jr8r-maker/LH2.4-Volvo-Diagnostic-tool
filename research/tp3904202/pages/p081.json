@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "record_id": "TP3904202-P081-R0",
+  "record_id": "TP3904202-P081-R1",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -231,7 +231,25 @@
     "Estate GR lead distribution and sedan dashed branch/towing option; exact connector orientation/continuity.",
     "F2/F7/F18/F25 numbered tap and physical amperages; independent exhaustive verification, bench and vehicle safety remain unapproved."
   ],
-  "deferred_reaudit": {
+  "deferred_reaudit": [
+    {
+      "id": "P081-D01",
+      "source_page": 82,
+      "source_revision": "TP3904202-P082-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "USA/CDN 3/5:56a BL-W schematic agrees with p80 BL-W, but p81 BL belongs to physical view of named-market group. No proven intermediate color transition or p81 correction.",
+      "evidence_locator": "printed p82 O82-03"
+    },
+    {
+      "id": "P081-D02",
+      "source_page": 82,
+      "source_revision": "TP3904202-P082-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "p82 estate left upper feed stub and interlamp GR plus separate SB grounds, sedan two GR lamp leads joined, no dashed branch. Not actual p81/p79 differing physical lead-count proof; body/market/option and actual wiring remain unresolved.",
+      "evidence_locator": "printed p82 O82-08"
+    }
+  ],
+  "deferred_reaudit_prior_summary": {
     "reviewed": 100,
     "partial_evidence": 13,
     "no_new_evidence": 87,

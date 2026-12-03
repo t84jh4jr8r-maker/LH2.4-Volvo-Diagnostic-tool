@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "record_id": "TP3904202-P056-R0",
+  "record_id": "TP3904202-P056-R1",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -229,5 +229,15 @@
     "Actual Canadian and target market fitment, internal 3/2 and 3/5 state matrix, 16/1:6 bridge and switch5 physical continuity.",
     "Stalk load current, rating, voltage drop, monitor threshold, fuse ratings, transient safety, independent exhaustive visual coverage.",
     "No runtime or vehicle connection approval."
+  ],
+  "deferred_reaudit": [
+    {
+      "id": "P056-D02",
+      "source_page": 82,
+      "source_revision": "TP3904202-P082-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "USA/CDN p82 explicit low-beam foglight operating condition with 2/37 highlighted outputs and F19/F20 active; post-F19 auxiliary coil branch. Not Canadian ignition-II light switch0 automatic state, no inference of that coil state or actual electrical behavior.",
+      "evidence_locator": "printed p82 O82-02,O82-03,O82-04"
+    }
   ]
 }
