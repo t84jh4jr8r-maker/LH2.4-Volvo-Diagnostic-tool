@@ -16,10 +16,10 @@
     "image": "CONFIRMED",
     "scope": "BULB_MALFUNCTION_INDICATOR_SHARED_CHASSIS_PHYSICAL_ILLUSTRATIONS",
     "page_capture_closed": true,
-    "page_audit_complete": false,
+    "page_audit_complete": true,
     "topology_approved": false,
     "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
-    "audit_limit": "Full page and five 6x crops inspected; mandatory reaudits and original Python gate pending. Installed profile, continuity, electrical safety and independent exhaustive coverage unapproved."
+    "audit_limit": "Document capture and mandatory review completed. Actual equipment, physical/electrical validation, independent exhaustive coverage and installed topology remain unapproved."
   },
   "topic": "Bulb malfunction indicator — component locations and connector illustrations",
   "source_locator": "Verified original SHA and 173 pages; printed105/PDF107/fitz106, 596x842pt. Full 3x image; 6x crops (50,55,330,245),(335,55,575,245),(50,512,282,804),(285,660,575,804),(60,300,545,520).",
@@ -160,5 +160,24 @@
     "Actual fitted module/cluster/relay identity, connector viewing side, numbered cavity orientation and harness continuity; 7/75 full variant pinmap and actual pin3/4/5 roles.",
     "15/1 selected lead count vs p103 six leads, actual rail/branch mapping, 31/31 and31/10 ground/tap geometry, 2/4 dual SB actual termination and loaded impedance.",
     "P104-D05 false assertion/suppression, observer leakage and loading, actual lamp state/current, electrical acceptance criteria remain unverified; no bench test or vehicle connection."
-  ]
+  ],
+  "deferred_reaudit": {
+    "reviewed": 64,
+    "automatic_candidates": 64,
+    "partial_evidence": 15,
+    "conflict": 0,
+    "no_new_evidence": 49,
+    "new_items": 2,
+    "ledger_commit": "a9a58e5eef27de8f21261ec6e914b8247a3861e0",
+    "pending": 0,
+    "gate_execution": "Original Python self-test (6 assertions) and 105 --check passed on exact checkout. Prior 271 entries and 4465 reviews retained, 15 origin links verified, prior p104 baseline gate passed. Separate cumulative queue 3277 candidates across 76 pages. P104-D05 partial evidence and unresolved status verified.",
+    "gate_execution_evidence": {
+      "checkout_commit": "a9a58e5eef27de8f21261ec6e914b8247a3861e0",
+      "workflow_run_id": 47139171716,
+      "job_id": 144369612536,
+      "result": "success",
+      "url": "https://github.com/t84jh4jr8r-maker/LH2.4-Volvo-Diagnostic-tool/actions/runs/47139171716/job/144369612536",
+      "ledger_blob": "4e70eea6308483c3b9cf57d83f166b8f4d3c57f9"
+    }
+  }
 }
