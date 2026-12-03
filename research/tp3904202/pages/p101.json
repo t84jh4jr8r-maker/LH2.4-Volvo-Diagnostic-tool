@@ -16,10 +16,10 @@
     "image": "CONFIRMED",
     "scope": "PRE_ROUTED_ANTI_THEFT_ALARM_SHARED_CHASSIS_PHYSICAL_ILLUSTRATIONS",
     "page_capture_closed": true,
-    "page_audit_complete": false,
+    "page_audit_complete": true,
     "topology_approved": false,
     "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
-    "audit_limit": "Source capture only; mandatory review and original Python gate pending. No installed equipment, intervention, topology or vehicle approval."
+    "audit_limit": "Document capture and mandatory review completed. Actual equipment, physical/electrical validation, independent exhaustive coverage and installed topology remain unapproved."
   },
   "topic": "Pre-routed wiring for anti-theft alarm physical illustrations",
   "source_locator": "Original SHA-256 and 173 pages verified; printed101/PDF103/fitz102, 596x842pt; full 3x and 6x crops (0,35,310,440),(280,35,596,440),(0,400,310,842),(280,400,596,842).",
@@ -358,5 +358,24 @@
   "unresolved_items": [
     "Actual equipment, connector mating side, C166 and starter contact mapping, source conflicts 3/78 and3/32, 2/7 timing and safe electrical specs.",
     "Actual physical fuses, common conductors, grounding and independent exhaustive topology audit."
-  ]
+  ],
+  "deferred_reaudit": {
+    "reviewed": 97,
+    "automatic_candidates": 97,
+    "partial_evidence": 20,
+    "conflict": 3,
+    "no_new_evidence": 74,
+    "new_items": 0,
+    "ledger_commit": "54f44a3564b0f87a5ba21aecfd95bf2cc724e1d5",
+    "pending": 0,
+    "gate_execution": "Original Python self-test (6 assertions) and 101 --check passed on exact checkout. Prior 260 entries and 4067 reviews retained, 23 origin links verified, prior p100 baseline gate passed. Separate cumulative queue 2846 candidates across 70 pages.",
+    "gate_execution_evidence": {
+      "checkout_commit": "3883563aefadf0ea4d3ae394b482d1184349eaa9",
+      "workflow_run_id": 47114343026,
+      "job_id": 144281190123,
+      "result": "success",
+      "url": "https://github.com/t84jh4jr8r-maker/LH2.4-Volvo-Diagnostic-tool/actions/runs/47114343026/job/144281190123",
+      "ledger_blob": "1ee6cdcd70e88ab88c7c8198d0a3a99699509951"
+    }
+  }
 }
