@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "record_id": "TP3904202-P061-R0",
+  "record_id": "TP3904202-P061-R1",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -130,6 +130,13 @@
     }
   ],
   "unresolved_items": [
-    "Actual connector viewing side, body variant and part numbers; sedan color discrepancy, pin3 W,W vs schematic pin5 W; exact installed lamp carrier continuity."
-  ]
+    "Actual connector viewing side, body variant and part numbers; sedan R-W color discrepancy; actual fitted lamp carrier and relay socket continuity; separate 85/86 alias conflict remains."
+  ],
+  "corrections_R1": {
+    "superseded_unresolved_items": [
+      "Actual connector viewing side, body variant and part numbers; sedan color discrepancy, pin3 W,W vs schematic pin5 W; exact installed lamp carrier continuity."
+    ],
+    "source": "p60 R1, p62 expanded relay crop and p63 physical list",
+    "finding": "The printed 3/87 W,W entry is consistent with p60 and p62: both W conductors originate at pin3; pin5 has no external conductor drawn. Previous p60 pin5 interpretation is superseded. Actual fitted relay/socket continuity and separate p58/59 coil alias conflict remain unverified."
+  }
 }
