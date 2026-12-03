@@ -1,0 +1,807 @@
+{
+  "schema_version": 2,
+  "record_id": "TP3904202-P116-R0",
+  "document": {
+    "id": "TP3904202",
+    "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
+    "printed_page": 116,
+    "pdf_page_1_based": 118
+  },
+  "runtime_changes": false,
+  "vehicle_connection_approved": false,
+  "next": {
+    "printed_page": 117
+  },
+  "status": {
+    "image": "CONFIRMED",
+    "scope": "SPEEDOMETER_AND_TRIPMETER_SHARED_B230",
+    "page_capture_closed": false,
+    "page_audit_complete": false,
+    "topology_approved": false,
+    "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
+    "audit_limit": "Direct pixel capture; canonical prior reviews, original gate and independent full electrical validation pending."
+  },
+  "topic": "Speedometer and tripmeter",
+  "source_locator": "Original PDF 33042916 bytes SHA256 verified, 173 pages; p116/PDF118/fitz117, 596x842pt; full 2.5x and four overlapping 5x crops inspected.",
+  "source_conditions": {
+    "raw": [
+      "Ignition ON",
+      "Car is driven"
+    ],
+    "limits": "No speed calibration, ignition crank behavior, pulse count, sensor output magnitude or timing specified. Red marking graphic state only."
+  },
+  "components": [
+    [
+      "1/1",
+      "battery"
+    ],
+    [
+      "15/1",
+      "distribution"
+    ],
+    [
+      "3/1",
+      "ignition switch"
+    ],
+    [
+      "5/1",
+      "combined instrument"
+    ],
+    [
+      "19/3",
+      "speedometer and tripmeter"
+    ],
+    [
+      "11/41",
+      "cluster fuse"
+    ],
+    [
+      "C1",
+      "harness connector"
+    ],
+    [
+      "31/6",
+      "reference ground"
+    ],
+    [
+      "7/33",
+      "speedometer sensor coil drawing and toothed rotating target"
+    ],
+    [
+      "UNNUMBERED_SEALED_CONNECTOR",
+      "two labelled contacts 2,1 and arrow Seal"
+    ],
+    [
+      "UNNUMBERED_PASSIVE",
+      "rectangular resistor symbol between D:2 and internal reference junction; rating and actual component technology unverified"
+    ],
+    [
+      "UNNUMBERED_INLINE_GLYPH",
+      "circled mark on BL-R feed, no assigned connector ID"
+    ]
+  ],
+  "terminal_labels": {
+    "3/1": {
+      "30": [
+        "R",
+        "R"
+      ],
+      "15R": "BL-R"
+    },
+    "5/1": {
+      "A:2": "BN-GR",
+      "D:1": "GN-W",
+      "D:2": "BN-W",
+      "D:4": "BL-R"
+    },
+    "19/3": {
+      "S−": "internal reference junction",
+      "S+": "D:1 path",
+      "+": "11/41 protected feed"
+    },
+    "C1": {
+      "11": "BN-W",
+      "12": "GN-W",
+      "24": "BN-GR"
+    },
+    "UNNUMBERED_SEALED_CONNECTOR": {
+      "1": {
+        "harness": "BN-W",
+        "sensor_side": "BN"
+      },
+      "2": {
+        "harness": "GN-W",
+        "sensor_side": "GN-W"
+      }
+    },
+    "7/33": {
+      "unnumbered_upper": "GN-W",
+      "unnumbered_lower": "BN"
+    }
+  },
+  "paths": [
+    [
+      "1/1 positive",
+      "R",
+      "15/1"
+    ],
+    [
+      "1/1 negative",
+      "unnumbered ground",
+      "ground symbol"
+    ],
+    [
+      "15/1",
+      "R",
+      "3/1 first 30"
+    ],
+    [
+      "15/1",
+      "R",
+      "3/1 second 30"
+    ],
+    [
+      "3/1:15R",
+      "BL-R via unnumbered circled mark",
+      "5/1 D:4"
+    ],
+    [
+      "5/1 D:4",
+      "internal conductor",
+      "11/41 lower"
+    ],
+    [
+      "11/41 upper",
+      "internal conductor",
+      "19/3 +"
+    ],
+    [
+      "5/1 A:2",
+      "BN-GR",
+      "C1:24"
+    ],
+    [
+      "C1:24",
+      "BN-GR",
+      "31/6"
+    ],
+    [
+      "5/1 A:2",
+      "internal conductor",
+      "J_SPEED_REF"
+    ],
+    [
+      "J_SPEED_REF",
+      "internal conductor",
+      "19/3 S−"
+    ],
+    [
+      "J_SPEED_REF",
+      "unnumbered rectangular resistor symbol",
+      "5/1 D:2"
+    ],
+    [
+      "5/1 D:1",
+      "internal conductor",
+      "19/3 S+"
+    ],
+    [
+      "5/1 D:2",
+      "BN-W twisted pair conductor",
+      "C1:11"
+    ],
+    [
+      "5/1 D:1",
+      "GN-W twisted pair conductor",
+      "C1:12"
+    ],
+    [
+      "C1:11",
+      "BN-W twisted pair conductor",
+      "UNNUMBERED_SEALED_CONNECTOR:1"
+    ],
+    [
+      "C1:12",
+      "GN-W twisted pair conductor",
+      "UNNUMBERED_SEALED_CONNECTOR:2"
+    ],
+    [
+      "UNNUMBERED_SEALED_CONNECTOR:1",
+      "BN",
+      "7/33 unnumbered lower lead"
+    ],
+    [
+      "UNNUMBERED_SEALED_CONNECTOR:2",
+      "GN-W",
+      "7/33 unnumbered upper lead"
+    ],
+    [
+      "7/33 upper lead",
+      "drawn winding",
+      "7/33 lower lead"
+    ]
+  ],
+  "source_segments": [
+    {
+      "id": "S116-01",
+      "locator": "upper right",
+      "finding": "Battery1/1 ground symbol and R to15/1, two R branches to switch30 labels; 15R contact drawn active by caption. No complete switch truth table."
+    },
+    {
+      "id": "S116-02",
+      "locator": "upper middle",
+      "finding": "15R BL-R through circled inline glyph to D:4, then 11/41 and 19/3 +. No D:3 or E shown; absence on this functional sheet does not mean unused in fitted cluster."
+    },
+    {
+      "id": "S116-03",
+      "locator": "upper left 5x",
+      "finding": "Clear filled junction J_SPEED_REF between A:2 internal line, 19/3 S− internal line and top of unnumbered rectangle. Bottom of rectangle connects D:2 BN-W. This directly resolves p114 drawing-level candidate series resistor relation; D:2 not same ideal net as S− or A:2, no direct short allowed. Exact resistance, function, tolerance, dissipation and PCB implementation unknown."
+    },
+    {
+      "id": "S116-04",
+      "locator": "upper left",
+      "finding": "D:1 GN-W runs independently to 19/3 S+; crosses nearby graphic boundaries without junction to D:2 or ground. Do not merge."
+    },
+    {
+      "id": "S116-05",
+      "locator": "lower left",
+      "finding": "C1:24 BN-GR continuous independent reference lead to31/6; C1:11 BN-W and :12 GN-W separately run as twisted pair above and below C1. No braid/drain/shield symbol; twist pitch and cable specs unknown."
+    },
+    {
+      "id": "S116-06",
+      "locator": "lower middle/right",
+      "finding": "Seal arrow to unnumbered two-position connector block; top2 GN-W unchanged, bottom1 changes BN-W to BN sensor-side. Do not assign ID or imply seal technology/authorized removal."
+    },
+    {
+      "id": "S116-07",
+      "locator": "lower right",
+      "finding": "7/33 winding drawn between two leads, toothed rotating target and red arrow. Supports inductive passive pickup architecture as inference, not proven sensor impedance, output waveform, reluctor tooth count, exact physical location or pulses/km; stylized gear tooth count not calibration data."
+    }
+  ],
+  "cross_references": [
+    {
+      "page": 9,
+      "finding": "C1:11 BN-W and12 GN-W sensor pair; :24 BN-GR to31/6 now explicit continuous path."
+    },
+    {
+      "page": 20,
+      "finding": "31/6 reference ground connection explicit; no measured sharing or ABS wheel sensor merge."
+    },
+    {
+      "page": 30,
+      "finding": "Raw sensor D:1/D:2 distinct from conditioned E cruise output; p116 does not depict E. A:2→C1:24→31/6 explicit."
+    },
+    {
+      "page": 22,
+      "finding": "No LH34 conditioned E branch on p116; retain separate engine-management path."
+    },
+    {
+      "page": 114,
+      "finding": "D2 rectangular passive and A2/S− common junction now explicit; D1 direct S+ and D4 via11/41. No E pin-count evidence or full internal PCB graph."
+    },
+    {
+      "page": 115,
+      "finding": "D1 S+/D2 S− physical aliases refer external connector labels; p116 actual drawn D2 series resistor before internal S−. D3− not shown here. Preserve distinct nodes."
+    }
+  ],
+  "diagnostic_implications": [
+    "Candidate sensor architecture from winding/rotating toothed target, no waveform or calibration spec. Distinguish raw sensor differential voltage D1−D2 from internal S+−S− and each lead relative to A2/31/6; no ideal isolated/floating or hard-ground input assumption.",
+    "Do not bridge D2 to A2 or D3, inject test pulses into installed car, or bypass 11/41. Observer input impedance, leakage, capacitance, common-mode and powered/unpowered/fault behavior must preserve OEM signal and resistor/reference network; no vehicle connection approved.",
+    "Fault isolation hypotheses: 15R/D4 feed drop, 11/41 interruption, reference A2/C1:24/31/6 drop, C1:11/12 intermittent, sealed connector corrosion/open, pickup winding/target fault, internal passive path or gauge failure. E downstream missing pulse can be separate; no single causal claim.",
+    "Test design only: isolated current-limited representative bench, exact part identification, OEM-rated stimulus limits first; verify sensor open/short only on approved emulator, reference offset, observer disconnected/powered/unpowered and optical speed/trip plus independent conditioned output if present; never infer wheel tooth count from drawing."
+  ],
+  "unresolved_items": [
+    "P116-D01: 7/33 fitted part, winding resistance/inductance, waveform/range, tooth count, air gap, pulses/km and wheel/axle calibration.",
+    "P116-D02: unnumbered resistor between D2 and J_SPEED_REF, actual value/function/tolerance, internal PCB path and safe differential observer loading.",
+    "P116-D03: unnumbered Seal connector identity/mating orientation, BN-W→BN transition, twisted pair geometry, actual continuity and separate 31/6 ground impedance.",
+    "P116-D04: D4/11/41 ratings/transients, A2 reference, D3 and E relationship, actual speed/trip/conditioned output behavior and bench/FMEA qualification."
+  ],
+  "sequential_review_disposition": {
+    "base_commit": "9f68d9d438f16f802ec2c351067d6533b72057cf",
+    "ledger_blob": "2d038d7eb4e02e9356223f706f33146564bb92b4",
+    "ledger_entries": 311,
+    "ledger_reviews": 5810,
+    "canonical_ledger_changed": false,
+    "origin_pages_changed": false,
+    "candidate_detection": "JS candidate detector only; original Python gate pending",
+    "original_python_116_check": "NOT_RUN",
+    "pending_candidates": [
+      {
+        "id": "P002-D03",
+        "origin_page": 2,
+        "issue": "Shield terminations and grounding",
+        "status": "PARTIAL",
+        "reasons": [
+          "identifier_or_keyword:ground"
+        ]
+      },
+      {
+        "id": "P003-D03",
+        "origin_page": 3,
+        "issue": "Target harness routing and equipment",
+        "status": "OPEN",
+        "reasons": [
+          "identifier_or_keyword:harness"
+        ]
+      },
+      {
+        "id": "P005-D01",
+        "origin_page": 5,
+        "issue": "Installed fuse values and equipment",
+        "status": "PARTIAL",
+        "reasons": [
+          "identifier_or_keyword:fuse"
+        ]
+      },
+      {
+        "id": "P005-D02",
+        "origin_page": 5,
+        "issue": "Fuse-load association vs paths and current",
+        "status": "PARTIAL",
+        "reasons": [
+          "identifier_or_keyword:fuse"
+        ]
+      },
+      {
+        "id": "P006-D01",
+        "origin_page": 6,
+        "issue": "Switch contact resistance, thresholds and crank transients",
+        "status": "CONFLICT",
+        "reasons": [
+          "identifier_or_keyword:3/1",
+          "identifier_or_keyword:15R"
+        ]
+      },
+      {
+        "id": "P008-D01",
+        "origin_page": 8,
+        "issue": "Target body and market harness",
+        "status": "OPEN",
+        "reasons": [
+          "identifier_or_keyword:harness"
+        ]
+      },
+      {
+        "id": "P008-D02",
+        "origin_page": 8,
+        "issue": "Cable bundle, connectors, wire gauge and shielding",
+        "status": "PARTIAL",
+        "reasons": [
+          "identifier_or_keyword:connector",
+          "identifier_or_keyword:harness"
+        ]
+      },
+      {
+        "id": "P009-D01",
+        "origin_page": 9,
+        "issue": "C1 actual fitment, viewing orientation and continuity",
+        "status": "PARTIAL",
+        "reasons": [
+          "identifier_or_keyword:C1"
+        ]
+      },
+      {
+        "id": "P009-D02",
+        "origin_page": 9,
+        "issue": "C1 dash rows not proof of vacant cavities",
+        "status": "OPEN",
+        "reasons": [
+          "identifier_or_keyword:C1"
+        ]
+      },
+      {
+        "id": "P009-D03",
+        "origin_page": 9,
+        "issue": "C1 fuel sender/primer pump pins 9,16,17",
+        "status": "RESOLVED_DOCUMENT",
+        "reasons": [
+          "identifier_or_keyword:C1"
+        ]
+      },
+      {
+        "id": "P009-D04",
+        "origin_page": 9,
+        "issue": "C1 speedometer sensor pins 11,12",
+        "status": "PARTIAL",
+        "reasons": [
+          "scheduled_cross_reference",
+          "identifier_or_keyword:C1",
+          "identifier_or_keyword:speedometer"
+        ]
+      },
+      {
+        "id": "P009-D05",
+        "origin_page": 9,
+        "issue": "C1 pin 24 ground",
+        "status": "PARTIAL",
+        "reasons": [
+          "identifier_or_keyword:C1",
+          "identifier_or_keyword:ground"
+        ]
+      },
+      {
+        "id": "P009-D06",
+        "origin_page": 9,
+        "issue": "C1 rear heater/window load pins 10,50,51,53",
+        "status": "PARTIAL",
+        "reasons": [
+          "identifier_or_keyword:C1"
+        ]
+      },
+      {
+        "id": "P009-D07",
+        "origin_page": 9,
+        "issue": "C1 multiple functions pins 29,35,36,38,41",
+        "status": "PARTIAL",
+        "reasons": [
+          "identifier_or_keyword:C1"
+        ]
+      },
+      {
+        "id": "P009-D08",
+        "origin_page": 9,
+        "issue": "Remaining C1 endpoints, voltage and loading",
+        "status": "CONFLICT",
+        "reasons": [
+          "identifier_or_keyword:C1"
+        ]
+      },
+      {
+        "id": "P014-D02",
+        "origin_page": 14,
+        "issue": "C51 EZK20 ground and C132 amplifier/knock sensor ground/shield distinctions",
+        "status": "PARTIAL",
+        "reasons": [
+          "identifier_or_keyword:ground"
+        ]
+      },
+      {
+        "id": "P020-D03",
+        "origin_page": 20,
+        "issue": "31/6 ABS/speedometer/cruise and separate sensor return",
+        "status": "PARTIAL",
+        "reasons": [
+          "scheduled_cross_reference",
+          "identifier_or_keyword:31/6"
+        ]
+      },
+      {
+        "id": "P030-D02",
+        "origin_page": 30,
+        "issue": "C1:24 ground31/6 and conditioned speedometer E output vs raw sensor pair",
+        "status": "PARTIAL",
+        "reasons": [
+          "scheduled_cross_reference",
+          "identifier_or_keyword:31/6",
+          "identifier_or_keyword:C1"
+        ]
+      },
+      {
+        "id": "P036-D04",
+        "origin_page": 36,
+        "issue": "Turbo tach branch p36 raw 5/1:A no terminal numeral; dedicated cluster circuit required",
+        "status": "OPEN",
+        "reasons": [
+          "identifier_or_keyword:5/1"
+        ]
+      },
+      {
+        "id": "P040-D01",
+        "origin_page": 40,
+        "issue": "B230 generator B+ to starter30 and battery, separate distribution15/1; fitted cable gauge, lugs and loaded drop",
+        "status": "PARTIAL",
+        "reasons": [
+          "identifier_or_keyword:15/1"
+        ]
+      },
+      {
+        "id": "P060-D01",
+        "origin_page": 60,
+        "issue": "Sedan tail lamp supply color p60 R/BN-W versus p61 R-W lamp carrier labels; cross-body branches and exact carrier terminals",
+        "status": "CONFLICT",
+        "reasons": [
+          "identifier_or_keyword:C1"
+        ]
+      },
+      {
+        "id": "P061-D01",
+        "origin_page": 61,
+        "issue": "Actual body variant, C1/C22/C25 orientation and rear lamp carrier, plate lamp and ground continuity",
+        "status": "PARTIAL",
+        "reasons": [
+          "identifier_or_keyword:C1"
+        ]
+      },
+      {
+        "id": "P062-D02",
+        "origin_page": 62,
+        "issue": "USA/Canada F25 absence from function drawing, D5/C1:26/27 absent and 3/2 CDN switch inset contact matrix",
+        "status": "PARTIAL",
+        "reasons": [
+          "identifier_or_keyword:C1"
+        ]
+      },
+      {
+        "id": "P063-D01",
+        "origin_page": 63,
+        "issue": "Physical North American lamp carriers, C1/C22/C25 connectors, orientation, ground and actual body/market fitment",
+        "status": "OPEN",
+        "reasons": [
+          "identifier_or_keyword:C1"
+        ]
+      },
+      {
+        "id": "P066-D02",
+        "origin_page": 66,
+        "issue": "North American brake circuit C1:28/D5 omission, fuse4 supply, actual towing and extra lamp installation, independent circuit audit",
+        "status": "PARTIAL",
+        "reasons": [
+          "identifier_or_keyword:C1"
+        ]
+      },
+      {
+        "id": "P068-D02",
+        "origin_page": 68,
+        "issue": "Reverse lamp feed from F12 15R, SB switched feed vs SB ground; market/body and optional D5:8 branch",
+        "status": "PARTIAL",
+        "reasons": [
+          "identifier_or_keyword:C1"
+        ]
+      },
+      {
+        "id": "P068-D05",
+        "origin_page": 68,
+        "issue": "Shared 15R supply and shift-lock coil/start-node loading; contact short/backfeed versus isolated open and mechanical/hydraulic load alternatives",
+        "status": "PARTIAL",
+        "reasons": [
+          "identifier_or_keyword:15R"
+        ]
+      },
+      {
+        "id": "P081-D02",
+        "origin_page": 81,
+        "issue": "Estate rear foglamp GR lead multiplicity p81 left10/53 one/right10/46 two versus p79 left two/right one; p81 sedan left solid GR only versus p79 dashed GR branch",
+        "status": "PARTIAL",
+        "reasons": [
+          "identifier_or_keyword:C1"
+        ]
+      },
+      {
+        "id": "P087-D02",
+        "origin_page": 87,
+        "issue": "15/1 repeated dashed location references, actual physical distribution unit/branch arrangement and F2/F9 rail/socket geometry",
+        "status": "PARTIAL",
+        "reasons": [
+          "identifier_or_keyword:15/1"
+        ]
+      },
+      {
+        "id": "P103-D02",
+        "origin_page": 103,
+        "issue": "3/1 physical 15I BL-R twice versus p6/p102 BL-Y; 15R BL-R agrees",
+        "status": "CONFLICT",
+        "reasons": [
+          "identifier_or_keyword:3/1",
+          "identifier_or_keyword:15R"
+        ]
+      },
+      {
+        "id": "P104-D03",
+        "origin_page": 104,
+        "issue": "Warning supply D:4, return K/C:15 and module8 local ground, shared 2/4/31/31/31/10 reference and safe non-invasive observation",
+        "status": "PARTIAL",
+        "reasons": [
+          "identifier_or_keyword:D:4"
+        ]
+      },
+      {
+        "id": "P104-D05",
+        "origin_page": 104,
+        "issue": "False bulb-failure assertion or suppression at instrument cluster 5/1 C:15 / 7/75 K: native module/wiring defect versus diagnostic observer loading, leakage, backfeed or ground-reference fault",
+        "status": "PARTIAL",
+        "reasons": [
+          "identifier_or_keyword:D:4"
+        ]
+      },
+      {
+        "id": "P105-D01",
+        "origin_page": 105,
+        "issue": "Physical cluster D:4/C:15 and 7/75 K/1,31/8, actual mating side/cavity orientation, fitted module/cluster identity and warning bulb holder/PCB path",
+        "status": "PARTIAL",
+        "reasons": [
+          "identifier_or_keyword:5/1",
+          "identifier_or_keyword:D:4"
+        ]
+      },
+      {
+        "id": "P105-D02",
+        "origin_page": 105,
+        "issue": "2/4:31/1 two SB leads, central31/31 strip and31/10 multi-lead attachment; 15/1 three R depicted vs p103 six R; actual physical branch/rail and ground termination",
+        "status": "PARTIAL",
+        "reasons": [
+          "identifier_or_keyword:15/1"
+        ]
+      },
+      {
+        "id": "P107-D01",
+        "origin_page": 107,
+        "issue": "K/1 raw BLY versus C:15 BL-Y and p106 BL-Y; highlighted 10/88 rear holder, actual cluster PCB and module/connector mating side",
+        "status": "PARTIAL",
+        "reasons": [
+          "identifier_or_keyword:D:4"
+        ]
+      },
+      {
+        "id": "P108-D03",
+        "origin_page": 108,
+        "issue": "Separate D:4 ignition supply, F12:1/3→15/9→S/5 protected input, F4 permanent brake supply and separate31/10 vs31/13 return; false warning/clear under supply or observer faults",
+        "status": "PARTIAL",
+        "reasons": [
+          "identifier_or_keyword:D:4"
+        ]
+      },
+      {
+        "id": "P109-D01",
+        "origin_page": 109,
+        "issue": "Physical 10/88 holder, D:4 and C:15 connector, C7:1/2, C1:3/4 and unnumbered 3/9 leads; exact fitted parts",
+        "status": "PARTIAL",
+        "reasons": [
+          "identifier_or_keyword:D:4"
+        ]
+      },
+      {
+        "id": "P109-D02",
+        "origin_page": 109,
+        "issue": "F4/F12 physical locations and separate 15/9,31/31 rails,31/10 attachment and selective 15/1 leads",
+        "status": "PARTIAL",
+        "reasons": [
+          "identifier_or_keyword:15/1"
+        ]
+      },
+      {
+        "id": "P109-D03",
+        "origin_page": 109,
+        "issue": "Native and observer-induced 10/88 warning assertion/suppression and safe physical monitoring",
+        "status": "PARTIAL",
+        "reasons": [
+          "identifier_or_keyword:D:4"
+        ]
+      },
+      {
+        "id": "P111-D03",
+        "origin_page": 111,
+        "issue": "31/9,31/10,31/31, F9/F10 physical socket taps and 15/1 distribution",
+        "status": "PARTIAL",
+        "reasons": [
+          "identifier_or_keyword:15/1"
+        ]
+      },
+      {
+        "id": "P113-D01",
+        "origin_page": 113,
+        "issue": "C1:26 W-SB-adjacent annotation versus p9 W towing, and B:7 BL-GN (GN) variant",
+        "status": "CONFLICT",
+        "reasons": [
+          "identifier_or_keyword:C1"
+        ]
+      },
+      {
+        "id": "P114-D01",
+        "origin_page": 114,
+        "issue": "Cluster connector E 1-pin legend vs E1/E2 drawing and dot; C:12 omission, fitted cluster/cavity orientation and options",
+        "status": "CONFLICT",
+        "reasons": [
+          "scheduled_cross_reference",
+          "identifier_or_keyword:5/1",
+          "identifier_or_keyword:speedometer"
+        ]
+      },
+      {
+        "id": "P114-D02",
+        "origin_page": 114,
+        "issue": "Internal warning rail, 11/41 fuse, 4/4 RHEO and 4/5 HIC, 10/74/91 and blank lamp alternatives",
+        "status": "PARTIAL",
+        "reasons": [
+          "scheduled_cross_reference",
+          "identifier_or_keyword:11/41",
+          "identifier_or_keyword:5/1"
+        ]
+      },
+      {
+        "id": "P114-D03",
+        "origin_page": 114,
+        "issue": "7/7 cluster sender, 6/33-1/-2 fuel sender, D:1/2 and E speed signals, A:6 coil tach safe observation",
+        "status": "PARTIAL",
+        "reasons": [
+          "scheduled_cross_reference",
+          "identifier_or_keyword:5/1",
+          "identifier_or_keyword:speedometer"
+        ]
+      },
+      {
+        "id": "P114-D05",
+        "origin_page": 114,
+        "issue": "False assertion/suppression of bulb, brake, charging, oil, MIL and belt warnings under native faults or diagnostic observer",
+        "status": "OPEN",
+        "reasons": [
+          "scheduled_cross_reference",
+          "identifier_or_keyword:5/1"
+        ]
+      },
+      {
+        "id": "P114-D06",
+        "origin_page": 114,
+        "issue": "Candidate internal diode test bus and 10/87 D+ lamp-check path, diode orientation and exact branch topology",
+        "status": "PARTIAL",
+        "reasons": [
+          "scheduled_cross_reference",
+          "identifier_or_keyword:5/1"
+        ]
+      },
+      {
+        "id": "P114-D08",
+        "origin_page": 114,
+        "issue": "11/41 rating, C:1 permanent vs D:4 switched feed, A:2 reference vs D:3 ground, D:2 passive symbol and E discrepancy",
+        "status": "PARTIAL",
+        "reasons": [
+          "scheduled_cross_reference",
+          "identifier_or_keyword:11/41",
+          "identifier_or_keyword:5/1",
+          "identifier_or_keyword:31/6",
+          "identifier_or_keyword:speedometer"
+        ]
+      },
+      {
+        "id": "P115-D01",
+        "origin_page": 115,
+        "issue": "E pin count, D7/5/3 identity and fitted connector orientation",
+        "status": "PARTIAL",
+        "reasons": [
+          "scheduled_cross_reference",
+          "identifier_or_keyword:5/1",
+          "identifier_or_keyword:speedometer"
+        ]
+      },
+      {
+        "id": "P115-D02",
+        "origin_page": 115,
+        "issue": "D1 S+/D2 S−, D3−/D4+ physical aliases and electrical properties",
+        "status": "PARTIAL",
+        "reasons": [
+          "scheduled_cross_reference",
+          "identifier_or_keyword:5/1",
+          "identifier_or_keyword:speedometer",
+          "identifier_or_keyword:11/41"
+        ]
+      },
+      {
+        "id": "P115-D03",
+        "origin_page": 115,
+        "issue": "C3:24 R-SB vs p12 BL-W and C2:32 variant distinction",
+        "status": "PARTIAL",
+        "reasons": [
+          "scheduled_cross_reference"
+        ]
+      },
+      {
+        "id": "P115-D04",
+        "origin_page": 115,
+        "issue": "Sender/switch physical location versus electrical behavior and actual fitment",
+        "status": "PARTIAL",
+        "reasons": [
+          "scheduled_cross_reference"
+        ]
+      },
+      {
+        "id": "P115-D05",
+        "origin_page": 115,
+        "issue": "Optical warning positions, illumination and native vs observer interference",
+        "status": "PARTIAL",
+        "reasons": [
+          "scheduled_cross_reference",
+          "identifier_or_keyword:5/1"
+        ]
+      }
+    ]
+  }
+}
