@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "record_id": "TP3904202-P058-R0",
+  "record_id": "TP3904202-P058-R1",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -200,5 +200,23 @@
     "2/37 coil label/physical socket conflict; actual diode/suppression polarity and part number.",
     "3/59 internal circuit, command range and motor feedback/current/angle characteristics; exact fitted option and ground/splice geometry.",
     "Off-page 5/1B:1,5/1A:5,11/21:2 and 11/25 region independent tracing; full visual segment audit and safety design."
+  ],
+  "deferred_reaudit": [
+    {
+      "id": "P058-D01",
+      "source_page": 60,
+      "source_revision": "TP3904202-P060-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "p60 numeric2 Y-W and4 SB plus p61 aliases corroborate p46/47; p58/59 opposite raw labels remain. No selection of canonical polarity.",
+      "evidence_locator": "PL02"
+    },
+    {
+      "id": "P058-D01",
+      "source_page": 61,
+      "source_revision": "TP3904202-P061-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "p61 2/86 Y-W and4/85 SB again contradict p59. Existing CONFLICT maintained pending exact fitted relay/socket evidence.",
+      "evidence_locator": "2/37 list"
+    }
   ]
 }
