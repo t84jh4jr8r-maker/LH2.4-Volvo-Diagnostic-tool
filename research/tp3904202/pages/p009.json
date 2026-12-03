@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "record_id": "TP3904202-P009-R24",
+  "record_id": "TP3904202-P009-R25",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -1207,6 +1207,22 @@
       "outcome": "PARTIAL_EVIDENCE",
       "finding": "p102 C1:5 SB,7 GN,8 BL-GN,14 BL-GN,15 GR,25 W-SB,26 W,27 GR,28 Y-BN paths to D5. No installed continuity, connector orientation or loading.",
       "evidence_locator": "p102 towing-hook schematic; P009-D08 comparison"
+    },
+    {
+      "id": "P009-D01",
+      "source_page": 103,
+      "source_revision": "TP3904202-P103-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "Nine C1 labels shown, 7 GN twice; 25 color conflicts with p9. No mating-side or installed continuity.",
+      "evidence_locator": "printed p103 C1; P009-D01 comparison"
+    },
+    {
+      "id": "P009-D08",
+      "source_page": 103,
+      "source_revision": "TP3904202-P103-R0",
+      "outcome": "CONFLICT",
+      "finding": "C1:25 GN-R conflicts with p9 and p102 W-SB; D5:9 W-SB corroborates p102. Other C1 5/7/8/14/15/26/27/28 labels agree. No actual continuity/loading.",
+      "evidence_locator": "printed p103 C1,D5 and p9; P009-D08 comparison"
     }
   ]
 }
