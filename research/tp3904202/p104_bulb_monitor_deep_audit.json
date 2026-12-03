@@ -1,0 +1,217 @@
+{
+  "schema_version": 1,
+  "id": "TP3904202-P104-DEEP-AUDIT-R0",
+  "source_page_revision": "TP3904202-P104-R0",
+  "document": {
+    "id": "TP3904202",
+    "sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
+    "printed_page": 104,
+    "pdf_page_1_based": 106,
+    "pages_total": 173,
+    "detail_crops": [
+      {
+        "rect_pt": [
+          212,
+          310,
+          320,
+          445
+        ],
+        "scale": 12
+      },
+      {
+        "rect_pt": [
+          270,
+          550,
+          405,
+          685
+        ],
+        "scale": 8
+      }
+    ]
+  },
+  "status": {
+    "source_capture": "CONFIRMED",
+    "electrical_properties": "UNVERIFIED",
+    "actual_fitment": "UNVERIFIED",
+    "topology_approved": false,
+    "vehicle_connection_approved": false,
+    "runtime_changes": false,
+    "mandatory_reaudit_complete": false
+  },
+  "purpose": "Supplement to p104 R0; no change to original page record or original gate; lookahead does not close later pages.",
+  "internal_edges": [
+    {
+      "from": 9,
+      "to": 10,
+      "kind": "winding-like symbol",
+      "role": "left brake"
+    },
+    {
+      "from": 9,
+      "to": 11,
+      "kind": "winding-like symbol",
+      "role": "right brake"
+    },
+    {
+      "from": 5,
+      "to": 4,
+      "kind": "winding-like symbol",
+      "role": "unassigned in p104 lower legend"
+    },
+    {
+      "from": 5,
+      "to": 3,
+      "kind": "winding-like symbol",
+      "role": "unassigned in p104 lower legend"
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "kind": "winding-like symbol",
+      "role": "right low beam"
+    },
+    {
+      "from": 6,
+      "to": 2,
+      "kind": "winding-like symbol",
+      "role": "left low beam"
+    },
+    {
+      "from": 14,
+      "to": 12,
+      "kind": "winding-like symbol",
+      "role": "right tail"
+    },
+    {
+      "from": 15,
+      "to": 13,
+      "kind": "winding-like symbol",
+      "role": "left tail"
+    },
+    {
+      "from": 1,
+      "to": 8,
+      "kind": "central contact-like symbol with oval enclosure",
+      "role": "warning return; bars appear separated; red highlight reaches 1 side only; exact hardware and mechanical state unverified"
+    }
+  ],
+  "warning_path": {
+    "source": "battery 1/1+ R ->15/1 ->3/1:30 twice R",
+    "supply": "3/1:15R BL-R -> circled junction ->5/1 D:4",
+    "lamp": "10/88 between D:4 and C:15",
+    "output": "5/1 C:15 BL-Y ->7/75:1 K",
+    "return": "7/75:8 SB ->2/4:31/1 shared node region ->31/31 ->31/10",
+    "limits": "No numerical voltage, no specified fuse on depicted lamp supply path; no claim actual circuit unfused. 2/4 is not a series functional element of bulb detection; common resistance and exact branch arrangement unverified."
+  },
+  "lookahead": [
+    {
+      "page": 105,
+      "pdf_page": 107,
+      "status": "PRELIMINARY_SOURCE_CROSS_REFERENCE",
+      "finding": "Physical 5/1 D:4 BL-R/C:15 BL-Y; 7/75 K/1 BL-Y,31/8 SB; 2/4 31/1 SB,SB; 31/31 underside strip and31/10 attachment. Confirms labels, not actual mating side or lug resistance."
+    },
+    {
+      "page": 106,
+      "pdf_page": 108,
+      "status": "PRELIMINARY_SOURCE_CROSS_REFERENCE",
+      "finding": "Extra brake lamp variant: p106 lower legend 5/S Y-SB high-level brake lamp USA/CDN; 10/54L Y-R left brake and extra brake EU/OS. p106 upper graphic resembles 104 generic drawing but p66 explicitly three brake windings from9. Do not combine internal representations or transfer pin5 role to p104."
+    },
+    {
+      "page": 108,
+      "pdf_page": 110,
+      "status": "PRELIMINARY_SOURCE_CROSS_REFERENCE",
+      "finding": "Brake-monitor variant: 5/S BL-R fuse-protected15 rail, distinct from USA/CDN high-level brake output. Caption states ignition ON warning lit; pedal press extinguishes warning if fault-free. This startup warning logic only confirmed for this documented profile, not all 7/75."
+    }
+  ],
+  "prior_references": [
+    {
+      "page": 46,
+      "finding": "6 Y-W input,2 GN left output via F19,7 GN-W right via F20; winding topology confirmed."
+    },
+    {
+      "page": 60,
+      "finding": "F21 W ->15 ->13 R; F22 GR ->14 ->12 BN-W; D5 parking branches upstream of windings."
+    },
+    {
+      "page": 64,
+      "finding": "9 Y-BN ->10 Y-R and11 Y; D5:6 upstream of monitoring. p64/p66 rear lamp component IDs differ from p108: p108 Y-R C1:3 ->10/43, Y C1:4 ->10/50; p66 Y-R->10/50,Y->10/43. Use raw wire, pin and profile, no renumbering."
+    },
+    {
+      "page": 66,
+      "finding": "USA/CDN 9/54S common feeds three brake sensing windings including 5/S Y-SB; conflicts with unassigned generic p104 5 common to3/4 if treated as same canonical graph."
+    },
+    {
+      "page": 102,
+      "finding": "D5 brake and parking feeds upstream of monitored branches; no direct evidence all trailer faults are sensed."
+    }
+  ],
+  "diagnostic_model": {
+    "status": "UNVERIFIED_ENGINEERING_HYPOTHESIS",
+    "concept": "Current imbalance sensing is plausible from paired winding-like symbols and central contact; exact reed contact technology, winding direction, turns, magnetic coupling and sensitivity not specified by p104. Idealized differential magnetomotive force N_L I_L - N_R I_R only a hypothesis; no numeric threshold.",
+    "observation_candidates": [
+      {
+        "signal": "5/1 C:15 /7/75:1 K",
+        "role": "aggregate warning line, not individual lamp or DTC",
+        "limits": "Actual voltage range, transients, polarity, loaded lamp voltage, off-state behavior, input impedance/leakage/capacitance, unpowered/fault behavior unverified"
+      },
+      {
+        "signal": "5/1 D:4",
+        "role": "warning supply 15R reference",
+        "limits": "Actual loaded voltage, ground/reference, supply noise and key-state timing unverified"
+      },
+      {
+        "signal": "7/75:8",
+        "role": "local return",
+        "limits": "actual ground drop, differential observation and isolation requirements unverified"
+      }
+    ],
+    "fmea": [
+      {
+        "fault": "One branch open/high resistance",
+        "expected": "Potential current imbalance and warning when corresponding lamps energized; not guaranteed or locatable from K alone",
+        "required": "known fitted bulb load, synchronized branch currents and supply/output, contact behavior"
+      },
+      {
+        "fault": "Both branches open or similarly degraded",
+        "expected": "An imbalance-only detector may fail to detect symmetric faults; actual response unverified, especially brake-monitor variant",
+        "required": "bench fault matrix with exact part/profile"
+      },
+      {
+        "fault": "Wrong bulb rating or LED retrofit",
+        "expected": "May change balance/response; no confirmed compatibility or threshold",
+        "required": "OEM bulb ratings, actual current and bench tests"
+      },
+      {
+        "fault": "10/88 lamp or C:15 wire open",
+        "expected": "No visible warning possible even if monitor detects fault; output voltage alone can be ambiguous",
+        "required": "independent lamp supply/continuity and module output observation"
+      },
+      {
+        "fault": "31/31 or31/10 high resistance",
+        "expected": "Warning return potential may shift, possible shared-load effects; no causal engine-stall or wiper linkage inferred",
+        "required": "measured local ground drops under synchronized loads"
+      },
+      {
+        "fault": "Wrong variant pin5 assignment",
+        "expected": "Input/output role reversal risk; do not use universal pinmap",
+        "required": "actual part number and OEM profile plus continuity"
+      }
+    ],
+    "bench_plan": [
+      "Identify exact module part number and profile; no substitution by housing alone.",
+      "Verify passive pin continuity and internal isolation using controlled bench setup with module removed, no vehicle connection.",
+      "Characterize nominal lamp loads from verified specifications; use appropriately protected bench supply and current-limited loads after ratings established.",
+      "Observe K, D:4 equivalent supply, local return and paired currents for off/healthy/single-open/both-open/high-resistance/unequal load states and brake-monitor startup if applicable.",
+      "Determine numeric threshold, hysteresis, latency and temperature/supply effects only from evidence; define input design and FMEA before any vehicle observation."
+    ],
+    "non_approvals": [
+      "No live vehicle probe or injection; no current shunt insertion; no active diagnostic actuation; no ECU integration claim; no implemented diagnostic classifier."
+    ]
+  },
+  "deferred_requirements": [
+    "p104 3/4/5 branch function and generic-vs-variant internal representation; p105–109, exact module documentation/bench",
+    "K output behavior, current imbalance thresholds, winding physical identity and safe input design; actual part/bench",
+    "Cluster D:4/C:15 and shared ground 2/4/31/31/31/10 actual geometry/loaded drop; p105/107/109/114/115"
+  ],
+  "notes": "The raw page record remains R0 to preserve already-written origin review links; this separate supplement explicitly distinguishes confirmed source observations, preliminary lookahead, and engineering hypotheses."
+}
