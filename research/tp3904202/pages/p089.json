@@ -19,7 +19,7 @@
     "page_audit_complete": false,
     "topology_approved": false,
     "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
-    "audit_limit": "Source capture; mandatory sequential re-audit and original Python gate pending. No installed hardware or SRS safety approval."
+    "audit_limit": "Document capture and mandatory review recorded; original Python gate pending. Actual fitment, independent exhaustive coverage and topology not approved."
   },
   "topic": "Horn physical illustrations",
   "source_locator": "Original PDF SHA-256 verified; 173 pages; printed89/PDF91/fitz90, 596x842 pt. Full 3x and four 6x crops (25,55,330,425),(280,55,585,425),(25,400,330,820),(280,400,585,820); p88 original image revisited.",
@@ -161,7 +161,12 @@
     "SRS/non-SRS contact and ground geometry, actual horn ratings/current and installed variant; no SRS probing. Independent exhaustive coverage and bench/vehicle validation pending."
   ],
   "deferred_reaudit": {
-    "status": "PENDING",
-    "gate_execution": "Not executed; no completion claim."
+    "reviewed": 47,
+    "partial_evidence": 8,
+    "no_new_evidence": 39,
+    "new_items": 2,
+    "pending": 0,
+    "origin_review_commit": "cb6b5bb7fa60b530437ef87a422d2f6bc08d77c8",
+    "gate_execution": "Original Python gate not yet executed; completion pending."
   }
 }
