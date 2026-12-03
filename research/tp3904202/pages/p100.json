@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "record_id": "TP3904202-P100-R0",
+  "record_id": "TP3904202-P100-R1",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -330,7 +330,33 @@
     }
   },
   "capture_clarification": "Initial 6x reading in O100-01 left lower port numerals unresolved. Direct 12x original crop (300,380,430,500) resolves F2 lower2 and4, F5 lower4; F2 upper1 faint. Preserve earlier observation as capture history; these are page-local labels, not physically verified sockets. p4 ratings 25A and15A are documentary values, not actual installed fuses.",
-  "deferred_reaudit": {
+  "deferred_reaudit": [
+    {
+      "id": "P100-D01",
+      "source_page": 101,
+      "source_revision": "TP3904202-P101-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "p101 physical D2/D3/D4 leader numbers and wire labels corroborate p100 preparation connector records; no actual installation, mating side or electrical characteristics. Not evidence of fitted alarm.",
+      "evidence_locator": "p101 D2/D3/D4 panels"
+    },
+    {
+      "id": "P100-D02",
+      "source_page": 101,
+      "source_revision": "TP3904202-P101-R0",
+      "outcome": "CONFLICT",
+      "finding": "p101 physical 3/78 contact terminal1 SB and8 GN-R contradict p100 terminal1 GN-R and8 SB and p74/75. Motor6/7 colors and five two-position actuator drawings corroborate p100, 3/35 W-SB shown. 3/14/C79 location only, 2/7 position only. No remap or actuation approval.",
+      "evidence_locator": "p101 3/78,3/35,2/7 and actuator panels; p100 O100-07/08; p74/75"
+    },
+    {
+      "id": "P100-D03",
+      "source_page": 101,
+      "source_revision": "TP3904202-P101-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "p101 D3 physical labels, F2/2/7 position, repeated 15/1 dashed location and31/10 attachment corroborate component placement only; F5/F12,15/9,31/31 and fuse tap numerals absent. No physical continuity or measured drop.",
+      "evidence_locator": "p101 D3,2/7,11/2,31/10 and overview"
+    }
+  ],
+  "deferred_reaudit_prior_summary": {
     "reviewed": 106,
     "automatic_candidates": 106,
     "partial_evidence": 32,
