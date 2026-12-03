@@ -15,11 +15,11 @@
   "status": {
     "image": "CONFIRMED",
     "scope": "SHARED_TURN_SIGNALS_HAZARD_WARNING_B230_WITH_NAMED_VARIANT",
-    "page_capture_closed": false,
-    "page_audit_complete": false,
+    "page_capture_closed": true,
+    "page_audit_complete": true,
     "topology_approved": false,
     "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
-    "audit_limit": "Full page, four overlapping crops and three detailed crops inspected; mandatory review pending."
+    "audit_limit": "Document capture and mandatory review completed. Actual fitted market, physical/electrical validation, independent exhaustive coverage and topology remain unapproved."
   },
   "topic": "Turn signals and hazard warning flashers",
   "source_locator": "Original PDF SHA-256 verified, 173 pages, printed86/PDF88/fitz87, 596x842 pt; full 3x, four 5x crops (10,45,315,450),(280,45,590,450),(10,425,315,830),(280,425,590,830); 9x crops (104,225,425,376),(137,60,395,245),(259,250,322,315).",
@@ -223,9 +223,17 @@
     "partial_evidence": 9,
     "no_new_evidence": 82,
     "new_items": 3,
-    "pending": "PYTHON_GATE_PENDING",
+    "pending": 0,
     "origin_review_commit": "0c39ea1c0d7124d9cfbacc7e5821753b1d0d0ff3",
     "ledger_commit": "e7cba5173fe32aa57e7dfbc9dc3e3280938db827",
-    "gate_execution": "Original Python gate pending on exact checkout."
+    "gate_execution": "Original Python review_gate.py --self-test and 86 --check passed on exact checkout; prior ledger 228 entries and 3124 reviews preserved; 7 prior pages preserve raw sources; 9 exact origin links verified. Prior baseline p85 gate independently rechecked; regression queue separate and not cleared.",
+    "gate_execution_evidence": {
+      "checkout_commit": "220ab98bcda1214853bac28c77b0e1314f7e62d1",
+      "workflow_run_id": 47079409605,
+      "job_id": 144159061541,
+      "result": "success",
+      "url": "https://github.com/t84jh4jr8r-maker/LH2.4-Volvo-Diagnostic-tool/actions/runs/47079409605/job/144159061541",
+      "ledger_blob": "0100feefcf4a73c39636bde3899dcda0bb5964e8"
+    }
   }
 }
