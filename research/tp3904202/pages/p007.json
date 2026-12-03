@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "record_id": "TP3904202-P007-R9",
+  "record_id": "TP3904202-P007-R10",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -419,6 +419,22 @@
       "outcome": "CONFLICT",
       "finding": "p59 86/2 SB and 85/4 Y-W versus p47 86/2 Y-W and 85/4 SB. Actual fitted relay/socket and polarity unknown.",
       "evidence_locator": "2/37 distribution lead list"
+    },
+    {
+      "id": "P007-D02",
+      "source_page": 60,
+      "source_revision": "TP3904202-P060-R0",
+      "outcome": "CONFLICT",
+      "finding": "p60 numeric relay2 Y-W and4 SB, separate W leads at3 and5; p61 aliases 2/86 Y-W and4/85 SB contradict p59 reverse labels. W,W notation at3 vs separate p60 pin5 trace retained. Actual coil suppression and contact ratings unresolved.",
+      "evidence_locator": "PL02 and p61 list"
+    },
+    {
+      "id": "P007-D02",
+      "source_page": 61,
+      "source_revision": "TP3904202-P061-R0",
+      "outcome": "CONFLICT",
+      "finding": "Raw p61 2/86 Y-W,4/85 SB matches p47, not p59. 3/87 W,W printed without separate5 line. No physical resolution.",
+      "evidence_locator": "distribution list"
     }
   ]
 }
