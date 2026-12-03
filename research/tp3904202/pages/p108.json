@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "record_id": "TP3904202-P108-R0",
+  "record_id": "TP3904202-P108-R1",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -217,7 +217,25 @@
     "Rear lamp raw ID conflict, actual body/market carriers and ground return; no 10/19 or D5 branch inferred absent in vehicle.",
     "No electrical/physical or runtime approval."
   ],
-  "deferred_reaudit": {
+  "deferred_reaudit": [
+    {
+      "id": "P108-D01",
+      "source_page": 109,
+      "source_revision": "TP3904202-P109-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "Physical indicator and brake switch points corroborate p108 sequence observation locations; no timing, release/reset or actual healthy/fault response.",
+      "evidence_locator": "printed p109 panels A,E,H; original physical illustrations"
+    },
+    {
+      "id": "P108-D03",
+      "source_page": 109,
+      "source_revision": "TP3904202-P109-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "D:4/C:15, 15R BL-R, F4/F12, 15/9 versus 31/31 and 31/10 plus C7/3/9 support separate protected feed and return checks; no numbered taps, rear31/13 or observer response.",
+      "evidence_locator": "printed p109 panels A,B,D,E,H,I,J; original physical illustrations"
+    }
+  ],
+  "deferred_reaudit_prior_summary": {
     "reviewed": 91,
     "automatic_candidates": 91,
     "partial_evidence": 43,
