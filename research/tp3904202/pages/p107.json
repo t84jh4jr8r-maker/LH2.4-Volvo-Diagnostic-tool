@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "record_id": "TP3904202-P107-R0",
+  "record_id": "TP3904202-P107-R1",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -185,7 +185,25 @@
     "C1:3/4/18 mating side and rear component ID conflict 10/43/10/50, extra lamp connector identity unresolved.",
     "15/1 branch geometry, actual dual SB termination and ground taps, safe observation and false warning test not executed."
   ],
-  "deferred_reaudit": {
+  "deferred_reaudit": [
+    {
+      "id": "P107-D01",
+      "source_page": 108,
+      "source_revision": "TP3904202-P108-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "p108 schematic explicitly K/1 BL-Y and cluster C:15 BL-Y, D:4 BL-R with startup optical behavior. Raw p107 BLY retained; no actual continuity, PCB or mating orientation.",
+      "evidence_locator": "printed p108 original upper/middle schematic and lower legend; P107-D01 comparison"
+    },
+    {
+      "id": "P107-D02",
+      "source_page": 108,
+      "source_revision": "TP3904202-P108-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "p108 5/S BL-R protected input differs from p107 5/S Y-SB physical output label; p108 54L/10 Y-R→10/43 and54R/11 Y→10/50 repeat raw conflict. No C1:18/extra connector shown; no market fitment or universal 5 role.",
+      "evidence_locator": "printed p108 original upper/middle schematic and lower legend; P107-D02 comparison"
+    }
+  ],
+  "deferred_reaudit_prior_summary": {
     "reviewed": 75,
     "automatic_candidates": 75,
     "partial_evidence": 29,
