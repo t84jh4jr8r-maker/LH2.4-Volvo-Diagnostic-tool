@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "record_id": "TP3904202-P104-R10",
+  "record_id": "TP3904202-P104-R11",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -476,6 +476,30 @@
       "outcome": "PARTIAL_EVIDENCE",
       "finding": "10/88 rear holder explicitly highlighted with leader, D:4 and C:15 on distinct connectors, K/1 BLY raw and31/8 SB at module. Supports independent optical indicator and signal-path checks with known healthy loads; actual false warning/suppression or observer influence untested.",
       "evidence_locator": "printed p107 physical panels; P104-D05 comparison"
+    },
+    {
+      "id": "P104-D02",
+      "source_page": 114,
+      "source_revision": "TP3904202-P114-R1",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "10/88 red switched feed, upper node to C:15 candidate and downward diode branch to shared D+ test bus candidate. Optical warning is not solely 7/75 state; threshold/latency/installed module unverified.",
+      "evidence_locator": "printed p114 I01/I05/I06/I07"
+    },
+    {
+      "id": "P104-D03",
+      "source_page": 114,
+      "source_revision": "TP3904202-P114-R1",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "D:4 BL-R internal 11/41 feed and C:15 BL-Y warning endpoint; D:3 BN→31/31→31/10 distinct A:2 reference. Candidate diode-test branch adds alternate warning path; no measured return impedance.",
+      "evidence_locator": "printed p114 I01/I06/I09"
+    },
+    {
+      "id": "P104-D05",
+      "source_page": 114,
+      "source_revision": "TP3904202-P114-R1",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "Specific candidate shared diode-bus path couples 10/88 upper node to 10/87/D+ via diodes; test native startup behavior and observer leakage/backfeed/power-off/ground effects separately from genuine bulb failure, with optical baseline. No demonstrated interference or connection approval.",
+      "evidence_locator": "printed p114 I05/I06/I07 plus bench requirements"
     }
   ],
   "deferred_reaudit_prior_summary": {
