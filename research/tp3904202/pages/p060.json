@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "record_id": "TP3904202-P060-R0",
+  "record_id": "TP3904202-P060-R1",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -86,9 +86,10 @@
         "3/2:7 W → 2/37:3",
         "2/37:4 SB → 31/31 → 31/10",
         "2/37:1 R → linked contact common",
-        "2/37:5 W → F21/F22 common upper conductor"
+        "2/37:3 second W lead → F21/F22 common upper conductor",
+        "2/37:5 lower contact depicted without external conductor"
       ],
-      "note": "p60 numeric pins, p61 prints 1/30 R,2/86 Y-W,3/87 W,W,4/85 SB. Preserve exact raw W,W notation at pin3 alongside p60 distinct W traces at pins3 and5; p61 does not separately list pin5. Do not normalize or merge without physical continuity. p61 coil aliases corroborate p47, contradict p59.",
+      "note": "Re-read p60 7x crop: W fuse feed branches at pin3; p61 3/87 W,W corroborates. Pin5 no external conductor drawn; actual socket population not inferred. Prior R0 note superseded. Coil alias conflict p58/59 retained.",
       "source": {
         "printed_page": 60,
         "region": "Light switch and linked relay"
@@ -99,7 +100,7 @@
       "id": "PL03",
       "topic": "Fuses 21 and 22 lower branches",
       "traces": [
-        "2/37:5 W → common upper conductor 11/21 and 11/22",
+        "2/37:3 second W lead → common upper conductor 11/21 and 11/22",
         "11/21 lower conductor W → 7/75:15 (57L)",
         "11/21 lower conductor W → C1:26 → dashed D5:7",
         "11/21 lower conductor W → left front/plate-light junction",
@@ -199,9 +200,12 @@
       "schematic": {
         "1": "R",
         "2": "Y-W",
-        "3": "W",
+        "3": [
+          "W",
+          "W"
+        ],
         "4": "SB",
-        "5": "W"
+        "5": "no external conductor drawn"
       },
       "physical_p61": {
         "1/30": "R",
@@ -238,8 +242,110 @@
     }
   ],
   "unresolved_items": [
-    "2/37 W,W pin3 physical notation vs p60 pin3/pin5 paths, prior coil alias conflict and installed part number.",
+    "Actual 2/37 socket continuity, coil alias conflict and installed part number; documentary pin3/pin5 discrepancy corrected.",
     "Individual sedan lamp supply endpoint/cross-body path and physical R-W color discrepancy; C9/C139 exact branch path and F21/22 numbered taps.",
     "F25 regional contact matrix, actual target option, load specifications, monitor electrical behavior and independent exhaustive segment verification."
-  ]
+  ],
+  "deferred_reaudit": [
+    {
+      "id": "P060-D01",
+      "source_page": 62,
+      "source_revision": "TP3904202-P062-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "North American schematic also shows R/BN-W from C1 toward sedan carriers, confirming similar documentary routing but not exact carrier assignment.",
+      "evidence_locator": "NA62-06"
+    },
+    {
+      "id": "P060-D01",
+      "source_page": 63,
+      "source_revision": "TP3904202-P063-R0",
+      "outcome": "CONFLICT",
+      "finding": "p63 repeats sedan R-W carrier labels while C1 and estate labels R/BN-W corroborate p62; discrepancy remains for sedan physical colors.",
+      "evidence_locator": "sedan carrier, C1 and estate panels"
+    },
+    {
+      "id": "P060-D02",
+      "source_page": 62,
+      "source_revision": "TP3904202-P062-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "Direct reinspection of p60 7x and p62 5x relay crop: slanted W conductor joins upper contact3 lead; lower contact5 drawn without external lead. Prior pin5 trace is superseded; document discrepancy cleared, physical socket mapping not verified.",
+      "evidence_locator": "NA62-02; p60 relay crop PDF rect(250,150,360,255)"
+    },
+    {
+      "id": "P060-D02",
+      "source_page": 63,
+      "source_revision": "TP3904202-P063-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "p63 3/87 W,W matches p61 and corrected p60/p62 drawing. No physical cavity or continuity evidence.",
+      "evidence_locator": "distribution list"
+    },
+    {
+      "id": "P060-D03",
+      "source_page": 62,
+      "source_revision": "TP3904202-P062-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "F21/F22 and monitor ports12–15 same as p60; D5 and C1:26/27 not shown. No exact fuse tap or fitted equipment confirmation.",
+      "evidence_locator": "NA62-03,05"
+    }
+  ],
+  "corrections_R1": {
+    "reason": "Original p60 and p62 enlarged relay crops independently re-read in current review; p60 R0 pin5 W trace was transcription error, not document discrepancy.",
+    "superseded_groups": [
+      {
+        "id": "PL02",
+        "topic": "Light switch and linked relay",
+        "traces": [
+          "3/2:4 Y-W → 16/1:6 → 2/37:2",
+          "3/2:7 W → 2/37:3",
+          "2/37:4 SB → 31/31 → 31/10",
+          "2/37:1 R → linked contact common",
+          "2/37:5 W → F21/F22 common upper conductor"
+        ],
+        "note": "p60 numeric pins, p61 prints 1/30 R,2/86 Y-W,3/87 W,W,4/85 SB. Preserve exact raw W,W notation at pin3 alongside p60 distinct W traces at pins3 and5; p61 does not separately list pin5. Do not normalize or merge without physical continuity. p61 coil aliases corroborate p47, contradict p59.",
+        "source": {
+          "printed_page": 60,
+          "region": "Light switch and linked relay"
+        },
+        "runtime_enabled": false
+      },
+      {
+        "id": "PL03",
+        "topic": "Fuses 21 and 22 lower branches",
+        "traces": [
+          "2/37:5 W → common upper conductor 11/21 and 11/22",
+          "11/21 lower conductor W → 7/75:15 (57L)",
+          "11/21 lower conductor W → C1:26 → dashed D5:7",
+          "11/21 lower conductor W → left front/plate-light junction",
+          "11/22 lower conductor GR → 7/75:14 (57R)",
+          "11/22 lower conductor GR → C1:27 → dashed D5:5",
+          "11/22 lower conductor GR → C9:3 / C139:1 / right front branch"
+        ],
+        "note": "6x crop shows lower common conductor with multiple numbered taps; p61 lists F21:1/2/3 W, F22:2/3 GR; exact numeric alias association and C9/C139 branch stub orientation not approved; dashed D5 continuation not proof of fitted equipment.",
+        "source": {
+          "printed_page": 60,
+          "region": "Fuses 21 and 22 lower branches"
+        },
+        "runtime_enabled": false
+      }
+    ],
+    "superseded_relay_labels_raw": {
+      "2/37": {
+        "schematic": {
+          "1": "R",
+          "2": "Y-W",
+          "3": "W",
+          "4": "SB",
+          "5": "W"
+        },
+        "physical_p61": {
+          "1/30": "R",
+          "2/86": "Y-W",
+          "3/87": "W,W (raw)",
+          "4/85": "SB"
+        }
+      }
+    },
+    "superseded_source_conflicts": [],
+    "effective_document_topology": "Pin3 has two W leads; pin5 lower contact depicted without external lead; physical fitment unverified."
+  }
 }
