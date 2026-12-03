@@ -39652,6 +39652,39 @@
       ],
       "requirement": "Use exact profile and synchronized branch input/output voltages, current, direct optical indication, supply/return and fault matrix; no diagnosis from unverified voltage thresholds or K alone.",
       "reviews": []
+    },
+    {
+      "id": "P104-D05",
+      "origin_page": 104,
+      "issue": "False bulb-failure assertion or suppression at instrument cluster 5/1 C:15 / 7/75 K: native module/wiring defect versus diagnostic observer loading, leakage, backfeed or ground-reference fault",
+      "status": "OPEN",
+      "trigger_pages": [
+        105,
+        106,
+        107,
+        108,
+        109,
+        114,
+        115,
+        136,
+        137
+      ],
+      "watch_terms": [
+        "7/75",
+        "10/88",
+        "C:15",
+        "D:4",
+        "bulb malfunction indicator",
+        "brake monitor"
+      ],
+      "external_triggers": [
+        "OEM_SPEC",
+        "BENCH",
+        "VEHICLE",
+        "FINAL_TOPOLOGY"
+      ],
+      "requirement": "Verify healthy-load baseline and genuine fault behavior with observer disconnected versus powered/unpowered/power sequencing and approved isolated single-fault bench states. Measure K, C:15, D:4, local return, actual indicator current/optical state and branch currents. Distinguish native false warning from observer-induced assertion/suppression and profile-specific startup behavior. No numerical threshold or vehicle connection approval until verified.",
+      "reviews": []
     }
   ],
   "scope_reference": "scope.json",
