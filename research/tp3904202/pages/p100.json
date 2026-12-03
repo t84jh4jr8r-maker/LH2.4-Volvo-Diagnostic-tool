@@ -16,10 +16,10 @@
     "image": "CONFIRMED",
     "scope": "PRE_ROUTED_ANTI_THEFT_ALARM_SHARED_CHASSIS_OPTION",
     "page_capture_closed": true,
-    "page_audit_complete": false,
+    "page_audit_complete": true,
     "topology_approved": false,
     "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
-    "audit_limit": "Source capture; prior annotation review and original gate pending. Optional preparation harness only; no installed alarm, bypass, physical/electrical validation or vehicle approval."
+    "audit_limit": "Document capture and mandatory review completed. Actual equipment, physical/electrical validation, independent exhaustive coverage and installed topology remain unapproved."
   },
   "topic": "Pre-routed wiring for anti-theft alarm",
   "source_locator": "Verified original SHA-256, 173 pages, printed100/PDF102/fitz101, 596x842pt; full 3x and 6x crops (35,55,320,240),(310,55,560,290),(20,225,250,600),(250,260,550,580),(45,580,310,810),(305,565,565,810); 12x detail crops for lower connectors and fuse/start area.",
@@ -308,5 +308,44 @@
     "Actual D2/D3/D4 connector fitment, physical viewing side, alarm option and internal logic; p101 physical page and later component index.",
     "C166 side-specific numbering and fitted variant, terminal50 contact matrix; no physical manipulation or connection approval.",
     "Door switch colors, body-specific rear branches, locking relay contacts/dynamics, fuse/ground paths, actual safe input specs and independent exhaustive segment review."
-  ]
+  ],
+  "fuse_ports": {
+    "11/2": {
+      "upper_printed": "1 (faint)",
+      "lower_printed": {
+        "2": "R vertical",
+        "4": "R diagonal"
+      },
+      "rating_A_document_p4": 25
+    },
+    "11/5": {
+      "lower_printed": {
+        "4": "GN-R"
+      },
+      "rating_A_document_p4": 15
+    },
+    "11/12": {
+      "upper": "BL-R, no numeral legible",
+      "lower": "BL-R to15/9, no numeral legible"
+    }
+  },
+  "capture_clarification": "Initial 6x reading in O100-01 left lower port numerals unresolved. Direct 12x original crop (300,380,430,500) resolves F2 lower2 and4, F5 lower4; F2 upper1 faint. Preserve earlier observation as capture history; these are page-local labels, not physically verified sockets. p4 ratings 25A and15A are documentary values, not actual installed fuses.",
+  "deferred_reaudit": {
+    "reviewed": 106,
+    "automatic_candidates": 106,
+    "partial_evidence": 32,
+    "no_new_evidence": 74,
+    "new_items": 3,
+    "ledger_commit": "f734a6be2cc5832a8852394ad76f08906e20ba14",
+    "pending": 0,
+    "gate_execution": "Original Python self-test (6 assertions) and 100 --check passed on exact checkout. Prior 257 entries and 3961 reviews retained, 32 origin links verified, prior p99 gate passed. Separate cumulative queue 2738 candidates across 69 pages. Final 12x port-label clarification and completion metadata subject to repeated gate.",
+    "gate_execution_evidence": {
+      "checkout_commit": "f734a6be2cc5832a8852394ad76f08906e20ba14",
+      "workflow_run_id": 47112407512,
+      "job_id": 144274323196,
+      "result": "success",
+      "url": "https://github.com/t84jh4jr8r-maker/LH2.4-Volvo-Diagnostic-tool/actions/runs/47112407512/job/144274323196",
+      "ledger_blob": "be68c73390c45de7bb8dddbc58ea6885b971d6b9"
+    }
+  }
 }
