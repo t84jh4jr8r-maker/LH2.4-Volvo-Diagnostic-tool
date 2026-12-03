@@ -1,0 +1,305 @@
+{
+  "schema_version": 2,
+  "record_id": "TP3904202-P112-R0",
+  "document": {
+    "id": "TP3904202",
+    "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
+    "printed_page": 112,
+    "pdf_page_1_based": 114
+  },
+  "runtime_changes": false,
+  "vehicle_connection_approved": false,
+  "next": {
+    "printed_page": 113
+  },
+  "status": {
+    "image": "CONFIRMED",
+    "scope": "SEAT_BELT_REMINDER_WITH_IGNITION_KEY_WARNING_USA_CANADA_KOREA",
+    "page_capture_closed": true,
+    "page_audit_complete": false,
+    "topology_approved": false,
+    "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
+    "audit_limit": "Isolated page capture based on p107 remote checkpoint; p108–111 absent at baseline. Mandatory cumulative review and original Python gate on integrated latest ledger pending; not sequential completion."
+  },
+  "topic": "Seat belt reminder with ignition key warning, USA, Canada, Korea",
+  "source_locator": "Exact original PDF 33042916 bytes, SHA256 verified,173 pages, printed112/PDF114/fitz113, 596x842pt; full 2x and 5x crops (220,160,420,430), (75,345,350,805).",
+  "source_conditions": {
+    "ignition": "ON",
+    "seat_belt": "not on",
+    "raw": "Indicator lamps and clock activated for 4-8 secs. after the ignition is switched ON",
+    "limits": "Clock raw wording retained; no independent clock/chime output or acoustic behavior verified. No key-in/door-open timing truth table stated."
+  },
+  "market_profile": {
+    "document_markets": [
+      "USA",
+      "Canada",
+      "Korea"
+    ],
+    "target": "Korea explicitly included; independent of European-type headlamp baseline",
+    "actual_fitment": "UNVERIFIED",
+    "excluded": "No engine-specific exclusion in this shared chassis circuit."
+  },
+  "components": [
+    [
+      "1/1",
+      "battery"
+    ],
+    [
+      "15/1",
+      "distribution"
+    ],
+    [
+      "3/1",
+      "ignition switch"
+    ],
+    [
+      "11/9",
+      "F9"
+    ],
+    [
+      "11/10",
+      "F10"
+    ],
+    [
+      "2/5",
+      "seat belt reminder/key warning module"
+    ],
+    [
+      "31/31",
+      "central ground strip"
+    ],
+    [
+      "31/10",
+      "body ground"
+    ],
+    [
+      "5/1",
+      "instrument cluster"
+    ],
+    [
+      "10/78",
+      "seat belt indicator"
+    ],
+    [
+      "3/31",
+      "door switch, two mechanically linked contacts depicted"
+    ],
+    [
+      "3/44",
+      "driver seat belt lock switch"
+    ],
+    [
+      "31/9",
+      "seat area ground"
+    ]
+  ],
+  "terminal_labels": {
+    "3/1": {
+      "30": [
+        "R",
+        "R"
+      ],
+      "15I": "BL-Y",
+      "S": "Y-W"
+    },
+    "11/9": {
+      "lower": "3,4 visible; 3 branch to lamp, 4 branch to module candidate; no orientation assumption"
+    },
+    "11/10": {
+      "upper": "1 visible; supply bridge to F9"
+    },
+    "2/5": {
+      "1": {
+        "alias": "31",
+        "wire": "SB"
+      },
+      "2": {
+        "alias": "15",
+        "wire": "BL-GN"
+      },
+      "3": {
+        "alias": "SU",
+        "wire": "W-SB"
+      },
+      "5": {
+        "alias": "S",
+        "wire": "Y-W"
+      },
+      "6": {
+        "alias": "GF/L",
+        "wire": "Y"
+      },
+      "8": {
+        "alias": "GF2",
+        "wire": "GN"
+      },
+      "other": "No other numbered cavities visible; physical vacancy not inferred."
+    },
+    "5/1": {
+      "B:7": "BL-GN",
+      "B:6": "Y"
+    },
+    "C1:13": "W-SB",
+    "C144:2": "W-SB",
+    "C2:35": "W-SB",
+    "C9:1": "GN",
+    "C29:3": "GN",
+    "C29:4": "SB"
+  },
+  "paths": [
+    [
+      "1/1 positive",
+      "R",
+      "15/1"
+    ],
+    [
+      "1/1 negative",
+      "ground symbol",
+      "unnumbered ground"
+    ],
+    [
+      "15/1",
+      "R",
+      "3/1 first 30"
+    ],
+    [
+      "15/1",
+      "R",
+      "3/1 second 30"
+    ],
+    [
+      "3/1 15I",
+      "BL-Y",
+      "11/10 upper1 and 11/9 upper common depicted bridge"
+    ],
+    [
+      "11/9 lower branch3 candidate",
+      "BL-GN",
+      "5/1 B:7"
+    ],
+    [
+      "11/9 lower branch4 candidate",
+      "BL-GN",
+      "2/5:2/15"
+    ],
+    [
+      "3/1 S",
+      "Y-W",
+      "2/5:5/S"
+    ],
+    [
+      "2/5:1/31",
+      "SB",
+      "31/31"
+    ],
+    [
+      "31/31",
+      "SB",
+      "31/10"
+    ],
+    [
+      "2/5:3/SU",
+      "W-SB",
+      "C1:13"
+    ],
+    [
+      "C1:13",
+      "W-SB",
+      "C144:2"
+    ],
+    [
+      "C144:2",
+      "W-SB",
+      "C2:35"
+    ],
+    [
+      "C2:35",
+      "W-SB",
+      "3/31 lower right terminal"
+    ],
+    [
+      "3/31 upper right contact",
+      "unnumbered ground symbol",
+      "body ground candidate"
+    ],
+    [
+      "5/1 B:7",
+      "10/78 lamp",
+      "5/1 B:6"
+    ],
+    [
+      "5/1 B:6",
+      "Y",
+      "2/5:6/GF/L"
+    ],
+    [
+      "2/5:8/GF2",
+      "GN",
+      "C9:1"
+    ],
+    [
+      "C9:1",
+      "GN",
+      "C29:3"
+    ],
+    [
+      "C29:3",
+      "GN",
+      "3/44 switch signal"
+    ],
+    [
+      "3/44 return",
+      "SB",
+      "C29:4"
+    ],
+    [
+      "C29:4",
+      "SB via small inline glyph (unresolved)",
+      "31/9"
+    ]
+  ],
+  "observations": [
+    "3/31 two open contact drawings with dashed mechanical linkage and common upper drawn conductor; right lower contact W-SB shown, left lower contact unconnected in this page only; ground symbol unnumbered. No complete door position/contact truth table or second contact usage inferred.",
+    "3/44 GN and SB conductors, buckle symbol and switch geometry; no physical contact polarity for both buckle states guaranteed by single diagram.",
+    "W-SB and GN cross BL-GN lamp feed with no junction dot; do not merge. Ground31/31 strip separate from buckle31/9 and unnumbered door ground; no shared impedance proof.",
+    "Red highlighting indicates shown active condition, not physical wire insulation or universal signal polarity. F10 shown at supply-side bridge, no downstream F10 load path drawn. F9 two lower taps depicted; exact cavity aliases require p4/physical corroboration.",
+    "2/5 internal logic not depicted; no assumption that GF/L is a simple ideal low-side transistor, GF2 pull-up value or S contact state when key removed. Raw GF/L label retained pending higher-resolution physical corroboration.",
+    "Small inline glyph on SB lead below C29:4 retained as unresolved, not silently assigned a connector ID."
+  ],
+  "cross_references": [
+    {
+      "page": 7,
+      "finding": "Slot B 2/5 explicitly listed USA, Canada, Korea; fitted module unverified."
+    },
+    {
+      "page": 5,
+      "finding": "F9 lists turn signals, seat belt reminder, ignition key warning; p112 corroborates latter two by profile. No actual fuse rating/current from p112."
+    },
+    {
+      "page": 19,
+      "finding": "C9:1 GN driver seat belt lock pos.3 listed, agrees p112."
+    },
+    {
+      "page": 110,
+      "finding": "Direct original comparison only; general profile uses 2/36 and switch3/6 (3/5); B:6 Y intermittent feed and B:7 BL-GN onward C9→GN→C29:3. p112 B:7 F9 feed and B:6 Y module output, C9:1 GN separate module input. No shared net merge across profiles."
+    }
+  ],
+  "diagnostic_implications": [
+    "Distinguish F9 power loss, S signal, SU door input, GF2 buckle input, GF/L lamp control, module ground and actual optical indication. Observe only after input qualification.",
+    "Candidate causes: F9 interruption/loaded drop, separate 15I/S state discrepancy, door or buckle open/short/intermittent, lamp open, module output failure, 31/10 or 31/9 return drop; not confirmed actual behavior.",
+    "No connection or injection. Establish actual part/variant and contact state matrix, supply/ground transient limits, input loading/leakage/capacitance and powered/unpowered/fault behavior. Bench check optical and audible response separately if applicable; no assumption 4–8 s applies to all key warning conditions.",
+    "Avoid cross-market B:6/B:7 role confusion and unrelated 10/88 bulb failure lamp; no evidence p112 directly controls 7/75."
+  ],
+  "unresolved_items": [
+    "P112-D01",
+    "P112-D02",
+    "P112-D03",
+    "P112-D04"
+  ],
+  "deferred_reaudit": {
+    "baseline_commit": "6976e8ffe062948ec31cf6e89f8f3e4c4fdcefb9",
+    "integrated": false,
+    "gate_execution": "PENDING",
+    "reason": "Parallel page work; no shared ledger mutation until preceding page records available."
+  }
+}
