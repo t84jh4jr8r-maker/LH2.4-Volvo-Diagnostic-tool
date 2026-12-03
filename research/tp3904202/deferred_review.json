@@ -10961,6 +10961,14 @@
           "rationale": "p69 physical panels: F12 physical position corroborates p68; no further F13, pump feed or actual electrical measurement.",
           "evidence_locator": "p69 original physical panels"
         }
+      ],
+      "thematic_cross_audits": [
+        {
+          "id": "AW70-AW71-INHIBITOR-STALL-AUDIT-20261203",
+          "commit": "841c5317e8c14a7cce46dff3efd7bf2102894f87",
+          "outcome": "PARTIAL_EVIDENCE",
+          "finding": "15R common upstream feed distinguished from F12 load branch. No numeric electrical limit or physical short behavior established."
+        }
       ]
     },
     {
@@ -12130,6 +12138,14 @@
           "rationale": "p67 USA/Canada physical panels: C7:1 Y-BN and :2 GN-Y corroborate p64/p65, no additional independent pedal valve, P-shift contacts or actual measurements.",
           "evidence_locator": "p67 original physical panels"
         }
+      ],
+      "thematic_cross_audits": [
+        {
+          "id": "AW70-AW71-INHIBITOR-STALL-AUDIT-20261203",
+          "commit": "841c5317e8c14a7cce46dff3efd7bf2102894f87",
+          "outcome": "PARTIAL_EVIDENCE",
+          "finding": "p132/133 shift-lock relay uses shared start node; preserve separate brake/cruise inputs and variant. No physical timing or backfeed verified."
+        }
       ]
     },
     {
@@ -12386,6 +12402,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p69 physical panels: C166:7/8 reverse contacts are separate from C166:5/6 starter path or cruise inputs; no additional evidence of starter request voltage/transients or cruise hardware.",
           "evidence_locator": "p69 original physical panels"
+        }
+      ],
+      "thematic_cross_audits": [
+        {
+          "id": "AW70-AW71-INHIBITOR-STALL-AUDIT-20261203",
+          "commit": "841c5317e8c14a7cce46dff3efd7bf2102894f87",
+          "outcome": "PARTIAL_EVIDENCE",
+          "finding": "Lookahead shift-lock shared start node and comparative OEM P/N ground check do not establish actual fitted cruise/lock hardware."
         }
       ]
     },
@@ -12879,6 +12903,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p63 North American physical panels: C2:14 W and C3:4 GR lighting context only; no evidence concerning EZK5 permanent and EZK6 switched supply fuse ports, C2:9 alternatives, physical continuity and thresholds; retain origin status.",
           "evidence_locator": "p63 physical panels and distribution list"
+        }
+      ],
+      "thematic_cross_audits": [
+        {
+          "id": "AW70-AW71-INHIBITOR-STALL-AUDIT-20261203",
+          "commit": "841c5317e8c14a7cce46dff3efd7bf2102894f87",
+          "outcome": "PARTIAL_EVIDENCE",
+          "finding": "3/40 not in series with EZK6/NA coil supply as drawn; possible shared supply disturbance remains separately unverified."
         }
       ]
     },
@@ -14161,6 +14193,14 @@
           "evidence_locator": "3/10 and C15 panel",
           "origin_review_commit": "1d5745951af37345b3ba87131b2adf6042b975fa"
         }
+      ],
+      "thematic_cross_audits": [
+        {
+          "id": "AW70-AW71-INHIBITOR-STALL-AUDIT-20261203",
+          "commit": "841c5317e8c14a7cce46dff3efd7bf2102894f87",
+          "outcome": "PARTIAL_EVIDENCE",
+          "finding": "OEM comparative P/N closed, drive open; start contact also provides LH30 RUN state return through starter winding. Exact fitted switch and adjustment unverified."
+        }
       ]
     },
     {
@@ -14180,7 +14220,7 @@
         "C166"
       ],
       "requirement": "Use B230/AW-specific document and independent physical/electrical evidence; no bypass, active drive, or runtime/vehicle approval.",
-      "status": "OPEN",
+      "status": "PARTIAL",
       "reviews": [
         {
           "source_page": 43,
@@ -14202,6 +14242,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p69 physical panels: C166:7/8 reverse contacts are separate from C166:5/6 starter path or cruise inputs; no additional evidence of starter request voltage/transients or cruise hardware.",
           "evidence_locator": "p69 original physical panels"
+        }
+      ],
+      "thematic_cross_audits": [
+        {
+          "id": "AW70-AW71-INHIBITOR-STALL-AUDIT-20261203",
+          "commit": "841c5317e8c14a7cce46dff3efd7bf2102894f87",
+          "outcome": "PARTIAL_EVIDENCE",
+          "finding": "LH30 start request AND RUN P/N sensing. Raw voltage upstream cannot independently prove active key50 source or actual cranking. Symbolic reference only; loading and thresholds pending."
         }
       ]
     },
@@ -14305,6 +14353,14 @@
           "rationale": "C166:7 SB(W),8 BL-R(GR) illustrated separately from p43:5/6 start-inhibit circuit; no physical mating orientation or fitted part number established.",
           "evidence_locator": "C166 panel",
           "origin_review_commit": "b34769827f8428c07a0a7ae4164cf6c78874b96d"
+        }
+      ],
+      "thematic_cross_audits": [
+        {
+          "id": "AW70-AW71-INHIBITOR-STALL-AUDIT-20261203",
+          "commit": "841c5317e8c14a7cce46dff3efd7bf2102894f87",
+          "outcome": "PARTIAL_EVIDENCE",
+          "finding": "OEM AW70/71/72 combined start inhibitor/reversing switch replacement procedure corroborates assembly type; exact installed part/orientation pending."
         }
       ]
     },
@@ -18748,7 +18804,7 @@
         "3/40"
       ],
       "requirement": "Confirm exact C15 pin numbers and switch part/selector configuration; retain alternative locations and wire-color labels without assigning transmission variants by inference. Distinguish C166:7/8 reverse from 5/6 starter inhibitor.",
-      "status": "OPEN",
+      "status": "PARTIAL",
       "reviews": [
         {
           "source_page": 69,
@@ -18756,6 +18812,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p69 physical panels: gearbox and selector switch locations shown and C166:7/8 colors confirmed, but exact C15 cavities, parenthetical variants and actual fitted AW configuration remain unverified.",
           "evidence_locator": "p69 original physical panels"
+        }
+      ],
+      "thematic_cross_audits": [
+        {
+          "id": "AW70-AW71-INHIBITOR-STALL-AUDIT-20261203",
+          "commit": "841c5317e8c14a7cce46dff3efd7bf2102894f87",
+          "outcome": "PARTIAL_EVIDENCE",
+          "finding": "OEM AW70/71/72 combined start inhibitor/reversing assembly; no cavity or parenthetical color normalization. P/N state role established separately."
         }
       ]
     },
@@ -18783,7 +18847,7 @@
         "C1"
       ],
       "requirement": "Never classify SB wire as ground from color alone. Confirm 15R voltage in all ignition states, F12 rating, switch current/voltage drop, lamp load and exact market/body/towing branch.",
-      "status": "OPEN",
+      "status": "PARTIAL",
       "reviews": [
         {
           "source_page": 69,
@@ -18791,6 +18855,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "p69 physical panels: confirms F12 position and same-color SB supply/ground labels, no actual voltage, switch current, fuse rating or market/towing fitment measurement.",
           "evidence_locator": "p69 original physical panels"
+        }
+      ],
+      "thematic_cross_audits": [
+        {
+          "id": "AW70-AW71-INHIBITOR-STALL-AUDIT-20261203",
+          "commit": "841c5317e8c14a7cce46dff3efd7bf2102894f87",
+          "outcome": "PARTIAL_EVIDENCE",
+          "finding": "F12 reverse circuit is a branch of common 15R; ordinary open or isolated F12 output loss not direct RUN power interruption. Shared-bus disturbance remains a separate candidate."
         }
       ]
     },
@@ -18815,8 +18887,125 @@
         "10/48"
       ],
       "requirement": "Verify actual AW or manual switch assembly and adjustment, terminals, body-specific ground geometry and full segment inventory; no live vehicle connection approval.",
-      "status": "OPEN",
-      "reviews": []
+      "status": "PARTIAL",
+      "reviews": [],
+      "thematic_cross_audits": [
+        {
+          "id": "AW70-AW71-INHIBITOR-STALL-AUDIT-20261203",
+          "commit": "841c5317e8c14a7cce46dff3efd7bf2102894f87",
+          "outcome": "PARTIAL_EVIDENCE",
+          "finding": "Combined start/reversing assembly corroborated by OEM comparative manual; actual C15/C166 orientation, pin assignment and fitted configuration still unverified."
+        }
+      ]
+    },
+    {
+      "id": "P068-D03",
+      "origin_page": 68,
+      "issue": "LH30 RUN P/N versus START dual function and false P/N idle-load stall mechanism; exact 935 behavior unverified",
+      "status": "PARTIAL",
+      "trigger_pages": [
+        132,
+        133
+      ],
+      "watch_terms": [
+        "PNP",
+        "LH30",
+        "4/23:30",
+        "2/45"
+      ],
+      "external_triggers": [
+        "OEM_935",
+        "BENCH",
+        "VEHICLE",
+        "FINAL_TOPOLOGY"
+      ],
+      "requirement": "Verify target ECU input impedance, source/current/transient limits, state thresholds, timing, IAC response and independently qualified gear/key evidence. No active fault injection or runtime approval.",
+      "reviews": [],
+      "thematic_cross_audits": [
+        {
+          "id": "AW70-AW71-INHIBITOR-STALL-AUDIT-20261203",
+          "commit": "841c5317e8c14a7cce46dff3efd7bf2102894f87",
+          "outcome": "PARTIAL_EVIDENCE",
+          "finding": "LH30 RUN P/N versus START dual function and false P/N idle-load stall mechanism; exact 935 behavior unverified"
+        }
+      ]
+    },
+    {
+      "id": "P068-D04",
+      "origin_page": 68,
+      "issue": "Lookahead p132 C166:5/6 schematic versus p133 C166:3/4 physical alias conflict in shift-lock/start circuit",
+      "status": "CONFLICT",
+      "trigger_pages": [
+        132,
+        133
+      ],
+      "watch_terms": [
+        "C166",
+        "2/45"
+      ],
+      "external_triggers": [
+        "OEM_935",
+        "BENCH",
+        "VEHICLE",
+        "FINAL_TOPOLOGY"
+      ],
+      "requirement": "Reaudit original pages 132/133 at sequential position; preserve both aliases and verify actual fitted connector orientation/part and continuity before mapping.",
+      "reviews": [
+        {
+          "source_page": 69,
+          "source_revision": "TP3904202-P069-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "p69 physical reversing switch and C166 panel re-reviewed",
+          "rationale": "p69 corroborates reversing 7/8 wires and switch locations only; no LH30 logic, shift-lock C166 3/4 versus 5/6 resolution, or actual shared-feed electrical measurements."
+        }
+      ],
+      "thematic_cross_audits": [
+        {
+          "id": "AW70-AW71-INHIBITOR-STALL-AUDIT-20261203",
+          "commit": "841c5317e8c14a7cce46dff3efd7bf2102894f87",
+          "outcome": "CONFLICT",
+          "finding": "Lookahead p132 C166:5/6 schematic versus p133 C166:3/4 physical alias conflict in shift-lock/start circuit"
+        }
+      ]
+    },
+    {
+      "id": "P068-D05",
+      "origin_page": 68,
+      "issue": "Shared 15R supply and shift-lock coil/start-node loading; contact short/backfeed versus isolated open and mechanical/hydraulic load alternatives",
+      "status": "PARTIAL",
+      "trigger_pages": [
+        132,
+        133
+      ],
+      "watch_terms": [
+        "2/45",
+        "15R",
+        "3/40"
+      ],
+      "external_triggers": [
+        "OEM_935",
+        "BENCH",
+        "VEHICLE",
+        "FINAL_TOPOLOGY"
+      ],
+      "requirement": "Verify actual shared supply voltage, current and source impedance, protection, temporal ordering and differential causes. No direct causal claim or unsafe vehicle testing.",
+      "reviews": [
+        {
+          "source_page": 69,
+          "source_revision": "TP3904202-P069-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "p69 physical reversing switch and C166 panel re-reviewed",
+          "rationale": "p69 corroborates reversing 7/8 wires and switch locations only; no LH30 logic, shift-lock C166 3/4 versus 5/6 resolution, or actual shared-feed electrical measurements."
+        }
+      ],
+      "thematic_cross_audits": [
+        {
+          "id": "AW70-AW71-INHIBITOR-STALL-AUDIT-20261203",
+          "commit": "841c5317e8c14a7cce46dff3efd7bf2102894f87",
+          "outcome": "PARTIAL_EVIDENCE",
+          "finding": "Shared 15R supply and shift-lock coil/start-node loading; contact short/backfeed versus isolated open and mechanical/hydraulic load alternatives"
+        }
+      ]
     }
   ],
   "scope_reference": "scope.json",
@@ -18882,5 +19071,25 @@
         "P057-D01"
       ]
     }
-  ]
+  ],
+  "inhibitor_stall_audit_reference": {
+    "id": "AW70-AW71-INHIBITOR-STALL-AUDIT-20261203",
+    "path": "aw70_aw71_inhibitor_stall_audit.json",
+    "commit": "841c5317e8c14a7cce46dff3efd7bf2102894f87",
+    "code": "aw70_aw71_pnp_reference.py",
+    "code_commit": "2a15a612013c6c97778ee594868183edcd727bac",
+    "page_corrections": {
+      "22": "fd9619a155501308f5d919a933d5f6b7a8978e93",
+      "24": "ad1f343cbc63c657000a4793d79cd8ce0aba86f1",
+      "42": "3b9bec33a7ecdb1cfdc9974d44989a77b161ba83"
+    },
+    "sequential_position": 69,
+    "lookahead_pages": [
+      132,
+      133
+    ],
+    "disposition": "OEM comparator JE establishes gear-engagement stall diagnostic relevance of LH30 P/N. Ordinary open alone not a direct RUN supply cutoff. False P/N in drive can impair idle load compensation; exact 935 behavior, physical fault causality and safe input design unverified.",
+    "runtime_enabled": false,
+    "vehicle_connection_approved": false
+  }
 }
