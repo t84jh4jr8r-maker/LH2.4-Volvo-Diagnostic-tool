@@ -1,0 +1,167 @@
+{
+  "schema_version": 2,
+  "record_id": "TP3904202-P089-R0",
+  "document": {
+    "id": "TP3904202",
+    "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
+    "printed_page": 89,
+    "pdf_page_1_based": 91
+  },
+  "runtime_changes": false,
+  "vehicle_connection_approved": false,
+  "next": {
+    "printed_page": 90
+  },
+  "status": {
+    "image": "CONFIRMED",
+    "scope": "SHARED_HORN_PHYSICAL_ILLUSTRATIONS_WITH_SRS_ALTERNATIVE",
+    "page_capture_closed": true,
+    "page_audit_complete": false,
+    "topology_approved": false,
+    "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
+    "audit_limit": "Source capture; mandatory sequential re-audit and original Python gate pending. No installed hardware or SRS safety approval."
+  },
+  "topic": "Horn physical illustrations",
+  "source_locator": "Original PDF SHA-256 verified; 173 pages; printed89/PDF91/fitz90, 596x842 pt. Full 3x and four 6x crops (25,55,330,425),(280,55,585,425),(25,400,330,820),(280,400,585,820); p88 original image revisited.",
+  "panels": [
+    {
+      "id": "2/4 and distribution",
+      "finding": "One rectangular relay highlighted red in back row toward right of perspective drawing. Adjacent fuses 11/15 and 11/16 highlighted separately in front row. No printed socket letters, terminal list, underside rail, fuse ratings or bridge traces. p7 identifies 2/4 slot C windshield wiper intermittent relay; p88 15/4 Y external terminal region not independently enumerated in p89."
+    },
+    {
+      "id": "3/1",
+      "finding": "Ignition switch connector face depicts X SB and two distinct 30 R terminals (one lower left, one lower right in drawing), plus mechanical lock cylinder illustration. Other unlabeled cavities not assigned. Supports p88 two R supply leads and X branch; no physical mating orientation or actual continuity/contact matrix."
+    },
+    {
+      "id": "3/37 SRS",
+      "finding": "Upper right panel explicitly marked SRS. BL-SB labeled at column-side lead to ring/contact illustration, R labeled at wheel-side horn button wiring with four pairs of illustrated contact shapes. Separate ground-symbol inset points to column area; no numeric ground ID, cavity labels, pinout, or explicit wire segment through contact shown. p88 SRS R stub thus has physical association evidence with BL-SB column lead, but no measured continuity or proved internal contact geometry. Do not classify as squib or infer a safe SRS probe."
+    },
+    {
+      "id": "3/37 non-SRS",
+      "finding": "Lower right wheel panel without SRS caption. BL-SB column-side lead, SB wheel-side lead via illustrated ring/contact region; two switch areas on wheel and ground-symbol inset at column. No numerical contact/ground identifiers, actual resistance, or measured fitment. Different wheel/contact arrangements retained."
+    },
+    {
+      "id": "vehicle overview",
+      "finding": "Red thick routing-like lines run across rear of engine bay/cowl, along front-side wheel housing to front bumper region with two horn location leaders; thin solid/dashed red leaders link component panels. 15/1 appears as repeated location reference (overview and lower-left illustration); no second electrical node inferred. Depicted harness route is approximate, not individual conductor segmentation, connector continuity or dimensions."
+    },
+    {
+      "id": "15/1",
+      "finding": "Rectangular distribution block with two mounting tabs/fasteners and three separately drawn R leads below. Consistent with p88 one R battery feed plus two R ignition30 branches in circuit; leads not numerically identified and physical one-to-one mapping, conductor gauge, torque, resistance and actual fitment remain unverified."
+    },
+    {
+      "id": "16/10,16/11",
+      "finding": "Shared illustration of circular horn with two rear contacts/leads, Y and BL-SB; two location leaders to front bumper area. No numeric horn terminal labels, frequency, current, polarity tolerance or actual part number. p88 supplies parallel circuit topology, not p89 pictorial geometry alone."
+    },
+    {
+      "id": "C2",
+      "finding": "Perspective connector view with cavity4 Y and cavity17 BL-SB, separate positions. Supports p11 EZK column and p88 horn +/switched return. No complete connector population, mating face or physical orientation/continuity."
+    },
+    {
+      "id": "raw 3/2 lower-right",
+      "finding": "Washer/wiper pictogram stalk (two pictograms) and connector housing with two mounting ears. Two Y leads individually marked 53a(3), both at lower connector region. Panel header reads 3/2, whereas p88 function diagram reads 3/12 at same 53a/3 Y shared supply; earlier p46-57 3/2 identifies headlamp switch with different terminal functions. Strong documentary candidate for erroneous p89 component label, not authorized correction: preserve 3/2 verbatim, do not merge with headlamp switch, 3/12 identity and exact two-lead crimp/contact arrangement require dedicated wash/wipe pages and index. No 2/4 physical 15/4 alias confirmed here."
+    }
+  ],
+  "terminal_labels": {
+    "3/1": {
+      "30": [
+        "R",
+        "R"
+      ],
+      "X": "SB"
+    },
+    "15/1": [
+      "R",
+      "R",
+      "R"
+    ],
+    "3/37 SRS": {
+      "column": "BL-SB",
+      "wheel": "R",
+      "ground": "unnumbered illustration"
+    },
+    "3/37 non-SRS": {
+      "column": "BL-SB",
+      "wheel": "SB",
+      "ground": "unnumbered illustration"
+    },
+    "16/10,16/11": [
+      "Y",
+      "BL-SB"
+    ],
+    "C2": {
+      "4": "Y",
+      "17": "BL-SB"
+    },
+    "raw 3/2 (p88 3/12 candidate)": {
+      "53a(3)": [
+        "Y",
+        "Y"
+      ]
+    },
+    "2/4": "location only",
+    "11/15": "location only",
+    "11/16": "location only"
+  },
+  "source_conflicts": [
+    {
+      "id": "O89-C01",
+      "finding": "p89 lower-right printed 3/2 vs p88 3/12 with matching 53a(3) Y and washer/wiper stalk imagery. p46-57 3/2 is lighting switch; do not silently correct, do not combine IDs. Future dedicated wash/wipe and component index evidence."
+    },
+    {
+      "id": "O89-C02",
+      "finding": "p88 SRS R stub was disconnected from non-SRS BL-SB/SB view; p89 SRS panel labels BL-SB column and R wheel-side in same assembly, corroborating variant-specific association without demonstrating internal continuity. No SRS squib, measurement or safety inference."
+    }
+  ],
+  "cross_references": [
+    {
+      "page": 4,
+      "finding": "X and 11/15,11/16 distribution context; no underside bridge or tap evidence in p89."
+    },
+    {
+      "page": 5,
+      "finding": "F15 horn and wash/wipe allocation, F16 HVAC; location only on p89."
+    },
+    {
+      "page": 6,
+      "finding": "Ignition switch physical X SB and two 30 R labels."
+    },
+    {
+      "page": 7,
+      "finding": "2/4 location highlighted; p7 slot C function corroborated by circuit context, no printed slot letter or alias in p89."
+    },
+    {
+      "page": 11,
+      "finding": "EZK C2:4 Y and :17 BL-SB physical labels corroborate p11 table, p88 schematic. No REX/diesel target selection."
+    },
+    {
+      "page": 40,
+      "finding": "15/1 block with three R leads supports p88 battery plus two ignition feed drawing; no generator or starter cable path depicted here."
+    },
+    {
+      "page": 46,
+      "finding": "p46 3/2 lighting switch distinct from p89 raw 3/2 washer/wiper image; preserve discrepancy."
+    },
+    {
+      "page": 87,
+      "finding": "15/1 repeated location reference not separate circuit node."
+    },
+    {
+      "page": 88,
+      "finding": "Physical C2, horn, wheel variants, X and 30 labels and 15/1 block corroborate p88; new p89 raw 3/2 vs 3/12 and duplicate 53a(3) lead evidence, SRS BL-SB/R association; 2/4 alias and 6/1/6/4 branch identities not further evidenced."
+    }
+  ],
+  "diagnostic_implications": [
+    "C2:17 is documented switched horn return rather than verified constant ground. SRS wheel-side wiring differs in color from non-SRS; do not infer common pinout or instrument SRS.",
+    "A physical picture carrying a wrong or ambiguous ID cannot replace schematic endpoint evidence. Keep raw 3/2 source and candidate 3/12 mapping separate; no runtime graph alias until independently reconciled.",
+    "Three red leads at 15/1 support distribution architecture but do not establish one-to-one installed wire identification or safe test locations. No new current, transient or continuity measurements."
+  ],
+  "unresolved_items": [
+    "Resolve printed 3/2 vs p88 3/12 using dedicated wash/wipe diagrams and component index; exact 53a(3) common terminal physical geometry and installed connector orientation.",
+    "2/4 socket alias 15/4 and F15/F16 physical tap/bridge continuity, fitted ratings and 6/1/6/4 branch functions not shown here.",
+    "SRS/non-SRS contact and ground geometry, actual horn ratings/current and installed variant; no SRS probing. Independent exhaustive coverage and bench/vehicle validation pending."
+  ],
+  "deferred_reaudit": {
+    "status": "PENDING",
+    "gate_execution": "Not executed; no completion claim."
+  }
+}
