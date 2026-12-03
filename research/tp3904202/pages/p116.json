@@ -15,11 +15,41 @@
   "status": {
     "image": "CONFIRMED",
     "scope": "SPEEDOMETER_AND_TRIPMETER_SHARED_B230",
-    "page_capture_closed": false,
-    "page_audit_complete": false,
+    "page_capture_closed": true,
+    "page_audit_complete": true,
     "topology_approved": false,
     "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
-    "audit_limit": "52 reviews integrated, seven origin pages annotated, four new deferred items; original Python gate pending. Independent exhaustive and installed topology/electrical verification not approved."
+    "audit_limit": "Original Python source gate passed at fixed snapshot; 52 candidate reviews and evidence preservation validated. Independent exhaustive and fitted topology/electrical validation unapproved. 357 separate regression candidates across seven amended origins, no blanket inheritance.",
+    "final_source_gate": {
+      "source_revision": "TP3904202-P116-R0",
+      "checkout_commit": "f1c36072f6defd29449c52ec40765d7c056f21a7",
+      "ledger_blob": "46202d4475209bbcbd485bcaf1ff32558e34faa9",
+      "gate_blob": "bd6662a6b9981314161321bb96382b3c562e2af2",
+      "pending_reviews": 0,
+      "workflow_run_id": 47170833716,
+      "job_id": 144483412042,
+      "review_counts": {
+        "PARTIAL_EVIDENCE": 10,
+        "NO_NEW_EVIDENCE": 42
+      },
+      "new_items": 4,
+      "origin_review_commits": [
+        "74eacdaeafdff154c68d0b165ab0530dcc23fbae"
+      ],
+      "prior_revision_regression": {
+        "scope": "seven amended origin pages; separate source-revision debt, not circuit defect count",
+        "counts": {
+          "2": 1,
+          "5": 7,
+          "9": 13,
+          "20": 32,
+          "30": 33,
+          "114": 143,
+          "115": 128
+        },
+        "total": 357
+      }
+    }
   },
   "topic": "Speedometer and tripmeter",
   "source_locator": "Original PDF 33042916 bytes SHA256 verified, 173 pages; p116/PDF118/fitz117, 596x842pt; full 2.5x and four overlapping 5x crops inspected.",
@@ -303,8 +333,8 @@
     "ledger_reviews": 5862,
     "canonical_ledger_changed": true,
     "origin_pages_changed": true,
-    "candidate_detection": "52 R0 candidates individually reviewed; original Python gate pending",
-    "original_python_116_check": "NOT_RUN",
+    "candidate_detection": "Original Python gate returned zero on integrated R0 snapshot; 52 reviews linked and preserved.",
+    "original_python_116_check": "PASS on pinned f1c36072f6defd29449c52ec40765d7c056f21a7",
     "pending_candidates": [],
     "source_revision": "TP3904202-P116-R0",
     "review_audit_commit": "9b0e50dbf242400fddf3173927e9ce3eda1272b7",
