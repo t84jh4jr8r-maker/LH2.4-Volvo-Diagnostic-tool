@@ -16,9 +16,10 @@
     "image": "CONFIRMED",
     "scope": "SHARED_BODY_LIGHTING",
     "page_capture_closed": true,
-    "page_audit_complete": false,
+    "page_audit_complete": true,
     "topology_approved": false,
-    "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED"
+    "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
+    "audit_limit": "Document capture and prior-annotation review complete only; physical and topology approvals remain false."
   },
   "topic": "Glove compartment and vanity mirror lighting",
   "source_locator": "SHA-256 verified original PDF physical p72, whole-page 180 dpi render and upper panel 4x crops; lower panel visually inspected",
@@ -111,5 +112,13 @@
     "5/1C:1 internal function and C144 warning-lamp downstream route; later dedicated diagrams.",
     "31/10 physical ground impedance and correlation to LH pump interruption; no quantitative threshold or causal approval."
   ],
-  "deferred_reaudit": "Pending gate evaluation."
+  "deferred_reaudit": {
+    "reviewed": 13,
+    "partial_evidence": 5,
+    "no_new_evidence": 8,
+    "new_items": 3,
+    "pending": 0,
+    "ledger_commit": "b7f1eb8dae7730933f7d63de84d1bfbe744a3ba7",
+    "gate_execution": "Equivalent predicate evaluated in connector script; Python CLI not executed."
+  }
 }
