@@ -16,10 +16,10 @@
     "image": "CONFIRMED",
     "scope": "HEADLIGHT_WASH_WIPE_SHARED_EUROPEAN_PROFILE_WITH_ENGINE_VARIANTS",
     "page_capture_closed": true,
-    "page_audit_complete": false,
+    "page_audit_complete": true,
     "topology_approved": false,
     "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
-    "audit_limit": "Document capture and mandatory review recorded; original Python gate pending. Actual fitment, independent exhaustive coverage and topology not approved."
+    "audit_limit": "Document capture and mandatory review completed. Actual fitted market/equipment, physical/electrical validation, independent exhaustive coverage and topology remain unapproved."
   },
   "topic": "Headlight wash/wipe",
   "source_locator": "Verified original SHA-256, 173 pages, printed90/PDF92/fitz91, 596x842 pt; full image and four enlarged quadrants; 14x relay crop (325,410,402,484); 12x distribution crop (287,472,465,564).",
@@ -286,6 +286,15 @@
     "new_items": 3,
     "pending": 0,
     "origin_review_commit": "089024cce24e3af2b73a4faa874c44df5c8197ee",
-    "gate_execution": "Original Python gate not yet executed; completion pending."
+    "gate_execution": "Original Python review_gate.py --self-test and 90 --check passed on exact checkout; 60 automatic candidates and one supplemental review (10 partial, 51 no new evidence), prior 237 entries and 3382 reviews preserved, 10 origin links verified, prior p89 baseline gate rechecked. Cumulative regression queue remains separate: 2137 candidate reviews across 56 pages; p87 83, p88 56, p89 47, p90 zero.",
+    "ledger_commit": "9b7fbb585e38860366cb6681c4a0f331d33edd59",
+    "gate_execution_evidence": {
+      "checkout_commit": "1eee145e2d2426158f2442ade5aea7b5a2be676b",
+      "workflow_run_id": 47093687999,
+      "job_id": 144208937426,
+      "result": "success",
+      "url": "https://github.com/t84jh4jr8r-maker/LH2.4-Volvo-Diagnostic-tool/actions/runs/47093687999/job/144208937426",
+      "ledger_blob": "35f8684932bd4972d77e819a4ae108ceabf5715a"
+    }
   }
 }
