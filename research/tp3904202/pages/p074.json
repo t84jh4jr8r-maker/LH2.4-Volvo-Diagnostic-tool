@@ -16,9 +16,10 @@
     "image": "CONFIRMED",
     "scope": "SHARED_BODY_TRUNK_LIGHT_4DOOR_5DOOR",
     "page_capture_closed": true,
-    "page_audit_complete": false,
+    "page_audit_complete": true,
     "topology_approved": false,
-    "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED"
+    "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
+    "audit_limit": "Document capture and prior-annotation review complete only; no physical/topology approval."
   },
   "topic": "Trunk light",
   "source_locator": "Original PDF SHA-256 verified, 173 pages; physical p76 full 240 dpi render 1987x2807 and native-resolution left detail; upper-left/lower-left labeled diagrams and right-side operating states inspected.",
@@ -131,5 +132,15 @@
     "10/25 selector detents and switch 3/35 local ground identity; 10/24 internal contact and 3/78 motor terminals/relationship; later lock diagrams and OEM data.",
     "Installed F5 rating, lamp load and parasitic draw; rear ground impedance and physical pump correlation. 5/1C:1 remains open."
   ],
-  "deferred_reaudit": "Pending."
+  "deferred_reaudit": {
+    "reviewed": 30,
+    "gate_matches": 29,
+    "additional_manual_matches": 1,
+    "partial_evidence": 11,
+    "no_new_evidence": 19,
+    "new_items": 3,
+    "pending": 0,
+    "ledger_commit": "3c4988666c66f0826d08f88b603d40ba6f370ba6",
+    "gate_execution": "Equivalent predicate evaluated in connector script; Python CLI not executed."
+  }
 }
