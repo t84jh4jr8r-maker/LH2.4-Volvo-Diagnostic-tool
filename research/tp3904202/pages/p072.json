@@ -16,9 +16,10 @@
     "image": "CONFIRMED",
     "scope": "SHARED_BODY_INTERIOR_LIGHTING",
     "page_capture_closed": true,
-    "page_audit_complete": false,
+    "page_audit_complete": true,
     "topology_approved": false,
-    "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED"
+    "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
+    "audit_limit": "Document capture and prior-annotation review complete only; no physical/topology approval."
   },
   "topic": "Interior lighting",
   "source_locator": "Original PDF hash verified; physical p74 full 210 dpi render and 5x upper/lower crops; caption Doors shut, all lights off.",
@@ -190,5 +191,13 @@
     "F5 installed load/ratings, parasitic draw and actual ground impedance; rear body variant and primer-pump correlation.",
     "C144:1 p70 downstream traced; 5/1C:1 continuation remains open."
   ],
-  "deferred_reaudit": "Pending gate."
+  "deferred_reaudit": {
+    "reviewed": 47,
+    "partial_evidence": 10,
+    "no_new_evidence": 37,
+    "new_items": 3,
+    "pending": 0,
+    "ledger_commit": "ed2194fc6b661174032848dc814b2633b37f5fc6",
+    "gate_execution": "Equivalent predicate evaluated in connector script; Python CLI not executed."
+  }
 }
