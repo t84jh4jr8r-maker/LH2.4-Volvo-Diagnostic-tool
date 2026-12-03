@@ -63,7 +63,7 @@
         "equipment"
       ],
       "requirement": "Target fitment",
-      "status": "OPEN",
+      "status": "PARTIAL",
       "reviews": [
         {
           "source_page": 21,
@@ -337,6 +337,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Regional switch insets and pre-routing do not identify installed market/equipment.",
           "evidence_locator": "printed p102 towing-hook schematic"
+        },
+        {
+          "source_page": 106,
+          "source_revision": "TP3904202-P106-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "p106 explicitly distinguishes USA/CDN extra brake output5/S versus EU/OS shared output10/54L; source profiles confirmed, actual Korean equipment not proven.",
+          "evidence_locator": "printed p106 upper schematic and lower 7/75 legend; P001-D02 comparison",
+          "origin_review_commit": "d364a65fc29898bcf1a819f22c86ce075246e94f"
         }
       ],
       "owner_annotations": [
@@ -477,6 +485,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Only physical terminal/lead labels; no numeric voltage, current or transient limits.",
           "evidence_locator": "printed p105 all panels; P002-D01 comparison"
+        },
+        {
+          "source_page": 106,
+          "source_revision": "TP3904202-P106-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No numeric voltage/current/transient limits; red highlight not a measurement.",
+          "evidence_locator": "printed p106 upper schematic; P002-D01 comparison"
         }
       ]
     },
@@ -1099,6 +1114,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "31/31 strip and31/10 multi-lead body attachment only; no sensor shield, EZK/knock ground or shielding termination.",
           "evidence_locator": "printed p105 lower ground panels; P002-D03 comparison"
+        },
+        {
+          "source_page": 106,
+          "source_revision": "TP3904202-P106-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Warning return and rear lamp grounds only; no sensor shield or EZK/knock return termination.",
+          "evidence_locator": "printed p106 ground routes; P002-D03 comparison"
         }
       ]
     },
@@ -1982,6 +2004,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "56b input legend identifies Netherlands/Belgium automatic low beam qualification, but no3/2 contact diagram, market matrix or Korean installation evidence.",
           "evidence_locator": "printed p104 lower 7/75 legend6; P004-D02 comparison"
+        },
+        {
+          "source_page": 106,
+          "source_revision": "TP3904202-P106-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Lower6/56b qualifier certain markets only; no3/2 contact matrix or installed profile.",
+          "evidence_locator": "printed p106 lower legend6; P004-D02 comparison"
         }
       ],
       "owner_annotations": [
@@ -2863,6 +2892,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "F21/F22 identified as pin15/14 sources but no fuse values or fitted equipment proof.",
           "evidence_locator": "printed p104 lower legend14/15; P005-D01 comparison"
+        },
+        {
+          "source_page": 106,
+          "source_revision": "TP3904202-P106-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "F21/F22 names only; no fuse ratings or actual installation.",
+          "evidence_locator": "printed p106 lower legend14/15; P005-D01 comparison"
         }
       ]
     },
@@ -3325,6 +3361,14 @@
           "rationale": "p104 lower legend 7/75:15 W from F21 and14 GR from F22; distinct tail winding paths to13 R and12 BN-W. No fuse taps, actual ratings or currents.",
           "evidence_locator": "printed p104 original upper schematic and lower pin legend; P005-D02 comparison",
           "origin_review_commit": "452dd98e4b7b0c1dbe19d2cb27fd68d7e3af70e4"
+        },
+        {
+          "source_page": 106,
+          "source_revision": "TP3904202-P106-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "Lower legend 15/57L W F21 and14/57R GR F22 corroborates load association; no tap numerals or rated/current evidence.",
+          "evidence_locator": "printed p106 upper schematic and lower 7/75 legend; P005-D02 comparison",
+          "origin_review_commit": "d364a65fc29898bcf1a819f22c86ce075246e94f"
         }
       ]
     },
@@ -3904,6 +3948,14 @@
           "rationale": "3/1 physical connector two separate 30 R cavities and15R BL-R corroborate p104. 15I not labeled, no contact state, resistance, crank transient or resolution of p103 conflict.",
           "evidence_locator": "printed p105 physical panels; P006-D01 comparison",
           "origin_review_commit": "8cc30dc5e0bf2d0828269c7589ed6d4b7da4448d"
+        },
+        {
+          "source_page": 106,
+          "source_revision": "TP3904202-P106-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "3/1 30 R,R and15R BL-R to D:4 corroborated; no15I, resistance or crank transient.",
+          "evidence_locator": "printed p106 upper schematic and lower 7/75 legend; P006-D01 comparison",
+          "origin_review_commit": "d364a65fc29898bcf1a819f22c86ce075246e94f"
         }
       ]
     },
@@ -4441,6 +4493,13 @@
           "rationale": "3/1 circular connector with three selected labels and separate key/lock assembly depicted; no fitted switch identity, mating side or complete cavity map.",
           "evidence_locator": "printed p105 physical panels; P006-D03 comparison",
           "origin_review_commit": "8cc30dc5e0bf2d0828269c7589ed6d4b7da4448d"
+        },
+        {
+          "source_page": 106,
+          "source_revision": "TP3904202-P106-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Functional drawing, not actual switch/relay housing, numbered socket geometry or installed part.",
+          "evidence_locator": "printed p106 upper schematic; P006-D03 comparison"
         }
       ]
     },
@@ -4960,6 +5019,13 @@
           "rationale": "Round 7/75 and rectangular 2/4 highlighted in central unit; underside socket view and 31/31 strip. No slot letters, complete pin numbering, part numbers or actual fitment.",
           "evidence_locator": "printed p105 physical panels; P007-D01 comparison",
           "origin_review_commit": "8cc30dc5e0bf2d0828269c7589ed6d4b7da4448d"
+        },
+        {
+          "source_page": 106,
+          "source_revision": "TP3904202-P106-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Functional drawing, not actual switch/relay housing, numbered socket geometry or installed part.",
+          "evidence_locator": "printed p106 upper schematic; P007-D01 comparison"
         }
       ]
     },
@@ -6352,6 +6418,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Selected physical connector/leads, not complete harness routing, gauge, shielding or cable construction.",
           "evidence_locator": "printed p105 all panels; P008-D02 comparison"
+        },
+        {
+          "source_page": 106,
+          "source_revision": "TP3904202-P106-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Selective circuit paths, no cable construction, gauge, shield or full routing.",
+          "evidence_locator": "printed p106 upper schematic; P008-D02 comparison"
         }
       ]
     },
@@ -6710,6 +6783,14 @@
           "rationale": "Nine C1 labels shown, 7 GN twice; 25 color conflicts with p9. No mating-side or installed continuity.",
           "evidence_locator": "printed p103 C1; P009-D01 comparison",
           "origin_review_commit": "7146a2fdc225db1debed834b262a9a8e48268c68"
+        },
+        {
+          "source_page": 106,
+          "source_revision": "TP3904202-P106-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "C1:3 Y-R,4 Y,18 downstream Y-SB shown with USA/CDN and EU/OS upstream alternatives at18. No mating orientation or installed continuity.",
+          "evidence_locator": "printed p106 upper schematic and lower 7/75 legend; P009-D01 comparison",
+          "origin_review_commit": "d364a65fc29898bcf1a819f22c86ce075246e94f"
         }
       ]
     },
@@ -6992,6 +7073,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Selected C1 labels only; no dash rows or empty cavity evidence.",
           "evidence_locator": "printed p103 C1; P009-D02 comparison"
+        },
+        {
+          "source_page": 106,
+          "source_revision": "TP3904202-P106-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Selected C1:3/4/18 only; no evidence of unoccupied cavities or dash rows.",
+          "evidence_locator": "printed p106 C1; P009-D02 comparison"
         }
       ]
     },
@@ -7315,6 +7403,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No C1:9/16/17 or fuel sender/pump circuit.",
           "evidence_locator": "printed p103 C1; P009-D03 comparison"
+        },
+        {
+          "source_page": 106,
+          "source_revision": "TP3904202-P106-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C1:3/4/18 brake paths only; no9/16/17 sender or pump.",
+          "evidence_locator": "printed p106 C1; P009-D03 comparison"
         }
       ],
       "thematic_cross_audits": [
@@ -7630,6 +7725,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No C1:11/12/24, speedometer, cruise or31/6.",
           "evidence_locator": "printed p103 C1; P009-D04 comparison"
+        },
+        {
+          "source_page": 106,
+          "source_revision": "TP3904202-P106-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No C1:11/12/24, speedometer conditioned or raw signal or31/6.",
+          "evidence_locator": "printed p106 C1; P009-D04 comparison"
         }
       ],
       "thematic_cross_audits": [
@@ -8229,6 +8331,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No C1:24 or31/6; 31/10 and31/31 are distinct depicted locations.",
           "evidence_locator": "printed p105 ground panels; P009-D05 comparison"
+        },
+        {
+          "source_page": 106,
+          "source_revision": "TP3904202-P106-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No C1:24 or31/6; depicted31/10 and31/13 distinct.",
+          "evidence_locator": "printed p106 C1,ground routes; P009-D05 comparison"
         }
       ],
       "thematic_cross_audits": [
@@ -8603,6 +8712,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No C1:10/50/51/53 or window/heater leads.",
           "evidence_locator": "printed p103 C1; P009-D06 comparison"
+        },
+        {
+          "source_page": 106,
+          "source_revision": "TP3904202-P106-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No C1:10/50/51/53 or rear heater/window branch.",
+          "evidence_locator": "printed p106 C1; P009-D06 comparison"
         }
       ]
     },
@@ -8929,6 +9045,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C1:25 GN-R printed, not29; p9 row29 remains separate; no29/35/36/38/41.",
           "evidence_locator": "printed p103 C1; P009-D07 comparison"
+        },
+        {
+          "source_page": 106,
+          "source_revision": "TP3904202-P106-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No C1:29/35/36/38/41; no reassignment of prior colors.",
+          "evidence_locator": "printed p106 C1; P009-D07 comparison"
         }
       ]
     },
@@ -9245,6 +9368,14 @@
           "rationale": "C1:25 GN-R conflicts with p9 and p102 W-SB; D5:9 W-SB corroborates p102. Other C1 5/7/8/14/15/26/27/28 labels agree. No actual continuity/loading.",
           "evidence_locator": "printed p103 C1,D5 and p9; P009-D08 comparison",
           "origin_review_commit": "7146a2fdc225db1debed834b262a9a8e48268c68"
+        },
+        {
+          "source_page": 106,
+          "source_revision": "TP3904202-P106-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "C1:3/4/18 brake/extra lamp endpoint evidence, upstream18 dashed variant Y-SB vs Y-R; no numeric loading, other C1 functions or prior C1:25 resolution.",
+          "evidence_locator": "printed p106 upper schematic and lower 7/75 legend; P009-D08 comparison",
+          "origin_review_commit": "d364a65fc29898bcf1a819f22c86ce075246e94f"
         }
       ]
     },
@@ -15569,6 +15700,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "31/31 strip and31/10 multi-lead body attachment only; no sensor shield, EZK/knock ground or shielding termination.",
           "evidence_locator": "printed p105 lower ground panels; P014-D02 comparison"
+        },
+        {
+          "source_page": 106,
+          "source_revision": "TP3904202-P106-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Warning return and rear lamp grounds only; no sensor shield or EZK/knock return termination.",
+          "evidence_locator": "printed p106 ground routes; P014-D02 comparison"
         }
       ]
     },
@@ -17259,6 +17397,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "31/10 physical attachment only; no31/1 or31/2 RSR/fan/ABS ground mapping.",
           "evidence_locator": "printed p105 lower right; P020-D01 comparison"
+        },
+        {
+          "source_page": 106,
+          "source_revision": "TP3904202-P106-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No31/1 or31/2 RSR/fan/ABS ground; 31/10 and31/13 only.",
+          "evidence_locator": "printed p106 ground routes; P020-D01 comparison"
         }
       ]
     },
@@ -17660,6 +17805,14 @@
           "rationale": "p102 D5:3 SB branches to printed 31/11,31/13 rear ground reference, without 31/12 or primer pump circuit. No common conductor impedance or fitted body proof.",
           "evidence_locator": "p102 towing-hook schematic; P020-D04 comparison",
           "origin_review_commit": "12056665cbdd91bea055f412d898221ae4a45fc0"
+        },
+        {
+          "source_page": 106,
+          "source_revision": "TP3904202-P106-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "All three drawn rear lamps10/43,10/50,10/19 return to31/13 SB via distinct junction depiction; no31/11/12, primer pump conductor, actual body or impedance.",
+          "evidence_locator": "printed p106 upper schematic and lower 7/75 legend; P020-D04 comparison",
+          "origin_review_commit": "d364a65fc29898bcf1a819f22c86ce075246e94f"
         }
       ]
     },
@@ -18104,6 +18257,14 @@
           "rationale": "31/10 multi-lead body attachment, 31/31 strip, 2/4:31/1 SB,SB and 7/75:31/8 SB corroborate p104 documentary shared return context. No pump lead, actual double crimp, individual continuity or loaded impedance.",
           "evidence_locator": "printed p105 physical panels; P021-D01 comparison",
           "origin_review_commit": "8cc30dc5e0bf2d0828269c7589ed6d4b7da4448d"
+        },
+        {
+          "source_page": 106,
+          "source_revision": "TP3904202-P106-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "7/75:8 return via2/4:31/1 region and31/31 to31/10; rear brake loads use31/13 separately. No actual LH pump lead or common impedance.",
+          "evidence_locator": "printed p106 upper schematic and lower 7/75 legend; P021-D01 comparison",
+          "origin_review_commit": "d364a65fc29898bcf1a819f22c86ce075246e94f"
         }
       ]
     },
@@ -18381,6 +18542,14 @@
           "rationale": "p102 D5:3 SB→31/11,31/13 rear ground reference; no primer pump circuit or loaded drop. Shared label not shared physical conductor proof.",
           "evidence_locator": "p102 towing-hook schematic; P021-D03 comparison",
           "origin_review_commit": "169613bb6444da091f4c23160a5a3a515af770bf"
+        },
+        {
+          "source_page": 106,
+          "source_revision": "TP3904202-P106-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "Rear brake and extra lamp return paths terminate at31/13; no primer pump wiring or actual shared resistance.",
+          "evidence_locator": "printed p106 upper schematic and lower 7/75 legend; P021-D03 comparison",
+          "origin_review_commit": "d364a65fc29898bcf1a819f22c86ce075246e94f"
         }
       ]
     },
@@ -20371,6 +20540,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No C1:11/12/24, speedometer, cruise or31/6.",
           "evidence_locator": "printed p103 C1; P030-D02 comparison"
+        },
+        {
+          "source_page": 106,
+          "source_revision": "TP3904202-P106-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No C1:11/12/24, speedometer conditioned or raw signal or31/6.",
+          "evidence_locator": "printed p106 C1; P030-D02 comparison"
         }
       ],
       "thematic_cross_audits": [
@@ -22889,6 +23065,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Cluster D:4/C:15 shown; no A terminal/tach branch or ignition signal.",
           "evidence_locator": "printed p105 upper left; P036-D04 comparison"
+        },
+        {
+          "source_page": 106,
+          "source_revision": "TP3904202-P106-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "5/1 D:4 and C:15 warning path only; no A/tach signal.",
+          "evidence_locator": "printed p106 5/1; P036-D04 comparison"
         }
       ]
     },
@@ -23393,6 +23576,14 @@
           "rationale": "15/1 physical box with mounting ears and three selected R leads; 3/1 two30 R terminals. No starter/alternator lugs, wire gauge, fitted lead count or loaded drop.",
           "evidence_locator": "printed p105 physical panels; P040-D01 comparison",
           "origin_review_commit": "8cc30dc5e0bf2d0828269c7589ed6d4b7da4448d"
+        },
+        {
+          "source_page": 106,
+          "source_revision": "TP3904202-P106-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "Battery positive R→15/1→3/1 two30 R; negative unnumbered ground. No B+ starter/alternator lug, gauge or loaded voltage drop.",
+          "evidence_locator": "printed p106 upper schematic and lower 7/75 legend; P040-D01 comparison",
+          "origin_review_commit": "d364a65fc29898bcf1a819f22c86ce075246e94f"
         }
       ]
     },
@@ -25137,6 +25328,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "7/75 K/1 and31/8 only; no6/2/7 winding labels, load, threshold or rating beyond p104.",
           "evidence_locator": "printed p105 central unit; P046-D04 comparison"
+        },
+        {
+          "source_page": 106,
+          "source_revision": "TP3904202-P106-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "6/56b Y-W,2/56bL GN and7/56bR GN-W plus paired upper winding paths and K/8 warning circuit. No threshold, fuse rating or fitted currents.",
+          "evidence_locator": "printed p106 upper schematic and lower 7/75 legend; P046-D04 comparison",
+          "origin_review_commit": "d364a65fc29898bcf1a819f22c86ce075246e94f"
         }
       ]
     },
@@ -25517,6 +25716,14 @@
           "rationale": "7/75:31/8 SB, 2/4:31/1 SB,SB, underside31/31 and body31/10 identified; no actual branch resistance, front ground allocation or correlated fan/pump effects.",
           "evidence_locator": "printed p105 physical panels; P046-D05 comparison",
           "origin_review_commit": "8cc30dc5e0bf2d0828269c7589ed6d4b7da4448d"
+        },
+        {
+          "source_page": 106,
+          "source_revision": "TP3904202-P106-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "31/10 indicator return and separate31/13 rear load return depicted; no actual common conductor impedance or correlated disturbance.",
+          "evidence_locator": "printed p106 upper schematic and lower 7/75 legend; P046-D05 comparison",
+          "origin_review_commit": "d364a65fc29898bcf1a819f22c86ce075246e94f"
         }
       ]
     },
@@ -25793,6 +26000,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Selective physical warning-system panels do not constitute independent exhaustive lighting/UK/DIM-DIP segment audit or electrical rating evidence.",
           "evidence_locator": "printed p105 all panels; P046-D06 comparison"
+        },
+        {
+          "source_page": 106,
+          "source_revision": "TP3904202-P106-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Generic warning and extra brake drawing does not supply independent complete lighting/UK/DIM-DIP segment audit or electrical ratings.",
+          "evidence_locator": "printed p106 upper and lower monitor; P046-D06 comparison"
         }
       ]
     },
@@ -27008,6 +27222,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Selective physical warning-system panels do not constitute independent exhaustive lighting/UK/DIM-DIP segment audit or electrical rating evidence.",
           "evidence_locator": "printed p105 all panels; P048-D04 comparison"
+        },
+        {
+          "source_page": 106,
+          "source_revision": "TP3904202-P106-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Generic warning and extra brake drawing does not supply independent complete lighting/UK/DIM-DIP segment audit or electrical ratings.",
+          "evidence_locator": "printed p106 upper and lower monitor; P048-D04 comparison"
         }
       ]
     },
@@ -27907,6 +28128,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Selective physical warning-system panels do not constitute independent exhaustive lighting/UK/DIM-DIP segment audit or electrical rating evidence.",
           "evidence_locator": "printed p105 all panels; P050-D04 comparison"
+        },
+        {
+          "source_page": 106,
+          "source_revision": "TP3904202-P106-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Generic warning and extra brake drawing does not supply independent complete lighting/UK/DIM-DIP segment audit or electrical ratings.",
+          "evidence_locator": "printed p106 upper and lower monitor; P050-D04 comparison"
         }
       ]
     },
@@ -28578,6 +28806,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Selective physical warning-system panels do not constitute independent exhaustive lighting/UK/DIM-DIP segment audit or electrical rating evidence.",
           "evidence_locator": "printed p105 all panels; P052-D03 comparison"
+        },
+        {
+          "source_page": 106,
+          "source_revision": "TP3904202-P106-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Generic warning and extra brake drawing does not supply independent complete lighting/UK/DIM-DIP segment audit or electrical ratings.",
+          "evidence_locator": "printed p106 upper and lower monitor; P052-D03 comparison"
         }
       ]
     },
@@ -29457,6 +29692,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No USA lamp ground3, European ground4, F17 tap or sensing thresholds.",
           "evidence_locator": "printed p105 central unit; P054-D03 comparison"
+        },
+        {
+          "source_page": 106,
+          "source_revision": "TP3904202-P106-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No USA lamp ground3 versus EU ground4, F17 taps or independent segment coverage; no thresholds.",
+          "evidence_locator": "printed p106 upper and lower monitor; P054-D03 comparison"
         }
       ],
       "owner_annotations": [
@@ -29972,6 +30214,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No Canadian ignition-II automatic low beam contact matrix, 3/2:5 or double lead; lower6 qualifier is Netherlands/Belgium only.",
           "evidence_locator": "printed p104 lower legend6; P056-D01 comparison"
+        },
+        {
+          "source_page": 106,
+          "source_revision": "TP3904202-P106-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No Canadian ignition II auto low-beam matrix or switch3/2:5 dual lead; certain markets qualifier not specific.",
+          "evidence_locator": "printed p106 lower6; P056-D01 comparison"
         }
       ],
       "owner_annotations": [
@@ -30220,6 +30469,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No Canada-specific low/high beam,2/37 coil or switch state; no actual load specification, independent full circuit or safety input validation.",
           "evidence_locator": "printed p105 all panels; P056-D02 comparison"
+        },
+        {
+          "source_page": 106,
+          "source_revision": "TP3904202-P106-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "Generic low-beam 6/2/7 winding paths and K warning output corroborated; no Canada-specific direct high beam, 2/37 coil state or quantitative behavior.",
+          "evidence_locator": "printed p106 upper schematic and lower 7/75 legend; P056-D02 comparison",
+          "origin_review_commit": "d364a65fc29898bcf1a819f22c86ce075246e94f"
         }
       ],
       "owner_annotations": [
@@ -30542,6 +30799,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No Canada-specific low/high beam,2/37 coil or switch state; no actual load specification, independent full circuit or safety input validation.",
           "evidence_locator": "printed p105 all panels; P056-D03 comparison"
+        },
+        {
+          "source_page": 106,
+          "source_revision": "TP3904202-P106-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No independent Canadian full lighting segment audit, actual socket/ground or input limits.",
+          "evidence_locator": "printed p106 upper and lower monitor; P056-D03 comparison"
         }
       ]
     },
@@ -31732,6 +31996,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No rear lamp carriers, C1/C22/C25, plate light or body-specific rear ground/lead colors.",
           "evidence_locator": "printed p105 all panels; P060-D01 comparison"
+        },
+        {
+          "source_page": 106,
+          "source_revision": "TP3904202-P106-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "Lower legend13/58L R,12/58R BN-W corroborates monitor output colors, not rear carrier labels or p61 R-W discrepancy.",
+          "evidence_locator": "printed p106 upper schematic and lower 7/75 legend; P060-D01 comparison",
+          "origin_review_commit": "d364a65fc29898bcf1a819f22c86ce075246e94f"
         }
       ]
     },
@@ -32102,6 +32374,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No 7/75 pins12–15, F21/F22 taps or D5/front/plate light paths.",
           "evidence_locator": "printed p105 central unit; P060-D03 comparison"
+        },
+        {
+          "source_page": 106,
+          "source_revision": "TP3904202-P106-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "F21 W→15→13 R and F22 GR→14→12 BN-W documentary paths; no numbered fuse taps, D5 or front/plate branches.",
+          "evidence_locator": "printed p106 upper schematic and lower 7/75 legend; P060-D03 comparison",
+          "origin_review_commit": "d364a65fc29898bcf1a819f22c86ce075246e94f"
         }
       ]
     },
@@ -32134,7 +32414,7 @@
         "31/12"
       ],
       "requirement": "Verify installed body/harness and carrier pinouts, keep sedan and estate mutually exclusive; independently review all segments.",
-      "status": "OPEN",
+      "status": "PARTIAL",
       "reviews": [
         {
           "source_page": 62,
@@ -32347,6 +32627,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No rear lamp carriers, C1/C22/C25, plate light or body-specific rear ground/lead colors.",
           "evidence_locator": "printed p105 all panels; P061-D01 comparison"
+        },
+        {
+          "source_page": 106,
+          "source_revision": "TP3904202-P106-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "C1:3/4/18 and rear31/13 depicted with brake/extra lamp, not tail lamp carriers, C22/C25 orientation or actual fitment.",
+          "evidence_locator": "printed p106 upper schematic and lower 7/75 legend; P061-D01 comparison",
+          "origin_review_commit": "d364a65fc29898bcf1a819f22c86ce075246e94f"
         }
       ]
     },
@@ -32538,6 +32826,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No B230FT front position lamp or terminal2/3 ground aliases.",
           "evidence_locator": "printed p105 all panels; P062-D01 comparison"
+        },
+        {
+          "source_page": 106,
+          "source_revision": "TP3904202-P106-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No front B230FT position lamp or ground2/3 aliases.",
+          "evidence_locator": "printed p106 upper schematic; P062-D01 comparison"
         }
       ]
     },
@@ -32797,6 +33092,13 @@
           "rationale": "C1:26 W,27 GR and D5 physical labels present in preparation profile; no USA/CDN-specific caption or F25, no actual North American fitment inference.",
           "evidence_locator": "printed p103 original physical panels; P062-D02 comparison",
           "origin_review_commit": "6c8a7d852ac570a09fc86c521c84da3159540edf"
+        },
+        {
+          "source_page": 106,
+          "source_revision": "TP3904202-P106-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No F25 or C1:26/27, D5, or CDN rotary switch state matrix.",
+          "evidence_locator": "printed p106 upper schematic; P062-D02 comparison"
         }
       ]
     },
@@ -32950,6 +33252,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No North American tail/plate endpoints or numerical monitor/fuse characteristics.",
           "evidence_locator": "printed p105 all panels; P062-D03 comparison"
+        },
+        {
+          "source_page": 106,
+          "source_revision": "TP3904202-P106-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No North American tail/plate carrier endpoints, full segment audit or quantitative monitor/fuse behavior.",
+          "evidence_locator": "printed p106 lower 12–15 legend; P062-D03 comparison"
         }
       ]
     },
@@ -33173,6 +33482,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No rear lamp carriers, C1/C22/C25, plate light or body-specific rear ground/lead colors.",
           "evidence_locator": "printed p105 all panels; P063-D01 comparison"
+        },
+        {
+          "source_page": 106,
+          "source_revision": "TP3904202-P106-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No C22/C25 or tail carrier physical view, actual body or mating orientation.",
+          "evidence_locator": "printed p106 upper schematic; P063-D01 comparison"
         }
       ]
     },
@@ -33304,6 +33620,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No10/43 or10/50 brake lamp component identifiers or side wiring.",
           "evidence_locator": "printed p105 upper left and central unit; P064-D01 comparison"
+        },
+        {
+          "source_page": 106,
+          "source_revision": "TP3904202-P106-R0",
+          "outcome": "CONFLICT",
+          "rationale": "p106 lower10/54L Y-R left and11/54R Y right; upper Y-R C1:3→10/43 and Y C1:4→10/50, reversed component IDs versus p66 Y-R→10/50,Y→10/43. Preserve both raw ID mappings.",
+          "evidence_locator": "printed p106 upper schematic and lower 7/75 legend; P064-D01 comparison",
+          "origin_review_commit": "d364a65fc29898bcf1a819f22c86ce075246e94f"
         }
       ]
     },
@@ -33523,6 +33847,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No 7/75:9/10/11, D5 or extra brake lamp branch; only K/1 and31/8.",
           "evidence_locator": "printed p105 central unit; P064-D03 comparison"
+        },
+        {
+          "source_page": 106,
+          "source_revision": "TP3904202-P106-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "9/54S Y-BN input and10/54L Y-R,11/54R Y; EU/OS extra lamp feed branches from left-output Y-R to C1:18; USA/CDN alternative5/S Y-SB. D5 input tap not depicted; no load/current threshold.",
+          "evidence_locator": "printed p106 upper schematic and lower 7/75 legend; P064-D03 comparison",
+          "origin_review_commit": "d364a65fc29898bcf1a819f22c86ce075246e94f"
         }
       ]
     },
@@ -33553,7 +33885,7 @@
         "10/19"
       ],
       "requirement": "Confirm actual pin orientation, fitment, optional wires, physical continuity and all segment coverage; no electrical/runtime approval.",
-      "status": "OPEN",
+      "status": "PARTIAL",
       "reviews": [
         {
           "source_page": 66,
@@ -33617,6 +33949,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No rear lamp connectors C1/C22/C24/C25/C27 or pin10 alias/actual body fitment.",
           "evidence_locator": "printed p105 all panels; P065-D01 comparison"
+        },
+        {
+          "source_page": 106,
+          "source_revision": "TP3904202-P106-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "C1:3/4/18 and unnamed two-position extra lamp connector1 Y-SB,2 SB depicted. Do not rename connector C24 without explicit source; no body-specific C22/C25/C27 or actual mating orientation.",
+          "evidence_locator": "printed p106 upper schematic and lower 7/75 legend; P065-D01 comparison",
+          "origin_review_commit": "d364a65fc29898bcf1a819f22c86ce075246e94f"
         }
       ]
     },
@@ -33730,6 +34070,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No5/S,9/54S or internal brake winding representation; no actual market or electrical data.",
           "evidence_locator": "printed p105 central unit; P066-D01 comparison"
+        },
+        {
+          "source_page": 106,
+          "source_revision": "TP3904202-P106-R0",
+          "outcome": "CONFLICT",
+          "rationale": "p106 lower5/S Y-SB USA/CDN separate extra output and C1:18 corroborate p66 external route; generic upper5 common to3/4 conflicts with p66 three brake winding branches from9 if treated as same graph. No fitted variant/ratings.",
+          "evidence_locator": "printed p106 upper schematic and lower 7/75 legend; P066-D01 comparison",
+          "origin_review_commit": "d364a65fc29898bcf1a819f22c86ce075246e94f"
         }
       ]
     },
@@ -33938,6 +34286,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No F4, C7, 3/9, C1:28, D5 or actual extra-lamp fitment in p104; separate market branch not established.",
           "evidence_locator": "printed p104 upper/lower monitor; P066-D02 comparison"
+        },
+        {
+          "source_page": 106,
+          "source_revision": "TP3904202-P106-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "USA/CDN separate 5/S→C1:18→10/19 and31/13 rear return corroborated. No D5/F4 path or actual towing/extra lamp installation.",
+          "evidence_locator": "printed p106 upper schematic and lower 7/75 legend; P066-D02 comparison",
+          "origin_review_commit": "d364a65fc29898bcf1a819f22c86ce075246e94f"
         }
       ]
     },
@@ -34055,6 +34411,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No rear lamp connectors C1/C22/C24/C25/C27 or pin10 alias/actual body fitment.",
           "evidence_locator": "printed p105 all panels; P067-D01 comparison"
+        },
+        {
+          "source_page": 106,
+          "source_revision": "TP3904202-P106-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "p106 explicit10/54L vs p67 raw10/54; C1:18 and unnamed extra lamp connector1/2, not actual North American housing or C22/C24/C25/C27 identity.",
+          "evidence_locator": "printed p106 upper schematic and lower 7/75 legend; P067-D01 comparison",
+          "origin_review_commit": "d364a65fc29898bcf1a819f22c86ce075246e94f"
         }
       ]
     },
@@ -34324,6 +34688,13 @@
           "rationale": "F12 location, C166 reverse7/8, C1:5 SB and D5:8 GR-SB corroborated; no numbered fuse tap; SB switched feed not ground.",
           "evidence_locator": "printed p103 original physical panels; P068-D02 comparison",
           "origin_review_commit": "fe05c039f899b80035882554fd66542e7ec8dcd9"
+        },
+        {
+          "source_page": 106,
+          "source_revision": "TP3904202-P106-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No reverse circuit, F12, C166 or D5:8; SB here documented ground, not reverse switched feed.",
+          "evidence_locator": "printed p106 upper schematic; P068-D02 comparison"
         }
       ],
       "thematic_cross_audits": [
@@ -34593,6 +34964,14 @@
           "rationale": "3/1:15R BL-R and cluster D:4 BL-R physically labeled, corroborating p104 separate 15R warning load. No shift-lock coil, starter node, actual backfeed or load measurement.",
           "evidence_locator": "printed p105 physical panels; P068-D05 comparison",
           "origin_review_commit": "8cc30dc5e0bf2d0828269c7589ed6d4b7da4448d"
+        },
+        {
+          "source_page": 106,
+          "source_revision": "TP3904202-P106-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "15R BL-R warning load D:4 shown separately; no shift-lock coil or starter contact path, measured loading or backfeed.",
+          "evidence_locator": "printed p106 upper schematic and lower 7/75 legend; P068-D05 comparison",
+          "origin_review_commit": "d364a65fc29898bcf1a819f22c86ce075246e94f"
         }
       ],
       "thematic_cross_audits": [
@@ -35089,6 +35468,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "F5 label only; no glove/vanity/interior loads or rear grounds.",
           "evidence_locator": "printed p103 distribution; P072-D03 comparison"
+        },
+        {
+          "source_page": 106,
+          "source_revision": "TP3904202-P106-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "Rear31/13 brake/extra lamp common ground documented; no F5 interior load or actual primer pump ground conductor and impedance.",
+          "evidence_locator": "printed p106 upper schematic and lower 7/75 legend; P072-D03 comparison",
+          "origin_review_commit": "d364a65fc29898bcf1a819f22c86ce075246e94f"
         }
       ]
     },
@@ -35481,6 +35868,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No F5 trunk lamp/primer pump load or measured rear ground impedance.",
           "evidence_locator": "printed p102 towing-hook schematic"
+        },
+        {
+          "source_page": 106,
+          "source_revision": "TP3904202-P106-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "Rear31/13 common return for depicted brake lamps; no trunk light F5 or pump branch, no actual shared conductor or causal load coupling.",
+          "evidence_locator": "printed p106 upper schematic and lower 7/75 legend; P074-D03 comparison",
+          "origin_review_commit": "d364a65fc29898bcf1a819f22c86ce075246e94f"
         }
       ]
     },
@@ -37023,6 +37418,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No estate rear foglamp carrier/GR multiplicity or body-specific fitment.",
           "evidence_locator": "printed p105 all panels; P081-D02 comparison"
+        },
+        {
+          "source_page": 106,
+          "source_revision": "TP3904202-P106-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Rear brake components not foglight GR leads, no10/46/10/53 or body-specific fog multiplicity.",
+          "evidence_locator": "printed p106 rear lamps; P081-D02 comparison"
         }
       ]
     },
@@ -37122,6 +37524,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No F19 tap numbers or2/2 fog relay branch, no gating electrical evidence.",
           "evidence_locator": "printed p105 central unit; P082-D01 comparison"
+        },
+        {
+          "source_page": 106,
+          "source_revision": "TP3904202-P106-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No F19 taps,2/2 or fog gating; only low-beam monitor labels.",
+          "evidence_locator": "printed p106 lower2/7; P082-D01 comparison"
         }
       ]
     },
@@ -37963,6 +38372,14 @@
           "rationale": "15/1 three R leads and two mounting ears, dashed left/right dash locators, 31/31 underside strip. p103 six selected R leads retained separately; no evidence of actual count, two fitted units, individual rails or F2/F9 socket taps.",
           "evidence_locator": "printed p105 physical panels; P087-D02 comparison",
           "origin_review_commit": "8cc30dc5e0bf2d0828269c7589ed6d4b7da4448d"
+        },
+        {
+          "source_page": 106,
+          "source_revision": "TP3904202-P106-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "15/1 distribution and31/31 strip to31/10 schematic context; no new physical rail/socket or actual lead count.",
+          "evidence_locator": "printed p106 upper schematic and lower 7/75 legend; P087-D02 comparison",
+          "origin_review_commit": "d364a65fc29898bcf1a819f22c86ce075246e94f"
         }
       ]
     },
@@ -38080,6 +38497,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Only 2/4:31/1 SB,SB; no X/F15,15/4,3/12:53a or6/1/6/4 path.",
           "evidence_locator": "printed p105 central unit; P088-D01 comparison"
+        },
+        {
+          "source_page": 106,
+          "source_revision": "TP3904202-P106-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No X/F15, 2/4:15/4,3/12 or6/1/6/4 horn-wiper routes.",
+          "evidence_locator": "printed p106 upper2/4; P088-D01 comparison"
         }
       ]
     },
@@ -38276,6 +38700,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No3/2/3/12 physical panel identifier or53a labels.",
           "evidence_locator": "printed p105 all panels; P089-D01 comparison"
+        },
+        {
+          "source_page": 106,
+          "source_revision": "TP3904202-P106-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No3/2/3/12 physical identifier or53a lead.",
+          "evidence_locator": "printed p106 upper schematic; P089-D01 comparison"
         }
       ]
     },
@@ -38458,6 +38889,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No F15/F16 tap numbers or X supply path.",
           "evidence_locator": "printed p105 central unit; P090-D01 comparison"
+        },
+        {
+          "source_page": 106,
+          "source_revision": "TP3904202-P106-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No F15/F16 tap numbers or X supply.",
+          "evidence_locator": "printed p106 upper2/4; P090-D01 comparison"
         }
       ]
     },
@@ -38550,6 +38988,14 @@
           "rationale": "Physical 2/4:31/1 SB, SB explicitly two black leads; 31/31 strip and31/10 body attachment depicted. No other relay ports, contact matrix, internal timing or measured ground continuity.",
           "evidence_locator": "printed p105 physical panels; P090-D02 comparison",
           "origin_review_commit": "8cc30dc5e0bf2d0828269c7589ed6d4b7da4448d"
+        },
+        {
+          "source_page": 106,
+          "source_revision": "TP3904202-P106-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "2/4:31/1 return region and internal control/coil symbols corroborated; no other aliases, contact timing or actual ground continuity.",
+          "evidence_locator": "printed p106 upper schematic and lower 7/75 legend; P090-D02 comparison",
+          "origin_review_commit": "d364a65fc29898bcf1a819f22c86ce075246e94f"
         }
       ]
     },
@@ -38710,6 +39156,14 @@
           "rationale": "2/4:31/1 SB, SB corroborates alias 1/31 and records two selected black leads. Other aliases, socket geometry and actual termination remain unverified.",
           "evidence_locator": "printed p105 physical panels; P091-D01 comparison",
           "origin_review_commit": "8cc30dc5e0bf2d0828269c7589ed6d4b7da4448d"
+        },
+        {
+          "source_page": 106,
+          "source_revision": "TP3904202-P106-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "2/4:31/1 SB schematic return corroborates alias; no other ports or new physical termination evidence.",
+          "evidence_locator": "printed p106 upper schematic and lower 7/75 legend; P091-D01 comparison",
+          "origin_review_commit": "d364a65fc29898bcf1a819f22c86ce075246e94f"
         }
       ]
     },
@@ -38938,6 +39392,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No6/2, C2:18/C3:17 washer command or31/1/31/2 alternative grounds.",
           "evidence_locator": "printed p105 all panels; P092-D02 comparison"
+        },
+        {
+          "source_page": 106,
+          "source_revision": "TP3904202-P106-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No6/2, C2:18 or C3:17 washer command or31/1/31/2 variant.",
+          "evidence_locator": "printed p106 upper2/4; P092-D02 comparison"
         }
       ]
     },
@@ -39000,6 +39461,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "2/4:31/1 double SB only; no3/86 BL-R multiplicity or remaining aliases.",
           "evidence_locator": "printed p105 central unit; P093-D01 comparison"
+        },
+        {
+          "source_page": 106,
+          "source_revision": "TP3904202-P106-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No 2/4:3/86 BL-R or other physical lead multiplicities.",
+          "evidence_locator": "printed p106 upper2/4; P093-D01 comparison"
         }
       ]
     },
@@ -39374,6 +39842,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "31/31 strip and31/10 attachment only; no9/1 or3/8-1/2 return mapping.",
           "evidence_locator": "printed p105 ground panels; P096-D02 comparison"
+        },
+        {
+          "source_page": 106,
+          "source_revision": "TP3904202-P106-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "31/31 and31/10 depicted but no9/1 or3/8 combined return geometry.",
+          "evidence_locator": "printed p106 ground routes; P096-D02 comparison"
         }
       ]
     },
@@ -39694,6 +40169,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No F2/F5/F12 taps,15/9 or D3 return; physical ground location alone does not establish anti-theft wiring.",
           "evidence_locator": "printed p105 central unit; P100-D03 comparison"
+        },
+        {
+          "source_page": 106,
+          "source_revision": "TP3904202-P106-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No F2/F5/F12 or D3/15/9 anti-theft path.",
+          "evidence_locator": "printed p106 upper schematic; P100-D03 comparison"
         }
       ]
     },
@@ -39779,6 +40261,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No D5, F3/F9,7/75 branch load inputs or trailer fitment.",
           "evidence_locator": "printed p105 central unit; P102-D02 comparison"
+        },
+        {
+          "source_page": 106,
+          "source_revision": "TP3904202-P106-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No D5 or F3/F9 upstream towing branches; extra lamp C1:18 distinct.",
+          "evidence_locator": "printed p106 upper C1; P102-D02 comparison"
         }
       ]
     },
@@ -39909,6 +40398,14 @@
           "rationale": "Two distinct 30 R positions and15R BL-R physically corroborated. No15I label; prior 15I BL-R versus BL-Y conflict remains unresolved.",
           "evidence_locator": "printed p105 physical panels; P103-D02 comparison",
           "origin_review_commit": "8cc30dc5e0bf2d0828269c7589ed6d4b7da4448d"
+        },
+        {
+          "source_page": 106,
+          "source_revision": "TP3904202-P106-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "3/1 two30 R and15R BL-R corroborated; 15I not drawn and p103 conflict unresolved.",
+          "evidence_locator": "printed p106 upper schematic and lower 7/75 legend; P103-D02 comparison",
+          "origin_review_commit": "d364a65fc29898bcf1a819f22c86ce075246e94f"
         }
       ]
     },
@@ -39997,6 +40494,14 @@
           "rationale": "Round 7/75 housing and K/1,31/8 labels identified in central unit; no3/4/5 labels or actual part number. Generic and variant-specific pin5 functions remain separate.",
           "evidence_locator": "printed p105 physical panels; P104-D01 comparison",
           "origin_review_commit": "8cc30dc5e0bf2d0828269c7589ed6d4b7da4448d"
+        },
+        {
+          "source_page": 106,
+          "source_revision": "TP3904202-P106-R0",
+          "outcome": "CONFLICT",
+          "rationale": "p106 lower legend5/S Y-SB USA/CDN dedicated high-level output,10/54L EU/OS left plus extra; upper generic5 common to3/4 remains incompatible with p66 brake-specific three branches from9 if merged. No actual module pin3/4 roles or part number.",
+          "evidence_locator": "printed p106 upper schematic and lower 7/75 legend; P104-D01 comparison",
+          "origin_review_commit": "d364a65fc29898bcf1a819f22c86ce075246e94f"
         }
       ]
     },
@@ -40035,6 +40540,14 @@
           "rationale": "10/88 pictogram, cluster C:15 BL-Y, module K/1 BL-Y and31/8 SB physical labels corroborated; no actual sensing threshold, timing, contact or bulb-fault behavior.",
           "evidence_locator": "printed p105 physical panels; P104-D02 comparison",
           "origin_review_commit": "8cc30dc5e0bf2d0828269c7589ed6d4b7da4448d"
+        },
+        {
+          "source_page": 106,
+          "source_revision": "TP3904202-P106-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "Same aggregate warning 10/88 caption for three load groups; p106 EU/OS output10 carries left plus extra load, so equal left/right currents not a universal healthy criterion; USA/CDN output5 separately routed. No threshold, timing or fault-identifying channel proven.",
+          "evidence_locator": "printed p106 upper schematic and lower 7/75 legend; P104-D02 comparison",
+          "origin_review_commit": "d364a65fc29898bcf1a819f22c86ce075246e94f"
         }
       ]
     },
@@ -40077,6 +40590,14 @@
           "rationale": "Physical D:4 BL-R and C:15 BL-Y on different cluster connectors, K/1 BL-Y and31/8 SB, 2/4:31/1 SB,SB, underside31/31 and31/10 body attachment corroborate p104; actual continuity, orientation, impedance and safety unverified.",
           "evidence_locator": "printed p105 physical panels; P104-D03 comparison",
           "origin_review_commit": "8cc30dc5e0bf2d0828269c7589ed6d4b7da4448d"
+        },
+        {
+          "source_page": 106,
+          "source_revision": "TP3904202-P106-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "D:4 BL-R→10/88→C:15 BL-Y→K/1 and8 SB→2/4 region→31/31→31/10 corroborated; rear31/13 separate load return. No actual continuity or electrical limits.",
+          "evidence_locator": "printed p106 upper schematic and lower 7/75 legend; P104-D03 comparison",
+          "origin_review_commit": "d364a65fc29898bcf1a819f22c86ce075246e94f"
         }
       ]
     },
@@ -40084,7 +40605,7 @@
       "id": "P104-D04",
       "origin_page": 104,
       "issue": "Module series winding/contact path as possible load-failure cause; distinguish upstream supply, internal series loss, downstream load and ground, monitor reporting fault",
-      "status": "OPEN",
+      "status": "PARTIAL",
       "trigger_pages": [
         105,
         106,
@@ -40110,6 +40631,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Only warning K/1 and31/8 labels; no load-current pin input/output pairs or internal series resistance evidence.",
           "evidence_locator": "printed p105 central unit; P104-D04 comparison"
+        },
+        {
+          "source_page": 106,
+          "source_revision": "TP3904202-P106-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "7/75 output10 EU/OS supplies left and extra lamp, USA/CDN output5 supplies extra independently externally; branch failure may affect multiple loads, not just warning. No actual internal resistance or fault location verified.",
+          "evidence_locator": "printed p106 upper schematic and lower 7/75 legend; P104-D04 comparison",
+          "origin_review_commit": "d364a65fc29898bcf1a819f22c86ce075246e94f"
         }
       ]
     },
@@ -40152,6 +40681,14 @@
           "rationale": "Cluster rear D:4 and C:15 distinct connectors and module K/1 and31/8 identified; 10/88 pictogram separate. Supports documentary observation-point separation for native versus observer-induced false assertion/suppression tests, but no actual error signal or bench outcome established; no input connection authorized.",
           "evidence_locator": "printed p105 physical panels; P104-D05 comparison",
           "origin_review_commit": "8cc30dc5e0bf2d0828269c7589ed6d4b7da4448d"
+        },
+        {
+          "source_page": 106,
+          "source_revision": "TP3904202-P106-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "Healthy-load baseline must distinguish USA/CDN separate5/S extra output from EU/OS shared10/54L left+extra output. Wrong profile, load/return imbalance or monitor/observer defect may create false assertion/suppression. Source supports variant-specific bench test design, not actual false warning or observer susceptibility; no connection approval.",
+          "evidence_locator": "printed p106 upper schematic and lower 7/75 legend; P104-D05 comparison",
+          "origin_review_commit": "d364a65fc29898bcf1a819f22c86ce075246e94f"
         }
       ]
     },
@@ -40184,7 +40721,16 @@
         "FINAL_TOPOLOGY"
       ],
       "requirement": "Verify exact fitted connector/part and actual continuity, PCB and indicator identity; no pin numbering inferred from perspective and no live observation approval; retain P104-D05.",
-      "reviews": []
+      "reviews": [
+        {
+          "source_page": 106,
+          "source_revision": "TP3904202-P106-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "p106 functional D:4/C:15 warning lamp path, K/1 and31/8 plus variant-specific5/10 roles corroborate documentary labels; no mating-side orientation, PCB/holder identification or fitted part.",
+          "evidence_locator": "printed p106 upper schematic and lower 7/75 legend; P105-D01 comparison",
+          "origin_review_commit": "d364a65fc29898bcf1a819f22c86ce075246e94f"
+        }
+      ]
     },
     {
       "id": "P105-D02",
@@ -40216,6 +40762,109 @@
         "FINAL_TOPOLOGY"
       ],
       "requirement": "Verify individual ground tap identity and double-lead physical termination, loaded return voltage and actual distribution branch mapping. Do not infer fitted lead count, double crimp or separate distribution units from selective drawings.",
+      "reviews": [
+        {
+          "source_page": 106,
+          "source_revision": "TP3904202-P106-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No actual physical double SB termination, distribution lead count or tap geometry; p104 shared return schematic repeated.",
+          "evidence_locator": "printed p106 upper2/4,15/1; P105-D02 comparison"
+        }
+      ]
+    },
+    {
+      "id": "P106-D01",
+      "origin_page": 106,
+      "issue": "Generic upper monitor pin5 common to3/4 versus lower5/S USA/CDN output and p66 third brake winding from9; actual part/variant and internal balance compensation",
+      "status": "CONFLICT",
+      "trigger_pages": [
+        107,
+        108,
+        109,
+        114,
+        115,
+        168,
+        169,
+        170,
+        171
+      ],
+      "watch_terms": [
+        "7/75",
+        "5/S",
+        "10/19",
+        "bulb malfunction indicator",
+        "brake monitor"
+      ],
+      "external_triggers": [
+        "OEM_SPEC",
+        "PART_NUMBER",
+        "BENCH",
+        "VEHICLE",
+        "FINAL_TOPOLOGY"
+      ],
+      "requirement": "Preserve generic upper and lower legend and p66 variant-specific topology without merging. Verify fitted part, pin functions, winding polarity/turns and healthy extra-lamp loads; no universal pin5 or numeric threshold.",
+      "reviews": []
+    },
+    {
+      "id": "P106-D02",
+      "origin_page": 106,
+      "issue": "p106 Y-R C1:3→10/43 and Y C1:4→10/50 versus p66 Y-R→10/50 and Y→10/43; unnamed 10/19 connector and market branch C1:18",
+      "status": "CONFLICT",
+      "trigger_pages": [
+        107,
+        108,
+        109,
+        168,
+        169,
+        170,
+        171
+      ],
+      "watch_terms": [
+        "10/43",
+        "10/50",
+        "10/19",
+        "C1:18",
+        "C1:3",
+        "C1:4"
+      ],
+      "external_triggers": [
+        "OEM_SPEC",
+        "BENCH",
+        "VEHICLE",
+        "FINAL_TOPOLOGY"
+      ],
+      "requirement": "Verify component index, physical body/market lamp carriers and connector identity; preserve wire/side/function aliases separately from raw IDs. Do not assign unnamed connector C24 without proof.",
+      "reviews": []
+    },
+    {
+      "id": "P106-D03",
+      "origin_page": 106,
+      "issue": "EU/OS shared left+extra output10 versus USA/CDN separate5/S and rear31/13 return; false warning and genuine fault suppression under correct/incorrect extra lamp loads",
+      "status": "OPEN",
+      "trigger_pages": [
+        107,
+        108,
+        109,
+        114,
+        115,
+        136,
+        137
+      ],
+      "watch_terms": [
+        "7/75",
+        "10/19",
+        "10/88",
+        "31/13",
+        "bulb malfunction indicator",
+        "brake monitor"
+      ],
+      "external_triggers": [
+        "OEM_SPEC",
+        "BENCH",
+        "VEHICLE",
+        "FINAL_TOPOLOGY"
+      ],
+      "requirement": "Extend P104-D05 healthy/fault bench baseline by exact fitted profile. Verify extra lamp alone open, left/right opens, combined failures, wrong load, upstream loss and rear return drop; compare observer disconnected/powered/unpowered. No equal-left/right universal criterion or independent detection assumed.",
       "reviews": []
     }
   ],
