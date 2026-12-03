@@ -16,10 +16,66 @@
     "image": "CONFIRMED",
     "scope": "SPEEDOMETER_AND_TRIPMETER_PHYSICAL_ILLUSTRATIONS_SHARED_B230",
     "page_capture_closed": true,
-    "page_audit_complete": false,
+    "page_audit_complete": true,
     "topology_approved": false,
     "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
-    "audit_limit": "Original Python gate and cumulative review linkage pending; independent exhaustive and physical validation unapproved."
+    "audit_limit": "Original unchanged Python gate passed on pinned snapshot; 57 current-source reviews and all origin links checked. Historical open captures and regression debt are separately reported, not waived. Independent exhaustive, fitted topology, electrical, bench and vehicle validation unapproved.",
+    "final_source_gate": {
+      "source_revision": "TP3904202-P117-R0",
+      "checkout_commit": "4bf862565469c20900316861bab99e40850f5070",
+      "ledger_blob": "661a75097e7f287e78f31da864bc155738a6f358",
+      "gate_blob": "bd6662a6b9981314161321bb96382b3c562e2af2",
+      "pending_reviews": 0,
+      "workflow_run_id": 47173576289,
+      "job_id": 144493231448,
+      "review_counts": {
+        "PARTIAL_EVIDENCE": 13,
+        "NO_NEW_EVIDENCE": 44
+      },
+      "new_items": 2,
+      "prior_revision_regression": {
+        "scope": "separate historical source-revision debt, not circuit defect count",
+        "counts": {
+          "8": 9,
+          "9": 13,
+          "20": 32,
+          "87": 96,
+          "103": 116,
+          "114": 143,
+          "115": 128,
+          "116": 54
+        },
+        "total_all_pages": 4435,
+        "pages_with_candidates": 89
+      },
+      "historical_open_capture_pages": [
+        22,
+        24,
+        34,
+        36,
+        46,
+        48,
+        50,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69
+      ]
+    }
   },
   "topic": "Speedometer and tripmeter — physical illustrations",
   "source_locator": "Verified original PDF 33042916 bytes, 173 pages; printed117/PDF119/fitz118; full 2.5x and four overlapping 4x crops directly inspected.",
@@ -216,7 +272,29 @@
   ],
   "sequential_review_disposition": {
     "base_commit": "def5b6874d2a250ae4065d7a0516654736009d41",
-    "canonical_ledger_changed": false,
-    "pending_candidates": "To be computed from original gate; no closure."
+    "ledger_blob": "661a75097e7f287e78f31da864bc155738a6f358",
+    "ledger_entries": 317,
+    "ledger_reviews": 5919,
+    "canonical_ledger_changed": true,
+    "origin_pages_changed": true,
+    "source_revision": "TP3904202-P117-R0",
+    "original_python_117_check": "PASS on pinned 4bf862565469c20900316861bab99e40850f5070",
+    "pending_candidates": [],
+    "review_counts": {
+      "PARTIAL_EVIDENCE": 13,
+      "NO_NEW_EVIDENCE": 44
+    },
+    "new_items": 2,
+    "origin_review_commits": [
+      "a807a907c4185c5facca9455d3c2af73071aed41",
+      "1856a8576c9b0bdf48a5a73704c8f20c781d466b",
+      "97a7972577c011fa06c7745907147d94b6c10009",
+      "3dac8030154b1542e6bc355a090e7627f594a66f",
+      "688c450e086a3a8a7db90b034fa689a3298a51d5",
+      "30c49bc55935db97907c81bb8c445885765fb8ab",
+      "dce93960bdc39288fc76874a62d8757a3473bec5",
+      "f82fe36b1cd918eb355149d6fffc2df5dc5cb240"
+    ],
+    "review_audit_commit": "4bf862565469c20900316861bab99e40850f5070"
   }
 }
