@@ -112,6 +112,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No actual installed market/equipment selection.",
           "evidence_locator": "printed p46 high/low beam diagram"
+        },
+        {
+          "source_page": 52,
+          "source_revision": "TP3904202-P052-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p52 function-specific DIM-DIP schematic: UK-specific function and illustrated routing do not establish installed target-market equipment, cable gauge, shielding or actual harness geometry.",
+          "evidence_locator": "p52 DIM-DIP schematic and activation table"
         }
       ]
     },
@@ -431,6 +438,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No evidence sufficient to resolve exact outstanding claim; retain previous evidence and physical gate.",
           "evidence_locator": "printed p51 UK physical panels"
+        },
+        {
+          "source_page": 52,
+          "source_revision": "TP3904202-P052-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p52 function-specific DIM-DIP schematic: lamp/lighting regulator grounds only; no new shield termination, EZK return, or RSR/fan/ABS variant evidence.",
+          "evidence_locator": "p52 DIM-DIP schematic and activation table"
+        },
+        {
+          "source_page": 53,
+          "source_revision": "TP3904202-P053-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p53 DIM-DIP physical illustrations: lamp/lighting regulator grounds only; no new shield termination, EZK return, or RSR/fan/ABS variant evidence.",
+          "evidence_locator": "p53 DIM-DIP physical panels"
         }
       ]
     },
@@ -571,6 +592,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No evidence resolving the exact remaining claim; prior variant restrictions and physical-validation gate retained.",
           "evidence_locator": "printed p49 physical panels"
+        },
+        {
+          "source_page": 52,
+          "source_revision": "TP3904202-P052-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p52 function-specific DIM-DIP schematic: UK-specific function and illustrated routing do not establish installed target-market equipment, cable gauge, shielding or actual harness geometry.",
+          "evidence_locator": "p52 DIM-DIP schematic and activation table"
         }
       ]
     },
@@ -713,6 +741,22 @@
           "rationale": "UK physical four leads 1 BL-Y,3 R,4 Y-W,7 W; does not establish actual cavity population or internal matrix.",
           "evidence_locator": "3/2 panel",
           "origin_review_commit": "f10724f3d368c5d9a7b973d1dbe68b5735b7b99d"
+        },
+        {
+          "source_page": 52,
+          "source_revision": "TP3904202-P052-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "UK DIM-DIP is a separate documented function: ignition II, light switch 0, 3/2:1 BL-Y to :2 BL highlighted; 2/3 activation row 15=1,56=0. No full switch matrix or target fitment.",
+          "evidence_locator": "DD01–DD03; upper activation table",
+          "origin_review_commit": "0c5dd4a02a6fd5c9ddec70e76cef9a6084d9cfc8"
+        },
+        {
+          "source_page": 53,
+          "source_revision": "TP3904202-P053-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "DIM-DIP 3/2 physical leads 1 BL-Y,2 BL,4 Y; contrasts p51 UK 1/3/4/7 depiction. Separate function-specific view, not evidence of mutually exclusive hardware.",
+          "evidence_locator": "3/2 and 2/3 panels",
+          "origin_review_commit": "0c5dd4a02a6fd5c9ddec70e76cef9a6084d9cfc8"
         }
       ]
     },
@@ -833,6 +877,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Lighting 2/37 and2/50 not 2/6; no measurement.",
           "evidence_locator": "printed p51 UK physical panels"
+        },
+        {
+          "source_page": 52,
+          "source_revision": "TP3904202-P052-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p52 function-specific DIM-DIP schematic: ignition 15I appears in DIM-DIP lighting only; no 2/6 contact continuity or transient measurement.",
+          "evidence_locator": "p52 DIM-DIP schematic and activation table"
+        },
+        {
+          "source_page": 53,
+          "source_revision": "TP3904202-P053-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p53 DIM-DIP physical illustrations: ignition 15I appears in DIM-DIP lighting only; no 2/6 contact continuity or transient measurement.",
+          "evidence_locator": "p53 DIM-DIP physical panels"
         }
       ]
     },
@@ -951,6 +1009,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No fuse rating or installed fuse evidence.",
           "evidence_locator": "printed p51 UK physical panels"
+        },
+        {
+          "source_page": 52,
+          "source_revision": "TP3904202-P052-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p52 function-specific DIM-DIP schematic: fuse numbers 11/19 and 11/20 do not establish installed ratings or equipment.",
+          "evidence_locator": "p52 DIM-DIP schematic and activation table"
         }
       ]
     },
@@ -1093,6 +1158,14 @@
           "rationale": "11/25 location labeled although UK p50 circuit omits F25 branch. Physical location label alone is not evidence of fitted fuse or electrical role.",
           "evidence_locator": "distribution panel",
           "origin_review_commit": "590cb97a54d5a24fceecbe67e8b9404e309cc9d9"
+        },
+        {
+          "source_page": 52,
+          "source_revision": "TP3904202-P052-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "DIM-DIP regulated output reaches 7/75 and both 11/19 and 11/20 low-beam branches, documenting another operating mode for the same fuse loads. No ratings/current.",
+          "evidence_locator": "DD03–DD05",
+          "origin_review_commit": "acf34b47da60eede6f255859240c035616987d9e"
         }
       ]
     },
@@ -1349,6 +1422,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No contact resistance or transient measurement.",
           "evidence_locator": "printed p51 UK physical panels"
+        },
+        {
+          "source_page": 52,
+          "source_revision": "TP3904202-P052-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p52 function-specific DIM-DIP schematic: ignition II or terminal labels are not switch contact resistance, thresholds or crank transient evidence.",
+          "evidence_locator": "p52 DIM-DIP schematic and activation table"
+        },
+        {
+          "source_page": 53,
+          "source_revision": "TP3904202-P053-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p53 DIM-DIP physical illustrations: ignition II or terminal labels are not switch contact resistance, thresholds or crank transient evidence.",
+          "evidence_locator": "p53 DIM-DIP physical panels"
         }
       ]
     },
@@ -1987,6 +2074,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No evidence sufficient to resolve exact outstanding claim; retain previous evidence and physical gate.",
           "evidence_locator": "printed p51 UK physical panels"
+        },
+        {
+          "source_page": 52,
+          "source_revision": "TP3904202-P052-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p52 function-specific DIM-DIP schematic: 2/3 is DIM-DIP regulator, not the 2/37 or 2/50 relay; comparator mentions do not verify relay rating/contact behavior.",
+          "evidence_locator": "p52 DIM-DIP schematic and activation table"
         }
       ]
     },
@@ -2491,6 +2585,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Illustrated location and colors do not establish exact wire gauge or routing.",
           "evidence_locator": "printed p49 physical panels"
+        },
+        {
+          "source_page": 53,
+          "source_revision": "TP3904202-P053-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p53 DIM-DIP physical illustrations: UK-specific function and illustrated routing do not establish installed target-market equipment, cable gauge, shielding or actual harness geometry.",
+          "evidence_locator": "p53 DIM-DIP physical panels"
         }
       ]
     },
@@ -3071,6 +3172,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No evidence sufficient to resolve exact outstanding claim; retain previous evidence and physical gate.",
           "evidence_locator": "printed p51 UK physical panels"
+        },
+        {
+          "source_page": 52,
+          "source_revision": "TP3904202-P052-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p52 function-specific DIM-DIP schematic: C2:3 GN and C3:2 GN-W are lighting leads only; no new evidence on C1 pin 24 ground. Existing profile/physical/conflict status retained.",
+          "evidence_locator": "p52 DIM-DIP schematic and activation table"
+        },
+        {
+          "source_page": 53,
+          "source_revision": "TP3904202-P053-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p53 DIM-DIP physical illustrations: C2:3 GN and C3:2 GN-W are lighting leads only; no new evidence on C1 pin 24 ground. Existing profile/physical/conflict status retained.",
+          "evidence_locator": "p53 DIM-DIP physical panels"
         }
       ]
     },
@@ -3544,6 +3659,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Common lighting circuit not evidence of C2 engine profile.",
           "evidence_locator": "printed p51 UK physical panels"
+        },
+        {
+          "source_page": 52,
+          "source_revision": "TP3904202-P052-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p52 function-specific DIM-DIP schematic: C2:3 GN and C3:2 GN-W are lighting leads only; no new evidence on C2 profile separation and connector viewing orientation. Existing profile/physical/conflict status retained.",
+          "evidence_locator": "p52 DIM-DIP schematic and activation table"
+        },
+        {
+          "source_page": 53,
+          "source_revision": "TP3904202-P053-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p53 DIM-DIP physical illustrations: C2:3 GN and C3:2 GN-W are lighting leads only; no new evidence on C2 profile separation and connector viewing orientation. Existing profile/physical/conflict status retained.",
+          "evidence_locator": "p53 DIM-DIP physical panels"
         }
       ]
     },
@@ -3733,6 +3862,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C2:2/3 and C3:1/2 lighting only, not C2:10 or C3:7 engine supply.",
           "evidence_locator": "printed p51 UK physical panels"
+        },
+        {
+          "source_page": 52,
+          "source_revision": "TP3904202-P052-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p52 function-specific DIM-DIP schematic: C2:3 GN and C3:2 GN-W are lighting leads only; no new evidence on C2:10 and C3:7 branch selection. Existing profile/physical/conflict status retained.",
+          "evidence_locator": "p52 DIM-DIP schematic and activation table"
+        },
+        {
+          "source_page": 53,
+          "source_revision": "TP3904202-P053-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p53 DIM-DIP physical illustrations: C2:3 GN and C3:2 GN-W are lighting leads only; no new evidence on C2:10 and C3:7 branch selection. Existing profile/physical/conflict status retained.",
+          "evidence_locator": "p53 DIM-DIP physical panels"
         }
       ]
     },
@@ -3904,6 +4047,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No C2:9/25 color evidence.",
           "evidence_locator": "printed p51 UK physical panels"
+        },
+        {
+          "source_page": 52,
+          "source_revision": "TP3904202-P052-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p52 function-specific DIM-DIP schematic: C2:3 GN and C3:2 GN-W are lighting leads only; no new evidence on EZK C2 pin 9 second BN marking and pin 25 color variants. Existing profile/physical/conflict status retained.",
+          "evidence_locator": "p52 DIM-DIP schematic and activation table"
+        },
+        {
+          "source_page": 53,
+          "source_revision": "TP3904202-P053-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p53 DIM-DIP physical illustrations: C2:3 GN and C3:2 GN-W are lighting leads only; no new evidence on EZK C2 pin 9 second BN marking and pin 25 color variants. Existing profile/physical/conflict status retained.",
+          "evidence_locator": "p53 DIM-DIP physical panels"
         }
       ]
     },
@@ -4093,6 +4250,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No ECT route.",
           "evidence_locator": "printed p51 UK physical panels"
+        },
+        {
+          "source_page": 52,
+          "source_revision": "TP3904202-P052-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p52 function-specific DIM-DIP schematic: C2:3 GN and C3:2 GN-W are lighting leads only; no new evidence on C2 pins 20/21 temperature sensor identity. Existing profile/physical/conflict status retained.",
+          "evidence_locator": "p52 DIM-DIP schematic and activation table"
+        },
+        {
+          "source_page": 53,
+          "source_revision": "TP3904202-P053-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p53 DIM-DIP physical illustrations: C2:3 GN and C3:2 GN-W are lighting leads only; no new evidence on C2 pins 20/21 temperature sensor identity. Existing profile/physical/conflict status retained.",
+          "evidence_locator": "p53 DIM-DIP physical panels"
         }
       ]
     },
@@ -4275,6 +4446,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No starter, D+ or amplifier wiring.",
           "evidence_locator": "printed p51 UK physical panels"
+        },
+        {
+          "source_page": 52,
+          "source_revision": "TP3904202-P052-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p52 function-specific DIM-DIP schematic: C2:3 GN and C3:2 GN-W are lighting leads only; no new evidence on C2 starter, generator D+ and power amplifier routes. Existing profile/physical/conflict status retained.",
+          "evidence_locator": "p52 DIM-DIP schematic and activation table"
+        },
+        {
+          "source_page": 53,
+          "source_revision": "TP3904202-P053-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p53 DIM-DIP physical illustrations: C2:3 GN and C3:2 GN-W are lighting leads only; no new evidence on C2 starter, generator D+ and power amplifier routes. Existing profile/physical/conflict status retained.",
+          "evidence_locator": "p53 DIM-DIP physical panels"
         }
       ]
     },
@@ -4449,6 +4634,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No OBD or ICM route.",
           "evidence_locator": "printed p51 UK physical panels"
+        },
+        {
+          "source_page": 52,
+          "source_revision": "TP3904202-P052-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p52 function-specific DIM-DIP schematic: C2:3 GN and C3:2 GN-W are lighting leads only; no new evidence on C2 OBD A/B and ICM links. Existing profile/physical/conflict status retained.",
+          "evidence_locator": "p52 DIM-DIP schematic and activation table"
+        },
+        {
+          "source_page": 53,
+          "source_revision": "TP3904202-P053-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p53 DIM-DIP physical illustrations: C2:3 GN and C3:2 GN-W are lighting leads only; no new evidence on C2 OBD A/B and ICM links. Existing profile/physical/conflict status retained.",
+          "evidence_locator": "p53 DIM-DIP physical panels"
         }
       ]
     },
@@ -4618,6 +4817,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No C2:32/33 route.",
           "evidence_locator": "printed p51 UK physical panels"
+        },
+        {
+          "source_page": 52,
+          "source_revision": "TP3904202-P052-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p52 function-specific DIM-DIP schematic: C2:3 GN and C3:2 GN-W are lighting leads only; no new evidence on C2 pins 32/33 turbo/other branch and fitted options. Existing profile/physical/conflict status retained.",
+          "evidence_locator": "p52 DIM-DIP schematic and activation table"
+        },
+        {
+          "source_page": 53,
+          "source_revision": "TP3904202-P053-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p53 DIM-DIP physical illustrations: C2:3 GN and C3:2 GN-W are lighting leads only; no new evidence on C2 pins 32/33 turbo/other branch and fitted options. Existing profile/physical/conflict status retained.",
+          "evidence_locator": "p53 DIM-DIP physical panels"
         }
       ]
     },
@@ -4775,6 +4988,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No evidence sufficient to resolve exact outstanding claim; retain previous evidence and physical gate.",
           "evidence_locator": "printed p51 UK physical panels"
+        },
+        {
+          "source_page": 52,
+          "source_revision": "TP3904202-P052-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p52 function-specific DIM-DIP schematic: C2:3 GN and C3:2 GN-W are lighting leads only; no new evidence on C2 viewing side and installed continuity. Existing profile/physical/conflict status retained.",
+          "evidence_locator": "p52 DIM-DIP schematic and activation table"
+        },
+        {
+          "source_page": 53,
+          "source_revision": "TP3904202-P053-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p53 DIM-DIP physical illustrations: C2:3 GN and C3:2 GN-W are lighting leads only; no new evidence on C2 viewing side and installed continuity. Existing profile/physical/conflict status retained.",
+          "evidence_locator": "p53 DIM-DIP physical panels"
         }
       ]
     },
@@ -4936,6 +5163,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Lighting C3:1/2 not RSR branch evidence.",
           "evidence_locator": "printed p51 UK physical panels"
+        },
+        {
+          "source_page": 52,
+          "source_revision": "TP3904202-P052-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p52 function-specific DIM-DIP schematic: C2:3 GN and C3:2 GN-W are lighting leads only; no new evidence on C3:7 and C3:9 apparent RSR terminal 2 overlap; identify target topology. Existing profile/physical/conflict status retained.",
+          "evidence_locator": "p52 DIM-DIP schematic and activation table"
+        },
+        {
+          "source_page": 53,
+          "source_revision": "TP3904202-P053-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p53 DIM-DIP physical illustrations: C2:3 GN and C3:2 GN-W are lighting leads only; no new evidence on C3:7 and C3:9 apparent RSR terminal 2 overlap; identify target topology. Existing profile/physical/conflict status retained.",
+          "evidence_locator": "p53 DIM-DIP physical panels"
         }
       ]
     },
@@ -5083,6 +5324,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No C3 engine-management variant endpoints.",
           "evidence_locator": "printed p51 UK physical panels"
+        },
+        {
+          "source_page": 52,
+          "source_revision": "TP3904202-P052-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p52 function-specific DIM-DIP schematic: C2:3 GN and C3:2 GN-W are lighting leads only; no new evidence on C3:6 and C3:24 LH12 diagnostic path vs coil15; C3:5/7 LH30 engine variant. Existing profile/physical/conflict status retained.",
+          "evidence_locator": "p52 DIM-DIP schematic and activation table"
+        },
+        {
+          "source_page": 53,
+          "source_revision": "TP3904202-P053-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p53 DIM-DIP physical illustrations: C2:3 GN and C3:2 GN-W are lighting leads only; no new evidence on C3:6 and C3:24 LH12 diagnostic path vs coil15; C3:5/7 LH30 engine variant. Existing profile/physical/conflict status retained.",
+          "evidence_locator": "p53 DIM-DIP physical panels"
         }
       ]
     },
@@ -5243,6 +5498,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No C3:12/30 color evidence.",
           "evidence_locator": "printed p51 UK physical panels"
+        },
+        {
+          "source_page": 52,
+          "source_revision": "TP3904202-P052-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p52 function-specific DIM-DIP schematic: C2:3 GN and C3:2 GN-W are lighting leads only; no new evidence on C3 pins 12 and 30 multiple wire color labels; national/engine conditions at 15/17. Existing profile/physical/conflict status retained.",
+          "evidence_locator": "p52 DIM-DIP schematic and activation table"
+        },
+        {
+          "source_page": 53,
+          "source_revision": "TP3904202-P053-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p53 DIM-DIP physical illustrations: C2:3 GN and C3:2 GN-W are lighting leads only; no new evidence on C3 pins 12 and 30 multiple wire color labels; national/engine conditions at 15/17. Existing profile/physical/conflict status retained.",
+          "evidence_locator": "p53 DIM-DIP physical panels"
         }
       ]
     },
@@ -5372,6 +5641,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No evidence sufficient to resolve exact outstanding claim; retain previous evidence and physical gate.",
           "evidence_locator": "printed p51 UK physical panels"
+        },
+        {
+          "source_page": 52,
+          "source_revision": "TP3904202-P052-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p52 function-specific DIM-DIP schematic: C2:3 GN and C3:2 GN-W are lighting leads only; no new evidence on C3 physical orientation, fitment, continuity and safe electrical limits. Existing profile/physical/conflict status retained.",
+          "evidence_locator": "p52 DIM-DIP schematic and activation table"
+        },
+        {
+          "source_page": 53,
+          "source_revision": "TP3904202-P053-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p53 DIM-DIP physical illustrations: C2:3 GN and C3:2 GN-W are lighting leads only; no new evidence on C3 physical orientation, fitment, continuity and safe electrical limits. Existing profile/physical/conflict status retained.",
+          "evidence_locator": "p53 DIM-DIP physical panels"
         }
       ]
     },
@@ -5560,6 +5843,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No IAC/MAF/HO2S path.",
           "evidence_locator": "printed p51 UK physical panels"
+        },
+        {
+          "source_page": 52,
+          "source_revision": "TP3904202-P052-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p52 function-specific DIM-DIP schematic: C2:3 GN and C3:2 GN-W are lighting leads only; no new evidence on C3 LH endpoints, IAC, MAF and HO2S heater shared context. Existing profile/physical/conflict status retained.",
+          "evidence_locator": "p52 DIM-DIP schematic and activation table"
+        },
+        {
+          "source_page": 53,
+          "source_revision": "TP3904202-P053-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p53 DIM-DIP physical illustrations: C2:3 GN and C3:2 GN-W are lighting leads only; no new evidence on C3 LH endpoints, IAC, MAF and HO2S heater shared context. Existing profile/physical/conflict status retained.",
+          "evidence_locator": "p53 DIM-DIP physical panels"
         }
       ]
     },
@@ -5928,6 +6225,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No evidence sufficient to resolve exact outstanding claim; retain previous evidence and physical gate.",
           "evidence_locator": "printed p51 UK physical panels"
+        },
+        {
+          "source_page": 52,
+          "source_revision": "TP3904202-P052-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p52 function-specific DIM-DIP schematic: lamp/lighting regulator grounds only; no new shield termination, EZK return, or RSR/fan/ABS variant evidence.",
+          "evidence_locator": "p52 DIM-DIP schematic and activation table"
+        },
+        {
+          "source_page": 53,
+          "source_revision": "TP3904202-P053-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p53 DIM-DIP physical illustrations: lamp/lighting regulator grounds only; no new shield termination, EZK return, or RSR/fan/ABS variant evidence.",
+          "evidence_locator": "p53 DIM-DIP physical panels"
         }
       ]
     },
@@ -7063,6 +7374,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "UK lighting grounds repeat p46/48; no new RSR/pressure switch variant or physical ground evidence.",
           "evidence_locator": "printed p51 UK physical panels"
+        },
+        {
+          "source_page": 52,
+          "source_revision": "TP3904202-P052-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p52 function-specific DIM-DIP schematic: lamp/lighting regulator grounds only; no new shield termination, EZK return, or RSR/fan/ABS variant evidence.",
+          "evidence_locator": "p52 DIM-DIP schematic and activation table"
+        },
+        {
+          "source_page": 53,
+          "source_revision": "TP3904202-P053-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p53 DIM-DIP physical illustrations: lamp/lighting regulator grounds only; no new shield termination, EZK return, or RSR/fan/ABS variant evidence.",
+          "evidence_locator": "p53 DIM-DIP physical panels"
         }
       ]
     },
@@ -7344,6 +7669,22 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "31/31 and31/10 lighting returns repeat existing data; no new main-pump conductor or impedance evidence.",
           "evidence_locator": "printed p51 UK physical panels"
+        },
+        {
+          "source_page": 52,
+          "source_revision": "TP3904202-P052-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "DIM-DIP regulator 2/3:1 (31) SB is drawn directly to 31/10 via eyelet; unlike p50 relay grounds via 31/31. No shared conductor or impedance inference.",
+          "evidence_locator": "DD03",
+          "origin_review_commit": "3272d9f4abd7c09b4f511be9f87bed3e5f30be1a"
+        },
+        {
+          "source_page": 53,
+          "source_revision": "TP3904202-P053-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "31/10 physical attachment and regulator SB pin1 illustrated; installed continuity/impedance unknown.",
+          "evidence_locator": "31/10 and 2/3 panels",
+          "origin_review_commit": "3272d9f4abd7c09b4f511be9f87bed3e5f30be1a"
         }
       ]
     },
@@ -9341,6 +9682,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "15I lighting feed not EZK supply path.",
           "evidence_locator": "printed p51 UK physical panels"
+        },
+        {
+          "source_page": 52,
+          "source_revision": "TP3904202-P052-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p52 function-specific DIM-DIP schematic: C2:3 GN and C3:2 GN-W are lighting leads only; no new evidence on EZK5 permanent and EZK6 switched supply fuse ports, C2:9 alternatives, physical continuity and thresholds. Existing profile/physical/conflict status retained.",
+          "evidence_locator": "p52 DIM-DIP schematic and activation table"
+        },
+        {
+          "source_page": 53,
+          "source_revision": "TP3904202-P053-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p53 DIM-DIP physical illustrations: C2:3 GN and C3:2 GN-W are lighting leads only; no new evidence on EZK5 permanent and EZK6 switched supply fuse ports, C2:9 alternatives, physical continuity and thresholds. Existing profile/physical/conflict status retained.",
+          "evidence_locator": "p53 DIM-DIP physical panels"
         }
       ]
     },
@@ -9550,6 +9905,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No C2:32 NA fitment.",
           "evidence_locator": "printed p51 UK physical panels"
+        },
+        {
+          "source_page": 52,
+          "source_revision": "TP3904202-P052-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p52 function-specific DIM-DIP schematic: C2:3 GN and C3:2 GN-W are lighting leads only; no new evidence on C2:32 BN illustrated without corresponding NA p34 route; exact profile and fitment. Existing profile/physical/conflict status retained.",
+          "evidence_locator": "p52 DIM-DIP schematic and activation table"
+        },
+        {
+          "source_page": 53,
+          "source_revision": "TP3904202-P053-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p53 DIM-DIP physical illustrations: C2:3 GN and C3:2 GN-W are lighting leads only; no new evidence on C2:32 BN illustrated without corresponding NA p34 route; exact profile and fitment. Existing profile/physical/conflict status retained.",
+          "evidence_locator": "p53 DIM-DIP physical panels"
         }
       ]
     },
@@ -9711,6 +10080,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No EZK supply fuse port evidence.",
           "evidence_locator": "printed p51 UK physical panels"
+        },
+        {
+          "source_page": 52,
+          "source_revision": "TP3904202-P052-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p52 function-specific DIM-DIP schematic: C2:3 GN and C3:2 GN-W are lighting leads only; no new evidence on Turbo EZK5 C2:32 vs NA C2:9, F1 printed ports, actual supply and ground measurement. Existing profile/physical/conflict status retained.",
+          "evidence_locator": "p52 DIM-DIP schematic and activation table"
+        },
+        {
+          "source_page": 53,
+          "source_revision": "TP3904202-P053-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p53 DIM-DIP physical illustrations: C2:3 GN and C3:2 GN-W are lighting leads only; no new evidence on Turbo EZK5 C2:32 vs NA C2:9, F1 printed ports, actual supply and ground measurement. Existing profile/physical/conflict status retained.",
+          "evidence_locator": "p53 DIM-DIP physical panels"
         }
       ]
     },
@@ -9809,6 +10192,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Cluster C18 indicator not tach A terminal.",
           "evidence_locator": "printed p51 UK physical panels"
+        },
+        {
+          "source_page": 52,
+          "source_revision": "TP3904202-P052-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p52 function-specific DIM-DIP schematic: C2:3 GN and C3:2 GN-W are lighting leads only; no new evidence on Turbo tach branch p36 raw 5/1:A no terminal numeral; dedicated cluster circuit required. Existing profile/physical/conflict status retained.",
+          "evidence_locator": "p52 DIM-DIP schematic and activation table"
+        },
+        {
+          "source_page": 53,
+          "source_revision": "TP3904202-P053-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p53 DIM-DIP physical illustrations: C2:3 GN and C3:2 GN-W are lighting leads only; no new evidence on Turbo tach branch p36 raw 5/1:A no terminal numeral; dedicated cluster circuit required. Existing profile/physical/conflict status retained.",
+          "evidence_locator": "p53 DIM-DIP physical panels"
         }
       ]
     },
@@ -9936,6 +10333,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No evidence sufficient to resolve exact outstanding claim; retain previous evidence and physical gate.",
           "evidence_locator": "printed p50 UK schematic"
+        },
+        {
+          "source_page": 52,
+          "source_revision": "TP3904202-P052-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p52 function-specific DIM-DIP schematic: 15/1 distribution appears, but no generator-to-starter path, cable gauge or loaded drop evidence.",
+          "evidence_locator": "p52 DIM-DIP schematic and activation table"
+        },
+        {
+          "source_page": 53,
+          "source_revision": "TP3904202-P053-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p53 DIM-DIP physical illustrations: 15/1 distribution appears, but no generator-to-starter path, cable gauge or loaded drop evidence.",
+          "evidence_locator": "p53 DIM-DIP physical panels"
         }
       ]
     },
@@ -10149,6 +10560,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No evidence sufficient to resolve exact outstanding claim; retain previous evidence and physical gate.",
           "evidence_locator": "printed p51 UK physical panels"
+        },
+        {
+          "source_page": 52,
+          "source_revision": "TP3904202-P052-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p52 function-specific DIM-DIP schematic: C2:3 GN and C3:2 GN-W are lighting leads only; no new evidence on Alternator physical label association, actual terminal orientation and fitted hardware; no D24TIC cross-profile mapping. Existing profile/physical/conflict status retained.",
+          "evidence_locator": "p52 DIM-DIP schematic and activation table"
+        },
+        {
+          "source_page": 53,
+          "source_revision": "TP3904202-P053-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p53 DIM-DIP physical illustrations: C2:3 GN and C3:2 GN-W are lighting leads only; no new evidence on Alternator physical label association, actual terminal orientation and fitted hardware; no D24TIC cross-profile mapping. Existing profile/physical/conflict status retained.",
+          "evidence_locator": "p53 DIM-DIP physical panels"
         }
       ]
     },
@@ -10359,6 +10784,22 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No evidence sufficient to resolve exact outstanding claim; retain previous evidence and physical gate.",
           "evidence_locator": "printed p51 UK physical panels"
+        },
+        {
+          "source_page": 52,
+          "source_revision": "TP3904202-P052-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "UK DIM-DIP diagram adds 3/2:2 BL to 2/3:3 (15I), 3/2:4 Y to 2/3:6 (56), 2/3:7 Y-W to 3/5:56b junction. Distinguish p46/p48 relay circuit and p50 UK full beam view; no complete state table.",
+          "evidence_locator": "DD02–DD03; activation table",
+          "origin_review_commit": "02596928d7cb63cc3afe6e59d586c29ba3e082f4"
+        },
+        {
+          "source_page": 53,
+          "source_revision": "TP3904202-P053-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "Two Y-W leads at stalk 56b/1 and three light switch leads corroborate the separate UK DIM-DIP drawing only.",
+          "evidence_locator": "3/2 and 3/5 panels",
+          "origin_review_commit": "02596928d7cb63cc3afe6e59d586c29ba3e082f4"
         }
       ]
     },
@@ -10477,6 +10918,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No evidence sufficient to resolve exact outstanding claim; retain previous evidence and physical gate.",
           "evidence_locator": "printed p51 UK physical panels"
+        },
+        {
+          "source_page": 52,
+          "source_revision": "TP3904202-P052-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p52 function-specific DIM-DIP schematic: 2/3 is DIM-DIP regulator, not the 2/37 or 2/50 relay; comparator mentions do not verify relay rating/contact behavior.",
+          "evidence_locator": "p52 DIM-DIP schematic and activation table"
         }
       ]
     },
@@ -10536,6 +10984,21 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "7/75 topology repeated; no new sensitivity or electrical rating.",
           "evidence_locator": "printed p51 UK physical panels"
+        },
+        {
+          "source_page": 52,
+          "source_revision": "TP3904202-P052-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "Same 7/75:6 feed and :2/:7 winding output paths also serve UK reduced-intensity low beam; threshold, reduced-intensity output and fuse currents not established.",
+          "evidence_locator": "DD03–DD05",
+          "origin_review_commit": "02596928d7cb63cc3afe6e59d586c29ba3e082f4"
+        },
+        {
+          "source_page": 53,
+          "source_revision": "TP3904202-P053-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p53 DIM-DIP physical illustrations: labels corroborate previously drawn low-beam monitor but no new threshold, fuse/lamps rating or current evidence beyond p52.",
+          "evidence_locator": "p53 DIM-DIP physical panels"
         }
       ]
     },
@@ -10594,6 +11057,21 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Ground allocation repeated; no measured impedance or causality.",
           "evidence_locator": "printed p51 UK physical panels"
+        },
+        {
+          "source_page": 52,
+          "source_revision": "TP3904202-P052-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "Front lamp returns 31/1 and 31/2 retained; 2/3 regulator has direct drawn return to 31/10. No common-conductor or disturbance measurement.",
+          "evidence_locator": "DD03–DD05",
+          "origin_review_commit": "02596928d7cb63cc3afe6e59d586c29ba3e082f4"
+        },
+        {
+          "source_page": 53,
+          "source_revision": "TP3904202-P053-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p53 DIM-DIP physical illustrations: lamp grounds and regulator attachment illustrated, already captured in p52; no common-conductor impedance or disturbance evidence.",
+          "evidence_locator": "p53 DIM-DIP physical panels"
         }
       ]
     },
@@ -10639,6 +11117,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "UK functional trace not independent exhaustive p46 proof.",
           "evidence_locator": "printed p51 UK physical panels"
+        },
+        {
+          "source_page": 52,
+          "source_revision": "TP3904202-P052-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p52 function-specific DIM-DIP schematic: comparison captured, but independent exhaustive segment audit and measured electrical load/ground data still absent.",
+          "evidence_locator": "p52 DIM-DIP schematic and activation table"
+        },
+        {
+          "source_page": 53,
+          "source_revision": "TP3904202-P053-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p53 DIM-DIP physical illustrations: comparison captured, but independent exhaustive segment audit and measured electrical load/ground data still absent.",
+          "evidence_locator": "p53 DIM-DIP physical panels"
         }
       ]
     },
@@ -10687,6 +11179,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No evidence sufficient to resolve exact outstanding claim; retain previous evidence and physical gate.",
           "evidence_locator": "printed p51 UK physical panels"
+        },
+        {
+          "source_page": 52,
+          "source_revision": "TP3904202-P052-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p52 function-specific DIM-DIP schematic: function-specific UK lead depiction does not establish actual relay/connector orientation, continuity or part number.",
+          "evidence_locator": "p52 DIM-DIP schematic and activation table"
+        },
+        {
+          "source_page": 53,
+          "source_revision": "TP3904202-P053-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p53 DIM-DIP physical illustrations: function-specific UK lead depiction does not establish actual relay/connector orientation, continuity or part number.",
+          "evidence_locator": "p53 DIM-DIP physical panels"
         }
       ]
     },
@@ -10736,6 +11242,20 @@
           "rationale": "UK p51 shows F25 location label but four switch leads only; no evidence that regional F25 electrical function applies to UK.",
           "evidence_locator": "distribution and switch panels",
           "origin_review_commit": "f4652e68cbb5747595a09b4de1aac39e31004d24"
+        },
+        {
+          "source_page": 52,
+          "source_revision": "TP3904202-P052-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p52 function-specific DIM-DIP schematic: UK DIM-DIP is distinct from Nordic F25 automatic low beam; no new evidence of Nordic F25, 3/2 cavity population or fitted market selection.",
+          "evidence_locator": "p52 DIM-DIP schematic and activation table"
+        },
+        {
+          "source_page": 53,
+          "source_revision": "TP3904202-P053-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p53 DIM-DIP physical illustrations: UK DIM-DIP is distinct from Nordic F25 automatic low beam; no new evidence of Nordic F25, 3/2 cavity population or fitted market selection.",
+          "evidence_locator": "p53 DIM-DIP physical panels"
         }
       ]
     },
@@ -10781,6 +11301,21 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No evidence sufficient to resolve exact outstanding claim; retain previous evidence and physical gate.",
           "evidence_locator": "printed p51 UK physical panels"
+        },
+        {
+          "source_page": 52,
+          "source_revision": "TP3904202-P052-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "UK DIM-DIP switch0/ignition II differs from Nordic F25 automatic low beam: 3/2:2 BL feeds 2/3:3 instead of p48 F25:2 GR-R to switch2. This is comparator only, not proof of Nordic state matrix.",
+          "evidence_locator": "DD01–DD03; activation table",
+          "origin_review_commit": "20e1ea0b3bcd885127ece4ccdc0f3d5c2a2151e9"
+        },
+        {
+          "source_page": 53,
+          "source_revision": "TP3904202-P053-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p53 DIM-DIP physical illustrations: UK physical leads support p52 only; no new Nordic switch contact matrix or 16/1:6 evidence.",
+          "evidence_locator": "p53 DIM-DIP physical panels"
         }
       ]
     },
@@ -10858,6 +11393,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "UK circuit not independent exhaustive p48 audit.",
           "evidence_locator": "printed p51 UK physical panels"
+        },
+        {
+          "source_page": 52,
+          "source_revision": "TP3904202-P052-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p52 function-specific DIM-DIP schematic: comparison captured, but independent exhaustive segment audit and measured electrical load/ground data still absent.",
+          "evidence_locator": "p52 DIM-DIP schematic and activation table"
+        },
+        {
+          "source_page": 53,
+          "source_revision": "TP3904202-P053-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p53 DIM-DIP physical illustrations: comparison captured, but independent exhaustive segment audit and measured electrical load/ground data still absent.",
+          "evidence_locator": "p53 DIM-DIP physical panels"
         }
       ]
     },
@@ -10888,6 +11437,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "UK physical illustration not evidence of actual regional switch fitment.",
           "evidence_locator": "printed p51 UK physical panels"
+        },
+        {
+          "source_page": 52,
+          "source_revision": "TP3904202-P052-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p52 function-specific DIM-DIP schematic: UK DIM-DIP is distinct from Nordic F25 automatic low beam; no new evidence of Nordic F25, 3/2 cavity population or fitted market selection.",
+          "evidence_locator": "p52 DIM-DIP schematic and activation table"
+        },
+        {
+          "source_page": 53,
+          "source_revision": "TP3904202-P053-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p53 DIM-DIP physical illustrations: UK DIM-DIP is distinct from Nordic F25 automatic low beam; no new evidence of Nordic F25, 3/2 cavity population or fitted market selection.",
+          "evidence_locator": "p53 DIM-DIP physical panels"
         }
       ]
     },
@@ -10909,7 +11472,7 @@
         "2/37"
       ],
       "requirement": "Keep UK profile separate; verify independent source and physical evidence before runtime or vehicle use.",
-      "status": "OPEN",
+      "status": "PARTIAL",
       "reviews": [
         {
           "source_page": 51,
@@ -10917,6 +11480,22 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Physical illustration reviewed and labels captured in p51; no resolution of actual fitted hardware, electrical ratings, contact matrix or socket continuity.",
           "evidence_locator": "p51 physical panels"
+        },
+        {
+          "source_page": 52,
+          "source_revision": "TP3904202-P052-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "Separate UK function-specific view shows switch4 Y→2/3:6 versus p50 Y-W→2/37:86; 2/3:7 joins 3/5:56b. Preserve both without net merge or assuming simultaneous fitment. Full contact matrix remains unknown.",
+          "evidence_locator": "DD02–DD03; p50 GB02/GB04",
+          "origin_review_commit": "8259bad027897da97f6b9de1e2d52e093ef9af73"
+        },
+        {
+          "source_page": 53,
+          "source_revision": "TP3904202-P053-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "3/2 pin4 Y, 2 BL and 1 BL-Y, plus 3/5:56b/1 dual Y-W corroborate p52; p51 UK full beam panel remains separately valid.",
+          "evidence_locator": "3/2,3/5,2/3 panels",
+          "origin_review_commit": "8259bad027897da97f6b9de1e2d52e093ef9af73"
         }
       ]
     },
@@ -11001,6 +11580,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Physical illustration reviewed and labels captured in p51; no resolution of actual fitted hardware, electrical ratings, contact matrix or socket continuity.",
           "evidence_locator": "p51 physical panels"
+        },
+        {
+          "source_page": 52,
+          "source_revision": "TP3904202-P052-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p52 function-specific DIM-DIP schematic: comparison captured, but independent exhaustive segment audit and measured electrical load/ground data still absent.",
+          "evidence_locator": "p52 DIM-DIP schematic and activation table"
+        },
+        {
+          "source_page": 53,
+          "source_revision": "TP3904202-P053-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p53 DIM-DIP physical illustrations: comparison captured, but independent exhaustive segment audit and measured electrical load/ground data still absent.",
+          "evidence_locator": "p53 DIM-DIP physical panels"
         }
       ]
     },
@@ -11018,6 +11611,125 @@
         "2/50"
       ],
       "requirement": "Keep UK profile separate; verify independent source and physical evidence before runtime or vehicle use.",
+      "status": "OPEN",
+      "reviews": [
+        {
+          "source_page": 52,
+          "source_revision": "TP3904202-P052-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p52 function-specific DIM-DIP schematic: function-specific UK lead depiction does not establish actual relay/connector orientation, continuity or part number.",
+          "evidence_locator": "p52 DIM-DIP schematic and activation table"
+        },
+        {
+          "source_page": 53,
+          "source_revision": "TP3904202-P053-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p53 DIM-DIP physical illustrations: function-specific UK lead depiction does not establish actual relay/connector orientation, continuity or part number.",
+          "evidence_locator": "p53 DIM-DIP physical panels"
+        }
+      ]
+    },
+    {
+      "id": "P052-D01",
+      "origin_page": 52,
+      "issue": "UK DIM-DIP 2/3 regulator actual fitment, coexistence with p50 full UK beam and 3/2 terminal4 color/endpoint distinction",
+      "trigger_pages": [
+        54,
+        56,
+        78,
+        80,
+        82,
+        84
+      ],
+      "external_triggers": [
+        "VEHICLE",
+        "PART_NUMBER"
+      ],
+      "watch_terms": [
+        "DIM-DIP",
+        "2/3",
+        "3/2"
+      ],
+      "requirement": "Confirm installed market profile and exact switch/harness revision; preserve p50/p52 separate views, no net merge.",
+      "status": "OPEN",
+      "reviews": [
+        {
+          "source_page": 53,
+          "source_revision": "TP3904202-P053-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "p53 2/3,3/2,3/5,7/75 and ground physical panels",
+          "rationale": "Physical lead labels corroborate p52; no actual fitted hardware/coexistence, regulator thresholds/internal behavior, or independent measured/exhaustive segment validation. Requirement remains open."
+        }
+      ]
+    },
+    {
+      "id": "P052-D02",
+      "origin_page": 52,
+      "issue": "2/3 regulator internal topology, activation thresholds, output intensity/voltage/current/duty, reverse feed and transient behavior",
+      "trigger_pages": [],
+      "external_triggers": [
+        "BENCH",
+        "VEHICLE",
+        "DATASHEET"
+      ],
+      "watch_terms": [
+        "DIM-DIP",
+        "2/3"
+      ],
+      "requirement": "Only activation row 15=1,56=0 documented; no numeric electrical assumptions, no active stimulation.",
+      "status": "OPEN",
+      "reviews": [
+        {
+          "source_page": 53,
+          "source_revision": "TP3904202-P053-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "p53 2/3,3/2,3/5,7/75 and ground physical panels",
+          "rationale": "Physical lead labels corroborate p52; no actual fitted hardware/coexistence, regulator thresholds/internal behavior, or independent measured/exhaustive segment validation. Requirement remains open."
+        }
+      ]
+    },
+    {
+      "id": "P052-D03",
+      "origin_page": 52,
+      "issue": "Independent exhaustive p52 segment audit and regulator/monitor/fuse/ground physical measurements",
+      "trigger_pages": [],
+      "external_triggers": [
+        "FINAL_TOPOLOGY",
+        "BENCH",
+        "VEHICLE"
+      ],
+      "watch_terms": [
+        "DIM-DIP",
+        "2/3",
+        "7/75"
+      ],
+      "requirement": "Independent segment-to-image check, safe measurement design, measured ground and current; no runtime approval.",
+      "status": "OPEN",
+      "reviews": [
+        {
+          "source_page": 53,
+          "source_revision": "TP3904202-P053-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "p53 2/3,3/2,3/5,7/75 and ground physical panels",
+          "rationale": "Physical lead labels corroborate p52; no actual fitted hardware/coexistence, regulator thresholds/internal behavior, or independent measured/exhaustive segment validation. Requirement remains open."
+        }
+      ]
+    },
+    {
+      "id": "P053-D01",
+      "origin_page": 53,
+      "issue": "DIM-DIP regulator and switch physical connector orientation, actual cavity population, part numbers and routing",
+      "trigger_pages": [],
+      "external_triggers": [
+        "VEHICLE",
+        "PART_NUMBER"
+      ],
+      "watch_terms": [
+        "DIM-DIP",
+        "2/3",
+        "3/2"
+      ],
+      "requirement": "Physical diagrams only; verify actual fitment and continuity.",
       "status": "OPEN",
       "reviews": []
     }
