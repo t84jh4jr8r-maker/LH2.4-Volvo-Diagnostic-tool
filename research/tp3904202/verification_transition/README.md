@@ -1,0 +1,5 @@
+# TP3904202 transition staging — NOT APPROVED
+
+Pinned source: f1d474a1b67759bf7d84939f7bb0d1daf03ab2c4
+
+The source research branch is untouched. This retained staging workflow only inventories evidence; it does not replace the original gate, mark pages complete, or activate a common page verification system. It checks the historical original Python gate and p102 before collecting exact workflow bytes by Git blob from every commit reachable from the source SHA, including merged parent histories. No historical commands are executed by the collector. The archive is an intermediate artifact: it must be independently checked, committed to Git, and all commands/assertions, fixed checkout refs, conditions, dependencies, and expected outcomes mapped one-to-one to mandatory tests. Related branches and unreachable objects are outside the traversal and must be investigated separately if relevant. Old/new equivalence, mutation coverage, regression, evidence integrity and actual Actions success must be demonstrated before any migration. Original page JSON, ledger, gate and approval flags must not change. If any condition fails, do not transition.

@@ -1,0 +1,40 @@
+name: TP3904202 transition evidence inventory (NOT approval)
+on:
+  push:
+    branches: [research/tp3904202-verification-transition]
+    paths:
+      - '.github/workflows/tp3904202-transition-inventory.yml'
+      - 'research/tp3904202/verification_transition/collect_legacy.py'
+permissions:
+  contents: read
+jobs:
+  inventory:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      SOURCE_HEAD: f1d474a1b67759bf7d84939f7bb0d1daf03ab2c4
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Verify pinned source and original gate
+        run: |
+          set -euo pipefail
+          git merge-base --is-ancestor "$SOURCE_HEAD" HEAD
+          test "$(git rev-parse "$SOURCE_HEAD:research/tp3904202/review_gate.py")" = bd6662a6b9981314161321bb96382b3c562e2af2
+          git worktree add --detach "$RUNNER_TEMP/tp3904202-source" "$SOURCE_HEAD"
+          test "$(git -C "$RUNNER_TEMP/tp3904202-source" rev-parse HEAD)" = "$SOURCE_HEAD"
+          python "$RUNNER_TEMP/tp3904202-source/research/tp3904202/review_gate.py" --self-test
+          python "$RUNNER_TEMP/tp3904202-source/research/tp3904202/review_gate.py" 102 --check
+      - name: Test and collect full reachable workflow history
+        run: |
+          set -euo pipefail
+          python research/tp3904202/verification_transition/collect_legacy.py --self-test
+          python research/tp3904202/verification_transition/collect_legacy.py --repo . --head "$SOURCE_HEAD" --out "$RUNNER_TEMP/tp3904202-evidence"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tp3904202-legacy-evidence
+          path: ${{ runner.temp }}/tp3904202-evidence/
+          if-no-files-found: error
