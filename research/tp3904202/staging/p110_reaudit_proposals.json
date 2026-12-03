@@ -1,0 +1,738 @@
+{
+  "kind": "ISOLATED_STAGING_REVIEW_PROPOSALS_NOT_CANONICAL_LEDGER",
+  "source_page": 110,
+  "source_revision": "TP3904202-P110-R0",
+  "source_capture_commit": "9faadaf217c944bc49a0b00f8a2f2ccc3c62a85b",
+  "source_capture_blob": "38845b201958c31a9602628b5737c482dee7db17",
+  "baseline_commit": "cc936e2d2e942c5498cff611c1b7cecf00aae1b3",
+  "baseline_ledger_blob": "d4840fe2ff9e8d80f3417880da9d726e853fcaae",
+  "baseline_entries": 278,
+  "baseline_reviews": 4678,
+  "candidate_method": "Connector candidate detector; not original Python gate. Recalculate with final p110 source and current canonical ledger after p109 closure. These proposals do not update any origin revision or status, and no origin_review_commit is asserted.",
+  "counts": {
+    "NO_NEW_EVIDENCE": 25,
+    "PARTIAL_EVIDENCE": 17
+  },
+  "reviews": [
+    {
+      "id": "P002-D01",
+      "origin_page": 2,
+      "issue": "Legend does not establish numeric voltage limits",
+      "current_status": "OPEN",
+      "reasons": [
+        "identifier_or_keyword:voltage"
+      ],
+      "external_evidence_still_required": [
+        "SERVICE_SPEC",
+        "BENCH"
+      ],
+      "proposed_outcome": "NO_NEW_EVIDENCE",
+      "evidence_locator": "O110-01–07",
+      "rationale": "Only qualitative red/patterned/neutral overlay; no numeric voltage limits."
+    },
+    {
+      "id": "P002-D03",
+      "origin_page": 2,
+      "issue": "Shield terminations and grounding",
+      "current_status": "PARTIAL",
+      "reasons": [
+        "identifier_or_keyword:ground"
+      ],
+      "external_evidence_still_required": [
+        "BENCH"
+      ],
+      "proposed_outcome": "PARTIAL_EVIDENCE",
+      "evidence_locator": "O110-05,07",
+      "rationale": "Distinct flasher rail return and buckle ground; no shield or measured impedance evidence."
+    },
+    {
+      "id": "P004-D04",
+      "origin_page": 4,
+      "issue": "2/6 actual continuity and transients",
+      "current_status": "PARTIAL",
+      "reasons": [
+        "identifier_or_keyword:15I"
+      ],
+      "external_evidence_still_required": [
+        "BENCH",
+        "VEHICLE"
+      ],
+      "proposed_outcome": "NO_NEW_EVIDENCE",
+      "evidence_locator": "O110-02",
+      "rationale": "15I shared rail shown, no 2/6 contact or transient evidence."
+    },
+    {
+      "id": "P005-D01",
+      "origin_page": 5,
+      "issue": "Installed fuse values and equipment",
+      "current_status": "PARTIAL",
+      "reasons": [
+        "identifier_or_keyword:fuse"
+      ],
+      "external_evidence_still_required": [
+        "VEHICLE"
+      ],
+      "proposed_outcome": "NO_NEW_EVIDENCE",
+      "evidence_locator": "O110-02",
+      "rationale": "F9/F10 designations but no installed equipment or rating measured."
+    },
+    {
+      "id": "P005-D02",
+      "origin_page": 5,
+      "issue": "Fuse-load association vs paths and current",
+      "current_status": "PARTIAL",
+      "reasons": [
+        "identifier_or_keyword:fuse",
+        "identifier_or_keyword:load"
+      ],
+      "external_evidence_still_required": [
+        "BENCH",
+        "VEHICLE"
+      ],
+      "proposed_outcome": "PARTIAL_EVIDENCE",
+      "evidence_locator": "O110-02–07",
+      "rationale": "F9 protected reminder route via switch/flasher, not F10 fuse element. Other listed loads and current unverified."
+    },
+    {
+      "id": "P006-D01",
+      "origin_page": 6,
+      "issue": "Switch contact resistance, thresholds and crank transients",
+      "current_status": "CONFLICT",
+      "reasons": [
+        "identifier_or_keyword:3/1",
+        "identifier_or_keyword:15I"
+      ],
+      "external_evidence_still_required": [
+        "BENCH",
+        "VEHICLE"
+      ],
+      "proposed_outcome": "PARTIAL_EVIDENCE",
+      "evidence_locator": "O110-01,02",
+      "rationale": "3/1:30 two feeds and 15I BL-Y corroborate depicted ignition-on route; no contact resistance or crank behavior."
+    },
+    {
+      "id": "P006-D03",
+      "origin_page": 6,
+      "issue": "Installed equipment and orientation",
+      "current_status": "PARTIAL",
+      "reasons": [
+        "identifier_or_keyword:orientation"
+      ],
+      "external_evidence_still_required": [
+        "VEHICLE"
+      ],
+      "proposed_outcome": "NO_NEW_EVIDENCE",
+      "evidence_locator": "O110-01–07",
+      "rationale": "Functional diagram not fitted hardware orientation."
+    },
+    {
+      "id": "P007-D04",
+      "origin_page": 7,
+      "issue": "Market configuration",
+      "current_status": "OPEN",
+      "reasons": [
+        "scheduled_cross_reference"
+      ],
+      "external_evidence_still_required": [
+        "VEHICLE"
+      ],
+      "proposed_outcome": "PARTIAL_EVIDENCE",
+      "evidence_locator": "O110-03–05; p7 B/G",
+      "rationale": "p110 uses 2/36; p7 explicitly associates 2/5 with USA/Canada/Korea. Distinct candidates; no installed profile determination."
+    },
+    {
+      "id": "P008-D02",
+      "origin_page": 8,
+      "issue": "Cable bundle, connectors, wire gauge and shielding",
+      "current_status": "PARTIAL",
+      "reasons": [
+        "identifier_or_keyword:connector"
+      ],
+      "external_evidence_still_required": [
+        "SERVICE_SPEC",
+        "VEHICLE"
+      ],
+      "proposed_outcome": "NO_NEW_EVIDENCE",
+      "evidence_locator": "O110-01–07",
+      "rationale": "No gauge, routing, physical mating orientation or shield evidence."
+    },
+    {
+      "id": "P009-D05",
+      "origin_page": 9,
+      "issue": "C1 pin 24 ground",
+      "current_status": "PARTIAL",
+      "reasons": [
+        "identifier_or_keyword:ground"
+      ],
+      "external_evidence_still_required": [
+        "BENCH"
+      ],
+      "proposed_outcome": "NO_NEW_EVIDENCE",
+      "evidence_locator": "O110-05,07",
+      "rationale": "No C1:24 shown."
+    },
+    {
+      "id": "P014-D02",
+      "origin_page": 14,
+      "issue": "C51 EZK20 ground and C132 amplifier/knock sensor ground/shield distinctions",
+      "current_status": "PARTIAL",
+      "reasons": [
+        "identifier_or_keyword:ground"
+      ],
+      "external_evidence_still_required": [
+        "BENCH"
+      ],
+      "proposed_outcome": "NO_NEW_EVIDENCE",
+      "evidence_locator": "O110-05,07",
+      "rationale": "No C51/C132/EZK/shield reference."
+    },
+    {
+      "id": "P019-D02",
+      "origin_page": 19,
+      "issue": "C9 heated seat, illumination, parking brake and actual shared ground",
+      "current_status": "PARTIAL",
+      "reasons": [
+        "identifier_or_keyword:C9"
+      ],
+      "external_evidence_still_required": [
+        "BENCH"
+      ],
+      "proposed_outcome": "PARTIAL_EVIDENCE",
+      "evidence_locator": "O110-06,07; p19 C9",
+      "rationale": "C9:1 buckle path BL-GN/GN specifically corroborated; no common net with other C9 cavities."
+    },
+    {
+      "id": "P021-D01",
+      "origin_page": 21,
+      "issue": "31/10 main LH pump and shared load ground, no common conductor assumption",
+      "current_status": "PARTIAL",
+      "reasons": [
+        "identifier_or_keyword:31/10",
+        "identifier_or_keyword:31/31"
+      ],
+      "external_evidence_still_required": [
+        "BENCH",
+        "VEHICLE"
+      ],
+      "proposed_outcome": "PARTIAL_EVIDENCE",
+      "evidence_locator": "O110-05",
+      "rationale": "2/36 joins 31/31→31/10; main pump not pictured, no measured coupling."
+    },
+    {
+      "id": "P021-D02",
+      "origin_page": 21,
+      "issue": "31/9 seat heating, power seats, parking brake",
+      "current_status": "OPEN",
+      "reasons": [
+        "identifier_or_keyword:31/9"
+      ],
+      "external_evidence_still_required": [
+        "BENCH"
+      ],
+      "proposed_outcome": "PARTIAL_EVIDENCE",
+      "evidence_locator": "O110-06,07",
+      "rationale": "Driver buckle actual diagram return via C29:4 to 31/9; other loads not traced here."
+    },
+    {
+      "id": "P036-D04",
+      "origin_page": 36,
+      "issue": "Turbo tach branch p36 raw 5/1:A no terminal numeral; dedicated cluster circuit required",
+      "current_status": "OPEN",
+      "reasons": [
+        "identifier_or_keyword:5/1"
+      ],
+      "external_evidence_still_required": [
+        "BENCH"
+      ],
+      "proposed_outcome": "NO_NEW_EVIDENCE",
+      "evidence_locator": "O110-06",
+      "rationale": "Cluster B:6/B:7 warning only; no turbo tach or cluster A numeral."
+    },
+    {
+      "id": "P040-D01",
+      "origin_page": 40,
+      "issue": "B230 generator B+ to starter30 and battery, separate distribution15/1; fitted cable gauge, lugs and loaded drop",
+      "current_status": "PARTIAL",
+      "reasons": [
+        "identifier_or_keyword:15/1"
+      ],
+      "external_evidence_still_required": [
+        "BENCH",
+        "VEHICLE"
+      ],
+      "proposed_outcome": "PARTIAL_EVIDENCE",
+      "evidence_locator": "O110-01",
+      "rationale": "Battery 15/1 two red feeds to 3/1:30 corroborated; no alternator/starter cable gauge or drop."
+    },
+    {
+      "id": "P046-D01",
+      "origin_page": 46,
+      "issue": "3/2 and 3/5 exact switch state matrix, 16/1:6 and 3/2:5 interconnect, market-specific F25/15I route",
+      "current_status": "PARTIAL",
+      "reasons": [
+        "identifier_or_keyword:3/5"
+      ],
+      "external_evidence_still_required": [
+        "SERVICE_SPEC",
+        "BENCH",
+        "VEHICLE"
+      ],
+      "proposed_outcome": "NO_NEW_EVIDENCE",
+      "evidence_locator": "O110-03,04",
+      "rationale": "3/6(3/5) 9/8/3 only; no lighting switch or 56 states."
+    },
+    {
+      "id": "P046-D05",
+      "origin_page": 46,
+      "issue": "Front and central ground allocation vs shared-conductor impedance and correlated lighting/fan/pump disturbance",
+      "current_status": "PARTIAL",
+      "reasons": [
+        "identifier_or_keyword:31/10",
+        "identifier_or_keyword:31/31"
+      ],
+      "external_evidence_still_required": [
+        "BENCH",
+        "VEHICLE"
+      ],
+      "proposed_outcome": "PARTIAL_EVIDENCE",
+      "evidence_locator": "O110-05,07",
+      "rationale": "2/36 rail joins 31/10, buckle branch separate 31/9; no shared wire impedance."
+    },
+    {
+      "id": "P048-D02",
+      "origin_page": 48,
+      "issue": "Exact 3/2 and 3/5 contact matrices outside explicitly described ignition II/light switch0 condition; 16/1:6 internal path",
+      "current_status": "PARTIAL",
+      "reasons": [
+        "identifier_or_keyword:3/5"
+      ],
+      "external_evidence_still_required": [
+        "SERVICE_SPEC",
+        "BENCH"
+      ],
+      "proposed_outcome": "NO_NEW_EVIDENCE",
+      "evidence_locator": "O110-03,04",
+      "rationale": "No 3/2 or 16/1, no automatic low beam matrix."
+    },
+    {
+      "id": "P050-D01",
+      "origin_page": 50,
+      "issue": "UK 3/2:4→2/37:86 and stalk56b→7/75 direct; full internal contact matrix and actual market fitment",
+      "current_status": "PARTIAL",
+      "reasons": [
+        "identifier_or_keyword:3/5"
+      ],
+      "external_evidence_still_required": [
+        "SERVICE_SPEC",
+        "BENCH",
+        "VEHICLE"
+      ],
+      "proposed_outcome": "NO_NEW_EVIDENCE",
+      "evidence_locator": "O110-03,04",
+      "rationale": "No UK 3/2/2/37/56b path."
+    },
+    {
+      "id": "P054-D01",
+      "origin_page": 54,
+      "issue": "USA direct 56a BL-W high-beam load feed vs European 2/50 coil command; actual market/stalk rating and installed profile",
+      "current_status": "PARTIAL",
+      "reasons": [
+        "identifier_or_keyword:3/5"
+      ],
+      "external_evidence_still_required": [
+        "VEHICLE",
+        "DATASHEET",
+        "BENCH"
+      ],
+      "proposed_outcome": "NO_NEW_EVIDENCE",
+      "evidence_locator": "O110-03,04",
+      "rationale": "No 56a or USA high beam feed."
+    },
+    {
+      "id": "P054-D02",
+      "origin_page": 54,
+      "issue": "USA 3/2:5 and 16/1:6 bridge/reference physical continuity and full switch contact matrix",
+      "current_status": "PARTIAL",
+      "reasons": [
+        "identifier_or_keyword:3/5"
+      ],
+      "external_evidence_still_required": [
+        "VEHICLE",
+        "BENCH"
+      ],
+      "proposed_outcome": "NO_NEW_EVIDENCE",
+      "evidence_locator": "O110-03,04",
+      "rationale": "No 3/2:5 or 16/1:6."
+    },
+    {
+      "id": "P055-D01",
+      "origin_page": 55,
+      "issue": "USA fitted lamp, stalk and relay part numbers, physical connector viewing side and harness routing",
+      "current_status": "OPEN",
+      "reasons": [
+        "identifier_or_keyword:3/5"
+      ],
+      "external_evidence_still_required": [
+        "VEHICLE",
+        "PART_NUMBER"
+      ],
+      "proposed_outcome": "NO_NEW_EVIDENCE",
+      "evidence_locator": "O110-03,04",
+      "rationale": "No USA physical lamp/stalk part or connector view."
+    },
+    {
+      "id": "P056-D01",
+      "origin_page": 56,
+      "issue": "Canadian automatic low-beam ignition II state, 3/2:5 double Y-W and exact internal switch contact matrix; installed market",
+      "current_status": "OPEN",
+      "reasons": [
+        "identifier_or_keyword:3/5"
+      ],
+      "external_evidence_still_required": [
+        "VEHICLE",
+        "BENCH",
+        "DATASHEET"
+      ],
+      "proposed_outcome": "NO_NEW_EVIDENCE",
+      "evidence_locator": "O110-03,04",
+      "rationale": "No Canadian low beam or 3/2:5 variant."
+    },
+    {
+      "id": "P056-D02",
+      "origin_page": 56,
+      "issue": "Canada direct high-beam load path, 2/37 coil state during automatic low beam, stalk rating, fuse/monitor electrical behavior",
+      "current_status": "PARTIAL",
+      "reasons": [
+        "identifier_or_keyword:3/5"
+      ],
+      "external_evidence_still_required": [
+        "BENCH",
+        "VEHICLE",
+        "DATASHEET"
+      ],
+      "proposed_outcome": "NO_NEW_EVIDENCE",
+      "evidence_locator": "O110-03,04",
+      "rationale": "No 2/37, 7/75 or Canadian headlamp load path."
+    },
+    {
+      "id": "P056-D03",
+      "origin_page": 56,
+      "issue": "Independent complete Canadian segment audit and safe non-invasive input design; physical ground and socket mapping",
+      "current_status": "OPEN",
+      "reasons": [
+        "identifier_or_keyword:31/10"
+      ],
+      "external_evidence_still_required": [
+        "FINAL_TOPOLOGY",
+        "BENCH",
+        "VEHICLE"
+      ],
+      "proposed_outcome": "NO_NEW_EVIDENCE",
+      "evidence_locator": "O110-05",
+      "rationale": "31/10 flasher path does not establish Canadian headlamp segment coverage or safe inputs."
+    },
+    {
+      "id": "P057-D01",
+      "origin_page": 57,
+      "issue": "Canada actual switch five labeled positions/six leads, housing orientation, part numbers and harness routing",
+      "current_status": "OPEN",
+      "reasons": [
+        "identifier_or_keyword:3/5"
+      ],
+      "external_evidence_still_required": [
+        "VEHICLE",
+        "PART_NUMBER"
+      ],
+      "proposed_outcome": "NO_NEW_EVIDENCE",
+      "evidence_locator": "O110-03,04",
+      "rationale": "No Canadian physical switch illustration."
+    },
+    {
+      "id": "P060-D03",
+      "origin_page": 60,
+      "issue": "Tail winding 7/75 terminals12–15, F21/F22 numbered taps, left/right front and plate feed and D5 option",
+      "current_status": "PARTIAL",
+      "reasons": [
+        "identifier_or_keyword:C9"
+      ],
+      "external_evidence_still_required": [
+        "BENCH",
+        "VEHICLE",
+        "FINAL_TOPOLOGY"
+      ],
+      "proposed_outcome": "NO_NEW_EVIDENCE",
+      "evidence_locator": "O110-06",
+      "rationale": "C9:1 buckle branch only, not tail winding or F21/F22/D5."
+    },
+    {
+      "id": "P076-D02",
+      "origin_page": 76,
+      "issue": "C9/C139/D1 conditional illumination branches and physical fitting, climate/seat option identification",
+      "current_status": "PARTIAL",
+      "reasons": [
+        "identifier_or_keyword:C9"
+      ],
+      "external_evidence_still_required": [
+        "OEM_PARTS",
+        "VEHICLE",
+        "FINAL_TOPOLOGY"
+      ],
+      "proposed_outcome": "PARTIAL_EVIDENCE",
+      "evidence_locator": "O110-06",
+      "rationale": "C9:1 specifically distinct from illumination pins3/6; no new option-fitment evidence."
+    },
+    {
+      "id": "P081-D01",
+      "origin_page": 81,
+      "issue": "3/5 56a/2 BL physical label versus p80 56a BL-W function diagram in named-market foglight profile",
+      "current_status": "CONFLICT",
+      "reasons": [
+        "identifier_or_keyword:3/5"
+      ],
+      "external_evidence_still_required": [
+        "OEM_PARTS",
+        "SERVICE_BULLETIN",
+        "BENCH",
+        "VEHICLE",
+        "FINAL_TOPOLOGY"
+      ],
+      "proposed_outcome": "NO_NEW_EVIDENCE",
+      "evidence_locator": "O110-03,04",
+      "rationale": "No 56a/2 BL vs BL-W evidence."
+    },
+    {
+      "id": "P083-D01",
+      "origin_page": 83,
+      "issue": "USA/CDN p83 physical stalk 3/5:56a/2 BL vs p82 schematic 56a BL-W; repeated color discrepancy also in p80/81 named-market pair",
+      "current_status": "CONFLICT",
+      "reasons": [
+        "identifier_or_keyword:3/5"
+      ],
+      "external_evidence_still_required": [
+        "OEM_PARTS",
+        "SERVICE_BULLETIN",
+        "BENCH",
+        "VEHICLE",
+        "FINAL_TOPOLOGY"
+      ],
+      "proposed_outcome": "NO_NEW_EVIDENCE",
+      "evidence_locator": "O110-03,04",
+      "rationale": "No named-market 56a/2 color comparison."
+    },
+    {
+      "id": "P086-D01",
+      "origin_page": 86,
+      "issue": "2/36 turn/hazard flasher dedicated p86 49/49a/31 versus p7 slot G wording 'Headlight flasher'; numeric4/3/2 aliases and actual hardware",
+      "current_status": "CONFLICT",
+      "reasons": [
+        "identifier_or_keyword:2/36",
+        "identifier_or_keyword:49a"
+      ],
+      "external_evidence_still_required": [
+        "OEM_PARTS",
+        "SERVICE_BULLETIN",
+        "BENCH",
+        "VEHICLE",
+        "FINAL_TOPOLOGY"
+      ],
+      "proposed_outcome": "PARTIAL_EVIDENCE",
+      "evidence_locator": "O110-03–05",
+      "rationale": "Repeated numeric4/49,3/49a,2/31 and warning feed. p7 raw Headlight flasher wording retained; no physical slot or internal timing proof."
+    },
+    {
+      "id": "P086-D02",
+      "origin_page": 86,
+      "issue": "F2 permanent and F9 ignition-linked switch inputs; F2/F6 and F9/F10 supply-side bridges, identical BL-GN colors on distinct switch15 and R nodes",
+      "current_status": "PARTIAL",
+      "reasons": [
+        "identifier_or_keyword:11/9",
+        "identifier_or_keyword:11/10",
+        "identifier_or_keyword:3/6",
+        "identifier_or_keyword:2/36"
+      ],
+      "external_evidence_still_required": [
+        "OEM_PARTS",
+        "BENCH",
+        "VEHICLE",
+        "FINAL_TOPOLOGY"
+      ],
+      "proposed_outcome": "PARTIAL_EVIDENCE",
+      "evidence_locator": "O110-02–04",
+      "rationale": "F9/F10 same-side supply bridge, switch9 BL-GN,8 W,3 Y; F2 permanent input not drawn here; distinguish B:7 BL-GN."
+    },
+    {
+      "id": "P086-D03",
+      "origin_page": 86,
+      "issue": "Optional 3/59:3 dashed and 3/7:3 SB switch-ground references; front turn lamp USA/CDN B230FT 2/3 aliases, dashed repeaters, ground/body variants",
+      "current_status": "PARTIAL",
+      "reasons": [
+        "identifier_or_keyword:2/36"
+      ],
+      "external_evidence_still_required": [
+        "OEM_PARTS",
+        "VEHICLE",
+        "BENCH",
+        "FINAL_TOPOLOGY"
+      ],
+      "proposed_outcome": "NO_NEW_EVIDENCE",
+      "evidence_locator": "O110-03–05",
+      "rationale": "No fog/beam-width switch ground references or turn lamp aliases."
+    },
+    {
+      "id": "P087-D02",
+      "origin_page": 87,
+      "issue": "15/1 repeated dashed location references, actual physical distribution unit/branch arrangement and F2/F9 rail/socket geometry",
+      "current_status": "PARTIAL",
+      "reasons": [
+        "identifier_or_keyword:15/1",
+        "identifier_or_keyword:31/31",
+        "identifier_or_keyword:11/9"
+      ],
+      "external_evidence_still_required": [
+        "OEM_PARTS",
+        "BENCH",
+        "VEHICLE",
+        "FINAL_TOPOLOGY"
+      ],
+      "proposed_outcome": "PARTIAL_EVIDENCE",
+      "evidence_locator": "O110-01,02,05",
+      "rationale": "15/1 branches, F9/F10 common supply, 31/31→31/10 repeated. Physical geometry not established."
+    },
+    {
+      "id": "P096-D02",
+      "origin_page": 96,
+      "issue": "3/8-1,3/8-2 combined block terminal3/DIN31 dual SB return from9/1 via31/31→31/10; identity and construction",
+      "current_status": "PARTIAL",
+      "reasons": [
+        "identifier_or_keyword:31/31",
+        "identifier_or_keyword:31/10"
+      ],
+      "external_evidence_still_required": [
+        "VEHICLE",
+        "BENCH",
+        "FINAL_TOPOLOGY"
+      ],
+      "proposed_outcome": "NO_NEW_EVIDENCE",
+      "evidence_locator": "O110-05",
+      "rationale": "No 3/8-1,3/8-2 or 9/1."
+    },
+    {
+      "id": "P100-D03",
+      "origin_page": 100,
+      "issue": "F2/F5 preparation feed, F12 lower via15/9, D3 return vs31/31 and physical shared supply/ground",
+      "current_status": "PARTIAL",
+      "reasons": [
+        "identifier_or_keyword:31/31"
+      ],
+      "external_evidence_still_required": [
+        "OEM_SPEC",
+        "BENCH",
+        "VEHICLE",
+        "FINAL_TOPOLOGY"
+      ],
+      "proposed_outcome": "NO_NEW_EVIDENCE",
+      "evidence_locator": "O110-05",
+      "rationale": "No locking feed F2/F5/F12,15/9,D3 path."
+    },
+    {
+      "id": "P102-D02",
+      "origin_page": 102,
+      "issue": "D5:9 30+ F3 lower3 and D5:10 15I+ F9 lower2; D5:6 and :5/:7 branches upstream of 7/75, rear ground fitment and load capacity",
+      "current_status": "CONFLICT",
+      "reasons": [
+        "identifier_or_keyword:11/9"
+      ],
+      "external_evidence_still_required": [
+        "OEM_SPEC",
+        "BENCH",
+        "VEHICLE",
+        "FINAL_TOPOLOGY"
+      ],
+      "proposed_outcome": "PARTIAL_EVIDENCE",
+      "evidence_locator": "O110-02",
+      "rationale": "F9 lower port2 BL-GN corroborates local supply port; D5 branches and rating not depicted."
+    },
+    {
+      "id": "P103-D02",
+      "origin_page": 103,
+      "issue": "3/1 physical 15I BL-R twice versus p6/p102 BL-Y; 15R BL-R agrees",
+      "current_status": "CONFLICT",
+      "reasons": [
+        "identifier_or_keyword:3/1",
+        "identifier_or_keyword:15I"
+      ],
+      "external_evidence_still_required": [
+        "OEM_SPEC",
+        "BENCH",
+        "VEHICLE",
+        "FINAL_TOPOLOGY"
+      ],
+      "proposed_outcome": "PARTIAL_EVIDENCE",
+      "evidence_locator": "O110-02",
+      "rationale": "15I BL-Y repeated; does not resolve p103 physical BL-R discrepancy."
+    },
+    {
+      "id": "P104-D03",
+      "origin_page": 104,
+      "issue": "Warning supply D:4, return K/C:15 and module8 local ground, shared 2/4/31/31/31/10 reference and safe non-invasive observation",
+      "current_status": "PARTIAL",
+      "reasons": [
+        "identifier_or_keyword:31/31",
+        "identifier_or_keyword:31/10"
+      ],
+      "external_evidence_still_required": [
+        "OEM_SPEC",
+        "BENCH",
+        "VEHICLE",
+        "FINAL_TOPOLOGY"
+      ],
+      "proposed_outcome": "PARTIAL_EVIDENCE",
+      "evidence_locator": "O110-05–07",
+      "rationale": "Another warning circuit uses 31/10 flasher return, but B:6/B:7 and 31/9 distinct from bulb monitor D:4/C:15; no shared impedance proof."
+    },
+    {
+      "id": "P105-D01",
+      "origin_page": 105,
+      "issue": "Physical cluster D:4/C:15 and 7/75 K/1,31/8, actual mating side/cavity orientation, fitted module/cluster identity and warning bulb holder/PCB path",
+      "current_status": "PARTIAL",
+      "reasons": [
+        "identifier_or_keyword:5/1"
+      ],
+      "external_evidence_still_required": [
+        "OEM_SPEC",
+        "BENCH",
+        "VEHICLE",
+        "FINAL_TOPOLOGY"
+      ],
+      "proposed_outcome": "NO_NEW_EVIDENCE",
+      "evidence_locator": "O110-06",
+      "rationale": "5/1 warning lamp10/78 B:6/B:7 not 10/88 D:4/C:15; no bulb monitor connector proof."
+    },
+    {
+      "id": "P105-D02",
+      "origin_page": 105,
+      "issue": "2/4:31/1 two SB leads, central31/31 strip and31/10 multi-lead attachment; 15/1 three R depicted vs p103 six R; actual physical branch/rail and ground termination",
+      "current_status": "PARTIAL",
+      "reasons": [
+        "identifier_or_keyword:31/31",
+        "identifier_or_keyword:31/10",
+        "identifier_or_keyword:15/1"
+      ],
+      "external_evidence_still_required": [
+        "OEM_SPEC",
+        "BENCH",
+        "VEHICLE",
+        "FINAL_TOPOLOGY"
+      ],
+      "proposed_outcome": "PARTIAL_EVIDENCE",
+      "evidence_locator": "O110-01,05",
+      "rationale": "Additional 15/1 two 30 feeds and 31/31→31/10 documented; no 2/4 lead multiplicity or terminal fitment resolution."
+    }
+  ],
+  "merge_conditions": [
+    "Verify canonical p108/p109 completion and fixed SHA.",
+    "Re-run original Python self-test and p110 queue against latest ledger; individually inspect additions or differences.",
+    "Revalidate each proposal against actual latest origin record; write partial evidence origin revisions and record actual origin_review_commit; append no-new-evidence only with actual rationale.",
+    "Register three proposed P110 items using existing ledger schema and preserve old records; run original Python gate before and after final status and verify remote blobs. Do not merge entire staging branch or replace ledger with old base."
+  ]
+}
