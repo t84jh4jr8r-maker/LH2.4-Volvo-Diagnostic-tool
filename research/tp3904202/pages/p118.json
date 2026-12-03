@@ -1,0 +1,248 @@
+{
+  "schema_version": 2,
+  "record_id": "TP3904202-P118-R0",
+  "document": {
+    "id": "TP3904202",
+    "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
+    "printed_page": 118,
+    "pdf_page_1_based": 120
+  },
+  "runtime_changes": false,
+  "vehicle_connection_approved": false,
+  "next": {
+    "printed_page": 119
+  },
+  "status": {
+    "image": "CONFIRMED",
+    "scope": "AMBIENT_TEMPERATURE_GAUGE_SHARED_B230",
+    "page_capture_closed": true,
+    "page_audit_complete": false,
+    "topology_approved": false,
+    "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
+    "audit_limit": "Physical sensor/gauge specifications, independent exhaustive topology, original Python review gate and vehicle approval pending."
+  },
+  "topic": "Ambient temperature gauge",
+  "source_locator": "Original PDF hash and 173 pages verified; printed118/PDF120/fitz119; full image, four 5x overlapping crops, separate 9x relay crop inspected.",
+  "components": [
+    "1/1",
+    "15/1",
+    "15/2",
+    "3/1",
+    "3/2",
+    "2/37",
+    "16/1:6",
+    "11/25",
+    "11/14",
+    "11/16",
+    "11/21",
+    "31/31",
+    "31/10",
+    "5/3",
+    "D7",
+    "D3",
+    "5/1",
+    "4/4",
+    "C2",
+    "7/69"
+  ],
+  "terminal_labels": {
+    "3/1": {
+      "30": [
+        "R",
+        "R"
+      ],
+      "15I": "BL-Y",
+      "X": "SB"
+    },
+    "3/2": {
+      "1": "BL-Y",
+      "3": "R",
+      "4": "Y-W",
+      "7": "W"
+    },
+    "2/37": {
+      "1/30": "R",
+      "2/86": "Y-W",
+      "3/87": [
+        "W",
+        "W"
+      ],
+      "4/85": "SB",
+      "5/87b": "internal contact only; no external conductor drawn"
+    },
+    "D7": {
+      "1": {
+        "gauge": "Y-W",
+        "harness": "BL"
+      },
+      "2": {
+        "gauge": "BN-SB",
+        "harness": "W"
+      },
+      "3": {
+        "gauge": "OR",
+        "harness": "OR"
+      },
+      "4": {
+        "gauge": "SB",
+        "harness": "SB"
+      },
+      "5": {
+        "gauge": "GN-Y",
+        "harness": "GN-Y"
+      },
+      "6": {
+        "gauge": "GN-R",
+        "harness": "GN-R"
+      }
+    },
+    "D3": {
+      "4": "SB"
+    },
+    "C2": {
+      "38": "GN-Y",
+      "39": "GN-R"
+    },
+    "7/69": {
+      "1": "GN-Y",
+      "2": "GN-R"
+    },
+    "5/1": {
+      "B:1": "BL"
+    }
+  },
+  "fuse_ports": {
+    "11/14": {
+      "upper": "linked to upper 11/16 and X SB",
+      "lower": "3 OR (small numeral; document only)",
+      "rating_A_document_p4": 15
+    },
+    "11/16": {
+      "upper": "X SB and 11/14 upper bridge",
+      "lower": "not connected externally in this sheet"
+    },
+    "11/21": {
+      "upper": "W from 2/37:3",
+      "lower": "2 W",
+      "rating_A_document_p4": 15
+    },
+    "11/25": {
+      "drawing": "dashed alternative around BL-Y 15I route; exact fuse ports and regional fitment not assigned"
+    }
+  },
+  "source_segments": [
+    {
+      "id": "S118-01",
+      "locator": "upper",
+      "paths": [
+        "1/1 positive R → 15/1",
+        "1/1 negative → unnumbered ground",
+        "15/1 two R → 3/1:30 twice",
+        "15/1 R → 2/37:1/30",
+        "15/1 R → 15/2 → 3/2:3"
+      ],
+      "limit": "No voltage magnitude, rail resistance or actual lead count."
+    },
+    {
+      "id": "S118-02",
+      "locator": "upper left and center",
+      "paths": [
+        "3/1:15I BL-Y → 3/2:1 via dashed 11/25 region",
+        "3/2:4 Y-W → 16/1:6 drawn side branch → 2/37:2/86",
+        "3/2:7 W → 2/37:3/87",
+        "3/1:X SB → upper 11/16 → common upper 11/14"
+      ],
+      "limit": "16/1:6 geometry not proof of internal series link; 11/25 dashed option and market mapping not universal. X SB is supply, not ground."
+    },
+    {
+      "id": "S118-03",
+      "locator": "relay 9x",
+      "paths": [
+        "2/37:2/86 → coil → 4/85",
+        "2/37:4/85 SB → 31/31 → 31/10",
+        "2/37:1/30 → two drawn open contact common terminals",
+        "2/37:3/87 two W conductors → 3/2:7 and upper 11/21",
+        "2/37:5/87b lower contact with no external conductor shown"
+      ],
+      "limit": "Two W leads meet at pin3 external node, not pin5. No actual socket vacancy, suppression, coil thresholds or switching time inferred. p58/59 conflicting coil aliases retained."
+    },
+    {
+      "id": "S118-04",
+      "locator": "central and lower left",
+      "paths": [
+        "11/14 lower3 OR → D7:3 → 5/3 OR",
+        "11/21 lower2 W → circled junction → D7:2 → 5/3 BN-SB",
+        "5/3 SB → D7:4 → D3:4 → circled junction → 31/10"
+      ],
+      "limit": "Separate fused feeds, different colors across connector, shared ground endpoint not measured common impedance. D3 connector distinct from 5/1 D:3."
+    },
+    {
+      "id": "S118-05",
+      "locator": "lower center",
+      "paths": [
+        "5/3 Y-W → D7:1 → BL → circled junction → 5/1 B:1 → 4/4"
+      ],
+      "limit": "Controlled illumination return candidate from p76, not ground; no dimming law, waveform or actual direction through gauge inferred."
+    },
+    {
+      "id": "S118-06",
+      "locator": "lower sensor",
+      "paths": [
+        "5/3 GN-Y → D7:5 → C2:38 GN-Y → 7/69:1",
+        "5/3 GN-R → D7:6 → C2:39 GN-R → 7/69:2"
+      ],
+      "limit": "Two independent sensor leads; temperature-dependent element symbol only, no NTC/PTC assignment, curve, bias, common mode, calibration, time constant or open/short display behavior."
+    },
+    {
+      "id": "S118-07",
+      "locator": "upper right market insets",
+      "paths": [],
+      "observation": "S,N,DK,FIN,NL,B and GB separate switch contact drawings labelled 5,7,2,1,3,4; CDN separate labels 5,7,1,3,4. Main 3/2 drawing labelled 7,3,4,1 and pointer at 0. Insets preserve graphic state/contact distinctions; no complete state table, exact internal unlabeled contact or installed market assignment."
+    }
+  ],
+  "cross_references": [
+    {
+      "page": 4,
+      "finding": "Separate 15/2 distribution, X-fed F14/F16 bridge; compare p4 documentary ratings."
+    },
+    {
+      "page": 5,
+      "finding": "Both F14 and F21 list ambient temperature sensor; now distinct gauge feeds shown."
+    },
+    {
+      "page": 11,
+      "finding": "C2:38/:39 ambient pair; do not merge with engine coolant or cluster coolant."
+    },
+    {
+      "page": 60,
+      "finding": "Pin3 two W leads, pin5 no external path, corroborates correction."
+    },
+    {
+      "page": 76,
+      "finding": "F21:2 shared illumination supply and B:1 controlled return; 4/4 not chassis ground."
+    },
+    {
+      "page": 100,
+      "finding": "D3:4 SB to31/10 matches prep connector, no alarm fitment inference."
+    },
+    {
+      "page": 115,
+      "finding": "5/3 identified as ambient gauge and D7 six labelled contacts; physical perspective remains unverified."
+    }
+  ],
+  "diagnostic_implications": [
+    "Fault separation: F14/X feed versus F21 lighting feed versus B:1 illumination return versus D3:4 ground versus D7/C2 sensor pair versus gauge internal failure; exact behavior under each failure unverified.",
+    "A fault or observer at W lighting feed, B:1 or shared 31/10 could conditionally disturb other loads; no demonstrated false-warning or engine-stall causality. Preserve native optical behavior and avoid loading controlled return.",
+    "Check display temperature against independent thermometer only; no vehicle electrical hookup. Before bench define part/curve/excitation/transient/accuracy/leakage/impedance/capacitance/bandwidth/fault and unpowered limits, isolate USB and verify FMEA. No pulse injection or ground bridge."
+  ],
+  "unresolved_items": [
+    "P118-D01: 7/69 fitted sensor part, resistance-temperature characteristic and excitation, actual gauge transfer/units/dynamics, open/short display behavior, C2/D7 actual continuity and safe differential measurement.",
+    "P118-D02: F14/X and F21 illumination supply separation, B:1 controlled return and D3:4 reference, actual ratings/port geometry, shared load effects, observer powered/unpowered/fault behavior.",
+    "P118-D03: 2/37 conflicting coil aliases, pin3 double W, pin5 external omission, 11/25 regional option and full switch truth table; actual socket/market and FMEA."
+  ],
+  "sequential_review_disposition": {
+    "base_commit": "4a8186b3d2fcb92ba9b7595cb4033da1c1117b02",
+    "canonical_ledger_changed": false,
+    "pending_candidates": "Awaiting original Python gate"
+  }
+}
