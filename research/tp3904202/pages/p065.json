@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "record_id": "TP3904202-P065-R0",
+  "record_id": "TP3904202-P065-R1",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -104,5 +104,15 @@
   "source_limit": "Illustration corroborates wire labels and body-specific ground allocations; no actual installed equipment, physical continuity or electrical specification.",
   "unresolved_items": [
     "Actual monitor and extra lamp variant, connectors and part numbers, switch timing/rating, physical continuity."
+  ],
+  "deferred_reaudit": [
+    {
+      "id": "P065-D01",
+      "source_page": 106,
+      "source_revision": "TP3904202-P106-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "C1:3/4/18 and unnamed two-position extra lamp connector1 Y-SB,2 SB depicted. Do not rename connector C24 without explicit source; no body-specific C22/C25/C27 or actual mating orientation.",
+      "evidence_locator": "printed p106 upper schematic and lower 7/75 legend; P065-D01 comparison"
+    }
   ]
 }
