@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "record_id": "TP3904202-P104-R2",
+  "record_id": "TP3904202-P104-R3",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -236,6 +236,46 @@
       "outcome": "PARTIAL_EVIDENCE",
       "finding": "Healthy-load baseline must distinguish USA/CDN separate5/S extra output from EU/OS shared10/54L left+extra output. Wrong profile, load/return imbalance or monitor/observer defect may create false assertion/suppression. Source supports variant-specific bench test design, not actual false warning or observer susceptibility; no connection approval.",
       "evidence_locator": "printed p106 upper schematic and lower 7/75 legend; P104-D05 comparison"
+    },
+    {
+      "id": "P104-D01",
+      "source_page": 107,
+      "source_revision": "TP3904202-P107-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "S/5 Y-SB,54L/10 Y-R and54R/11 Y physical labels confirm selected separate-output profile but no pin3/4, internal winding topology or fitted module identity.",
+      "evidence_locator": "printed p107 physical panels; P104-D01 comparison"
+    },
+    {
+      "id": "P104-D02",
+      "source_page": 107,
+      "source_revision": "TP3904202-P107-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "K/1 BLY raw and31/8 SB, cluster C:15 BL-Y and explicitly highlighted 10/88 holder confirm document observation sites. No threshold, timing or actual warning behavior.",
+      "evidence_locator": "printed p107 physical panels; P104-D02 comparison"
+    },
+    {
+      "id": "P104-D03",
+      "source_page": 107,
+      "source_revision": "TP3904202-P107-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "D:4 BL-R, C:15 BL-Y and K/1 BLY raw,31/8 SB,2/4:31/1 dual SB,31/31 strip,31/10 attachment depicted; no actual wire continuity, loaded voltage or electrical safety.",
+      "evidence_locator": "printed p107 physical panels; P104-D03 comparison"
+    },
+    {
+      "id": "P104-D04",
+      "source_page": 107,
+      "source_revision": "TP3904202-P107-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "Physical S/5,54L/10,54R/11 and C1:3/4/18 selected output labels support separation of downstream load branches; no input9, series resistance or actual load failure.",
+      "evidence_locator": "printed p107 physical panels; P104-D04 comparison"
+    },
+    {
+      "id": "P104-D05",
+      "source_page": 107,
+      "source_revision": "TP3904202-P107-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "10/88 rear holder explicitly highlighted with leader, D:4 and C:15 on distinct connectors, K/1 BLY raw and31/8 SB at module. Supports independent optical indicator and signal-path checks with known healthy loads; actual false warning/suppression or observer influence untested.",
+      "evidence_locator": "printed p107 physical panels; P104-D05 comparison"
     }
   ],
   "deferred_reaudit_prior_summary": {
