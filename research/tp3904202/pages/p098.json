@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "record_id": "TP3904202-P098-R0",
+  "record_id": "TP3904202-P098-R1",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -239,7 +239,33 @@
     "C2:25 turbo color discrepancy, F12/F13 physical socket and source impedance, 15R actual key-state voltage and transients.",
     "Line-by-line electrical characteristics, protocol, timing and non-invasive front-end input range/impedance/leakage/capacitance/unpowered/fault behavior and independent exhaustive topology review."
   ],
-  "deferred_reaudit": {
+  "deferred_reaudit": [
+    {
+      "id": "P098-D01",
+      "source_page": 99,
+      "source_revision": "TP3904202-P099-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "4/10:1 and excluded 4/42:1 both Y-R, separate dashed module location leaders. Physical A/B illustration does not assign A5 or supersede p98 A6 source topology.",
+      "evidence_locator": "p99 original 6x physical panels; P098-D01 comparison"
+    },
+    {
+      "id": "P098-D02",
+      "source_page": 99,
+      "source_revision": "TP3904202-P099-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "3/1:15R BL-R, C2:28 BL, F12/F13 positions and 31/2 location corroborate component labels; no bridge/tap numerals, voltage, resistance or input safety.",
+      "evidence_locator": "p99 original 6x physical panels; P098-D02 comparison"
+    },
+    {
+      "id": "P098-D03",
+      "source_page": 99,
+      "source_revision": "TP3904202-P099-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "4/16:31 BL-P, C155:7 BL-P,4/3:14 Y,C11:3 GR-OR,C157:4 BL-W,C158:4 W and17/14 GN physically printed; 4/29 connector A explicitly marked, pin4 absent. 4/9 case-ground pictogram, no terminal29, no C2:11. No option fitment or active SRS connection.",
+      "evidence_locator": "p99 original 6x physical panels; P098-D03 comparison"
+    }
+  ],
+  "deferred_reaudit_prior_summary": {
     "reviewed": 72,
     "automatic_candidates": 72,
     "partial_evidence": 15,
