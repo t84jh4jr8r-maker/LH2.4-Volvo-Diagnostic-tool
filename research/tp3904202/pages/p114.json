@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "record_id": "TP3904202-P114-R0",
+  "record_id": "TP3904202-P114-R1",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -19,10 +19,10 @@
     "page_audit_complete": false,
     "topology_approved": false,
     "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
-    "audit_limit": "Preliminary source transcription and candidate review queue only; independent segment audit, prior origin amendments, canonical ledger and original Python gate pending."
+    "audit_limit": "Second direct source inspection; corrected oil path and added internal circuit observations. Full canonical ledger audit and exact Python gate not yet run. No installed topology, observer safety or vehicle connection approval."
   },
   "topic": "Combined instrument — warning lamps, connector legend and partially populated internal/external circuit",
-  "source_locator": "Original PDF 33042916 bytes SHA256 verified, 173 physical pages; printed114/PDF116/fitz115, 596x842pt; full 2.5x and five 5x regions inspected.",
+  "source_locator": "Original PDF 33042916 bytes SHA256 verified, 173 physical pages; printed114/PDF116/fitz115, 596x842pt; full 2.5x and five 5x regions inspected. Reinspection original PDF at 3x full, 8x upper/lower/left/right and 12x detail; hash reverified. Printed screen texture limits subpixel interpretation.",
   "connector_legend": {
     "5/1A": {
       "declared_pins": 8,
@@ -351,10 +351,10 @@
     [
       "5/1 C:17",
       "SB",
-      "C2:18"
+      "C2:16"
     ],
     [
-      "C2:18",
+      "C2:16",
       "SB",
       "C51:2"
     ],
@@ -453,7 +453,10 @@
     "P114 candidate: internal 11/41 feed, diode network and exact warning lamp rail and branches, 4/4/4/5 electrical specifications, 10/74/91 alternatives.",
     "P114 candidate: 7/7 curve, excitation and observer loading; fuel sender variant resistance, speedometer input and output signal specs; A:6 transient qualification.",
     "P114 candidate: washer alternative C2/C3 exact small cavity numbers and ground assignment, brake/oil switch state and rating, actual fitment.",
-    "P114 candidate: false assertion/suppression of bulb, brake, charge, oil and MIL warning due to observer, common rails or native faults; independent topology and FMEA/bench/vehicle verification pending."
+    "P114 candidate: false assertion/suppression of bulb, brake, charge, oil and MIL warning due to observer, common rails or native faults; independent topology and FMEA/bench/vehicle verification pending.",
+    "P114-D06: exact internal diode-bus and 10/87 D+ lamp-check topology including blank/dashed alternatives, polarity and common rails, actual optical truth table and observer effects.",
+    "P114-D07: correct C2:16 oil route vs C2:18 washer motor; C2:32/C3:24 washer level profile and C2:32 turbo ICM5 segregation, actual wiring.",
+    "P114-D08: 11/41 construction and rating, C:1/D:4 feed split and distinct A:2/D:3 reference mapping, D:2 passive symbol and E discrepancy."
   ],
   "sequential_review_disposition": {
     "base_commit": "fa985295db3a051c2c2724013adc55f00bb4dc58",
@@ -462,7 +465,7 @@
     "ledger_reviews": 5543,
     "canonical_ledger_changed": false,
     "origin_pages_changed": false,
-    "candidate_detection": "JS candidate detection only; not original Python gate",
+    "candidate_detection": "R0 list historical; recompute all R1 candidates before closure",
     "original_python_113_check": "prior p113 record reports passed, not rerun in current turn",
     "original_python_114_check": "NOT_RUN",
     "pending_candidates": [
@@ -1841,6 +1844,88 @@
           "identifier_or_keyword:31/10"
         ]
       }
+    ],
+    "prior_candidate_revision": "TP3904202-P114-R0"
+  },
+  "reaudit_R1": {
+    "previous_revision": "TP3904202-P114-R0",
+    "previous_commit": "50368a68803dc72c8fb0e752faf45c06bef6a371",
+    "corrections": [
+      {
+        "item": "Oil pressure",
+        "old": "C2:18",
+        "corrected": "C2:16",
+        "evidence": "p114 right external SB lead passes C2 row 16 then C51:2; p11 EZK and diesel table pin16 SB oil pressure, pin18 BL-R washer/headlamp wiper; p14 C51:2 SB. Never join oil and washer motor circuits.",
+        "classification": "DOCUMENT_CORRECTION"
+      },
+      {
+        "item": "washer fluid level",
+        "old": "C2:32 and C3:24 candidates",
+        "corrected": "C2:32 R-SB and C3:24 candidate R-SB (BL-W) alternative dashed branches; p11 table C2:32 Others R-SB/BL-W vs turbo ICM5 BN/BN-W, p12 turbo C3 washer assignment; actual branch and small numeral C3 must still be checked",
+        "classification": "PARTIAL_EVIDENCE"
+      },
+      {
+        "item": "cluster power",
+        "old": "D:4 common feed, internal branch unspecified",
+        "corrected": "11/41 inside 5/1 on red D:4 feed; C:1 GN-R separately routes from 11/5:4 to clock; distinction does not prove absence of other protection",
+        "classification": "PARTIAL_EVIDENCE"
+      }
+    ],
+    "internal_segments": [
+      {
+        "id": "I01",
+        "region": "upper rail",
+        "finding": "D:4 BL-R via 11/41 rectangle to red switched rail, visible junctions to 19/1 temperature gauge, 19/2 tach, 19/3 speedometer +, 19/5 fuel gauge and lower warning row. Not clock's C:1 supply. Fuse rating, construction and continuity unverified."
+      },
+      {
+        "id": "I02",
+        "region": "upper clock",
+        "finding": "C:1 GN-R red route separately enters 19/4; F5 lower4 to C:1. Do not confuse permanent supply with D:4 switched feed."
+      },
+      {
+        "id": "I03",
+        "region": "upper 19/3",
+        "finding": "S+ line appears to D:1; S- line has a junction and rectangular passive symbol on path toward D:2. Internal connection of junction, passive type/value, return rail and raw sensor differential/common-mode response not established. Other unlabelled terminals enter internal circuits; E1/E2 drawn joined at dot while legend says E 1 pin. No actual connector short or raw/conditioned merge permitted."
+      },
+      {
+        "id": "I04",
+        "region": "upper right 4/4",
+        "finding": "Five 10/96 lamps between drawn lighting rails; 4/4 RHEO block associated with A:5 W, B:1 BL and C:5 GN-BN rheostat control. No ideal resistor/potentiometer assumption or load curve; p76 comparison."
+      },
+      {
+        "id": "I05",
+        "region": "lower warning row",
+        "finding": "10/78 drawn between B:6/B:7 rather than generic red rail; 10/80,10/85,10/89,10/92 lower leads route to a separate black drawn rail, not red rail; 10/79,10/82,10/83,10/84,10/86,10/87,10/88,10/90,10/93 visibly meet red rail. 10/75,10/76 diesel excluded. 10/77 HIC-associated SRS branch recorded for segregation only. Blank circles and 10/74/10/91 alternatives remain as drawn. Do not treat all lamps as interchangeable low-side circuits."
+      },
+      {
+        "id": "I06",
+        "region": "lower warning diode bus",
+        "finding": "At 8x, 10/87 lamp upper node has series diode symbol directed upward toward C:16 and a separate vertical branch to bottom common drawn test bus. Upper nodes of 10/83,10/84,10/88,10/90 have downward-oriented diode branches toward that lower bus; blank lamp and dashed 10/74/91 branches also show diode symbols. Preserve symbol orientation candidate, crossings without dots, and separate bus from red supply and adjacent solid black rail. Exact PCB continuity, polarity and bulb-test truth table remain UNVERIFIED. This supports a specific candidate D+ dependent shared warning-test mechanism, not proven installed operating behavior."
+      },
+      {
+        "id": "I07",
+        "region": "lower C terminal side",
+        "finding": "C:17 SB directly to 10/86 upper lead; C:15 BL-Y to 10/88 upper junction candidate, separate diode path; C:16 R via series diode to 10/87 node. C:13 washer input 10/90 and C:14 fog 10/89 as legend and drawn route candidates. C:9 BN-W MIL association from legend/p22/p34; confirm exact 10/93 internal path before netlist approval."
+      },
+      {
+        "id": "I08",
+        "region": "lower left B terminal side",
+        "finding": "B:2 VO -> 10/84 candidate; B:3 BN -> 10/83 candidate; B:4 GN -> 10/82 candidate. B:12 SRS to HIC reference only, no connection. L:1/2 manual/auto indicator alternatives remain separate. B:6/B:7 and 10/78 must not be conflated with C:15 bulb warning."
+      },
+      {
+        "id": "I09",
+        "region": "external grounds",
+        "finding": "D:3 BN -> 31/31 -> SB -> 31/10; A:2 BN-GR reference ground listed, external path not redrawn here, p30 gives C1:24/31/6. Keep independent reference measurements and do not infer shared impedance, direct wire tie, or ideal ground."
+      }
+    ],
+    "bench_test_requirements": [
+      "No vehicle connection. Isolated current-limited instrument bench only after channel-specific design approval; use actual cluster part and warning module variant, rated supply/load emulators and safe stimulus limits documented first.",
+      "Native baseline with observer physically absent; optical states and electrical nodes independently logged for key-off, ignition-on engine stopped, charging simulation only within verified rated limits, healthy/fault bulb-monitor and brake-monitor states, individual warning inputs, common supply/ground disturbances. Separate intentional lamp check from false warnings.",
+      "Repeat same state matrix with qualified observer powered, unpowered, power cycling, single-channel failure and disconnected external host; compare optical states, D:4 and C:1 supply, D:3 and A:2 references, C:15 K and C:16 D+ nodes without assuming zero drop. Include leakage/backfeed, input impedance/capacitance, ground potential differences and USB isolation. No direct forcing or SRS stimulation.",
+      "A:6 coil primary is separate high-transient design class; E digital output and raw D:1/2 pair are separate classes, 7/7 resistive-sender loading and C:9 ECU/EZK link require distinct safe qualification; no numerical specs inferred."
+    ],
+    "limits": [
+      "No independent second-person full edge trace; no p115 yet; no original gate run. C:12 omitted from legend, E contradiction, C3 small washer numeral, internal lower bus and exact fitted PCB topology remain open."
     ]
   }
 }
