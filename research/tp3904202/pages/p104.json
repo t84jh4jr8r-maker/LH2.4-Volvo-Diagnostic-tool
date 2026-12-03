@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "record_id": "TP3904202-P104-R8",
+  "record_id": "TP3904202-P104-R9",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -396,6 +396,46 @@
       "outcome": "PARTIAL_EVIDENCE",
       "finding": "Specific 10/88 holder, separate D:4/C:15, 3/9 and F4/F12 plus local rail locations support native/observer-disconnected/powered/unpowered optical and supply/ground test design; no measured false assertion or suppression.",
       "evidence_locator": "printed p109 panels A,D,E,H,I,J; original physical illustrations"
+    },
+    {
+      "id": "P104-D01",
+      "source_page": 108,
+      "source_revision": "TP3904202-P108-R4",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "Explicit p108 S/5 BL-R protected 15 rail input and upper3/SR,4/SL aliases with no paths contrast p106 S/5 Y-SB output; six load winding-like paths versus generic eight. Maintain distinct profiles and conflict; no installed module or internal netlist.",
+      "evidence_locator": "printed p108 original upper/middle schematic and lower legend; P104-D01 comparison"
+    },
+    {
+      "id": "P104-D02",
+      "source_page": 108,
+      "source_revision": "TP3904202-P108-R4",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "p108 caption establishes initial ignition-on 10/88 lit and healthy brake application extinguishes it for this profile. K red in unlit inset is not current measurement. No threshold, latency, persistence or individual fault matrix.",
+      "evidence_locator": "printed p108 original upper/middle schematic and lower legend; P104-D02 comparison"
+    },
+    {
+      "id": "P104-D03",
+      "source_page": 108,
+      "source_revision": "TP3904202-P108-R4",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "D:4 15R branch upstream of F12; K/1 to C:15 and8/31 SB via2/4:1 region→31/31→31/10. Separate S/5 via F12/15/9 now shown; no validated voltage or safe probe.",
+      "evidence_locator": "printed p108 original upper/middle schematic and lower legend; P104-D03 comparison"
+    },
+    {
+      "id": "P104-D04",
+      "source_page": 108,
+      "source_revision": "TP3904202-P108-R4",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "F4→3/9→9→two monitor winding paths→10/11→rear lamps→31/13, distinct from S supply and K warning output. Supports separating supply, switch, series path, loads and reporting fault; no measured resistance or fault localization.",
+      "evidence_locator": "printed p108 original upper/middle schematic and lower legend; P104-D04 comparison"
+    },
+    {
+      "id": "P104-D05",
+      "source_page": 108,
+      "source_revision": "TP3904202-P108-R4",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "Normal ignition-on warning before brake actuation must not be classified as false warning or bulb failure on this profile. Healthy brake application extinguishes it, but timing, brake release/reset, actual fitted module, failed S/F12 and K/ground observer effects unknown. Include S/5 and 9/10/11, D:4, K/C:15, 31/10 and31/13 in isolated healthy/fault bench tests with observer disconnected/powered/unpowered and optical confirmation. No simulated or measured false assertion/suppression result; no hookup.",
+      "evidence_locator": "printed p108 original upper/middle schematic and lower legend; P104-D05 comparison"
     }
   ],
   "deferred_reaudit_prior_summary": {
