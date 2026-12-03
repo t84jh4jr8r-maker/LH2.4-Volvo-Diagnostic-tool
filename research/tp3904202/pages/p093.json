@@ -1,0 +1,206 @@
+{
+  "schema_version": 2,
+  "record_id": "TP3904202-P093-R0",
+  "document": {
+    "id": "TP3904202",
+    "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
+    "printed_page": 93,
+    "pdf_page_1_based": 95
+  },
+  "runtime_changes": false,
+  "vehicle_connection_approved": false,
+  "next": {
+    "printed_page": 94
+  },
+  "status": {
+    "image": "CONFIRMED",
+    "scope": "WINDSHIELD_WASH_WIPE_PHYSICAL_ILLUSTRATIONS",
+    "page_capture_closed": true,
+    "page_audit_complete": false,
+    "topology_approved": false,
+    "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
+    "audit_limit": "Physical source capture; sequential re-audit and original Python gate pending."
+  },
+  "topic": "Windshield wash/wipe physical illustrations",
+  "source_locator": "Original PDF SHA-256 verified, 173 pages, printed93/PDF95/fitz94, 596x842pt; full 3x and 6x crops (20,40,330,445),(275,40,596,445),(20,390,330,825),(275,390,596,825).",
+  "panels": [
+    {
+      "id": "6/1",
+      "finding": "Windshield wiper motor body and mounting bracket, short harness and four-position connector with printed 1 Y,2 GR,3 GN-W,4 OR. Connector housing latch shown, no C identifier, no explicit SB lead or 31/16 label in this panel. p92 separate SB return retained; mounting bracket appearance not proof of ground continuity or exact contact geometry."
+    },
+    {
+      "id": "3/1",
+      "finding": "Mechanical lock and ignition connector face with X SB and two distinct 30 R leads; other cavities unenumerated. Repeats p89/p91; no actual mating orientation, contact matrix or resistance."
+    },
+    {
+      "id": "2/4,11/15,11/16,31/31",
+      "finding": "Highlighted relay position and two adjacent fuses. Explicit printed list 1/31 SB,2/J BL-Y,3/86 BL-R,4/15 Y,Y,5/31b OR,6/S W. p91 3/86 BL-R twice vs p93 once; p92 conditional branches retained, physical multiplicity not generalized. 5/31b now documented physically, p91 omission not vacant pin. F15 Y and F16 SB marked by leaders; no numbered output, rating or bridge trace. Underside31/31 ground rail marked. No installed part/socket orientation or electrical dynamics."
+    },
+    {
+      "id": "31/10",
+      "finding": "Body attachment with multiple illustrated leads and ground-symbol leader; no measured impedance, individual lead mapping or fastener rating."
+    },
+    {
+      "id": "C3",
+      "finding": "Connector perspective labels 17 BL-R only; p92 variant routes retained, no universal C3 assignment or actual mating continuity."
+    },
+    {
+      "id": "3/12",
+      "finding": "Wiper stalk pictograms and switch/connector view with six labels 1/53b GN-W,2/53 GR,3/53a Y,Y,4/P BL-R,BL-R,5/J BL-Y,6/31b W. p91 omitted1,2 because headlamp-specific physical list; not vacant. p89 raw3/2 conflict preserved, p93 explicit3/12 corroborates p90/91/92. Actual physical double crimp and orientation unverified."
+    },
+    {
+      "id": "C2",
+      "finding": "Connector perspective labels 4 Y,5 GR,6 GN-W,7 OR,18 BL-R. Distinct cavities and colors corroborate p11 table and p92 circuit; exact mating face and continuity not established."
+    },
+    {
+      "id": "vehicle overview",
+      "finding": "Red heavy route-like marks along cowl, front sides and front crossmember region; thin solid location leaders to motor, ignition, distribution, connectors and grounds; dashed 15/1 and6/2 alternative location leaders. No exact harness dimensions or proof both washer locations installed."
+    },
+    {
+      "id": "31/1",
+      "finding": "Front body attachment with multiple illustrated leads and ground-symbol leader. No individual continuity or load measurement."
+    },
+    {
+      "id": "15/1",
+      "finding": "Single illustrated distribution block with two mounting tabs and three R leads; repeated dashed location leaders not proof of two units, actual wire assignment or installed continuity."
+    },
+    {
+      "id": "6/2",
+      "finding": "Washer pump shape with BL-R and SB leads, ground mark at SB; dashed alternative location reference. No numbered pins, actual engine variant selection or individual ground route."
+    },
+    {
+      "id": "31/2",
+      "finding": "Opposite front body attachment with multiple leads and ground-symbol leader; no individual continuity, actual common conductor or measured impedance."
+    }
+  ],
+  "terminal_labels": {
+    "2/4": {
+      "1": "31 SB",
+      "2": "J BL-Y",
+      "3": "86 BL-R",
+      "4": "15 Y,Y",
+      "5": "31b OR",
+      "6": "S W"
+    },
+    "3/12": {
+      "1": "53b GN-W",
+      "2": "53 GR",
+      "3": "53a Y,Y",
+      "4": "P BL-R,BL-R",
+      "5": "J BL-Y",
+      "6": "31b W"
+    },
+    "6/1 unnumbered connector": {
+      "1": "Y",
+      "2": "GR",
+      "3": "GN-W",
+      "4": "OR"
+    },
+    "C2": {
+      "4": "Y",
+      "5": "GR",
+      "6": "GN-W",
+      "7": "OR",
+      "18": "BL-R"
+    },
+    "C3": {
+      "17": "BL-R"
+    },
+    "3/1": {
+      "30": [
+        "R",
+        "R"
+      ],
+      "X": "SB"
+    },
+    "11/15": "Y location only",
+    "11/16": "SB location only",
+    "15/1": [
+      "R",
+      "R",
+      "R"
+    ],
+    "6/2": [
+      "BL-R",
+      "SB"
+    ],
+    "31/31": "underside rail location",
+    "31/10": "body ground location",
+    "31/1": "front ground location",
+    "31/2": "front ground location"
+  },
+  "source_conflicts": [
+    {
+      "id": "O93-C01",
+      "finding": "2/4:3/86 BL-R single p93 versus duplicate p91; p92 conditional dashed routes and p90 exterior junction retained. No actual crimp or variant-specific terminal population claim."
+    },
+    {
+      "id": "O93-C02",
+      "finding": "3/12 explicitly printed with all six physical aliases; p89 raw3/2 not changed. Component index verification still required by P089-D01."
+    },
+    {
+      "id": "O93-C03",
+      "finding": "F15 Y and F16 SB locations without outlet numerals; p88 lower3 vs p90/p92 lower2 unresolved."
+    },
+    {
+      "id": "O93-C04",
+      "finding": "6/1 connector has four explicit wires only in p93; separate SB→31/16 in p92 not labeled on p93. Absence not proof of absent ground wire or case-ground equivalence; actual location and connector identifier unresolved."
+    }
+  ],
+  "cross_references": [
+    {
+      "page": 7,
+      "finding": "2/4 slot C intermittent relay; p93 complete physical six aliases."
+    },
+    {
+      "page": 11,
+      "finding": "EZK-profile C2:4/5/6/7/18 physical labels corroborated."
+    },
+    {
+      "page": 12,
+      "finding": "C3:17 BL-R physical label supports variant-specific washer route; exact installed selection unknown."
+    },
+    {
+      "page": 20,
+      "finding": "31/1 and31/2 physical attachment locations, washer variant routes p90/92."
+    },
+    {
+      "page": 21,
+      "finding": "31/31 and31/10 location only; p92 relay and p22 main pump common documentary reference not common conductor proof."
+    },
+    {
+      "page": 88,
+      "finding": "Y common feed through 2/4 and3/12 physical labels; 6/1 physical motor connector now corroborated."
+    },
+    {
+      "page": 89,
+      "finding": "Raw3/2 conflict vs p93 explicit3/12."
+    },
+    {
+      "page": 90,
+      "finding": "Relay and switch labels corroborate p90/91/92; F15 outlet numerals not shown."
+    },
+    {
+      "page": 91,
+      "finding": "p93 2/4 adds5/31b and one BL-R at3/86 instead of two; switch1/2 added; no C63/C64 panel here."
+    },
+    {
+      "page": 92,
+      "finding": "Full six relay and switch aliases, four motor connector pins and C2/C3 labels corroborate circuit. 31/16 location not labeled."
+    }
+  ],
+  "diagnostic_implications": [
+    "Keep 2/4:5/31b OR distinct from 3/12:6/31b W; physical alias is component-qualified. Do not confuse 2/4:4/15 with ignition amplifier component4/15.",
+    "Four-position motor connector and C2:4–7 match p92 at document level; actual mating face and ground continuity still unverified.",
+    "Physical picture alone cannot resolve F15 tap numbers, washer fitment, exact lead crimp, relay timings, electrical limits or safe connection."
+  ],
+  "unresolved_items": [
+    "Actual 6/1 connector identifier and mating side, separate SB→31/16 location and continuity; motor park internal dynamics and ratings.",
+    "2/4:3/86 single/dual BL-R physical lead multiplicity by fitted variant and actual relay/socket part; F15 lower2 vs3 physical tap.",
+    "3/12 index reconciliation, exact double lead crimp and actual washer option; independent exhaustive coverage and bench/vehicle validation."
+  ],
+  "deferred_reaudit": {
+    "status": "PENDING",
+    "gate_execution": "Not executed; no completion claim."
+  }
+}
