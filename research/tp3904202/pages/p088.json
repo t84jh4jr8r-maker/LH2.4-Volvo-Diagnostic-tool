@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "record_id": "TP3904202-P088-R0",
+  "record_id": "TP3904202-P088-R1",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -148,7 +148,25 @@
     "6/1 and dashed 6/4 offpage function, terminal and market option scope; SRS vs non-SRS exact horn return, unnumbered brush/contact and ground point identification; no airbag interface inference.",
     "X contact state outside illustrated 0/I, installed fuse/tap continuity and current, horn electrical ratings and transients, independent segment audit, bench/vehicle approval."
   ],
-  "deferred_reaudit": {
+  "deferred_reaudit": [
+    {
+      "id": "P088-D01",
+      "source_page": 89,
+      "source_revision": "TP3904202-P089-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "p89 2/4 and F15/F16 highlighted, two Y leads each marked53a(3) at lower stalk connector. Raw panel ID 3/2 conflicts with p88 3/12, matching washer/wiper imagery and terminal context; do not merge with headlamp3/2 or infer exact double-crimp/internal switching. 2/4 15/4 aliases, 6/1 and6/4 endpoints still unconfirmed.",
+      "evidence_locator": "p89 distribution and lower-right raw 3/2 panels; p88 O88-03–04"
+    },
+    {
+      "id": "P088-D02",
+      "source_page": 89,
+      "source_revision": "TP3904202-P089-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "p89 C2:4 Y and :17 BL-SB, shared 16/10,16/11 Y/BL-SB horn illustration; separate 3/37 SRS BL-SB column and R wheel-side versus non-SRS BL-SB column and SB wheel-side, both with unnumbered ground-symbol inset. New physical association for p88 SRS R stub, not verified internal continuity, contact geometry, ground impedance, fitted variant or safe SRS measurement.",
+      "evidence_locator": "p89 C2, horn and 3/37 panels"
+    }
+  ],
+  "deferred_reaudit_prior_summary": {
     "reviewed": 36,
     "partial_evidence": 4,
     "no_new_evidence": 32,
