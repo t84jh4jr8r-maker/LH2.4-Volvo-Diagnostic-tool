@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "record_id": "TP3904202-P066-R0",
+  "record_id": "TP3904202-P066-R1",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -164,5 +164,15 @@
     "Exact fitted brake monitor part number and variant; p104–109 cross-reference, raw 10/54L vs 10/54 label and p30 component-ID conflict.",
     "Brake switch current/contact behavior, independent winding electrical limits and detection logic, actual towing equipment; independent exhaustive segment audit.",
     "Physical body/connector orientation, ground impedance and actual P-shift/cruise correlation."
+  ],
+  "deferred_reaudit": [
+    {
+      "id": "P066-D02",
+      "source_page": 102,
+      "source_revision": "TP3904202-P102-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "p102 towing preparation includes F4→3/9 via C7 and D5:6 via C1:28 upstream of monitor. Keep p66 North American omission distinct; no fitted towing/extra brake installation inferred.",
+      "evidence_locator": "p102 towing-hook schematic; P066-D02 comparison"
+    }
   ]
 }
