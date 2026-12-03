@@ -36,7 +36,7 @@
     "topology_approved": false,
     "vehicle_connection_approved": false,
     "runtime_changes": false,
-    "mandatory_reaudit_complete": false
+    "mandatory_reaudit_complete": true
   },
   "purpose": "Supplement to p104 R0; no change to original page record or original gate; lookahead does not close later pages.",
   "internal_edges": [
@@ -427,5 +427,14 @@
       "pass criterion derived from evidence, not assumed"
     ],
     "approval": "No test executed; use of numerical thresholds or classifier activation blocked."
+  },
+  "document_audit_closure": {
+    "pinned_evidence_commit": "1fa1db1b2222bdea7235d8d71577184b7a71aee0",
+    "ledger_blob": "b12111217a4f6c1d2dfe1b6f0caea09100258d86",
+    "page_closure_commit": "ebbacab56fbdc894e97f9f48ccfd316a185619ca",
+    "workflow_run_id": 47132617548,
+    "job_id": 144346124755,
+    "conclusion": "success",
+    "limits": "Structural source and provenance checks only; no electrical or bench validation, no runtime changes and no vehicle connection approval."
   }
 }
