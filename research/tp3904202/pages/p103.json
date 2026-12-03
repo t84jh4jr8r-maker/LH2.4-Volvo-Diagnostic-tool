@@ -16,10 +16,10 @@
     "image": "CONFIRMED",
     "scope": "PRE_ROUTED_TOWING_HOOK_SHARED_CHASSIS_PHYSICAL_ILLUSTRATIONS",
     "page_capture_closed": true,
-    "page_audit_complete": false,
+    "page_audit_complete": true,
     "topology_approved": false,
     "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
-    "audit_limit": "Source capture only; original Python gate and origin reviews pending. Actual equipment, electrical validation and independent exhaustive coverage remain unapproved."
+    "audit_limit": "Document capture and mandatory review completed. Actual equipment, physical/electrical validation, independent exhaustive coverage and installed topology remain unapproved."
   },
   "topic": "Pre-routed wiring for towing hook physical illustrations",
   "source_locator": "Original SHA-256 and 173 pages verified; printed103/PDF105/fitz104,596x842pt; full 2x and four 5x crops (45,50,440,240),(440,50,590,500),(45,235,225,800),(220,450,590,805); direct p6 and p9 comparison.",
@@ -227,5 +227,25 @@
   "unresolved_items": [
     "Actual D5 fitment, C1:25 and3/1:15I color discrepancies, F3/F5 panel relevance and F12 physical taps, C166/C15 physical orientation and transmission configuration.",
     "Independent exhaustive segment coverage, ratings, actual continuity, bench and vehicle verification."
-  ]
+  ],
+  "deferred_reaudit": {
+    "reviewed": 116,
+    "automatic_candidates": 115,
+    "additional_manual_candidates": 1,
+    "partial_evidence": 32,
+    "conflict": 4,
+    "no_new_evidence": 80,
+    "new_items": 3,
+    "ledger_commit": "54195580484a82555101ddad088777364a04ff81",
+    "pending": 0,
+    "gate_execution": "Original Python self-test (6 assertions) and 103 --check passed on exact checkout. Prior 263 entries and 4291 reviews retained, 36 origin links verified, prior p102 baseline gate passed. Separate cumulative queue 3051 candidates across 73 pages.",
+    "gate_execution_evidence": {
+      "checkout_commit": "54195580484a82555101ddad088777364a04ff81",
+      "workflow_run_id": 47129087527,
+      "job_id": 144333529632,
+      "result": "success",
+      "url": "https://github.com/t84jh4jr8r-maker/LH2.4-Volvo-Diagnostic-tool/actions/runs/47129087527/job/144333529632",
+      "ledger_blob": "ef2547a074e9aa4555adbd5d3fe4884e2f02e2c0"
+    }
+  }
 }
