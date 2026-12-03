@@ -1,0 +1,185 @@
+{
+  "schema_version": 2,
+  "record_id": "TP3904202-P084-R0",
+  "document": {
+    "id": "TP3904202",
+    "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
+    "printed_page": 84,
+    "pdf_page_1_based": 86
+  },
+  "runtime_changes": false,
+  "vehicle_connection_approved": false,
+  "next": {
+    "printed_page": 85
+  },
+  "status": {
+    "image": "CONFIRMED",
+    "scope": "SHARED_REAR_FOGLIGHTS_USA_CANADA_COMPARISON_ONLY",
+    "page_capture_closed": false,
+    "page_audit_complete": false,
+    "topology_approved": false,
+    "target": "NORTH_AMERICAN_COMPARISON_NOT_KOREAN_DEFAULT",
+    "audit_limit": "Original image and four overlapping enlarged regions inspected; mandatory audit and original gate pending."
+  },
+  "topic": "Rear foglights (USA, Canada)",
+  "source_locator": "Original PDF SHA-256 verified, 173 pages, printed84/PDF86/fitz85. Full 2.5x; 5x crops (15,65,310,465),(285,65,580,465),(15,440,310,825),(285,440,580,825), PDF point coordinates.",
+  "depicted_state": {
+    "raw_caption": "Ignition in position II\nHeadlights on",
+    "finding": "Main switch pictogram points to headlight position, 3/7 rear fog switch and cluster and both rear lamp symbols illuminated in red. Red traces denote depicted active supply paths, not measured values. No high/low beam selection explicitly given. Do not infer complete ignition/light/fog switch matrices or installed absence of front foglamps."
+  },
+  "nets": [
+    {
+      "id": "O84-01",
+      "path": "1/1 battery R positive to 15/1 distribution. Three upper R branches: two separate 3/1:30 leads and 15/2 supply. Lower R branch to 2/37:30. 15/2 R to 3/2:3. Negative battery ground symbol unnumbered. No F2/F7/F19 drawn in this function sheet."
+    },
+    {
+      "id": "O84-02",
+      "path": "3/1:15I BL-Y to 3/2:1. Lower internal contact bar drawn joining 1 and 4 (and unnumbered left contact), 3/2:4 Y-W via 16/1:6 bridge reference to 2/37:86. 3/2:7 W from relay87. 3/2:3 R from permanent rail; upper internal contact graphic separate, not complete contact state matrix. 3/2:5 or :2 not drawn."
+    },
+    {
+      "id": "O84-03",
+      "path": "2/37:30 R supply; 86 Y-W branch from 16/1:6 and separate Y-W branch to 11/25:2. 85 SB to 31/31. Dual contact symbols 87 W to 3/2:7, 87b Y off-page arrow 3/5 without terminal numeral. R crossing Y-W near relay not a junction: separate traces, no node dot. 87b not 87a; schematic DIN numbers only, no physical socket alias numerals printed."
+    },
+    {
+      "id": "O84-04",
+      "path": "11/25:2 receives Y-W directly from 2/37:86 shared command node, not 87/87b output. 11/25:1 Y to 3/7:6, switch depicted connects 6 to 5; 5 GR splits to indicator and rear lamps, 3 SB to 31/31. Internal switch lamp shown. Only 6,5,3 printed; 1,2/front control not depicted, not proof absent cavity. F25 rating, tap physical geometry and all states unverified."
+    },
+    {
+      "id": "O84-05",
+      "path": "3/7:5 GR first branch to 5/1 C:14 rear fog indicator 10/89; D:3 BN return to 31/31. Indicator is parallel to rear load, not proof of both rear lamp currents; switch own lamp separately shown to SB ground. 31/31 SB to 31/10 body point. Three return branches at rail (switch SB, cluster BN, relay SB); no common wire impedance or current measured."
+    },
+    {
+      "id": "O84-06",
+      "path": "Second 3/7:5 GR branch through C1:15 to explicit junction joining both sedan 10/53 left and 10/46 right terminal6 GR. Both terminal5 SB leads join at second explicit junction to 31/13. No D5 optional towing line drawn. Do not equate omissions with actual harness equipment."
+    },
+    {
+      "id": "O84-07",
+      "path": "Estate alternative depicted separately below sedan. Left 10/53 upper region has unnumbered red vertical feed stub with no explicit C1 continuation or color label on stub, horizontal GR link from left carrier to right 10/46 upper region. Separate SB grounds left31/11 and right31/12. No numeric estate lamp terminal assignments; do not merge sedan and estate."
+    }
+  ],
+  "terminal_labels": {
+    "1/1": {
+      "positive": "R",
+      "negative": "unnumbered ground"
+    },
+    "3/1": {
+      "30": [
+        "R",
+        "R"
+      ],
+      "15I": "BL-Y"
+    },
+    "3/2": {
+      "1": "BL-Y",
+      "3": "R",
+      "4": "Y-W",
+      "7": "W"
+    },
+    "16/1:6": "Y-W",
+    "2/37": {
+      "30": "R",
+      "85": "SB",
+      "86": [
+        "Y-W from 16/1:6",
+        "Y-W to 11/25:2"
+      ],
+      "87": "W",
+      "87b": "Y off-page 3/5"
+    },
+    "11/25": {
+      "1": "Y",
+      "2": "Y-W"
+    },
+    "3/7": {
+      "3": "SB",
+      "5": [
+        "GR",
+        "GR"
+      ],
+      "6": "Y"
+    },
+    "5/1": {
+      "C:14": "GR",
+      "D:3": "BN",
+      "indicator": "10/89"
+    },
+    "C1": {
+      "15": "GR"
+    },
+    "10/53 sedan": {
+      "5": "SB",
+      "6": "GR"
+    },
+    "10/46 sedan": {
+      "5": "SB",
+      "6": "GR"
+    },
+    "estate": {
+      "upper feed": "unnumbered red stub",
+      "interlamp": "GR",
+      "left return": "SB to 31/11",
+      "right return": "SB to 31/12"
+    },
+    "31/31": {
+      "returns": [
+        "SB from 2/37:85",
+        "SB from 3/7:3",
+        "BN from 5/1 D:3"
+      ],
+      "body": "SB to 31/10"
+    }
+  },
+  "source_conflicts": [
+    {
+      "id": "O84-C01",
+      "finding": "p84 confirms F25 supply from 2/37:86 command node, not relay switched output. p82 same node in combined fog circuit. p48 regional F25 different role; do not merge.",
+      "disposition": "DISTINCT_DOCUMENT_PROFILES"
+    },
+    {
+      "id": "O84-C02",
+      "finding": "p84 omits front fog paths and 3/7:1/2, p82/83 include them. Rear-only function drawing not proof of hardware absence or rear-only switch construction.",
+      "disposition": "PARTIAL_EVIDENCE"
+    },
+    {
+      "id": "O84-C03",
+      "finding": "Estate logical drawing shows feed stub at left plus horizontal GR link to right; p83 physical left1/right2 GR count and p79 left2/right1 differ. No proven mapping between schematic line direction and actual conductor count/cavity.",
+      "disposition": "PARTIAL_EVIDENCE"
+    }
+  ],
+  "cross_references": [
+    {
+      "page": 82,
+      "finding": "Independent rear-only function drawing corroborates F25:2 Y-W command supply/:1 Y, 3/7:6/5/3, C1:15, 10/89 and sedan/estate ground allocation. Does not resolve F19 output taps or 2/2 contact state."
+    },
+    {
+      "page": 83,
+      "finding": "F25 physical highlight and 3/7 terminal6 Y/5 GR twice/3 SB, C1:15 and sedan6/5 corroborated; physical estate lead counts not resolved by simplified diagram."
+    },
+    {
+      "page": 5,
+      "finding": "F25 rear foglights USA/Canada/Japan functional assignment corroborated specifically for USA/Canada; p80 retains distinct named-market scope."
+    },
+    {
+      "page": 54,
+      "finding": "2/37 DIN labels and 16/1:6 command topology repeated. 3/5 off-page arrow lacks terminal number on p84."
+    },
+    {
+      "page": 58,
+      "finding": "2/37 86 Y-W and 85 SB repeated, retaining separate p58/59 discrepancy."
+    }
+  ],
+  "diagnostic_implications": [
+    "Document-only: if F25 opens while the upstream command node remains energized and no alternate paths/faults exist, rear fog switch supply is lost while headlamp relay control branch may remain energized. If relay contact 30→87/87b fails while 86 remains energized, the rear fog feed may still be present; this is a schematic conditional, not an observed fault or runtime rule.",
+    "Parallel indicator 10/89 can be illuminated despite rear lamp circuit failure downstream. Distinguish supply at 3/7:5 from C1:15, rear branch or ground fault; no live probe recommendation.",
+    "31/31 to 31/10 and rear ground points do not prove pump shared-conductor impedance or causal engine stall. Korean target remains unassigned for this foglight profile."
+  ],
+  "unresolved_items": [
+    "Actual F25 socket ports/rating, 2/37 actual relay contact and coil ratings/suppression, measured node behavior and full switch matrices.",
+    "Actual rear-only switch hardware vs partial depiction; installed market/body/option and connector physical orientation/continuity.",
+    "Estate GR conductor multiplicity and C1 continuation, towing option, ground impedance and independent segment audit; electrical safety and topology not approved."
+  ],
+  "deferred_reaudit": {
+    "state": "PENDING",
+    "prior_head": "13e6f040b99323849e35020051089260ca3ae3ca"
+  }
+}
