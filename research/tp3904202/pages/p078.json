@@ -1,0 +1,142 @@
+{
+  "schema_version": 2,
+  "record_id": "TP3904202-P078-R0",
+  "document": {
+    "id": "TP3904202",
+    "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
+    "printed_page": 78,
+    "pdf_page_1_based": 80
+  },
+  "runtime_changes": false,
+  "vehicle_connection_approved": false,
+  "next": {
+    "printed_page": 79
+  },
+  "status": {
+    "image": "CONFIRMED",
+    "scope": "SHARED_BODY_FOGLIGHTS_EUROPEAN_PROFILE_CANDIDATE",
+    "page_capture_closed": true,
+    "page_audit_complete": false,
+    "topology_approved": false
+  },
+  "topic": "Foglights",
+  "source_locator": "Exact original SHA-256 matched; PDF p80 rendered at 3.5x, upper/lower/left 4x and switch/relay 8x crops inspected.",
+  "depicted_state": "3/5 low-beam position; both front and rear foglights on.",
+  "nets": [
+    {
+      "id": "FG01",
+      "path": "1/1 R to 15/1; R distribution branches to 3/1 terminal30 twice, 3/2:3 via 15/2, 2/37:1/30, 2/50:1/30 and 11/2 region. 3/1 15I BL-Y via 11/25 and 3/2:1/2 depicted; 3/2:4 Y-W via 16/1:6 to 2/37:2/86. 3/2:7 W to 2/37:3/87; 2/37:4/85 SB to 31/31; 2/37:5/87a Y to 3/5:56. Preserve source aliases and regional insets."
+    },
+    {
+      "id": "FG02",
+      "path": "3/5:30 R supply, :56 Y, :56a BL to 2/50:2/86; :56b Y-W to 3/2:5 and 7/75 low-beam input. 2/50:1/30 R from 15/1, :3/87 BL-W toward F17/F18 network, :4/85 SB to 31/31; :5/87a contact shown with no external lead. 7/75 low-beam outputs GN and GN-W to F19/F20 and off-page 10/70 and 10/66. BL-W to 10/68, R-W to 10/64. F17–F22 printed; no fuse amperages inferred."
+    },
+    {
+      "id": "FG03",
+      "path": "GR-R highlighted branch from 11/2 region through 11/7:1 to :2 then 2/2:1/30; 11/7:3 shown without attached wire in this view. Exact fuse/tap numbers in 11/2 require physical companion and p4/p5 comparison."
+    },
+    {
+      "id": "FG04",
+      "path": "2/2:2/86 GR from F22; :4/85 Y-R to 3/7:2. In depicted both-on position 3/7:2 switched to :3 SB, with :3 return via 3/59:3 reference/junction and 31/31 to 31/10. 2/2:1/30 GR-R to :3/87 W-SB closed; :5/87a shown open/no external lead. Switch is coil-return control, not direct front lamp load feed."
+    },
+    {
+      "id": "FG05",
+      "path": "2/2:3/87 W-SB shared output branches to C2:8 then 10/5:3, C3:13 then 10/6:3, and 3/7:6 with external W-SB jumper to :1. 10/5:4 SB via 31/2, 10/6:4 SB via 31/1. Both front lamp symbols highlighted; no current or resistance values."
+    },
+    {
+      "id": "FG06",
+      "path": "3/7:6 W-SB to :5 GR via upper closed contact in depicted mode; :1 and upper contact node feed two internal lamp symbols returning to :3 SB. :5 GR branches to 5/1 cluster 10/89 C:14, whose D:3 BN returns to 31/31, and C1:15 then rear foglamp supply. Sedan 10/53:6 and 10/46:6 GR, both :5 SB to 31/13. Estate 10/53 and 10/46 GR, separate SB returns 31/11 and 31/12; estate terminal numbers not printed in this view."
+    },
+    {
+      "id": "FG07",
+      "path": "C1:15 GR has dashed VO-W offshoot to D5:2; estate drawing also depicts dashed VO-W from right rear 10/46 area to D5:2. Preserve both drawn references, not two confirmed simultaneous conductors. 31/31 SB rail to 31/10; separate front/rear grounds as drawn."
+    }
+  ],
+  "market_insets": [
+    {
+      "markets": "S,N,DK,FIN,NL,B",
+      "finding": "3/2 alternate contact drawing includes labels 5,7,2,1,3,4; exact state matrix and fitted subvariant not established."
+    },
+    {
+      "markets": "GB",
+      "finding": "Separate 3/2 contact drawing with same printed terminal set; not interchangeable with main or Nordic inset without evidence."
+    }
+  ],
+  "terminal_labels": {
+    "2/2": {
+      "1/30": "GR-R",
+      "2/86": "GR",
+      "3/87": "W-SB",
+      "4/85": "Y-R",
+      "5/87a": "no external lead drawn"
+    },
+    "3/7": {
+      "1": "W-SB",
+      "2": "Y-R",
+      "3": "SB",
+      "5": "GR",
+      "6": "W-SB"
+    },
+    "2/37": {
+      "1/30": "R",
+      "2/86": "Y-W",
+      "3/87": "W",
+      "4/85": "SB",
+      "5/87a": "Y"
+    },
+    "2/50": {
+      "1/30": "R",
+      "2/86": "BL",
+      "3/87": "BL-W",
+      "4/85": "SB",
+      "5/87a": "no external lead drawn"
+    },
+    "C2": {
+      "8": "W-SB"
+    },
+    "C3": {
+      "13": "W-SB"
+    },
+    "C1": {
+      "15": "GR"
+    },
+    "D5": {
+      "2": "VO-W dashed"
+    },
+    "10/5": {
+      "3": "W-SB",
+      "4": "SB"
+    },
+    "10/6": {
+      "3": "W-SB",
+      "4": "SB"
+    },
+    "10/53 sedan": {
+      "5": "SB",
+      "6": "GR"
+    },
+    "10/46 sedan": {
+      "5": "SB",
+      "6": "GR"
+    },
+    "5/1": {
+      "C:14": "GR",
+      "D:3": "BN"
+    }
+  },
+  "diagnostic_implications": [
+    "Separate switched coil return, relay output, individual front lamp branches and downstream rear foglamp switch; dashboard indication is not proof of current through either lamp.",
+    "Documented both-on state only; no other switch state or rear-only behavior inferred.",
+    "Lighting load and main pump share a documented ground reference 31/10 via 31/31; not proof of same conductor, impedance, or stall causality.",
+    "Korean official-import European glass headlamp baseline retained; exact foglamp option, body and market subvariant not inferred."
+  ],
+  "unresolved_items": [
+    "3/7 full state matrix and 2/2/2/37/2/50 physical cavity orientation, suppression polarity, load ratings and timing.",
+    "11/2 exact fuse element/tap and 11/7 physical connector/terminal identity; p79/p4/p5 comparison.",
+    "C1:15, C2:8, C3:13, D5:2 physical continuity, sedan/estate fitment, actual lamp power and ground drops.",
+    "Independent exhaustive segment validation, bench and vehicle verification; no safe input approval."
+  ],
+  "deferred_reaudit": {
+    "pending": "NOT_YET_EXECUTED"
+  }
+}
