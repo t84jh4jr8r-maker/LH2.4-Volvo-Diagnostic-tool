@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "record_id": "TP3904202-P092-R0",
+  "record_id": "TP3904202-P092-R1",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -280,7 +280,17 @@
     "F15 lower2 vs3 physical tap, 2/4 all six actual socket aliases and relay timing/ratings; washer exact branch fitment, no safe connection.",
     "Index reconciliation of raw p89 3/2, independent exhaustive segment and actual physical/electrical validation."
   ],
-  "deferred_reaudit": {
+  "deferred_reaudit": [
+    {
+      "id": "P092-D01",
+      "source_page": 93,
+      "source_revision": "TP3904202-P093-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "p93 motor6/1 four-cavity connector illustration 1 Y,2 GR,3 GN-W,4 OR and C2:4 Y/5 GR/6 GN-W/7 OR corroborate p92 circuit; connector latch illustrated but no C identifier, separate SB or 31/16 label. Do not infer case-ground equivalence; fitted orientation, contact and dynamics unverified.",
+      "evidence_locator": "p93 6/1 and C2 panels; p92 O92-03,05"
+    }
+  ],
+  "deferred_reaudit_prior_summary": {
     "reviewed": 58,
     "automatic_candidates": 56,
     "supplemental": 2,
