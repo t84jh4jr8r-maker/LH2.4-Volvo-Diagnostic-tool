@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "record_id": "TP3904202-P109-R1",
+  "record_id": "TP3904202-P109-R2",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -19,7 +19,7 @@
     "page_audit_complete": false,
     "topology_approved": false,
     "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
-    "audit_limit": "Owner authorized continuation. R0 source snapshot passed unchanged original gate after all 86 reviews were recorded and 34 origin links verified. R1 includes later p110 evidence; current revision queue 87 remains separate and is not approved. Actual fitment, independent exhaustive topology and all electrical/physical validation remain unapproved.",
+    "audit_limit": "Prior source gate proof preserved; later source evidence updated this revision. Current-revision regression review not yet cleared. No physical or topology approval.",
     "prior_source_gate": {
       "workflow_run_id": 47156327984,
       "job_id": 144431237793,
@@ -257,6 +257,14 @@
       "outcome": "PARTIAL_EVIDENCE",
       "finding": "Two R branches from 15/1 to 3/1:30 and flasher 31/31-to-31/10 return corroborate functional context of p109 physical distribution, with separate buckle 31/9. No F4/F12 socket geometry, actual lead count, measured drop or ground tap continuity.",
       "evidence_locator": "printed p110 O110-01,02,05,07; original schematic rechecked"
+    },
+    {
+      "id": "P109-D02",
+      "source_page": 111,
+      "source_revision": "TP3904202-P111-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "Three selected R leads, dashed 15/1 locations and 31/31/31/10 locations corroborate distribution illustrations; no F4/F12 geometry or measured return.",
+      "evidence_locator": "printed p111 P111-B,C,D,I,K"
     }
   ],
   "deferred_reaudit_prior_summary": {

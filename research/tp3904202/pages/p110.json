@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "record_id": "TP3904202-P110-R0",
+  "record_id": "TP3904202-P110-R1",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -16,10 +16,10 @@
     "image": "CONFIRMED",
     "scope": "SEAT_BELT_REMINDER_FLASHER_DOCUMENT_PROFILE",
     "page_capture_closed": true,
-    "page_audit_complete": true,
+    "page_audit_complete": false,
     "topology_approved": false,
     "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
-    "audit_limit": "Document capture and mandatory source-page reviews passed unchanged original gate on fixed snapshot. Prior-revision cumulative reaudits remain open; actual equipment, independent exhaustive coverage, installed topology and physical/electrical validation remain unapproved. Earlier deferred_reaudit object is preserved as historical staging metadata, not current status.",
+    "audit_limit": "Prior source gate proof preserved; later source evidence updated this revision. Current-revision regression review not yet cleared. No physical or topology approval.",
     "final_source_gate": {
       "workflow_run_id": 47156327984,
       "job_id": 144431237793,
@@ -179,7 +179,33 @@
     "P110-D02 proposed: 3/6 (3/5) complete contact matrix, F9/F10 rail/socket geometry, 2/36 internal timing/load response, actual 10/78 lamp characteristics and connector orientation. Bench and exact part data required.",
     "P110-D03 proposed: 5/1 B:6/B:7, C9:1 BL-GN/GN, C29:3/:4, 3/44 contact state/resistance, 31/9/31/10 physical ground topology, installed harness and independent segment coverage. Quantify non-invasive loading and FMEA before vehicle connection."
   ],
-  "deferred_reaudit": {
+  "deferred_reaudit": [
+    {
+      "id": "P110-D01",
+      "source_page": 111,
+      "source_revision": "TP3904202-P111-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "Physical 2/36 and 10/78 labels corroborate general profile only; no fitted Korean module, timing or 2/5 proof.",
+      "evidence_locator": "printed p111 P111-A,B,E,J"
+    },
+    {
+      "id": "P110-D02",
+      "source_page": 111,
+      "source_revision": "TP3904202-P111-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "4/49 W,3/49a Y,2/31 SB,9 BL-GN,8 W,3 Y and F9/F10 positions corroborate p110; no internal matrix, physical taps or duty/load ratings.",
+      "evidence_locator": "printed p111 P111-B,E,G"
+    },
+    {
+      "id": "P110-D03",
+      "source_page": 111,
+      "source_revision": "TP3904202-P111-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "B:6 Y/B:7 BL-GN, C9:1 GN,BL-GN, C29:3 GN/4 SB, 3/44 leads and separate ground locations corroborate p110 physical branch; no polarity measurement or observer fault test.",
+      "evidence_locator": "printed p111 P111-A,F,H,I,J,D"
+    }
+  ],
+  "deferred_reaudit_prior_summary": {
     "reviewed": 0,
     "partial_evidence": 0,
     "no_new_evidence": 0,
