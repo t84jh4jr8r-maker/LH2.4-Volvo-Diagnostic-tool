@@ -16,10 +16,10 @@
     "image": "CONFIRMED",
     "scope": "BULB_MALFUNCTION_INDICATOR_SHARED_CHASSIS_DOCUMENT_PROFILE",
     "page_capture_closed": true,
-    "page_audit_complete": false,
+    "page_audit_complete": true,
     "topology_approved": false,
     "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
-    "audit_limit": "Source capture; original gate and mandatory origin reaudits pending. Actual hardware and electrical verification not approved."
+    "audit_limit": "Document capture and mandatory review completed. Actual equipment, physical/electrical validation, independent exhaustive coverage and installed topology remain unapproved."
   },
   "topic": "Bulb malfunction indicator",
   "source_locator": "Original PDF SHA and 173 pages verified; printed104/PDF106/fitz105,596x842pt; full 3x and 7x crops (145,205,470,460),(200,310,330,450),(65,525,510,720).",
@@ -163,5 +163,24 @@
     "7/75 3/4/5 internal branch function, upper/lower graphic discrepancy, exact part number and market/option mapping; next physical page.",
     "Warning output electrical behavior, winding construction, threshold/timing, bulb wattage, LED compatibility, failure discrimination and safe input loading.",
     "31/31 and2/4 shared ground physical geometry and impedance, 5/1 connector viewing side and actual continuity; independent exhaustive topology audit."
-  ]
+  ],
+  "deferred_reaudit": {
+    "reviewed": 58,
+    "automatic_candidates": 58,
+    "partial_evidence": 17,
+    "conflict": 1,
+    "no_new_evidence": 40,
+    "new_items": 4,
+    "ledger_commit": "1fa1db1b2222bdea7235d8d71577184b7a71aee0",
+    "pending": 0,
+    "gate_execution": "Original Python self-test (6 assertions) and 104 --check passed on exact checkout. Prior 266 entries and 4407 reviews retained, 18 origin links verified, prior p103 baseline gate passed. Separate cumulative queue 3216 candidates across 75 pages. Deep audit structural assertions passed.",
+    "gate_execution_evidence": {
+      "checkout_commit": "1fa1db1b2222bdea7235d8d71577184b7a71aee0",
+      "workflow_run_id": 47132617548,
+      "job_id": 144346124755,
+      "result": "success",
+      "url": "https://github.com/t84jh4jr8r-maker/LH2.4-Volvo-Diagnostic-tool/actions/runs/47132617548/job/144346124755",
+      "ledger_blob": "b12111217a4f6c1d2dfe1b6f0caea09100258d86"
+    }
+  }
 }
