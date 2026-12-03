@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "record_id": "TP3904202-P072-R0",
+  "record_id": "TP3904202-P072-R1",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -198,7 +198,25 @@
     "C144:1 p70 downstream traced; 5/1C:1 continuation remains open.",
     "p73 physical corroboration and three source-label discrepancies P073-X01–X03: see p073.json; timer operation still not established."
   ],
-  "deferred_reaudit": {
+  "deferred_reaudit": [
+    {
+      "id": "P072-D02",
+      "source_page": 100,
+      "source_revision": "TP3904202-P100-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "p100 O100-04 four paired door contacts3/31–34 and unnumbered grounds; C3:30 BN-SB to BL-SB split, 3/33 BN-SB. No ECC alternate or installed contact state proof.",
+      "evidence_locator": "p100 O100-01–08 and enlarged original; P072-D02 comparison"
+    },
+    {
+      "id": "P072-D03",
+      "source_page": 100,
+      "source_revision": "TP3904202-P100-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "p100 F5 preparation feed and rear ground references corroborate separate documentary supply/ground groups, not interior-lamp current or shared primer-pump conductor.",
+      "evidence_locator": "p100 O100-01–08 and enlarged original; P072-D03 comparison"
+    }
+  ],
+  "deferred_reaudit_prior_summary": {
     "reviewed": 47,
     "partial_evidence": 10,
     "no_new_evidence": 37,
