@@ -213,5 +213,219 @@
     "K output behavior, current imbalance thresholds, winding physical identity and safe input design; actual part/bench",
     "Cluster D:4/C:15 and shared ground 2/4/31/31/31/10 actual geometry/loaded drop; p105/107/109/114/115"
   ],
-  "notes": "The raw page record remains R0 to preserve already-written origin review links; this separate supplement explicitly distinguishes confirmed source observations, preliminary lookahead, and engineering hypotheses."
+  "notes": "The raw page record remains R0 to preserve already-written origin review links; this separate supplement explicitly distinguishes confirmed source observations, preliminary lookahead, and engineering hypotheses.",
+  "observability_analysis": {
+    "status": "CALCULATED_IDEALIZED_TOPOLOGY_ONLY",
+    "source": "TP3904202 printed104 upper circuit, magnified internal contact and lower legend; no fitted module tested.",
+    "definitions": {
+      "D": "cluster 5/1 D:4 voltage at warning lamp supply",
+      "K": "5/1 C:15 or 7/75:1 K voltage (assume continuity only for ideal model; measure separately if investigating wire fault)",
+      "G": "7/75:8 local return voltage",
+      "reference": "All measurements must use one defined reference or validated isolated differential method; no assumption of equipotential chassis.",
+      "lamp_drop": "V_D - V_K",
+      "contact_path_drop": "V_K - V_G",
+      "loop_drop": "V_D - V_G = (V_D - V_K) + (V_K - V_G) under same-node ideal model"
+    },
+    "conditional_states": [
+      {
+        "id": "S0",
+        "conditions": "15R supply absent or not validated",
+        "observable": "Lamp off, K may be low/floating",
+        "result": "NOT_EVALUABLE",
+        "explanation": "Cannot distinguish healthy monitor from failed supply, key off, contact open, or indicator fault."
+      },
+      {
+        "id": "S1",
+        "conditions": "Validated supply, indicator and conductor intact, local ground valid, contact open",
+        "observable": "K approximately follows D via intact filament with negligible input loading; lamp voltage near zero",
+        "result": "WARNING_NOT_ASSERTED",
+        "explanation": "Not proof all monitored bulbs function; circuits may be off or faults symmetric."
+      },
+      {
+        "id": "S2",
+        "conditions": "Validated supply and ground, intact lamp/conductor, closed contact",
+        "observable": "K approaches G, lamp voltage approaches supply-to-local-ground difference",
+        "result": "WARNING_ASSERTED",
+        "explanation": "Aggregate warning only; may be bulb imbalance, incorrect bulb loading, variant-specific startup test, monitor defect or wiring short."
+      },
+      {
+        "id": "S3",
+        "conditions": "Supply valid; lamp visibly dark; measured D-K appreciable",
+        "observable": "Potential open/high-resistance indicator or path, inadequate lamp current, sensor/reference error",
+        "result": "INDICATOR_PATH_SUSPECT",
+        "explanation": "Voltage across a failed-open filament is possible; voltage is not proof of emitted light or lamp current."
+      },
+      {
+        "id": "S4",
+        "conditions": "Supply valid; K low; local ground raised relative to reference",
+        "observable": "Reduced warning-lamp headroom or ground path drop",
+        "result": "RETURN_PATH_SUSPECT",
+        "explanation": "Do not convert into pump fault or engine-stall diagnosis without synchronized loaded ground evidence."
+      },
+      {
+        "id": "S5",
+        "conditions": "Cluster C:15 and module pin1 disagree on same-reference synchronized measurement",
+        "observable": "Potential wiring/connector drop or open, measurement/reference issue",
+        "result": "K_LINE_SUSPECT",
+        "explanation": "Cannot assume those two observation sites are always one equipotential node; compare only with validated measurement method."
+      },
+      {
+        "id": "S6",
+        "conditions": "Warning absent while commanded paired lamps both dark",
+        "observable": "Potential loss of common upstream feed or symmetric load failure",
+        "result": "FALSE_NEGATIVE_POSSIBLE",
+        "explanation": "Actual symmetric-fault sensitivity is not established; direct lamp/current evidence needed."
+      },
+      {
+        "id": "S7",
+        "conditions": "Warning asserted with brake pedal released immediately after ignition on",
+        "observable": "May be normal for p108 brake-monitor profile",
+        "result": "PROFILE_REQUIRED",
+        "explanation": "p108 explicitly says warning extinguishes on pedal press if fault-free; not a universal p104 state machine."
+      }
+    ],
+    "limits": "Qualitative near/high/low conditions are not numeric firmware thresholds. Filament nonlinearity, cold inrush, contact topology, sensor loading and output leakage unverified. No output pull-up/down, injection or connection permission.",
+    "measurement_dependency_matrix": [
+      {
+        "question": "Is warning commanded?",
+        "minimum_evidence": [
+          "verified profile",
+          "D:4 supply",
+          "C:15/K",
+          "8 reference",
+          "known indicator path"
+        ],
+        "not_sufficient": [
+          "K absolute voltage alone",
+          "warning lamp dark alone"
+        ]
+      },
+      {
+        "question": "Which load failed?",
+        "minimum_evidence": [
+          "active light command per group",
+          "left/right branch current or direct optical observation",
+          "verified lamp loads",
+          "branch feed and return validity"
+        ],
+        "not_sufficient": [
+          "K alone",
+          "arbitrary nominal bulb wattage",
+          "assuming trailer monitored"
+        ]
+      },
+      {
+        "question": "Is monitor series path defective?",
+        "minimum_evidence": [
+          "input/output voltages at actual paired branch",
+          "load current",
+          "verified input supply and downstream lamp/return",
+          "exact module profile"
+        ],
+        "not_sufficient": [
+          "absence of warning",
+          "zero current without verifying feed and load"
+        ]
+      },
+      {
+        "question": "Is shared return degraded?",
+        "minimum_evidence": [
+          "loaded potential difference of verified 31/31 to31/10 and battery negative",
+          "synchronized relevant load activity",
+          "module local return and pump return independently measured"
+        ],
+        "not_sufficient": [
+          "shared document ground ID",
+          "coincident symptoms"
+        ]
+      }
+    ],
+    "series_path_failure": "Every depicted winding-like symbol is in a load conduction path; a series discontinuity or excess resistance in the module or its connector could disable or dim a lamp. Thus 7/75 can be a candidate cause of a lamp symptom, not merely a reporter. Actual failure location remains unverified. Treat pin9→10/11,6→2/7,14→12,15→13 separately, and do not energize unassigned3/4/5.",
+    "idealized_differential_model": {
+      "equation": "Delta_MMF = N_L*I_L - N_R*I_R",
+      "prerequisites": "Opposing magnetic polarity, appropriate paired windings, verified module hardware. Neither turns nor polarity nor exact threshold is established by p104. Symmetric fault cancellation is conditional, not an OEM guarantee.",
+      "asymmetric_tail": "14→12 and15→13 have distinct feeds F22 and F21; loss of one fuse may change balance independently of an actual bulb failure.",
+      "non_identifiability": "One aggregate K observation cannot uniquely invert multiple branch states. No firmware rule shall emit a specific bulb identity based solely on K."
+    },
+    "electrical_input_requirements": {
+      "channels": [
+        "D:4",
+        "cluster C:15",
+        "module K/1",
+        "module8",
+        "branch current observation candidates"
+      ],
+      "required_per_channel": [
+        "verified fitted pin and profile",
+        "normal voltage range",
+        "transient min/max",
+        "minimum input impedance",
+        "maximum leakage current",
+        "input capacitance",
+        "accuracy budget",
+        "filtering/bandwidth",
+        "unpowered behavior",
+        "fault behavior",
+        "validated ground/isolation topology"
+      ],
+      "status": "UNVERIFIED; numerical values intentionally absent",
+      "safety": "No series insertion, shunt, active drive, power borrowing from lamp circuit, or connection until electrical design/bench/FMEA and vehicle-specific wiring approval."
+    }
+  },
+  "additional_source_notes": [
+    {
+      "page": 104,
+      "region": "upper circuit and caption",
+      "finding": "Red trace terminates at left contact member; separated central members are visible. Do not label the pictured state as an asserted warning solely from red trace; caption gives general functional statement."
+    },
+    {
+      "page": 104,
+      "region": "lower connector legend",
+      "finding": "Pin8 explicitly described as ground for indicator lamp, not a generic load return for all headlamp/brake/tail branches. Preserve separate load grounds in other pages."
+    },
+    {
+      "page": 104,
+      "region": "lower legend6",
+      "finding": "56b Y-W from turn signal/high-low beam switch (and automatic low beam Netherlands and Belgium). Do not generalize this national qualifier to actual Korean car."
+    },
+    {
+      "page": 106,
+      "region": "lower legend5 and10, dashed C1:18",
+      "finding": "USA/CDN high-level lamp output 5/S Y-SB; EU/OS extra brake lamp supplied via left output10 and dashed left branch to C1:18. The generic upper winding diagram must not be used to override variant-specific function."
+    },
+    {
+      "page": 108,
+      "region": "caption and lower legend5",
+      "finding": "5/S BL-R fuse-protected 15-rail input. Ignition ON warning lit, pedal press extinguishes warning if fault-free; actual time threshold and latching/reset behavior unspecified."
+    }
+  ],
+  "additional_bench_acceptance": {
+    "status": "NOT_EXECUTED",
+    "test_cases": [
+      "key-off / supply unavailable",
+      "supply on, each monitored group individually off/healthy",
+      "single branch open for left and right separately",
+      "both branches open",
+      "one upstream fuse absent (tail groups only with verified wiring)",
+      "downstream high resistance",
+      "module series path resistance",
+      "indicator lamp open",
+      "warning wire open and short as isolated bench faults",
+      "local return high resistance",
+      "combined groups simultaneously active",
+      "verified profile-specific startup/brake test",
+      "supply and temperature sweep within verified ratings"
+    ],
+    "record_each": [
+      "exact part number and variant",
+      "fixture wiring revision",
+      "verified source and load ratings",
+      "D/K/G voltage and branch currents synchronized",
+      "actual indicator optical state",
+      "transition latency and hysteresis if observed",
+      "repeatability, measurement uncertainty",
+      "pass criterion derived from evidence, not assumed"
+    ],
+    "approval": "No test executed; use of numerical thresholds or classifier activation blocked."
+  }
 }
