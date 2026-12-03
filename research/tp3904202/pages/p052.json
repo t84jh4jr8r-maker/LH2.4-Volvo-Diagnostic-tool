@@ -1,0 +1,160 @@
+{
+  "schema_version": 2,
+  "record_id": "TP3904202-P052-R0",
+  "document": {
+    "id": "TP3904202",
+    "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
+    "printed_page": 52,
+    "pdf_page_1_based": 54
+  },
+  "runtime_changes": false,
+  "vehicle_connection_approved": false,
+  "next": {
+    "printed_page": 53
+  },
+  "status": {
+    "image": "CONFIRMED",
+    "scope": "GREAT_BRITAIN_DIM_DIP_COMPARISON_ONLY",
+    "page_capture_closed": false,
+    "page_audit_complete": false,
+    "topology_approved": false,
+    "target": "UNVERIFIED_MARKET_FITMENT"
+  },
+  "topic": "Reduced intensity low beam (DIM-DIP), Great Britain",
+  "source_locator": "Original SHA-256 verified; PDF physical 54; full page and central enlarged crop",
+  "components": [
+    "1/1",
+    "15/1",
+    "3/1",
+    "3/2",
+    "2/3",
+    "3/5",
+    "7/75",
+    "11/19",
+    "11/20",
+    "C2",
+    "C3",
+    "10/70",
+    "10/66",
+    "31/1",
+    "31/2",
+    "31/10"
+  ],
+  "circuits": [
+    {
+      "id": "DD01",
+      "topic": "Battery and ignition supply",
+      "traces": [
+        "1/1 positive R → 15/1",
+        "1/1 negative → ground symbol (unnumbered)",
+        "15/1 R → 3/1:30 lead A",
+        "15/1 R → 3/1:30 lead B",
+        "3/1:15I BL-Y → 3/2:1"
+      ],
+      "note": "Highlighted ignition position II, no full switch state matrix.",
+      "source": {
+        "printed_page": 52,
+        "region": "Battery and ignition supply"
+      },
+      "runtime_enabled": false
+    },
+    {
+      "id": "DD02",
+      "topic": "Light switch and regulator inputs",
+      "traces": [
+        "3/2:1 BL-Y → 3/1:15I",
+        "3/2:2 BL → 2/3:3 (15I)",
+        "3/2:4 Y → 2/3:6 (56)"
+      ],
+      "note": "Switch position 0 depicted; highlighted internal 1–2 path, 4 lead not highlighted. 3 and 7 drawn but no external leads in this function-specific view. Do not infer empty cavities or full switch contact truth table.",
+      "source": {
+        "printed_page": 52,
+        "region": "Light switch and regulator inputs"
+      },
+      "runtime_enabled": false
+    },
+    {
+      "id": "DD03",
+      "topic": "Regulator output and return",
+      "traces": [
+        "2/3:7 (56b) Y-W → junction at 3/5:56b",
+        "3/5:56b Y-W → 7/75:6 (56B)",
+        "2/3:1 (31) SB → ground eyelet → 31/10"
+      ],
+      "note": "Two Y-W leads at stalk 56b corroborated by p53. Transistor symbol inside 2/3 is functional illustration; internal design, reverse-feed protection and current rating unknown.",
+      "source": {
+        "printed_page": 52,
+        "region": "Regulator output and return"
+      },
+      "runtime_enabled": false
+    },
+    {
+      "id": "DD04",
+      "topic": "Left lamp path",
+      "traces": [
+        "7/75:6 common feed → left winding → 7/75:2",
+        "7/75:2 GN → 11/19 → C2:3 → 10/70:2",
+        "10/70:4 SB → ground eyelet → 31/2"
+      ],
+      "note": "Monitor and fuse shown as adjacent assembly; no fuse rating or winding threshold here.",
+      "source": {
+        "printed_page": 52,
+        "region": "Left lamp path"
+      },
+      "runtime_enabled": false
+    },
+    {
+      "id": "DD05",
+      "topic": "Right lamp path",
+      "traces": [
+        "7/75:6 common feed → right winding → 7/75:7",
+        "7/75:7 GN-W → 11/20 → C3:2 → 10/66:2",
+        "10/66:4 SB → ground eyelet → 31/1"
+      ],
+      "note": "Do not infer common physical return conductor.",
+      "source": {
+        "printed_page": 52,
+        "region": "Right lamp path"
+      },
+      "runtime_enabled": false
+    }
+  ],
+  "regulator_aliases": {
+    "1": {
+      "designation": "31",
+      "color": "SB"
+    },
+    "3": {
+      "designation": "15I",
+      "color": "BL"
+    },
+    "6": {
+      "designation": "56",
+      "color": "Y"
+    },
+    "7": {
+      "designation": "56b",
+      "color": "Y-W"
+    }
+  },
+  "document_logic": {
+    "activation_row": {
+      "signal_15": 1,
+      "signal_56": 0,
+      "output": "reduced intensity low beam activated"
+    },
+    "source": "upper printed table; heading 15 (not 15I), schematic terminal 3 labeled 15I",
+    "other_combinations": "not specified",
+    "voltage_thresholds": "not specified",
+    "switch_positions": "ignition II and light switch 0 pictured"
+  },
+  "regional_differences": [
+    "p50 full UK high/low diagram and p52 function-specific DIM-DIP diagram have differing switch terminal 4 lead color/endpoint (p50 Y-W to 2/37:86; p52 Y to 2/3:6). Preserve separate drawing context, do not merge or claim simultaneous fitment.",
+    "p52 adds regulator 2/3 and switch terminal 2 BL; no 2/37,2/50 or F25 depicted; absence is not proof of absent equipment."
+  ],
+  "unresolved_items": [
+    "UK market DIM-DIP fitment and coexistence with p50; target Korea fitment unverified.",
+    "Full contact matrix, regulator part number, circuit, output duty/voltage/current, reverse-feed behavior and safe measurement.",
+    "Physical fuse/connector orientation, continuity, impedance and independent exhaustive segment audit."
+  ]
+}
