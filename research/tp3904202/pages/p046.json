@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "record_id": "TP3904202-P046-R0",
+  "record_id": "TP3904202-P046-R1",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -76,11 +76,11 @@
       "id": "L02",
       "topic": "Ignition and headlamp switch",
       "traces": [
-        "3/1:15I BL-Y → 11/25:1 side → 3/2:1 BL-Y",
+        "3/1:15I BL-Y → J_15I → 3/2:1 BL-Y; J_15I → 11/25:1 (same side tap; lower side no external lead drawn in p46)",
         "3/2:7 W → 2/37:87",
         "3/2:4 Y-W → 16/1:6 → 2/37:86"
       ],
-      "note": "p46 depicts 16/1:6 as an intermediate box with both Y-W leads, not internal state specification. F25 depicted; exact fuse form, market variants and switch contact matrix not determined.",
+      "note": "p46 depicts 16/1:6 as an intermediate box with both Y-W leads, not internal state specification. F25 depicted; exact fuse form, market variants and switch contact matrix not determined. R1: p46 enlarged source confirms same-side tap; not a series fuse. p48 F25:2 regional GR-R branch not imported into p46.",
       "source": {
         "printed_page": 46,
         "region": "Ignition and headlamp switch"
@@ -147,7 +147,7 @@
         "11/17 lower-side region BL-W → 5/1:C18 → 10/85",
         "10/85 other side → 5/1:D3 BN → 31/31"
       ],
-      "note": "The p46 F17/F18 junction and F17 terminal 2/3 labels are very compact; assignment of indicator to fused or feed side needs independent pixel trace; do not promote this chain to executable graph.",
+      "note": "The p46 F17/F18 junction and F17 terminal 2/3 labels are very compact; assignment of indicator to fused or feed side needs independent pixel trace; do not promote this chain to executable graph. R1: p46 enlarged source independently shows indicator lead joins lower F17 drawn conductor; upper shared feed separate. Exact socket alias and installed continuity remain open.",
       "source": {
         "printed_page": 46,
         "region": "High beam branches"
@@ -225,5 +225,79 @@
     "Independent segment-to-pixel coverage including compact fuse17/18 and indicator branch; exact F25 orientation and 3/2/3/5 contact matrices.",
     "Actual relay/lamps ratings, current, voltage drop, bulb monitor sensitivity and installed market variant.",
     "No physical common return impedance inferred for pressure switches and lighting. No runtime or vehicle approval."
+  ],
+  "deferred_reaudit": [
+    {
+      "id": "P046-D01",
+      "source_page": 48,
+      "source_revision": "TP3904202-P048-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "Reinspection p46 shows F25:1 same BL-Y node as 3/1:15I and 3/2:1, no lower-side external lead shown. p48 adds F25:2 GR-R to 3/2:2; distinct regional branch, not series fuse on pin1. p48 caption confirms automatic mode. Switch full contact matrices remain open.",
+      "evidence_locator": "N48-02,N48-03; p46 left crop"
+    },
+    {
+      "id": "P046-D01",
+      "source_page": 49,
+      "source_revision": "TP3904202-P049-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "p49 shows regional pin2 GR-R and two Y-W wires at pin5; p47 depicts only 1,3,4,7. Omission in p47 not proof of physical empty cavity.",
+      "evidence_locator": "3/2 physical panel"
+    },
+    {
+      "id": "P046-D02",
+      "source_page": 48,
+      "source_revision": "TP3904202-P048-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "Both sheets show upper F17/F18 feed and indicator lead tied to lower drawn F17 conductor, separate from feed. Exact 2/3 physical fuse socket aliases and continuity remain open.",
+      "evidence_locator": "p48 enlarged F17/F18; independently re-opened p46 F17 crop"
+    },
+    {
+      "id": "P046-D03",
+      "source_page": 48,
+      "source_revision": "TP3904202-P048-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "Same 2/37 and 2/50 depicted contacts; no physical timing, rating or 87a cavity population.",
+      "evidence_locator": "N48-03,N48-04"
+    },
+    {
+      "id": "P046-D03",
+      "source_page": 49,
+      "source_revision": "TP3904202-P049-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "Terminal aliases match p47; actual ratings not supplied.",
+      "evidence_locator": "distribution panel"
+    },
+    {
+      "id": "P046-D04",
+      "source_page": 48,
+      "source_revision": "TP3904202-P048-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "7/75 two sensing winding paths and F19/20 confirmed for regional profile. No sensitivity or rated load.",
+      "evidence_locator": "N48-06"
+    },
+    {
+      "id": "P046-D05",
+      "source_page": 48,
+      "source_revision": "TP3904202-P048-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "31/1 right and 31/2 left lamp returns; 31/31→31/10 for relay/indicator returns repeated. No measured common conductor impedance.",
+      "evidence_locator": "N48-07"
+    }
+  ],
+  "corrections_R1": [
+    {
+      "id": "P046-R1-C01",
+      "prior": "L02 chain could imply F25 series feed",
+      "corrected": "F25:1 is same node as 15I and switch1",
+      "evidence": "p46 enlarged left crop and p48 enlarged switch region",
+      "runtime_enabled": false
+    },
+    {
+      "id": "P046-R1-C02",
+      "prior": "indicator side uncertain",
+      "corrected": "lower F17 drawn conductor; socket aliases pending",
+      "evidence": "p46 enlarged F17 and p48 enlarged fuse region",
+      "runtime_enabled": false
+    }
   ]
 }
