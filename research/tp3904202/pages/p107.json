@@ -16,10 +16,26 @@
     "image": "CONFIRMED",
     "scope": "EXTRA_BRAKE_LIGHT_BULB_MONITOR_PHYSICAL_ILLUSTRATIONS",
     "page_capture_closed": true,
-    "page_audit_complete": false,
+    "page_audit_complete": true,
     "topology_approved": false,
     "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
-    "audit_limit": "Later evidence/revalidation updates require current-revision gate; earlier proof preserved. No physical or installed topology approval."
+    "audit_limit": "Original source and current revision regression gates passed; no physical/electrical, independent exhaustive coverage or installed topology approval. Earlier global regression tracked separately.",
+    "final_revision_gate": {
+      "source_revision": "TP3904202-P107-R4",
+      "checkout_commit": "27d0462d85dae8b37b1fd2c5bde0dadf493f335b",
+      "ledger_blob": "7ae8b5bb818b8f7b7bb125b1db9f637c6b21b16d",
+      "gate_blob": "bd6662a6b9981314161321bb96382b3c562e2af2",
+      "workflow_run_id": 47164570898,
+      "pending_reviews": 0,
+      "prior_source_gate_commit": "38b0a20bc71d8c389295f624347bd1dfc5aa3cc4",
+      "source_fingerprint": "3af79006c2ea8c6b741efde330f9a6cba0033fedc0da8c2c723cc50b5ccd3ccb",
+      "reviewed": 76,
+      "origin_review_commit": "09c8f2585e6b896346c865f02906f6d6abe01c56",
+      "counts": {
+        "PARTIAL_EVIDENCE": 29,
+        "NO_NEW_EVIDENCE": 47
+      }
+    }
   },
   "topic": "Bulb malfunction indicator for cars with extra brake light — physical illustrations",
   "source_locator": "Original PDF SHA and 173 pages verified; printed107/PDF109/fitz108,596x842pt. Full 3x; 7x crops (48,50,177,245),(188,52,428,245),(440,50,576,245),(48,480,282,800),(290,657,575,800).",
