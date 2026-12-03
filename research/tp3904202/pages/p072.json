@@ -1,0 +1,194 @@
+{
+  "schema_version": 2,
+  "record_id": "TP3904202-P072-R0",
+  "document": {
+    "id": "TP3904202",
+    "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
+    "printed_page": 72,
+    "pdf_page_1_based": 74
+  },
+  "runtime_changes": false,
+  "vehicle_connection_approved": false,
+  "next": {
+    "printed_page": 73
+  },
+  "status": {
+    "image": "CONFIRMED",
+    "scope": "SHARED_BODY_INTERIOR_LIGHTING",
+    "page_capture_closed": true,
+    "page_audit_complete": false,
+    "topology_approved": false,
+    "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED"
+  },
+  "topic": "Interior lighting",
+  "source_locator": "Original PDF hash verified; physical p74 full 210 dpi render and 5x upper/lower crops; caption Doors shut, all lights off.",
+  "components": [
+    "1/1",
+    "15/1",
+    "11/2",
+    "11/5",
+    "3/31",
+    "3/32",
+    "3/33",
+    "3/34",
+    "10/30",
+    "10/31",
+    "10/32",
+    "10/33",
+    "10/22",
+    "C1",
+    "C2",
+    "C3",
+    "C21",
+    "C72",
+    "C73",
+    "C74",
+    "C75",
+    "C143",
+    "C144",
+    "C149",
+    "C150",
+    "31/13",
+    "31/11"
+  ],
+  "nets": [
+    {
+      "id": "IL01",
+      "path": "1/1 positive R → 15/1 R → common input bridge 11/2:1 and 11/5 → F5 protected output branches marked 3 and 4. No F2 series protection."
+    },
+    {
+      "id": "IL02",
+      "path": "11/5:4 GN-R → splice → C144:1 GN-R → C72:1 → R → 10/30; same splice → C143:1 GN-R → C73:1 → R → 10/31; same splice → C3:29 GN-R → C149:3 GN-R → C75:1 R → 10/33."
+    },
+    {
+      "id": "IL03",
+      "path": "11/5:3 GN-R → C1:29 GN-R → C150:3 GN-R → C74:1 R → 10/32; C1:29 also branches via GN-R splice and direct GN-R line to C21:2 → 10/22:4 (30). Preserve drawn redundant branches; no extra load inferred."
+    },
+    {
+      "id": "IL04",
+      "path": "10/30 R → C72:2 W-SB → C144:2 branch to C2:35 W-SB → 3/31 warning contact; other C144:2 W-SB branch → C1:13 → C21:1 → 10/22:2 (TK). ECC labeled alternate path bypasses unnamed inline symbol, both converge at 10/22:2; do not infer unnamed part ID/function."
+    },
+    {
+      "id": "IL05",
+      "path": "10/31 R → C73:2 W-SB → C143:2 → C3:31 W-SB → 3/32 warning contact; switch-side alternatives W-SB (BL-SB)."
+    },
+    {
+      "id": "IL06",
+      "path": "10/32 R → C74:2 W-SB → C150:4 → 3/33 warning contact; switch-side BL-SB (W-SB)."
+    },
+    {
+      "id": "IL07",
+      "path": "10/33 R → C75:2 W-SB (BL-SB) → C149:4 BL-SB → 3/34 warning contact."
+    },
+    {
+      "id": "IL08",
+      "path": "3/31 other contact BN-SB → C2:34 → branches to C1:30 and C3:30. C1:30 BN-SB joins 3/33 other contact and C21:4 BN-SB → SB → 10/22:3 (T). C3:30 connects 3/32 other contact BL-SB (BN-SB) (W-SB) and 3/34 other contact (BN-SB) BL-SB (W-SB). No short inferred at nonjunction crossings."
+    },
+    {
+      "id": "IL09",
+      "path": "10/22:1 (31B) BN (SB) → C21:3 SB → splice → SB → 31/13 or 31/11 as printed; body/fitment mapping requires cross-reference."
+    },
+    {
+      "id": "IL10",
+      "path": "3/31,3/32,3/33,3/34 each drawn with two open contacts linked to a shared local ground symbol in doors-shut state. No numbered door-switch ground attachment printed; preserve distinct contacts and switch grounds."
+    }
+  ],
+  "assembly_10_22": {
+    "pins": {
+      "1": "31B",
+      "2": "TK",
+      "3": "T",
+      "4": "30"
+    },
+    "internal": "Two outer lamp symbols, central resistive-looking lamp/load symbol and three switch blades, plus electronic block connected to TK as drawn; functional timing, internal pin logic, mode positions and actual component type/rating not established by this off-state schematic. Do not flatten electronic block into ground or hardwire T and TK."
+  },
+  "terminal_labels": {
+    "C1": {
+      "13": "W-SB",
+      "29": "GN-R",
+      "30": "BN-SB"
+    },
+    "C2": {
+      "34": "BN-SB",
+      "35": "W-SB"
+    },
+    "C3": {
+      "29": "GN-R",
+      "30": "BN-SB with switch-side variants",
+      "31": "W-SB"
+    },
+    "C21": {
+      "1": "W-SB",
+      "2": "GN-R",
+      "3": "SB / BN (SB)",
+      "4": "BN-SB / SB"
+    },
+    "C72": {
+      "1": "GN-R / R",
+      "2": "W-SB / R"
+    },
+    "C73": {
+      "1": "GN-R / R",
+      "2": "W-SB / R"
+    },
+    "C74": {
+      "1": "GN-R / R",
+      "2": "W-SB / R"
+    },
+    "C75": {
+      "1": "GN-R / R",
+      "2": "W-SB (BL-SB) / R"
+    },
+    "C143": {
+      "1": "GN-R",
+      "2": "W-SB"
+    },
+    "C144": {
+      "1": "GN-R",
+      "2": "W-SB"
+    },
+    "C149": {
+      "3": "GN-R",
+      "4": "BL-SB / W-SB (BL-SB)"
+    },
+    "C150": {
+      "3": "GN-R",
+      "4": "W-SB"
+    }
+  },
+  "cross_references": [
+    {
+      "page": 70,
+      "finding": "C144:1 GN-R downstream warning lamp 10/30 via C72:1 now documented, with separate C144:2 switched return. F5 common protected supply; 5/1C:1 off-page endpoint remains unresolved."
+    },
+    {
+      "page": 9,
+      "finding": "C1:13/29/30 listed functions and colors corroborated; not evidence for other C1 paths."
+    },
+    {
+      "page": 12,
+      "finding": "C3:29/30/31 door lighting and switch assignments corroborated, preserve colors/variants."
+    },
+    {
+      "page": 18,
+      "finding": "C143/C144:1/2, C149/C150:3/4 door warning-light functions corroborated, variant differences preserved."
+    },
+    {
+      "page": 21,
+      "finding": "31/13 rear ground includes LH primer pump and interior lighting; p20/22 show 31/11 alternative. Shared endpoint not shared conductor proof."
+    }
+  ],
+  "diagnostic_implications": [
+    "F5 battery-fed interior lights and door switches are separate from ignition/fuel supply fuses; persistent key-off load is candidate only. Door-switch open failure and ground short have different symptoms.",
+    "The 10/22 assembly has separate driver-door TK and other/common T inputs plus constant terminal 30; avoid conflating return states with sensor ground or ECU logic. Diagram only shows doors shut, lights off; p73 or following operating-state drawings required.",
+    "Rear 31/13 or 31/11 reference also appears on LH tank primer pump return, unlike 31/10 main pump. Ground defect common-cause candidate only; measure actual loaded drop and pump operation independently before claiming stall.",
+    "No voltage threshold, current, timing, fuse rating, connector fitment, unsafe fault injection or runtime approval."
+  ],
+  "unresolved_items": [
+    "10/22 internal switch modes, electronic block/central load identity, timing and T/TK state behavior; compare subsequent operating-state drawings.",
+    "ECC alternate path unnamed inline symbol and option selection, switch color variants and physical grounds.",
+    "F5 installed load/ratings, parasitic draw and actual ground impedance; rear body variant and primer-pump correlation.",
+    "C144:1 p70 downstream traced; 5/1C:1 continuation remains open."
+  ],
+  "deferred_reaudit": "Pending gate."
+}
