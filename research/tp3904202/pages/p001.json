@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "record_id": "TP3904202-P001-R2",
+  "record_id": "TP3904202-P001-R3",
   "date": "2026-12-03",
   "target": {
     "vehicle": "1994 Volvo 940 GL",
@@ -693,5 +693,15 @@
     "method": "visible image and embedded text compared to 82 registered section starts; cover and warnings inspected",
     "result": "CONFIRMED",
     "circuit_edges_extracted": 0
-  }
+  },
+  "deferred_reaudit": [
+    {
+      "id": "P001-D02",
+      "source_page": 106,
+      "source_revision": "TP3904202-P106-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "p106 explicitly distinguishes USA/CDN extra brake output5/S versus EU/OS shared output10/54L; source profiles confirmed, actual Korean equipment not proven.",
+      "evidence_locator": "printed p106 upper schematic and lower 7/75 legend; P001-D02 comparison"
+    }
+  ]
 }
