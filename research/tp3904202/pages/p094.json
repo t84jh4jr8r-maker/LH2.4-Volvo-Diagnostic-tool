@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "record_id": "TP3904202-P094-R0",
+  "record_id": "TP3904202-P094-R1",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -225,7 +225,33 @@
     "31/63 switch ground location and rear C25:2/C22:6 actual continuity, F14 physical output4 and ratings beyond fuse, relay delay and motor park/braking/transients.",
     "Actual estate/market/engine fitment; no physical or electrical safety approval."
   ],
-  "deferred_reaudit": {
+  "deferred_reaudit": [
+    {
+      "id": "P094-D01",
+      "source_page": 95,
+      "source_revision": "TP3904202-P095-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "p95 separate C2:33 BL-Y and C3:5 BL-Y physical illustrations plus6/30 BL-Y/SB pump and dashed alternative location leaders corroborate p94 engine-dependent routes. No engine caption on p95; p11/p12 and p94 named-engine conditions retained, no actual installed selection or table wording resolution.",
+      "evidence_locator": "p95 C2,C3,6/30 and overview panels"
+    },
+    {
+      "id": "P094-D02",
+      "source_page": 95,
+      "source_revision": "TP3904202-P095-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "p95 lists 2/16 six aliases including two BL-Y at3/86 and two OR at4/15. Switch3/13 unnumbered connector 1 OR,2 BL-Y,4 Y,5 R differs from C6:1 OR,2 Y-W,3 BL-Y; confirms p94 separate vertical connector fragment. F14 OR highlighted without numeral4; motor6/32 OR,Y-W,SB shown without motor DIN labels. Actual housing ID, mating orientation, crimp, fuse tap, relay timing and park dynamics remain unverified.",
+      "evidence_locator": "p95 2/16,3/13,C6,6/32 and11/14 panels"
+    },
+    {
+      "id": "P094-D03",
+      "source_page": 95,
+      "source_revision": "TP3904202-P095-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "p95 3/13 bracket shows separate SB ring terminal at31/63; 2/16 distribution underside31/31 and body31/10 shown separately. C25:2 SB motor return and C22:6 SB physical labels corroborate p94, 31/11 only overview leader. No actual contact resistance, shared conductor, loaded drop or fitment proof.",
+      "evidence_locator": "p95 3/13/31/63,31/10,31/31,C25/6/32,C22 and estate overview"
+    }
+  ],
+  "deferred_reaudit_prior_summary": {
     "reviewed": 79,
     "automatic_candidates": 79,
     "partial_evidence": 9,
