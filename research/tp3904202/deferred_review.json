@@ -105,6 +105,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Source inspected; no evidence sufficient to establish the exact outstanding claim. Existing scope and physical-validation gate retained.",
           "evidence_locator": "printed p43 physical connector and location panels"
+        },
+        {
+          "source_page": 46,
+          "source_revision": "TP3904202-P046-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No actual installed market/equipment selection.",
+          "evidence_locator": "printed p46 high/low beam diagram"
         }
       ]
     },
@@ -389,6 +396,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Ground symbols are not physical impedance or shield termination measurements.",
           "evidence_locator": "printed p42 starting circuit and functional captions"
+        },
+        {
+          "source_page": 46,
+          "source_revision": "TP3904202-P046-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Lighting ground allocation shown, no shield termination or physical ground impedance.",
+          "evidence_locator": "printed p46 high/low beam diagram"
         }
       ]
     },
@@ -542,8 +556,24 @@
         "15/2"
       ],
       "requirement": "Separate document topology from physical continuity",
-      "status": "OPEN",
-      "reviews": []
+      "status": "PARTIAL",
+      "reviews": [
+        {
+          "source_page": 46,
+          "source_revision": "TP3904202-P046-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "15/1 supplies distribution rail15/2 and switch3/2:3 R. Does not establish actual physical rail continuity or resistance.",
+          "evidence_locator": "L01",
+          "origin_review_commit": "7426cd4bf1a848f16c06c32af8a4f79a8319ebbb"
+        },
+        {
+          "source_page": 47,
+          "source_revision": "TP3904202-P047-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Physical distribution illustration does not measure 15/2 continuity or resistance.",
+          "evidence_locator": "printed p47 physical panels"
+        }
+      ]
     },
     {
       "id": "P004-D02",
@@ -571,7 +601,7 @@
         "light switch"
       ],
       "requirement": "Variant-specific matrices and target selection",
-      "status": "OPEN",
+      "status": "PARTIAL",
       "reviews": [
         {
           "source_page": 19,
@@ -586,6 +616,22 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No complete 3/2 contact matrix or target market evidence.",
           "evidence_locator": "printed p21 ground allocation boxes"
+        },
+        {
+          "source_page": 46,
+          "source_revision": "TP3904202-P046-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "3/2:1 BL-Y from 15I/F25 region, :3 R from 15/2, :4 Y-W through16/1:6 to2/37:86, :7 W from2/37:87 and :5 low-beam route reference. Three mode illustrations not complete market-specific switch matrix.",
+          "evidence_locator": "L02,L04",
+          "origin_review_commit": "7426cd4bf1a848f16c06c32af8a4f79a8319ebbb"
+        },
+        {
+          "source_page": 47,
+          "source_revision": "TP3904202-P047-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "Four depicted leads 1 BL-Y,3 R,4 Y-W,7 W corroborate p46; not complete switch contact/market table.",
+          "evidence_locator": "3/2 physical panel",
+          "origin_review_commit": "7426cd4bf1a848f16c06c32af8a4f79a8319ebbb"
         }
       ]
     },
@@ -604,7 +650,7 @@
         "Japan"
       ],
       "requirement": "Japan-specific diagram",
-      "status": "OPEN",
+      "status": "PARTIAL",
       "reviews": [
         {
           "source_page": 21,
@@ -612,6 +658,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No Japan fuse25 wiring; Japan EGT relay is unrelated.",
           "evidence_locator": "printed p21 ground allocation boxes"
+        },
+        {
+          "source_page": 46,
+          "source_revision": "TP3904202-P046-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "F25 appears in 15I BL-Y to3/2:1 route, but no explicit Japan variant qualifier here; Japan-specific fitment and alternate path unresolved.",
+          "evidence_locator": "L02",
+          "origin_review_commit": "7426cd4bf1a848f16c06c32af8a4f79a8319ebbb"
         }
       ]
     },
@@ -642,6 +696,20 @@
           "rationale": "31/10 lists 15I bypass relay and ground rail; no coil or transient measurement.",
           "evidence_locator": "printed p21 ground allocation boxes",
           "origin_review_commit": "146e86f0b5f2b95f5018e381ea679f686f563239"
+        },
+        {
+          "source_page": 46,
+          "source_revision": "TP3904202-P046-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "2/37 and 2/50 lighting relays, not 2/6; no 2/6 continuity or transient measurement.",
+          "evidence_locator": "printed p46 high/low beam diagram"
+        },
+        {
+          "source_page": 47,
+          "source_revision": "TP3904202-P047-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "2/37 and 2/50 lighting relays, not 2/6; no 2/6 continuity or transient measurement.",
+          "evidence_locator": "printed p47 physical panels"
         }
       ]
     },
@@ -718,6 +786,27 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No fuse ratings or installed values given.",
           "evidence_locator": "printed p36 turbo EZK schematic"
+        },
+        {
+          "source_page": 44,
+          "source_revision": "TP3904202-P044-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "D24TIC-only source excluded by owner scope; do not transfer 80A fuse, EGR or diesel connector assignments to B230.",
+          "evidence_locator": "printed p44 diesel exclusion"
+        },
+        {
+          "source_page": 45,
+          "source_revision": "TP3904202-P045-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "D24TIC-only source excluded by owner scope; do not transfer 80A fuse, EGR or diesel connector assignments to B230.",
+          "evidence_locator": "printed p45 diesel exclusion"
+        },
+        {
+          "source_page": 46,
+          "source_revision": "TP3904202-P046-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No fuse ratings or installed fuse verification on p46/47.",
+          "evidence_locator": "printed p46 high/low beam diagram"
         }
       ]
     },
@@ -814,6 +903,28 @@
           "rationale": "Starter30 and distribution15/1 have separate battery positive branches in p42, with two ignition30 leads from 15/1. No fuse or current rating is stated.",
           "evidence_locator": "ST01–ST05",
           "origin_review_commit": "747bf44e652ce597fe84e1057348c12e58135382"
+        },
+        {
+          "source_page": 44,
+          "source_revision": "TP3904202-P044-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "D24TIC-only source excluded by owner scope; do not transfer 80A fuse, EGR or diesel connector assignments to B230.",
+          "evidence_locator": "printed p44 diesel exclusion"
+        },
+        {
+          "source_page": 45,
+          "source_revision": "TP3904202-P045-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "D24TIC-only source excluded by owner scope; do not transfer 80A fuse, EGR or diesel connector assignments to B230.",
+          "evidence_locator": "printed p45 diesel exclusion"
+        },
+        {
+          "source_page": 46,
+          "source_revision": "TP3904202-P046-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "F2 supplies stalk30, F17/18 high-beam pair and F19/20 low-beam pair. Compact F17 indicator/terminal orientation pending; no current/fuse ratings inferred.",
+          "evidence_locator": "L01,L06,L07",
+          "origin_review_commit": "4ef8a357dd1698365a73783d6d74ba86ba1598fc"
         }
       ]
     },
@@ -1028,6 +1139,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Physical switch labels do not establish contact resistance, switching thresholds or cranking transients.",
           "evidence_locator": "printed p43 physical connector and location panels"
+        },
+        {
+          "source_page": 46,
+          "source_revision": "TP3904202-P046-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No ignition switch contact resistance or measured transient.",
+          "evidence_locator": "printed p46 high/low beam diagram"
+        },
+        {
+          "source_page": 47,
+          "source_revision": "TP3904202-P047-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No ignition switch contact resistance or measured transient.",
+          "evidence_locator": "printed p47 physical panels"
         }
       ]
     },
@@ -1134,6 +1259,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Source does not establish the exact remaining claim; prior profile restrictions and physical-validation gate retained.",
           "evidence_locator": "printed p37 physical illustrations"
+        },
+        {
+          "source_page": 44,
+          "source_revision": "TP3904202-P044-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "D24TIC-only source excluded by owner scope; do not transfer 80A fuse, EGR or diesel connector assignments to B230.",
+          "evidence_locator": "printed p44 diesel exclusion"
+        },
+        {
+          "source_page": 45,
+          "source_revision": "TP3904202-P045-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "D24TIC-only source excluded by owner scope; do not transfer 80A fuse, EGR or diesel connector assignments to B230.",
+          "evidence_locator": "printed p45 diesel exclusion"
         }
       ]
     },
@@ -1263,6 +1402,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Source inspected; no evidence sufficient to establish the exact outstanding claim. Existing scope and physical-validation gate retained.",
           "evidence_locator": "printed p43 physical connector and location panels"
+        },
+        {
+          "source_page": 46,
+          "source_revision": "TP3904202-P046-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No actual fitted hardware or orientation.",
+          "evidence_locator": "printed p46 high/low beam diagram"
         }
       ]
     },
@@ -1389,7 +1535,7 @@
         "relay"
       ],
       "requirement": "Circuit and actual hardware",
-      "status": "OPEN",
+      "status": "PARTIAL",
       "reviews": [
         {
           "source_page": 11,
@@ -1481,6 +1627,21 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No actual relay part number or socket fitment proof.",
           "evidence_locator": "printed p36 turbo EZK schematic"
+        },
+        {
+          "source_page": 46,
+          "source_revision": "TP3904202-P046-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No installed relay part number.",
+          "evidence_locator": "printed p46 high/low beam diagram"
+        },
+        {
+          "source_page": 47,
+          "source_revision": "TP3904202-P047-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "2/37,2/50,7/75 physical locations and labeled socket/lead aliases shown; actual part numbers and installed pin orientation unverified.",
+          "evidence_locator": "distribution panel",
+          "origin_review_commit": "b896c756280e31f0d3f3da6a087f3ed3582b625d"
         }
       ]
     },
@@ -1555,6 +1716,22 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Source does not establish the exact remaining claim; prior profile restrictions and physical-validation gate retained.",
           "evidence_locator": "printed p37 physical illustrations"
+        },
+        {
+          "source_page": 46,
+          "source_revision": "TP3904202-P046-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "2/37 linked NO contacts 30→87 and 87b, 2/50 changeover 30→87a rest/87 actuated. External 87a conductor not depicted. No measured rating/timing.",
+          "evidence_locator": "L03,L05",
+          "origin_review_commit": "b896c756280e31f0d3f3da6a087f3ed3582b625d"
+        },
+        {
+          "source_page": 47,
+          "source_revision": "TP3904202-P047-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "2/37 physical aliases 30/1,86/2,87/3,85/4,87b/5; 2/50 30/1,86/2,87/3,85/4. 87a/5 drawn p46 only, actual fitted cavity unverified.",
+          "evidence_locator": "distribution panel terminal labels",
+          "origin_review_commit": "b896c756280e31f0d3f3da6a087f3ed3582b625d"
         }
       ]
     },
@@ -2590,6 +2767,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No C1:24 ground route in starting circuit.",
           "evidence_locator": "printed p42 starting circuit and functional captions"
+        },
+        {
+          "source_page": 46,
+          "source_revision": "TP3904202-P046-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No C1:24 ground path.",
+          "evidence_locator": "printed p46 high/low beam diagram"
         }
       ]
     },
@@ -3021,6 +3205,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Shared starting circuit does not establish C2 engine profile or mating-side orientation.",
           "evidence_locator": "printed p43 physical connector and location panels"
+        },
+        {
+          "source_page": 46,
+          "source_revision": "TP3904202-P046-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Common body wiring not proof of C2 engine profile or installed viewing orientation.",
+          "evidence_locator": "printed p46 high/low beam diagram"
+        },
+        {
+          "source_page": 47,
+          "source_revision": "TP3904202-P047-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Common body wiring not proof of C2 engine profile or installed viewing orientation.",
+          "evidence_locator": "printed p47 physical panels"
         }
       ]
     },
@@ -3168,6 +3366,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No C2:10 or C3:7 power branch drawn on p42/43; LH30 variant remains prior-page evidence.",
           "evidence_locator": "printed p43 physical connector and location panels"
+        },
+        {
+          "source_page": 46,
+          "source_revision": "TP3904202-P046-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C2:2/:3 and C3:1/:2 body lighting only; no C2:10 or C3:7 engine power evidence.",
+          "evidence_locator": "printed p46 high/low beam diagram"
+        },
+        {
+          "source_page": 47,
+          "source_revision": "TP3904202-P047-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "C2:2/:3 and C3:1/:2 body lighting only; no C2:10 or C3:7 engine power evidence.",
+          "evidence_locator": "printed p47 physical panels"
         }
       ]
     },
@@ -3297,6 +3509,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No C2:9 or :25 color variants.",
           "evidence_locator": "printed p43 physical connector and location panels"
+        },
+        {
+          "source_page": 46,
+          "source_revision": "TP3904202-P046-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No C2:9 or :25 color alternatives.",
+          "evidence_locator": "printed p46 high/low beam diagram"
+        },
+        {
+          "source_page": 47,
+          "source_revision": "TP3904202-P047-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No C2:9 or :25 color alternatives.",
+          "evidence_locator": "printed p47 physical panels"
         }
       ]
     },
@@ -3444,6 +3670,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C51:5 starter route does not resolve C51:1/8 cluster sender.",
           "evidence_locator": "printed p43 physical connector and location panels"
+        },
+        {
+          "source_page": 46,
+          "source_revision": "TP3904202-P046-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No temperature sensor wiring.",
+          "evidence_locator": "printed p46 high/low beam diagram"
+        },
+        {
+          "source_page": 47,
+          "source_revision": "TP3904202-P047-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No temperature sensor wiring.",
+          "evidence_locator": "printed p47 physical panels"
         }
       ]
     },
@@ -3584,6 +3824,20 @@
           "rationale": "C2:1/:24, C51:5 and starter50 lead colors corroborated by physical drawings.",
           "evidence_locator": "C2,C51,6/25 panels",
           "origin_review_commit": "0bc486f8a2c8949978cb36ff0acce4d8b44119c8"
+        },
+        {
+          "source_page": 46,
+          "source_revision": "TP3904202-P046-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Lighting-only C2 pins2/3; no starter, D+ or amplifier route.",
+          "evidence_locator": "printed p46 high/low beam diagram"
+        },
+        {
+          "source_page": 47,
+          "source_revision": "TP3904202-P047-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Lighting-only C2 pins2/3; no starter, D+ or amplifier route.",
+          "evidence_locator": "printed p47 physical panels"
         }
       ]
     },
@@ -3716,6 +3970,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "17/1 service socket is distinct from 17/11 diagnostic A/B sockets; no communication protocol information.",
           "evidence_locator": "printed p43 physical connector and location panels"
+        },
+        {
+          "source_page": 46,
+          "source_revision": "TP3904202-P046-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No OBD route or protocol.",
+          "evidence_locator": "printed p46 high/low beam diagram"
+        },
+        {
+          "source_page": 47,
+          "source_revision": "TP3904202-P047-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No OBD route or protocol.",
+          "evidence_locator": "printed p47 physical panels"
         }
       ]
     },
@@ -3843,6 +4111,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No C2:32/33 route.",
           "evidence_locator": "printed p43 physical connector and location panels"
+        },
+        {
+          "source_page": 46,
+          "source_revision": "TP3904202-P046-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No C2:32/33 engine/washer route.",
+          "evidence_locator": "printed p46 high/low beam diagram"
+        },
+        {
+          "source_page": 47,
+          "source_revision": "TP3904202-P047-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No C2:32/33 engine/washer route.",
+          "evidence_locator": "printed p47 physical panels"
         }
       ]
     },
@@ -3958,6 +4240,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Source inspected; no evidence sufficient to establish the exact outstanding claim. Existing scope and physical-validation gate retained.",
           "evidence_locator": "printed p43 physical connector and location panels"
+        },
+        {
+          "source_page": 46,
+          "source_revision": "TP3904202-P046-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No evidence sufficient to resolve the exact remaining claim; preserve scope and physical-validation gate.",
+          "evidence_locator": "printed p46 high/low beam diagram"
+        },
+        {
+          "source_page": 47,
+          "source_revision": "TP3904202-P047-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No evidence sufficient to resolve the exact remaining claim; preserve scope and physical-validation gate.",
+          "evidence_locator": "printed p47 physical panels"
         }
       ]
     },
@@ -4077,6 +4373,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Source inspected; no evidence sufficient to establish the exact outstanding claim. Existing scope and physical-validation gate retained.",
           "evidence_locator": "printed p42 starting circuit and functional captions"
+        },
+        {
+          "source_page": 46,
+          "source_revision": "TP3904202-P046-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Lighting C3:1/2 does not settle C3:7/9 RSR conflict.",
+          "evidence_locator": "printed p46 high/low beam diagram"
+        },
+        {
+          "source_page": 47,
+          "source_revision": "TP3904202-P047-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Lighting C3:1/2 does not settle C3:7/9 RSR conflict.",
+          "evidence_locator": "printed p47 physical panels"
         }
       ]
     },
@@ -4182,6 +4492,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Source inspected; no evidence sufficient to establish the exact outstanding claim. Existing scope and physical-validation gate retained.",
           "evidence_locator": "printed p42 starting circuit and functional captions"
+        },
+        {
+          "source_page": 46,
+          "source_revision": "TP3904202-P046-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No C3:6/24/5/7 engine management route.",
+          "evidence_locator": "printed p46 high/low beam diagram"
+        },
+        {
+          "source_page": 47,
+          "source_revision": "TP3904202-P047-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No C3:6/24/5/7 engine management route.",
+          "evidence_locator": "printed p47 physical panels"
         }
       ]
     },
@@ -4300,6 +4624,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Source inspected; no evidence sufficient to establish the exact outstanding claim. Existing scope and physical-validation gate retained.",
           "evidence_locator": "printed p42 starting circuit and functional captions"
+        },
+        {
+          "source_page": 46,
+          "source_revision": "TP3904202-P046-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No C3:12 or :30 color variants.",
+          "evidence_locator": "printed p46 high/low beam diagram"
+        },
+        {
+          "source_page": 47,
+          "source_revision": "TP3904202-P047-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No C3:12 or :30 color variants.",
+          "evidence_locator": "printed p47 physical panels"
         }
       ]
     },
@@ -4387,6 +4725,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Source inspected; no evidence sufficient to establish the exact outstanding claim. Existing scope and physical-validation gate retained.",
           "evidence_locator": "printed p42 starting circuit and functional captions"
+        },
+        {
+          "source_page": 46,
+          "source_revision": "TP3904202-P046-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No evidence sufficient to resolve the exact remaining claim; preserve scope and physical-validation gate.",
+          "evidence_locator": "printed p46 high/low beam diagram"
+        },
+        {
+          "source_page": 47,
+          "source_revision": "TP3904202-P047-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No evidence sufficient to resolve the exact remaining claim; preserve scope and physical-validation gate.",
+          "evidence_locator": "printed p47 physical panels"
         }
       ]
     },
@@ -4533,6 +4885,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Source inspected; no evidence sufficient to establish the exact outstanding claim. Existing scope and physical-validation gate retained.",
           "evidence_locator": "printed p42 starting circuit and functional captions"
+        },
+        {
+          "source_page": 46,
+          "source_revision": "TP3904202-P046-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No IAC/MAF/HO2S heater path.",
+          "evidence_locator": "printed p46 high/low beam diagram"
+        },
+        {
+          "source_page": 47,
+          "source_revision": "TP3904202-P047-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No IAC/MAF/HO2S heater path.",
+          "evidence_locator": "printed p47 physical panels"
         }
       ]
     },
@@ -4866,6 +5232,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No EZK20, amplifier or knock sensor ground/shield path.",
           "evidence_locator": "printed p43 physical connector and location panels"
+        },
+        {
+          "source_page": 46,
+          "source_revision": "TP3904202-P046-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No amplifier/knock or C51 EZK20 return path.",
+          "evidence_locator": "printed p46 high/low beam diagram"
         }
       ]
     },
@@ -5045,6 +5418,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Source does not establish the exact remaining claim; prior profile restrictions and physical-validation gate retained.",
           "evidence_locator": "printed p37 physical illustrations"
+        },
+        {
+          "source_page": 44,
+          "source_revision": "TP3904202-P044-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "D24TIC-only source excluded by owner scope; do not transfer 80A fuse, EGR or diesel connector assignments to B230.",
+          "evidence_locator": "printed p44 diesel exclusion"
+        },
+        {
+          "source_page": 45,
+          "source_revision": "TP3904202-P045-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "D24TIC-only source excluded by owner scope; do not transfer 80A fuse, EGR or diesel connector assignments to B230.",
+          "evidence_locator": "printed p45 diesel exclusion"
         }
       ]
     },
@@ -5942,6 +6329,22 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Source does not establish the exact remaining claim; prior profile restrictions and physical-validation gate retained.",
           "evidence_locator": "printed p37 physical illustrations"
+        },
+        {
+          "source_page": 46,
+          "source_revision": "TP3904202-P046-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "Left front lamp assembly return 31/2 and right 31/1 confirmed. Compare p28 pressure-switch ground 31/1 NA or31/2 turbo; shared point does not prove common individual conductor impedance. RSR/ABS unresolved variants unchanged.",
+          "evidence_locator": "L08",
+          "origin_review_commit": "95f24212d3fca4a4a188e51d265d8c26b0f1a895"
+        },
+        {
+          "source_page": 47,
+          "source_revision": "TP3904202-P047-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "Terminal4 SB on both front lamp assemblies, left→31/2 and right→31/1. Physical illustration corroborates allocation only.",
+          "evidence_locator": "left/right lamp physical panels",
+          "origin_review_commit": "95f24212d3fca4a4a188e51d265d8c26b0f1a895"
         }
       ]
     },
@@ -6178,6 +6581,22 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Battery/charging upstream context only; no main pump or 31/10 return path evidence.",
           "evidence_locator": "printed p41 physical illustration"
+        },
+        {
+          "source_page": 46,
+          "source_revision": "TP3904202-P046-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "2/37:85,2/50:4 and indicator10/85 via cluster D:3 return through31/31 to31/10. Main pump ground p22 also allocated via31/31→31/10; actual common conductor/impedance unverified.",
+          "evidence_locator": "L08",
+          "origin_review_commit": "12ad0a3a3ad02eb708e01c65e9ee58b9171fd875"
+        },
+        {
+          "source_page": 47,
+          "source_revision": "TP3904202-P047-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "31/31 rail and31/10 attachment illustrated; no loaded voltage or individual conductor mapping proof.",
+          "evidence_locator": "31/10 and central distribution panels",
+          "origin_review_commit": "12ad0a3a3ad02eb708e01c65e9ee58b9171fd875"
         }
       ]
     },
@@ -7494,6 +7913,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Physical engine ground illustration does not establish 31/64 fan return geometry or dynamic drop.",
           "evidence_locator": "printed p41 physical illustration"
+        },
+        {
+          "source_page": 46,
+          "source_revision": "TP3904202-P046-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "Front lamp returns 31/1 and31/2 coincide with variant-dependent fan pressure-switch ground allocation, not motor31/64. No shared return conductor impedance or fault causality established.",
+          "evidence_locator": "L08",
+          "origin_review_commit": "b242bac6e0897e4662c11a090c5f6bbf493ca5ff"
         }
       ]
     },
@@ -8125,6 +8552,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Source inspected; no evidence sufficient to establish the exact outstanding claim. Existing scope and physical-validation gate retained.",
           "evidence_locator": "printed p43 physical connector and location panels"
+        },
+        {
+          "source_page": 46,
+          "source_revision": "TP3904202-P046-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "15I and 15/2 lighting branch not evidence of EZK5/6 fuse routing or voltage limits.",
+          "evidence_locator": "printed p46 high/low beam diagram"
+        },
+        {
+          "source_page": 47,
+          "source_revision": "TP3904202-P047-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "15I and 15/2 lighting branch not evidence of EZK5/6 fuse routing or voltage limits.",
+          "evidence_locator": "printed p47 physical panels"
         }
       ]
     },
@@ -8292,6 +8733,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Source inspected; no evidence sufficient to establish the exact outstanding claim. Existing scope and physical-validation gate retained.",
           "evidence_locator": "printed p43 physical connector and location panels"
+        },
+        {
+          "source_page": 46,
+          "source_revision": "TP3904202-P046-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No NA C2:32 evidence.",
+          "evidence_locator": "printed p46 high/low beam diagram"
+        },
+        {
+          "source_page": 47,
+          "source_revision": "TP3904202-P047-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No NA C2:32 evidence.",
+          "evidence_locator": "printed p47 physical panels"
         }
       ]
     },
@@ -8411,6 +8866,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Source inspected; no evidence sufficient to establish the exact outstanding claim. Existing scope and physical-validation gate retained.",
           "evidence_locator": "printed p43 physical connector and location panels"
+        },
+        {
+          "source_page": 46,
+          "source_revision": "TP3904202-P046-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No turbo EZK5 C2:32 or NA C2:9 path.",
+          "evidence_locator": "printed p46 high/low beam diagram"
+        },
+        {
+          "source_page": 47,
+          "source_revision": "TP3904202-P047-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No turbo EZK5 C2:32 or NA C2:9 path.",
+          "evidence_locator": "printed p47 physical panels"
         }
       ]
     },
@@ -8467,6 +8936,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Source inspected; no evidence sufficient to establish the exact outstanding claim. Existing scope and physical-validation gate retained.",
           "evidence_locator": "printed p43 physical connector and location panels"
+        },
+        {
+          "source_page": 46,
+          "source_revision": "TP3904202-P046-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Cluster C:18 high-beam indicator is distinct from A tachometer input.",
+          "evidence_locator": "printed p46 high/low beam diagram"
+        },
+        {
+          "source_page": 47,
+          "source_revision": "TP3904202-P047-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Cluster C:18 high-beam indicator is distinct from A tachometer input.",
+          "evidence_locator": "printed p47 physical panels"
         }
       ]
     },
@@ -8496,6 +8979,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Physical panels corroborate selected labels but do not resolve remaining electrical or actual fitment claims.",
           "evidence_locator": "p37 component and connector panels"
+        },
+        {
+          "source_page": 44,
+          "source_revision": "TP3904202-P044-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "D24TIC-only source excluded by owner scope; do not transfer 80A fuse, EGR or diesel connector assignments to B230.",
+          "evidence_locator": "printed p44 diesel exclusion"
+        },
+        {
+          "source_page": 45,
+          "source_revision": "TP3904202-P045-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "D24TIC-only source excluded by owner scope; do not transfer 80A fuse, EGR or diesel connector assignments to B230.",
+          "evidence_locator": "printed p45 diesel exclusion"
         }
       ]
     },
@@ -8559,6 +9056,13 @@
           "rationale": "p43 identifies starter30 and two ignition30 wires, not number of all cable lugs under installed configuration or actual contact resistance.",
           "evidence_locator": "6/25,15/1,3/1 panels",
           "origin_review_commit": "6c890fd729a9d064e5a430a6404a7a92cf9c77b5"
+        },
+        {
+          "source_page": 46,
+          "source_revision": "TP3904202-P046-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "Upstream distribution branch is shown, not generator/starter cable loaded drop.",
+          "evidence_locator": "printed p46 high/low beam diagram"
         }
       ]
     },
@@ -8730,6 +9234,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Source inspected; no evidence sufficient to establish the exact outstanding claim. Existing scope and physical-validation gate retained.",
           "evidence_locator": "printed p43 physical connector and location panels"
+        },
+        {
+          "source_page": 46,
+          "source_revision": "TP3904202-P046-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No generator label or physical orientation evidence.",
+          "evidence_locator": "printed p46 high/low beam diagram"
+        },
+        {
+          "source_page": 47,
+          "source_revision": "TP3904202-P047-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "No generator label or physical orientation evidence.",
+          "evidence_locator": "printed p47 physical panels"
         }
       ]
     },
@@ -8875,6 +9393,192 @@
         "6/25"
       ],
       "requirement": "Use B230/AW-specific document and independent physical/electrical evidence; no bypass, active drive, or runtime/vehicle approval.",
+      "status": "OPEN",
+      "reviews": []
+    },
+    {
+      "id": "P046-D01",
+      "origin_page": 46,
+      "issue": "3/2 and 3/5 exact switch state matrix, 16/1:6 and 3/2:5 interconnect, market-specific F25/15I route",
+      "trigger_pages": [
+        47,
+        48,
+        49,
+        50,
+        51
+      ],
+      "external_triggers": [
+        "SERVICE_SPEC",
+        "BENCH",
+        "VEHICLE"
+      ],
+      "watch_terms": [
+        "3/2",
+        "3/5",
+        "16/1",
+        "11/25"
+      ],
+      "requirement": "Use dedicated original diagrams and independent physical/electrical evidence; no runtime or connection approval.",
+      "status": "OPEN",
+      "reviews": [
+        {
+          "source_page": 47,
+          "source_revision": "TP3904202-P047-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p47 physical labels captured and cross-referenced in p46; no resolution of remaining switch matrix, ratings, branch endpoint detail or measured impedance.",
+          "evidence_locator": "p47 corresponding physical panels"
+        }
+      ]
+    },
+    {
+      "id": "P046-D02",
+      "origin_page": 46,
+      "issue": "High beam F17/18 compact junction, F17 terminal labels and indicator10/85 fused vs feed side; independent pixel trace",
+      "trigger_pages": [
+        47,
+        114,
+        115
+      ],
+      "external_triggers": [
+        "FINAL_TOPOLOGY"
+      ],
+      "watch_terms": [
+        "11/17",
+        "11/18",
+        "10/85"
+      ],
+      "requirement": "Use dedicated original diagrams and independent physical/electrical evidence; no runtime or connection approval.",
+      "status": "OPEN",
+      "reviews": [
+        {
+          "source_page": 47,
+          "source_revision": "TP3904202-P047-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p47 physical labels captured and cross-referenced in p46; no resolution of remaining switch matrix, ratings, branch endpoint detail or measured impedance.",
+          "evidence_locator": "p47 corresponding physical panels"
+        }
+      ]
+    },
+    {
+      "id": "P046-D03",
+      "origin_page": 46,
+      "issue": "2/37 and 2/50 relay contact/coil rating and timing, actual 87a unused cavity not inferred",
+      "trigger_pages": [
+        47,
+        48,
+        49
+      ],
+      "external_triggers": [
+        "SERVICE_SPEC",
+        "BENCH"
+      ],
+      "watch_terms": [
+        "2/37",
+        "2/50"
+      ],
+      "requirement": "Use dedicated original diagrams and independent physical/electrical evidence; no runtime or connection approval.",
+      "status": "OPEN",
+      "reviews": [
+        {
+          "source_page": 47,
+          "source_revision": "TP3904202-P047-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p47 physical labels captured and cross-referenced in p46; no resolution of remaining switch matrix, ratings, branch endpoint detail or measured impedance.",
+          "evidence_locator": "p47 corresponding physical panels"
+        }
+      ]
+    },
+    {
+      "id": "P046-D04",
+      "origin_page": 46,
+      "issue": "7/75 low-beam sensing winding topology and threshold, fuse/lamps ratings and actual current",
+      "trigger_pages": [
+        47,
+        48,
+        49,
+        56,
+        57
+      ],
+      "external_triggers": [
+        "SERVICE_SPEC",
+        "BENCH"
+      ],
+      "watch_terms": [
+        "7/75"
+      ],
+      "requirement": "Use dedicated original diagrams and independent physical/electrical evidence; no runtime or connection approval.",
+      "status": "OPEN",
+      "reviews": [
+        {
+          "source_page": 47,
+          "source_revision": "TP3904202-P047-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p47 physical labels captured and cross-referenced in p46; no resolution of remaining switch matrix, ratings, branch endpoint detail or measured impedance.",
+          "evidence_locator": "p47 corresponding physical panels"
+        }
+      ]
+    },
+    {
+      "id": "P046-D05",
+      "origin_page": 46,
+      "issue": "Front and central ground allocation vs shared-conductor impedance and correlated lighting/fan/pump disturbance",
+      "trigger_pages": [
+        47
+      ],
+      "external_triggers": [
+        "BENCH",
+        "VEHICLE"
+      ],
+      "watch_terms": [
+        "31/1",
+        "31/2",
+        "31/10",
+        "31/31"
+      ],
+      "requirement": "Use dedicated original diagrams and independent physical/electrical evidence; no runtime or connection approval.",
+      "status": "OPEN",
+      "reviews": [
+        {
+          "source_page": 47,
+          "source_revision": "TP3904202-P047-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "rationale": "p47 physical labels captured and cross-referenced in p46; no resolution of remaining switch matrix, ratings, branch endpoint detail or measured impedance.",
+          "evidence_locator": "p47 corresponding physical panels"
+        }
+      ]
+    },
+    {
+      "id": "P046-D06",
+      "origin_page": 46,
+      "issue": "Independent complete visual segment coverage and canonical lighting graph",
+      "trigger_pages": [],
+      "external_triggers": [
+        "FINAL_TOPOLOGY"
+      ],
+      "watch_terms": [
+        "3/2",
+        "7/75"
+      ],
+      "requirement": "Use dedicated original diagrams and independent physical/electrical evidence; no runtime or connection approval.",
+      "status": "OPEN",
+      "reviews": []
+    },
+    {
+      "id": "P047-D01",
+      "origin_page": 47,
+      "issue": "Actual fitted lighting relay/connector orientation, physical continuity and market-specific hardware",
+      "trigger_pages": [],
+      "external_triggers": [
+        "VEHICLE",
+        "BENCH"
+      ],
+      "watch_terms": [
+        "C2",
+        "C3",
+        "2/37",
+        "2/50"
+      ],
+      "requirement": "Use dedicated original diagrams and independent physical/electrical evidence; no runtime or connection approval.",
       "status": "OPEN",
       "reviews": []
     }
