@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "record_id": "TP3904202-P064-R6",
+  "record_id": "TP3904202-P064-R7",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -291,6 +291,30 @@
       "outcome": "PARTIAL_EVIDENCE",
       "finding": "Physical monitor54L/10 Y-R,54R/11 Y,S/5 Y-SB and C1:3/4/18 corroborate selected outputs, no input9, actual EU/OS branch tap, D5 or ratings.",
       "evidence_locator": "printed p107 physical panels; P064-D03 comparison"
+    },
+    {
+      "id": "P064-D01",
+      "source_page": 108,
+      "source_revision": "TP3904202-P108-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "p108 explicitly 54L/10 Y-R C1:3→10/43 and54R/11 Y C1:4→10/50; reinforces p30/p106 raw conflict with dedicated p64/66/67/102. Keep component IDs separate from wire/side aliases.",
+      "evidence_locator": "printed p108 original upper/middle schematic and lower legend; P064-D01 comparison"
+    },
+    {
+      "id": "P064-D02",
+      "source_page": 108,
+      "source_revision": "TP3904202-P108-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "Permanent F4 via C7:2 GN-Y, 3/9 open/closed, C7:1 Y-BN to9; F4 supply side bridge to F2. No AW or cruise input timing or contact ratings.",
+      "evidence_locator": "printed p108 original upper/middle schematic and lower legend; P064-D02 comparison"
+    },
+    {
+      "id": "P064-D03",
+      "source_page": 108,
+      "source_revision": "TP3904202-P108-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "Two winding paths from9 to10/11; p108 5/S BL-R protected feed, unlike p66 extra output. No D5 or extra lamp branch drawn; no inference of absence or fitted variant.",
+      "evidence_locator": "printed p108 original upper/middle schematic and lower legend; P064-D03 comparison"
     }
   ]
 }
