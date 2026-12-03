@@ -1,0 +1,73 @@
+name: TP3904202 p103 audit temp
+on:
+  push:
+    branches:
+      - research/tp3904202-page-audit
+    paths:
+      - '.github/workflows/tp3904202-p103-audit-temp.yml'
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 54195580484a82555101ddad088777364a04ff81
+          fetch-depth: 0
+      - name: Original gate and preservation
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = "54195580484a82555101ddad088777364a04ff81"
+          test "$(git rev-parse HEAD:research/tp3904202/review_gate.py)" = "bd6662a6b9981314161321bb96382b3c562e2af2"
+          python research/tp3904202/review_gate.py --self-test
+          python research/tp3904202/review_gate.py 103 --check
+          python - <<'PY'
+          import json, subprocess, pathlib, collections, sys
+          root=pathlib.Path("research/tp3904202")
+          base="f1d474a1b67759bf7d84939f7bb0d1daf03ab2c4"
+          def read(rev,p): return json.loads(subprocess.check_output(["git","show",f"{rev}:{p}"]))
+          old=read(base,root/"deferred_review.json")
+          new=json.loads((root/"deferred_review.json").read_text())
+          entries={e["id"]:e for e in new["entries"]}
+          assert len(old["entries"])==263 and len(entries)==266
+          assert len(new["entries"])==len(entries)
+          for e in old["entries"]:
+              n=entries[e["id"]]
+              assert all(n[k]==v for k,v in e.items() if k not in ("reviews","status")),e["id"]
+              assert n["reviews"][:len(e["reviews"])]==e["reviews"],e["id"]
+          rs=[(e,r) for e in new["entries"] for r in e["reviews"] if r["source_page"]==103]
+          assert len(rs)==116
+          assert len({e["id"] for e,r in rs})==116
+          counts=collections.Counter(r["outcome"] for e,r in rs)
+          assert counts=={"NO_NEW_EVIDENCE":80,"PARTIAL_EVIDENCE":32,"CONFLICT":4},counts
+          for e,r in rs:
+              if r["outcome"]=="NO_NEW_EVIDENCE": continue
+              path=root/"pages"/f'p{e["origin_page"]:03}.json'
+              origin=read(r["origin_review_commit"],path)
+              assert any(x["id"]==e["id"] and x["source_page"]==103 and x["source_revision"]==r["source_revision"] and x["outcome"]==r["outcome"] and x["finding"]==r["rationale"] and x["evidence_locator"]==r["evidence_locator"] for x in origin["deferred_reaudit"]),e["id"]
+          paths=subprocess.check_output(["git","diff","--name-only",base,"HEAD"],text=True).splitlines()
+          for p in paths:
+              if p.startswith(str(root/"pages")) and not p.endswith("p103.json"):
+                  a=read(base,p); b=json.loads(pathlib.Path(p).read_text())
+                  for k,v in a.items():
+                      if k not in ("record_id","deferred_reaudit","deferred_reaudit_prior_summary","deferred_reaudit_prior_summary_history"):
+                          assert b[k]==v,(p,k)
+                  if isinstance(a.get("deferred_reaudit"),list):
+                      assert b["deferred_reaudit"][:len(a["deferred_reaudit"])]==a["deferred_reaudit"],p
+                  elif isinstance(a.get("deferred_reaudit"),dict):
+                      assert b["deferred_reaudit_prior_summary"]==a["deferred_reaudit"],p
+          sys.path.insert(0,str(root))
+          import review_gate as g
+          assert not g.queue(old,read(base,root/"pages/p102.json"),102)
+          print("PRIOR P102 BASELINE PASS; 263 entries and 4291 reviews preserved; 36 origin links verified",counts)
+          backlog=[]
+          for f in sorted((root/"pages").glob("p*.json")):
+              page=json.loads(f.read_text()); n=page["document"]["printed_page"]
+              if n<=103:
+                  pending=g.queue(new,page,n)
+                  if pending: backlog.append((n,len(pending)))
+          print("Cumulative regression candidate queue:",sum(c for n,c in backlog),"across",len(backlog),"pages")
+          print("Ledger blob",subprocess.check_output(["git","rev-parse","HEAD:research/tp3904202/deferred_review.json"],text=True).strip())
+          PY
