@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "record_id": "TP3904202-P046-R1",
+  "record_id": "TP3904202-P046-R2",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -282,6 +282,22 @@
       "outcome": "PARTIAL_EVIDENCE",
       "finding": "31/1 right and 31/2 left lamp returns; 31/31→31/10 for relay/indicator returns repeated. No measured common conductor impedance.",
       "evidence_locator": "N48-07"
+    },
+    {
+      "id": "P046-D01",
+      "source_page": 50,
+      "source_revision": "TP3904202-P050-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "UK diagram directly links 3/2:4 to 2/37:86 without 16/1:6; stalk56b directly to 7/75 input. No 3/2:5 or F25 branch drawn. Do not import UK topology into p46 or p48.",
+      "evidence_locator": "GB02,GB04"
+    },
+    {
+      "id": "P046-D02",
+      "source_page": 50,
+      "source_revision": "TP3904202-P050-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "UK p50 clearly shows F17 lower conductor labels 2 toward indicator C18 and 3 toward left lamp C2:2. This corroborates lower-side branch from p46/48, not physical socket mapping or independent identification of p46 numeric labels.",
+      "evidence_locator": "GB06; enlarged p50 lower region"
     }
   ],
   "corrections_R1": [
