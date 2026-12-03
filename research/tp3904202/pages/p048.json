@@ -1,0 +1,259 @@
+{
+  "schema_version": 2,
+  "record_id": "TP3904202-P048-R0",
+  "document": {
+    "id": "TP3904202",
+    "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
+    "printed_page": 48,
+    "pdf_page_1_based": 50
+  },
+  "runtime_changes": false,
+  "vehicle_connection_approved": false,
+  "next": {
+    "printed_page": 49
+  },
+  "topic": "High and low beam, Nordic region, Netherlands, Belgium",
+  "status": {
+    "image": "CONFIRMED",
+    "scope": "REGIONAL_COMPARISON_ONLY",
+    "page_capture_closed": false,
+    "page_audit_complete": false,
+    "topology_approved": false,
+    "target": "UNVERIFIED_MARKET_FITMENT"
+  },
+  "source_caption": {
+    "printed_page": 48,
+    "condition": {
+      "ignition": "II",
+      "light_switch": "0",
+      "region": [
+        "Nordic region",
+        "Netherlands",
+        "Belgium"
+      ]
+    },
+    "behavior": "Automatic low beam; removable fuse 25 disconnects this function.",
+    "status": "DOCUMENT_EXPLICIT"
+  },
+  "circuits": [
+    {
+      "id": "N48-01",
+      "topic": "B+ branches",
+      "traces": [
+        "1/1:+ R → 15/1",
+        "15/1 R → 3/1:30 (two leads)",
+        "15/1 R → 2/37:30",
+        "15/1 R → 11/2 → 3/5:30",
+        "15/1 R → 15/2 → 3/2:3",
+        "15/1 R → 2/50:1"
+      ],
+      "note": "Separate drawn leads; no fitted cable geometry or current.",
+      "source": {
+        "printed_page": 48,
+        "region": "B+ branches"
+      },
+      "runtime_enabled": false
+    },
+    {
+      "id": "N48-02",
+      "topic": "Regional automatic low-beam feed",
+      "traces": [
+        "3/1:15I BL-Y → J_15I_25_1",
+        "J_15I_25_1 BL-Y → 3/2:1",
+        "J_15I_25_1 → 11/25:1",
+        "11/25:2 GR-R → 3/2:2"
+      ],
+      "note": "Top side of F25 is a tap from same BL-Y supply to switch1, not a series fuse between 15I and switch1. Lower side output GR-R to switch2. Source caption explicitly states automatic low beam with ignition II and light switch 0, disconnectable by removing F25. Region only Nordic/NL/Belgium.",
+      "source": {
+        "printed_page": 48,
+        "region": "Regional automatic low-beam feed"
+      },
+      "runtime_enabled": false
+    },
+    {
+      "id": "N48-03",
+      "topic": "Light switch and 2/37",
+      "traces": [
+        "3/2:7 W → 2/37:87",
+        "3/2:4 Y-W → intermediate box 16/1:6 → 2/37:86",
+        "2/37:85 SB → 31/31",
+        "2/37:30 R → linked common contacts",
+        "2/37:87b Y → 3/5:56",
+        "3/2:5 Y-W → 7/75:56B/6",
+        "3/5:56b Y-W → 3/2:5 (second Y-W lead)"
+      ],
+      "note": "p49 explicitly shows two Y-W wires at 3/2:5. 16/1:6 internal function and exact switch contact truth table not stated. Red highlighting does not prove each energized conductor or complete internal contact topology.",
+      "source": {
+        "printed_page": 48,
+        "region": "Light switch and 2/37"
+      },
+      "runtime_enabled": false
+    },
+    {
+      "id": "N48-04",
+      "topic": "Column switch and high-beam relay",
+      "traces": [
+        "3/5:30 R from 11/2",
+        "3/5:56 Y from 2/37:87b",
+        "3/5:56a BL → 2/50:2",
+        "2/50:1 R → 15/1",
+        "2/50:2 coil input BL",
+        "2/50:4 SB → 31/31",
+        "2/50:3 BL-W → J_HIGH",
+        "2/50:5 rest contact 87a, no external lead depicted"
+      ],
+      "note": "2/50 changeover symbol; 2/37 dual linked contacts. No physical timing/rating.",
+      "source": {
+        "printed_page": 48,
+        "region": "Column switch and high-beam relay"
+      },
+      "runtime_enabled": false
+    },
+    {
+      "id": "N48-05",
+      "topic": "High-beam load and indicator",
+      "traces": [
+        "J_HIGH BL-W → upper-side common of 11/17 and 11/18",
+        "11/17 lower-side BL-W → C2:2 → left lamp terminal1",
+        "11/18 lower-side R-W → C3:1 → right lamp terminal1",
+        "11/17 lower-side branch BL-W → 5/1:C18 → 10/85",
+        "10/85 → 5/1:D3 BN → 31/31"
+      ],
+      "note": "Enlarged p48 fuse region shows indicator horizontal branch joining lower drawn conductor of F17; upper common visibly separate. Port numerals 2/3 are compact; do not assign socket alias or claim physical continuity. Source p46 needs its own crop before definitive same-page resolution.",
+      "source": {
+        "printed_page": 48,
+        "region": "High-beam load and indicator"
+      },
+      "runtime_enabled": false
+    },
+    {
+      "id": "N48-06",
+      "topic": "Low-beam sensing and loads",
+      "traces": [
+        "3/2:5 Y-W → 7/75:56B/6",
+        "7/75:56BL/2 GN → 11/19 → C2:3 → left lamp terminal2",
+        "7/75:56BR/7 GN-W → 11/20 → C3:2 → right lamp terminal2"
+      ],
+      "note": "Two sensing windings drawn. No sensor threshold, ratings or measured current.",
+      "source": {
+        "printed_page": 48,
+        "region": "Low-beam sensing and loads"
+      },
+      "runtime_enabled": false
+    },
+    {
+      "id": "N48-07",
+      "topic": "Ground allocation",
+      "traces": [
+        "Left headlamp4 SB → 31/2",
+        "Right headlamp4 SB → 31/1",
+        "2/37:85 SB → 31/31",
+        "2/50:4 SB → 31/31",
+        "5/1:D3 BN → 31/31",
+        "31/31 SB → 31/10"
+      ],
+      "note": "No individual common conductor or measured impedance inferred. Compare pressure-switch grounds p28 and pump ground p22.",
+      "source": {
+        "printed_page": 48,
+        "region": "Ground allocation"
+      },
+      "runtime_enabled": false
+    }
+  ],
+  "switch_3_2_leads": {
+    "1": [
+      "BL-Y"
+    ],
+    "2": [
+      "GR-R"
+    ],
+    "3": [
+      "R"
+    ],
+    "4": [
+      "Y-W"
+    ],
+    "5": [
+      "Y-W",
+      "Y-W"
+    ],
+    "7": [
+      "W"
+    ]
+  },
+  "relay_aliases": {
+    "2/37": {
+      "1": "30",
+      "2": "86",
+      "3": "87",
+      "4": "85",
+      "5": "87b"
+    },
+    "2/50": {
+      "1": "30",
+      "2": "86",
+      "3": "87",
+      "4": "85",
+      "5": "87a (diagram only)"
+    }
+  },
+  "components": [
+    "1/1",
+    "15/1",
+    "15/2",
+    "3/1",
+    "3/2",
+    "3/5",
+    "2/37",
+    "2/50",
+    "16/1:6",
+    "7/75",
+    "11/2",
+    "11/17",
+    "11/18",
+    "11/19",
+    "11/20",
+    "11/25",
+    "5/1",
+    "10/85",
+    "10/64",
+    "10/65",
+    "10/66",
+    "10/68",
+    "10/69",
+    "10/70",
+    "C2",
+    "C3",
+    "31/1",
+    "31/2",
+    "31/10",
+    "31/31"
+  ],
+  "mode_illustrations": [
+    {
+      "id": "AUTO_LOW_BEAM",
+      "source": "upper main figure and caption",
+      "observation": "Ignition II and light switch0; F25 removable function."
+    },
+    {
+      "id": "HIGH_BEAM",
+      "source": "lower left",
+      "observation": "High beam and indicator highlighted."
+    },
+    {
+      "id": "LOW_BEAM",
+      "source": "lower center",
+      "observation": "Both low beam branches highlighted."
+    },
+    {
+      "id": "FLASHER",
+      "source": "lower right",
+      "observation": "High beam flasher and indicator highlighted."
+    }
+  ],
+  "unresolved_items": [
+    "Market fitment of target Korean B230FB; do not infer from engine profile.",
+    "Independent full segment and exact internal 3/2,3/5 and16/1:6 state matrix; conditions outside explicit caption not established.",
+    "F17 terminal 2/3 exact socket alias and physical continuity, F25 actual fitted fuse rating, bulb and relay current/rating, thresholds and loaded voltage drops."
+  ]
+}
