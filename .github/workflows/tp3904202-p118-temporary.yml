@@ -1,0 +1,50 @@
+name: TP3904202 p118 pinned validation
+on:
+  push:
+    branches: [research/tp3904202-page-audit]
+    paths: ['.github/workflows/tp3904202-p118-temporary.yml']
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: '4906a159bebdb93283c7fe93825f4ad6dceba48a'
+      - name: Original gate and linked evidence
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = '4906a159bebdb93283c7fe93825f4ad6dceba48a'
+          test "$(git hash-object research/tp3904202/review_gate.py)" = bd6662a6b9981314161321bb96382b3c562e2af2
+          test "$(git hash-object research/tp3904202/deferred_review.json)" = a707ccec477a22f95b022796be26651f5d2604e0
+          python research/tp3904202/review_gate.py --self-test
+          python research/tp3904202/review_gate.py 117 --check
+          python research/tp3904202/review_gate.py 118 --check
+          python - <<'PY'
+          import sys,json,collections
+          from pathlib import Path
+          root=Path('research/tp3904202')
+          sys.path.insert(0,str(root))
+          from review_gate import queue
+          l=json.loads((root/'deferred_review.json').read_text())
+          pages={int(p.stem[1:]):json.loads(p.read_text()) for p in (root/'pages').glob('p[0-9][0-9][0-9].json')}
+          assert set(pages)==set(range(1,119))
+          assert all(p['document']['printed_page']==n for n,p in pages.items())
+          assert all(not p.get('runtime_changes',False) and not p.get('vehicle_connection_approved',False) for p in pages.values())
+          assert pages[118]['status']['page_capture_closed'] is True
+          rows=[(e,r) for e in l['entries'] for r in e['reviews'] if r.get('source_page')==118 and r.get('source_revision')==pages[118]['record_id']]
+          assert len(rows)==100 and len({e['id'] for e,r in rows})==100
+          assert collections.Counter(r['outcome'] for e,r in rows)=={'PARTIAL_EVIDENCE':20,'NO_NEW_EVIDENCE':80}
+          for e,r in rows:
+              if r['outcome']=='PARTIAL_EVIDENCE':
+                  assert r.get('origin_review_commit')
+                  assert any(x['id']==e['id'] and x['source_page']==118 and x['finding']==r['rationale'] and x['evidence_locator']==r['evidence_locator'] for x in pages[e['origin_page']]['deferred_reaudit'])
+          counts={n:len(queue(l,p,n)) for n,p in pages.items()}
+          print('HISTORICAL_OPEN_CAPTURE',sorted(n for n in pages if pages[n].get('status',{}).get('page_capture_closed',True) is False))
+          print('PAGE_CONTINUITY',len(pages),'LEDGER',len(l['entries']),sum(len(e['reviews']) for e in l['entries']))
+          print('AMENDED_ORIGINS_REGRESSION',json.dumps({n:counts[n] for n in (4,5,11,21,46,58,60,76,94,96,100,103,114,115)}))
+          print('TOTAL_REGRESSION',sum(counts.values()),'PAGES',sum(bool(c) for c in counts.values()))
+          print('P118_AUDIT_ASSERTIONS_PASS')
+          PY
