@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "record_id": "TP3904202-P066-R3",
+  "record_id": "TP3904202-P066-R4",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -189,6 +189,22 @@
       "outcome": "CONFLICT",
       "finding": "Upper p104 pin5 common to separate winding paths3/4; lower legend leaves3/4/5 unspecified, unlike p66 5/S Y-SB additional brake lamp output from input9. Do not assign one canonical module pin5 across profiles; actual part/market unresolved.",
       "evidence_locator": "printed p104 original upper schematic and lower pin legend; P066-D01 comparison"
+    },
+    {
+      "id": "P066-D01",
+      "source_page": 106,
+      "source_revision": "TP3904202-P106-R0",
+      "outcome": "CONFLICT",
+      "finding": "p106 lower5/S Y-SB USA/CDN separate extra output and C1:18 corroborate p66 external route; generic upper5 common to3/4 conflicts with p66 three brake winding branches from9 if treated as same graph. No fitted variant/ratings.",
+      "evidence_locator": "printed p106 upper schematic and lower 7/75 legend; P066-D01 comparison"
+    },
+    {
+      "id": "P066-D02",
+      "source_page": 106,
+      "source_revision": "TP3904202-P106-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "USA/CDN separate 5/S→C1:18→10/19 and31/13 rear return corroborated. No D5/F4 path or actual towing/extra lamp installation.",
+      "evidence_locator": "printed p106 upper schematic and lower 7/75 legend; P066-D02 comparison"
     }
   ]
 }
