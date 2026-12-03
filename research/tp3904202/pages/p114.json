@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "record_id": "TP3904202-P114-R1",
+  "record_id": "TP3904202-P114-R2",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -614,5 +614,63 @@
     "limits": [
       "No independent second-person full edge trace; no p115 yet; no original gate run. C:12 omitted from legend, E contradiction, C3 small washer numeral, internal lower bus and exact fitted PCB topology remain open."
     ]
-  }
+  },
+  "deferred_reaudit": [
+    {
+      "id": "P114-D01",
+      "source_page": 115,
+      "source_revision": "TP3904202-P115-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "A/B/C/D/E/L physical locations, D inset; E no count, 5/3 and D7 new physical labels without pinout/function; C12 unresolved.",
+      "evidence_locator": "printed p115 panels B"
+    },
+    {
+      "id": "P114-D02",
+      "source_page": 115,
+      "source_revision": "TP3904202-P115-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "11/41,4/4,10/96 physical labels; 10/74/91 shared location and blank lamp between10/82/80. No internal rail/diode or ratings.",
+      "evidence_locator": "printed p115 panels A,B"
+    },
+    {
+      "id": "P114-D03",
+      "source_page": 115,
+      "source_revision": "TP3904202-P115-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "D1 S+/D2 S−, 7/7 and fuel sender physical locations and pairs; no coil A6 transient, E transfer or calibration.",
+      "evidence_locator": "printed p115 panels A,B,C,L,M,P,Q,R"
+    },
+    {
+      "id": "P114-D04",
+      "source_page": 115,
+      "source_revision": "TP3904202-P115-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "C3:24 R-SB explicit, C2:32 R-SB and C2:16 SB confirmed; 7/4,7/5 and 31/1/2 physical locations, no state matrix or fitted variants.",
+      "evidence_locator": "printed p115 panels C,D,E,F,J,K,N,O,P,Q"
+    },
+    {
+      "id": "P114-D05",
+      "source_page": 115,
+      "source_revision": "TP3904202-P115-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "Distinct warning icons, D physical polarity, rear connector labels support bench optical baseline; no native or observer-induced effect proved.",
+      "evidence_locator": "printed p115 panels A,B"
+    },
+    {
+      "id": "P114-D07",
+      "source_page": 115,
+      "source_revision": "TP3904202-P115-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "C2:16 SB confirmed; C3:24 and C2:32 R-SB, washer level 7/5 separate from 6/2 motor and turbo ICM5; p12 color difference open.",
+      "evidence_locator": "printed p115 panels C,F,N,P,Q"
+    },
+    {
+      "id": "P114-D08",
+      "source_page": 115,
+      "source_revision": "TP3904202-P115-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "D4+/D3− and S+/S− physical labels, 11/41 location, separate31/31 and31/10; no E count or actual D2 passive, supply/ground ratings.",
+      "evidence_locator": "printed p115 panels B,G,I"
+    }
+  ]
 }
