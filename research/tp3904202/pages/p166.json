@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "record_id": "TP3904202-P166-R0",
+  "record_id": "TP3904202-P166-R1",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -1510,5 +1510,23 @@
     "new_items": 2,
     "ledger_blob": "19881612bd7b468f1024c77a8f16f6c5b5b4728f",
     "pending_candidates": []
-  }
+  },
+  "deferred_reaudit": [
+    {
+      "id": "P166-D01",
+      "source_page": 167,
+      "source_revision": "TP3904202-P167-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "Repeated physical artwork despite distinct p164 and p166 restraint schematics supports profile separation, not interchangeability or Korean fitment. Dedicated electrical access excluded.",
+      "evidence_locator": "printed p167 / PDF169, all 18 panels; compare p165"
+    },
+    {
+      "id": "P166-D02",
+      "source_page": 167,
+      "source_revision": "TP3904202-P167-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "Explicit 11/41 in physical cluster panel, distinct common supply and ground labels, selected shared charging connector markings. No fuse-protected outlet, physical continuity, exact rating or safe tap.",
+      "evidence_locator": "printed p167 / PDF169, 5/1, 3/1, 15/1, central electrical unit, 31/10, C51, C2"
+    }
+  ]
 }
