@@ -22,7 +22,7 @@
     "audit_limit": "Original Python deferred gate pending; installed equipment, independent exhaustive topology and electrical qualification unapproved."
   },
   "topic": "Radio connections, 4-door",
-  "source_locator": "Original 33042916-byte SHA256 verified, 173 pages; printed120/PDF122/fitz121; whole view, four overlapping enlarged quadrants and three additional 7x crops generated; amplifier and radio crops inspected. Sedan only.",
+  "source_locator": "Original PDF SHA256 verified, 173 pages; printed120/PDF122/fitz121; whole image, four overlapping enlarged quadrants and three separate 7x crops (amplifier, radio, rear antenna) inspected.",
   "source_footnotes": {
     "*": "Connector in radio compartment, 1-pin",
     "**": "Connector at power antenna, 4-pin (junction)"
@@ -312,11 +312,30 @@
   "unresolved_items": [
     "P120-D01: Radio/amplifier/DIN/antenna actual part, terminal face and signal/load specs, speaker polarity, optional dashed equipment and wiring.",
     "P120-D02: F26/F14/F5 permanent/ACC feed, exact outlet taps, actual shared load/ground behavior and observer safety; separate dimmer and rheostat return.",
-    "P120-D03: 6/34/C98/C21/D5 antenna/CD power, command alternatives and color transitions, actual switch and motor behavior; no actuation approval."
+    "P120-D03: 6/34/C98/C21/D5 antenna/CD power, command alternatives and color transitions, actual switch and motor behavior; no actuation approval.",
+    "P120-D04: D5:9 F5/C1:29/C98:1 versus p102 F3/C1:25, actual vehicle/market option and fuse isolation; do not electrically merge or bridge supplies."
   ],
   "sequential_review_disposition": {
     "base_commit": "5dff761901db3d54de0a06061ee4f0ddd4006d58",
     "pending_candidates": "Pending original gate",
     "canonical_ledger_changed": false
-  }
+  },
+  "source_conflicts": [
+    {
+      "id": "P120-C01",
+      "finding": "p120 D5:9 W-SB visibly branches from C98:1 GN-R on F5/C1:29 supply, whereas p102 D5:9 30+ explicitly originates at F3/C1:25 W-SB. p103 labels C1:25 GN-R and F5 locator, but not F3. Preserve source-specific paths; no F3/F5 parallel connection, automatic substitution or actual towing fitment inference."
+    },
+    {
+      "id": "P120-C02",
+      "finding": "C1:33 and34 upper branch short segments are Y-SB and GN-SB respectively, downstream dashed GN-BN and GN; p9 lists downstream colors. Preserve both sides and verify actual continuity; no color-only merging."
+    },
+    {
+      "id": "P120-C03",
+      "finding": "F14 lower2 radio OR vs lower3 p118 ambient and lower4 p94 rear wash/wipe; p96 lighter lower2. Same fuse family not proof of identical physical tap."
+    },
+    {
+      "id": "P120-C04",
+      "finding": "16/7 lower speaker mark appears minus-like although radio 16/1:2 +DR is explicit; preserve raw ambiguity and verify p121 physical leads and part."
+    }
+  ]
 }
