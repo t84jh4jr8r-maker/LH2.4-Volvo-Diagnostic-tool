@@ -1,0 +1,168 @@
+{
+  "schema_version": 2,
+  "record_id": "TP3904202-P147-R0",
+  "document": {
+    "id": "TP3904202",
+    "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
+    "printed_page": 147,
+    "pdf_page_1_based": 149
+  },
+  "runtime_changes": false,
+  "vehicle_connection_approved": false,
+  "next": {
+    "printed_page": 148
+  },
+  "status": {
+    "image": "CONFIRMED",
+    "scope": "POWER_DOOR_MIRROR_ADJUSTMENT_PHYSICAL_ILLUSTRATIONS",
+    "page_capture_closed": false,
+    "page_audit_complete": false,
+    "topology_approved": false,
+    "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
+    "audit_limit": "Source capture pending original Python gate and remote confirmation."
+  },
+  "topic": "Power door mirrors — physical illustrations",
+  "source_locator": "Original SHA-256 verified, 173 pages; printed147/PDF149/fitz148, 596x842pt. Full 3x plus overlapping upper/lower 5x visual inspection.",
+  "components": [
+    "6/14",
+    "C66",
+    "11/14",
+    "11/16",
+    "C143",
+    "15/1",
+    "31/10",
+    "3/1",
+    "C144",
+    "3/23",
+    "3/24",
+    "C65",
+    "6/13"
+  ],
+  "panels": [
+    {
+      "id": "P147-01",
+      "finding": "6/14 mirror assembly detached above door outline, arrow toward door mirror region; C66 connector with selected1 W-BN,2 W-BL,4 W-GN, thick black leader from door harness to enlarged connector. No motor axis, heater element or internal terminals identified."
+    },
+    {
+      "id": "P147-02",
+      "finding": "Central electrical panel perspective with highlighted fuse positions11/14 and11/16, intervening slot unlabelled. No printed rating, lower outlet numeral, upper bridge or physical continuity."
+    },
+    {
+      "id": "P147-03",
+      "finding": "C143 two-row connector perspective, selected11 W-GN,9 W-BN,8 W-BL. p18 table reverses color order; p146 matches. No physical cavity occupancy outside selected labels or mating side established."
+    },
+    {
+      "id": "P147-04",
+      "finding": "15/1 enclosed distribution block with mounting ears and three selected R leads, two dashed locator references into front region; no inference of two installed blocks, exhaustive leads, gauge or measured continuity."
+    },
+    {
+      "id": "P147-05",
+      "finding": "Sedan overview with red route-like markings in forward body/cowl and near-side door, solid leaders to enlarged panels and dashed15/1 references. Locations illustrative only, not measured route length, splice position, conductor continuity or market/steering configuration proof."
+    },
+    {
+      "id": "P147-06",
+      "finding": "31/10 multi-lead body attachment, fastener and enlarged ground-symbol arrow; no individual lead identification, loaded drop, resistance or torque. No31/31 rail depicted."
+    },
+    {
+      "id": "P147-07",
+      "finding": "3/1 circular connector and lock cylinder, selected X SB, two30 R leads. Other cavities unlabeled. No contact matrix, cranking transitions or mating face established."
+    },
+    {
+      "id": "P147-08",
+      "finding": "C144 two-row connector perspective selected21 SB,11 W-GN,10 OR,9 W-BN,8 W-BL; p146 exact match, p18 color order conflict retained for8/9/11. No actual physical orientation, complete population or common ground impedance."
+    },
+    {
+      "id": "P147-09",
+      "finding": "3/23, 3/24 combined switch assembly perspective: two raised mirror-control actuators and adjacent rectangular controls shown; no numbered switch terminals, wire colors, contact state table, neutral or timing. Door outline leader from switch region; do not assign other visible controls new component identities."
+    },
+    {
+      "id": "P147-10",
+      "finding": "6/13 mirror assembly with arrow from door region, C65 selected1 W-BN,2 W-BL,4 W-GN and harness locator. Same selected labels as C66 but distinct assemblies; no installed handedness or internal motor-axis/element construction. Heater pins3/5 shown p145, not labelled here; no inferred vacancy."
+    }
+  ],
+  "terminal_labels": {
+    "C65": {
+      "1": "W-BN",
+      "2": "W-BL",
+      "4": "W-GN"
+    },
+    "C66": {
+      "1": "W-BN",
+      "2": "W-BL",
+      "4": "W-GN"
+    },
+    "C143": {
+      "8": "W-BL",
+      "9": "W-BN",
+      "11": "W-GN"
+    },
+    "C144": {
+      "8": "W-BL",
+      "9": "W-BN",
+      "10": "OR",
+      "11": "W-GN",
+      "21": "SB"
+    },
+    "3/1": {
+      "30": [
+        "R",
+        "R"
+      ],
+      "X": "SB"
+    },
+    "15/1": [
+      "R",
+      "R",
+      "R"
+    ],
+    "11/14": "highlighted position",
+    "11/16": "highlighted position",
+    "31/10": "body attachment only",
+    "3/23,3/24": "combined switch illustration, unnumbered"
+  },
+  "source_conflicts": [
+    {
+      "id": "P147-C01",
+      "finding": "C143/C144 pins8/9/11 W-BL/W-BN/W-GN in p146 and p147 vs p18 BL-W/BN-W/GN-W. Two concordant functional/physical drawings strengthen candidate, not actual base/stripe resolution; preserve both."
+    },
+    {
+      "id": "P147-C02",
+      "finding": "p146 F14 lower3 OR vs p96 lower2 and p94 lower4; p147 only positions14/16, no taps/bridge or rating proof."
+    },
+    {
+      "id": "P147-C03",
+      "finding": "No Mx/My or X/Y contact table on p147; p146 raw direction discrepancy remains. No actual neutral or contact timing."
+    }
+  ],
+  "cross_references": [
+    {
+      "page": 18,
+      "finding": "C144:10 OR,21 SB agree; C143/C144:8/9/11 function matches with reverse color order."
+    },
+    {
+      "page": 94,
+      "finding": "F14 lower4 wiper remains distinct; physical fuse locator only."
+    },
+    {
+      "page": 96,
+      "finding": "X SB physical agrees F14/F16 shared X schematic; no lower2 confirmation."
+    },
+    {
+      "page": 145,
+      "finding": "C65/C66:3 SB and5 BL-GN heating pins separate from motor1/2/4; C143/C144:7/21 heated mirrors physical evidence; current C144:21 adjustment ground only selected here."
+    },
+    {
+      "page": 146,
+      "finding": "Every selected physical motor connector label agrees; no switch terminal/axis/contact or loaded impedance proof."
+    }
+  ],
+  "diagnostic_implications": [
+    "Combined heating and adjustment connector pin functions can be documented separately, without assuming all are fitted on actual vehicle.",
+    "X feed and F14/F16 location evidence supports future supply fault tracing, not fuse ratings or logger power approval.",
+    "31/10 physical ground context only; no common conductor, loaded voltage drop, fault causality or safe measurement design established."
+  ],
+  "unresolved_items": [
+    "P147-D01 actual C65/C66 and C143/C144 mating orientation and fitted color order versus p18, connector population and harness route, part numbers.",
+    "P147-D02 3/23/3/24 switch internal state and axis mapping, F14/F16 socket and rating, X timing, actual31/10 common return and observation safety."
+  ]
+}
