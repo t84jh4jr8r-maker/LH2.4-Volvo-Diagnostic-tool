@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "record_id": "TP3904202-P021-R47",
+  "record_id": "TP3904202-P021-R48",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -949,6 +949,22 @@
       "outcome": "PARTIAL_EVIDENCE",
       "finding": "Sedan antenna6/34 and CD return via junction4/C98:4 to31/13, same labelled endpoint as p120 but no primer pump conductor or actual shared impedance.",
       "evidence_locator": "printed p124 S124-07/08"
+    },
+    {
+      "id": "P021-D01",
+      "source_page": 125,
+      "source_revision": "TP3904202-P125-R0",
+      "outcome": "CONFLICT",
+      "finding": "p125 physical ground labelled31/18 vs p124 radio A14→31/10; A14 SB corroborated but no continuous lead to depicted ground. Do not reassign 31/10 or infer shared pump/radio impedance.",
+      "evidence_locator": "printed p125 panels B/H/I"
+    },
+    {
+      "id": "P021-D02",
+      "source_page": 125,
+      "source_revision": "TP3904202-P125-R0",
+      "outcome": "CONFLICT",
+      "finding": "p125 ground label31/18 vs p124 A6/C9:10→31/9; C9:10 and A6 SB physical corroboration without actual ground endpoint. Keep 31/9 distinct.",
+      "evidence_locator": "printed p125 panels B/H/I"
     }
   ]
 }
