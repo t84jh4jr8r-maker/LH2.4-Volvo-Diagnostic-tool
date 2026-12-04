@@ -173,8 +173,1046 @@
   ],
   "sequential_review_disposition": {
     "base_commit": "c37507558ccd49a66a378970e7b54a4e99d439dd",
-    "status": "PENDING_MANDATORY_REVIEW",
+    "status": "REVIEW_DECISIONS_PREPARED_ORIGIN_LEDGER_PENDING",
     "canonical_ledger_changed": false,
-    "origin_pages_changed": false
+    "origin_pages_changed": false,
+    "review_decisions": [
+      {
+        "id": "P002-D03",
+        "origin_page": 2,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, all physical panels",
+        "rationale": "Reviewed exact issue: Shield terminations and grounding. P165 contains selected SRS and shared physical labels only, not the unresolved circuit-specific path, state, numerical limit, fitted hardware or independent electrical evidence required here. Prior profile/safety and status retained."
+      },
+      {
+        "id": "P004-D03",
+        "origin_page": 4,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, all physical panels",
+        "rationale": "Reviewed exact issue: Japan fuse 25 route. P165 contains selected SRS and shared physical labels only, not the unresolved circuit-specific path, state, numerical limit, fitted hardware or independent electrical evidence required here. Prior profile/safety and status retained."
+      },
+      {
+        "id": "P005-D01",
+        "origin_page": 5,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, all physical panels",
+        "rationale": "Reviewed exact issue: Installed fuse values and equipment. P165 contains selected SRS and shared physical labels only, not the unresolved circuit-specific path, state, numerical limit, fitted hardware or independent electrical evidence required here. Prior profile/safety and status retained."
+      },
+      {
+        "id": "P005-D02",
+        "origin_page": 5,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, central electrical unit panel",
+        "rationale": "Adjacent 11/15 Y and 11/16 SB labels physically shown; p164 upstream port1 bridge is separate schematic evidence. No fuse port number, side, protected outlet, amperage, or specific load/relay behavior established."
+      },
+      {
+        "id": "P006-D01",
+        "origin_page": 6,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, all physical panels",
+        "rationale": "Reviewed exact issue: Switch contact resistance, thresholds and crank transients. P165 contains selected SRS and shared physical labels only, not the unresolved circuit-specific path, state, numerical limit, fitted hardware or independent electrical evidence required here. Prior profile/safety and status retained."
+      },
+      {
+        "id": "P006-D03",
+        "origin_page": 6,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, 3/1 and distribution panels",
+        "rationale": "3/1 X SB, 15R BL-R and two 30 R labels are distinct; adjacent F15 Y/F16 SB physical labels and distribution context support only common supply identification. No X contact state, protected outlet mapping, other ACC/15I variant, or branch load/continuity established."
+      },
+      {
+        "id": "P008-D01",
+        "origin_page": 8,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, all physical panels",
+        "rationale": "Reviewed exact issue: Target body and market harness. P165 contains selected SRS and shared physical labels only, not the unresolved circuit-specific path, state, numerical limit, fitted hardware or independent electrical evidence required here. Prior profile/safety and status retained."
+      },
+      {
+        "id": "P008-D02",
+        "origin_page": 8,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, all physical panels",
+        "rationale": "Reviewed exact issue: Cable bundle, connectors, wire gauge and shielding. P165 contains selected SRS and shared physical labels only, not the unresolved circuit-specific path, state, numerical limit, fitted hardware or independent electrical evidence required here. Prior profile/safety and status retained."
+      },
+      {
+        "id": "P009-D05",
+        "origin_page": 9,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, all physical panels",
+        "rationale": "Reviewed exact issue: C1 pin 24 ground. P165 contains selected SRS and shared physical labels only, not the unresolved circuit-specific path, state, numerical limit, fitted hardware or independent electrical evidence required here. Prior profile/safety and status retained."
+      },
+      {
+        "id": "P010-D01",
+        "origin_page": 10,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, all physical panels",
+        "rationale": "Reviewed exact issue: C2 profile separation and connector viewing orientation. P165 contains selected SRS and shared physical labels only, not the unresolved circuit-specific path, state, numerical limit, fitted hardware or independent electrical evidence required here. Prior profile/safety and status retained."
+      },
+      {
+        "id": "P004-D06",
+        "origin_page": 4,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, all physical panels",
+        "rationale": "Reviewed exact issue: C2:10 and C3:7 branch selection. P165 contains selected SRS and shared physical labels only, not the unresolved circuit-specific path, state, numerical limit, fitted hardware or independent electrical evidence required here. Prior profile/safety and status retained."
+      },
+      {
+        "id": "P011-D01",
+        "origin_page": 11,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, all physical panels",
+        "rationale": "Reviewed exact issue: EZK C2 pin 9 second BN marking and pin 25 color variants. P165 contains selected SRS and shared physical labels only, not the unresolved circuit-specific path, state, numerical limit, fitted hardware or independent electrical evidence required here. Prior profile/safety and status retained."
+      },
+      {
+        "id": "P011-D02",
+        "origin_page": 11,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, all physical panels",
+        "rationale": "Reviewed exact issue: C2 pins 20/21 temperature sensor identity. P165 contains selected SRS and shared physical labels only, not the unresolved circuit-specific path, state, numerical limit, fitted hardware or independent electrical evidence required here. Prior profile/safety and status retained."
+      },
+      {
+        "id": "P011-D03",
+        "origin_page": 11,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, C51 and C2 panels",
+        "rationale": "C51:4 R and C2:22 R selected labels corroborate shared D+ documentary connector identity only. No alternator terminal illustration, resolution of p41 color conflict, voltage/load behavior, actual continuity or safe tap; SRS branch excluded."
+      },
+      {
+        "id": "P011-D04",
+        "origin_page": 11,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, all physical panels",
+        "rationale": "Reviewed exact issue: C2 OBD A/B and ICM links. P165 contains selected SRS and shared physical labels only, not the unresolved circuit-specific path, state, numerical limit, fitted hardware or independent electrical evidence required here. Prior profile/safety and status retained."
+      },
+      {
+        "id": "P011-D05",
+        "origin_page": 11,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, all physical panels",
+        "rationale": "Reviewed exact issue: C2 pins 32/33 turbo/other branch and fitted options. P165 contains selected SRS and shared physical labels only, not the unresolved circuit-specific path, state, numerical limit, fitted hardware or independent electrical evidence required here. Prior profile/safety and status retained."
+      },
+      {
+        "id": "P011-D06",
+        "origin_page": 11,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, all physical panels",
+        "rationale": "Reviewed exact issue: C2 viewing side and installed continuity. P165 contains selected SRS and shared physical labels only, not the unresolved circuit-specific path, state, numerical limit, fitted hardware or independent electrical evidence required here. Prior profile/safety and status retained."
+      },
+      {
+        "id": "P014-D01",
+        "origin_page": 14,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, all physical panels",
+        "rationale": "Reviewed exact issue: C51 ECT :1/:8 versus fuel/ignition :7; sensor identity and endpoints. P165 contains selected SRS and shared physical labels only, not the unresolved circuit-specific path, state, numerical limit, fitted hardware or independent electrical evidence required here. Prior profile/safety and status retained."
+      },
+      {
+        "id": "P014-D02",
+        "origin_page": 14,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, all physical panels",
+        "rationale": "Reviewed exact issue: C51 EZK20 ground and C132 amplifier/knock sensor ground/shield distinctions. P165 contains selected SRS and shared physical labels only, not the unresolved circuit-specific path, state, numerical limit, fitted hardware or independent electrical evidence required here. Prior profile/safety and status retained."
+      },
+      {
+        "id": "P014-D06",
+        "origin_page": 14,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, all physical panels",
+        "rationale": "Reviewed exact issue: Connector orientation, actual electrical levels and continuity. P165 contains selected SRS and shared physical labels only, not the unresolved circuit-specific path, state, numerical limit, fitted hardware or independent electrical evidence required here. Prior profile/safety and status retained."
+      },
+      {
+        "id": "P021-D01",
+        "origin_page": 21,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, 31/31,31/10 and 15/1 panels",
+        "rationale": "Physical 31/31 strip and separate 31/10 body multi-lead ground, and selective 15/1 illustration with three R leads, corroborate common locations only. No individual ground conductor identity, branch count, ground impedance, fuse socket continuity or device-specific behavior."
+      },
+      {
+        "id": "P022-D08",
+        "origin_page": 22,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, all physical panels",
+        "rationale": "Reviewed exact issue: LH/EZK signal semantics and instrument/offpage endpoints; no protocol inferred. P165 contains selected SRS and shared physical labels only, not the unresolved circuit-specific path, state, numerical limit, fitted hardware or independent electrical evidence required here. Prior profile/safety and status retained."
+      },
+      {
+        "id": "P030-D03",
+        "origin_page": 30,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, all physical panels",
+        "rationale": "Reviewed exact issue: Cruise 4/3:14 diagnostic socket B2 Y and protocol. P165 contains selected SRS and shared physical labels only, not the unresolved circuit-specific path, state, numerical limit, fitted hardware or independent electrical evidence required here. Prior profile/safety and status retained."
+      },
+      {
+        "id": "P034-D06",
+        "origin_page": 34,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, all physical panels",
+        "rationale": "Reviewed exact issue: EZK5 permanent and EZK6 switched supply fuse ports, C2:9 alternatives, physical continuity and thresholds. P165 contains selected SRS and shared physical labels only, not the unresolved circuit-specific path, state, numerical limit, fitted hardware or independent electrical evidence required here. Prior profile/safety and status retained."
+      },
+      {
+        "id": "P035-D02",
+        "origin_page": 35,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, all physical panels",
+        "rationale": "Reviewed exact issue: C2:32 BN illustrated without corresponding NA p34 route; exact profile and fitment. P165 contains selected SRS and shared physical labels only, not the unresolved circuit-specific path, state, numerical limit, fitted hardware or independent electrical evidence required here. Prior profile/safety and status retained."
+      },
+      {
+        "id": "P036-D03",
+        "origin_page": 36,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, all physical panels",
+        "rationale": "Reviewed exact issue: Turbo EZK5 C2:32 vs NA C2:9, F1 printed ports, actual supply and ground measurement. P165 contains selected SRS and shared physical labels only, not the unresolved circuit-specific path, state, numerical limit, fitted hardware or independent electrical evidence required here. Prior profile/safety and status retained."
+      },
+      {
+        "id": "P036-D04",
+        "origin_page": 36,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, all physical panels",
+        "rationale": "Reviewed exact issue: Turbo tach branch p36 raw 5/1:A no terminal numeral; dedicated cluster circuit required. P165 contains selected SRS and shared physical labels only, not the unresolved circuit-specific path, state, numerical limit, fitted hardware or independent electrical evidence required here. Prior profile/safety and status retained."
+      },
+      {
+        "id": "P040-D01",
+        "origin_page": 40,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, 15/1 panel",
+        "rationale": "15/1 enclosure and three selected R leads physically illustrated; not a full branch population or proof of B+ cable gauge, lug, distribution count, fused paths or switch 15I color."
+      },
+      {
+        "id": "P040-D02",
+        "origin_page": 40,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, C51 and C2 panels",
+        "rationale": "C51:4 R and C2:22 R selected labels corroborate shared D+ documentary connector identity only. No alternator terminal illustration, resolution of p41 color conflict, voltage/load behavior, actual continuity or safe tap; SRS branch excluded."
+      },
+      {
+        "id": "P041-D01",
+        "origin_page": 41,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, C51 and C2 panels",
+        "rationale": "C51:4 R and C2:22 R selected labels corroborate shared D+ documentary connector identity only. No alternator terminal illustration, resolution of p41 color conflict, voltage/load behavior, actual continuity or safe tap; SRS branch excluded."
+      },
+      {
+        "id": "P046-D05",
+        "origin_page": 46,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, 31/31,31/10 and 15/1 panels",
+        "rationale": "Physical 31/31 strip and separate 31/10 body multi-lead ground, and selective 15/1 illustration with three R leads, corroborate common locations only. No individual ground conductor identity, branch count, ground impedance, fuse socket continuity or device-specific behavior."
+      },
+      {
+        "id": "P047-D01",
+        "origin_page": 47,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, all physical panels",
+        "rationale": "Reviewed exact issue: Actual fitted lighting relay/connector orientation, physical continuity and market-specific hardware. P165 contains selected SRS and shared physical labels only, not the unresolved circuit-specific path, state, numerical limit, fitted hardware or independent electrical evidence required here. Prior profile/safety and status retained."
+      },
+      {
+        "id": "P055-D01",
+        "origin_page": 55,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, all physical panels",
+        "rationale": "Reviewed exact issue: USA fitted lamp, stalk and relay part numbers, physical connector viewing side and harness routing. P165 contains selected SRS and shared physical labels only, not the unresolved circuit-specific path, state, numerical limit, fitted hardware or independent electrical evidence required here. Prior profile/safety and status retained."
+      },
+      {
+        "id": "P056-D03",
+        "origin_page": 56,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, all physical panels",
+        "rationale": "Reviewed exact issue: Independent complete Canadian segment audit and safe non-invasive input design; physical ground and socket mapping. P165 contains selected SRS and shared physical labels only, not the unresolved circuit-specific path, state, numerical limit, fitted hardware or independent electrical evidence required here. Prior profile/safety and status retained."
+      },
+      {
+        "id": "P057-D01",
+        "origin_page": 57,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, all physical panels",
+        "rationale": "Reviewed exact issue: Canada actual switch five labeled positions/six leads, housing orientation, part numbers and harness routing. P165 contains selected SRS and shared physical labels only, not the unresolved circuit-specific path, state, numerical limit, fitted hardware or independent electrical evidence required here. Prior profile/safety and status retained."
+      },
+      {
+        "id": "P068-D05",
+        "origin_page": 68,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, 3/1 and distribution panels",
+        "rationale": "3/1 X SB, 15R BL-R and two 30 R labels are distinct; adjacent F15 Y/F16 SB physical labels and distribution context support only common supply identification. No X contact state, protected outlet mapping, other ACC/15I variant, or branch load/continuity established."
+      },
+      {
+        "id": "P075-C-D01",
+        "origin_page": 11,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, all physical panels",
+        "rationale": "Reviewed exact issue: OBD C2:25 turbo wire color p98 GN-GR vs p99 GN-R; NA GN-W remains separately shown. P165 contains selected SRS and shared physical labels only, not the unresolved circuit-specific path, state, numerical limit, fitted hardware or independent electrical evidence required here. Prior profile/safety and status retained."
+      },
+      {
+        "id": "P075-C-D02",
+        "origin_page": 11,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, all physical panels",
+        "rationale": "Reviewed exact issue: OBD A/B actual fitted sockets, line voltage, waveform, loading and diagnostic protocol. P165 contains selected SRS and shared physical labels only, not the unresolved circuit-specific path, state, numerical limit, fitted hardware or independent electrical evidence required here. Prior profile/safety and status retained."
+      },
+      {
+        "id": "P080-D01",
+        "origin_page": 80,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, all physical panels",
+        "rationale": "Reviewed exact issue: Named p80 market front foglamp pins1/2 versus p78/p79 pins3/4; exact lamp hardware/connector cavity and body fitment. P165 contains selected SRS and shared physical labels only, not the unresolved circuit-specific path, state, numerical limit, fitted hardware or independent electrical evidence required here. Prior profile/safety and status retained."
+      },
+      {
+        "id": "P087-D02",
+        "origin_page": 87,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, 15/1 panel",
+        "rationale": "15/1 enclosure and three selected R leads physically illustrated; not a full branch population or proof of B+ cable gauge, lug, distribution count, fused paths or switch 15I color."
+      },
+      {
+        "id": "P088-D01",
+        "origin_page": 88,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, central electrical unit panel",
+        "rationale": "Adjacent 11/15 Y and 11/16 SB labels physically shown; p164 upstream port1 bridge is separate schematic evidence. No fuse port number, side, protected outlet, amperage, or specific load/relay behavior established."
+      },
+      {
+        "id": "P088-D02",
+        "origin_page": 88,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, all physical panels",
+        "rationale": "Reviewed exact issue: C2:4 Y and C2:17 BL-SB two horn parallel circuit; SRS R stub vs non-SRS contact/brush SB path and unnumbered grounds. P165 contains selected SRS and shared physical labels only, not the unresolved circuit-specific path, state, numerical limit, fitted hardware or independent electrical evidence required here. Prior profile/safety and status retained."
+      },
+      {
+        "id": "P089-D02",
+        "origin_page": 89,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, all physical panels",
+        "rationale": "Reviewed exact issue: SRS and non-SRS horn column BL-SB versus wheel-side R/SB and unnumbered ground; actual contact geometry and fitted variant. P165 contains selected SRS and shared physical labels only, not the unresolved circuit-specific path, state, numerical limit, fitted hardware or independent electrical evidence required here. Prior profile/safety and status retained."
+      },
+      {
+        "id": "P090-D01",
+        "origin_page": 90,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, central electrical unit panel",
+        "rationale": "Adjacent 11/15 Y and 11/16 SB labels physically shown; p164 upstream port1 bridge is separate schematic evidence. No fuse port number, side, protected outlet, amperage, or specific load/relay behavior established."
+      },
+      {
+        "id": "P096-D02",
+        "origin_page": 96,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, 31/31,31/10 and 15/1 panels",
+        "rationale": "Physical 31/31 strip and separate 31/10 body multi-lead ground, and selective 15/1 illustration with three R leads, corroborate common locations only. No individual ground conductor identity, branch count, ground impedance, fuse socket continuity or device-specific behavior."
+      },
+      {
+        "id": "P098-D01",
+        "origin_page": 98,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, all physical panels",
+        "rationale": "Reviewed exact issue: Historical A5→4/42:1 assignment contradicted by 14x p98 source; A6 has both dashed Y-R alternatives, A5 no drawn wire. P165 contains selected SRS and shared physical labels only, not the unresolved circuit-specific path, state, numerical limit, fitted hardware or independent electrical evidence required here. Prior profile/safety and status retained."
+      },
+      {
+        "id": "P098-D02",
+        "origin_page": 98,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, all physical panels",
+        "rationale": "Reviewed exact issue: OBD A4 15R supply from F12/F13 upper1 bridge vs p4 F13 lower BL; A8 ground31/2 and physical input safety. P165 contains selected SRS and shared physical labels only, not the unresolved circuit-specific path, state, numerical limit, fitted hardware or independent electrical evidence required here. Prior profile/safety and status retained."
+      },
+      {
+        "id": "P098-D03",
+        "origin_page": 98,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, all physical panels",
+        "rationale": "Reviewed exact issue: OBD B5 SRS endpoint, B6 power-seat branch and C158:4 convergence, A3 ABS and B2 cruise; fitted option and physical wiring. P165 contains selected SRS and shared physical labels only, not the unresolved circuit-specific path, state, numerical limit, fitted hardware or independent electrical evidence required here. Prior profile/safety and status retained."
+      },
+      {
+        "id": "P100-D03",
+        "origin_page": 100,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, 5/1 panel",
+        "rationale": "Cluster rear explicitly labels 11/41 and 10/77; D:4 BL-R and D:3 BN physical labels. Corroborates only relevant common cluster component/supply/return identity, not other warning circuits, internal trace, fuse rating, actual polarity/continuity or fitted equipment. SRS branch excluded."
+      },
+      {
+        "id": "P103-D02",
+        "origin_page": 103,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, 5/1 panel",
+        "rationale": "Cluster rear explicitly labels 11/41 and 10/77; D:4 BL-R and D:3 BN physical labels. Corroborates only relevant common cluster component/supply/return identity, not other warning circuits, internal trace, fuse rating, actual polarity/continuity or fitted equipment. SRS branch excluded."
+      },
+      {
+        "id": "P104-D03",
+        "origin_page": 104,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, 5/1 panel",
+        "rationale": "Cluster rear explicitly labels 11/41 and 10/77; D:4 BL-R and D:3 BN physical labels. Corroborates only relevant common cluster component/supply/return identity, not other warning circuits, internal trace, fuse rating, actual polarity/continuity or fitted equipment. SRS branch excluded."
+      },
+      {
+        "id": "P104-D05",
+        "origin_page": 104,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, all physical panels",
+        "rationale": "Reviewed exact issue: False bulb-failure assertion or suppression at instrument cluster 5/1 C:15 / 7/75 K: native module/wiring defect versus diagnostic observer loading, leakage, backfeed or ground-reference fault. P165 contains selected SRS and shared physical labels only, not the unresolved circuit-specific path, state, numerical limit, fitted hardware or independent electrical evidence required here. Prior profile/safety and status retained."
+      },
+      {
+        "id": "P105-D01",
+        "origin_page": 105,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, 5/1 panel",
+        "rationale": "Cluster rear explicitly labels 11/41 and 10/77; D:4 BL-R and D:3 BN physical labels. Corroborates only relevant common cluster component/supply/return identity, not other warning circuits, internal trace, fuse rating, actual polarity/continuity or fitted equipment. SRS branch excluded."
+      },
+      {
+        "id": "P105-D02",
+        "origin_page": 105,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, 31/31,31/10 and 15/1 panels",
+        "rationale": "Physical 31/31 strip and separate 31/10 body multi-lead ground, and selective 15/1 illustration with three R leads, corroborate common locations only. No individual ground conductor identity, branch count, ground impedance, fuse socket continuity or device-specific behavior."
+      },
+      {
+        "id": "P107-D01",
+        "origin_page": 107,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, all physical panels",
+        "rationale": "Reviewed exact issue: K/1 raw BLY versus C:15 BL-Y and p106 BL-Y; highlighted 10/88 rear holder, actual cluster PCB and module/connector mating side. P165 contains selected SRS and shared physical labels only, not the unresolved circuit-specific path, state, numerical limit, fitted hardware or independent electrical evidence required here. Prior profile/safety and status retained."
+      },
+      {
+        "id": "P108-D03",
+        "origin_page": 108,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, 5/1 panel",
+        "rationale": "Cluster rear explicitly labels 11/41 and 10/77; D:4 BL-R and D:3 BN physical labels. Corroborates only relevant common cluster component/supply/return identity, not other warning circuits, internal trace, fuse rating, actual polarity/continuity or fitted equipment. SRS branch excluded."
+      },
+      {
+        "id": "P109-D01",
+        "origin_page": 109,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, all physical panels",
+        "rationale": "Reviewed exact issue: Physical 10/88 holder, D:4 and C:15 connector, C7:1/2, C1:3/4 and unnumbered 3/9 leads; exact fitted parts. P165 contains selected SRS and shared physical labels only, not the unresolved circuit-specific path, state, numerical limit, fitted hardware or independent electrical evidence required here. Prior profile/safety and status retained."
+      },
+      {
+        "id": "P109-D02",
+        "origin_page": 109,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, 31/31,31/10 and 15/1 panels",
+        "rationale": "Physical 31/31 strip and separate 31/10 body multi-lead ground, and selective 15/1 illustration with three R leads, corroborate common locations only. No individual ground conductor identity, branch count, ground impedance, fuse socket continuity or device-specific behavior."
+      },
+      {
+        "id": "P109-D03",
+        "origin_page": 109,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, all physical panels",
+        "rationale": "Reviewed exact issue: Native and observer-induced 10/88 warning assertion/suppression and safe physical monitoring. P165 contains selected SRS and shared physical labels only, not the unresolved circuit-specific path, state, numerical limit, fitted hardware or independent electrical evidence required here. Prior profile/safety and status retained."
+      },
+      {
+        "id": "P110-D03",
+        "origin_page": 110,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, all physical panels",
+        "rationale": "Reviewed exact issue: B:6/B:7 C9:1 C29:3/4 3/44 return and distinct 31/9,31/10; false or suppressed safety warning under observer loading. P165 contains selected SRS and shared physical labels only, not the unresolved circuit-specific path, state, numerical limit, fitted hardware or independent electrical evidence required here. Prior profile/safety and status retained."
+      },
+      {
+        "id": "P111-D03",
+        "origin_page": 111,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, 31/31,31/10 and 15/1 panels",
+        "rationale": "Physical 31/31 strip and separate 31/10 body multi-lead ground, and selective 15/1 illustration with three R leads, corroborate common locations only. No individual ground conductor identity, branch count, ground impedance, fuse socket continuity or device-specific behavior."
+      },
+      {
+        "id": "P112-D03",
+        "origin_page": 112,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, all physical panels",
+        "rationale": "Reviewed exact issue: F9 lower branches 3/4, F10 upper bridge, C1:13 C144:2 C2:35 and ground path construction. P165 contains selected SRS and shared physical labels only, not the unresolved circuit-specific path, state, numerical limit, fitted hardware or independent electrical evidence required here. Prior profile/safety and status retained."
+      },
+      {
+        "id": "P113-D03",
+        "origin_page": 113,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, all physical panels",
+        "rationale": "Reviewed exact issue: Door switch and C1/C144 multiple W-SB labels, C29 latch return and distinct 31/9,31/10 grounds. P165 contains selected SRS and shared physical labels only, not the unresolved circuit-specific path, state, numerical limit, fitted hardware or independent electrical evidence required here. Prior profile/safety and status retained."
+      },
+      {
+        "id": "P114-D01",
+        "origin_page": 114,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, all physical panels",
+        "rationale": "Reviewed exact issue: Cluster connector E 1-pin legend vs E1/E2 drawing and dot; C:12 omission, fitted cluster/cavity orientation and options. P165 contains selected SRS and shared physical labels only, not the unresolved circuit-specific path, state, numerical limit, fitted hardware or independent electrical evidence required here. Prior profile/safety and status retained."
+      },
+      {
+        "id": "P114-D02",
+        "origin_page": 114,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, 5/1 panel",
+        "rationale": "Cluster rear explicitly labels 11/41 and 10/77; D:4 BL-R and D:3 BN physical labels. Corroborates only relevant common cluster component/supply/return identity, not other warning circuits, internal trace, fuse rating, actual polarity/continuity or fitted equipment. SRS branch excluded."
+      },
+      {
+        "id": "P114-D03",
+        "origin_page": 114,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, all physical panels",
+        "rationale": "Reviewed exact issue: 7/7 cluster sender, 6/33-1/-2 fuel sender, D:1/2 and E speed signals, A:6 coil tach safe observation. P165 contains selected SRS and shared physical labels only, not the unresolved circuit-specific path, state, numerical limit, fitted hardware or independent electrical evidence required here. Prior profile/safety and status retained."
+      },
+      {
+        "id": "P114-D04",
+        "origin_page": 114,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, all physical panels",
+        "rationale": "Reviewed exact issue: Washer fluid level alternate C2:32/C3:24 candidate, 31/1/31/2, brake and oil switch actual fitment. P165 contains selected SRS and shared physical labels only, not the unresolved circuit-specific path, state, numerical limit, fitted hardware or independent electrical evidence required here. Prior profile/safety and status retained."
+      },
+      {
+        "id": "P114-D05",
+        "origin_page": 114,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, all physical panels",
+        "rationale": "Reviewed exact issue: False assertion/suppression of bulb, brake, charging, oil, MIL and belt warnings under native faults or diagnostic observer. P165 contains selected SRS and shared physical labels only, not the unresolved circuit-specific path, state, numerical limit, fitted hardware or independent electrical evidence required here. Prior profile/safety and status retained."
+      },
+      {
+        "id": "P114-D06",
+        "origin_page": 114,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, all physical panels",
+        "rationale": "Reviewed exact issue: Candidate internal diode test bus and 10/87 D+ lamp-check path, diode orientation and exact branch topology. P165 contains selected SRS and shared physical labels only, not the unresolved circuit-specific path, state, numerical limit, fitted hardware or independent electrical evidence required here. Prior profile/safety and status retained."
+      },
+      {
+        "id": "P114-D07",
+        "origin_page": 114,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, all physical panels",
+        "rationale": "Reviewed exact issue: C2:16 SB oil path correction vs C2:18 washer motor; C2:32/C3 washer level variant versus turbo ICM5. P165 contains selected SRS and shared physical labels only, not the unresolved circuit-specific path, state, numerical limit, fitted hardware or independent electrical evidence required here. Prior profile/safety and status retained."
+      },
+      {
+        "id": "P114-D08",
+        "origin_page": 114,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, 5/1 panel",
+        "rationale": "Cluster rear explicitly labels 11/41 and 10/77; D:4 BL-R and D:3 BN physical labels. Corroborates only relevant common cluster component/supply/return identity, not other warning circuits, internal trace, fuse rating, actual polarity/continuity or fitted equipment. SRS branch excluded."
+      },
+      {
+        "id": "P115-D01",
+        "origin_page": 115,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, all physical panels",
+        "rationale": "Reviewed exact issue: E pin count, D7/5/3 identity and fitted connector orientation. P165 contains selected SRS and shared physical labels only, not the unresolved circuit-specific path, state, numerical limit, fitted hardware or independent electrical evidence required here. Prior profile/safety and status retained."
+      },
+      {
+        "id": "P115-D02",
+        "origin_page": 115,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, 5/1 panel",
+        "rationale": "Cluster rear explicitly labels 11/41 and 10/77; D:4 BL-R and D:3 BN physical labels. Corroborates only relevant common cluster component/supply/return identity, not other warning circuits, internal trace, fuse rating, actual polarity/continuity or fitted equipment. SRS branch excluded."
+      },
+      {
+        "id": "P115-D03",
+        "origin_page": 115,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, all physical panels",
+        "rationale": "Reviewed exact issue: C3:24 R-SB vs p12 BL-W and C2:32 variant distinction. P165 contains selected SRS and shared physical labels only, not the unresolved circuit-specific path, state, numerical limit, fitted hardware or independent electrical evidence required here. Prior profile/safety and status retained."
+      },
+      {
+        "id": "P115-D05",
+        "origin_page": 115,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, all physical panels",
+        "rationale": "Reviewed exact issue: Optical warning positions, illumination and native vs observer interference. P165 contains selected SRS and shared physical labels only, not the unresolved circuit-specific path, state, numerical limit, fitted hardware or independent electrical evidence required here. Prior profile/safety and status retained."
+      },
+      {
+        "id": "P116-D02",
+        "origin_page": 116,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, all physical panels",
+        "rationale": "Reviewed exact issue: D2 series passive and internal S−/A2 junction, observer loading. P165 contains selected SRS and shared physical labels only, not the unresolved circuit-specific path, state, numerical limit, fitted hardware or independent electrical evidence required here. Prior profile/safety and status retained."
+      },
+      {
+        "id": "P116-D04",
+        "origin_page": 116,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, 5/1 panel",
+        "rationale": "Cluster rear explicitly labels 11/41 and 10/77; D:4 BL-R and D:3 BN physical labels. Corroborates only relevant common cluster component/supply/return identity, not other warning circuits, internal trace, fuse rating, actual polarity/continuity or fitted equipment. SRS branch excluded."
+      },
+      {
+        "id": "P117-D02",
+        "origin_page": 117,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, 5/1 panel",
+        "rationale": "Cluster rear explicitly labels 11/41 and 10/77; D:4 BL-R and D:3 BN physical labels. Corroborates only relevant common cluster component/supply/return identity, not other warning circuits, internal trace, fuse rating, actual polarity/continuity or fitted equipment. SRS branch excluded."
+      },
+      {
+        "id": "P119-D02",
+        "origin_page": 119,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, 31/31,31/10 and 15/1 panels",
+        "rationale": "Physical 31/31 strip and separate 31/10 body multi-lead ground, and selective 15/1 illustration with three R leads, corroborate common locations only. No individual ground conductor identity, branch count, ground impedance, fuse socket continuity or device-specific behavior."
+      },
+      {
+        "id": "P120-D02",
+        "origin_page": 120,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, all physical panels",
+        "rationale": "Reviewed exact issue: F26/F14/F5 supply separation, rheostat and dimmer, return and observer loading. P165 contains selected SRS and shared physical labels only, not the unresolved circuit-specific path, state, numerical limit, fitted hardware or independent electrical evidence required here. Prior profile/safety and status retained."
+      },
+      {
+        "id": "P121-D02",
+        "origin_page": 121,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, 15/1 panel",
+        "rationale": "15/1 enclosure and three selected R leads physically illustrated; not a full branch population or proof of B+ cable gauge, lug, distribution count, fused paths or switch 15I color."
+      },
+      {
+        "id": "P123-D01",
+        "origin_page": 123,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, all physical panels",
+        "rationale": "Reviewed exact issue: Radio16/1:9 GN-R physical p123 vs +Batt P-SB p122 and sedan p121. P165 contains selected SRS and shared physical labels only, not the unresolved circuit-specific path, state, numerical limit, fitted hardware or independent electrical evidence required here. Prior profile/safety and status retained."
+      },
+      {
+        "id": "P124-D02",
+        "origin_page": 124,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, all physical panels",
+        "rationale": "Reviewed exact issue: Integrated A14/31/10, A6/C9:10/31/9, RF31/35 returns and F26 upper R vs P-SB. P165 contains selected SRS and shared physical labels only, not the unresolved circuit-specific path, state, numerical limit, fitted hardware or independent electrical evidence required here. Prior profile/safety and status retained."
+      },
+      {
+        "id": "P124-D03",
+        "origin_page": 124,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, all physical panels",
+        "rationale": "Reviewed exact issue: Integrated A5 dimmer 2/37:12 vs :2, 2/3:6 and rheostat BL/W color transitions. P165 contains selected SRS and shared physical labels only, not the unresolved circuit-specific path, state, numerical limit, fitted hardware or independent electrical evidence required here. Prior profile/safety and status retained."
+      },
+      {
+        "id": "P125-D02",
+        "origin_page": 125,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, 3/1 and distribution panels",
+        "rationale": "3/1 X SB, 15R BL-R and two 30 R labels are distinct; adjacent F15 Y/F16 SB physical labels and distribution context support only common supply identification. No X contact state, protected outlet mapping, other ACC/15I variant, or branch load/continuity established."
+      },
+      {
+        "id": "P125-D03",
+        "origin_page": 125,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, all physical panels",
+        "rationale": "Reviewed exact issue: 31/18 ground panel vs p124 separate 31/9,31/10,31/13,31/35 and C9:10 radio A6/A12 reference. P165 contains selected SRS and shared physical labels only, not the unresolved circuit-specific path, state, numerical limit, fitted hardware or independent electrical evidence required here. Prior profile/safety and status retained."
+      },
+      {
+        "id": "P126-D01",
+        "origin_page": 126,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, 3/1 and distribution panels",
+        "rationale": "3/1 X SB, 15R BL-R and two 30 R labels are distinct; adjacent F15 Y/F16 SB physical labels and distribution context support only common supply identification. No X contact state, protected outlet mapping, other ACC/15I variant, or branch load/continuity established."
+      },
+      {
+        "id": "P126-D04",
+        "origin_page": 126,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, all physical panels",
+        "rationale": "Reviewed exact issue: Estate 16/16 RF center/outer and +ANT path, C98/junction1/3/4, CD and distinct 31/9,31/10,31/11 returns. P165 contains selected SRS and shared physical labels only, not the unresolved circuit-specific path, state, numerical limit, fitted hardware or independent electrical evidence required here. Prior profile/safety and status retained."
+      },
+      {
+        "id": "P126-D05",
+        "origin_page": 126,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, all physical panels",
+        "rationale": "Reviewed exact issue: Integrated A5 literal 2/37:12 and3/2:4→2/3:6, A10/A11 rheostat color transitions at 5/1 A5/B1. P165 contains selected SRS and shared physical labels only, not the unresolved circuit-specific path, state, numerical limit, fitted hardware or independent electrical evidence required here. Prior profile/safety and status retained."
+      },
+      {
+        "id": "P127-D03",
+        "origin_page": 127,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, 3/1 and distribution panels",
+        "rationale": "3/1 X SB, 15R BL-R and two 30 R labels are distinct; adjacent F15 Y/F16 SB physical labels and distribution context support only common supply identification. No X contact state, protected outlet mapping, other ACC/15I variant, or branch load/continuity established."
+      },
+      {
+        "id": "P128-D02",
+        "origin_page": 128,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, all physical panels",
+        "rationale": "Reviewed exact issue: F12:4 M46 vs p68:3/p102:2, 15R supply and loaded drops. P165 contains selected SRS and shared physical labels only, not the unresolved circuit-specific path, state, numerical limit, fitted hardware or independent electrical evidence required here. Prior profile/safety and status retained."
+      },
+      {
+        "id": "P128-D03",
+        "origin_page": 128,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, all physical panels",
+        "rationale": "Reviewed exact issue: C2:25/C117:2 dashed Y-GR M46 vs LH A2 diagnostic variants. P165 contains selected SRS and shared physical labels only, not the unresolved circuit-specific path, state, numerical limit, fitted hardware or independent electrical evidence required here. Prior profile/safety and status retained."
+      },
+      {
+        "id": "P128-D05",
+        "origin_page": 128,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, all physical panels",
+        "rationale": "Reviewed exact issue: M46 10/80 output indicator and 8/1 command versus mechanical engagement. P165 contains selected SRS and shared physical labels only, not the unresolved circuit-specific path, state, numerical limit, fitted hardware or independent electrical evidence required here. Prior profile/safety and status retained."
+      },
+      {
+        "id": "P129-D02",
+        "origin_page": 129,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, 31/31,31/10 and 15/1 panels",
+        "rationale": "Physical 31/31 strip and separate 31/10 body multi-lead ground, and selective 15/1 illustration with three R leads, corroborate common locations only. No individual ground conductor identity, branch count, ground impedance, fuse socket continuity or device-specific behavior."
+      },
+      {
+        "id": "P129-D04",
+        "origin_page": 129,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, all physical panels",
+        "rationale": "Reviewed exact issue: M46 8/1 two leads, 3/42-1 body-ground candidate and manual lamp10/80 physical holder. P165 contains selected SRS and shared physical labels only, not the unresolved circuit-specific path, state, numerical limit, fitted hardware or independent electrical evidence required here. Prior profile/safety and status retained."
+      },
+      {
+        "id": "P130-D02",
+        "origin_page": 130,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, 5/1 panel",
+        "rationale": "Cluster rear explicitly labels 11/41 and 10/77; D:4 BL-R and D:3 BN physical labels. Corroborates only relevant common cluster component/supply/return identity, not other warning circuits, internal trace, fuse rating, actual polarity/continuity or fitted equipment. SRS branch excluded."
+      },
+      {
+        "id": "P130-D03",
+        "origin_page": 130,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, all physical panels",
+        "rationale": "Reviewed exact issue: 10/79 D:4/L:2 differential indicator, 8/1 relay command versus actual hydraulic gear and observer effects. P165 contains selected SRS and shared physical labels only, not the unresolved circuit-specific path, state, numerical limit, fitted hardware or independent electrical evidence required here. Prior profile/safety and status retained."
+      },
+      {
+        "id": "P131-D02",
+        "origin_page": 131,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, 5/1 panel",
+        "rationale": "Cluster rear explicitly labels 11/41 and 10/77; D:4 BL-R and D:3 BN physical labels. Corroborates only relevant common cluster component/supply/return identity, not other warning circuits, internal trace, fuse rating, actual polarity/continuity or fitted equipment. SRS branch excluded."
+      },
+      {
+        "id": "P131-D04",
+        "origin_page": 131,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, all physical panels",
+        "rationale": "Reviewed exact issue: AW 3/42-2 BN and 8/1 single lead physical illustration, actual return/fitment. P165 contains selected SRS and shared physical labels only, not the unresolved circuit-specific path, state, numerical limit, fitted hardware or independent electrical evidence required here. Prior profile/safety and status retained."
+      },
+      {
+        "id": "P131-D05",
+        "origin_page": 131,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, 31/31,31/10 and 15/1 panels",
+        "rationale": "Physical 31/31 strip and separate 31/10 body multi-lead ground, and selective 15/1 illustration with three R leads, corroborate common locations only. No individual ground conductor identity, branch count, ground impedance, fuse socket continuity or device-specific behavior."
+      },
+      {
+        "id": "P132-D02",
+        "origin_page": 132,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, all physical panels",
+        "rationale": "Reviewed exact issue: F9/F10 and F2/F4 supply bridges, F9:3/F4:2, 15I BL-Y versus earlier physical label. P165 contains selected SRS and shared physical labels only, not the unresolved circuit-specific path, state, numerical limit, fitted hardware or independent electrical evidence required here. Prior profile/safety and status retained."
+      },
+      {
+        "id": "P132-D03",
+        "origin_page": 132,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, all physical panels",
+        "rationale": "Reviewed exact issue: 2/45 coil4/2 series diode-like symbol, contact1/3, 8/36 internal diode/contact and ground path. P165 contains selected SRS and shared physical labels only, not the unresolved circuit-specific path, state, numerical limit, fitted hardware or independent electrical evidence required here. Prior profile/safety and status retained."
+      },
+      {
+        "id": "P133-D03",
+        "origin_page": 133,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, 15/1 panel",
+        "rationale": "15/1 enclosure and three selected R leads physically illustrated; not a full branch population or proof of B+ cable gauge, lug, distribution count, fused paths or switch 15I color."
+      },
+      {
+        "id": "P133-D04",
+        "origin_page": 133,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, 31/31,31/10 and 15/1 panels",
+        "rationale": "Physical 31/31 strip and separate 31/10 body multi-lead ground, and selective 15/1 illustration with three R leads, corroborate common locations only. No individual ground conductor identity, branch count, ground impedance, fuse socket continuity or device-specific behavior."
+      },
+      {
+        "id": "P134-D03",
+        "origin_page": 134,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, all physical panels",
+        "rationale": "Reviewed exact issue: ABS F24 15I, permanent battery hydraulic branch, F4 brake switch and ground allocation. P165 contains selected SRS and shared physical labels only, not the unresolved circuit-specific path, state, numerical limit, fitted hardware or independent electrical evidence required here. Prior profile/safety and status retained."
+      },
+      {
+        "id": "P134-D05",
+        "origin_page": 134,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, all physical panels",
+        "rationale": "Reviewed exact issue: ABS A3 endpoint and exact installed module protocol. P165 contains selected SRS and shared physical labels only, not the unresolved circuit-specific path, state, numerical limit, fitted hardware or independent electrical evidence required here. Prior profile/safety and status retained."
+      },
+      {
+        "id": "P135-D03",
+        "origin_page": 135,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, all physical panels",
+        "rationale": "Reviewed exact issue: ABS4/16 and8/15 terminal lists, unmarked cavities, fuse positions and physical31/31. P165 contains selected SRS and shared physical labels only, not the unresolved circuit-specific path, state, numerical limit, fitted hardware or independent electrical evidence required here. Prior profile/safety and status retained."
+      },
+      {
+        "id": "P136-D03",
+        "origin_page": 136,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, all physical panels",
+        "rationale": "Reviewed exact issue: Master/local window switch neutral and pressed states, rear enable3/22, differential motor polarity, actual supply/ground coupling and non-invasive observation safety. P165 contains selected SRS and shared physical labels only, not the unresolved circuit-specific path, state, numerical limit, fitted hardware or independent electrical evidence required here. Prior profile/safety and status retained."
+      },
+      {
+        "id": "P137-D02",
+        "origin_page": 137,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, 31/31,31/10 and 15/1 panels",
+        "rationale": "Physical 31/31 strip and separate 31/10 body multi-lead ground, and selective 15/1 illustration with three R leads, corroborate common locations only. No individual ground conductor identity, branch count, ground impedance, fuse socket continuity or device-specific behavior."
+      },
+      {
+        "id": "P138-D03",
+        "origin_page": 138,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, all physical panels",
+        "rationale": "Reviewed exact issue: Central locking motor differential waveform/current, shared 31/31 and 31/10 ground reference, input safety. P165 contains selected SRS and shared physical labels only, not the unresolved circuit-specific path, state, numerical limit, fitted hardware or independent electrical evidence required here. Prior profile/safety and status retained."
+      },
+      {
+        "id": "P139-D01",
+        "origin_page": 139,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, all physical panels",
+        "rationale": "Reviewed exact issue: Physical 2/7 wire list, F2/31/31/31/10 locations and actual relay/socket/ground identification. P165 contains selected SRS and shared physical labels only, not the unresolved circuit-specific path, state, numerical limit, fitted hardware or independent electrical evidence required here. Prior profile/safety and status retained."
+      },
+      {
+        "id": "P140-D01",
+        "origin_page": 140,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, all physical panels",
+        "rationale": "Reviewed exact issue: F10 protected sunroof branch, 15I color conflict, C5/C89 and separate returns. P165 contains selected SRS and shared physical labels only, not the unresolved circuit-specific path, state, numerical limit, fitted hardware or independent electrical evidence required here. Prior profile/safety and status retained."
+      },
+      {
+        "id": "P141-D02",
+        "origin_page": 141,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, 31/31,31/10 and 15/1 panels",
+        "rationale": "Physical 31/31 strip and separate 31/10 body multi-lead ground, and selective 15/1 illustration with three R leads, corroborate common locations only. No individual ground conductor identity, branch count, ground impedance, fuse socket continuity or device-specific behavior."
+      },
+      {
+        "id": "P142-D01",
+        "origin_page": 142,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, all physical panels",
+        "rationale": "Reviewed exact issue: F10 raw outlets2/3, 3/8-1 switch/indicator, 15I color conflict and heater electrical limits. P165 contains selected SRS and shared physical labels only, not the unresolved circuit-specific path, state, numerical limit, fitted hardware or independent electrical evidence required here. Prior profile/safety and status retained."
+      },
+      {
+        "id": "P143-D01",
+        "origin_page": 143,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, 31/31,31/10 and 15/1 panels",
+        "rationale": "Physical 31/31 strip and separate 31/10 body multi-lead ground, and selective 15/1 illustration with three R leads, corroborate common locations only. No individual ground conductor identity, branch count, ground impedance, fuse socket continuity or device-specific behavior."
+      },
+      {
+        "id": "P144-D02",
+        "origin_page": 144,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, all physical panels",
+        "rationale": "Reviewed exact issue: Mirror heater branches C65/C66 and C143/C144, common 31/10 return. P165 contains selected SRS and shared physical labels only, not the unresolved circuit-specific path, state, numerical limit, fitted hardware or independent electrical evidence required here. Prior profile/safety and status retained."
+      },
+      {
+        "id": "P145-D01",
+        "origin_page": 145,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, all physical panels",
+        "rationale": "Reviewed exact issue: 3/8-2 physical two BL-GN at1, switch mating and F10/15I. P165 contains selected SRS and shared physical labels only, not the unresolved circuit-specific path, state, numerical limit, fitted hardware or independent electrical evidence required here. Prior profile/safety and status retained."
+      },
+      {
+        "id": "P145-D02",
+        "origin_page": 145,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, all physical panels",
+        "rationale": "Reviewed exact issue: Mirror and rear heater physical connector/ground locators. P165 contains selected SRS and shared physical labels only, not the unresolved circuit-specific path, state, numerical limit, fitted hardware or independent electrical evidence required here. Prior profile/safety and status retained."
+      },
+      {
+        "id": "P146-D01",
+        "origin_page": 146,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, 3/1 and distribution panels",
+        "rationale": "3/1 X SB, 15R BL-R and two 30 R labels are distinct; adjacent F15 Y/F16 SB physical labels and distribution context support only common supply identification. No X contact state, protected outlet mapping, other ACC/15I variant, or branch load/continuity established."
+      },
+      {
+        "id": "P147-D02",
+        "origin_page": 147,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, 3/1 and distribution panels",
+        "rationale": "3/1 X SB, 15R BL-R and two 30 R labels are distinct; adjacent F15 Y/F16 SB physical labels and distribution context support only common supply identification. No X contact state, protected outlet mapping, other ACC/15I variant, or branch load/continuity established."
+      },
+      {
+        "id": "P149-D01",
+        "origin_page": 149,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, all physical panels",
+        "rationale": "Reviewed exact issue: Physical 2/6 wire list p149 matches p148 but contradicts p4/p136; central distribution and fuse positions. P165 contains selected SRS and shared physical labels only, not the unresolved circuit-specific path, state, numerical limit, fitted hardware or independent electrical evidence required here. Prior profile/safety and status retained."
+      },
+      {
+        "id": "P151-D01",
+        "origin_page": 151,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, all physical panels",
+        "rationale": "Reviewed exact issue: Physical high-output relay2/6 coil list agrees p148–150 but conflicts with p4/p136; central rail and fuse positions. P165 contains selected SRS and shared physical labels only, not the unresolved circuit-specific path, state, numerical limit, fitted hardware or independent electrical evidence required here. Prior profile/safety and status retained."
+      },
+      {
+        "id": "P152-D01",
+        "origin_page": 152,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, 3/1 and distribution panels",
+        "rationale": "3/1 X SB, 15R BL-R and two 30 R labels are distinct; adjacent F15 Y/F16 SB physical labels and distribution context support only common supply identification. No X contact state, protected outlet mapping, other ACC/15I variant, or branch load/continuity established."
+      },
+      {
+        "id": "P153-D01",
+        "origin_page": 153,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, 3/1 and distribution panels",
+        "rationale": "3/1 X SB, 15R BL-R and two 30 R labels are distinct; adjacent F15 Y/F16 SB physical labels and distribution context support only common supply identification. No X contact state, protected outlet mapping, other ACC/15I variant, or branch load/continuity established."
+      },
+      {
+        "id": "P154-D01",
+        "origin_page": 154,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, 3/1 and distribution panels",
+        "rationale": "3/1 X SB, 15R BL-R and two 30 R labels are distinct; adjacent F15 Y/F16 SB physical labels and distribution context support only common supply identification. No X contact state, protected outlet mapping, other ACC/15I variant, or branch load/continuity established."
+      },
+      {
+        "id": "P154-D02",
+        "origin_page": 154,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, all physical panels",
+        "rationale": "Reviewed exact issue: Memory seat market-specific diagnostic route DG. P165 contains selected SRS and shared physical labels only, not the unresolved circuit-specific path, state, numerical limit, fitted hardware or independent electrical evidence required here. Prior profile/safety and status retained."
+      },
+      {
+        "id": "P155-D01",
+        "origin_page": 155,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, all physical panels",
+        "rationale": "Reviewed exact issue: Physical memory seat regional diagnostic path and C2/C157/C158. P165 contains selected SRS and shared physical labels only, not the unresolved circuit-specific path, state, numerical limit, fitted hardware or independent electrical evidence required here. Prior profile/safety and status retained."
+      },
+      {
+        "id": "P155-D03",
+        "origin_page": 155,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, 3/1 and distribution panels",
+        "rationale": "3/1 X SB, 15R BL-R and two 30 R labels are distinct; adjacent F15 Y/F16 SB physical labels and distribution context support only common supply identification. No X contact state, protected outlet mapping, other ACC/15I variant, or branch load/continuity established."
+      },
+      {
+        "id": "P156-D01",
+        "origin_page": 156,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, 3/1 and distribution panels",
+        "rationale": "3/1 X SB, 15R BL-R and two 30 R labels are distinct; adjacent F15 Y/F16 SB physical labels and distribution context support only common supply identification. No X contact state, protected outlet mapping, other ACC/15I variant, or branch load/continuity established."
+      },
+      {
+        "id": "P157-D02",
+        "origin_page": 157,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, 3/1 and distribution panels",
+        "rationale": "3/1 X SB, 15R BL-R and two 30 R labels are distinct; adjacent F15 Y/F16 SB physical labels and distribution context support only common supply identification. No X contact state, protected outlet mapping, other ACC/15I variant, or branch load/continuity established."
+      },
+      {
+        "id": "P158-D01",
+        "origin_page": 158,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, central electrical unit panel",
+        "rationale": "Adjacent 11/15 Y and 11/16 SB labels physically shown; p164 upstream port1 bridge is separate schematic evidence. No fuse port number, side, protected outlet, amperage, or specific load/relay behavior established."
+      },
+      {
+        "id": "P158-D03",
+        "origin_page": 158,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, C51 and C2 panels",
+        "rationale": "C51:4 R and C2:22 R selected labels corroborate shared D+ documentary connector identity only. No alternator terminal illustration, resolution of p41 color conflict, voltage/load behavior, actual continuity or safe tap; SRS branch excluded."
+      },
+      {
+        "id": "P159-D03",
+        "origin_page": 159,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, central electrical unit panel",
+        "rationale": "Adjacent 11/15 Y and 11/16 SB labels physically shown; p164 upstream port1 bridge is separate schematic evidence. No fuse port number, side, protected outlet, amperage, or specific load/relay behavior established."
+      },
+      {
+        "id": "P160-D01",
+        "origin_page": 160,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, central electrical unit panel",
+        "rationale": "Adjacent 11/15 Y and 11/16 SB labels physically shown; p164 upstream port1 bridge is separate schematic evidence. No fuse port number, side, protected outlet, amperage, or specific load/relay behavior established."
+      },
+      {
+        "id": "P161-D01",
+        "origin_page": 161,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, all physical panels",
+        "rationale": "Reviewed exact issue: ECC document ground identifier conflict p160 31/14 vs p161/p21 31/10. P165 contains selected SRS and shared physical labels only, not the unresolved circuit-specific path, state, numerical limit, fitted hardware or independent electrical evidence required here. Prior profile/safety and status retained."
+      },
+      {
+        "id": "P161-D03",
+        "origin_page": 161,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, central electrical unit panel",
+        "rationale": "Adjacent 11/15 Y and 11/16 SB labels physically shown; p164 upstream port1 bridge is separate schematic evidence. No fuse port number, side, protected outlet, amperage, or specific load/relay behavior established."
+      },
+      {
+        "id": "P162-D02",
+        "origin_page": 162,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, 5/1 panel",
+        "rationale": "Cluster rear explicitly labels 11/41 and 10/77; D:4 BL-R and D:3 BN physical labels. Corroborates only relevant common cluster component/supply/return identity, not other warning circuits, internal trace, fuse rating, actual polarity/continuity or fitted equipment. SRS branch excluded."
+      },
+      {
+        "id": "P163-D02",
+        "origin_page": 163,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, 5/1 panel",
+        "rationale": "Cluster rear explicitly labels 11/41 and 10/77; D:4 BL-R and D:3 BN physical labels. Corroborates only relevant common cluster component/supply/return identity, not other warning circuits, internal trace, fuse rating, actual polarity/continuity or fitted equipment. SRS branch excluded."
+      },
+      {
+        "id": "P164-D01",
+        "origin_page": 164,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, 5/1,3/1,15/1,distribution,31/10,C51,C2",
+        "rationale": "Physical labels confirm 11/41 identity omitted in simplified p164, distinct 3/1 X SB and 15R BL-R, 11/15 Y and 11/16 SB, separate central/body grounds and shared D+ connector markings. No protected port mapping, trace, continuity, electrical rating or SRS access."
+      },
+      {
+        "id": "P164-D02",
+        "origin_page": 164,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p165 / PDF167, SRS-specific panels and 17/11",
+        "rationale": "Illustrated restraint-specific components and diagnostic housing support documentary identity only; no direct SRS electrical or protocol work. Only optical stock warning observation; exact fitted equipment and electrical behavior unverified."
+      }
+    ],
+    "review_counts": {
+      "NO_NEW_EVIDENCE": 83,
+      "PARTIAL_EVIDENCE": 57
+    },
+    "origin_pages": [
+      5,
+      6,
+      11,
+      21,
+      40,
+      41,
+      46,
+      68,
+      87,
+      88,
+      90,
+      96,
+      100,
+      103,
+      104,
+      105,
+      108,
+      109,
+      111,
+      114,
+      115,
+      116,
+      117,
+      119,
+      121,
+      125,
+      126,
+      127,
+      129,
+      130,
+      131,
+      133,
+      137,
+      141,
+      143,
+      146,
+      147,
+      152,
+      153,
+      154,
+      155,
+      156,
+      157,
+      158,
+      159,
+      160,
+      161,
+      162,
+      163,
+      164
+    ]
   }
 }
