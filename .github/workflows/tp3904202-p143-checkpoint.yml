@@ -15,7 +15,7 @@ jobs:
           fetch-depth: 0
       - run: |
           test "$(git rev-parse HEAD)" = 85acd8f984b0fc1a288552af989616e2eb62bbf7
-          test "$(git rev-parse HEAD:research/tp3904202/review_gate.py)" = bd6662a6b9981314361321bb96382b3c562e2af2
+          test "$(git rev-parse HEAD:research/tp3904202/review_gate.py)" = bd6662a6b9981314161321bb96382b3c562e2af2
           test "$(git rev-parse HEAD:research/tp3904202/deferred_review.json)" = 2243a63e0c3b42ba1d8a4dbba5e57f986cf323a8
           test "$(git rev-parse HEAD:research/tp3904202/pages/p143.json)" = 3db2b1d81c858a9cb515ad0a50aacc4742eace98
           python research/tp3904202/review_gate.py --self-test
