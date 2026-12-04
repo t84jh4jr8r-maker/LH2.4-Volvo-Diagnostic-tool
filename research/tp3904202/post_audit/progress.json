@@ -84,7 +84,8 @@
     "p4 and p15 original source rechecked",
     "S00-B03: p22/p23/p34/p35 source reread, 11 documented findings, p22 RSR state inference correction; original gate and historical integrity assertions passed.",
     "S00-B04: turbo p24/p25/p36/p37 targeted source reread; 11 findings, profile segregation reaffirmed; exact diff proves no source page, gate or ledger changes.",
-    "S00-B05: p46–49 source reread, 7 findings; p46/p47/p49 56a physical alias corrected 5 to 2; original gate and immutable history checks passed."
+    "S00-B05: p46–49 source reread, 7 findings; p46/p47/p49 56a physical alias corrected 5 to 2; original gate and immutable history checks passed.",
+    "S00-B06: p50–57 source reread, 8 findings; p51/p54/p55/p56/p57 56a alias corrected 5 to 2, two historical review alerts; original gate and non-destructive diff assertions passed."
   ],
   "remaining_batches": [
     "Audit explicitly open capture pages against source and existing record; distinguish documented deferred verification from genuinely missing source capture",
@@ -199,8 +200,8 @@
       "RESOLVED_DOCUMENT": 10,
       "CONFLICT": 100
     },
-    "pending_total": 12979,
-    "pages_with_pending": 148,
+    "pending_total": 13130,
+    "pages_with_pending": 151,
     "incomplete": [
       4,
       15,
@@ -333,13 +334,13 @@
       "48": 42,
       "49": 42,
       "50": 47,
-      "51": 0,
+      "51": 45,
       "52": 45,
       "53": 0,
       "54": 57,
-      "55": 0,
+      "55": 51,
       "56": 58,
-      "57": 0,
+      "57": 55,
       "58": 64,
       "59": 0,
       "60": 78,
@@ -458,7 +459,7 @@
     "all_pdf_locators_match": true,
     "locator_exceptions": []
   },
-  "next_action": "Continue S00 p50–57 GB/DIM-DIP/USA/Canada headlamp source status audit; read market-specific stalk labels independently, do not propagate p47/p49 correction by assumption. Preserve exact queue and manifest durably; no premature closure.",
+  "next_action": "Continue S00 p58–63 beam width control and parking/tail/number plate circuits, separate EU/common and USA/Canada profiles. Preserve exact queue and manifest durably; no premature closure.",
   "safety": {
     "topology_approved": false,
     "vehicle_connection_approved": false,
@@ -818,5 +819,81 @@
     "queue_total": 12979,
     "queue_delta": 0,
     "scope": "Targeted source reread; 56a alias correction only, not independent exhaustive segment proof"
+  },
+  "regional_headlamp_batch": {
+    "stage_id": "S00",
+    "batch_id": "S00-B06",
+    "record_path": "research/tp3904202/post_audit/s00_regional_headlamp_review.json",
+    "source_commit": "a468e70a336415c925f14c961832319f5856c1ad",
+    "workflow_run_id": 47386177178,
+    "job_id": 145226992072,
+    "findings": 8,
+    "checks": {
+      "50": {
+        "exit_code": 1,
+        "pending": 47,
+        "revision": "TP3904202-P050-R4"
+      },
+      "51": {
+        "exit_code": 1,
+        "pending": 45,
+        "revision": "TP3904202-P051-R1"
+      },
+      "52": {
+        "exit_code": 1,
+        "pending": 45,
+        "revision": "TP3904202-P052-R2"
+      },
+      "53": {
+        "exit_code": 0,
+        "pending": 0,
+        "revision": "TP3904202-P053-R0"
+      },
+      "54": {
+        "exit_code": 1,
+        "pending": 57,
+        "revision": "TP3904202-P054-R4"
+      },
+      "55": {
+        "exit_code": 1,
+        "pending": 51,
+        "revision": "TP3904202-P055-R1"
+      },
+      "56": {
+        "exit_code": 1,
+        "pending": 58,
+        "revision": "TP3904202-P056-R7"
+      },
+      "57": {
+        "exit_code": 1,
+        "pending": 55,
+        "revision": "TP3904202-P057-R1"
+      },
+      "171": {
+        "exit_code": 0,
+        "pending": 0,
+        "revision": "TP3904202-P171-R0"
+      }
+    },
+    "queue_total": 13130,
+    "queue_delta": 151,
+    "scope": "Targeted source reread p50–57 and exact source-verified 56a alias correction only; no independent exhaustive segment proof",
+    "historical_review_alerts": [
+      {
+        "ledger_id": "P046-D01",
+        "source_page": 55,
+        "source_revision": "TP3904202-P055-R0",
+        "prior_alias": "56a/5",
+        "corrected_alias": "56a/2"
+      },
+      {
+        "ledger_id": "P054-D01",
+        "source_page": 57,
+        "source_revision": "TP3904202-P057-R0",
+        "prior_alias": "56a/5",
+        "corrected_alias": "56a/2"
+      }
+    ],
+    "historical_review_policy": "Retain original review text immutably; explicitly superseded alias claims to be re-evaluated in S30."
   }
 }
