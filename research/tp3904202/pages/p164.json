@@ -19,7 +19,7 @@
     "page_audit_complete": false,
     "topology_approved": false,
     "target": "SRS_ELECTRICAL_OBSERVATION_EXCLUDED",
-    "audit_limit": "SRS safety boundary only, shared non-SRS references captured. Original Python gate and origin audit pending; no physical approval."
+    "audit_limit": "Source capture and review dispositions recorded; original Python queue/origin/ledger verification pending."
   },
   "topic": "SRS Supplemental Restraint System (airbag)",
   "source_locator": "Original PDF SHA256 verified, 173 pages; printed164/PDF166/fitz165, 596x842pt; full 3x and overlapping 6x crops rendered, full/top/middle inspected. Dedicated restraint deployment wiring retained only as source reference, not transcribed into diagnostic connection graph.",
@@ -164,9 +164,1099 @@
   ],
   "sequential_review_disposition": {
     "base_commit": "b326cb995aaa4961c44801ea2f97a6c683b6bc98",
-    "status": "SOURCE_CAPTURE_REVIEW_PENDING",
+    "status": "REVIEW_DECISIONS_RECORDED_PYTHON_PENDING",
     "canonical_ledger_changed": false,
     "origin_pages_changed": false,
-    "review_decisions": []
+    "review_decisions": [
+      {
+        "id": "P002-D01",
+        "origin_page": 2,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-01/02/03/04",
+        "rationale": "Shared documentary references only; no numeric electrical limits, shield termination, installed harness construction or target body specification, F25 Japan path, or independent complete netlist verification."
+      },
+      {
+        "id": "P002-D03",
+        "origin_page": 2,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-01/02/03/04",
+        "rationale": "Shared documentary references only; no numeric electrical limits, shield termination, installed harness construction or target body specification, F25 Japan path, or independent complete netlist verification."
+      },
+      {
+        "id": "P003-D03",
+        "origin_page": 3,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-01/02/03/04",
+        "rationale": "Shared documentary references only; no numeric electrical limits, shield termination, installed harness construction or target body specification, F25 Japan path, or independent complete netlist verification."
+      },
+      {
+        "id": "P004-D03",
+        "origin_page": 4,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-01/02/03/04",
+        "rationale": "Shared documentary references only; no numeric electrical limits, shield termination, installed harness construction or target body specification, F25 Japan path, or independent complete netlist verification."
+      },
+      {
+        "id": "P004-D05",
+        "origin_page": 4,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-01/02/03/04",
+        "rationale": "Shared documentary references only; no numeric electrical limits, shield termination, installed harness construction or target body specification, F25 Japan path, or independent complete netlist verification."
+      },
+      {
+        "id": "P005-D01",
+        "origin_page": 5,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-01/02",
+        "rationale": "Shared source reference corroborates distinct X SB and 15R BL-R, numbered upstream F15/F16:1 bridge. SRS branch excluded; no protected outlet, fuse rating, actual contact behavior or installed branch inferred."
+      },
+      {
+        "id": "P005-D02",
+        "origin_page": 5,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-01/02",
+        "rationale": "Shared source reference corroborates distinct X SB and 15R BL-R, numbered upstream F15/F16:1 bridge. SRS branch excluded; no protected outlet, fuse rating, actual contact behavior or installed branch inferred."
+      },
+      {
+        "id": "P006-D01",
+        "origin_page": 6,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-01/02",
+        "rationale": "Shared source reference corroborates distinct X SB and 15R BL-R, numbered upstream F15/F16:1 bridge. SRS branch excluded; no protected outlet, fuse rating, actual contact behavior or installed branch inferred."
+      },
+      {
+        "id": "P008-D01",
+        "origin_page": 8,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-01/02/03/04",
+        "rationale": "Shared documentary references only; no numeric electrical limits, shield termination, installed harness construction or target body specification, F25 Japan path, or independent complete netlist verification."
+      },
+      {
+        "id": "P008-D02",
+        "origin_page": 8,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-01/02/03/04",
+        "rationale": "Shared documentary references only; no numeric electrical limits, shield termination, installed harness construction or target body specification, F25 Japan path, or independent complete netlist verification."
+      },
+      {
+        "id": "P009-D05",
+        "origin_page": 9,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-01/02/03/04",
+        "rationale": "Shared documentary references only; no numeric electrical limits, shield termination, installed harness construction or target body specification, F25 Japan path, or independent complete netlist verification."
+      },
+      {
+        "id": "P010-D01",
+        "origin_page": 10,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-04",
+        "rationale": "Shared D+ C51:4/C2:22 R documentary path corroborated; dedicated restraint continuation excluded, not a measurement point, no physical pin orientation or alternator color conflict resolution."
+      },
+      {
+        "id": "P004-D06",
+        "origin_page": 4,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-04/05",
+        "rationale": "C2 and C51 selected shared D+ reference only; other engine pins, ECT, amplifier, knock, EZK supply, tach, alternator rating or B+ cable evidence not present. SRS diagnostic branch excluded."
+      },
+      {
+        "id": "P011-D01",
+        "origin_page": 11,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-04/05",
+        "rationale": "C2 and C51 selected shared D+ reference only; other engine pins, ECT, amplifier, knock, EZK supply, tach, alternator rating or B+ cable evidence not present. SRS diagnostic branch excluded."
+      },
+      {
+        "id": "P011-D02",
+        "origin_page": 11,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-04/05",
+        "rationale": "C2 and C51 selected shared D+ reference only; other engine pins, ECT, amplifier, knock, EZK supply, tach, alternator rating or B+ cable evidence not present. SRS diagnostic branch excluded."
+      },
+      {
+        "id": "P011-D03",
+        "origin_page": 11,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-04",
+        "rationale": "Shared D+ C51:4/C2:22 R documentary path corroborated; dedicated restraint continuation excluded, not a measurement point, no physical pin orientation or alternator color conflict resolution."
+      },
+      {
+        "id": "P011-D04",
+        "origin_page": 11,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-04/05",
+        "rationale": "C2 and C51 selected shared D+ reference only; other engine pins, ECT, amplifier, knock, EZK supply, tach, alternator rating or B+ cable evidence not present. SRS diagnostic branch excluded."
+      },
+      {
+        "id": "P011-D05",
+        "origin_page": 11,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-04/05",
+        "rationale": "C2 and C51 selected shared D+ reference only; other engine pins, ECT, amplifier, knock, EZK supply, tach, alternator rating or B+ cable evidence not present. SRS diagnostic branch excluded."
+      },
+      {
+        "id": "P011-D06",
+        "origin_page": 11,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-04",
+        "rationale": "Shared D+ C51:4/C2:22 R documentary path corroborated; dedicated restraint continuation excluded, not a measurement point, no physical pin orientation or alternator color conflict resolution."
+      },
+      {
+        "id": "P014-D01",
+        "origin_page": 14,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-04/05",
+        "rationale": "C2 and C51 selected shared D+ reference only; other engine pins, ECT, amplifier, knock, EZK supply, tach, alternator rating or B+ cable evidence not present. SRS diagnostic branch excluded."
+      },
+      {
+        "id": "P014-D02",
+        "origin_page": 14,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-04/05",
+        "rationale": "C2 and C51 selected shared D+ reference only; other engine pins, ECT, amplifier, knock, EZK supply, tach, alternator rating or B+ cable evidence not present. SRS diagnostic branch excluded."
+      },
+      {
+        "id": "P014-D06",
+        "origin_page": 14,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-04",
+        "rationale": "Shared D+ C51:4/C2:22 R documentary path corroborated; dedicated restraint continuation excluded, not a measurement point, no physical pin orientation or alternator color conflict resolution."
+      },
+      {
+        "id": "P021-D01",
+        "origin_page": 21,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-01/03",
+        "rationale": "Documentary separate 15/1 and ground distribution31/31/31/10, no individual conductor or impedance equivalence, no proof cross-load causal coupling or physical installed routing."
+      },
+      {
+        "id": "P022-D01",
+        "origin_page": 22,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-01/02/03/04",
+        "rationale": "Shared documentary references only; no numeric electrical limits, shield termination, installed harness construction or target body specification, F25 Japan path, or independent complete netlist verification."
+      },
+      {
+        "id": "P022-D08",
+        "origin_page": 22,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-05/06",
+        "rationale": "Dedicated restraint diagnostic and harness references segregated from general ECU/ABS/cruise/seat diagnostics; reinforces explicit exclusion of restraint electrical monitoring, no protocol, mapping or connection procedure."
+      },
+      {
+        "id": "P024-D01",
+        "origin_page": 24,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-01/02/03/04",
+        "rationale": "Shared documentary references only; no numeric electrical limits, shield termination, installed harness construction or target body specification, F25 Japan path, or independent complete netlist verification."
+      },
+      {
+        "id": "P028-D08",
+        "origin_page": 28,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-01/02/03/04",
+        "rationale": "Shared documentary references only; no numeric electrical limits, shield termination, installed harness construction or target body specification, F25 Japan path, or independent complete netlist verification."
+      },
+      {
+        "id": "P030-D03",
+        "origin_page": 30,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-04/05",
+        "rationale": "C2 and C51 selected shared D+ reference only; other engine pins, ECT, amplifier, knock, EZK supply, tach, alternator rating or B+ cable evidence not present. SRS diagnostic branch excluded."
+      },
+      {
+        "id": "P034-D06",
+        "origin_page": 34,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-04/05",
+        "rationale": "C2 and C51 selected shared D+ reference only; other engine pins, ECT, amplifier, knock, EZK supply, tach, alternator rating or B+ cable evidence not present. SRS diagnostic branch excluded."
+      },
+      {
+        "id": "P035-D02",
+        "origin_page": 35,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-04/05",
+        "rationale": "C2 and C51 selected shared D+ reference only; other engine pins, ECT, amplifier, knock, EZK supply, tach, alternator rating or B+ cable evidence not present. SRS diagnostic branch excluded."
+      },
+      {
+        "id": "P036-D03",
+        "origin_page": 36,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-04/05",
+        "rationale": "C2 and C51 selected shared D+ reference only; other engine pins, ECT, amplifier, knock, EZK supply, tach, alternator rating or B+ cable evidence not present. SRS diagnostic branch excluded."
+      },
+      {
+        "id": "P036-D04",
+        "origin_page": 36,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-04/05",
+        "rationale": "C2 and C51 selected shared D+ reference only; other engine pins, ECT, amplifier, knock, EZK supply, tach, alternator rating or B+ cable evidence not present. SRS diagnostic branch excluded."
+      },
+      {
+        "id": "P040-D01",
+        "origin_page": 40,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-04/05",
+        "rationale": "C2 and C51 selected shared D+ reference only; other engine pins, ECT, amplifier, knock, EZK supply, tach, alternator rating or B+ cable evidence not present. SRS diagnostic branch excluded."
+      },
+      {
+        "id": "P040-D02",
+        "origin_page": 40,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-04",
+        "rationale": "Shared D+ C51:4/C2:22 R documentary path corroborated; dedicated restraint continuation excluded, not a measurement point, no physical pin orientation or alternator color conflict resolution."
+      },
+      {
+        "id": "P040-D04",
+        "origin_page": 40,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-04/05",
+        "rationale": "C2 and C51 selected shared D+ reference only; other engine pins, ECT, amplifier, knock, EZK supply, tach, alternator rating or B+ cable evidence not present. SRS diagnostic branch excluded."
+      },
+      {
+        "id": "P040-D05",
+        "origin_page": 40,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-04/05",
+        "rationale": "C2 and C51 selected shared D+ reference only; other engine pins, ECT, amplifier, knock, EZK supply, tach, alternator rating or B+ cable evidence not present. SRS diagnostic branch excluded."
+      },
+      {
+        "id": "P040-D06",
+        "origin_page": 40,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-04/05",
+        "rationale": "C2 and C51 selected shared D+ reference only; other engine pins, ECT, amplifier, knock, EZK supply, tach, alternator rating or B+ cable evidence not present. SRS diagnostic branch excluded."
+      },
+      {
+        "id": "P041-D01",
+        "origin_page": 41,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-04",
+        "rationale": "Shared D+ C51:4/C2:22 R documentary path corroborated; dedicated restraint continuation excluded, not a measurement point, no physical pin orientation or alternator color conflict resolution."
+      },
+      {
+        "id": "P046-D05",
+        "origin_page": 46,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-01/03",
+        "rationale": "Documentary separate 15/1 and ground distribution31/31/31/10, no individual conductor or impedance equivalence, no proof cross-load causal coupling or physical installed routing."
+      },
+      {
+        "id": "P047-D01",
+        "origin_page": 47,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-02/03/04",
+        "rationale": "Shared source bus/ground only; no market lighting, heater switch, door/belt contact, brake warning device-specific evidence or physical connector verification."
+      },
+      {
+        "id": "P055-D01",
+        "origin_page": 55,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-02/03/04",
+        "rationale": "Shared source bus/ground only; no market lighting, heater switch, door/belt contact, brake warning device-specific evidence or physical connector verification."
+      },
+      {
+        "id": "P056-D03",
+        "origin_page": 56,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-02/03/04",
+        "rationale": "Shared source bus/ground only; no market lighting, heater switch, door/belt contact, brake warning device-specific evidence or physical connector verification."
+      },
+      {
+        "id": "P057-D01",
+        "origin_page": 57,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-02/03/04",
+        "rationale": "Shared source bus/ground only; no market lighting, heater switch, door/belt contact, brake warning device-specific evidence or physical connector verification."
+      },
+      {
+        "id": "P068-D05",
+        "origin_page": 68,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-01/02",
+        "rationale": "Shared source reference corroborates distinct X SB and 15R BL-R, numbered upstream F15/F16:1 bridge. SRS branch excluded; no protected outlet, fuse rating, actual contact behavior or installed branch inferred."
+      },
+      {
+        "id": "P075-C-D01",
+        "origin_page": 11,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-04/05",
+        "rationale": "C2 and C51 selected shared D+ reference only; other engine pins, ECT, amplifier, knock, EZK supply, tach, alternator rating or B+ cable evidence not present. SRS diagnostic branch excluded."
+      },
+      {
+        "id": "P075-C-D02",
+        "origin_page": 11,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-05/06",
+        "rationale": "Dedicated restraint diagnostic and harness references segregated from general ECU/ABS/cruise/seat diagnostics; reinforces explicit exclusion of restraint electrical monitoring, no protocol, mapping or connection procedure."
+      },
+      {
+        "id": "P080-D01",
+        "origin_page": 80,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-02/03/04",
+        "rationale": "Shared source bus/ground only; no market lighting, heater switch, door/belt contact, brake warning device-specific evidence or physical connector verification."
+      },
+      {
+        "id": "P087-D02",
+        "origin_page": 87,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-01/03",
+        "rationale": "Documentary separate 15/1 and ground distribution31/31/31/10, no individual conductor or impedance equivalence, no proof cross-load causal coupling or physical installed routing."
+      },
+      {
+        "id": "P088-D01",
+        "origin_page": 88,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-01/02",
+        "rationale": "Shared source reference corroborates distinct X SB and 15R BL-R, numbered upstream F15/F16:1 bridge. SRS branch excluded; no protected outlet, fuse rating, actual contact behavior or installed branch inferred."
+      },
+      {
+        "id": "P088-D02",
+        "origin_page": 88,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-06",
+        "rationale": "Restraint and non-restraint steering/column harness identities must remain distinct; dedicated restraint endpoints excluded, no horn-side pin or continuity inference."
+      },
+      {
+        "id": "P089-D02",
+        "origin_page": 89,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-06",
+        "rationale": "Restraint and non-restraint steering/column harness identities must remain distinct; dedicated restraint endpoints excluded, no horn-side pin or continuity inference."
+      },
+      {
+        "id": "P090-D01",
+        "origin_page": 90,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-01/02",
+        "rationale": "Shared source reference corroborates distinct X SB and 15R BL-R, numbered upstream F15/F16:1 bridge. SRS branch excluded; no protected outlet, fuse rating, actual contact behavior or installed branch inferred."
+      },
+      {
+        "id": "P096-D02",
+        "origin_page": 96,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-02/03/04",
+        "rationale": "Shared source bus/ground only; no market lighting, heater switch, door/belt contact, brake warning device-specific evidence or physical connector verification."
+      },
+      {
+        "id": "P098-D01",
+        "origin_page": 98,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-04/05",
+        "rationale": "C2 and C51 selected shared D+ reference only; other engine pins, ECT, amplifier, knock, EZK supply, tach, alternator rating or B+ cable evidence not present. SRS diagnostic branch excluded."
+      },
+      {
+        "id": "P098-D02",
+        "origin_page": 98,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-04/05",
+        "rationale": "C2 and C51 selected shared D+ reference only; other engine pins, ECT, amplifier, knock, EZK supply, tach, alternator rating or B+ cable evidence not present. SRS diagnostic branch excluded."
+      },
+      {
+        "id": "P098-D03",
+        "origin_page": 98,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-05/06",
+        "rationale": "Dedicated restraint diagnostic and harness references segregated from general ECU/ABS/cruise/seat diagnostics; reinforces explicit exclusion of restraint electrical monitoring, no protocol, mapping or connection procedure."
+      },
+      {
+        "id": "P100-D03",
+        "origin_page": 100,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-01/03",
+        "rationale": "Documentary separate 15/1 and ground distribution31/31/31/10, no individual conductor or impedance equivalence, no proof cross-load causal coupling or physical installed routing."
+      },
+      {
+        "id": "P103-D02",
+        "origin_page": 103,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-01/02",
+        "rationale": "Shared source reference corroborates distinct X SB and 15R BL-R, numbered upstream F15/F16:1 bridge. SRS branch excluded; no protected outlet, fuse rating, actual contact behavior or installed branch inferred."
+      },
+      {
+        "id": "P104-D03",
+        "origin_page": 104,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-03",
+        "rationale": "Cluster D:4 switched supply and D:3 BN return via31/31→31/10 shown; HIC/10/77 is distinct safety-only warning. Simplified diagram omits separately drawn11/41, not proof absence. No shared warning-test behavior or direct SRS observation."
+      },
+      {
+        "id": "P104-D05",
+        "origin_page": 104,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-03",
+        "rationale": "Cluster D:4 switched supply and D:3 BN return via31/31→31/10 shown; HIC/10/77 is distinct safety-only warning. Simplified diagram omits separately drawn11/41, not proof absence. No shared warning-test behavior or direct SRS observation."
+      },
+      {
+        "id": "P105-D01",
+        "origin_page": 105,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-03",
+        "rationale": "Cluster D:4 switched supply and D:3 BN return via31/31→31/10 shown; HIC/10/77 is distinct safety-only warning. Simplified diagram omits separately drawn11/41, not proof absence. No shared warning-test behavior or direct SRS observation."
+      },
+      {
+        "id": "P105-D02",
+        "origin_page": 105,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-01/03",
+        "rationale": "Documentary separate 15/1 and ground distribution31/31/31/10, no individual conductor or impedance equivalence, no proof cross-load causal coupling or physical installed routing."
+      },
+      {
+        "id": "P107-D01",
+        "origin_page": 107,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-03",
+        "rationale": "Cluster D:4 switched supply and D:3 BN return via31/31→31/10 shown; HIC/10/77 is distinct safety-only warning. Simplified diagram omits separately drawn11/41, not proof absence. No shared warning-test behavior or direct SRS observation."
+      },
+      {
+        "id": "P108-D03",
+        "origin_page": 108,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-03",
+        "rationale": "Cluster D:4 switched supply and D:3 BN return via31/31→31/10 shown; HIC/10/77 is distinct safety-only warning. Simplified diagram omits separately drawn11/41, not proof absence. No shared warning-test behavior or direct SRS observation."
+      },
+      {
+        "id": "P109-D01",
+        "origin_page": 109,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-03",
+        "rationale": "Cluster D:4 switched supply and D:3 BN return via31/31→31/10 shown; HIC/10/77 is distinct safety-only warning. Simplified diagram omits separately drawn11/41, not proof absence. No shared warning-test behavior or direct SRS observation."
+      },
+      {
+        "id": "P109-D02",
+        "origin_page": 109,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-01/03",
+        "rationale": "Documentary separate 15/1 and ground distribution31/31/31/10, no individual conductor or impedance equivalence, no proof cross-load causal coupling or physical installed routing."
+      },
+      {
+        "id": "P109-D03",
+        "origin_page": 109,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-03",
+        "rationale": "Cluster D:4 switched supply and D:3 BN return via31/31→31/10 shown; HIC/10/77 is distinct safety-only warning. Simplified diagram omits separately drawn11/41, not proof absence. No shared warning-test behavior or direct SRS observation."
+      },
+      {
+        "id": "P110-D03",
+        "origin_page": 110,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-02/03/04",
+        "rationale": "Shared source bus/ground only; no market lighting, heater switch, door/belt contact, brake warning device-specific evidence or physical connector verification."
+      },
+      {
+        "id": "P111-D03",
+        "origin_page": 111,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-01/03",
+        "rationale": "Documentary separate 15/1 and ground distribution31/31/31/10, no individual conductor or impedance equivalence, no proof cross-load causal coupling or physical installed routing."
+      },
+      {
+        "id": "P112-D03",
+        "origin_page": 112,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-02/03/04",
+        "rationale": "Shared source bus/ground only; no market lighting, heater switch, door/belt contact, brake warning device-specific evidence or physical connector verification."
+      },
+      {
+        "id": "P113-D03",
+        "origin_page": 113,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-02/03/04",
+        "rationale": "Shared source bus/ground only; no market lighting, heater switch, door/belt contact, brake warning device-specific evidence or physical connector verification."
+      },
+      {
+        "id": "P114-D01",
+        "origin_page": 114,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-03",
+        "rationale": "No E output, sender, speedometer or S− junction detail; only selected cluster supply and excluded restraint warning branch."
+      },
+      {
+        "id": "P114-D02",
+        "origin_page": 114,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-03",
+        "rationale": "Cluster D:4 switched supply and D:3 BN return via31/31→31/10 shown; HIC/10/77 is distinct safety-only warning. Simplified diagram omits separately drawn11/41, not proof absence. No shared warning-test behavior or direct SRS observation."
+      },
+      {
+        "id": "P114-D03",
+        "origin_page": 114,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-03",
+        "rationale": "No E output, sender, speedometer or S− junction detail; only selected cluster supply and excluded restraint warning branch."
+      },
+      {
+        "id": "P114-D04",
+        "origin_page": 114,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-04/05",
+        "rationale": "C2 and C51 selected shared D+ reference only; other engine pins, ECT, amplifier, knock, EZK supply, tach, alternator rating or B+ cable evidence not present. SRS diagnostic branch excluded."
+      },
+      {
+        "id": "P114-D05",
+        "origin_page": 114,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-03",
+        "rationale": "Cluster D:4 switched supply and D:3 BN return via31/31→31/10 shown; HIC/10/77 is distinct safety-only warning. Simplified diagram omits separately drawn11/41, not proof absence. No shared warning-test behavior or direct SRS observation."
+      },
+      {
+        "id": "P114-D06",
+        "origin_page": 114,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-03",
+        "rationale": "Cluster D:4 switched supply and D:3 BN return via31/31→31/10 shown; HIC/10/77 is distinct safety-only warning. Simplified diagram omits separately drawn11/41, not proof absence. No shared warning-test behavior or direct SRS observation."
+      },
+      {
+        "id": "P114-D07",
+        "origin_page": 114,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-04/05",
+        "rationale": "C2 and C51 selected shared D+ reference only; other engine pins, ECT, amplifier, knock, EZK supply, tach, alternator rating or B+ cable evidence not present. SRS diagnostic branch excluded."
+      },
+      {
+        "id": "P114-D08",
+        "origin_page": 114,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-03",
+        "rationale": "Cluster D:4 switched supply and D:3 BN return via31/31→31/10 shown; HIC/10/77 is distinct safety-only warning. Simplified diagram omits separately drawn11/41, not proof absence. No shared warning-test behavior or direct SRS observation."
+      },
+      {
+        "id": "P115-D01",
+        "origin_page": 115,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-03",
+        "rationale": "No E output, sender, speedometer or S− junction detail; only selected cluster supply and excluded restraint warning branch."
+      },
+      {
+        "id": "P115-D02",
+        "origin_page": 115,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-03",
+        "rationale": "Cluster D:4 switched supply and D:3 BN return via31/31→31/10 shown; HIC/10/77 is distinct safety-only warning. Simplified diagram omits separately drawn11/41, not proof absence. No shared warning-test behavior or direct SRS observation."
+      },
+      {
+        "id": "P115-D03",
+        "origin_page": 115,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-04/05",
+        "rationale": "C2 and C51 selected shared D+ reference only; other engine pins, ECT, amplifier, knock, EZK supply, tach, alternator rating or B+ cable evidence not present. SRS diagnostic branch excluded."
+      },
+      {
+        "id": "P115-D05",
+        "origin_page": 115,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-03",
+        "rationale": "Cluster D:4 switched supply and D:3 BN return via31/31→31/10 shown; HIC/10/77 is distinct safety-only warning. Simplified diagram omits separately drawn11/41, not proof absence. No shared warning-test behavior or direct SRS observation."
+      },
+      {
+        "id": "P116-D02",
+        "origin_page": 116,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-03",
+        "rationale": "No E output, sender, speedometer or S− junction detail; only selected cluster supply and excluded restraint warning branch."
+      },
+      {
+        "id": "P116-D04",
+        "origin_page": 116,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-03",
+        "rationale": "Cluster D:4 switched supply and D:3 BN return via31/31→31/10 shown; HIC/10/77 is distinct safety-only warning. Simplified diagram omits separately drawn11/41, not proof absence. No shared warning-test behavior or direct SRS observation."
+      },
+      {
+        "id": "P117-D02",
+        "origin_page": 117,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-03",
+        "rationale": "Cluster D:4 switched supply and D:3 BN return via31/31→31/10 shown; HIC/10/77 is distinct safety-only warning. Simplified diagram omits separately drawn11/41, not proof absence. No shared warning-test behavior or direct SRS observation."
+      },
+      {
+        "id": "P119-D02",
+        "origin_page": 119,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-01/03",
+        "rationale": "No radio, audio, dimmer or antenna-specific configuration, installed return or distribution conductor evidence."
+      },
+      {
+        "id": "P120-D02",
+        "origin_page": 120,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-01/03",
+        "rationale": "No radio, audio, dimmer or antenna-specific configuration, installed return or distribution conductor evidence."
+      },
+      {
+        "id": "P121-D02",
+        "origin_page": 121,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-01/03",
+        "rationale": "No radio, audio, dimmer or antenna-specific configuration, installed return or distribution conductor evidence."
+      },
+      {
+        "id": "P123-D01",
+        "origin_page": 123,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-01/03",
+        "rationale": "No radio, audio, dimmer or antenna-specific configuration, installed return or distribution conductor evidence."
+      },
+      {
+        "id": "P124-D02",
+        "origin_page": 124,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-01/03",
+        "rationale": "No radio, audio, dimmer or antenna-specific configuration, installed return or distribution conductor evidence."
+      },
+      {
+        "id": "P124-D03",
+        "origin_page": 124,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-01/03",
+        "rationale": "No radio, audio, dimmer or antenna-specific configuration, installed return or distribution conductor evidence."
+      },
+      {
+        "id": "P125-D02",
+        "origin_page": 125,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-01/03",
+        "rationale": "No radio, audio, dimmer or antenna-specific configuration, installed return or distribution conductor evidence."
+      },
+      {
+        "id": "P125-D03",
+        "origin_page": 125,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-01/03",
+        "rationale": "No radio, audio, dimmer or antenna-specific configuration, installed return or distribution conductor evidence."
+      },
+      {
+        "id": "P126-D01",
+        "origin_page": 126,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-01/02",
+        "rationale": "Shared source reference corroborates distinct X SB and 15R BL-R, numbered upstream F15/F16:1 bridge. SRS branch excluded; no protected outlet, fuse rating, actual contact behavior or installed branch inferred."
+      },
+      {
+        "id": "P126-D04",
+        "origin_page": 126,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-01/03",
+        "rationale": "No radio, audio, dimmer or antenna-specific configuration, installed return or distribution conductor evidence."
+      },
+      {
+        "id": "P126-D05",
+        "origin_page": 126,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-01/03",
+        "rationale": "No radio, audio, dimmer or antenna-specific configuration, installed return or distribution conductor evidence."
+      },
+      {
+        "id": "P127-D03",
+        "origin_page": 127,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-01/02",
+        "rationale": "Shared source reference corroborates distinct X SB and 15R BL-R, numbered upstream F15/F16:1 bridge. SRS branch excluded; no protected outlet, fuse rating, actual contact behavior or installed branch inferred."
+      },
+      {
+        "id": "P128-D02",
+        "origin_page": 128,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-01/02/03",
+        "rationale": "No M46/AW solenoid, indicator-specific circuit, shift-lock, ABS, windows, locks, sunroof, rear heater, mirror or seat-specific device evidence. Shared symbols do not establish those branch states or installed continuity."
+      },
+      {
+        "id": "P128-D03",
+        "origin_page": 128,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-04/05",
+        "rationale": "C2 and C51 selected shared D+ reference only; other engine pins, ECT, amplifier, knock, EZK supply, tach, alternator rating or B+ cable evidence not present. SRS diagnostic branch excluded."
+      },
+      {
+        "id": "P128-D05",
+        "origin_page": 128,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-01/02/03",
+        "rationale": "No M46/AW solenoid, indicator-specific circuit, shift-lock, ABS, windows, locks, sunroof, rear heater, mirror or seat-specific device evidence. Shared symbols do not establish those branch states or installed continuity."
+      },
+      {
+        "id": "P129-D02",
+        "origin_page": 129,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-01/03",
+        "rationale": "Documentary separate 15/1 and ground distribution31/31/31/10, no individual conductor or impedance equivalence, no proof cross-load causal coupling or physical installed routing."
+      },
+      {
+        "id": "P129-D04",
+        "origin_page": 129,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-01/02/03",
+        "rationale": "No M46/AW solenoid, indicator-specific circuit, shift-lock, ABS, windows, locks, sunroof, rear heater, mirror or seat-specific device evidence. Shared symbols do not establish those branch states or installed continuity."
+      },
+      {
+        "id": "P130-D02",
+        "origin_page": 130,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-03",
+        "rationale": "Cluster D:4 switched supply and D:3 BN return via31/31→31/10 shown; HIC/10/77 is distinct safety-only warning. Simplified diagram omits separately drawn11/41, not proof absence. No shared warning-test behavior or direct SRS observation."
+      },
+      {
+        "id": "P130-D03",
+        "origin_page": 130,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-03",
+        "rationale": "Cluster D:4 switched supply and D:3 BN return via31/31→31/10 shown; HIC/10/77 is distinct safety-only warning. Simplified diagram omits separately drawn11/41, not proof absence. No shared warning-test behavior or direct SRS observation."
+      },
+      {
+        "id": "P131-D02",
+        "origin_page": 131,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-03",
+        "rationale": "Cluster D:4 switched supply and D:3 BN return via31/31→31/10 shown; HIC/10/77 is distinct safety-only warning. Simplified diagram omits separately drawn11/41, not proof absence. No shared warning-test behavior or direct SRS observation."
+      },
+      {
+        "id": "P131-D04",
+        "origin_page": 131,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-01/02/03",
+        "rationale": "No M46/AW solenoid, indicator-specific circuit, shift-lock, ABS, windows, locks, sunroof, rear heater, mirror or seat-specific device evidence. Shared symbols do not establish those branch states or installed continuity."
+      },
+      {
+        "id": "P131-D05",
+        "origin_page": 131,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-01/03",
+        "rationale": "Documentary separate 15/1 and ground distribution31/31/31/10, no individual conductor or impedance equivalence, no proof cross-load causal coupling or physical installed routing."
+      },
+      {
+        "id": "P132-D02",
+        "origin_page": 132,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-01/02/03",
+        "rationale": "No M46/AW solenoid, indicator-specific circuit, shift-lock, ABS, windows, locks, sunroof, rear heater, mirror or seat-specific device evidence. Shared symbols do not establish those branch states or installed continuity."
+      },
+      {
+        "id": "P132-D03",
+        "origin_page": 132,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-01/02/03",
+        "rationale": "No M46/AW solenoid, indicator-specific circuit, shift-lock, ABS, windows, locks, sunroof, rear heater, mirror or seat-specific device evidence. Shared symbols do not establish those branch states or installed continuity."
+      },
+      {
+        "id": "P133-D03",
+        "origin_page": 133,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-01/02/03",
+        "rationale": "No M46/AW solenoid, indicator-specific circuit, shift-lock, ABS, windows, locks, sunroof, rear heater, mirror or seat-specific device evidence. Shared symbols do not establish those branch states or installed continuity."
+      },
+      {
+        "id": "P133-D04",
+        "origin_page": 133,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-01/02/03",
+        "rationale": "No M46/AW solenoid, indicator-specific circuit, shift-lock, ABS, windows, locks, sunroof, rear heater, mirror or seat-specific device evidence. Shared symbols do not establish those branch states or installed continuity."
+      },
+      {
+        "id": "P134-D03",
+        "origin_page": 134,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-01/02/03",
+        "rationale": "No M46/AW solenoid, indicator-specific circuit, shift-lock, ABS, windows, locks, sunroof, rear heater, mirror or seat-specific device evidence. Shared symbols do not establish those branch states or installed continuity."
+      },
+      {
+        "id": "P134-D05",
+        "origin_page": 134,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-04/05",
+        "rationale": "C2 and C51 selected shared D+ reference only; other engine pins, ECT, amplifier, knock, EZK supply, tach, alternator rating or B+ cable evidence not present. SRS diagnostic branch excluded."
+      },
+      {
+        "id": "P135-D03",
+        "origin_page": 135,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-01/02/03",
+        "rationale": "No M46/AW solenoid, indicator-specific circuit, shift-lock, ABS, windows, locks, sunroof, rear heater, mirror or seat-specific device evidence. Shared symbols do not establish those branch states or installed continuity."
+      },
+      {
+        "id": "P136-D03",
+        "origin_page": 136,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-01/02/03",
+        "rationale": "No M46/AW solenoid, indicator-specific circuit, shift-lock, ABS, windows, locks, sunroof, rear heater, mirror or seat-specific device evidence. Shared symbols do not establish those branch states or installed continuity."
+      },
+      {
+        "id": "P137-D02",
+        "origin_page": 137,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-01/02/03",
+        "rationale": "No M46/AW solenoid, indicator-specific circuit, shift-lock, ABS, windows, locks, sunroof, rear heater, mirror or seat-specific device evidence. Shared symbols do not establish those branch states or installed continuity."
+      },
+      {
+        "id": "P138-D03",
+        "origin_page": 138,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-01/02/03",
+        "rationale": "No M46/AW solenoid, indicator-specific circuit, shift-lock, ABS, windows, locks, sunroof, rear heater, mirror or seat-specific device evidence. Shared symbols do not establish those branch states or installed continuity."
+      },
+      {
+        "id": "P139-D01",
+        "origin_page": 139,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-01/02/03",
+        "rationale": "No M46/AW solenoid, indicator-specific circuit, shift-lock, ABS, windows, locks, sunroof, rear heater, mirror or seat-specific device evidence. Shared symbols do not establish those branch states or installed continuity."
+      },
+      {
+        "id": "P140-D01",
+        "origin_page": 140,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-01/02/03",
+        "rationale": "No M46/AW solenoid, indicator-specific circuit, shift-lock, ABS, windows, locks, sunroof, rear heater, mirror or seat-specific device evidence. Shared symbols do not establish those branch states or installed continuity."
+      },
+      {
+        "id": "P141-D02",
+        "origin_page": 141,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-01/02/03",
+        "rationale": "No M46/AW solenoid, indicator-specific circuit, shift-lock, ABS, windows, locks, sunroof, rear heater, mirror or seat-specific device evidence. Shared symbols do not establish those branch states or installed continuity."
+      },
+      {
+        "id": "P142-D01",
+        "origin_page": 142,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-01/02/03",
+        "rationale": "No M46/AW solenoid, indicator-specific circuit, shift-lock, ABS, windows, locks, sunroof, rear heater, mirror or seat-specific device evidence. Shared symbols do not establish those branch states or installed continuity."
+      },
+      {
+        "id": "P143-D01",
+        "origin_page": 143,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-01/02/03",
+        "rationale": "No M46/AW solenoid, indicator-specific circuit, shift-lock, ABS, windows, locks, sunroof, rear heater, mirror or seat-specific device evidence. Shared symbols do not establish those branch states or installed continuity."
+      },
+      {
+        "id": "P144-D02",
+        "origin_page": 144,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-01/02/03",
+        "rationale": "No M46/AW solenoid, indicator-specific circuit, shift-lock, ABS, windows, locks, sunroof, rear heater, mirror or seat-specific device evidence. Shared symbols do not establish those branch states or installed continuity."
+      },
+      {
+        "id": "P145-D01",
+        "origin_page": 145,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-01/02/03",
+        "rationale": "No M46/AW solenoid, indicator-specific circuit, shift-lock, ABS, windows, locks, sunroof, rear heater, mirror or seat-specific device evidence. Shared symbols do not establish those branch states or installed continuity."
+      },
+      {
+        "id": "P145-D02",
+        "origin_page": 145,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-01/02/03",
+        "rationale": "No M46/AW solenoid, indicator-specific circuit, shift-lock, ABS, windows, locks, sunroof, rear heater, mirror or seat-specific device evidence. Shared symbols do not establish those branch states or installed continuity."
+      },
+      {
+        "id": "P146-D01",
+        "origin_page": 146,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-01/02",
+        "rationale": "Shared source reference corroborates distinct X SB and 15R BL-R, numbered upstream F15/F16:1 bridge. SRS branch excluded; no protected outlet, fuse rating, actual contact behavior or installed branch inferred."
+      },
+      {
+        "id": "P147-D02",
+        "origin_page": 147,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-01/02",
+        "rationale": "Shared source reference corroborates distinct X SB and 15R BL-R, numbered upstream F15/F16:1 bridge. SRS branch excluded; no protected outlet, fuse rating, actual contact behavior or installed branch inferred."
+      },
+      {
+        "id": "P149-D01",
+        "origin_page": 149,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-01/02/03",
+        "rationale": "No M46/AW solenoid, indicator-specific circuit, shift-lock, ABS, windows, locks, sunroof, rear heater, mirror or seat-specific device evidence. Shared symbols do not establish those branch states or installed continuity."
+      },
+      {
+        "id": "P151-D01",
+        "origin_page": 151,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-01/02/03",
+        "rationale": "No M46/AW solenoid, indicator-specific circuit, shift-lock, ABS, windows, locks, sunroof, rear heater, mirror or seat-specific device evidence. Shared symbols do not establish those branch states or installed continuity."
+      },
+      {
+        "id": "P152-D01",
+        "origin_page": 152,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-01/02",
+        "rationale": "Shared source reference corroborates distinct X SB and 15R BL-R, numbered upstream F15/F16:1 bridge. SRS branch excluded; no protected outlet, fuse rating, actual contact behavior or installed branch inferred."
+      },
+      {
+        "id": "P153-D01",
+        "origin_page": 153,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-01/02",
+        "rationale": "Shared source reference corroborates distinct X SB and 15R BL-R, numbered upstream F15/F16:1 bridge. SRS branch excluded; no protected outlet, fuse rating, actual contact behavior or installed branch inferred."
+      },
+      {
+        "id": "P154-D01",
+        "origin_page": 154,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-01/02",
+        "rationale": "Shared source reference corroborates distinct X SB and 15R BL-R, numbered upstream F15/F16:1 bridge. SRS branch excluded; no protected outlet, fuse rating, actual contact behavior or installed branch inferred."
+      },
+      {
+        "id": "P154-D02",
+        "origin_page": 154,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-04/05",
+        "rationale": "C2 and C51 selected shared D+ reference only; other engine pins, ECT, amplifier, knock, EZK supply, tach, alternator rating or B+ cable evidence not present. SRS diagnostic branch excluded."
+      },
+      {
+        "id": "P155-D01",
+        "origin_page": 155,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-04/05",
+        "rationale": "C2 and C51 selected shared D+ reference only; other engine pins, ECT, amplifier, knock, EZK supply, tach, alternator rating or B+ cable evidence not present. SRS diagnostic branch excluded."
+      },
+      {
+        "id": "P155-D03",
+        "origin_page": 155,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-01/02",
+        "rationale": "Shared source reference corroborates distinct X SB and 15R BL-R, numbered upstream F15/F16:1 bridge. SRS branch excluded; no protected outlet, fuse rating, actual contact behavior or installed branch inferred."
+      },
+      {
+        "id": "P156-D01",
+        "origin_page": 156,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-01/02",
+        "rationale": "Shared source reference corroborates distinct X SB and 15R BL-R, numbered upstream F15/F16:1 bridge. SRS branch excluded; no protected outlet, fuse rating, actual contact behavior or installed branch inferred."
+      },
+      {
+        "id": "P157-D02",
+        "origin_page": 157,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-01/02",
+        "rationale": "Shared source reference corroborates distinct X SB and 15R BL-R, numbered upstream F15/F16:1 bridge. SRS branch excluded; no protected outlet, fuse rating, actual contact behavior or installed branch inferred."
+      },
+      {
+        "id": "P158-D01",
+        "origin_page": 158,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-01/02",
+        "rationale": "Shared source reference corroborates distinct X SB and 15R BL-R, numbered upstream F15/F16:1 bridge. SRS branch excluded; no protected outlet, fuse rating, actual contact behavior or installed branch inferred."
+      },
+      {
+        "id": "P158-D03",
+        "origin_page": 158,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-04",
+        "rationale": "Shared D+ C51:4/C2:22 R documentary path corroborated; dedicated restraint continuation excluded, not a measurement point, no physical pin orientation or alternator color conflict resolution."
+      },
+      {
+        "id": "P159-D03",
+        "origin_page": 159,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-01/02",
+        "rationale": "Shared source reference corroborates distinct X SB and 15R BL-R, numbered upstream F15/F16:1 bridge. SRS branch excluded; no protected outlet, fuse rating, actual contact behavior or installed branch inferred."
+      },
+      {
+        "id": "P160-D01",
+        "origin_page": 160,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-01/02",
+        "rationale": "Shared source reference corroborates distinct X SB and 15R BL-R, numbered upstream F15/F16:1 bridge. SRS branch excluded; no protected outlet, fuse rating, actual contact behavior or installed branch inferred."
+      },
+      {
+        "id": "P161-D01",
+        "origin_page": 161,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-01/02/03/04",
+        "rationale": "No new ECC ground conflict evidence or Japan probe/relay alias behavior; shared symbols only. Korean MCC scope remains unchanged."
+      },
+      {
+        "id": "P161-D03",
+        "origin_page": 161,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-01/02",
+        "rationale": "Shared source reference corroborates distinct X SB and 15R BL-R, numbered upstream F15/F16:1 bridge. SRS branch excluded; no protected outlet, fuse rating, actual contact behavior or installed branch inferred."
+      },
+      {
+        "id": "P162-D01",
+        "origin_page": 162,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-01/02/03/04",
+        "rationale": "No new ECC ground conflict evidence or Japan probe/relay alias behavior; shared symbols only. Korean MCC scope remains unchanged."
+      },
+      {
+        "id": "P162-D02",
+        "origin_page": 162,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-03/06",
+        "rationale": "SRS connector C11 distinct from 5/1 C:11 Japan warning. Shared cluster supply/return documentary reference only; no new Japan warning or relay behavior, fitted variants or fuse rating."
+      },
+      {
+        "id": "P163-D01",
+        "origin_page": 163,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-01/02/03/04",
+        "rationale": "No new ECC ground conflict evidence or Japan probe/relay alias behavior; shared symbols only. Korean MCC scope remains unchanged."
+      },
+      {
+        "id": "P163-D02",
+        "origin_page": 163,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p164 / PDF166, P164-03/06",
+        "rationale": "SRS connector C11 distinct from 5/1 C:11 Japan warning. Shared cluster supply/return documentary reference only; no new Japan warning or relay behavior, fitted variants or fuse rating."
+      }
+    ],
+    "review_counts": {
+      "NO_NEW_EVIDENCE": 86,
+      "PARTIAL_EVIDENCE": 62
+    },
+    "origin_pages": [
+      5,
+      6,
+      10,
+      11,
+      14,
+      21,
+      22,
+      40,
+      41,
+      46,
+      68,
+      87,
+      88,
+      89,
+      90,
+      98,
+      100,
+      103,
+      104,
+      105,
+      107,
+      108,
+      109,
+      111,
+      114,
+      115,
+      116,
+      117,
+      126,
+      127,
+      129,
+      130,
+      131,
+      146,
+      147,
+      152,
+      153,
+      154,
+      155,
+      156,
+      157,
+      158,
+      159,
+      160,
+      161,
+      162,
+      163
+    ]
   }
 }
