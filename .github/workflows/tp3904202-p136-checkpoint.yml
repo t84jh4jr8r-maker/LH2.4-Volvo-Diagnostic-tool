@@ -1,0 +1,40 @@
+name: TP3904202 p136 checkpoint
+on:
+  push:
+    branches: [research/tp3904202-page-audit]
+    paths: ['.github/workflows/tp3904202-p136-checkpoint.yml']
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: e171889029fb6561bb398f135060c87917834c85
+      - run: |
+          git rev-parse HEAD
+          git ls-tree -r HEAD research/tp3904202
+          git rev-parse HEAD:research/tp3904202/review_gate.py
+          python research/tp3904202/review_gate.py --self-test
+          python research/tp3904202/review_gate.py 135 --check
+          python research/tp3904202/review_gate.py 136 > p136_queue.json
+          python - <<'PY'
+          import json, pathlib, importlib.util
+          root=pathlib.Path('research/tp3904202')
+          spec=importlib.util.spec_from_file_location('gate',root/'review_gate.py')
+          gate=importlib.util.module_from_spec(spec);spec.loader.exec_module(gate)
+          ledger=json.loads((root/'deferred_review.json').read_text())
+          queue=json.loads(pathlib.Path('p136_queue.json').read_text())['pending_reviews']
+          print('P136_PENDING',len(queue))
+          for q in queue: print(q['id'],q['issue'],'; '.join(q['reasons']))
+          nums=[int(p.stem[1:]) for p in (root/'pages').glob('p*.json')]
+          print('MISSING',sorted(set(range(1,137))-set(nums)))
+          print('LEDGER',len(ledger['entries']),sum(len(e['reviews']) for e in ledger['entries']))
+          counts={n:len(gate.queue(ledger,json.loads((root/'pages'/f'p{n:03}.json').read_text()),n)) for n in sorted(nums) if n<136}
+          print('REGRESSION',sum(counts.values()),sum(x>0 for x in counts.values()))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: p136-review-queue
+          path: p136_queue.json
