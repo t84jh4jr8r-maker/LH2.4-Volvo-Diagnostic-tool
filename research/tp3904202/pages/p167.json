@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "record_id": "TP3904202-P167-R0",
+  "record_id": "TP3904202-P167-R1",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -1491,5 +1491,15 @@
     "new_items": 1,
     "ledger_blob": "647e91ce6ef08ca6ee92b6c438f9c1bb9fa6cfc2",
     "pending_candidates": []
-  }
+  },
+  "deferred_reaudit": [
+    {
+      "id": "P167-D01",
+      "source_page": 168,
+      "source_revision": "TP3904202-P168-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "Index repeats generic SRS identifiers but not market-specific circuitry; not independent proof of equivalent hardware.",
+      "evidence_locator": "printed p168 / PDF170, 4/5, 4/9"
+    }
+  ]
 }
