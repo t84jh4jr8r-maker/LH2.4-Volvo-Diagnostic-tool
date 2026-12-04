@@ -1,0 +1,257 @@
+{
+  "schema_version": 2,
+  "record_id": "TP3904202-P138-R0",
+  "document": {
+    "id": "TP3904202",
+    "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
+    "printed_page": 138,
+    "pdf_page_1_based": 140
+  },
+  "runtime_changes": false,
+  "vehicle_connection_approved": false,
+  "next": {
+    "printed_page": 139
+  },
+  "status": {
+    "image": "CONFIRMED",
+    "scope": "CENTRAL_LOCKING_SCHEMATIC_AND_KEY_STATE_ILLUSTRATIONS",
+    "page_capture_closed": false,
+    "page_audit_complete": false,
+    "topology_approved": false,
+    "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
+    "audit_limit": "Source capture pending sequential reviews and original Python source gate. No physical or electrical approval."
+  },
+  "topic": "Central locking",
+  "source_locator": "Original SHA-256 and 173 pages verified; printed138/PDF140/fitz139, full 3x and six overlapping 5x regions inspected.",
+  "components": [
+    "1/1",
+    "15/1",
+    "11/2",
+    "31/31",
+    "31/10",
+    "2/7",
+    "3/14",
+    "C144",
+    "C79",
+    "C143",
+    "C1",
+    "C3",
+    "C149",
+    "C150",
+    "C23",
+    "6/36",
+    "6/5",
+    "6/6",
+    "6/7",
+    "6/8",
+    "3/78"
+  ],
+  "nets": [
+    {
+      "id": "P138-N01",
+      "segments": [
+        "1/1 positive R→15/1→11/2 lower supply-side terminal→11/2 upper load side→2/7:1 R; battery negative unnumbered ground",
+        "11/2 upper appears printed3 and lower1; retain as candidate numerals (not actual socket index)"
+      ],
+      "note": "F2 permanent feed, no ignition switch in path; 25 A nominal from p4 only, no fitted rating/current. Red supply overlay not measured voltage."
+    },
+    {
+      "id": "P138-N02",
+      "segments": [
+        "2/7:2 SB→31/31→31/10 SB; separate BN-SB branch at2/7:2→C144:12 BN-SB (SB)→C79:1→3/14:1 SB"
+      ],
+      "note": "Switch reference and relay/motor return share document node2/7:2; not individual conductor impedance or actual voltage drop."
+    },
+    {
+      "id": "P138-N03",
+      "segments": [
+        "2/7:4 GN-SB OPEN→C144:13 GN-SB (GN-W)→C79:2 GN-SB→3/14:2",
+        "2/7:9 Y-SB LOCK→C144:14 Y-SB (Y-W)→C79:3 Y-SB→3/14:3"
+      ],
+      "note": "Parenthetical colors explicitly preserved; switch drawn common1 to2 with mechanical alternate contact symbol. No physical contact truth table or actual input threshold/timing."
+    },
+    {
+      "id": "P138-N04",
+      "segments": [
+        "2/7:5 R-W→junction U; 2/7:3 BL-R→junction L; separate circled branch junctions",
+        "U→C144:5 R-W→unnumbered two-pin housing:1→6/36; L→C144:6 BL-R→housing:2→6/36; motor-side links dashed",
+        "U→C143:5 R-W→unnumbered housing:1→6/5; L→C143:6 BL-R→housing:2→6/5"
+      ],
+      "note": "U/L are analytic aliases only, not Volvo connector numbers; motor6/36 dashed motor-side leads, body/equipment condition not printed."
+    },
+    {
+      "id": "P138-N05",
+      "segments": [
+        "U→C1:38 R-W→rear junction U1→C150:1→unnumbered housing:1→6/7",
+        "L→C1:41 BL-R→rear junction L1→C150:2→unnumbered housing:2→6/7",
+        "U→C3:38 R-W→C149:1→unnumbered housing:1→6/6",
+        "L→C3:41 BL-R→C149:2→unnumbered housing:2→6/6"
+      ],
+      "note": "Four main door motor paths shown; actual right/left and driver/passenger assignment grounded by p18 and p139 follow-up, not inferred from topological placement alone."
+    },
+    {
+      "id": "P138-N06",
+      "segments": [
+        "Rear U1→dashed R-W→C23:1→unnumbered housing:1→6/8",
+        "Rear L1→dashed BL-R→C23:2→unnumbered housing:2→6/8",
+        "Rear U1→dashed R-W→3/78:6; rear L1→dashed BL-R→3/78:7",
+        "3/78 separate contact terminals8 and1 shown with no external conductors on this page"
+      ],
+      "note": "Do not assign dashed branches to simultaneous fitted body options; p100/p101 contact1/8 discrepancy not resolved because p138 has no contact wire colors."
+    }
+  ],
+  "terminal_labels": {
+    "2/7": {
+      "1": "R",
+      "2": [
+        "SB",
+        "BN-SB"
+      ],
+      "3": "BL-R",
+      "4": "GN-SB",
+      "5": "R-W",
+      "9": "Y-SB"
+    },
+    "3/14": {
+      "1": "SB",
+      "2": "GN-SB",
+      "3": "Y-SB"
+    },
+    "C144": {
+      "5": "R-W",
+      "6": "BL-R",
+      "12": "BN-SB (SB)",
+      "13": "GN-SB (GN-W)",
+      "14": "Y-SB (Y-W)"
+    },
+    "C79": {
+      "1": [
+        "BN-SB (SB)",
+        "SB"
+      ],
+      "2": [
+        "GN-SB (GN-W)",
+        "GN-SB"
+      ],
+      "3": [
+        "Y-SB (Y-W)",
+        "Y-SB"
+      ]
+    },
+    "C143": {
+      "5": "R-W",
+      "6": "BL-R"
+    },
+    "C1": {
+      "38": "R-W",
+      "41": "BL-R"
+    },
+    "C3": {
+      "38": "R-W",
+      "41": "BL-R"
+    },
+    "C149": {
+      "1": "R-W",
+      "2": "BL-R"
+    },
+    "C150": {
+      "1": "R-W",
+      "2": "BL-R"
+    },
+    "C23": {
+      "1": "R-W dashed",
+      "2": "BL-R dashed"
+    },
+    "3/78": {
+      "1": "contact unconnected on p138",
+      "6": "R-W dashed",
+      "7": "BL-R dashed",
+      "8": "contact unconnected on p138"
+    },
+    "6/36,6/5,6/6,6/7,6/8 unnumbered housings": {
+      "1": "R-W",
+      "2": "BL-R"
+    }
+  },
+  "state_illustrations": [
+    {
+      "id": "P138-S00",
+      "locator": "upper primary diagram",
+      "finding": "Both output changeover movable arms drawn toward lower common reference node, with supply overlay at terminal1 and upper contact rail. 3/14 common1 drawn to2. Ideal neutral candidate both output paths return to reference, not measured voltage or mechanical switch state."
+    },
+    {
+      "id": "P138-S01",
+      "locator": "lower left Unlocking with key",
+      "finding": "Red overlay selects 2/7:5 R-W branch; 2/7:3 BL-R remains unhighlighted and contact arm drawn toward ground reference. Derived ideal differential V(R-W)-V(BL-R) positive during illustrated output. Actuator branch red paths consistently on R-W including dashed rear paths. No measured pulse duration or exact signal timing."
+    },
+    {
+      "id": "P138-S02",
+      "locator": "lower right Locking with key",
+      "finding": "Red overlay selects 2/7:3 BL-R branch; 2/7:5 R-W remains unhighlighted and contact arm drawn toward ground reference. Derived ideal differential V(R-W)-V(BL-R) negative during illustrated output. Both lower illustrations retain similar switch graphic and left internal coil red path; do not infer actual 3/14 input or electronic sequencing from overlay alone."
+    }
+  ],
+  "source_conflicts": [
+    {
+      "id": "P138-C01",
+      "finding": "The two key-operation illustrations differ in output contact/red path but appear to repeat input switch graphic and left internal relay coil highlight. Treat output polarity as diagram-supported ideal interpretation, not definitive input-state or internal coil truth table."
+    },
+    {
+      "id": "P138-C02",
+      "finding": "3/78 contact1/8 external wires omitted in p138. p100/p74 versus p101 contact color reversal remains unresolved; no contact pin remap."
+    }
+  ],
+  "cross_references": [
+    {
+      "page": 4,
+      "finding": "11/2 25 A document rating; actual rating and fuse socket indexing unverified."
+    },
+    {
+      "page": 5,
+      "finding": "F2 central locking, hazard, headlight flasher and alarm allocation. p138 depicts central lock branch only."
+    },
+    {
+      "page": 7,
+      "finding": "2/7 slot L central lock relay; physical hardware and socket pending."
+    },
+    {
+      "page": 9,
+      "finding": "C1:38 R-W,41 BL-R listed central lock rear/tailgate/trunk; exact p138 branches corroborate."
+    },
+    {
+      "page": 12,
+      "finding": "C3:38 R-W,41 BL-R listed central lock rear door."
+    },
+    {
+      "page": 18,
+      "finding": "C143/C144:5 R-W,6 BL-R; C144:12/13/14 both alternative colors; C149/C150:1/2 match table."
+    },
+    {
+      "page": 21,
+      "finding": "31/10 lists central lock motors/relay and main LH pump; p138 relay return via31/31 supports documented shared reference only."
+    },
+    {
+      "page": 100,
+      "finding": "2/7 terminal map, C79, C144 command paths, actuator branch pairs, C1/C3 and 3/78 motor terminals corroborated. D2/D3/D4 alarm preparation not drawn here; 3/78 contact1/8 not externally wired."
+    },
+    {
+      "page": 101,
+      "finding": "Physical 2/7/F2 and actuator locator corroboration; contact1/8 conflict not resolved."
+    }
+  ],
+  "diagnostic_implications": [
+    "Separate permanent supply/return, input command/reference and differential motor outputs; no direct microcontroller connection or lock actuation authorized.",
+    "Whole-bank failure is compatible with common F2/2/7 supply, common return or control path candidates, not proof of any individual fault. Individual branch faults require actual fitted variant/continuity checks.",
+    "Measure only after electrical/transient/current/loading and unpowered/fault safety characterization; no measured motor waveform or thresholds."
+  ],
+  "unresolved_items": [
+    "P138-D01 fitted 2/7 part, socket, internal coil/contact state and input logic/threshold/pulse duration, F2 socket tap and rating.",
+    "P138-D02 actual body/option branches, C79/C23 and door connector mating side, parenthetical wire variants and 3/78 contact1/8 conflict; p139 physical follow-up.",
+    "P138-D03 common rail/ground loaded impedance, differential motor current/transients, electrical safety and independent exhaustive coverage; no actuation or vehicle connection."
+  ],
+  "sequential_review_disposition": {
+    "base_commit": "56f9a6cc7c0f6d4a779d46775f50dfb548676756",
+    "status": "PENDING_ORIGINAL_GATE_AND_REAUDIT",
+    "canonical_ledger_changed": false,
+    "origin_pages_changed": false
+  }
+}
