@@ -1,0 +1,245 @@
+{
+  "schema_version": 2,
+  "record_id": "TP3904202-P130-R0",
+  "document": {
+    "id": "TP3904202",
+    "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
+    "printed_page": 130,
+    "pdf_page_1_based": 132
+  },
+  "runtime_changes": false,
+  "vehicle_connection_approved": false,
+  "next": {
+    "printed_page": 131
+  },
+  "status": {
+    "image": "CONFIRMED",
+    "scope": "AW70_AW71_AW72_OVERDRIVE_OPTIONAL_KICKDOWN_INHIBITOR",
+    "page_capture_closed": false,
+    "page_audit_complete": false,
+    "topology_approved": false,
+    "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
+    "audit_limit": "Original hash and enlarged source verified. Initial source capture only; full ledger queue, origin-page cross-audit and Python gates not completed. Do not advance before audit."
+  },
+  "topic": "AW 70/71/72 Overdrive with kickdown inhibitor AW 71/72",
+  "source_locator": "Printed 130/PDF132/fitz131; original SHA verified, whole 2.5x and four 5x crop regions plus 8x relay crop.",
+  "components": [
+    "1/1",
+    "15/1",
+    "3/1",
+    "5/1",
+    "10/79",
+    "19/3",
+    "11/12",
+    "2/8",
+    "31/31",
+    "31/10",
+    "3/43",
+    "C12",
+    "C14",
+    "C20",
+    "3/42-2",
+    "8/1"
+  ],
+  "terminal_labels": {
+    "3/1": {
+      "30": [
+        "R",
+        "R"
+      ],
+      "15R": "BL-R"
+    },
+    "5/1": {
+      "D:4": "BL-R",
+      "L:2": "Y-R",
+      "E": "VO-W dashed"
+    },
+    "11/12": {
+      "1": "BL-R",
+      "4": "BL-R"
+    },
+    "2/8": {
+      "8": "BL-SB dashed; no DIN alias legible",
+      "1/15": [
+        "BL-R",
+        "BL"
+      ],
+      "2/31": "SB",
+      "3/87": "Y",
+      "4/86": "BN",
+      "5/87A": "Y-R",
+      "6/G": "VO-W dashed"
+    },
+    "C12": {
+      "1": "BN",
+      "2": "BL"
+    },
+    "C14": {
+      "1": [
+        "Y",
+        "Y (BL)"
+      ],
+      "2": [
+        "BL-SB dashed",
+        "BN dashed"
+      ]
+    },
+    "C20": {
+      "1": [
+        "Y (BL)",
+        "Y (BL)"
+      ],
+      "2": [
+        "BN dashed",
+        "BN dashed"
+      ]
+    },
+    "3/43": {
+      "unnumbered": [
+        "BN left",
+        "BL right"
+      ]
+    },
+    "3/42-2": {
+      "unnumbered": [
+        "BN dashed",
+        "unnumbered ground"
+      ]
+    },
+    "8/1": {
+      "unnumbered": [
+        "Y (BL)",
+        "unnumbered ground"
+      ]
+    }
+  },
+  "signal_groups": [
+    {
+      "id": "S130-01",
+      "locator": "upper supply and cluster",
+      "paths": [
+        "1/1 negative→unnumbered ground",
+        "1/1 positive R→15/1→two R leads→3/1:30 twice",
+        "3/1:15R BL-R→circled junction→5/1 D:4→10/79",
+        "3/1:15R BL-R→circled junction→11/12:1→11/12:4 BL-R→2/8:1/15"
+      ],
+      "limit": "Cluster supply branches before F12; internal cluster fuse/PCB path not explicit on this page. F12 tap4 versus other source tap numbers not merged."
+    },
+    {
+      "id": "S130-02",
+      "locator": "relay request loop",
+      "paths": [
+        "2/8:1/15 protected supply→BL→C12:2→3/43 right contact",
+        "3/43 left contact BN→C12:1→2/8:4/86"
+      ],
+      "limit": "Switch shown open. Electronic block and actuating coil symbol; no latch algorithm, thresholds, pulse duration or power-on state proven."
+    },
+    {
+      "id": "S130-03",
+      "locator": "relay output and indicator",
+      "paths": [
+        "2/8:3/87 Y→C14:1→Y (BL)→C20:1→Y (BL)→8/1→unnumbered ground",
+        "2/8:5/87A Y-R→5/1 L:2→10/79 opposite D:4 supply",
+        "2/8:2/31 SB→31/31→SB→31/10"
+      ],
+      "limit": "Raw 5/87A and 3/87 visibly join at dot internally. Movable common contacts select depicted 31 ground or 15 feed, not a generic standalone 87a NC pin. Do not infer internal electronics or resistance. Ground symbols at 8/1 and 3/42-2 are not numbered here."
+    },
+    {
+      "id": "S130-04",
+      "locator": "optional dashed paths, asterisk AW 71/72 certain markets",
+      "paths": [
+        "19/3 speedometer E→VO-W dashed→2/8:6/G",
+        "2/8:8→BL-SB dashed→C14:2→BN dashed→C20:2→BN dashed→3/42-2→unnumbered ground"
+      ],
+      "limit": "Optional market-specific paths, not presumed installed on Korean AW or all AW71/72. Pin8 no explicit DIN alias. Switch contact symbol drawn open. Speed threshold, switch mechanical actuation, sense polarity, timing and logic unverified. Distinguish 3/42-2 from M46 3/42-1 and AW start inhibitor 3/40."
+    }
+  ],
+  "operating_panels": [
+    {
+      "id": "M130-1",
+      "caption": "Overdrive disengaged / Indicator lamp ON",
+      "observations": [
+        "15R and D:4 highlighted red; F12 feed and BL switch feed highlighted; 3/87 output and 5/87A lamp return not red",
+        "Relay common drawn on upper contact connected to ground31; 8/1 not highlighted",
+        "10/79 visibly radiating red marks"
+      ],
+      "interpretation": "Ideal document state: D:4 supplied, common output grounded, indicator has voltage difference; solenoid non-energized. Not a measured voltage or mechanical gear proof."
+    },
+    {
+      "id": "M130-2",
+      "caption": "Overdrive engaged / Indicator lamp OFF",
+      "observations": [
+        "15R and D:4 red; relay common drawn at lower 15 feed; both 3/87 and 5/87A branches red",
+        "8/1 feed and actuator highlighted; 10/79 no radiation",
+        "Optional dashed VO-W and switch branch not highlighted"
+      ],
+      "interpretation": "Ideal document state: both lamp terminals supplied, small ideal voltage difference, lamp off; solenoid commanded energized. Not confirmed hydraulic engagement or actual 4th gear."
+    }
+  ],
+  "source_conflicts": [
+    {
+      "id": "P130-C01",
+      "finding": "AW 2/8 raw 5/87A Y-R and optional 6/G VO-W,8 BL-SB versus M46 9/87b Y-GR,8/85 BL-SB and no 6/G. Shared ID and core 1/15,2/31,3/87,4/86 do not establish relay interchange. 5/87A and3/87 joined in p130; retain literal labels and drawn contact behavior."
+    },
+    {
+      "id": "P130-C02",
+      "finding": "AW 10/79 D:4 supply/L:2 controlled return contrasts with M46 10/80 L:1 supply/D:3 return. Lamp polarity logic opposite; p114 supports distinct lamps. Do not treat AW indicator as simple positive energization monitor."
+    },
+    {
+      "id": "P130-C03",
+      "finding": "F12:4 agrees p128 M46 outlet, differs from p68:3/p102:2. Not evidence of physically separate or common terminals without socket data."
+    },
+    {
+      "id": "P130-C04",
+      "finding": "Optional E output drawn unnumbered, consistent with p114 E-count ambiguity; no raw differential sender tap equivalence. C14/C20 BN and Y (BL) are side-specific; C12 and C14/C20 not M46 C166/C113/C15."
+    }
+  ],
+  "cross_references": [
+    {
+      "page": 7,
+      "finding": "2/8 relay position I; exact installed part not supplied."
+    },
+    {
+      "page": 68,
+      "finding": "F12 outlet3 compared to p130:4; distinct reversing function."
+    },
+    {
+      "page": 102,
+      "finding": "F12 outlet2 compared to p130:4; socket tap unresolved."
+    },
+    {
+      "page": 114,
+      "finding": "10/79 auto and 10/80 manual segregated; E output/19/3 and D:4 supply corroborated at functional level."
+    },
+    {
+      "page": 128,
+      "finding": "M46 relay and manual lamp topology distinct; p130 AW path does not include C166/C15/C113 or M46 3/42-1."
+    },
+    {
+      "page": 129,
+      "finding": "M46 physical aliases differ; p131 physical corroboration remains necessary."
+    }
+  ],
+  "diagnostic_implications": [
+    "Separate operator request, relay state, lamp differential, solenoid feed, optional inhibitor and speed input, actual transmission ratio. No inference of 4th engagement from lamp alone.",
+    "An open F12 or lost relay ground can invalidate ideal lamp behavior because D:4 supply branches upstream; no deterministic fault truth table until internal relay and circuit behavior verified.",
+    "Any logger connection to 3/87 or5/87A could affect both output and warning indication via their drawn common node; no injection, forced switching or jumper. Observe only after voltage/transient, input impedance/leakage/capacitance, unpowered/fault response, protection, isolation and bench verification.",
+    "Optional speed input and kickdown switch not proven fitted. No association with engine start inhibitor or direct engine RUN feed; indirect load effects unverified."
+  ],
+  "unresolved_items": [
+    "Candidate P130-D01: AW relay actual part, aliases and socket vs M46, contact topology, electronic latch and suppression/rating.",
+    "Candidate P130-D02: F12 actual taps, separate D:4 supply, 31/31 and31/10 ground, loaded voltage drops.",
+    "Candidate P130-D03: 10/79 L:2/D:4 electrical/optical behavior and 8/1 commanded vs hydraulic gear, logger fault effects.",
+    "Candidate P130-D04: C12/C14/C20 pin and wire-side profiles, actual fitted solenoid/grounds.",
+    "Candidate P130-D05: Optional AW71/72 certain markets E→6/G and 8→3/42-2 fitment, actual logic, speed waveform and thresholds."
+  ],
+  "sequential_review_disposition": {
+    "base_commit": "b3815b6c957adff639fef3b5a7f8cd75518b00b2",
+    "ledger_blob": "bf69661e8aa1a81b3add0f23811716057502f8c2",
+    "canonical_ledger_changed": false,
+    "origin_pages_changed": false,
+    "original_python_130_check": "NOT_RUN",
+    "source_revision": "TP3904202-P130-R0",
+    "status": "PENDING_FULL_REAUDIT"
+  }
+}
