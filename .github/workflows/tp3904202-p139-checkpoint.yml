@@ -1,0 +1,27 @@
+name: TP3904202 p139 checkpoint
+on:
+  push:
+    branches: [research/tp3904202-page-audit]
+    paths: ['.github/workflows/tp3904202-p139-checkpoint.yml']
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 051115b4a64154818b969a518737722237c0d9a2
+      - run: |
+          test "$(git rev-parse HEAD)" = 051115b4a64154818b969a518737722237c0d9a2
+          test "$(git rev-parse HEAD:research/tp3904202/review_gate.py)" = bd6662a6b9981314161321bb96382b3c562e2af2
+          python research/tp3904202/review_gate.py --self-test
+          python research/tp3904202/review_gate.py 138 --check
+          python research/tp3904202/review_gate.py 139 > p139_queue.json
+          python - <<'PY'
+          import json,pathlib
+          q=json.loads(pathlib.Path('p139_queue.json').read_text())['pending_reviews']
+          print('P139_PENDING',len(q))
+          print('MISSING',sorted(set(range(1,140))-{int(p.stem[1:]) for p in pathlib.Path('research/tp3904202/pages').glob('p*.json')}))
+          for e in q: print(e['id'],e['issue'])
+          PY
