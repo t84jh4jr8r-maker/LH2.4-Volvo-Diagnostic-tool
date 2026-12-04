@@ -1,0 +1,172 @@
+{
+  "schema_version": 2,
+  "record_id": "TP3904202-P164-R0",
+  "document": {
+    "id": "TP3904202",
+    "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
+    "printed_page": 164,
+    "pdf_page_1_based": 166
+  },
+  "runtime_changes": false,
+  "vehicle_connection_approved": false,
+  "next": {
+    "printed_page": 165
+  },
+  "status": {
+    "image": "CONFIRMED",
+    "scope": "SRS_SAFETY_REFERENCE_ONLY_SHARED_SUPPLY_GROUND_CLUSTER_EVIDENCE",
+    "page_capture_closed": true,
+    "page_audit_complete": false,
+    "topology_approved": false,
+    "target": "SRS_ELECTRICAL_OBSERVATION_EXCLUDED",
+    "audit_limit": "SRS safety boundary only, shared non-SRS references captured. Original Python gate and origin audit pending; no physical approval."
+  },
+  "topic": "SRS Supplemental Restraint System (airbag)",
+  "source_locator": "Original PDF SHA256 verified, 173 pages; printed164/PDF166/fitz165, 596x842pt; full 3x and overlapping 6x crops rendered, full/top/middle inspected. Dedicated restraint deployment wiring retained only as source reference, not transcribed into diagnostic connection graph.",
+  "components": [
+    "1/1",
+    "15/1",
+    "3/1",
+    "11/15",
+    "11/16",
+    "5/1",
+    "4/5",
+    "10/77",
+    "31/31",
+    "31/10",
+    "6/26",
+    "C2",
+    "C51",
+    "17/11",
+    "4/9",
+    "C11",
+    "C91",
+    "C92",
+    "C121",
+    "C151",
+    "8/30",
+    "8/34",
+    "8/33",
+    "8/31"
+  ],
+  "functional_groups": [
+    {
+      "id": "P164-01",
+      "finding": "Battery 1/1 positive branches two R leads to15/1, two separate R from15/1 to3/1:30; negative body ground pictogram. Ignition X SB and15R BL-R distinct; crossing without junction dot. No actual switch matrix, supply impedance or rating."
+    },
+    {
+      "id": "P164-02",
+      "finding": "3/1 X SB branch to the explicitly numbered1 ports on 11/16 and11/15, connected by drawn top bridge. SRS-specific branch departs from this same upstream depicted junction, not a drawn fused outlet. Do not infer actual restraint protection, rating, internal energy reserve or a safe test point. No actual connection approved."
+    },
+    {
+      "id": "P164-03",
+      "finding": "5/1 D:4 BL-R from15R; 4/5 HIC and 10/77 SRS lamp shown within cluster. D:3 BN→31/31→31/10 SB; no 11/41 fuse separately drawn in this simplified panel, not proof absent from actual cluster. B:12 BN-SB dedicated SRS interface recorded for exclusion only, never directly monitor. No warning truth table, lamp-test behavior or PCB continuity inferred."
+    },
+    {
+      "id": "P164-04",
+      "finding": "6/26 D+ R via C51:4 and C2:22 and marked splice supplies a dedicated SRS interface. Corroborates shared D+ documentary family but not signal direction, voltage or diagnostic loading tolerance. Do not connect at SRS-side connector or use SRS branch for logger. No C:16 cluster D+ continuation shown on this sheet."
+    },
+    {
+      "id": "P164-05",
+      "finding": "17/11 B diagnostic block and C2 selected GR-OR route are SRS-related on this sheet. Not a general LH/EZK diagnostics channel. Exact protocol, fitted module and applicability not determined; no query, electrical stimulation or wiring procedure for this path."
+    },
+    {
+      "id": "P164-06",
+      "finding": "4/9 dedicated restraint module, its separate body ground symbol, C11 and deployment harness identifiers C91/C92/C121/C151 and four illustrated restraint endpoints8/30,8/34,8/33,8/31 are preserved as source index/safety-exclusion labels only. No pin-to-initiator mapping, energization, resistance tests, bypass, probing, simulation or runtime netlist supplied. Refer restraint service to qualified technician using OEM SRS procedures. C11 connector identifier is distinct from cluster 5/1 C:11 Japan warning."
+    }
+  ],
+  "terminal_labels": {
+    "3/1": {
+      "30": [
+        "R",
+        "R"
+      ],
+      "15R": "BL-R",
+      "X": "SB"
+    },
+    "11/15": "upstream1",
+    "11/16": "upstream1",
+    "5/1": {
+      "D:4": "BL-R",
+      "D:3": "BN",
+      "B:12": "BN-SB SRS EXCLUDED"
+    },
+    "C2": {
+      "22": "R D+ shared reference"
+    },
+    "C51": {
+      "4": "R D+ shared reference"
+    },
+    "31/31": "BN from cluster D:3; SB toward31/10"
+  },
+  "excluded_endpoints": [
+    {
+      "endpoint": "SRS 4/9, 4/5 HIC SRS branch, 10/77 electrical interface, 17/11 B SRS branch, C11 restraint connector, C91/C92/C121/C151, 8/30,8/34,8/33,8/31",
+      "status": "SAFETY_REFERENCE_ONLY_NO_CONNECTION",
+      "note": "No direct monitoring, actuation, bypass, probing, resistance/continuity test or diagnostic protocol work on SRS. Optical observation of stock warning only; shared upstream references must be verified independently on non-SRS circuits."
+    }
+  ],
+  "source_conflicts": [
+    {
+      "id": "P164-C01",
+      "finding": "F15/F16 upper1 bridge is supply-side as drawn, not proof SRS uses an F15 or F16 protected load tap; no rating or actual protection topology established."
+    },
+    {
+      "id": "P164-C02",
+      "finding": "5/1 D:4 directly enters simplified HIC/10/77 diagram without separately depicted11/41; p114 depicts internal11/41. Preserve diagram granularity difference, not proof fuse absent or bypassed."
+    },
+    {
+      "id": "P164-C03",
+      "finding": "C11 SRS harness connector is not 5/1 C:11 Japan warning terminal. Preserve separate identifiers."
+    }
+  ],
+  "cross_references": [
+    {
+      "page": 4,
+      "finding": "F14–16 upstream bus and15/1 distribution; p164 F15/F16 numbered1 selected bridge."
+    },
+    {
+      "page": 6,
+      "finding": "Ignition X and15R distinct, no switch-state matrix beyond source."
+    },
+    {
+      "page": 11,
+      "finding": "C2 selected shared D+22, SRS-specific route excluded."
+    },
+    {
+      "page": 14,
+      "finding": "C51:4 D+ R shared documentary reference."
+    },
+    {
+      "page": 21,
+      "finding": "31/31 and31/10 cluster ground family; no common physical conductor assumed."
+    },
+    {
+      "page": 40,
+      "finding": "D+ C51:4/C2:22 R corroborated, no p41 alternator color conflict resolution."
+    },
+    {
+      "page": 114,
+      "finding": "4/5 HIC,10/77,B:12 safety-only; p164 simplified diagram does not disprove11/41, no direct SRS monitoring."
+    },
+    {
+      "page": 162,
+      "finding": "Japan warning 5/1 C:11 distinct from SRS C11."
+    }
+  ],
+  "diagnostic_implications": [
+    "SRS intentionally excluded from logger electrical scope; stock warning optical observation only. Shared ignition, charging and cluster supplies remain candidates only at independently verified non-SRS locations. No physical approval, no test on SRS.",
+    "No electrical thresholds, input loading, transients, unpowered/fault behavior, ground/shield, USB isolation, FMEA or bench/vehicle validation approved."
+  ],
+  "unresolved_items": [
+    "P164-D01 Shared upstream X/15R, F15/F16 port1 bridge, D+ and cluster supply/return depiction; resolve source detail only using non-SRS documentation, no SRS intervention.",
+    "P164-D02 SRS safety boundary and actual equipment identity unknown; no direct electrical access or deployment topology; only optical warning observation."
+  ],
+  "sequential_review_disposition": {
+    "base_commit": "b326cb995aaa4961c44801ea2f97a6c683b6bc98",
+    "status": "SOURCE_CAPTURE_REVIEW_PENDING",
+    "canonical_ledger_changed": false,
+    "origin_pages_changed": false,
+    "review_decisions": []
+  }
+}
