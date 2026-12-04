@@ -1,0 +1,210 @@
+{
+  "schema_version": 2,
+  "record_id": "TP3904202-P156-R0",
+  "document": {
+    "id": "TP3904202",
+    "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
+    "printed_page": 156,
+    "pdf_page_1_based": 158
+  },
+  "runtime_changes": false,
+  "vehicle_connection_approved": false,
+  "next": {
+    "printed_page": 157
+  },
+  "status": {
+    "image": "CONFIRMED",
+    "scope": "CABIN_FAN_STANDARD_HEATER_FUNCTION_DIAGRAM",
+    "page_capture_closed": true,
+    "page_audit_complete": false,
+    "topology_approved": false,
+    "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
+    "audit_limit": "Original Python current-page gate and origin review append pending."
+  },
+  "topic": "Cabin fan, standard heater",
+  "source_locator": "Original PDF SHA-256 verified, 173 pages; printed156/PDF158/fitz157, 596x842pt; full, upper/lower and enlarged 9x resistor/8x switch regions inspected.",
+  "source_condition": "Fan operating at speed 1 (printed); red path denotes depicted operating state only, not measured voltage/current.",
+  "components": [
+    "1/1",
+    "15/1",
+    "3/1",
+    "11/16",
+    "C19",
+    "20/18",
+    "4/43",
+    "6/28",
+    "31/10"
+  ],
+  "observations": [
+    {
+      "id": "P156-O01",
+      "finding": "1/1 negative ground pictogram, positive R→15/1; two R branches to3/1:30. 3/1 key/contact pictogram and red selected path to X SB→11/16 upper1. F16 lower2 SB→C19:1→SB→4/43 C:1. No F15/F14 shared bridge drawn on this sheet. No numerical voltage or current; p4 nominal F16 30 A only. SB protected feed not ground."
+    },
+    {
+      "id": "P156-O02",
+      "finding": "4/43 selector C:1 SB feeds movable contact common, shown touching position1. Stationary0 has no visible outgoing path; stationary1 connected to B:4 Y-R and B:6 via internal marked junction. B:6 no external lead drawn, not proven empty. Stationary2→B:5 W-BN;3→B:3 W-SB;4→B:1 Y-W;5→C:2 R-W (border lead and label2, no open-circle terminal symbol apparent). Slider scale0–5 and black index near1. No actual detent/contact overlap or timing."
+    },
+    {
+      "id": "P156-O03",
+      "finding": "20/18 has four groups of drawn terminal numerals left-to-right 1,2 / 1,2 / 4,2,3,1. First and second pairs repeat numerals without printed group names; use page-local aliases M-pair and G/bypass-pair solely for disambiguation. Four-tap group use T:4 Y-R, T:2 W-BN, T:3 W-SB, T:1 Y-W. Do not assert actual connector count, naming or mating geometry."
+    },
+    {
+      "id": "P156-O04",
+      "finding": "4/43 B:4 Y-R→20/18 T:4; B:5 W-BN→T:2; B:3 W-SB→T:3; B:1 Y-W→T:1. T:4 enters leftmost resistor then T:2 junction; second resistor to T:3; third resistor to T:1; fourth resistor to top rail through temperature-marked series symbol to motor-positive/bypass junction. Exact resistor values and protective-device type, reset behavior and threshold unspecified."
+    },
+    {
+      "id": "P156-O05",
+      "finding": "20/18 M-pair:2 R-W→6/28:2. Internal junction on M-pair:2 joins G/bypass-pair:2 R-W→4/43 C:2 and the series temperature-marked symbol output. Position5 drawn selector contact route C:2 bypasses all four resistors and the series temperature-marked symbol, a documentary connectivity inference, not verified actual thermal protection design. No guarantee motor survives bypass or overcurrent."
+    },
+    {
+      "id": "P156-O06",
+      "finding": "6/28:1 W-SB→20/18 M-pair:1→internal bridge→G/bypass-pair:1 W-SB→31/10. Bridge crosses R-W positive junction path without a junction dot; distinct nets. W-SB at 4/43 B:3 / 20/18 T:3 is selected resistor-tap feed, not the same node as W-SB return by color. Motor graphic and two numbered terminals; no current, winding resistance, polarity markings or RPM printed."
+    },
+    {
+      "id": "P156-O07",
+      "finding": "Document-derived ideal selector topology, assuming depicted contact family and intact components: 0 no selected motor feed;1 four series resistors;2 three;3 two;4 one;5 direct R-W bypass. Series temperature-marked symbol lies on resistor path only. No numeric resistance, thermal limit, operating duty, speed/current truth table or actual switch condition. Document profile limited to standard heater; MCC/ECC not assumed identical."
+    },
+    {
+      "id": "P156-O08",
+      "finding": "31/10 dedicated W-SB return drawn through 20/18 internal bridge; p21 lists cabin fan, LH2.4 main fuel pump, cluster and multiple loads at same named ground point. No verified common conductor, shared impedance, loaded voltage drop or causal correlation. Keep cabin fan6/28 separate from engine cooling fan6/29 and existing p28 fan audit."
+    }
+  ],
+  "terminal_labels": {
+    "3/1": {
+      "30": [
+        "R",
+        "R"
+      ],
+      "X": "SB"
+    },
+    "11/16": {
+      "upper1": "SB",
+      "lower2": "SB"
+    },
+    "C19": {
+      "1": "SB"
+    },
+    "4/43": {
+      "C": {
+        "1": "SB",
+        "2": "R-W border lead"
+      },
+      "B": {
+        "1": "Y-W",
+        "3": "W-SB",
+        "4": "Y-R",
+        "5": "W-BN",
+        "6": "internal B4 junction; external lead not drawn"
+      }
+    },
+    "20/18": {
+      "M-pair_page_local": {
+        "1": "W-SB",
+        "2": "R-W"
+      },
+      "G-bypass-pair_page_local": {
+        "1": "W-SB",
+        "2": "R-W"
+      },
+      "T_page_local": {
+        "1": "Y-W",
+        "2": "W-BN",
+        "3": "W-SB",
+        "4": "Y-R"
+      }
+    },
+    "6/28": {
+      "1": "W-SB",
+      "2": "R-W"
+    },
+    "31/10": "W-SB"
+  },
+  "selector_document_model": [
+    {
+      "position": 0,
+      "path": "stationary0 no visible output",
+      "series_resistors": 0,
+      "motor_feed": "not selected"
+    },
+    {
+      "position": 1,
+      "path": "C1→B4/T4→R1→T2→R2→T3→R3→T1→R4→temperature-marked symbol→M2",
+      "series_resistors": 4
+    },
+    {
+      "position": 2,
+      "path": "C1→B5/T2→R2→T3→R3→T1→R4→temperature-marked symbol→M2",
+      "series_resistors": 3
+    },
+    {
+      "position": 3,
+      "path": "C1→B3/T3→R3→T1→R4→temperature-marked symbol→M2",
+      "series_resistors": 2
+    },
+    {
+      "position": 4,
+      "path": "C1→B1/T1→R4→temperature-marked symbol→M2",
+      "series_resistors": 1
+    },
+    {
+      "position": 5,
+      "path": "C1→C2→G/bypass2→M2 (direct bypass)",
+      "series_resistors": 0
+    }
+  ],
+  "source_conflicts": [
+    {
+      "id": "P156-C01",
+      "finding": "F16 upper1/lower2 SB agrees p4 upper1 and unnumbered lower SB. p126 radio ACC OR F16 outlet differs; preserve source profiles, no physical tap equivalence or actual F14/F16 fitment resolution."
+    },
+    {
+      "id": "P156-C02",
+      "finding": "W-SB selected tap T3 is not W-SB motor return; repeated 20/18 cavity numbers belong to page-local groups, no global pin merge. B6 internally joined B4 but no external lead shown."
+    },
+    {
+      "id": "P156-C03",
+      "finding": "31/10 cabin fan return corroborates p21, independent of 31/31 rail on other sheets. No proof of actual common lead with main fuel pump or cluster, nor shared load voltage-drop cause."
+    }
+  ],
+  "cross_references": [
+    {
+      "page": 4,
+      "finding": "F16 30 A, X SB→upper1, lower SB; p156 adds lower2 label, no F14/F15 bridge here."
+    },
+    {
+      "page": 5,
+      "finding": "F16 standard/MCC/ECC load listing, F6 ECC listing; p156 standard heater only."
+    },
+    {
+      "page": 21,
+      "finding": "31/10 cabin fan and other named return allocation."
+    },
+    {
+      "page": 28,
+      "finding": "Engine cooling fan6/29 and relay logic, distinct from cabin fan6/28; existing fan diagnostic audit not transferable."
+    },
+    {
+      "page": 126,
+      "finding": "F16 ACC OR discrepancy retained."
+    },
+    {
+      "page": 146,
+      "finding": "X/F14/F16 family but no mirror feed or bridge on this page."
+    }
+  ],
+  "diagnostic_implications": [
+    "Ideal fault hypotheses only: if resistor series temperature-marked element opens, positions1–4 lose selected feed while 5 has direct path; common supply/motor/return fault may affect all positions. No actual diagnosis without measured behavior; protective element identity and threshold unknown.",
+    "Do not infer current or speed from switch position alone; check source, fuse, selected tap, motor differential voltage and ground drop as distinct candidate observables, with channel limits and fault safety before hookup.",
+    "Separate 6/28 cabin fan from 6/29 cooling fan and standard heater from MCC/ECC."
+  ],
+  "unresolved_items": [
+    "P156-D01 F16 upper1/lower2, C19:1, X supply, physical fuse/connector fitment, loaded voltage/current and31/10 return impedance.",
+    "P156-D02 20/18 repeated pin group geometry, four resistor values and temperature-marked symbol technology/threshold, 4/43 B6/C2 and actual position matrix, motor ratings and observer safety."
+  ],
+  "sequential_review_disposition": {
+    "base_commit": "ca400147229c9b590fa5e4577e3b873efe0c0057",
+    "status": "PENDING_ORIGINAL_GATE",
+    "canonical_ledger_changed": false,
+    "origin_pages_changed": false
+  }
+}
