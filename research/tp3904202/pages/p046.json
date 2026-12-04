@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "record_id": "TP3904202-P046-R51",
+  "record_id": "TP3904202-P046-R52",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -1010,6 +1010,22 @@
       "outcome": "PARTIAL_EVIDENCE",
       "finding": "A14 named31/10 endpoint, A6 separate31/9; no lighting/fan/pump shared conductor or disturbance measurement.",
       "evidence_locator": "printed p126 S126-02"
+    },
+    {
+      "id": "P046-D01",
+      "source_page": 127,
+      "source_revision": "TP3904202-P127-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "Integrated radio A5 Y-W dimmer and A6 SB distinct from external radio6; no 3/2 or 3/5 switch state matrix, F25 or actual relay interconnect.",
+      "evidence_locator": "printed p127 panel I"
+    },
+    {
+      "id": "P046-D05",
+      "source_page": 127,
+      "source_revision": "TP3904202-P127-R0",
+      "outcome": "CONFLICT",
+      "finding": "31/18 only vs functional31/10 etc; cannot merge front grounds or infer lighting/fan/pump correlated drop.",
+      "evidence_locator": "printed p127 panel B"
     }
   ],
   "corrections_R1": [
