@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "record_id": "TP3904202-P042-R7",
+  "record_id": "TP3904202-P042-R8",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -451,6 +451,22 @@
       "outcome": "PARTIAL_EVIDENCE",
       "finding": "C166:6/5→C2:1→C51:5→6/25:50, unnumbered starter ground; upstream branch also feeds relay coil2. No 17/1 or LH30 drawn here, no starter30 cable/31/4 proof, windings/current/timing/rotation not quantified. Separate key50, selector state and actual RPM.",
       "evidence_locator": "printed p132 S132-02"
+    },
+    {
+      "id": "P042-D01",
+      "source_page": 133,
+      "source_revision": "TP3904202-P133-R0",
+      "outcome": "CONFLICT",
+      "finding": "p133 3/40 BL→C166:3, P→:4; opposite :3 BL-GN/:4 W. p42/p132 schematic and p43 physical show5/6. Source-local discrepancy verified, no alias merge; actual P/N contact matrix, adjustment and continuity unresolved.",
+      "evidence_locator": "printed p133 P133-10; p132 S132-02; p43 physical C166"
+    },
+    {
+      "id": "P042-D02",
+      "source_page": 133,
+      "source_revision": "TP3904202-P133-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "3/1:50 P and 3/40 physical BL/P confirmed; C166 labels conflict with p42/p132. Does not depict 17/1 or LH30 or establish key50 versus rotation, voltages or loading.",
+      "evidence_locator": "printed p133 P133-08,10"
     }
   ],
   "diagnostic_notes": {
