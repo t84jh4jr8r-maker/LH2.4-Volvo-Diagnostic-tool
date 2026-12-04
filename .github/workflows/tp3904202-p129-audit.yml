@@ -1,0 +1,91 @@
+name: TP3904202 p129 original gate
+on:
+  push:
+    branches:
+      - research/tp3904202-page-audit
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Original Python gate and immutable history verification
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          git rev-parse HEAD
+          test "$(git hash-object research/tp3904202/review_gate.py)" = bd6662a6b9981314161321bb96382b3c562e2af2
+          python research/tp3904202/review_gate.py --self-test
+          python research/tp3904202/review_gate.py 129 --check
+          python - <<'PY'
+          import json, subprocess, pathlib, collections, importlib.util
+          root=pathlib.Path("research/tp3904202")
+          base="a4a89d73d3e7e4987facb5cbfcf4eafe52f2adff"
+          def at(sha,path):
+              return json.loads(subprocess.check_output(["git","show",f"{sha}:{path}"]))
+          old=at(base,root/"deferred_review.json")
+          ledger=json.loads((root/"deferred_review.json").read_text())
+          current=json.loads((root/"pages/p129.json").read_text())
+          spec=importlib.util.spec_from_file_location("gate",root/"review_gate.py")
+          gate=importlib.util.module_from_spec(spec);spec.loader.exec_module(gate)
+          assert not gate.queue(old,at(base,root/"pages/p128.json"),128)
+          assert len(old["entries"])==359 and len(ledger["entries"])==363
+          assert sum(len(e["reviews"]) for e in ledger["entries"])==7273
+          assert [e["id"] for e in old["entries"]]==[e["id"] for e in ledger["entries"][:359]]
+          assert [e["id"] for e in ledger["entries"][359:]]==[f"P129-D{i:02}" for i in range(1,5)]
+          revs=[]
+          origin_paths=set()
+          for a,e in zip(old["entries"],ledger["entries"]):
+              assert e["reviews"][:len(a["reviews"])]==a["reviews"],e["id"]
+              for k,v in a.items():
+                  if k not in ("reviews","status"): assert e[k]==v,(e["id"],k)
+              for v in e["reviews"][len(a["reviews"]):]:
+                  assert v["source_page"]==129 and v["source_revision"]==current["record_id"],e["id"]
+                  revs.append(v)
+                  if v["outcome"]!="NO_NEW_EVIDENCE":
+                      path=root/"pages"/f'p{e["origin_page"]:03d}.json'
+                      origin_paths.add(path)
+                      original=at(base,path)
+                      linked=at(v["origin_review_commit"],path)
+                      latest=json.loads(path.read_text())
+                      assert linked==latest,e["id"]
+                      assert linked["record_id"]!=original["record_id"],e["id"]
+                      assert linked["runtime_changes"] is False and linked["vehicle_connection_approved"] is False
+                      arows=original.get("deferred_reaudit",[])
+                      brows=linked.get("deferred_reaudit",[])
+                      if isinstance(brows,list):
+                          assert brows[:len(arows)]==arows,e["id"]
+                          assert any(x.get("id")==e["id"] and x.get("source_page")==129 and x.get("finding")==v["rationale"] for x in brows),e["id"]
+                      else:
+                          assert brows==arows,e["id"]
+                          assert any(x.get("page")==129 and e["id"] in x.get("finding","") and v["rationale"] in x.get("finding","") for x in linked["cross_references"]),e["id"]
+          counts=collections.Counter(x["outcome"] for x in revs)
+          assert counts=={"NO_NEW_EVIDENCE":51,"PARTIAL_EVIDENCE":46}
+          assert len(origin_paths)==31
+          for path in origin_paths | {root/"deferred_review.json",root/"pages/p129.json"}:
+              raw=path.read_text()
+              assert raw==json.dumps(json.loads(raw),ensure_ascii=False,indent=2)+"\n",path
+          assert current["runtime_changes"] is False and current["vehicle_connection_approved"] is False and current["status"]["topology_approved"] is False
+          pages=sorted((root/"pages").glob("p*.json"))
+          assert [int(x.stem[1:]) for x in pages]==list(range(1,130))
+          pending={}
+          open_capture=[]
+          for path in pages:
+              q=json.loads(path.read_text())
+              n=q["document"]["printed_page"]
+              if not q["status"].get("page_capture_closed",False): open_capture.append(n)
+              due=gate.queue(ledger,q,n)
+              if due: pending[n]=len(due)
+          print("review_counts",dict(counts))
+          print("origin_pages",len(origin_paths),"origin_reviews",sum(x["outcome"]!="NO_NEW_EVIDENCE" for x in revs))
+          print("ledger_entries",len(ledger["entries"]),"ledger_reviews",sum(len(e["reviews"]) for e in ledger["entries"]))
+          print("historical_regression",json.dumps({"total":sum(pending.values()),"pages":len(pending),"counts":pending}))
+          print("open_capture",json.dumps(open_capture))
+          print("p129_blob",subprocess.check_output(["git","hash-object",str(root/"pages/p129.json")],text=True).strip())
+          print("ledger_blob",subprocess.check_output(["git","hash-object",str(root/"deferred_review.json")],text=True).strip())
+          print("HISTORY_AND_ORIGIN_VERIFICATION_PASS")
+          PY
