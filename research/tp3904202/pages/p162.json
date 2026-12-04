@@ -19,7 +19,7 @@
     "page_audit_complete": false,
     "topology_approved": false,
     "target": "JAPAN_MARKET_COMPARISON_ONLY_KR_FITMENT_UNVERIFIED",
-    "audit_limit": "Source capture complete; original Python gate and origin review pending. No target-specific Japan equipment or physical approval."
+    "audit_limit": "Source capture and review dispositions recorded; original Python queue/origin/ledger verification pending."
   },
   "topic": "Exhaust temperature sensor (Japan)",
   "source_locator": "Original PDF SHA256 verified, 173 pages; printed162/PDF164/fitz163, 596x842pt; full 3x, upper/bottom and relay 7x, relay 15x crops inspected.",
@@ -170,9 +170,869 @@
   ],
   "sequential_review_disposition": {
     "base_commit": "ca7e7379726fd237d6ff76265eebd1ca42a8c022",
-    "status": "SOURCE_CAPTURE_REVIEW_PENDING",
+    "status": "REVIEW_DECISIONS_RECORDED_PYTHON_PENDING",
     "canonical_ledger_changed": false,
     "origin_pages_changed": false,
-    "review_decisions": []
+    "review_decisions": [
+      {
+        "id": "P001-D02",
+        "origin_page": 1,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-03/04/05/06",
+        "rationale": "Explicit Japan market heading and dedicated 7/34→2/15→10/74 circuit identify a documented market variant. Comparison only; no actual Korean target equipment or part number, harness or socket fitment established."
+      },
+      {
+        "id": "P002-D01",
+        "origin_page": 2,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-01–06",
+        "rationale": "No voltage limits, engine shield or C1:24, C51/C132 EGR/ECT/knock/EZK ground evidence. Japan exhaust temperature sensor is not the EGR system. No F25 Japan route or independent exhaustive segment inventory for prior circuit."
+      },
+      {
+        "id": "P002-D03",
+        "origin_page": 2,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-01–06",
+        "rationale": "No voltage limits, engine shield or C1:24, C51/C132 EGR/ECT/knock/EZK ground evidence. Japan exhaust temperature sensor is not the EGR system. No F25 Japan route or independent exhaustive segment inventory for prior circuit."
+      },
+      {
+        "id": "P003-D03",
+        "origin_page": 3,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-03/04/05/06",
+        "rationale": "Explicit Japan market heading and dedicated 7/34→2/15→10/74 circuit identify a documented market variant. Comparison only; no actual Korean target equipment or part number, harness or socket fitment established."
+      },
+      {
+        "id": "P004-D03",
+        "origin_page": 4,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-01–06",
+        "rationale": "No voltage limits, engine shield or C1:24, C51/C132 EGR/ECT/knock/EZK ground evidence. Japan exhaust temperature sensor is not the EGR system. No F25 Japan route or independent exhaustive segment inventory for prior circuit."
+      },
+      {
+        "id": "P004-D05",
+        "origin_page": 4,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-01–06",
+        "rationale": "No voltage limits, engine shield or C1:24, C51/C132 EGR/ECT/knock/EZK ground evidence. Japan exhaust temperature sensor is not the EGR system. No F25 Japan route or independent exhaustive segment inventory for prior circuit."
+      },
+      {
+        "id": "P005-D01",
+        "origin_page": 5,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-01/02",
+        "rationale": "Japan diagram corroborates ignition 15R BL-R, F12:1 input/3 protected output to 15/9. Drawing orientation reversed from p4, no physical socket mapping, rated installed fuse, actual switch resistance, current or crank transient. Japan-specific load excluded from Korean target."
+      },
+      {
+        "id": "P005-D02",
+        "origin_page": 5,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-01/02",
+        "rationale": "Japan diagram corroborates ignition 15R BL-R, F12:1 input/3 protected output to 15/9. Drawing orientation reversed from p4, no physical socket mapping, rated installed fuse, actual switch resistance, current or crank transient. Japan-specific load excluded from Korean target."
+      },
+      {
+        "id": "P006-D01",
+        "origin_page": 6,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-01/02",
+        "rationale": "Japan diagram corroborates ignition 15R BL-R, F12:1 input/3 protected output to 15/9. Drawing orientation reversed from p4, no physical socket mapping, rated installed fuse, actual switch resistance, current or crank transient. Japan-specific load excluded from Korean target."
+      },
+      {
+        "id": "P006-D03",
+        "origin_page": 6,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-03/04/05/06",
+        "rationale": "Explicit Japan market heading and dedicated 7/34→2/15→10/74 circuit identify a documented market variant. Comparison only; no actual Korean target equipment or part number, harness or socket fitment established."
+      },
+      {
+        "id": "P007-D01",
+        "origin_page": 7,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-03/04/05/06",
+        "rationale": "Explicit Japan market heading and dedicated 7/34→2/15→10/74 circuit identify a documented market variant. Comparison only; no actual Korean target equipment or part number, harness or socket fitment established."
+      },
+      {
+        "id": "P008-D01",
+        "origin_page": 8,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-03/04/05/06",
+        "rationale": "Explicit Japan market heading and dedicated 7/34→2/15→10/74 circuit identify a documented market variant. Comparison only; no actual Korean target equipment or part number, harness or socket fitment established."
+      },
+      {
+        "id": "P008-D02",
+        "origin_page": 8,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-03/04/05/06",
+        "rationale": "Explicit Japan market heading and dedicated 7/34→2/15→10/74 circuit identify a documented market variant. Comparison only; no actual Korean target equipment or part number, harness or socket fitment established."
+      },
+      {
+        "id": "P009-D05",
+        "origin_page": 9,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-01–06",
+        "rationale": "No voltage limits, engine shield or C1:24, C51/C132 EGR/ECT/knock/EZK ground evidence. Japan exhaust temperature sensor is not the EGR system. No F25 Japan route or independent exhaustive segment inventory for prior circuit."
+      },
+      {
+        "id": "P014-D02",
+        "origin_page": 14,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-01–06",
+        "rationale": "No voltage limits, engine shield or C1:24, C51/C132 EGR/ECT/knock/EZK ground evidence. Japan exhaust temperature sensor is not the EGR system. No F25 Japan route or independent exhaustive segment inventory for prior circuit."
+      },
+      {
+        "id": "P014-D04",
+        "origin_page": 14,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-01–06",
+        "rationale": "No voltage limits, engine shield or C1:24, C51/C132 EGR/ECT/knock/EZK ground evidence. Japan exhaust temperature sensor is not the EGR system. No F25 Japan route or independent exhaustive segment inventory for prior circuit."
+      },
+      {
+        "id": "P021-D01",
+        "origin_page": 21,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-02 / p21",
+        "rationale": "Japan relay2/15:4 SB explicitly returns via31/31 to31/10, corroborating p21 Japan relay listing. Distinct comparison load, no assertion of Korean installation, same conductor, shared impedance or causality with other loads."
+      },
+      {
+        "id": "P022-D01",
+        "origin_page": 22,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-01–06",
+        "rationale": "No voltage limits, engine shield or C1:24, C51/C132 EGR/ECT/knock/EZK ground evidence. Japan exhaust temperature sensor is not the EGR system. No F25 Japan route or independent exhaustive segment inventory for prior circuit."
+      },
+      {
+        "id": "P022-D04",
+        "origin_page": 22,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-01/02",
+        "rationale": "Japan diagram corroborates ignition 15R BL-R, F12:1 input/3 protected output to 15/9. Drawing orientation reversed from p4, no physical socket mapping, rated installed fuse, actual switch resistance, current or crank transient. Japan-specific load excluded from Korean target."
+      },
+      {
+        "id": "P024-D01",
+        "origin_page": 24,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-01–06",
+        "rationale": "No voltage limits, engine shield or C1:24, C51/C132 EGR/ECT/knock/EZK ground evidence. Japan exhaust temperature sensor is not the EGR system. No F25 Japan route or independent exhaustive segment inventory for prior circuit."
+      },
+      {
+        "id": "P028-D08",
+        "origin_page": 28,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-01–06",
+        "rationale": "No voltage limits, engine shield or C1:24, C51/C132 EGR/ECT/knock/EZK ground evidence. Japan exhaust temperature sensor is not the EGR system. No F25 Japan route or independent exhaustive segment inventory for prior circuit."
+      },
+      {
+        "id": "P036-D04",
+        "origin_page": 36,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-01/03",
+        "rationale": "Battery distribution and Japan C11/D4 only; no turbo tach A6, charging B+ to starter, speedometer E, raw D1/2, sender or internal S− circuit evidence."
+      },
+      {
+        "id": "P036-D05",
+        "origin_page": 36,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-01–06",
+        "rationale": "No voltage limits, engine shield or C1:24, C51/C132 EGR/ECT/knock/EZK ground evidence. Japan exhaust temperature sensor is not the EGR system. No F25 Japan route or independent exhaustive segment inventory for prior circuit."
+      },
+      {
+        "id": "P040-D01",
+        "origin_page": 40,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-01/03",
+        "rationale": "Battery distribution and Japan C11/D4 only; no turbo tach A6, charging B+ to starter, speedometer E, raw D1/2, sender or internal S− circuit evidence."
+      },
+      {
+        "id": "P046-D05",
+        "origin_page": 46,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-02 / p21",
+        "rationale": "Japan relay2/15:4 SB explicitly returns via31/31 to31/10, corroborating p21 Japan relay listing. Distinct comparison load, no assertion of Korean installation, same conductor, shared impedance or causality with other loads."
+      },
+      {
+        "id": "P056-D03",
+        "origin_page": 56,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-01/02/03",
+        "rationale": "Shared rail and 15/1 schematic symbols only; no device-specific Canadian lighting, rear defogger, brake monitor startup, belt/door contact, F2/F9 socket or physical harness evidence."
+      },
+      {
+        "id": "P068-D02",
+        "origin_page": 68,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-01/02",
+        "rationale": "Japan diagram corroborates ignition 15R BL-R, F12:1 input/3 protected output to 15/9. Drawing orientation reversed from p4, no physical socket mapping, rated installed fuse, actual switch resistance, current or crank transient. Japan-specific load excluded from Korean target."
+      },
+      {
+        "id": "P068-D05",
+        "origin_page": 68,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-01/02",
+        "rationale": "Japan diagram corroborates ignition 15R BL-R, F12:1 input/3 protected output to 15/9. Drawing orientation reversed from p4, no physical socket mapping, rated installed fuse, actual switch resistance, current or crank transient. Japan-specific load excluded from Korean target."
+      },
+      {
+        "id": "P087-D02",
+        "origin_page": 87,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-01/02/03",
+        "rationale": "Shared rail and 15/1 schematic symbols only; no device-specific Canadian lighting, rear defogger, brake monitor startup, belt/door contact, F2/F9 socket or physical harness evidence."
+      },
+      {
+        "id": "P096-D02",
+        "origin_page": 96,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-01/02/03",
+        "rationale": "Shared rail and 15/1 schematic symbols only; no device-specific Canadian lighting, rear defogger, brake monitor startup, belt/door contact, F2/F9 socket or physical harness evidence."
+      },
+      {
+        "id": "P098-D02",
+        "origin_page": 98,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-01/02",
+        "rationale": "Japan diagram corroborates ignition 15R BL-R, F12:1 input/3 protected output to 15/9. Drawing orientation reversed from p4, no physical socket mapping, rated installed fuse, actual switch resistance, current or crank transient. Japan-specific load excluded from Korean target."
+      },
+      {
+        "id": "P100-D03",
+        "origin_page": 100,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-01/02",
+        "rationale": "Japan diagram corroborates ignition 15R BL-R, F12:1 input/3 protected output to 15/9. Drawing orientation reversed from p4, no physical socket mapping, rated installed fuse, actual switch resistance, current or crank transient. Japan-specific load excluded from Korean target."
+      },
+      {
+        "id": "P102-D03",
+        "origin_page": 102,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-01/02",
+        "rationale": "Japan diagram corroborates ignition 15R BL-R, F12:1 input/3 protected output to 15/9. Drawing orientation reversed from p4, no physical socket mapping, rated installed fuse, actual switch resistance, current or crank transient. Japan-specific load excluded from Korean target."
+      },
+      {
+        "id": "P103-D02",
+        "origin_page": 103,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-01/02",
+        "rationale": "Japan diagram corroborates ignition 15R BL-R, F12:1 input/3 protected output to 15/9. Drawing orientation reversed from p4, no physical socket mapping, rated installed fuse, actual switch resistance, current or crank transient. Japan-specific load excluded from Korean target."
+      },
+      {
+        "id": "P103-D03",
+        "origin_page": 103,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-01/02",
+        "rationale": "Japan diagram corroborates ignition 15R BL-R, F12:1 input/3 protected output to 15/9. Drawing orientation reversed from p4, no physical socket mapping, rated installed fuse, actual switch resistance, current or crank transient. Japan-specific load excluded from Korean target."
+      },
+      {
+        "id": "P104-D03",
+        "origin_page": 104,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-01/02/03",
+        "rationale": "D:4 BL-R is upstream of F12, 11/41 shown in Japan cluster warning supply; separate protected 15/9 and SB31/31→31/10. Supports shared supply-family comparison only, not other warning states, bulb monitor operation, loaded impedance or actual fitted branch."
+      },
+      {
+        "id": "P104-D05",
+        "origin_page": 104,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-01/02/03",
+        "rationale": "D:4 BL-R is upstream of F12, 11/41 shown in Japan cluster warning supply; separate protected 15/9 and SB31/31→31/10. Supports shared supply-family comparison only, not other warning states, bulb monitor operation, loaded impedance or actual fitted branch."
+      },
+      {
+        "id": "P105-D01",
+        "origin_page": 105,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-01/02/03",
+        "rationale": "D:4 BL-R is upstream of F12, 11/41 shown in Japan cluster warning supply; separate protected 15/9 and SB31/31→31/10. Supports shared supply-family comparison only, not other warning states, bulb monitor operation, loaded impedance or actual fitted branch."
+      },
+      {
+        "id": "P105-D02",
+        "origin_page": 105,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-01/02/03",
+        "rationale": "D:4 BL-R is upstream of F12, 11/41 shown in Japan cluster warning supply; separate protected 15/9 and SB31/31→31/10. Supports shared supply-family comparison only, not other warning states, bulb monitor operation, loaded impedance or actual fitted branch."
+      },
+      {
+        "id": "P107-D01",
+        "origin_page": 107,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-01/02/03",
+        "rationale": "D:4 BL-R is upstream of F12, 11/41 shown in Japan cluster warning supply; separate protected 15/9 and SB31/31→31/10. Supports shared supply-family comparison only, not other warning states, bulb monitor operation, loaded impedance or actual fitted branch."
+      },
+      {
+        "id": "P108-D01",
+        "origin_page": 108,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-01/02/03",
+        "rationale": "Shared rail and 15/1 schematic symbols only; no device-specific Canadian lighting, rear defogger, brake monitor startup, belt/door contact, F2/F9 socket or physical harness evidence."
+      },
+      {
+        "id": "P108-D02",
+        "origin_page": 108,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-01/02",
+        "rationale": "Japan diagram corroborates ignition 15R BL-R, F12:1 input/3 protected output to 15/9. Drawing orientation reversed from p4, no physical socket mapping, rated installed fuse, actual switch resistance, current or crank transient. Japan-specific load excluded from Korean target."
+      },
+      {
+        "id": "P108-D03",
+        "origin_page": 108,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-01/02",
+        "rationale": "Japan diagram corroborates ignition 15R BL-R, F12:1 input/3 protected output to 15/9. Drawing orientation reversed from p4, no physical socket mapping, rated installed fuse, actual switch resistance, current or crank transient. Japan-specific load excluded from Korean target."
+      },
+      {
+        "id": "P109-D01",
+        "origin_page": 109,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-01/02/03",
+        "rationale": "D:4 BL-R is upstream of F12, 11/41 shown in Japan cluster warning supply; separate protected 15/9 and SB31/31→31/10. Supports shared supply-family comparison only, not other warning states, bulb monitor operation, loaded impedance or actual fitted branch."
+      },
+      {
+        "id": "P109-D02",
+        "origin_page": 109,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-01/02/03",
+        "rationale": "D:4 BL-R is upstream of F12, 11/41 shown in Japan cluster warning supply; separate protected 15/9 and SB31/31→31/10. Supports shared supply-family comparison only, not other warning states, bulb monitor operation, loaded impedance or actual fitted branch."
+      },
+      {
+        "id": "P109-D03",
+        "origin_page": 109,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-01/02/03",
+        "rationale": "D:4 BL-R is upstream of F12, 11/41 shown in Japan cluster warning supply; separate protected 15/9 and SB31/31→31/10. Supports shared supply-family comparison only, not other warning states, bulb monitor operation, loaded impedance or actual fitted branch."
+      },
+      {
+        "id": "P110-D03",
+        "origin_page": 110,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-01/02/03",
+        "rationale": "Shared rail and 15/1 schematic symbols only; no device-specific Canadian lighting, rear defogger, brake monitor startup, belt/door contact, F2/F9 socket or physical harness evidence."
+      },
+      {
+        "id": "P111-D03",
+        "origin_page": 111,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-01/02/03",
+        "rationale": "Shared rail and 15/1 schematic symbols only; no device-specific Canadian lighting, rear defogger, brake monitor startup, belt/door contact, F2/F9 socket or physical harness evidence."
+      },
+      {
+        "id": "P112-D03",
+        "origin_page": 112,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-01/02/03",
+        "rationale": "Shared rail and 15/1 schematic symbols only; no device-specific Canadian lighting, rear defogger, brake monitor startup, belt/door contact, F2/F9 socket or physical harness evidence."
+      },
+      {
+        "id": "P113-D03",
+        "origin_page": 113,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-01/02/03",
+        "rationale": "Shared rail and 15/1 schematic symbols only; no device-specific Canadian lighting, rear defogger, brake monitor startup, belt/door contact, F2/F9 socket or physical harness evidence."
+      },
+      {
+        "id": "P114-D01",
+        "origin_page": 114,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-01/03",
+        "rationale": "Battery distribution and Japan C11/D4 only; no turbo tach A6, charging B+ to starter, speedometer E, raw D1/2, sender or internal S− circuit evidence."
+      },
+      {
+        "id": "P114-D02",
+        "origin_page": 114,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-03/06",
+        "rationale": "Japan C:11 W connects dedicated 10/74 warning bulb to 2/15; lamp depicted off below850°C, on above850°C. 10/91 alternative location and internal diode test bus not resolved, no generalization to other warning lamps or Korean fitment."
+      },
+      {
+        "id": "P114-D03",
+        "origin_page": 114,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-01/03",
+        "rationale": "Battery distribution and Japan C11/D4 only; no turbo tach A6, charging B+ to starter, speedometer E, raw D1/2, sender or internal S− circuit evidence."
+      },
+      {
+        "id": "P114-D05",
+        "origin_page": 114,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-03/06",
+        "rationale": "Japan C:11 W connects dedicated 10/74 warning bulb to 2/15; lamp depicted off below850°C, on above850°C. 10/91 alternative location and internal diode test bus not resolved, no generalization to other warning lamps or Korean fitment."
+      },
+      {
+        "id": "P114-D06",
+        "origin_page": 114,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-03/06",
+        "rationale": "Japan C:11 W connects dedicated 10/74 warning bulb to 2/15; lamp depicted off below850°C, on above850°C. 10/91 alternative location and internal diode test bus not resolved, no generalization to other warning lamps or Korean fitment."
+      },
+      {
+        "id": "P114-D08",
+        "origin_page": 114,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-01/02/03",
+        "rationale": "D:4 BL-R is upstream of F12, 11/41 shown in Japan cluster warning supply; separate protected 15/9 and SB31/31→31/10. Supports shared supply-family comparison only, not other warning states, bulb monitor operation, loaded impedance or actual fitted branch."
+      },
+      {
+        "id": "P115-D01",
+        "origin_page": 115,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-01/03",
+        "rationale": "Battery distribution and Japan C11/D4 only; no turbo tach A6, charging B+ to starter, speedometer E, raw D1/2, sender or internal S− circuit evidence."
+      },
+      {
+        "id": "P115-D02",
+        "origin_page": 115,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-01/02/03",
+        "rationale": "D:4 BL-R is upstream of F12, 11/41 shown in Japan cluster warning supply; separate protected 15/9 and SB31/31→31/10. Supports shared supply-family comparison only, not other warning states, bulb monitor operation, loaded impedance or actual fitted branch."
+      },
+      {
+        "id": "P115-D05",
+        "origin_page": 115,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-03/06",
+        "rationale": "Japan C:11 W connects dedicated 10/74 warning bulb to 2/15; lamp depicted off below850°C, on above850°C. 10/91 alternative location and internal diode test bus not resolved, no generalization to other warning lamps or Korean fitment."
+      },
+      {
+        "id": "P116-D02",
+        "origin_page": 116,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-01/03",
+        "rationale": "Battery distribution and Japan C11/D4 only; no turbo tach A6, charging B+ to starter, speedometer E, raw D1/2, sender or internal S− circuit evidence."
+      },
+      {
+        "id": "P116-D04",
+        "origin_page": 116,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-01/02/03",
+        "rationale": "D:4 BL-R is upstream of F12, 11/41 shown in Japan cluster warning supply; separate protected 15/9 and SB31/31→31/10. Supports shared supply-family comparison only, not other warning states, bulb monitor operation, loaded impedance or actual fitted branch."
+      },
+      {
+        "id": "P117-D02",
+        "origin_page": 117,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-01/02/03",
+        "rationale": "D:4 BL-R is upstream of F12, 11/41 shown in Japan cluster warning supply; separate protected 15/9 and SB31/31→31/10. Supports shared supply-family comparison only, not other warning states, bulb monitor operation, loaded impedance or actual fitted branch."
+      },
+      {
+        "id": "P119-D02",
+        "origin_page": 119,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-01/02/03",
+        "rationale": "Japan-specific warning circuit only; no radio connector/antenna/audio, lighting relay, dimmer, actual distribution block or other device-specific wiring."
+      },
+      {
+        "id": "P120-D01",
+        "origin_page": 120,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-01/02/03",
+        "rationale": "Japan-specific warning circuit only; no radio connector/antenna/audio, lighting relay, dimmer, actual distribution block or other device-specific wiring."
+      },
+      {
+        "id": "P120-D02",
+        "origin_page": 120,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-01/02/03",
+        "rationale": "Japan-specific warning circuit only; no radio connector/antenna/audio, lighting relay, dimmer, actual distribution block or other device-specific wiring."
+      },
+      {
+        "id": "P121-D01",
+        "origin_page": 121,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-01/02/03",
+        "rationale": "Japan-specific warning circuit only; no radio connector/antenna/audio, lighting relay, dimmer, actual distribution block or other device-specific wiring."
+      },
+      {
+        "id": "P121-D02",
+        "origin_page": 121,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-01/02/03",
+        "rationale": "Japan-specific warning circuit only; no radio connector/antenna/audio, lighting relay, dimmer, actual distribution block or other device-specific wiring."
+      },
+      {
+        "id": "P123-D01",
+        "origin_page": 123,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-01/02/03",
+        "rationale": "Japan-specific warning circuit only; no radio connector/antenna/audio, lighting relay, dimmer, actual distribution block or other device-specific wiring."
+      },
+      {
+        "id": "P124-D01",
+        "origin_page": 124,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-01/02/03",
+        "rationale": "Japan-specific warning circuit only; no radio connector/antenna/audio, lighting relay, dimmer, actual distribution block or other device-specific wiring."
+      },
+      {
+        "id": "P124-D02",
+        "origin_page": 124,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-01/02/03",
+        "rationale": "Japan-specific warning circuit only; no radio connector/antenna/audio, lighting relay, dimmer, actual distribution block or other device-specific wiring."
+      },
+      {
+        "id": "P124-D03",
+        "origin_page": 124,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-01/02/03",
+        "rationale": "Japan-specific warning circuit only; no radio connector/antenna/audio, lighting relay, dimmer, actual distribution block or other device-specific wiring."
+      },
+      {
+        "id": "P125-D02",
+        "origin_page": 125,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-01/02/03",
+        "rationale": "Japan-specific warning circuit only; no radio connector/antenna/audio, lighting relay, dimmer, actual distribution block or other device-specific wiring."
+      },
+      {
+        "id": "P125-D03",
+        "origin_page": 125,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-01/02/03",
+        "rationale": "Japan-specific warning circuit only; no radio connector/antenna/audio, lighting relay, dimmer, actual distribution block or other device-specific wiring."
+      },
+      {
+        "id": "P126-D01",
+        "origin_page": 126,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-01/02/03",
+        "rationale": "Japan-specific warning circuit only; no radio connector/antenna/audio, lighting relay, dimmer, actual distribution block or other device-specific wiring."
+      },
+      {
+        "id": "P126-D04",
+        "origin_page": 126,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-01/02/03",
+        "rationale": "Japan-specific warning circuit only; no radio connector/antenna/audio, lighting relay, dimmer, actual distribution block or other device-specific wiring."
+      },
+      {
+        "id": "P126-D05",
+        "origin_page": 126,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-01/02/03",
+        "rationale": "Japan-specific warning circuit only; no radio connector/antenna/audio, lighting relay, dimmer, actual distribution block or other device-specific wiring."
+      },
+      {
+        "id": "P127-D03",
+        "origin_page": 127,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-01/02/03",
+        "rationale": "Japan-specific warning circuit only; no radio connector/antenna/audio, lighting relay, dimmer, actual distribution block or other device-specific wiring."
+      },
+      {
+        "id": "P128-D02",
+        "origin_page": 128,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-01/02",
+        "rationale": "Japan diagram corroborates ignition 15R BL-R, F12:1 input/3 protected output to 15/9. Drawing orientation reversed from p4, no physical socket mapping, rated installed fuse, actual switch resistance, current or crank transient. Japan-specific load excluded from Korean target."
+      },
+      {
+        "id": "P128-D05",
+        "origin_page": 128,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-01/02/03",
+        "rationale": "Japan F12:1/3 and 31/31/31/10 comparison only, no M46/AW solenoid or indicator state, hydraulic engagement, shift-lock coil, ABS or window/locking/sunroof/heater/seat device-specific evidence. No measurement of ground impedance or other loads' installed wiring."
+      },
+      {
+        "id": "P129-D02",
+        "origin_page": 129,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-01/02",
+        "rationale": "Japan diagram corroborates ignition 15R BL-R, F12:1 input/3 protected output to 15/9. Drawing orientation reversed from p4, no physical socket mapping, rated installed fuse, actual switch resistance, current or crank transient. Japan-specific load excluded from Korean target."
+      },
+      {
+        "id": "P129-D04",
+        "origin_page": 129,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-01/02/03",
+        "rationale": "Japan F12:1/3 and 31/31/31/10 comparison only, no M46/AW solenoid or indicator state, hydraulic engagement, shift-lock coil, ABS or window/locking/sunroof/heater/seat device-specific evidence. No measurement of ground impedance or other loads' installed wiring."
+      },
+      {
+        "id": "P130-D02",
+        "origin_page": 130,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-01/02",
+        "rationale": "Japan diagram corroborates ignition 15R BL-R, F12:1 input/3 protected output to 15/9. Drawing orientation reversed from p4, no physical socket mapping, rated installed fuse, actual switch resistance, current or crank transient. Japan-specific load excluded from Korean target."
+      },
+      {
+        "id": "P130-D03",
+        "origin_page": 130,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-01/02/03",
+        "rationale": "D:4 BL-R is upstream of F12, 11/41 shown in Japan cluster warning supply; separate protected 15/9 and SB31/31→31/10. Supports shared supply-family comparison only, not other warning states, bulb monitor operation, loaded impedance or actual fitted branch."
+      },
+      {
+        "id": "P131-D02",
+        "origin_page": 131,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-01/02/03",
+        "rationale": "D:4 BL-R is upstream of F12, 11/41 shown in Japan cluster warning supply; separate protected 15/9 and SB31/31→31/10. Supports shared supply-family comparison only, not other warning states, bulb monitor operation, loaded impedance or actual fitted branch."
+      },
+      {
+        "id": "P131-D05",
+        "origin_page": 131,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-01/02",
+        "rationale": "Japan diagram corroborates ignition 15R BL-R, F12:1 input/3 protected output to 15/9. Drawing orientation reversed from p4, no physical socket mapping, rated installed fuse, actual switch resistance, current or crank transient. Japan-specific load excluded from Korean target."
+      },
+      {
+        "id": "P132-D02",
+        "origin_page": 132,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-01/02/03",
+        "rationale": "Japan F12:1/3 and 31/31/31/10 comparison only, no M46/AW solenoid or indicator state, hydraulic engagement, shift-lock coil, ABS or window/locking/sunroof/heater/seat device-specific evidence. No measurement of ground impedance or other loads' installed wiring."
+      },
+      {
+        "id": "P132-D03",
+        "origin_page": 132,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-01/02/03",
+        "rationale": "Japan F12:1/3 and 31/31/31/10 comparison only, no M46/AW solenoid or indicator state, hydraulic engagement, shift-lock coil, ABS or window/locking/sunroof/heater/seat device-specific evidence. No measurement of ground impedance or other loads' installed wiring."
+      },
+      {
+        "id": "P133-D03",
+        "origin_page": 133,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-01/02/03",
+        "rationale": "Japan F12:1/3 and 31/31/31/10 comparison only, no M46/AW solenoid or indicator state, hydraulic engagement, shift-lock coil, ABS or window/locking/sunroof/heater/seat device-specific evidence. No measurement of ground impedance or other loads' installed wiring."
+      },
+      {
+        "id": "P133-D04",
+        "origin_page": 133,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-01/02/03",
+        "rationale": "Japan F12:1/3 and 31/31/31/10 comparison only, no M46/AW solenoid or indicator state, hydraulic engagement, shift-lock coil, ABS or window/locking/sunroof/heater/seat device-specific evidence. No measurement of ground impedance or other loads' installed wiring."
+      },
+      {
+        "id": "P134-D03",
+        "origin_page": 134,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-01/02/03",
+        "rationale": "Japan F12:1/3 and 31/31/31/10 comparison only, no M46/AW solenoid or indicator state, hydraulic engagement, shift-lock coil, ABS or window/locking/sunroof/heater/seat device-specific evidence. No measurement of ground impedance or other loads' installed wiring."
+      },
+      {
+        "id": "P135-D03",
+        "origin_page": 135,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-01/02/03",
+        "rationale": "Japan F12:1/3 and 31/31/31/10 comparison only, no M46/AW solenoid or indicator state, hydraulic engagement, shift-lock coil, ABS or window/locking/sunroof/heater/seat device-specific evidence. No measurement of ground impedance or other loads' installed wiring."
+      },
+      {
+        "id": "P136-D03",
+        "origin_page": 136,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-01/02/03",
+        "rationale": "Japan F12:1/3 and 31/31/31/10 comparison only, no M46/AW solenoid or indicator state, hydraulic engagement, shift-lock coil, ABS or window/locking/sunroof/heater/seat device-specific evidence. No measurement of ground impedance or other loads' installed wiring."
+      },
+      {
+        "id": "P137-D02",
+        "origin_page": 137,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-01/02/03",
+        "rationale": "Japan F12:1/3 and 31/31/31/10 comparison only, no M46/AW solenoid or indicator state, hydraulic engagement, shift-lock coil, ABS or window/locking/sunroof/heater/seat device-specific evidence. No measurement of ground impedance or other loads' installed wiring."
+      },
+      {
+        "id": "P138-D03",
+        "origin_page": 138,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-01/02/03",
+        "rationale": "Japan F12:1/3 and 31/31/31/10 comparison only, no M46/AW solenoid or indicator state, hydraulic engagement, shift-lock coil, ABS or window/locking/sunroof/heater/seat device-specific evidence. No measurement of ground impedance or other loads' installed wiring."
+      },
+      {
+        "id": "P139-D01",
+        "origin_page": 139,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-01/02/03",
+        "rationale": "Japan F12:1/3 and 31/31/31/10 comparison only, no M46/AW solenoid or indicator state, hydraulic engagement, shift-lock coil, ABS or window/locking/sunroof/heater/seat device-specific evidence. No measurement of ground impedance or other loads' installed wiring."
+      },
+      {
+        "id": "P140-D01",
+        "origin_page": 140,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-01/02/03",
+        "rationale": "Japan F12:1/3 and 31/31/31/10 comparison only, no M46/AW solenoid or indicator state, hydraulic engagement, shift-lock coil, ABS or window/locking/sunroof/heater/seat device-specific evidence. No measurement of ground impedance or other loads' installed wiring."
+      },
+      {
+        "id": "P141-D02",
+        "origin_page": 141,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-01/02/03",
+        "rationale": "Japan F12:1/3 and 31/31/31/10 comparison only, no M46/AW solenoid or indicator state, hydraulic engagement, shift-lock coil, ABS or window/locking/sunroof/heater/seat device-specific evidence. No measurement of ground impedance or other loads' installed wiring."
+      },
+      {
+        "id": "P142-D01",
+        "origin_page": 142,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-01/02/03",
+        "rationale": "Japan F12:1/3 and 31/31/31/10 comparison only, no M46/AW solenoid or indicator state, hydraulic engagement, shift-lock coil, ABS or window/locking/sunroof/heater/seat device-specific evidence. No measurement of ground impedance or other loads' installed wiring."
+      },
+      {
+        "id": "P143-D01",
+        "origin_page": 143,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-01/02/03",
+        "rationale": "Japan F12:1/3 and 31/31/31/10 comparison only, no M46/AW solenoid or indicator state, hydraulic engagement, shift-lock coil, ABS or window/locking/sunroof/heater/seat device-specific evidence. No measurement of ground impedance or other loads' installed wiring."
+      },
+      {
+        "id": "P144-D02",
+        "origin_page": 144,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-01/02/03",
+        "rationale": "Japan F12:1/3 and 31/31/31/10 comparison only, no M46/AW solenoid or indicator state, hydraulic engagement, shift-lock coil, ABS or window/locking/sunroof/heater/seat device-specific evidence. No measurement of ground impedance or other loads' installed wiring."
+      },
+      {
+        "id": "P145-D01",
+        "origin_page": 145,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-01/02/03",
+        "rationale": "Japan F12:1/3 and 31/31/31/10 comparison only, no M46/AW solenoid or indicator state, hydraulic engagement, shift-lock coil, ABS or window/locking/sunroof/heater/seat device-specific evidence. No measurement of ground impedance or other loads' installed wiring."
+      },
+      {
+        "id": "P145-D02",
+        "origin_page": 145,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-01/02/03",
+        "rationale": "Japan F12:1/3 and 31/31/31/10 comparison only, no M46/AW solenoid or indicator state, hydraulic engagement, shift-lock coil, ABS or window/locking/sunroof/heater/seat device-specific evidence. No measurement of ground impedance or other loads' installed wiring."
+      },
+      {
+        "id": "P146-D01",
+        "origin_page": 146,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-01/02/03",
+        "rationale": "Japan F12:1/3 and 31/31/31/10 comparison only, no M46/AW solenoid or indicator state, hydraulic engagement, shift-lock coil, ABS or window/locking/sunroof/heater/seat device-specific evidence. No measurement of ground impedance or other loads' installed wiring."
+      },
+      {
+        "id": "P147-D02",
+        "origin_page": 147,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-01/02/03",
+        "rationale": "Japan F12:1/3 and 31/31/31/10 comparison only, no M46/AW solenoid or indicator state, hydraulic engagement, shift-lock coil, ABS or window/locking/sunroof/heater/seat device-specific evidence. No measurement of ground impedance or other loads' installed wiring."
+      },
+      {
+        "id": "P149-D01",
+        "origin_page": 149,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-01/02/03",
+        "rationale": "Japan F12:1/3 and 31/31/31/10 comparison only, no M46/AW solenoid or indicator state, hydraulic engagement, shift-lock coil, ABS or window/locking/sunroof/heater/seat device-specific evidence. No measurement of ground impedance or other loads' installed wiring."
+      },
+      {
+        "id": "P151-D01",
+        "origin_page": 151,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-01/02/03",
+        "rationale": "Japan F12:1/3 and 31/31/31/10 comparison only, no M46/AW solenoid or indicator state, hydraulic engagement, shift-lock coil, ABS or window/locking/sunroof/heater/seat device-specific evidence. No measurement of ground impedance or other loads' installed wiring."
+      },
+      {
+        "id": "P153-D01",
+        "origin_page": 153,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-01/02/03",
+        "rationale": "Japan F12:1/3 and 31/31/31/10 comparison only, no M46/AW solenoid or indicator state, hydraulic engagement, shift-lock coil, ABS or window/locking/sunroof/heater/seat device-specific evidence. No measurement of ground impedance or other loads' installed wiring."
+      },
+      {
+        "id": "P154-D01",
+        "origin_page": 154,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-01/02/03",
+        "rationale": "Japan F12:1/3 and 31/31/31/10 comparison only, no M46/AW solenoid or indicator state, hydraulic engagement, shift-lock coil, ABS or window/locking/sunroof/heater/seat device-specific evidence. No measurement of ground impedance or other loads' installed wiring."
+      },
+      {
+        "id": "P155-D03",
+        "origin_page": 155,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-01/02/03",
+        "rationale": "Japan F12:1/3 and 31/31/31/10 comparison only, no M46/AW solenoid or indicator state, hydraulic engagement, shift-lock coil, ABS or window/locking/sunroof/heater/seat device-specific evidence. No measurement of ground impedance or other loads' installed wiring."
+      },
+      {
+        "id": "P156-D01",
+        "origin_page": 156,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-01/02/03",
+        "rationale": "Japan relay and warning branch not MCC/ECC or heater wiring. No new evidence resolving ECC31/14 vs31/10 conflict; Japan 31/10 is a separate documented load, no ground alias or target fitment inferred. Korean MCC priority remains defined in scope.json."
+      },
+      {
+        "id": "P157-D02",
+        "origin_page": 157,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-01/02/03",
+        "rationale": "Japan relay and warning branch not MCC/ECC or heater wiring. No new evidence resolving ECC31/14 vs31/10 conflict; Japan 31/10 is a separate documented load, no ground alias or target fitment inferred. Korean MCC priority remains defined in scope.json."
+      },
+      {
+        "id": "P158-D01",
+        "origin_page": 158,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-01/02/03",
+        "rationale": "Japan relay and warning branch not MCC/ECC or heater wiring. No new evidence resolving ECC31/14 vs31/10 conflict; Japan 31/10 is a separate documented load, no ground alias or target fitment inferred. Korean MCC priority remains defined in scope.json."
+      },
+      {
+        "id": "P158-D03",
+        "origin_page": 158,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-01/02/03",
+        "rationale": "Japan relay and warning branch not MCC/ECC or heater wiring. No new evidence resolving ECC31/14 vs31/10 conflict; Japan 31/10 is a separate documented load, no ground alias or target fitment inferred. Korean MCC priority remains defined in scope.json."
+      },
+      {
+        "id": "P159-D03",
+        "origin_page": 159,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-01/02/03",
+        "rationale": "Japan relay and warning branch not MCC/ECC or heater wiring. No new evidence resolving ECC31/14 vs31/10 conflict; Japan 31/10 is a separate documented load, no ground alias or target fitment inferred. Korean MCC priority remains defined in scope.json."
+      },
+      {
+        "id": "P160-D01",
+        "origin_page": 160,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-01/02/03",
+        "rationale": "Japan relay and warning branch not MCC/ECC or heater wiring. No new evidence resolving ECC31/14 vs31/10 conflict; Japan 31/10 is a separate documented load, no ground alias or target fitment inferred. Korean MCC priority remains defined in scope.json."
+      },
+      {
+        "id": "P161-D01",
+        "origin_page": 161,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-01/02/03",
+        "rationale": "Japan relay and warning branch not MCC/ECC or heater wiring. No new evidence resolving ECC31/14 vs31/10 conflict; Japan 31/10 is a separate documented load, no ground alias or target fitment inferred. Korean MCC priority remains defined in scope.json."
+      },
+      {
+        "id": "P161-D02",
+        "origin_page": 161,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-01/02/03",
+        "rationale": "Japan relay and warning branch not MCC/ECC or heater wiring. No new evidence resolving ECC31/14 vs31/10 conflict; Japan 31/10 is a separate documented load, no ground alias or target fitment inferred. Korean MCC priority remains defined in scope.json."
+      },
+      {
+        "id": "P161-D03",
+        "origin_page": 161,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p162 / PDF164, P162-01/02/03",
+        "rationale": "Japan relay and warning branch not MCC/ECC or heater wiring. No new evidence resolving ECC31/14 vs31/10 conflict; Japan 31/10 is a separate documented load, no ground alias or target fitment inferred. Korean MCC priority remains defined in scope.json."
+      }
+    ],
+    "review_counts": {
+      "PARTIAL_EVIDENCE": 43,
+      "NO_NEW_EVIDENCE": 75
+    },
+    "origin_pages": [
+      1,
+      3,
+      5,
+      6,
+      7,
+      8,
+      21,
+      22,
+      46,
+      68,
+      98,
+      100,
+      102,
+      103,
+      104,
+      105,
+      107,
+      108,
+      109,
+      114,
+      115,
+      116,
+      117,
+      128,
+      129,
+      130,
+      131
+    ]
   }
 }
