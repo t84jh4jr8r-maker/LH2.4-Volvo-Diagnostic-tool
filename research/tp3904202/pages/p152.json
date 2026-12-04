@@ -1,0 +1,285 @@
+{
+  "schema_version": 2,
+  "record_id": "TP3904202-P152-R0",
+  "document": {
+    "id": "TP3904202",
+    "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
+    "printed_page": 152,
+    "pdf_page_1_based": 154
+  },
+  "runtime_changes": false,
+  "vehicle_connection_approved": false,
+  "next": {
+    "printed_page": 153
+  },
+  "status": {
+    "image": "CONFIRMED",
+    "scope": "POWER_SEAT_DIRECT_MOTOR_CONTROL",
+    "page_capture_closed": true,
+    "page_audit_complete": false,
+    "topology_approved": false,
+    "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
+    "audit_limit": "Source capture only; current-source review gate pending."
+  },
+  "topic": "Power seat",
+  "source_locator": "Original SHA-256 verified; 173 pages, printed152/PDF154/fitz153, 596x842pt; full 3x and overlapping 5x upper/lower directly inspected.",
+  "source_condition": "No textual ignition/seat operating condition printed; switch positions drawn 0 and STOP contact graphic; red supply trace is not measured voltage.",
+  "components": [
+    "1/1",
+    "15/1",
+    "15/2",
+    "3/1",
+    "11/16",
+    "11/15",
+    "11/2",
+    "11/3",
+    "11/6",
+    "C157",
+    "C39",
+    "C40",
+    "3/26",
+    "3/27",
+    "31/9",
+    "C41",
+    "C42",
+    "6/17",
+    "6/18",
+    "6/19",
+    "6/16"
+  ],
+  "observations": [
+    {
+      "id": "P152-O01",
+      "finding": "Battery1/1 negative ground pictogram, positive R→15/1. Two R leads to3/1:30, separate R to common supply of F2/F3/F6 and separate R to15/2 with R-SB to F6 supply. F2/F3/F6 same drawn supply bus, not series fuses; no independent port numbers or fitted conductor count."
+    },
+    {
+      "id": "P152-O02",
+      "finding": "3/1:X SB→F16/F15 common supply side. F15 lower printed3 Y→C157:2 Y. F3 opposite side printed2 W-SB→C157:1, downstream GR-R. No loads from other fuses shown; F3 constant feed candidate and F15 X-dependent control feed distinct. p4 nominal F3 30A/F15 25A, no ratings printed here."
+    },
+    {
+      "id": "P152-O03",
+      "finding": "C157:1 GR-R→circled splice, left C39:1 GR-R→R-SB→3/26:1; downward GR-R→C40:1→R-SB→3/27:1 solid. C157:2 Y→C39:2 Y→OR→3/26:2 solid; separate dashed Y→C40:2→OR→3/27:2. C39:3 SB→31/9 solid and C40:3 SB→31/9 dashed; C40:3→3/27:3 SB dashed. Preserve differing solid/dashed status, not inferred exact option or same physical lead."
+    },
+    {
+      "id": "P152-O04",
+      "finding": "3/26 internal coil symbol lower left between pin2 OR via STOP contact and pin3 SB ground bus; vertical dashed mechanical linkage-like stroke to open supply contact pin1 R-SB. Contact output rises to outer common supply bus, ground bus separate. STOP contacts drawn separated; no proof actual interlock logic, component technology, energization timing or STOP mechanical actuation. Pin1 permanent supply upstream of internal open contact; pin2 X-dependent command candidate, not motor supply or diagnostics pin."
+    },
+    {
+      "id": "P152-O05",
+      "finding": "Four ganged pairs of changeover contact symbols in3/26, solid movable contacts drawn toward middle positions; outer rails and common ground branch shown. Motor outputs5 SB/4 W,9 Y/8 GN,7 BL/6 VO,11 GN/10 Y. Printed directions first DOWN/0/UP, second DOWN/0/UP, third AFT/0/FORE, fourth BACK/0/FORW. Physical arrows near seat icons; no verified exact polarity-to-direction or contact overlap/current, no runtime control."
+    },
+    {
+      "id": "P152-O06",
+      "finding": "3/26:5 SB→C41:1 SB→6/17; 3/26:4 W→C41:2 W→6/17 opposite terminal. :9 Y→C41:3 Y→6/18; :8 GN→C41:4 GN→6/18 opposite. :7 BL→C41:6 BL→6/19; :6 VO→C41:5 VO→6/19 opposite. Note nonmonotonic C41:6 before5. Motor terminals themselves unnumbered; SB on motor lead is not a permanent ground."
+    },
+    {
+      "id": "P152-O07",
+      "finding": "3/26:11 GN→C42:1 GN→6/16; :10 Y→C42:2 Y→6/16 opposite. Four independent two-lead motor paths, no position feedback or ECU on this sheet. 3/27 off-page pins1/2/3 only, no assumption identical internal motor/pin mapping."
+    },
+    {
+      "id": "P152-O08",
+      "finding": "C157 shown only cavities2 and1 for power seat supply/control. p98 separately shows C157:4 BL-W diagnostic path via C158:4,17/14,4/29A; no cavity4, memory controller or data link here. Do not merge direct-switch profile with diagnostic/memory seat system without equipment evidence. C157 number reuse not proof of shared pin function."
+    }
+  ],
+  "terminal_labels": {
+    "3/1": {
+      "30": [
+        "R",
+        "R"
+      ],
+      "X": "SB"
+    },
+    "11/15": {
+      "lower3": "Y"
+    },
+    "11/3": {
+      "lower2": "W-SB"
+    },
+    "C157": {
+      "1": [
+        "W-SB",
+        "GR-R"
+      ],
+      "2": "Y"
+    },
+    "C39": {
+      "1": [
+        "GR-R",
+        "R-SB"
+      ],
+      "2": [
+        "Y",
+        "OR"
+      ],
+      "3": "SB"
+    },
+    "C40": {
+      "1": [
+        "GR-R",
+        "R-SB"
+      ],
+      "2": [
+        "Y",
+        "OR"
+      ],
+      "3": "SB"
+    },
+    "3/26": {
+      "1": "R-SB",
+      "2": "OR",
+      "3": "SB",
+      "4": "W",
+      "5": "SB",
+      "6": "VO",
+      "7": "BL",
+      "8": "GN",
+      "9": "Y",
+      "10": "Y",
+      "11": "GN"
+    },
+    "3/27": {
+      "1": "R-SB solid",
+      "2": "OR dashed",
+      "3": "SB dashed"
+    },
+    "C41": {
+      "1": "SB",
+      "2": "W",
+      "3": "Y",
+      "4": "GN",
+      "5": "VO",
+      "6": "BL"
+    },
+    "C42": {
+      "1": "GN",
+      "2": "Y"
+    }
+  },
+  "motor_pairs": [
+    {
+      "id": "6/17",
+      "switch_pins": [
+        5,
+        4
+      ],
+      "connector": "C41",
+      "pins": [
+        1,
+        2
+      ],
+      "wires": [
+        "SB",
+        "W"
+      ],
+      "label": "DOWN/0/UP first"
+    },
+    {
+      "id": "6/18",
+      "switch_pins": [
+        9,
+        8
+      ],
+      "connector": "C41",
+      "pins": [
+        3,
+        4
+      ],
+      "wires": [
+        "Y",
+        "GN"
+      ],
+      "label": "DOWN/0/UP second"
+    },
+    {
+      "id": "6/19",
+      "switch_pins": [
+        7,
+        6
+      ],
+      "connector": "C41",
+      "pins": [
+        6,
+        5
+      ],
+      "wires": [
+        "BL",
+        "VO"
+      ],
+      "label": "AFT/0/FORE"
+    },
+    {
+      "id": "6/16",
+      "switch_pins": [
+        11,
+        10
+      ],
+      "connector": "C42",
+      "pins": [
+        1,
+        2
+      ],
+      "wires": [
+        "GN",
+        "Y"
+      ],
+      "label": "BACK/0/FORW"
+    }
+  ],
+  "source_conflicts": [
+    {
+      "id": "P152-C01",
+      "finding": "F15 lower3 Y agrees p88; p90 lower2 remains separate raw designation. F3 lower2 W-SB here vs p102 D5 lower3; p4 orientation differs. Page-relative port labels not global socket equivalence."
+    },
+    {
+      "id": "P152-C02",
+      "finding": "C157 selected1/2 supply/control versus p98 selected4 BL-W diagnostic route. Distinct documented cavities/profile; no contradiction established, no actual common fitted connector population or direct seat diagnostic support."
+    }
+  ],
+  "cross_references": [
+    {
+      "page": 4,
+      "finding": "F3 30A W-SB, F15 25A Y nominal ratings; F2/F3/F6 and X/F15/F16 supply buses; page-relative orientation differs."
+    },
+    {
+      "page": 5,
+      "finding": "F3 power seats and towing hook, F15 relays power seats/horn/wiper; p152 specific paths only."
+    },
+    {
+      "page": 6,
+      "finding": "X SB and two30 R; static X states p6, no new key timing."
+    },
+    {
+      "page": 21,
+      "finding": "31/9 power-seat allocation corroborated; actual shared conductor not established."
+    },
+    {
+      "page": 88,
+      "finding": "F15 lower3 and X feed consistent; distinct downstream branch."
+    },
+    {
+      "page": 90,
+      "finding": "F15 lower2 discrepancy retained."
+    },
+    {
+      "page": 98,
+      "finding": "C157:4 diagnostic branch separate from p152 C157:1/2; no 4/29A on p152."
+    },
+    {
+      "page": 102,
+      "finding": "F3 D5 lower3 vs p152 lower2; could be different socket outlets, actual geometry not established."
+    },
+    {
+      "page": 148,
+      "finding": "Heated seat31/9 reference shared only at document ground ID; power seat independent F3/F15 and motors, no F23/2/6."
+    }
+  ],
+  "diagnostic_implications": [
+    "Separate permanent power F3 from X-controlled F15 enable candidate, STOP contact and internal relay contact; no actual fitted relay timing.",
+    "Motor pair measurements require differential observation, not SB lead as chassis ground. No motor resistance/current/inrush or direction mapping measured.",
+    "Do not infer direct control seat is OBD-diagnosable from p98; equipment-specific data and actual fitment needed."
+  ],
+  "unresolved_items": [
+    "P152-D01 F3/F15 socket taps and X enable/STOP/relay actual contact matrix, 31/9 shared return and fitted power seat profile, loaded voltage/transients; p153.",
+    "P152-D02 C157/C39/C40/C41/C42 actual cavity orientation, dashed passenger option, four motor differential polarity and direction/load/current, p98 diagnostic profile separation and safe observation; p153."
+  ]
+}
