@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "record_id": "TP3904202-P068-R14",
+  "record_id": "TP3904202-P068-R15",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -343,6 +343,38 @@
       "outcome": "PARTIAL_EVIDENCE",
       "finding": "15R BL-R and cluster D:4 BL-R physical locations corroborate warning supply candidate; no shift-lock or starter circuit or causal load/backfeed.",
       "evidence_locator": "printed p107 physical panels; P068-D05 comparison"
+    },
+    {
+      "id": "P068-D01",
+      "source_page": 128,
+      "source_revision": "TP3904202-P128-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "M46 C15:1 GN→Y and2 GR→BL-SB, C166:3/4 Y/BL-SB→GN/GR; p68 reverse C15:3/4 and C166:7/8 distinct. No reversing switch3/10 or AW fitted continuity.",
+      "evidence_locator": "printed p128 S128-02–03"
+    },
+    {
+      "id": "P068-D02",
+      "source_page": 128,
+      "source_revision": "TP3904202-P128-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "F12 inlet1 BL-R from15R and outlet4 BL-R to M46 2/8:1/15 explicit; p68 outlet3, p102 outlet2 remain separate. No F13/F11/15/9 tap equivalence, current, shared loaded drop or actual socket proof.",
+      "evidence_locator": "printed p128 S128-01"
+    },
+    {
+      "id": "P068-D04",
+      "source_page": 128,
+      "source_revision": "TP3904202-P128-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "M46 C166:3/4 explicitly actuator/interlock, differs from p133 AW lookahead start/shift-lock physical3/4 alias and p132 5/6. Transmission-specific comparison; original AW conflict remains.",
+      "evidence_locator": "printed p128 S128-02–03"
+    },
+    {
+      "id": "P068-D05",
+      "source_page": 128,
+      "source_revision": "TP3904202-P128-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "M46 load separately fed from15R/F12:4. Shared 15R ancestry is not proof of AW shift-lock, LH30 or stall effects; no loaded drop or backfeed.",
+      "evidence_locator": "printed p128 S128-01–03; M128-1–3"
     }
   ]
 }
