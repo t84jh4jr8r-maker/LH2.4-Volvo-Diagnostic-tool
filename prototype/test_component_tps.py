@@ -19,6 +19,13 @@ def snapshot(**channels):
     }
 
 
+def running_test_entry(voltage, uncertainty=0.02, timestamp=0):
+    return {
+        "entry_verified": True, "alignment_verified": True, "timestamp_us": timestamp,
+        "lh": reading("LH 5", voltage, uncertainty) | {"timestamp_us": timestamp},
+    }
+
+
 def analyze_tps(record):
     return analyze({"profile": target_profile(), "tps": record})["analyses"]["tps"]
 
@@ -100,3 +107,97 @@ class TPSResearchTests(unittest.TestCase):
         self.assertEqual(catalog["tps_historical_vst_idle_boundary"]["value"], 1.2)
         self.assertEqual(catalog["tps_provisional_shared_input_loading"]["verification"]["status"], "CALCULATED")
         self.assertTrue(all(row["verification"]["target_status"] == "UNVERIFIED" for row in catalog.values()))
+
+    def test_ea_accepts_a_qualified_entry_without_an_eb_snapshot(self):
+        for voltage, expected in ((12, "CONDITION_MET"), (0.1, "CONDITION_NOT_MET")):
+            with self.subTest(voltage=voltage):
+                record = {
+                    "powered": True, "capture_integrity_verified": True,
+                    "running_test_entry": running_test_entry(voltage),
+                }
+                report = analyze_tps(record)
+                self.assertEqual(report["running_test_entry"]["status"], expected)
+                self.assertEqual(report["comparison"], "NOT_EVALUABLE")
+                self.assertEqual(report["channels"], {})
+                self.assertEqual(report["target_applicability"], "UNVERIFIED")
+                for flag in ("cause_confirmed", "vehicle_connection_approved", "absolute_target_threshold_enabled",
+                             "wot_missing_fault_enabled", "dtc_213_missing_fault_enabled",
+                             "dtm2_333_missing_fault_enabled"):
+                    self.assertFalse(report[flag])
+
+    def test_ea_is_absent_when_an_eb_lh_sample_is_the_only_evidence(self):
+        report = analyze_tps(snapshot(lh=reading("LH 5", 12), ezk=reading("EZK 20", 0.1)))
+        self.assertEqual(report["comparison"], "MISMATCH_CANDIDATE")
+        self.assertNotIn("running_test_entry", report)
+
+    def test_ea_rejects_uncertainty_that_crosses_or_touches_the_boundary(self):
+        for voltage, uncertainty in ((1.2, 0), (1.21, 0.02), (0.9, 0.3), (1.4, 0.2)):
+            with self.subTest(voltage=voltage, uncertainty=uncertainty):
+                record = snapshot() | {"running_test_entry": running_test_entry(voltage, uncertainty)}
+                self.assertEqual(analyze_tps(record)["running_test_entry"]["status"], "NOT_EVALUABLE")
+
+    def test_ea_requires_verified_entry_alignment_and_matching_integer_timestamps(self):
+        for scope, updates, issue in (
+            ("entry", {"entry_verified": False}, "RUNNING_TEST_ENTRY_UNVERIFIED"),
+            ("entry", {"alignment_verified": 1}, "ENTRY_ALIGNMENT_UNVERIFIED"),
+            ("entry", {"timestamp_us": None}, "RUNNING_TEST_ENTRY_UNVERIFIED"),
+            ("entry", {"timestamp_us": False}, "RUNNING_TEST_ENTRY_UNVERIFIED"),
+            ("entry", {"timestamp_us": 0.0}, "RUNNING_TEST_ENTRY_UNVERIFIED"),
+            ("entry", {"timestamp_us": -1}, "RUNNING_TEST_ENTRY_UNVERIFIED"),
+            ("lh", {"timestamp_us": None}, "ENTRY_SAMPLE_TIME_UNVERIFIED"),
+            ("lh", {"timestamp_us": False}, "ENTRY_SAMPLE_TIME_UNVERIFIED"),
+            ("lh", {"timestamp_us": 1}, "ENTRY_SAMPLE_TIME_MISMATCH"),
+        ):
+            with self.subTest(scope=scope, updates=updates):
+                entry = running_test_entry(12)
+                (entry if scope == "entry" else entry["lh"]).update(updates)
+                report = analyze_tps(snapshot() | {"running_test_entry": entry})
+                result = report["running_test_entry"]
+                self.assertEqual(result["status"], "NOT_EVALUABLE")
+                self.assertIn(issue, result["issues"])
+
+    def test_ea_requires_power_integrity_and_qualified_lh_measurement(self):
+        for field in ("powered", "capture_integrity_verified"):
+            with self.subTest(field=field):
+                record = snapshot() | {field: False, "running_test_entry": running_test_entry(12)}
+                self.assertEqual(analyze_tps(record)["running_test_entry"]["status"], "NOT_EVALUABLE")
+        for updates in ({"reference_point": "EZK 20"}, {"reference_verified": False}, {"clipped": True},
+                        {"calibration_verified": False}, {"voltage_v": None}, {"uncertainty_v": None}):
+            with self.subTest(updates=updates):
+                entry = running_test_entry(12)
+                entry["lh"].update(updates)
+                report = analyze_tps(snapshot() | {"running_test_entry": entry})
+                self.assertEqual(report["running_test_entry"]["status"], "NOT_EVALUABLE")
+
+    def test_ea_and_eb_evidence_do_not_substitute_for_each_other(self):
+        both_high = snapshot(lh=reading("LH 5", 12), ezk=reading("EZK 20", 11.9))
+        report = analyze_tps(both_high | {"running_test_entry": running_test_entry(12)})
+        self.assertEqual(report["running_test_entry"]["status"], "CONDITION_MET")
+        self.assertEqual(report["comparison"], "AGREE")
+
+        record = snapshot(lh=reading("LH 5", 12), ezk=reading("EZK 20", 0.1))
+        record["running_test_entry"] = running_test_entry(0.1)
+        report = analyze_tps(record)
+        self.assertEqual(report["running_test_entry"]["status"], "CONDITION_NOT_MET")
+        self.assertEqual(report["comparison"], "MISMATCH_CANDIDATE")
+        unsynchronized = analyze_tps(record | {"simultaneous_verified": False})
+        self.assertEqual(unsynchronized["running_test_entry"]["status"], "CONDITION_NOT_MET")
+        self.assertEqual(unsynchronized["comparison"], "NOT_EVALUABLE")
+
+        for malformed in (None, False, [], {}, running_test_entry(12) | {"lh": []}):
+            with self.subTest(malformed=malformed):
+                report = analyze_tps(record | {"running_test_entry": malformed})
+                self.assertEqual(report["running_test_entry"]["status"], "NOT_EVALUABLE")
+                self.assertEqual(report["comparison"], "MISMATCH_CANDIDATE")
+
+    def test_eb3_reports_historical_ezk_service_indications_separately(self):
+        report = analyze_tps(snapshot(ezk=reading("EZK 20", 0.1)))
+        service = report["eb3_service_reference"]
+        self.assertEqual(service["switch_closed_v"], 0)
+        self.assertEqual(service["switch_open_v"], 12)
+        self.assertEqual(service["signal_pin"], "EZK 7")
+        self.assertEqual(service["reference_point"], "EZK 20")
+        self.assertTrue(service["approximate"])
+        self.assertTrue(service["historical_only"])
+        self.assertEqual(service["target_applicability"], "UNVERIFIED")
+        self.assertFalse(report["absolute_target_threshold_enabled"])

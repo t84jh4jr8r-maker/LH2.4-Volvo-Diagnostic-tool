@@ -149,7 +149,61 @@
         "status": "CONFIRMED",
         "target_status": "UNVERIFIED"
       },
-      "note": "EB3의 전압계 지시값은 닫힌 접점 약 0 V, 열린 접점 약 12 V다. VST 경계와 측정 불확실성이 겹치면 보류한다. 935·175의 입력 전환 임계값은 미확인이다."
+      "note": "EB는 두 ECU가 연결된 상태에서 한 입력이 경계보다 높고 다른 입력이 낮을 때의 비교다. 등호, 지속 시간, 반복 횟수는 명시되어 있지 않다. 935·175의 입력 전환 임계값은 미확인이다."
+    },
+    {
+      "id": "tps_historical_vst_ea_entry",
+      "value": {
+        "signal_pin": "LH 2",
+        "reference_point": "LH 5",
+        "comparator": ">",
+        "boundary_record_id": "tps_historical_vst_idle_boundary",
+        "equality_treatment": null,
+        "delay_us": null,
+        "repeat_count": null
+      },
+      "unit": null,
+      "conditions": {
+        "applicability": "Volvo TP32053/1의 역사적 LH 2.4 VST 절차. 700/900 회로도는 MY92이며 북미 940 SE를 제외한다.",
+        "operating_state": "전원이 인가된 상태에서 처음 Running Test에 진입하는 시점"
+      },
+      "source": {
+        "title": "Volvo TP32053/1 Preliminary Edition",
+        "locator": "EA, 인쇄 17쪽 / 보관 PDF 4쪽. 회로도 적용 범위는 인쇄 15쪽",
+        "url": "https://ozvolvo.org/archive/?book=d229ebbd15",
+        "revision": "c157d1d0cdb89b86fc614e273db681b99350bdb589ded45cb56c65bb750424f4"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "진입 시 LH 2를 보는 순정 VST 메시지의 문헌 조건이다. 같은 시점의 저장 전압으로 조건을 검토할 수 있으며 대상 ECU의 입력 한계와 실제 메시지 저장은 미검증이다."
+    },
+    {
+      "id": "tps_historical_eb3_key_on_meter",
+      "value": {
+        "signal_pin": "EZK 7",
+        "reference_point": "EZK 20",
+        "switch_closed_v": 0,
+        "switch_open_v": 12,
+        "operating_state": "키 ON, System Tester를 분리하고 EZ116K 제어기를 측정 박스에 연결한 상태의 전압계 점검"
+      },
+      "unit": "V",
+      "conditions": {
+        "applicability": "Volvo TP32053/1의 역사적 LH 2.4/EZ116K 정비 절차",
+        "operating_state": "키 ON, EZ116K 제어기를 측정 박스에 연결. 공회전 접점 닫힘과 스로틀을 움직여 접점이 열린 상태를 차례로 대조한다."
+      },
+      "source": {
+        "title": "Volvo TP32053/1 Preliminary Edition",
+        "locator": "EB2·EB3, 인쇄 19쪽 / 보관 PDF 6쪽",
+        "url": "https://ozvolvo.org/archive/?book=d229ebbd15",
+        "revision": "c157d1d0cdb89b86fc614e273db681b99350bdb589ded45cb56c65bb750424f4"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "두 값은 역사적 전압계의 근사 지시값이다. 이 절차에는 허용 범위가 제시되어 있지 않다."
     },
     {
       "id": "tps_historical_unpowered_harness_resistance",

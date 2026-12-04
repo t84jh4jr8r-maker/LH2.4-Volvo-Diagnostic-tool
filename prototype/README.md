@@ -37,7 +37,13 @@ python3 prototype/offline_extensions.py examples/driveability_synthetic.json
 
 `start_attempted`는 키 조작을 별도로 관측한 값이다. `crankshaft_rotated_during_start`는 스타터 제어선이나 ECU RPM 에지와 독립적인 관측으로 입력한다. LH 30의 관측값은 공유 노드의 상태로 보고한다. `key50_source_ok`, `selector_p_or_n`, `inhibitor_input_ok`, `inhibitor_output_ok`, `starter_terminal50_ok`에는 각각 확인한 항목만 넣는다. `observations.key_in_run`은 증상 시점의 RUN 관측이고, `events.key_in_run`은 별도로 관측한 RUN에서 OFF로의 전환이다. 전환이 첫 사건이면 키 OFF로 표시하고, 다른 신호 소실과 시각이 겹치면 분류를 보류한다. 릴레이 출력과 후속 신호의 순서 대조에는 `events`가 필요하다. [시동과 P/N 근거](../docs/DIAGNOSTIC_SOURCE_REVIEW.md#시동이-꺼지기-직전의-회로-판정)
 
-같은 JSON의 `component_research.tps`는 저장된 LH 2·EZK 7 공회전 스위치 전압을 각각 LH 5·EZK 20 기준으로 검토한다. 전원과 기록 무결성, 기준점, 교정, 불확실성을 확인하고 두 채널을 동시에 기록한 경우에만 양쪽의 역사적 VST 1.2 V 기준 분류를 비교한다. 경계와 불확실성이 겹치면 비교를 보류한다. 불일치 후보는 조사 방향에 참고하며 시동 원인 판정을 바꾸지 않는다. LH 3 전부하는 원시 전압 관측으로 제한된다. [TPS 문헌·정적 연구](https://github.com/t84jh4jr8r-maker/LH2.4-Volvo-Diagnostic-tool/blob/a69ae0dad9a9d52d9d3674f62a3a2cdc12cbdcd2/docs/TPS_RESEARCH.md)
+같은 JSON의 `component_research.tps`는 저장된 LH 2·EZK 7 공회전 스위치 전압을 각각 LH 5·EZK 20 기준으로 검토한다. 기존 `channels` 입력의 EB 비교는 전원과 기록 무결성, 두 기준점, 교정, 불확실성 및 동시 기록을 확인한다. 한 전압 구간이 1.2 V보다 높고 다른 구간이 낮으면 불일치를 표시한다. 어느 구간이든 경계를 포함하면 보류한다. 불일치 후보는 조사 방향에 참고하며 시동 원인 판정을 바꾸지 않는다. LH 3 전부하는 원시 전압 관측으로 제한된다. [TPS 문헌·정적 연구](https://github.com/t84jh4jr8r-maker/LH2.4-Volvo-Diagnostic-tool/blob/a69ae0dad9a9d52d9d3674f62a3a2cdc12cbdcd2/docs/TPS_RESEARCH.md)
+
+EA는 `component_research.tps.running_test_entry`로 요청한다. `tps`에서 전원과 기록 무결성을 확인한 뒤, 진입 기록에 `entry_verified`, `alignment_verified`, `timestamp_us`와 `lh` 측정을 넣는다. `lh`는 같은 마이크로초 시각과 기준점 `LH 5`, `reference_verified`, `calibration_verified`, `voltage_v`, `uncertainty_v`가 필요하다. EA만 평가할 경우 `channels`를 생략할 수 있다.
+
+`running_test_entry` 결과는 진입 시 LH 2 전압의 불확실성 범위 전체가 1.2 V보다 높으면 `CONDITION_MET`, 전체가 낮으면 `CONDITION_NOT_MET`다. 범위가 경계에 닿거나 시각 정렬을 확인하지 못하면 `NOT_EVALUABLE`이다. 합성 예제에서 EA는 진입 순간의 1.45 ± 0.03 V로 `CONDITION_MET`를, EB는 별도 동시 기록의 약 0.1 V 두 채널로 `AGREE`를 반환한다. 두 결과는 역사 문헌에 따른 저장 자료의 비교다. 실제 VST 메시지 저장과 대상 ECU의 임계값은 미검증이다. [합성 입력](../examples/driveability_synthetic.json) · [TP32053/1 EA·EB, 인쇄 17–18쪽](https://ozvolvo.org/archive/?book=d229ebbd15) · [240 비교 자료 TA·TB](https://www.240.se/litteratur/tp32134.pdf#page=195)
+
+`eb3_service_reference`에는 키 ON 상태에서 EZ116K를 측정 박스에 연결해 EZK 7–20 사이를 측정한 문헌 지시값이 있다. 공회전 접점 닫힘은 약 0 V, 열림은 약 12 V다. 이 근사값의 대상 차량 적용성은 미확인이다. [TP32053/1 EB3, 인쇄 19쪽](https://ozvolvo.org/archive/?book=d229ebbd15)
 
 ## ECT 전압 기록 검토
 

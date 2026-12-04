@@ -1,4 +1,4 @@
-"""Compare saved TPS idle voltages using the historical VST running-test reference."""
+"""Review saved TPS readings against the historical VST running-test reference."""
 
 from decimal import Decimal
 
@@ -7,6 +7,8 @@ from component_observation import claim_value, num, result
 
 TPS_POINTS = "tps_recorded_voltage_points"
 TPS_VST_REFERENCE = "tps_historical_vst_idle_boundary"
+TPS_EA_ENTRY = "tps_historical_vst_ea_entry"
+TPS_EB3_METER = "tps_historical_eb3_key_on_meter"
 REFERENCE_STATES = {"BELOW_REFERENCE", "ABOVE_REFERENCE"}
 
 
@@ -47,12 +49,57 @@ def _observation(reading, point, boundary, common_issues):
     }
 
 
+def _timestamp(value):
+    return value if type(value) is int and value >= 0 else None
+
+
+def _running_test_entry(entry, point, boundary, common_issues):
+    """Evaluate EA only for a qualified LH reading aligned to the recorded entry."""
+    issues = list(common_issues)
+    if not isinstance(entry, dict):
+        issues.append("ENTRY_RECORD_MISSING_OR_INVALID")
+        entry = {}
+    entry_time = _timestamp(entry.get("timestamp_us"))
+    if entry.get("entry_verified") is not True or entry_time is None:
+        issues.append("RUNNING_TEST_ENTRY_UNVERIFIED")
+    if entry.get("alignment_verified") is not True:
+        issues.append("ENTRY_ALIGNMENT_UNVERIFIED")
+
+    reading = entry.get("lh")
+    observation = None
+    if not isinstance(reading, dict):
+        issues.append("ENTRY_LH_READING_MISSING_OR_INVALID")
+    else:
+        sample_time = _timestamp(reading.get("timestamp_us"))
+        if sample_time is None:
+            issues.append("ENTRY_SAMPLE_TIME_UNVERIFIED")
+        elif entry_time is not None and sample_time != entry_time:
+            issues.append("ENTRY_SAMPLE_TIME_MISMATCH")
+        observation = _observation(reading, point, boundary, issues)
+        issues = observation["issues"]
+
+    status = "NOT_EVALUABLE"
+    if observation is not None:
+        state = observation["status"]
+        if state == "ABOVE_REFERENCE":
+            status = "CONDITION_MET"
+        elif state == "BELOW_REFERENCE":
+            status = "CONDITION_NOT_MET"
+        elif state == "INDETERMINATE":
+            issues = [*issues, "VOLTAGE_INTERVAL_TOUCHES_OR_SPANS_REFERENCE"]
+    return {
+        "status": status, "issues": issues, "timestamp_us": entry_time,
+        "lh": observation, "source_id": TPS_EA_ENTRY,
+    }
+
+
 def tps_snapshot(record):
-    """Review one powered snapshot; require synchronization only for the shared-net comparison."""
+    """Review an EB snapshot and, when provided, the independent EA entry reading."""
     if not isinstance(record, dict):
         raise ValueError("TPS snapshot must be an object")
     points = claim_value("tps", TPS_POINTS)
-    readings = record.get("channels")
+    has_entry = "running_test_entry" in record
+    readings = record.get("channels", {} if has_entry else None)
     if not isinstance(readings, dict) or readings.keys() - points.keys():
         raise ValueError("TPS channels must be an object with lh, ezk or wot_lh readings")
 
@@ -80,9 +127,24 @@ def tps_snapshot(record):
     if not comparison_issues:
         comparison = "AGREE" if idle_states[0] == idle_states[1] else "MISMATCH_CANDIDATE"
 
-    has_observation = any(row["status"] != "NOT_TESTED" for row in observations.values())
+    source_ids = [TPS_POINTS, TPS_VST_REFERENCE, TPS_EB3_METER]
+    details = {
+        "eb3_service_reference": {
+            **claim_value("tps", TPS_EB3_METER),
+            "approximate": True, "historical_only": True,
+            "target_applicability": "UNVERIFIED", "source_id": TPS_EB3_METER,
+        },
+    }
+    qualified = list(observations.values())
+    if has_entry:
+        entry = _running_test_entry(record["running_test_entry"], points["lh"], boundary, common_issues)
+        details["running_test_entry"] = entry
+        source_ids.append(TPS_EA_ENTRY)
+        if entry["lh"] is not None:
+            qualified.append(entry["lh"])
+    has_observation = any(row["status"] != "NOT_TESTED" for row in qualified)
     status = "REFERENCE_ONLY" if has_observation else "NOT_TESTED"
     return result(status, channels=observations, comparison=comparison, comparison_issues=comparison_issues,
                   historical_vst_boundary_v=historical_boundary, absolute_target_threshold_enabled=False,
                   wot_missing_fault_enabled=False, dtc_213_missing_fault_enabled=False,
-                  dtm2_333_missing_fault_enabled=False, source_ids=[TPS_POINTS, TPS_VST_REFERENCE])
+                  dtm2_333_missing_fault_enabled=False, source_ids=source_ids, **details)
