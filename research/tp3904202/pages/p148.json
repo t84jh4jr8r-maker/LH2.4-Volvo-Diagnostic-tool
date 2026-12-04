@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "record_id": "TP3904202-P148-R0",
+  "record_id": "TP3904202-P148-R1",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -1133,5 +1133,23 @@
     "ledger_reviews": 9450,
     "new_items": 2,
     "pending_candidates": []
-  }
+  },
+  "deferred_reaudit": [
+    {
+      "id": "P148-D01",
+      "source_page": 149,
+      "source_revision": "TP3904202-P149-R0",
+      "outcome": "CONFLICT",
+      "finding": "Physical wire list1 R,2 SB,3 R-SB,4 BL-GN,5 Y-R corroborates p148, contradicts p4/p136 coil2 BL-GN/4 SB. No DIN labels or internal contacts here; preserve separate document profiles, do not select global coil mapping, fitted part or actual polarity. No F8 callout, socket tap, changeover/suppression, rating or transient proof.",
+      "evidence_locator": "printed p149 / PDF151, P149-01, P149-C01; p4/p136/p148"
+    },
+    {
+      "id": "P148-D02",
+      "source_page": 149,
+      "source_revision": "TP3904202-P149-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "Both switch connector1 R-SB,2 W-SB,3 SB and C31/C32:1 W-SB/2 SB, other side SB/SB corroborate p148. Paired element connectors all SB, physical cavities not numbered; 7/43/7/44 spring-like illustration/two SB leads and31/9 location add physical context only. No thermal thresholds, element resistance, series continuity, connector face or safety proof.",
+      "evidence_locator": "printed p149 / PDF151, P149-03–12"
+    }
+  ]
 }
