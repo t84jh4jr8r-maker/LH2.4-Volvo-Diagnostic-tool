@@ -1,0 +1,227 @@
+{
+  "schema_version": 1,
+  "stage_id": "S00",
+  "batch_id": "S00-B04",
+  "baseline_sha": "e01b0eb3c13dc373615b17a568a7b52e0d244694",
+  "source_pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
+  "source_pdf_physical_pages": 173,
+  "method": "Read original printed pages 24,25,36,37 (PDF26,27,38,39), at 3x full page; p24/p36 targeted 6x overlapping crops. Compare current page JSONs and ledger requirements, plus p22/p34 baseline records. Same-session targeted reread, not S60 independent or exhaustive proof.",
+  "inputs": [
+    {
+      "page": 24,
+      "revision": "TP3904202-P024-R8",
+      "blob": "0da0e0703b0d2cd74b607e488b4fdd844ad6a229"
+    },
+    {
+      "page": 25,
+      "revision": "TP3904202-P025-R0",
+      "blob": "d527601ca94aaa89809301c48ccc378364924558"
+    },
+    {
+      "page": 36,
+      "revision": "TP3904202-P036-R3",
+      "blob": "08e9fbf2c7fcd6d44ade6874b296316ff2c671fa"
+    },
+    {
+      "page": 37,
+      "revision": "TP3904202-P037-R0",
+      "blob": "c41e7dea2a9d2b27f0aa3a86b9501fed466f52ad"
+    },
+    {
+      "page": 22,
+      "revision": "TP3904202-P022-R26",
+      "blob": "55491c7e18fe7fdc18a78fb0e84970ed886dd25a"
+    },
+    {
+      "page": 34,
+      "revision": "TP3904202-P034-R6",
+      "blob": "44576cbace87ba3a7fbfafd723e1f78146917074"
+    }
+  ],
+  "findings": [
+    {
+      "id": "S00-T24-01",
+      "pages": [
+        24,
+        36
+      ],
+      "locator": "p24 upper-right 2/13, p36 upper-right enlarged 2/13; PDF26/38",
+      "finding": "2/13 aliases 3=30, 4=86/1, 1=87/1, 6=85, 2=86/2, 5=87/2 are corroborated by p36. Lower coil 3–4; upper coil 6–2; contacts 3–1 and 3–5, external BL-Y link 1–6. Terminal 6 is supplied from the drawn BL-Y link, not chassis ground merely because marked 85. The contact blade symbols and red supply paths are raw observations, not proof of live state/timing. Existing p24 relay aliases and 075-D thematic evidence retained.",
+      "disposition": "CORROBORATED_EXISTING",
+      "ledger": [
+        "P024-D02",
+        "P036-D02"
+      ]
+    },
+    {
+      "id": "S00-T24-02",
+      "pages": [
+        24,
+        25,
+        36,
+        37
+      ],
+      "locator": "p24 lower-right 2/12,20/15,C50,C132; p25 C50,C132,20/15; p36 upper-right 2/12 and coil; p37 C132,coil",
+      "finding": "2/12:2 BL-Y from C2:33 and 2/13:6; :1 SB to 31/2; :4 B+ R; :3 GR to 20/15:2 and BL via C132:5 to coil20/1:15. 20/15 outputs 6,4,3,1 GN through C50:1,2,3,4 to injectors 8/6–9 in order. All four injector returns GR share C55:7 to LH18. P25 resistor housing drawing does not provide resistance or electrical ratings. NA p22 N02 and p34 EZ02 use distinct paths; no transfer of turbo coil dependency to FB.",
+      "disposition": "CORROBORATED_EXISTING",
+      "ledger": [
+        "P024-D03",
+        "P036-D02"
+      ]
+    },
+    {
+      "id": "S00-T24-03",
+      "pages": [
+        24,
+        25
+      ],
+      "locator": "p24 upper margin 7/47; p25 center 7/47 panel",
+      "finding": "7/47 supply BL-Y from LH9 switched node and return SB to 31/1 visible. P25 shows two leads BL-Y/SB with no cavity numerals. Ground-side terminal number not independently legible/confirmed; existing T04 trace ':2' remains explicitly a candidate under its note, not a graph edge. No resistance, power or temperature characteristic established.",
+      "disposition": "OPEN_RETAINED",
+      "ledger": [
+        "P024-D04"
+      ]
+    },
+    {
+      "id": "S00-T24-04",
+      "pages": [
+        24,
+        25
+      ],
+      "locator": "p24 lower-left C300, C105,C123; p24 upper/right F11 and pump branches; p25 C300/C105/C123 panels",
+      "finding": "2/13:5 P branches toward C102:2 main pump and F11 upper; other P route via C3:8 to C300:1 is on relay side of F11. F11 lower 2 via C1:17,C93:1 feeds 6/33. C300 harness P1/SB2/GN4 and sensor W1/W2/SB4; BN mark on body, dashed alternatives retained, no shield-ground collapse. C105/C123 bridge glyphs/physical connector labels do not prove installed closure state. NA p22 oxygen heater F11:3 is separate.",
+      "disposition": "CORROBORATED_PARTIAL",
+      "ledger": [
+        "P024-D05",
+        "P022-D02",
+        "P022-D04"
+      ]
+    },
+    {
+      "id": "S00-T24-05",
+      "pages": [
+        24,
+        25,
+        36,
+        37
+      ],
+      "locator": "p24 4/23 column and TPS left; p25 C55,C54; p36 bottom-left TPS; p37 TPS panel",
+      "finding": "LH3 not drawn in p24; p24 TPS harness3 R-W terminates in dashed high-output-system accessory branch after C54:7. LH28 has separate dashed GR-R C55:3 accessory branch. LH23 Y-W dashed MAF6 branch labeled B230GT. P36 and p37 show TPS harness1 OR and 2 SB only. Do not assign accessory to all FT/GT or infer actual unused cavity.",
+      "disposition": "CORROBORATED_PARTIAL",
+      "ledger": [
+        "P024-D06"
+      ]
+    },
+    {
+      "id": "S00-T24-06",
+      "pages": [
+        24,
+        25
+      ],
+      "locator": "p24 4/23:12,30 and C3/C2 lower right; p25 C3,C2 panels",
+      "finding": "Turbo LH12 GN-GR via C3:6/C2:25 to A2; LH30 P-W via C3:7 to start node; LH21 R via C3:22 to 2/13:4. P25 C3:15 W-SB appears in physical panel but is not a traced connector on p24 LH11→C154:2 path. Retain physical-only occurrence without adding C3:15 to p24 fan net. NA p22 C3:24 GN-W, C3:5 P-W, LH21 R-SB direct RSR1 remain separate. C3:7 B+ in NA must not merge with turbo LH30.",
+      "disposition": "PHYSICAL_ONLY_OCCURRENCE_EXPLICITLY_CLASSIFIED",
+      "ledger": [
+        "P024-D01",
+        "P025-D01"
+      ],
+      "linked_conflicts": [
+        "P028-C01"
+      ],
+      "limit": "Physical panel lead already captured in p25; new supplement only distinguishes absent schematic endpoint, not new conductor evidence."
+    },
+    {
+      "id": "S00-T36-01",
+      "pages": [
+        24,
+        25,
+        36,
+        37
+      ],
+      "locator": "p36 upper fuse region and C2:10/32; p24 F1; p25/p37 C2 panels",
+      "finding": "F1 lower numbered 2 BN to 2/13:3; lower 3 BN to C2:32 and EZK5 BN(BN-W), also p24 C3:12 W to LH4 via C2:32 region. F1 upper feed C2:10 BN. NA EZK5 C2:9 BN remains separate; no socket continuity or fuse rating inferred. P25 fuse list bottom reads 13/11 BL while drawing and p24 indicate 11/13, preserve existing apparent typo rather than change raw label.",
+      "disposition": "CORROBORATED_PARTIAL",
+      "ledger": [
+        "P036-D03",
+        "P025-D01"
+      ]
+    },
+    {
+      "id": "S00-T36-02",
+      "pages": [
+        36,
+        37
+      ],
+      "locator": "p36 coil 20/1 and 4/15, upper-right/middle; p37 coil and amplifier panels",
+      "finding": "Coil1 R-W via C132:1 to 4/15:1 and C2:27 to offpage raw 5/1:A. P36 does not print terminal numeral on that offpage label; do not insert p34 A:6 into raw record. Amplifier3 and 5 both GR in p37, but p36 shield glyph distinguishes terminal3 from command GR on terminal5, and power ground SB on terminal2. No primary transient, physical cavity count or safe loading claim.",
+      "disposition": "CORROBORATED_PARTIAL",
+      "ledger": [
+        "P036-D04",
+        "P037-D01",
+        "P034-D02"
+      ]
+    },
+    {
+      "id": "S00-T36-03",
+      "pages": [
+        36,
+        37
+      ],
+      "locator": "p36 lower-right dashed EGR panels; p37 7/37,8/17,C132",
+      "finding": "EGR optional dashed branches EZK14 to amplifier ground region, EZK15 GN-R to 8/17:1, EZK22 Y-SB through C132:3 to intermediate connector1 and 7/37 sensor-side SB; connector2 BN to 31/33. P37 corroborates colors. P36 no exact market qualifier beyond optional EGR drawing; not all turbo and not FB default.",
+      "disposition": "OPEN_FITMENT_RETAINED",
+      "ledger": [
+        "P036-D05"
+      ]
+    },
+    {
+      "id": "S00-T36-04",
+      "pages": [
+        36,
+        37
+      ],
+      "locator": "p36 lower-left C156,7/25,C132,7/24; p37 C156 and 7/24 panels; p36 ECU column",
+      "finding": "CPS C156:1 R→EZK10, :2 BL→EZK23, :3 SB→EZK11; knock C132:6 GN→EZK13 and :7 SB→EZK12; distinct internal return symbols and shield depiction. EZK1 Y-R to A6, A4 supply and A8 SB to 31/2. Four ECU crosslinks match p34 endpoints. Do not infer electrical polarity, actual signal type or protocol.",
+      "disposition": "CORROBORATED_EXISTING",
+      "ledger": [
+        "P036-D01",
+        "P037-D01",
+        "P034-D01",
+        "P034-D05"
+      ]
+    },
+    {
+      "id": "S00-TC-01",
+      "pages": [
+        24,
+        36
+      ],
+      "locator": "full schematic terminal columns",
+      "finding": "p24 35 cavity records, 29 drawn; not drawn 3,16,26,27,31,32. p36 25 cavity records, 19 drawn; not drawn 9,18,19,21,24,25. Functional groups 9 and 11 respectively. These match existing record inventories, not independent segment exhaustiveness or fitted ECU pin map.",
+      "disposition": "INVENTORY_CORROBORATED",
+      "ledger": [
+        "P024-D01",
+        "P036-D01"
+      ]
+    }
+  ],
+  "outcome": {
+    "source_page_changes": 0,
+    "ledger_changes": 0,
+    "approval_changes": 0,
+    "findings": 11,
+    "scope": "All four records TURBO_COMPARISON_ONLY; target profile differences preserved",
+    "status": "TARGETED_REVIEW_RECORDED_CAPTURE_OPEN",
+    "reason": "No new unequivocal electrical topology correction found in this targeted pass; unresolved terminal, source-segment coverage and fitment items retained. Do not repeatedly reread identical evidence to force closure."
+  },
+  "remaining": [
+    "S00 sequence and capture status reconciliation; p46–69 remaining explicitly open comparison/common body records.",
+    "S50 atomic conductor graph and S60 independent visual audit not accomplished here.",
+    "S30 current regression candidate evidence review separate; no candidates waived."
+  ],
+  "safety": {
+    "topology_approved": false,
+    "vehicle_connection_approved": false,
+    "runtime_changes": false
+  }
+}
