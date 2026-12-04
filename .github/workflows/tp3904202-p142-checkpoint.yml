@@ -14,7 +14,7 @@ jobs:
           ref: ${{ github.sha }}
           fetch-depth: 0
       - run: |
-          test "$(git rev-parse HEAD^)" = 9c79cb0fa520b9b4ce7608f5912c5f431ee487fe
+          test "$(git rev-parse HEAD^)" = 1ff3752b42ba90d41bb98b3c0cf0b0abd847a67d
           test "$(git rev-parse HEAD:research/tp3904202/review_gate.py)" = bd6662a6b9981314161321bb96382b3c562e2af2
           test "$(git rev-parse HEAD:research/tp3904202/deferred_review.json)" = 791119ec51373d0eb4310e0391c10cb3ef0633b9
           test "$(git rev-parse HEAD:research/tp3904202/pages/p142.json)" = bc1c3b0fbab26febf856ed62819ae0b0b4b34f79
@@ -51,13 +51,23 @@ jobs:
               path=root/'pages'/f'p{n:03d}.json'
               old=json.loads(path.read_text())
               o=copy.deepcopy(old)
-              arr=o.setdefault('deferred_reaudit',[])
+              hist=o.setdefault('deferred_reaudit',[])
+              if isinstance(hist,dict):
+                  assert n==95 and isinstance(hist.get('later_findings'),list)
+                  arr=hist['later_findings']
+                  prior=old['deferred_reaudit']['later_findings']
+              else:
+                  assert isinstance(hist,list)
+                  arr=hist
+                  prior=old.get('deferred_reaudit',[])
               assert not any(x.get('source_revision')==p['record_id'] for x in arr)
               arr.extend(dict(id=x['id'],source_page=142,source_revision=p['record_id'],outcome=x['outcome'],finding=x['rationale'],evidence_locator=x['evidence_locator']) for x in xs)
               o['record_id']=re.sub(r'R(\d+)$',lambda m:'R'+str(int(m[1])+1),o['record_id'])
               assert o['record_id']!=old['record_id']
               assert {k:v for k,v in old.items() if k not in ('record_id','deferred_reaudit')}=={k:v for k,v in o.items() if k not in ('record_id','deferred_reaudit')}
-              assert arr[:len(old.get('deferred_reaudit',[]))]==old.get('deferred_reaudit',[])
+              assert arr[:len(prior)]==prior
+              if isinstance(hist,dict):
+                  assert {k:v for k,v in hist.items() if k!='later_findings'}=={k:v for k,v in old['deferred_reaudit'].items() if k!='later_findings'}
               path.write_text(json.dumps(o,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
           changed=set(subprocess.check_output(['git','diff','--name-only'],text=True).splitlines())
           assert changed=={str(root/'pages'/f'p{n:03d}.json') for n in origins}
@@ -71,7 +81,7 @@ jobs:
               if x['outcome']!='NO_NEW_EVIDENCE':
                   path=root/'pages'/f"p{e['origin_page']:03d}.json"
                   o=json.loads(subprocess.check_output(['git','show',c+':'+str(path)]))
-                  assert any(y['id']==x['id'] and y['source_revision']==p['record_id'] and y['outcome']==r['outcome'] and y['finding']==r['rationale'] and y['evidence_locator']==r['evidence_locator'] for y in o['deferred_reaudit'])
+                  assert any(y['id']==x['id'] and y['source_revision']==p['record_id'] and y['outcome']==r['outcome'] and y['finding']==r['rationale'] and y['evidence_locator']==r['evidence_locator'] for y in (o['deferred_reaudit']['later_findings'] if isinstance(o['deferred_reaudit'],dict) else o['deferred_reaudit']))
                   r['origin_review_commit']=c
               e['reviews'].append(r)
           after['entries'].extend([
