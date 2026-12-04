@@ -1,0 +1,290 @@
+{
+  "schema_version": 2,
+  "record_id": "TP3904202-P136-R0",
+  "document": {
+    "id": "TP3904202",
+    "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
+    "printed_page": 136,
+    "pdf_page_1_based": 138
+  },
+  "runtime_changes": false,
+  "vehicle_connection_approved": false,
+  "next": {
+    "printed_page": 137
+  },
+  "status": {
+    "image": "CONFIRMED",
+    "scope": "POWER_WINDOW_LIFTS_SCHEMATIC",
+    "page_capture_closed": false,
+    "page_audit_complete": false,
+    "topology_approved": false,
+    "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
+    "audit_limit": "Original page and regional enlarged images inspected; sequential review, independent exhaustive segment audit, original Python gate and actual fitted electrical verification pending. Not a final checkpoint."
+  },
+  "topic": "Power window lifts",
+  "source_locator": "Original 33,042,916 bytes, 173 pages, SHA-256 verified; printed136/PDF138/fitz137. Full 2.5x and overlapping 5x upper, center, lower, relay crops directly inspected.",
+  "source_condition": "Ignition ON, all power window switches in NEUTRAL",
+  "components": [
+    "1/1",
+    "15/1",
+    "15/2",
+    "3/1",
+    "2/6",
+    "11/9",
+    "11/10",
+    "11/8",
+    "11/23",
+    "31/31",
+    "31/10",
+    "3/28",
+    "3/29",
+    "C144",
+    "C143",
+    "C3",
+    "C1",
+    "C150",
+    "C149",
+    "3/18",
+    "3/16",
+    "3/22",
+    "3/17",
+    "3/15",
+    "3/19",
+    "3/20",
+    "3/21",
+    "C84",
+    "C85",
+    "C86",
+    "C87",
+    "6/9",
+    "6/10",
+    "6/11",
+    "6/12"
+  ],
+  "observations": [
+    {
+      "id": "P136-O01",
+      "finding": "1/1 battery negative ground pictogram, positive R to15/1, two separate R leads to 3/1:30 and R to15/2. No port numerals on either distribution rail here."
+    },
+    {
+      "id": "P136-O02",
+      "finding": "3/1:15I BL-Y to common supply-side F9/F10 region; F9 opposite side BL-GN to2/6:2/86. F10 other side not traced to a load here. F9 upper printed4, lower1 candidate; F10 lower1. Supply tap is not two fuses in series."
+    },
+    {
+      "id": "P136-O03",
+      "finding": "2/6 raw DIN mapping 1=30 R from15/2;2=86 BL-GN from11/9;4=85 SB to31/31;5=87 Y-R to11/8;3=87a R-SB to11/23 then arrow3/28,3/29. Changeover depicted with energized window path; red trace on 87a/F23 branch is not proof of simultaneous contact closure or measured voltage. No timing or fitted relay internals."
+    },
+    {
+      "id": "P136-O04",
+      "finding": "F8 lower two outputs Y-R to C144:20 and C143:24, printed lower labels1/2 candidate respectively. F23 downstream arrow to seat heater switches3/28,3/29; no individual heater branches here. 31/31 SB and separate C144:21 SB line meet 31/10; circled splice on driver return retained separately."
+    },
+    {
+      "id": "P136-O05",
+      "finding": "Driver switch bank: 3/18 RR,3/16 RL,3/22 REAR,3/17 FR,3/15 FL. Common Y-R rail and SB return junctions. 3/22 shown closed 1–2 Y-R→P to C144:19, branching at circled splice to C1:53 and C3:53. Not an isolation of the master rear control pair; no claim every mechanical state independently verified."
+    },
+    {
+      "id": "P136-O06",
+      "finding": "FL3/15:3 and5 SB,4 Y-R;1 SB and2 R to C84:1/2 to6/9. RR3/18 and RL3/16 input5 and3 SB,4 Y-R; RR output2 Y,1 BN; RL2 GR,1 GN. FR3/17 input3/5 SB,4 Y-R; output1 BL,2 R. Neutral contact strokes appear to connect output pairs to ground inputs, while supply4 is not engaged. Exact movement direction and transfer timing absent."
+    },
+    {
+      "id": "P136-O07",
+      "finding": "Passenger FR3/17:1 BL→C144:22→C143:22→3/20:3; :2 R→C144:23→C143:23 with GR-R onward to3/20:5. C143:24 Y-R to3/20:4. 3/20 output2 R→C86:2 candidate; output1 SB→C86:1 candidate→6/11. C86 numerals faint; confirm p137 before treating exact cavity assignment as final."
+    },
+    {
+      "id": "P136-O08",
+      "finding": "RL3/16:2 GR→C144:18→C1:51→C150:7 with R onward→3/19:5. :1 GN→C144:17→C1:50→C150:6 with BN onward→3/19:3. P from3/22→C144:19→C1:53→C150:5→3/19:4. 3/19 output1 SB and2 R-SB→C85:1/2→6/10."
+    },
+    {
+      "id": "P136-O09",
+      "finding": "RR3/18:2 Y→C144:16→C3:51 with GR onward→C149:7 with R onward→3/21:5. :1 BN→C144:15→C3:50 with GN onward→C149:6 with BN onward→3/21:3. P from3/22→C144:19→C3:53→C149:5→3/21:4. 3/21 output1 SB and2 R-SB→C87:1/2→6/12."
+    },
+    {
+      "id": "P136-O10",
+      "finding": "The remote door switches are cascaded polarity reversing control candidates; neutral 3/19 and3/21 diagram connects3–1 and5–2; 3/20 same neutral relationship with motor 1/2 drawn in opposite vertical order. Motor leads are not permanent chassis ground just because SB is printed. No motor polarity-to-up/down or conflicting command/contact overlap truth table established."
+    }
+  ],
+  "terminal_labels": {
+    "2/6": {
+      "1": "30 R",
+      "2": "86 BL-GN",
+      "3": "87a R-SB",
+      "4": "85 SB",
+      "5": "87 Y-R"
+    },
+    "3/1": {
+      "30": [
+        "R",
+        "R"
+      ],
+      "15I": "BL-Y"
+    },
+    "C144": {
+      "15": "BN",
+      "16": "Y",
+      "17": "GN",
+      "18": "GR",
+      "19": "P",
+      "20": "Y-R",
+      "21": "SB",
+      "22": "BL",
+      "23": "R"
+    },
+    "C143": {
+      "22": "BL",
+      "23": [
+        "R",
+        "GR-R"
+      ],
+      "24": "Y-R"
+    },
+    "C1": {
+      "50": "GN",
+      "51": "GR",
+      "53": "P"
+    },
+    "C3": {
+      "50": [
+        "BN",
+        "GN"
+      ],
+      "51": [
+        "Y",
+        "GR"
+      ],
+      "53": "P"
+    },
+    "C150": {
+      "5": "P",
+      "6": [
+        "GN",
+        "BN"
+      ],
+      "7": [
+        "GR",
+        "R"
+      ]
+    },
+    "C149": {
+      "5": "P",
+      "6": [
+        "GN",
+        "BN"
+      ],
+      "7": [
+        "GR",
+        "R"
+      ]
+    },
+    "3/15": {
+      "1": "SB",
+      "2": "R",
+      "3": "SB",
+      "4": "Y-R",
+      "5": "SB"
+    },
+    "3/16": {
+      "1": "GN",
+      "2": "GR",
+      "3": "SB",
+      "4": "Y-R",
+      "5": "SB"
+    },
+    "3/17": {
+      "1": "BL",
+      "2": "R",
+      "3": "SB",
+      "4": "Y-R",
+      "5": "SB"
+    },
+    "3/18": {
+      "1": "BN",
+      "2": "Y",
+      "3": "SB",
+      "4": "Y-R",
+      "5": "SB"
+    },
+    "3/22": {
+      "1": "Y-R",
+      "2": "P"
+    },
+    "3/19": {
+      "1": "SB",
+      "2": "R-SB",
+      "3": "BN",
+      "4": "P",
+      "5": "R"
+    },
+    "3/20": {
+      "1": "SB",
+      "2": "R",
+      "3": "BL",
+      "4": "Y-R",
+      "5": "GR-R"
+    },
+    "3/21": {
+      "1": "SB",
+      "2": "R-SB",
+      "3": "BN",
+      "4": "P",
+      "5": "R"
+    },
+    "C84": {
+      "1": "SB",
+      "2": "R"
+    },
+    "C85": {
+      "1": "SB",
+      "2": "R-SB"
+    },
+    "C86": {
+      "1": "SB (candidate)",
+      "2": "R (candidate)"
+    },
+    "C87": {
+      "1": "SB",
+      "2": "R-SB"
+    }
+  },
+  "cross_references": [
+    {
+      "page": 4,
+      "finding": "p4 existing R37 already records 2/6 relay outputs/inputs and p136 reference; actual p136 confirms DIN and separate F8/F23 path, F9/F10 supply-side connection. p4 lists F8 30 A, F9 15 A, F10 30 A, F23 25 A as document nominal ratings only."
+    },
+    {
+      "page": 5,
+      "finding": "F8 power windows and F9 bypass relay 15I listed; p136 shows actual dedicated depicted paths rather than load association alone."
+    },
+    {
+      "page": 6,
+      "finding": "15I BL-Y and two30 R corroborated; p103 physical BL-R discrepancy remains."
+    },
+    {
+      "page": 7,
+      "finding": "Slot J 2/6 overload relay corroborated functionally; physical socket and fitted contact behavior not proven."
+    },
+    {
+      "page": 18,
+      "finding": "C144 15–23, C143 22–24, C149/C150 5–7 exact listed door-side colors correspond; p136 adds explicit through paths and C143:23 R/GR-R transition, not table correction."
+    },
+    {
+      "page": 21,
+      "finding": "31/10 windows and bypass relay allocation corroborated; main LH pump shares documented reference not necessarily conductor/impedance."
+    }
+  ],
+  "diagnostic_implications": [
+    "Window relay feed, F8 downstream, driver-bank ground, rear enable and each differential motor pair form distinct fault isolation boundaries. A simultaneous four-window loss suggests shared feed/return candidates, not proof of relay failure.",
+    "Rear enable removal affects local rear supply4; master rear output pairs remain independently wired in diagram. No forced switching or actuator test authorized.",
+    "Monitor motor differential voltage only after rated isolated bidirectional inductive/transient front end and fault assessment; no direct ECU logic-level connection or SB permanent-ground assumption. No measured voltage/current, stall detection threshold or vehicle hookup."
+  ],
+  "unresolved_items": [
+    "Candidate P136-D01 relay 2/6 state/transition and F8/F9/F10/F23 socket tap labels, 87a red trace vs changeover contact, actual part and ratings; p137/p148 follow-up and bench/vehicle confirmation.",
+    "Candidate P136-D02 C86 faint numerals, all connector faces, color transitions and actual fitment; p137 physical drawings.",
+    "Candidate P136-D03 switch neutral vs pressed/contact overlap, rear enable/local versus master behavior, motor polarity/direction, simultaneous commands, inductive/current/ground drop; p137 and independent bench evidence."
+  ],
+  "sequential_review_disposition": {
+    "base_commit": "998d2b1ff8c4bcb50c0edbf2646f793005985ca2",
+    "status": "PENDING_ORIGINAL_GATE_AND_REAUDIT",
+    "canonical_ledger_changed": false,
+    "origin_pages_changed": false
+  }
+}
