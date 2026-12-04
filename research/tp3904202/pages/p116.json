@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "record_id": "TP3904202-P116-R3",
+  "record_id": "TP3904202-P116-R4",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -387,6 +387,30 @@
       "outcome": "PARTIAL_EVIDENCE",
       "finding": "Physical E:1 VO-W and 2/8 pin6 VO-W add AW-specific conditioned speed destination candidate to p130 E→6/G. p114 E1/E2 discrepancy not globally resolved; no raw D1/D2, sender, waveform, threshold, option fitment or actual cavity confirmation. P131-E BN and F optional path corroborate switch locator only.",
       "evidence_locator": "printed p131 P131-A,B"
+    },
+    {
+      "id": "P116-D01",
+      "source_page": 134,
+      "source_revision": "TP3904202-P134-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "P134-N04 independently corroborates 7/33 two-wire raw path and newly explicit ABS4/16:7/9 parallel input. No part rating, waveform or calibration.",
+      "evidence_locator": "printed p134 / PDF136, P134-N04 independently corroborates 7/33 two-wire raw path and newly explicit ABS4/16"
+    },
+    {
+      "id": "P116-D02",
+      "source_page": 134,
+      "source_revision": "TP3904202-P134-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "P134-N04 confirms both raw leads branch to ABS; do not treat D2 as chassis ground or infer internal S− passive. Any observer must preserve both consumers' operation; no loading threshold verified.",
+      "evidence_locator": "printed p134 / PDF136, P134-N04 confirms both raw leads branch to ABS; do not treat D2 as chassis ground or infer internal S− passive. Any observer must preserve both consumers' operation; no loading threshold verified."
+    },
+    {
+      "id": "P116-D03",
+      "source_page": 134,
+      "source_revision": "TP3904202-P134-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "P134-N04/N07 gives C1:11 BN-W→C155:5→ABS9 and C1:12 GN-W→C155:6→ABS7, same pair to D2/D1. Connector1 BN transition and connector2 GN-W retained. 31/6 separate ECU returns, no sensor ground assignment.",
+      "evidence_locator": "printed p134 / PDF136, P134-N04/N07 gives C1"
     }
   ]
 }
