@@ -1,0 +1,1689 @@
+{
+  "schema_version": 1,
+  "stage_id": "S00",
+  "batch_id": "S00-B02",
+  "baseline_sha": "500393ed4307a6fd0d50675f37cd279e267768ee",
+  "evidence": {
+    "job_id": 145145532723,
+    "log_url": "https://github.com/t84jh4jr8r-maker/LH2.4-Volvo-Diagnostic-tool/actions/runs/47363080953/job/145145532723",
+    "artifact_url": "https://github.com/t84jh4jr8r-maker/LH2.4-Volvo-Diagnostic-tool/actions/runs/47363080953/artifacts/15854298505",
+    "source_pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
+    "package_sha256": {
+      "preflight_py": "c0a6cd6f6eb4c1b17702d82946c6ddc2854256449dd423adc947101baa09d2f1",
+      "collect_queue_py": "d5b90642fc90a827da8a185cc4d1b3a7cc41f90be4ca7950f880224c173a622f"
+    },
+    "script_checks": "PASS",
+    "all_pdf_locators_match": true
+  },
+  "metadata_categories": {
+    "excluded": [
+      15,
+      26,
+      27,
+      38,
+      39,
+      44,
+      45
+    ],
+    "capture_closed_audit_open": [
+      4,
+      23,
+      25,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      35,
+      37,
+      40,
+      41,
+      42,
+      43,
+      47,
+      49,
+      51
+    ],
+    "capture_explicitly_open": [
+      22,
+      24,
+      34,
+      36,
+      46,
+      48,
+      50,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69
+    ],
+    "legacy_missing_capture_field_audit_true": [
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ]
+  },
+  "rows": [
+    {
+      "page": 1,
+      "revision": "TP3904202-P001-R26",
+      "topic": null,
+      "scope": null,
+      "target": "UNVERIFIED",
+      "capture": null,
+      "audit": true,
+      "next": {
+        "printed_page": 2,
+        "action": "Audit diagram legend, separate wire identity from electrical state."
+      },
+      "excluded": null,
+      "ledger_ids": [
+        "P001-D01",
+        "P001-D02",
+        "P001-D03"
+      ],
+      "unresolved_count": 3,
+      "pending": 0,
+      "s00_classification": "legacy_missing_capture_field_audit_true",
+      "disposition_limit": "Metadata classification only; original flags, source records and review history preserved. Not evidence of completed independent audit."
+    },
+    {
+      "page": 2,
+      "revision": "TP3904202-P002-R19",
+      "topic": "Diagram interpretation",
+      "scope": null,
+      "target": "UNVERIFIED",
+      "capture": null,
+      "audit": true,
+      "next": {
+        "printed_page": 3
+      },
+      "excluded": null,
+      "ledger_ids": [
+        "P002-D01",
+        "P002-D02",
+        "P002-D03"
+      ],
+      "unresolved_count": 3,
+      "pending": 1,
+      "s00_classification": "legacy_missing_capture_field_audit_true",
+      "disposition_limit": "Metadata classification only; original flags, source records and review history preserved. Not evidence of completed independent audit."
+    },
+    {
+      "page": 3,
+      "revision": "TP3904202-P003-R28",
+      "topic": "Component identification and physical installation drawings",
+      "scope": null,
+      "target": "UNVERIFIED",
+      "capture": null,
+      "audit": true,
+      "next": {
+        "printed_page": 4
+      },
+      "excluded": null,
+      "ledger_ids": [
+        "P003-D01",
+        "P003-D02",
+        "P003-D03"
+      ],
+      "unresolved_count": 3,
+      "pending": 3,
+      "s00_classification": "legacy_missing_capture_field_audit_true",
+      "disposition_limit": "Metadata classification only; original flags, source records and review history preserved. Not evidence of completed independent audit."
+    },
+    {
+      "page": 4,
+      "revision": "TP3904202-P004-R48",
+      "topic": "Electrical distribution unit and fuses",
+      "scope": "Owner authorized sequential advance with explicit deferred annotations; incomplete verification remains.",
+      "target": "UNVERIFIED",
+      "capture": true,
+      "audit": false,
+      "next": {
+        "printed_page": 9,
+        "action": "Audit C1 connector; p5–8 already registered."
+      },
+      "excluded": null,
+      "ledger_ids": [
+        "P004-D01",
+        "P004-D02",
+        "P004-D03",
+        "P004-D04",
+        "P004-D05",
+        "P004-D06"
+      ],
+      "unresolved_count": 6,
+      "pending": 3,
+      "s00_classification": "capture_closed_audit_open",
+      "disposition_limit": "Metadata classification only; original flags, source records and review history preserved. Not evidence of completed independent audit."
+    },
+    {
+      "page": 5,
+      "revision": "TP3904202-P005-R101",
+      "topic": "Fuses: functional allocation",
+      "scope": "complete functional table transcription, not circuit continuity or installed fitment verification",
+      "target": "UNVERIFIED",
+      "capture": null,
+      "audit": true,
+      "next": {
+        "printed_page": 6
+      },
+      "excluded": null,
+      "ledger_ids": [
+        "P005-D01",
+        "P005-D02",
+        "P005-D03"
+      ],
+      "unresolved_count": 3,
+      "pending": 9,
+      "s00_classification": "legacy_missing_capture_field_audit_true",
+      "disposition_limit": "Metadata classification only; original flags, source records and review history preserved. Not evidence of completed independent audit."
+    },
+    {
+      "page": 6,
+      "revision": "TP3904202-P006-R72",
+      "topic": "Ignition lock and engine bay relay location",
+      "scope": "page-local connector drawing, switch static state table, all six location callouts; target actual fitment and dynamic behavior not verified",
+      "target": "UNVERIFIED",
+      "capture": null,
+      "audit": true,
+      "next": {
+        "printed_page": 7
+      },
+      "excluded": null,
+      "ledger_ids": [
+        "P006-D01",
+        "P006-D02",
+        "P006-D03",
+        "P006-D04",
+        "P006-D05"
+      ],
+      "unresolved_count": 4,
+      "pending": 10,
+      "s00_classification": "legacy_missing_capture_field_audit_true",
+      "disposition_limit": "Metadata classification only; original flags, source records and review history preserved. Not evidence of completed independent audit."
+    },
+    {
+      "page": 7,
+      "revision": "TP3904202-P007-R57",
+      "topic": "Location of relays in electrical distribution unit",
+      "scope": "all 18 illustrated and listed slots, including four with no assignment; no internal contact topology inferred",
+      "target": "UNVERIFIED",
+      "capture": null,
+      "audit": true,
+      "next": {
+        "printed_page": 8
+      },
+      "excluded": null,
+      "ledger_ids": [
+        "P007-D01",
+        "P007-D02",
+        "P007-D03",
+        "P007-D04",
+        "P007-D05",
+        "P007-D06"
+      ],
+      "unresolved_count": 4,
+      "pending": 9,
+      "s00_classification": "legacy_missing_capture_field_audit_true",
+      "disposition_limit": "Metadata classification only; original flags, source records and review history preserved. Not evidence of completed independent audit."
+    },
+    {
+      "page": 8,
+      "revision": "TP3904202-P008-R59",
+      "topic": "Wiring harnesses: main cable routing",
+      "scope": "all 25 legend callouts and approximate illustrated physical routing regions; no electrical edges extracted",
+      "target": "UNVERIFIED",
+      "capture": null,
+      "audit": true,
+      "next": {
+        "printed_page": 9,
+        "action": "Transcribe connector C1 53-pin table including empty slots, alternatives and wire colors."
+      },
+      "excluded": null,
+      "ledger_ids": [
+        "P008-D01",
+        "P008-D02",
+        "P008-D03",
+        "P008-D04"
+      ],
+      "unresolved_count": 4,
+      "pending": 12,
+      "s00_classification": "legacy_missing_capture_field_audit_true",
+      "disposition_limit": "Metadata classification only; original flags, source records and review history preserved. Not evidence of completed independent audit."
+    },
+    {
+      "page": 9,
+      "revision": "TP3904202-P009-R59",
+      "topic": "Connector at left A-post (bottom rail harness)",
+      "scope": "All 53 printed table rows and cavity numbering illustration; no installed continuity or signal assignment beyond printed text",
+      "target": "UNVERIFIED",
+      "capture": null,
+      "audit": true,
+      "next": {
+        "printed_page": 10
+      },
+      "excluded": null,
+      "ledger_ids": [
+        "P009-D01",
+        "P009-D02",
+        "P009-D03",
+        "P009-D04",
+        "P009-D05",
+        "P009-D06",
+        "P009-D07",
+        "P009-D08"
+      ],
+      "unresolved_count": 3,
+      "pending": 14,
+      "s00_classification": "legacy_missing_capture_field_audit_true",
+      "disposition_limit": "Metadata classification only; original flags, source records and review history preserved. Not evidence of completed independent audit."
+    },
+    {
+      "page": 10,
+      "revision": "TP3904202-P010-R17",
+      "topic": "Connector at left A-post (wheel housing harness), B230F REX-I",
+      "scope": "Visual row transcription; comparison only; no target pin mapping",
+      "target": "EXCLUDED_REX_I_PROFILE",
+      "capture": null,
+      "audit": true,
+      "next": {
+        "printed_page": 11
+      },
+      "excluded": null,
+      "ledger_ids": [
+        "P010-D01"
+      ],
+      "unresolved_count": 2,
+      "pending": 9,
+      "s00_classification": "legacy_missing_capture_field_audit_true",
+      "disposition_limit": "Metadata classification only; original flags, source records and review history preserved. Not evidence of completed independent audit."
+    },
+    {
+      "page": 11,
+      "revision": "TP3904202-P011-R44",
+      "topic": "C2 connector EZK and D24/D24TIC profiles",
+      "scope": "53 table rows per profile, 106 total; document transcription with ambiguous printed color field preserved; no target runtime pinmap",
+      "target": "UNVERIFIED",
+      "capture": null,
+      "audit": true,
+      "next": {
+        "printed_page": 12
+      },
+      "excluded": null,
+      "ledger_ids": [
+        "P011-D01",
+        "P011-D02",
+        "P011-D03",
+        "P011-D04",
+        "P011-D05",
+        "P011-D06",
+        "P011-D07",
+        "P075-C-D01",
+        "P075-C-D02"
+      ],
+      "unresolved_count": 6,
+      "pending": 14,
+      "s00_classification": "legacy_missing_capture_field_audit_true",
+      "disposition_limit": "Metadata classification only; original flags, source records and review history preserved. Not evidence of completed independent audit."
+    },
+    {
+      "page": 12,
+      "revision": "TP3904202-P012-R39",
+      "topic": "C3 right A-post petrol profiles",
+      "scope": "53 rows and conditional labels transcribed; shared color labels repeated for readability, not separate physical wires; no fitted pinmap approval",
+      "target": "UNVERIFIED",
+      "capture": null,
+      "audit": true,
+      "next": {
+        "printed_page": 13
+      },
+      "excluded": null,
+      "ledger_ids": [
+        "P012-D01",
+        "P012-D02",
+        "P012-D03",
+        "P012-D04",
+        "P012-D05",
+        "P012-D06",
+        "P075-A-D01"
+      ],
+      "unresolved_count": 4,
+      "pending": 26,
+      "s00_classification": "legacy_missing_capture_field_audit_true",
+      "disposition_limit": "Metadata classification only; original flags, source records and review history preserved. Not evidence of completed independent audit."
+    },
+    {
+      "page": 13,
+      "revision": "TP3904202-P013-R0",
+      "topic": "C3 diesel page: upper diesel profile excluded; lower sill-harness comparison retained",
+      "scope": "SCOPED_CAPTURE",
+      "target": "UNVERIFIED",
+      "capture": null,
+      "audit": true,
+      "next": {
+        "printed_page": 14
+      },
+      "excluded": [
+        {
+          "pins": [
+            1,
+            25
+          ],
+          "reason": "D24/D24TIC only",
+          "status": "SKIPPED_BY_OWNER_SCOPE"
+        }
+      ],
+      "ledger_ids": [],
+      "unresolved_count": 0,
+      "pending": 0,
+      "s00_classification": "legacy_missing_capture_field_audit_true",
+      "disposition_limit": "Metadata classification only; original flags, source records and review history preserved. Not evidence of completed independent audit."
+    },
+    {
+      "page": 14,
+      "revision": "TP3904202-P014-R15",
+      "topic": "Left suspension tower C50/C51/C132, naturally aspirated EZK and turbo",
+      "scope": "Scoped table capture; ambiguity preserved; no target topology approval",
+      "target": "UNVERIFIED",
+      "capture": null,
+      "audit": true,
+      "next": {
+        "printed_page": 15
+      },
+      "excluded": null,
+      "ledger_ids": [
+        "P014-D01",
+        "P014-D02",
+        "P014-D03",
+        "P014-D04",
+        "P014-D05",
+        "P014-D06",
+        "P075-C-D03"
+      ],
+      "unresolved_count": 6,
+      "pending": 22,
+      "s00_classification": "legacy_missing_capture_field_audit_true",
+      "disposition_limit": "Metadata classification only; original flags, source records and review history preserved. Not evidence of completed independent audit."
+    },
+    {
+      "page": 15,
+      "revision": "TP3904202-P015-R0",
+      "topic": "Left suspension tower REX-I and D24/D24TIC",
+      "scope": "SKIPPED_BY_OWNER_SCOPE",
+      "target": "EXCLUDED",
+      "capture": null,
+      "audit": false,
+      "next": {
+        "printed_page": 16
+      },
+      "excluded": [
+        "B230F REX-I C50/C51",
+        "D24/D24TIC C51/C117"
+      ],
+      "ledger_ids": [],
+      "unresolved_count": 0,
+      "pending": 0,
+      "s00_classification": "excluded",
+      "disposition_limit": "Metadata classification only; original flags, source records and review history preserved. Not evidence of completed independent audit."
+    },
+    {
+      "page": 16,
+      "revision": "TP3904202-P016-R9",
+      "topic": "Right suspension tower connectors",
+      "scope": "SCOPED_TABLE_CAPTURE",
+      "target": "UNVERIFIED",
+      "capture": null,
+      "audit": true,
+      "next": {
+        "printed_page": 17
+      },
+      "excluded": [
+        "B230F REX-I column: C54, C55, C137, C154 (1-pin)"
+      ],
+      "ledger_ids": [
+        "P016-D01",
+        "P016-D02"
+      ],
+      "unresolved_count": 4,
+      "pending": 21,
+      "s00_classification": "legacy_missing_capture_field_audit_true",
+      "disposition_limit": "Metadata classification only; original flags, source records and review history preserved. Not evidence of completed independent audit."
+    },
+    {
+      "page": 17,
+      "revision": "TP3904202-P017-R9",
+      "topic": "Right suspension tower connectors",
+      "scope": "SCOPED_TABLE_CAPTURE",
+      "target": "UNVERIFIED",
+      "capture": null,
+      "audit": true,
+      "next": {
+        "printed_page": 18
+      },
+      "excluded": [],
+      "ledger_ids": [
+        "P017-D01",
+        "P017-D02",
+        "P017-D03"
+      ],
+      "unresolved_count": 4,
+      "pending": 29,
+      "s00_classification": "legacy_missing_capture_field_audit_true",
+      "disposition_limit": "Metadata classification only; original flags, source records and review history preserved. Not evidence of completed independent audit."
+    },
+    {
+      "page": 18,
+      "revision": "TP3904202-P018-R20",
+      "topic": "Door connectors",
+      "scope": "SCOPED_CAPTURE",
+      "target": "UNVERIFIED",
+      "capture": null,
+      "audit": true,
+      "next": {
+        "printed_page": 19
+      },
+      "excluded": null,
+      "ledger_ids": [
+        "P018-D01",
+        "P018-D02"
+      ],
+      "unresolved_count": 2,
+      "pending": 15,
+      "s00_classification": "legacy_missing_capture_field_audit_true",
+      "disposition_limit": "Metadata classification only; original flags, source records and review history preserved. Not evidence of completed independent audit."
+    },
+    {
+      "page": 19,
+      "revision": "TP3904202-P019-R37",
+      "topic": "Connectors C7, C9, C22",
+      "scope": "SCOPED_CAPTURE",
+      "target": "UNVERIFIED",
+      "capture": null,
+      "audit": true,
+      "next": {
+        "printed_page": 20
+      },
+      "excluded": null,
+      "ledger_ids": [
+        "P019-D01",
+        "P019-D02",
+        "P019-D03"
+      ],
+      "unresolved_count": 3,
+      "pending": 21,
+      "s00_classification": "legacy_missing_capture_field_audit_true",
+      "disposition_limit": "Metadata classification only; original flags, source records and review history preserved. Not evidence of completed independent audit."
+    },
+    {
+      "page": 20,
+      "revision": "TP3904202-P020-R47",
+      "topic": "Ground connections",
+      "scope": "SCOPED_CAPTURE",
+      "target": "UNVERIFIED",
+      "capture": null,
+      "audit": true,
+      "next": {
+        "printed_page": 21
+      },
+      "excluded": null,
+      "ledger_ids": [
+        "P020-D01",
+        "P020-D02",
+        "P020-D03",
+        "P020-D04"
+      ],
+      "unresolved_count": 4,
+      "pending": 33,
+      "s00_classification": "legacy_missing_capture_field_audit_true",
+      "disposition_limit": "Metadata classification only; original flags, source records and review history preserved. Not evidence of completed independent audit."
+    },
+    {
+      "page": 21,
+      "revision": "TP3904202-P021-R87",
+      "topic": "Ground connections",
+      "scope": "SCOPED_CAPTURE",
+      "target": "UNVERIFIED",
+      "capture": null,
+      "audit": true,
+      "next": {
+        "printed_page": 22
+      },
+      "excluded": null,
+      "ledger_ids": [
+        "P021-D01",
+        "P021-D02",
+        "P021-D03"
+      ],
+      "unresolved_count": 4,
+      "pending": 32,
+      "s00_classification": "legacy_missing_capture_field_audit_true",
+      "disposition_limit": "Metadata classification only; original flags, source records and review history preserved. Not evidence of completed independent audit."
+    },
+    {
+      "page": 22,
+      "revision": "TP3904202-P022-R25",
+      "topic": "LH-jetronic 2.4 multipoint fuel injection system (B200F/G, B230F/FB/FD/G)",
+      "scope": "All visible functional regions and 35 ECU cavity records inventoried; traces are document observations, not release netlist.",
+      "target": "UNVERIFIED",
+      "capture": false,
+      "audit": false,
+      "next": {
+        "printed_page": 23
+      },
+      "excluded": null,
+      "ledger_ids": [
+        "P022-D01",
+        "P022-D02",
+        "P022-D03",
+        "P022-D04",
+        "P022-D05",
+        "P022-D06",
+        "P022-D07",
+        "P022-D08"
+      ],
+      "unresolved_count": 4,
+      "pending": 59,
+      "s00_classification": "capture_explicitly_open",
+      "disposition_limit": "Metadata classification only; original flags, source records and review history preserved. Not evidence of completed independent audit."
+    },
+    {
+      "page": 23,
+      "revision": "TP3904202-P023-R2",
+      "topic": "Physical illustration adjacent to p22 LH2.4 schematic",
+      "scope": "Title/content conflict. Regina-specific research excluded; retain only physical/color observations corroborating in-scope p22 identifiers. No independent system attribution or netlist approval.",
+      "target": "UNVERIFIED",
+      "capture": true,
+      "audit": false,
+      "next": {
+        "printed_page": 24
+      },
+      "excluded": null,
+      "ledger_ids": [
+        "P023-D01",
+        "P023-D02"
+      ],
+      "unresolved_count": 4,
+      "pending": 56,
+      "s00_classification": "capture_closed_audit_open",
+      "disposition_limit": "Metadata classification only; original flags, source records and review history preserved. Not evidence of completed independent audit."
+    },
+    {
+      "page": 24,
+      "revision": "TP3904202-P024-R8",
+      "topic": "LH-jetronic 2.4 multipoint fuel injection (B200FT, B230FT/GT)",
+      "scope": "Manual functional chains and ECU cavity inventory; not independent exhaustive edge proof",
+      "target": "TURBO_COMPARISON_ONLY",
+      "capture": false,
+      "audit": false,
+      "next": {
+        "printed_page": 25
+      },
+      "excluded": null,
+      "ledger_ids": [
+        "P024-D01",
+        "P024-D02",
+        "P024-D03",
+        "P024-D04",
+        "P024-D05",
+        "P024-D06"
+      ],
+      "unresolved_count": 5,
+      "pending": 63,
+      "s00_classification": "capture_explicitly_open",
+      "disposition_limit": "Metadata classification only; original flags, source records and review history preserved. Not evidence of completed independent audit."
+    },
+    {
+      "page": 25,
+      "revision": "TP3904202-P025-R0",
+      "topic": "Physical illustrations adjacent to turbo LH p24",
+      "scope": "Illustrated labels and lead colors; not physical pin orientation or independent installed verification",
+      "target": "TURBO_COMPARISON_ONLY",
+      "capture": true,
+      "audit": false,
+      "next": {
+        "printed_page": 26
+      },
+      "excluded": null,
+      "ledger_ids": [
+        "P025-D01"
+      ],
+      "unresolved_count": 4,
+      "pending": 5,
+      "s00_classification": "capture_closed_audit_open",
+      "disposition_limit": "Metadata classification only; original flags, source records and review history preserved. Not evidence of completed independent audit."
+    },
+    {
+      "page": 26,
+      "revision": "TP3904202-P026-R0",
+      "topic": "Regina B230F schematic",
+      "scope": "SKIPPED_BY_OWNER_SCOPE",
+      "target": "EXCLUDED",
+      "capture": null,
+      "audit": false,
+      "next": {
+        "printed_page": 27
+      },
+      "excluded": null,
+      "ledger_ids": [],
+      "unresolved_count": 0,
+      "pending": 0,
+      "s00_classification": "excluded",
+      "disposition_limit": "Metadata classification only; original flags, source records and review history preserved. Not evidence of completed independent audit."
+    },
+    {
+      "page": 27,
+      "revision": "TP3904202-P027-R0",
+      "topic": "Regina adjacent physical illustration (4/25,4/42)",
+      "scope": "SKIPPED_BY_OWNER_SCOPE",
+      "target": "EXCLUDED",
+      "capture": null,
+      "audit": false,
+      "next": {
+        "printed_page": 28
+      },
+      "excluded": null,
+      "ledger_ids": [],
+      "unresolved_count": 0,
+      "pending": 0,
+      "s00_classification": "excluded",
+      "disposition_limit": "Metadata classification only; original flags, source records and review history preserved. Not evidence of completed independent audit."
+    },
+    {
+      "page": 28,
+      "revision": "TP3904202-P028-R8",
+      "topic": "Engine cooling fan LH-2,4",
+      "scope": "LH upper panel only",
+      "target": "DOCUMENT_PROFILE_CANDIDATE",
+      "capture": true,
+      "audit": false,
+      "next": {
+        "printed_page": 29
+      },
+      "excluded": [
+        "Regina, early version",
+        "Regina, recent version"
+      ],
+      "ledger_ids": [
+        "P028-D01",
+        "P028-D02",
+        "P028-D03",
+        "P028-D04",
+        "P028-D05",
+        "P028-D06",
+        "P028-D07",
+        "P028-D08"
+      ],
+      "unresolved_count": 6,
+      "pending": 34,
+      "s00_classification": "capture_closed_audit_open",
+      "disposition_limit": "Metadata classification only; original flags, source records and review history preserved. Not evidence of completed independent audit."
+    },
+    {
+      "page": 29,
+      "revision": "TP3904202-P029-R0",
+      "topic": "Cooling fan physical layout",
+      "scope": "LH/common physical observations; Regina panel excluded",
+      "target": "UNVERIFIED",
+      "capture": true,
+      "audit": false,
+      "next": {
+        "printed_page": 30
+      },
+      "excluded": [
+        "7/14 Regina temperature switch panel and dashed Regina route"
+      ],
+      "ledger_ids": [
+        "P029-D01"
+      ],
+      "unresolved_count": 3,
+      "pending": 2,
+      "s00_classification": "capture_closed_audit_open",
+      "disposition_limit": "Metadata classification only; original flags, source records and review history preserved. Not evidence of completed independent audit."
+    },
+    {
+      "page": 30,
+      "revision": "TP3904202-P030-R18",
+      "topic": "Cruise control",
+      "scope": null,
+      "target": "DOCUMENT_PROFILE_CANDIDATE",
+      "capture": true,
+      "audit": false,
+      "next": {
+        "printed_page": 31
+      },
+      "excluded": null,
+      "ledger_ids": [
+        "P030-D01",
+        "P030-D02",
+        "P030-D03",
+        "P030-D04"
+      ],
+      "unresolved_count": 3,
+      "pending": 35,
+      "s00_classification": "capture_closed_audit_open",
+      "disposition_limit": "Metadata classification only; original flags, source records and review history preserved. Not evidence of completed independent audit."
+    },
+    {
+      "page": 31,
+      "revision": "TP3904202-P031-R3",
+      "topic": "Cruise control physical illustrations",
+      "scope": null,
+      "target": "DOCUMENT_PROFILE_CANDIDATE",
+      "capture": true,
+      "audit": false,
+      "next": {
+        "printed_page": 32
+      },
+      "excluded": null,
+      "ledger_ids": [
+        "P031-D01"
+      ],
+      "unresolved_count": 2,
+      "pending": 32,
+      "s00_classification": "capture_closed_audit_open",
+      "disposition_limit": "Metadata classification only; original flags, source records and review history preserved. Not evidence of completed independent audit."
+    },
+    {
+      "page": 32,
+      "revision": "TP3904202-P032-R0",
+      "topic": "Cruise control function (schematic presentation)",
+      "scope": null,
+      "target": "DOCUMENT_PROFILE_CANDIDATE",
+      "capture": true,
+      "audit": false,
+      "next": {
+        "printed_page": 33
+      },
+      "excluded": null,
+      "ledger_ids": [
+        "P032-D01"
+      ],
+      "unresolved_count": 1,
+      "pending": 0,
+      "s00_classification": "capture_closed_audit_open",
+      "disposition_limit": "Metadata classification only; original flags, source records and review history preserved. Not evidence of completed independent audit."
+    },
+    {
+      "page": 33,
+      "revision": "TP3904202-P033-R2",
+      "topic": "Cruise control function (schematic presentation)",
+      "scope": null,
+      "target": "DOCUMENT_PROFILE_CANDIDATE",
+      "capture": true,
+      "audit": false,
+      "next": {
+        "printed_page": 34
+      },
+      "excluded": null,
+      "ledger_ids": [
+        "P033-D01"
+      ],
+      "unresolved_count": 1,
+      "pending": 9,
+      "s00_classification": "capture_closed_audit_open",
+      "disposition_limit": "Metadata classification only; original flags, source records and review history preserved. Not evidence of completed independent audit."
+    },
+    {
+      "page": 34,
+      "revision": "TP3904202-P034-R6",
+      "topic": "EZ 116 K Distributor ignition (DI) system (B200F/G, B230F/FB/FD/G)",
+      "scope": "Manual functional trace of p34 with p35 physical corroboration, not independent exhaustive segment proof",
+      "target": "DOCUMENT_PROFILE_CANDIDATE",
+      "capture": false,
+      "audit": false,
+      "next": {
+        "printed_page": 35
+      },
+      "excluded": null,
+      "ledger_ids": [
+        "P034-D01",
+        "P034-D02",
+        "P034-D03",
+        "P034-D04",
+        "P034-D05",
+        "P034-D06",
+        "P034-D07",
+        "P034-D08"
+      ],
+      "unresolved_count": 5,
+      "pending": 48,
+      "s00_classification": "capture_explicitly_open",
+      "disposition_limit": "Metadata classification only; original flags, source records and review history preserved. Not evidence of completed independent audit."
+    },
+    {
+      "page": 35,
+      "revision": "TP3904202-P035-R2",
+      "topic": "EZ116K NA physical illustrations",
+      "scope": "Illustrated locations and lead labels; no actual physical pin viewing orientation",
+      "target": "DOCUMENT_PROFILE_CANDIDATE",
+      "capture": true,
+      "audit": false,
+      "next": {
+        "printed_page": 36
+      },
+      "excluded": null,
+      "ledger_ids": [
+        "P035-D01",
+        "P035-D02"
+      ],
+      "unresolved_count": 3,
+      "pending": 49,
+      "s00_classification": "capture_closed_audit_open",
+      "disposition_limit": "Metadata classification only; original flags, source records and review history preserved. Not evidence of completed independent audit."
+    },
+    {
+      "page": 36,
+      "revision": "TP3904202-P036-R3",
+      "topic": "EZ 116 K Distributor ignition (DI) system (B200FT, B230FT/GT)",
+      "scope": null,
+      "target": "TURBO_COMPARISON_ONLY",
+      "capture": false,
+      "audit": false,
+      "next": {
+        "printed_page": 37
+      },
+      "excluded": null,
+      "ledger_ids": [
+        "P036-D01",
+        "P036-D02",
+        "P036-D03",
+        "P036-D04",
+        "P036-D05"
+      ],
+      "unresolved_count": 4,
+      "pending": 58,
+      "s00_classification": "capture_explicitly_open",
+      "disposition_limit": "Metadata classification only; original flags, source records and review history preserved. Not evidence of completed independent audit."
+    },
+    {
+      "page": 37,
+      "revision": "TP3904202-P037-R0",
+      "topic": "Turbo EZ116K physical illustrations",
+      "scope": null,
+      "target": "TURBO_COMPARISON_ONLY",
+      "capture": true,
+      "audit": false,
+      "next": {
+        "printed_page": 38
+      },
+      "excluded": null,
+      "ledger_ids": [
+        "P037-D01"
+      ],
+      "unresolved_count": 1,
+      "pending": 4,
+      "s00_classification": "capture_closed_audit_open",
+      "disposition_limit": "Metadata classification only; original flags, source records and review history preserved. Not evidence of completed independent audit."
+    },
+    {
+      "page": 38,
+      "revision": "TP3904202-P038-R0",
+      "topic": "REX-I Distributor ignition (B230F)",
+      "scope": "SKIPPED_BY_OWNER_SCOPE",
+      "target": "EXCLUDED",
+      "capture": null,
+      "audit": false,
+      "next": {
+        "printed_page": 39
+      },
+      "excluded": null,
+      "ledger_ids": [],
+      "unresolved_count": 0,
+      "pending": 0,
+      "s00_classification": "excluded",
+      "disposition_limit": "Metadata classification only; original flags, source records and review history preserved. Not evidence of completed independent audit."
+    },
+    {
+      "page": 39,
+      "revision": "TP3904202-P039-R0",
+      "topic": "REX-I physical illustrations (4/25,4/42,4/26)",
+      "scope": "SKIPPED_BY_OWNER_SCOPE",
+      "target": "EXCLUDED",
+      "capture": null,
+      "audit": false,
+      "next": {
+        "printed_page": 40
+      },
+      "excluded": null,
+      "ledger_ids": [],
+      "unresolved_count": 0,
+      "pending": 0,
+      "s00_classification": "excluded",
+      "disposition_limit": "Metadata classification only; original flags, source records and review history preserved. Not evidence of completed independent audit."
+    },
+    {
+      "page": 40,
+      "revision": "TP3904202-P040-R61",
+      "topic": "Power supply",
+      "scope": "B230/common power supply; D24TIC-only routes excluded",
+      "target": "DOCUMENT_PROFILE_CANDIDATE",
+      "capture": true,
+      "audit": false,
+      "next": {
+        "printed_page": 41
+      },
+      "excluded": [
+        {
+          "path": "Battery+ direct red lead to generator B+ labeled D24TIC",
+          "status": "EXCLUDED_DIESEL_PROFILE"
+        },
+        {
+          "path": "Generator W R-W via C51:7, C2:27 to cluster A:6 / 19/2, dashed D24TIC",
+          "status": "EXCLUDED_DIESEL_PROFILE",
+          "note": "Do not overwrite B230 C51:7 ECT or C2:27 coil/tach mapping."
+        }
+      ],
+      "ledger_ids": [
+        "P040-D01",
+        "P040-D02",
+        "P040-D03",
+        "P040-D04",
+        "P040-D05",
+        "P040-D06"
+      ],
+      "unresolved_count": 5,
+      "pending": 45,
+      "s00_classification": "capture_closed_audit_open",
+      "disposition_limit": "Metadata classification only; original flags, source records and review history preserved. Not evidence of completed independent audit."
+    },
+    {
+      "page": 41,
+      "revision": "TP3904202-P041-R9",
+      "topic": "Power supply physical illustrations",
+      "scope": "B230/common physical observations; D24TIC lead labels comparison only",
+      "target": "DOCUMENT_PROFILE_CANDIDATE",
+      "capture": true,
+      "audit": false,
+      "next": {
+        "printed_page": 42
+      },
+      "excluded": null,
+      "ledger_ids": [
+        "P041-D01"
+      ],
+      "unresolved_count": 3,
+      "pending": 43,
+      "s00_classification": "capture_closed_audit_open",
+      "disposition_limit": "Metadata classification only; original flags, source records and review history preserved. Not evidence of completed independent audit."
+    },
+    {
+      "page": 42,
+      "revision": "TP3904202-P042-R9",
+      "topic": "Starter system",
+      "scope": "B230/common starting circuit; automatic branch and non-automatic comparison separated",
+      "target": "DOCUMENT_PROFILE_CANDIDATE",
+      "capture": true,
+      "audit": false,
+      "next": {
+        "printed_page": 43
+      },
+      "excluded": null,
+      "ledger_ids": [
+        "P042-D01",
+        "P042-D02",
+        "P042-D03",
+        "P042-D04",
+        "P042-D05"
+      ],
+      "unresolved_count": 5,
+      "pending": 40,
+      "s00_classification": "capture_closed_audit_open",
+      "disposition_limit": "Metadata classification only; original flags, source records and review history preserved. Not evidence of completed independent audit."
+    },
+    {
+      "page": 43,
+      "revision": "TP3904202-P043-R6",
+      "topic": "Starter system physical illustrations",
+      "scope": "B230/common physical observations",
+      "target": "DOCUMENT_PROFILE_CANDIDATE",
+      "capture": true,
+      "audit": false,
+      "next": {
+        "printed_page": 44
+      },
+      "excluded": null,
+      "ledger_ids": [
+        "P043-D01"
+      ],
+      "unresolved_count": 2,
+      "pending": 36,
+      "s00_classification": "capture_closed_audit_open",
+      "disposition_limit": "Metadata classification only; original flags, source records and review history preserved. Not evidence of completed independent audit."
+    },
+    {
+      "page": 44,
+      "revision": "TP3904202-P044-R0",
+      "topic": "Diesel preheating, overload protector and EGR (D24TIC)",
+      "scope": "SKIPPED_BY_OWNER_SCOPE",
+      "target": "EXCLUDED",
+      "capture": null,
+      "audit": false,
+      "next": {
+        "printed_page": 45
+      },
+      "excluded": [
+        "D24TIC glow plug, overload protection and EGR wiring and physical illustrations"
+      ],
+      "ledger_ids": [],
+      "unresolved_count": 0,
+      "pending": 0,
+      "s00_classification": "excluded",
+      "disposition_limit": "Metadata classification only; original flags, source records and review history preserved. Not evidence of completed independent audit."
+    },
+    {
+      "page": 45,
+      "revision": "TP3904202-P045-R0",
+      "topic": "D24TIC physical illustrations adjacent to p44",
+      "scope": "SKIPPED_BY_OWNER_SCOPE",
+      "target": "EXCLUDED",
+      "capture": null,
+      "audit": false,
+      "next": {
+        "printed_page": 46
+      },
+      "excluded": [
+        "D24TIC glow plug, overload protection and EGR wiring and physical illustrations"
+      ],
+      "ledger_ids": [],
+      "unresolved_count": 0,
+      "pending": 0,
+      "s00_classification": "excluded",
+      "disposition_limit": "Metadata classification only; original flags, source records and review history preserved. Not evidence of completed independent audit."
+    },
+    {
+      "page": 46,
+      "revision": "TP3904202-P046-R87",
+      "topic": "High and low beam",
+      "scope": "Shared body electrical system",
+      "target": "DOCUMENT_PROFILE_CANDIDATE",
+      "capture": false,
+      "audit": false,
+      "next": {
+        "printed_page": 47
+      },
+      "excluded": null,
+      "ledger_ids": [
+        "P046-D01",
+        "P046-D02",
+        "P046-D03",
+        "P046-D04",
+        "P046-D05",
+        "P046-D06"
+      ],
+      "unresolved_count": 3,
+      "pending": 48,
+      "s00_classification": "capture_explicitly_open",
+      "disposition_limit": "Metadata classification only; original flags, source records and review history preserved. Not evidence of completed independent audit."
+    },
+    {
+      "page": 47,
+      "revision": "TP3904202-P047-R3",
+      "topic": "High and low beam physical illustrations",
+      "scope": "Shared body",
+      "target": "DOCUMENT_PROFILE_CANDIDATE",
+      "capture": true,
+      "audit": false,
+      "next": {
+        "printed_page": 48
+      },
+      "excluded": null,
+      "ledger_ids": [
+        "P047-D01"
+      ],
+      "unresolved_count": 1,
+      "pending": 33,
+      "s00_classification": "capture_closed_audit_open",
+      "disposition_limit": "Metadata classification only; original flags, source records and review history preserved. Not evidence of completed independent audit."
+    },
+    {
+      "page": 48,
+      "revision": "TP3904202-P048-R13",
+      "topic": "High and low beam, Nordic region, Netherlands, Belgium",
+      "scope": "REGIONAL_COMPARISON_ONLY",
+      "target": "UNVERIFIED_MARKET_FITMENT",
+      "capture": false,
+      "audit": false,
+      "next": {
+        "printed_page": 49
+      },
+      "excluded": null,
+      "ledger_ids": [
+        "P048-D01",
+        "P048-D02",
+        "P048-D03",
+        "P048-D04"
+      ],
+      "unresolved_count": 3,
+      "pending": 42,
+      "s00_classification": "capture_explicitly_open",
+      "disposition_limit": "Metadata classification only; original flags, source records and review history preserved. Not evidence of completed independent audit."
+    },
+    {
+      "page": 49,
+      "revision": "TP3904202-P049-R2",
+      "topic": "Regional high and low beam physical illustrations",
+      "scope": "REGIONAL_COMPARISON_ONLY",
+      "target": "UNVERIFIED_MARKET_FITMENT",
+      "capture": true,
+      "audit": false,
+      "next": {
+        "printed_page": 50
+      },
+      "excluded": null,
+      "ledger_ids": [
+        "P049-D01"
+      ],
+      "unresolved_count": 1,
+      "pending": 42,
+      "s00_classification": "capture_closed_audit_open",
+      "disposition_limit": "Metadata classification only; original flags, source records and review history preserved. Not evidence of completed independent audit."
+    },
+    {
+      "page": 50,
+      "revision": "TP3904202-P050-R4",
+      "topic": "High and low beam, Great Britain",
+      "scope": "GREAT_BRITAIN_COMPARISON_ONLY",
+      "target": "UNVERIFIED_MARKET_FITMENT",
+      "capture": false,
+      "audit": false,
+      "next": {
+        "printed_page": 51
+      },
+      "excluded": null,
+      "ledger_ids": [
+        "P050-D01",
+        "P050-D02",
+        "P050-D03",
+        "P050-D04"
+      ],
+      "unresolved_count": 3,
+      "pending": 47,
+      "s00_classification": "capture_explicitly_open",
+      "disposition_limit": "Metadata classification only; original flags, source records and review history preserved. Not evidence of completed independent audit."
+    },
+    {
+      "page": 51,
+      "revision": "TP3904202-P051-R0",
+      "topic": "Great Britain high and low beam physical illustrations",
+      "scope": "GREAT_BRITAIN_COMPARISON_ONLY",
+      "target": "UNVERIFIED_MARKET_FITMENT",
+      "capture": true,
+      "audit": false,
+      "next": {
+        "printed_page": 52
+      },
+      "excluded": null,
+      "ledger_ids": [
+        "P051-D01"
+      ],
+      "unresolved_count": 1,
+      "pending": 0,
+      "s00_classification": "capture_closed_audit_open",
+      "disposition_limit": "Metadata classification only; original flags, source records and review history preserved. Not evidence of completed independent audit."
+    },
+    {
+      "page": 52,
+      "revision": "TP3904202-P052-R2",
+      "topic": "Reduced intensity low beam (DIM-DIP), Great Britain",
+      "scope": "GREAT_BRITAIN_DIM_DIP_COMPARISON_ONLY",
+      "target": "UNVERIFIED_MARKET_FITMENT",
+      "capture": false,
+      "audit": false,
+      "next": {
+        "printed_page": 53
+      },
+      "excluded": null,
+      "ledger_ids": [
+        "P052-D01",
+        "P052-D02",
+        "P052-D03"
+      ],
+      "unresolved_count": 3,
+      "pending": 45,
+      "s00_classification": "capture_explicitly_open",
+      "disposition_limit": "Metadata classification only; original flags, source records and review history preserved. Not evidence of completed independent audit."
+    },
+    {
+      "page": 53,
+      "revision": "TP3904202-P053-R0",
+      "topic": "Great Britain DIM-DIP physical illustrations",
+      "scope": "GREAT_BRITAIN_DIM_DIP_COMPARISON_ONLY",
+      "target": "UNVERIFIED_MARKET_FITMENT",
+      "capture": false,
+      "audit": false,
+      "next": {
+        "printed_page": 54
+      },
+      "excluded": null,
+      "ledger_ids": [
+        "P053-D01"
+      ],
+      "unresolved_count": 2,
+      "pending": 0,
+      "s00_classification": "capture_explicitly_open",
+      "disposition_limit": "Metadata classification only; original flags, source records and review history preserved. Not evidence of completed independent audit."
+    },
+    {
+      "page": 54,
+      "revision": "TP3904202-P054-R3",
+      "topic": "High and low beam, USA",
+      "scope": "USA_COMPARISON_ONLY",
+      "target": "UNVERIFIED_MARKET_FITMENT",
+      "capture": false,
+      "audit": false,
+      "next": {
+        "printed_page": 55
+      },
+      "excluded": null,
+      "ledger_ids": [
+        "P054-D01",
+        "P054-D02",
+        "P054-D03"
+      ],
+      "unresolved_count": 3,
+      "pending": 57,
+      "s00_classification": "capture_explicitly_open",
+      "disposition_limit": "Metadata classification only; original flags, source records and review history preserved. Not evidence of completed independent audit."
+    },
+    {
+      "page": 55,
+      "revision": "TP3904202-P055-R0",
+      "topic": "USA high and low beam physical illustrations",
+      "scope": "USA_COMPARISON_ONLY",
+      "target": "UNVERIFIED_MARKET_FITMENT",
+      "capture": false,
+      "audit": false,
+      "next": {
+        "printed_page": 56
+      },
+      "excluded": null,
+      "ledger_ids": [
+        "P055-D01"
+      ],
+      "unresolved_count": 1,
+      "pending": 0,
+      "s00_classification": "capture_explicitly_open",
+      "disposition_limit": "Metadata classification only; original flags, source records and review history preserved. Not evidence of completed independent audit."
+    },
+    {
+      "page": 56,
+      "revision": "TP3904202-P056-R6",
+      "topic": "High and low beam, Canada",
+      "scope": "CANADA_COMPARISON_ONLY",
+      "target": "UNVERIFIED_MARKET_FITMENT",
+      "capture": false,
+      "audit": false,
+      "next": {
+        "printed_page": 57
+      },
+      "excluded": null,
+      "ledger_ids": [
+        "P056-D01",
+        "P056-D02",
+        "P056-D03"
+      ],
+      "unresolved_count": 3,
+      "pending": 58,
+      "s00_classification": "capture_explicitly_open",
+      "disposition_limit": "Metadata classification only; original flags, source records and review history preserved. Not evidence of completed independent audit."
+    },
+    {
+      "page": 57,
+      "revision": "TP3904202-P057-R0",
+      "topic": "Canada high and low beam physical illustrations",
+      "scope": "CANADA_COMPARISON_ONLY",
+      "target": "UNVERIFIED_MARKET_FITMENT",
+      "capture": false,
+      "audit": false,
+      "next": {
+        "printed_page": 58
+      },
+      "excluded": null,
+      "ledger_ids": [
+        "P057-D01"
+      ],
+      "unresolved_count": 1,
+      "pending": 0,
+      "s00_classification": "capture_explicitly_open",
+      "disposition_limit": "Metadata classification only; original flags, source records and review history preserved. Not evidence of completed independent audit."
+    },
+    {
+      "page": 58,
+      "revision": "TP3904202-P058-R18",
+      "topic": "Beam width control (headlamp adjustment)",
+      "scope": "EUROPEAN_OPTION_GERMANY_DOCUMENT_ASSOCIATION",
+      "target": "OWNER_EUROPEAN_GLASS_HEADLAMP_BASELINE_OPTION_UNVERIFIED",
+      "capture": false,
+      "audit": false,
+      "next": {
+        "printed_page": 59
+      },
+      "excluded": null,
+      "ledger_ids": [
+        "P058-D01",
+        "P058-D02",
+        "P058-D03"
+      ],
+      "unresolved_count": 3,
+      "pending": 64,
+      "s00_classification": "capture_explicitly_open",
+      "disposition_limit": "Metadata classification only; original flags, source records and review history preserved. Not evidence of completed independent audit."
+    },
+    {
+      "page": 59,
+      "revision": "TP3904202-P059-R0",
+      "topic": "Beam width control physical illustrations",
+      "scope": "EUROPEAN_OPTION_GERMANY_DOCUMENT_ASSOCIATION",
+      "target": "OWNER_EUROPEAN_GLASS_HEADLAMP_BASELINE_OPTION_UNVERIFIED",
+      "capture": false,
+      "audit": false,
+      "next": {
+        "printed_page": 60
+      },
+      "excluded": null,
+      "ledger_ids": [
+        "P059-D01"
+      ],
+      "unresolved_count": 1,
+      "pending": 0,
+      "s00_classification": "capture_explicitly_open",
+      "disposition_limit": "Metadata classification only; original flags, source records and review history preserved. Not evidence of completed independent audit."
+    },
+    {
+      "page": 60,
+      "revision": "TP3904202-P060-R15",
+      "topic": "Parking lights, tail lights and number plate lights",
+      "scope": "EUROPEAN_GENERAL_WITH_REGIONAL_AND_BODY_VARIANTS",
+      "target": "OWNER_EUROPEAN_GLASS_HEADLAMP_BASELINE_EXACT_OPTION_UNVERIFIED",
+      "capture": false,
+      "audit": false,
+      "next": {
+        "printed_page": 61
+      },
+      "excluded": null,
+      "ledger_ids": [
+        "P060-D01",
+        "P060-D02",
+        "P060-D03"
+      ],
+      "unresolved_count": 3,
+      "pending": 78,
+      "s00_classification": "capture_explicitly_open",
+      "disposition_limit": "Metadata classification only; original flags, source records and review history preserved. Not evidence of completed independent audit."
+    },
+    {
+      "page": 61,
+      "revision": "TP3904202-P061-R8",
+      "topic": "Parking lights, tail lights and number plate lights physical illustrations",
+      "scope": "EUROPEAN_GENERAL_WITH_REGIONAL_AND_BODY_VARIANTS",
+      "target": "OWNER_EUROPEAN_GLASS_HEADLAMP_BASELINE_EXACT_OPTION_UNVERIFIED",
+      "capture": false,
+      "audit": false,
+      "next": {
+        "printed_page": 62
+      },
+      "excluded": null,
+      "ledger_ids": [
+        "P061-D01"
+      ],
+      "unresolved_count": 1,
+      "pending": 75,
+      "s00_classification": "capture_explicitly_open",
+      "disposition_limit": "Metadata classification only; original flags, source records and review history preserved. Not evidence of completed independent audit."
+    },
+    {
+      "page": 62,
+      "revision": "TP3904202-P062-R5",
+      "topic": "Parking lights, tail lights and number plate lights USA, Canada",
+      "scope": "USA_CANADA_COMPARISON_ONLY",
+      "target": "KOREAN_OFFICIAL_IMPORT_MARKET_ELECTRICAL_FITMENT_UNVERIFIED",
+      "capture": false,
+      "audit": false,
+      "next": {
+        "printed_page": 63
+      },
+      "excluded": null,
+      "ledger_ids": [
+        "P062-D01",
+        "P062-D02",
+        "P062-D03"
+      ],
+      "unresolved_count": 3,
+      "pending": 80,
+      "s00_classification": "capture_explicitly_open",
+      "disposition_limit": "Metadata classification only; original flags, source records and review history preserved. Not evidence of completed independent audit."
+    },
+    {
+      "page": 63,
+      "revision": "TP3904202-P063-R4",
+      "topic": "USA, Canada parking/tail/plate physical illustrations",
+      "scope": "USA_CANADA_COMPARISON_ONLY",
+      "target": "KOREAN_OFFICIAL_IMPORT_MARKET_ELECTRICAL_FITMENT_UNVERIFIED",
+      "capture": false,
+      "audit": false,
+      "next": {
+        "printed_page": 64
+      },
+      "excluded": null,
+      "ledger_ids": [
+        "P063-D01"
+      ],
+      "unresolved_count": 1,
+      "pending": 74,
+      "s00_classification": "capture_explicitly_open",
+      "disposition_limit": "Metadata classification only; original flags, source records and review history preserved. Not evidence of completed independent audit."
+    },
+    {
+      "page": 64,
+      "revision": "TP3904202-P064-R16",
+      "topic": "Brake lights",
+      "scope": "GENERAL_BRAKE_LIGHTS_BODY_VARIANTS",
+      "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
+      "capture": false,
+      "audit": false,
+      "next": {
+        "printed_page": 65
+      },
+      "excluded": null,
+      "ledger_ids": [
+        "P064-D01",
+        "P064-D02",
+        "P064-D03"
+      ],
+      "unresolved_count": 3,
+      "pending": 43,
+      "s00_classification": "capture_explicitly_open",
+      "disposition_limit": "Metadata classification only; original flags, source records and review history preserved. Not evidence of completed independent audit."
+    },
+    {
+      "page": 65,
+      "revision": "TP3904202-P065-R9",
+      "topic": "Brake lights physical illustrations",
+      "scope": "GENERAL_BRAKE_LIGHTS_BODY_VARIANTS",
+      "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
+      "capture": false,
+      "audit": false,
+      "next": {
+        "printed_page": 66
+      },
+      "excluded": null,
+      "ledger_ids": [
+        "P065-D01"
+      ],
+      "unresolved_count": 1,
+      "pending": 43,
+      "s00_classification": "capture_explicitly_open",
+      "disposition_limit": "Metadata classification only; original flags, source records and review history preserved. Not evidence of completed independent audit."
+    },
+    {
+      "page": 66,
+      "revision": "TP3904202-P066-R12",
+      "topic": "Brake lights, USA, Canada",
+      "scope": "USA_CANADA_BRAKE_COMPARISON_ONLY",
+      "target": "ACTUAL_KOREAN_BRAKE_MONITOR_VARIANT_UNVERIFIED",
+      "capture": false,
+      "audit": false,
+      "next": {
+        "printed_page": 67
+      },
+      "excluded": null,
+      "ledger_ids": [
+        "P066-D01",
+        "P066-D02"
+      ],
+      "unresolved_count": 3,
+      "pending": 44,
+      "s00_classification": "capture_explicitly_open",
+      "disposition_limit": "Metadata classification only; original flags, source records and review history preserved. Not evidence of completed independent audit."
+    },
+    {
+      "page": 67,
+      "revision": "TP3904202-P067-R8",
+      "topic": "USA, Canada brake lights physical illustrations",
+      "scope": "USA_CANADA_BRAKE_COMPARISON_ONLY",
+      "target": "ACTUAL_KOREAN_BRAKE_MONITOR_VARIANT_UNVERIFIED",
+      "capture": false,
+      "audit": false,
+      "next": {
+        "printed_page": 68
+      },
+      "excluded": null,
+      "ledger_ids": [
+        "P067-D01"
+      ],
+      "unresolved_count": 1,
+      "pending": 42,
+      "s00_classification": "capture_explicitly_open",
+      "disposition_limit": "Metadata classification only; original flags, source records and review history preserved. Not evidence of completed independent audit."
+    },
+    {
+      "page": 68,
+      "revision": "TP3904202-P068-R27",
+      "topic": "Back-up (reversing) lights",
+      "scope": "GENERAL_REVERSE_LIGHTS_BODY_AND_MARKET_VARIANTS",
+      "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
+      "capture": false,
+      "audit": false,
+      "next": {
+        "printed_page": 69
+      },
+      "excluded": null,
+      "ledger_ids": [
+        "P068-D01",
+        "P068-D02",
+        "P068-D03",
+        "P068-D04",
+        "P068-D05"
+      ],
+      "unresolved_count": 2,
+      "pending": 72,
+      "s00_classification": "capture_explicitly_open",
+      "disposition_limit": "Metadata classification only; original flags, source records and review history preserved. Not evidence of completed independent audit."
+    },
+    {
+      "page": 69,
+      "revision": "TP3904202-P069-R4",
+      "topic": "Back-up (reversing) lights physical illustrations",
+      "scope": "GENERAL_REVERSE_LIGHTS_BODY_AND_MARKET_VARIANTS",
+      "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
+      "capture": false,
+      "audit": false,
+      "next": {
+        "printed_page": 70
+      },
+      "excluded": null,
+      "ledger_ids": [
+        "P069-D01"
+      ],
+      "unresolved_count": 1,
+      "pending": 51,
+      "s00_classification": "capture_explicitly_open",
+      "disposition_limit": "Metadata classification only; original flags, source records and review history preserved. Not evidence of completed independent audit."
+    }
+  ],
+  "source_rechecks": [
+    {
+      "page": 4,
+      "pdf_page": 6,
+      "observed_title": "Electrical distribution unit, fuses",
+      "finding": "Existing owner-authorized deferral explicitly identifies six items P004-D01–D06. Original source visibly agrees with topic; no exhaustive segment audit performed."
+    },
+    {
+      "page": 15,
+      "pdf_page": 17,
+      "observed_title": "Connectors in engine compartment at left suspension tower",
+      "finding": "REX-I and D24/D24TIC columns only. Intentional exclusion from target pin mapping; shared relevant paths are retained from p14."
+    },
+    {
+      "page": 132,
+      "pdf_page": 134,
+      "observed_title": "P-shift lock, automatic transmission",
+      "old_revision": "TP3904202-P132-R27",
+      "new_revision": "TP3904202-P132-R28",
+      "old_blob": "49d39d5092e82e991dc121674232f1584ec6cfd6",
+      "new_blob": "f7b967f699dc943cef4536bbdb7bbc565168a21e",
+      "commit": "6be2afd69010225e566c9fcee74b3659fa699564"
+    },
+    {
+      "page": 133,
+      "pdf_page": 135,
+      "observed_title": "Physical illustrations adjacent to P-shift lock schematic",
+      "old_revision": "TP3904202-P133-R29",
+      "new_revision": "TP3904202-P133-R30",
+      "old_blob": "00ab8a6fe75ea5bdb486b5f27a60d37134b7df8c",
+      "new_blob": "9f9b266ce6ef7a539afc418cc376cd6cdad2615f",
+      "commit": "500393ed4307a6fd0d50675f37cd279e267768ee"
+    }
+  ],
+  "correction": {
+    "previous_pdf_hash": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49aa34f6",
+    "correct_pdf_hash": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
+    "changed_fields": [
+      "record_id",
+      "document.pdf_sha256"
+    ],
+    "reason": "Four missing characters cf39; confirmed against original PDF hash, physical page indices, visible printed numbers and matching content. No electrical observation revised."
+  },
+  "limits": [
+    "The six other excluded records were classified from original scope and record content; independent full-resolution exclusion verification belongs to S60.",
+    "Page-level historical incomplete flags cannot be globally closed based on file existence or queue counts.",
+    "Artifact contains complete manifest and candidate records, but Actions retention is finite; durable canonical candidate manifest still required."
+  ],
+  "safety": {
+    "topology_approved": false,
+    "vehicle_connection_approved": false,
+    "runtime_changes": false
+  }
+}
