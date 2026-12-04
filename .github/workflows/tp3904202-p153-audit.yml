@@ -16,7 +16,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          test "$(git rev-parse HEAD^)" = 'd8efef84ea8bd1dd67c0116ea71662ff1bff034c'
+          test "$(git rev-parse HEAD^)" = '4f6d9eb2107e4f763575aabb49fe6c384d947994'
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           cat > /tmp/p153audit.py <<'PY'
@@ -28,7 +28,7 @@ jobs:
           page=root/'pages/p153.json'
           ledger=root/'deferred_review.json'
           gate=root/'review_gate.py'
-          base='d8efef84ea8bd1dd67c0116ea71662ff1bff034c'
+          base='4f6d9eb2107e4f763575aabb49fe6c384d947994'
           assert run('git','hash-object',str(page))=='14d40026ac69c27b5dfcb0445ab3174ee789d675'
           assert run('git','rev-parse',base+':'+str(page))=='14d40026ac69c27b5dfcb0445ab3174ee789d675'
           assert run('git','hash-object',str(ledger))=='4ea14252eb4e2bcdb5aca2805dd227bd53a87624'
@@ -89,7 +89,8 @@ jobs:
           spec=importlib.util.spec_from_file_location('gate',gate); g=importlib.util.module_from_spec(spec); spec.loader.exec_module(g)
           reg={str(i):len(g.queue(l,json.loads((root/'pages'/f'p{i:03d}.json').read_text()),i)) for i in range(1,153)}
           p['status'].update(page_capture_closed=True,page_audit_complete=True,audit_limit='Original Python current-page gate passed; append-only history and exact origin links. Historical regression candidates, independent exhaustive topology and physical verification remain; no vehicle connection approval.',final_source_gate={'source_revision':p['record_id'],'checkout_commit':audit,'ledger_blob':blob,'gate_blob':'bd6662a6b9981314161321bb96382b3c562e2af2','pending_reviews':0,'workflow_run_id':int(os.environ['GITHUB_RUN_ID']),'review_counts':counts,'new_items':2,'prior_revision_regression':{'scope':'Historical source revision candidate debt, not electrical faults','total_all_pages':sum(reg.values()),'pages_with_candidates':sum(v>0 for v in reg.values()),'pending_by_page':reg}})
-          assert all(p[k]==original[k] for k in original if k!='status')
+          assert original['sequential_review_disposition']['status']=='PENDING_ORIGINAL_GATE'
+          assert all(p[k]==original[k] for k in original if k not in ('status','sequential_review_disposition'))
           write(page,p)
           print(run(sys.executable,str(gate),'153','--check'))
           run('git','add',str(page))
