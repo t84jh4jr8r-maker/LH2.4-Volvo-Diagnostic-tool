@@ -83,7 +83,8 @@
     "all 69 legacy/explicit incomplete status records inventoried with exact ledger IDs and pending counts",
     "p4 and p15 original source rechecked",
     "S00-B03: p22/p23/p34/p35 source reread, 11 documented findings, p22 RSR state inference correction; original gate and historical integrity assertions passed.",
-    "S00-B04: turbo p24/p25/p36/p37 targeted source reread; 11 findings, profile segregation reaffirmed; exact diff proves no source page, gate or ledger changes."
+    "S00-B04: turbo p24/p25/p36/p37 targeted source reread; 11 findings, profile segregation reaffirmed; exact diff proves no source page, gate or ledger changes.",
+    "S00-B05: p46–49 source reread, 7 findings; p46/p47/p49 56a physical alias corrected 5 to 2; original gate and immutable history checks passed."
   ],
   "remaining_batches": [
     "Audit explicitly open capture pages against source and existing record; distinguish documented deferred verification from genuinely missing source capture",
@@ -457,7 +458,7 @@
     "all_pdf_locators_match": true,
     "locator_exceptions": []
   },
-  "next_action": "Review remaining S00 explicit capture-open p46–69 (headlamp, parking, brake and reverse circuits); distinguish actual missing source capture from S50/S60 deferred independent segment work. Do not repeatedly reread unchanged evidence or falsely close flags. Reconcile status and persist durable exact queue/manifest.",
+  "next_action": "Continue S00 p50–57 GB/DIM-DIP/USA/Canada headlamp source status audit; read market-specific stalk labels independently, do not propagate p47/p49 correction by assumption. Preserve exact queue and manifest durably; no premature closure.",
   "safety": {
     "topology_approved": false,
     "vehicle_connection_approved": false,
@@ -777,5 +778,45 @@
     "gate_reexecution": false,
     "gate_limit": "Queue inputs untouched in this batch; previous exact count 12979 carried forward as unchanged-input reference, not newly executed gate on this commit.",
     "capture_status": "OPEN_RETAINED"
+  },
+  "headlamp_capture_batch": {
+    "stage_id": "S00",
+    "batch_id": "S00-B05",
+    "record_path": "research/tp3904202/post_audit/s00_headlamp_capture_review.json",
+    "evidence_commit": "283b2f8d98a52c134a2fa419577111fd48c3f31d",
+    "source_commit": "ab0539a228308d4a6746720c30309741e1d5327a",
+    "workflow_run_id": 47376052859,
+    "job_id": 145191316704,
+    "findings": 7,
+    "checks": {
+      "46": {
+        "exit_code": 1,
+        "pending": 48,
+        "revision": "TP3904202-P046-R88"
+      },
+      "47": {
+        "exit_code": 1,
+        "pending": 33,
+        "revision": "TP3904202-P047-R4"
+      },
+      "48": {
+        "exit_code": 1,
+        "pending": 42,
+        "revision": "TP3904202-P048-R13"
+      },
+      "49": {
+        "exit_code": 1,
+        "pending": 42,
+        "revision": "TP3904202-P049-R3"
+      },
+      "171": {
+        "exit_code": 0,
+        "pending": 0,
+        "revision": "TP3904202-P171-R0"
+      }
+    },
+    "queue_total": 12979,
+    "queue_delta": 0,
+    "scope": "Targeted source reread; 56a alias correction only, not independent exhaustive segment proof"
   }
 }
