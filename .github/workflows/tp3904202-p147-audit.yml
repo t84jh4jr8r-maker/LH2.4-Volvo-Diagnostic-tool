@@ -16,7 +16,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          test "$(git rev-parse HEAD^)" = '446c9fa44d48d099d5150b74db42390ad23fe909'
+          test "$(git rev-parse HEAD^)" = 'bba0ffe65089269cd2421676a15f4d897869f4c9'
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           cat > /tmp/p147audit.py <<'PY'
@@ -56,7 +56,7 @@ jobs:
            if isinstance(arr,dict): arr=arr.setdefault('later_findings',[])
            assert isinstance(arr,list)
            for i,v in items:
-            arr.append({'id':i,'source_page':146,'source_revision':p['record_id'],'outcome':v['outcome'],'finding':v['rationale'],'evidence_locator':v['evidence_locator']})
+            arr.append({'id':i,'source_page':147,'source_revision':p['record_id'],'outcome':v['outcome'],'finding':v['rationale'],'evidence_locator':v['evidence_locator']})
            assert all(a[k]==prev[k] for k in prev if k not in ('record_id','deferred_reaudit'))
            write(f,a)
           run('git','add',str(root/'pages'))
@@ -65,7 +65,7 @@ jobs:
           print('origin',origin,'pages',sorted(by_origin))
           for i,v in d.items():
            e=entries[i]
-           r={'source_page':146,'source_revision':p['record_id'],**v}
+           r={'source_page':147,'source_revision':p['record_id'],**v}
            if v['outcome']=='PARTIAL_EVIDENCE':r['origin_review_commit']=origin
            e['reviews'].append(r)
           for suffix,issue,watch,req,stat in [
