@@ -1,0 +1,436 @@
+{
+  "schema_version": 2,
+  "record_id": "TP3904202-P154-R0",
+  "document": {
+    "id": "TP3904202",
+    "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
+    "printed_page": 154,
+    "pdf_page_1_based": 156
+  },
+  "runtime_changes": false,
+  "vehicle_connection_approved": false,
+  "next": {
+    "printed_page": 155
+  },
+  "status": {
+    "image": "CONFIRMED",
+    "scope": "POWER_SEAT_WITH_MEMORY_FUNCTION_DIAGRAM",
+    "page_capture_closed": true,
+    "page_audit_complete": false,
+    "topology_approved": false,
+    "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
+    "audit_limit": "Original gate and exhaustive independent topology/physical verification pending."
+  },
+  "topic": "Power seat with memory",
+  "source_locator": "Original SHA256 verified; 173 pages, printed154/PDF156/fitz155; full image and overlapping 5x upper/lower and module crops inspected.",
+  "source_condition": "USA/CDN and EU/OS dashed diagnostic paths labelled. No key-state or motor-current rating specified.",
+  "components": [
+    "1/1",
+    "15/1",
+    "15/2",
+    "3/1",
+    "11/16",
+    "11/15",
+    "11/2",
+    "11/3",
+    "11/6",
+    "17/11",
+    "C2",
+    "C157",
+    "C158",
+    "17/14",
+    "C40",
+    "31/9",
+    "3/26",
+    "4/29",
+    "6/16",
+    "6/19",
+    "6/18",
+    "6/17"
+  ],
+  "observations": [
+    {
+      "id": "P154-O01",
+      "finding": "1/1 positive R→15/1; negative ground pictogram. Two R to3/1:30, separate R to F2/F3/F6 drawn common supply bridge and separate R to15/2 with R-SB to F6 supply. 3/1:X SB→F16/F15 common upper side; F15 lower3 Y→C157:2; F3 lower2 W-SB→C157:1. Other fuse outputs not shown. Ratings p4 only F3 30 A, F15 25 A; no actual voltage or key transition."
+    },
+    {
+      "id": "P154-O02",
+      "finding": "C157:1 W-SB→GR-R→circled junction, GR-R→C40:1 and GR-R→C158:1→R-SB→4/29 A:1 (30). C157:2 Y splits to C40:2 and C158:2→OR→A:2 (X). 31/9 separately drawn SB branches to C40:3 and C158:3→SB→A:3 (31). C40:1/2/3 all solid on p154 versus selected dashed paths on p152; no downstream C40 load or actual passenger installation proof."
+    },
+    {
+      "id": "P154-O03",
+      "finding": "USA/CDN arrow to dashed BL-W from 17/11 B6 through C2:23 and C157:4 to C158:4. EU/OS arrow to separate 17/14 dashed GN→C158:4. C158:4 outgoing W solid→4/29 A:4 labelled DG. p98 O98-08 agrees route but shows dashed outgoing W and endpoint4/29A:4. Preserve suffix/line-style differences; no pin voltage, protocol, timing or simultaneous population proven. Market selection specific to this diagnostic depiction; no generalization from headlamp market baseline."
+    },
+    {
+      "id": "P154-O04",
+      "finding": "3/26 shown as low-level switch assembly with common vertical bus, four direction contact groups and four memory buttons1/2/3/MEM; OR→D:6 R31, BL→D:7 R31 with drawn internal join at module, VO→D:10 R2+, GN-W→D:11 R2-. First directional label FORW/0/BACK with backrest pictogram. BN→D:2 P1, W→D:1 P2, W-SB→D:16 P3, GN→D:3 P; buttons labelled1/2/3/MEM. Drawn symbols not verified physical state matrix or actual input voltage."
+    },
+    {
+      "id": "P154-O05",
+      "finding": "FORE/0/AFT longitudinal contact group R→D:8 R1+, SB→D:9 R1-. First UP/0/DOWN group Y-W→D:13 R3-, OR-W→D:12 R3+ (trace order crosses visual pin order). Second UP/0/DOWN group BN-W→D:14 R4+, R-W→D:15 R4-. D:4,D:5 not depicted; do not assume empty actual cavities. No separate contact rating or switch side pin numbers printed."
+    },
+    {
+      "id": "P154-O06",
+      "finding": "4/29 internal supply contact drawn from A:1 (30) toward open contact; coil between battery feed and central electronic block output, mechanical linkage-like dashed stroke; output rail and A:3 return rail feed eight changeover contact symbols (two per motor). In depicted state motor contacts touch ground-side rail; switched rail from supply contact is distinct. D direction inputs connect to electronic block and relay-coil paths as drawn; internal electronic block represented by transistor symbol, not an IC schematic. No contact timing, interlock, energized state, polarity truth table, stall control, memory storage technology or suppression component inferred."
+    },
+    {
+      "id": "P154-O07",
+      "finding": "4/29 B:1 M2+ GN and B:2 M2- SB→6/16 motor; B:4 VG2 BN, B:3 V2 Y-R wiper, B:5 VR2 R to three-terminal resistive position symbol. B:6 SS and B:7 SF printed, no external lead drawn; actual cavity population and meaning UNVERIFIED. Contrast direct p152 6/16 GN/Y, not GN/SB."
+    },
+    {
+      "id": "P154-O08",
+      "finding": "4/29 C:1 M1+ BL and C:2 M1- VO→6/19 motor; C:13 VR1 R, C:9 V1 Y-R wiper, C:12 VG1 BN→its resistive position symbol. No external motor pin numbering."
+    },
+    {
+      "id": "P154-O09",
+      "finding": "4/29 C:3 M3+ Y and C:4 M3- GN→6/18 motor; C:7 VR3 R, C:10 V3 Y-R wiper, C:14 VG3,4 BN→6/18 resistive end and separate branch to 6/17 BN resistive end. Shared drawn return reference is not proof of battery/chassis ground or exact splice construction."
+    },
+    {
+      "id": "P154-O10",
+      "finding": "4/29 C:5 M4+ W and C:6 M4- SB→6/17 motor; C:11 V4 Y-R wiper and C:8 VR4 R to resistive position symbol, BN from shared C:14 VG3,4. Preserve four five-lead motor/position groups. No resistor values, reference voltage, ADC range, travel calibration, connector face or actual wire count beyond drawing."
+    }
+  ],
+  "terminal_labels": {
+    "3/1": {
+      "30": [
+        "R",
+        "R"
+      ],
+      "X": "SB"
+    },
+    "11/3": {
+      "lower2": "W-SB"
+    },
+    "11/15": {
+      "lower3": "Y"
+    },
+    "17/11": {
+      "B6": "BL-W dashed USA/CDN"
+    },
+    "C2": {
+      "23": "BL-W dashed"
+    },
+    "C157": {
+      "1": [
+        "W-SB",
+        "GR-R"
+      ],
+      "2": "Y",
+      "4": "BL-W dashed"
+    },
+    "C158": {
+      "1": [
+        "GR-R",
+        "R-SB"
+      ],
+      "2": [
+        "Y",
+        "OR"
+      ],
+      "3": "SB",
+      "4": [
+        "BL-W dashed USA/CDN",
+        "GN dashed EU/OS",
+        "W solid to A:4"
+      ]
+    },
+    "17/14": "GN dashed EU/OS",
+    "C40": {
+      "1": "GR-R solid",
+      "2": "Y solid",
+      "3": "SB solid"
+    },
+    "4/29": {
+      "A": {
+        "1": [
+          "30",
+          "R-SB"
+        ],
+        "2": [
+          "X",
+          "OR"
+        ],
+        "3": [
+          "31",
+          "SB"
+        ],
+        "4": [
+          "DG",
+          "W"
+        ]
+      },
+      "B": {
+        "1": [
+          "M2+",
+          "GN"
+        ],
+        "2": [
+          "M2-",
+          "SB"
+        ],
+        "3": [
+          "V2",
+          "Y-R"
+        ],
+        "4": [
+          "VG2",
+          "BN"
+        ],
+        "5": [
+          "VR2",
+          "R"
+        ],
+        "6": [
+          "SS",
+          "no external lead shown"
+        ],
+        "7": [
+          "SF",
+          "no external lead shown"
+        ]
+      },
+      "C": {
+        "1": [
+          "M1+",
+          "BL"
+        ],
+        "2": [
+          "M1-",
+          "VO"
+        ],
+        "3": [
+          "M3+",
+          "Y"
+        ],
+        "4": [
+          "M3-",
+          "GN"
+        ],
+        "5": [
+          "M4+",
+          "W"
+        ],
+        "6": [
+          "M4-",
+          "SB"
+        ],
+        "7": [
+          "VR3",
+          "R"
+        ],
+        "8": [
+          "VR4",
+          "R"
+        ],
+        "9": [
+          "V1",
+          "Y-R"
+        ],
+        "10": [
+          "V3",
+          "Y-R"
+        ],
+        "11": [
+          "V4",
+          "Y-R"
+        ],
+        "12": [
+          "VG1",
+          "BN"
+        ],
+        "13": [
+          "VR1",
+          "R"
+        ],
+        "14": [
+          "VG3,4",
+          "BN to two position elements"
+        ]
+      },
+      "D": {
+        "1": [
+          "P2",
+          "W"
+        ],
+        "2": [
+          "P1",
+          "BN"
+        ],
+        "3": [
+          "P",
+          "GN"
+        ],
+        "6": [
+          "R31",
+          "OR"
+        ],
+        "7": [
+          "R31",
+          "BL"
+        ],
+        "8": [
+          "R1+",
+          "R"
+        ],
+        "9": [
+          "R1-",
+          "SB"
+        ],
+        "10": [
+          "R2+",
+          "VO"
+        ],
+        "11": [
+          "R2-",
+          "GN-W"
+        ],
+        "12": [
+          "R3+",
+          "OR-W"
+        ],
+        "13": [
+          "R3-",
+          "Y-W"
+        ],
+        "14": [
+          "R4+",
+          "BN-W"
+        ],
+        "15": [
+          "R4-",
+          "R-W"
+        ],
+        "16": [
+          "P3",
+          "W-SB"
+        ]
+      }
+    }
+  },
+  "motor_pairs": [
+    {
+      "id": "6/16",
+      "drive": [
+        "B:1 GN",
+        "B:2 SB"
+      ],
+      "position": [
+        "B:4 BN end",
+        "B:3 Y-R wiper",
+        "B:5 R end"
+      ],
+      "command": [
+        "D:10 VO",
+        "D:11 GN-W"
+      ]
+    },
+    {
+      "id": "6/19",
+      "drive": [
+        "C:1 BL",
+        "C:2 VO"
+      ],
+      "position": [
+        "C:12 BN end",
+        "C:9 Y-R wiper",
+        "C:13 R end"
+      ],
+      "command": [
+        "D:8 R",
+        "D:9 SB"
+      ]
+    },
+    {
+      "id": "6/18",
+      "drive": [
+        "C:3 Y",
+        "C:4 GN"
+      ],
+      "position": [
+        "C:14 BN shared end",
+        "C:10 Y-R wiper",
+        "C:7 R end"
+      ],
+      "command": [
+        "D:12 OR-W",
+        "D:13 Y-W"
+      ]
+    },
+    {
+      "id": "6/17",
+      "drive": [
+        "C:5 W",
+        "C:6 SB"
+      ],
+      "position": [
+        "C:14 BN shared end",
+        "C:11 Y-R wiper",
+        "C:8 R end"
+      ],
+      "command": [
+        "D:14 BN-W",
+        "D:15 R-W"
+      ]
+    }
+  ],
+  "source_conflicts": [
+    {
+      "id": "P154-C01",
+      "finding": "p98 diagnostic route now tied to USA/CDN vs EU/OS markers. p98 4/29A:4 and dashed W versus p154 component4/29 A:4 DG and solid W. No unconditional merged graph or protocol claim."
+    },
+    {
+      "id": "P154-C02",
+      "finding": "p152 direct switch3/26 carries motor output current, C41/C42 direct pairs; p154 memory switch3/26 routes control signals to4/29 D and motor/position harnesses are B/C. 6/16 negative-side SB vs direct Y; C40 solid here, dashed selected p152. Different equipment profiles; no actual fitment or shared pin equivalence."
+    },
+    {
+      "id": "P154-C03",
+      "finding": "F3 lower2/F15 lower3 repeat p152; p102 towing F3 lower3 and p90 F15 lower2 unresolved physical socket tap assignments. 31/9 body reference distinct from VG sensor return labels, no input safety or common conductor evidence."
+    }
+  ],
+  "cross_references": [
+    {
+      "page": 4,
+      "finding": "Nominal F3 30 A/F15 25 A; schematic outlet numbers not verified physical socket."
+    },
+    {
+      "page": 5,
+      "finding": "Power seat load and relay allocations agree."
+    },
+    {
+      "page": 6,
+      "finding": "30 R twice/X SB."
+    },
+    {
+      "page": 21,
+      "finding": "31/9 power seat allocation."
+    },
+    {
+      "page": 98,
+      "finding": "OBD B6 and17/14 route now assigned printed market alternatives; p98 4/29A label preserved."
+    },
+    {
+      "page": 152,
+      "finding": "Direct profile distinct; C40 line styles, 6/16 return wire and switch/motor topology differ."
+    },
+    {
+      "page": 153,
+      "finding": "Direct physical connector layout corroborates previous profile only; no transfer of 3/26 switch pins or C41/C42."
+    }
+  ],
+  "diagnostic_implications": [
+    "Memory seat diagnosis may have distinct market-specific DG access; protocol, safe electrical limits, part number and installed option remain UNVERIFIED; do not drive diagnostic line.",
+    "Motor pairs are differential inductive loads, SB lead not fixed ground; position VG/VR/V nodes require separate electrical characterization, no assumed 5 V or chassis reference.",
+    "No active movement, memory command, logger connection, ECU firmware or topology approval."
+  ],
+  "unresolved_items": [
+    "P154-D01 F3/F15/30/X/31 power and C40 line styles; actual relay state, socket taps and return impedance.",
+    "P154-D02 17/11 B6 USA/CDN and 17/14 EU/OS through C157/C158 to DG, suffix/line-style differences, fitted market/part/protocol/safe voltage and impedance.",
+    "P154-D03 3/26 D switch/contact truth table, R31, memory commands and B/C motor and position reference topology; actual polarity, limits, sensor resistance, calibration and unshown cavities."
+  ],
+  "sequential_review_disposition": {
+    "base_commit": "6cf7b1ab5bb92ca81d0a7c5e2122d67f152ea487",
+    "status": "PENDING_ORIGINAL_GATE",
+    "canonical_ledger_changed": false,
+    "origin_pages_changed": false
+  }
+}
