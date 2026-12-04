@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "record_id": "TP3904202-P102-R5",
+  "record_id": "TP3904202-P102-R6",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -341,6 +341,22 @@
       "outcome": "PARTIAL_EVIDENCE",
       "finding": "p108 F12 lower printed3 supports p68 printed3 for rail branch, not direct resolution of p102 reversing circuit apparent2. No C15/C166 side-specific evidence.",
       "evidence_locator": "printed p108 original upper/middle schematic and lower legend; P102-D03 comparison"
+    },
+    {
+      "id": "P102-D01",
+      "source_page": 120,
+      "source_revision": "TP3904202-P120-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "D5:9 W-SB appears on C98:1 GN-R side branch. Compare p102 direct C1:25 W-SB; physical identity and variant unresolved.",
+      "evidence_locator": "printed p120 S120-06"
+    },
+    {
+      "id": "P102-D02",
+      "source_page": 120,
+      "source_revision": "TP3904202-P120-R0",
+      "outcome": "CONFLICT",
+      "finding": "Explicit contradictory supply source: p102 F3 lower3 through C1:25 W-SB to D5:9, p120 F5 through C1:29 GN-R and C98:1 W-SB branch to same D5:9 label. Do not combine F3/F5 or bridge; actual profile, current and isolation remain unresolved.",
+      "evidence_locator": "printed p120 S120-06; P120-C01"
     }
   ],
   "deferred_reaudit_prior_summary": {
