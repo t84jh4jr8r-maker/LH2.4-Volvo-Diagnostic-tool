@@ -11,24 +11,54 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: 06552fe17ed791c8c228fd98e254fed6cefa8e4c
+          ref: 7026d1339a54428cf232fb78833791b5d17e2335
+          fetch-depth: 0
       - run: |
-          test "$(git rev-parse HEAD)" = 06552fe17ed791c8c228fd98e254fed6cefa8e4c
-          git rev-parse HEAD
-          git rev-parse HEAD:research/tp3904202/review_gate.py
-          git rev-parse HEAD:research/tp3904202/deferred_review.json
+          test "$(git rev-parse HEAD)" = 7026d1339a54428cf232fb78833791b5d17e2335
+          test "$(git rev-parse HEAD:research/tp3904202/review_gate.py)" = bd6662a6b9981314161321bb96382b3c562e2af2
+          test "$(git rev-parse HEAD:research/tp3904202/deferred_review.json)" = 0b9074b6fc0eb08d0a4db0601519d8505a1aa5c1
           python research/tp3904202/review_gate.py --self-test
-          python research/tp3904202/review_gate.py 137 --check
-          python research/tp3904202/review_gate.py 138 > p138_queue.json
+          python research/tp3904202/review_gate.py 138 --check
           python - <<'PY'
-          import json,pathlib
+          import json, subprocess, pathlib, importlib.util, collections
           root=pathlib.Path('research/tp3904202')
-          q=json.loads(pathlib.Path('p138_queue.json').read_text())['pending_reviews']
-          print('P138_PENDING',len(q))
-          print('MISSING',sorted(set(range(1,139))-{int(p.stem[1:]) for p in (root/'pages').glob('p*.json')}))
-          for e in q: print(e['id'],e['issue'])
+          def at(ref,path):
+              return json.loads(subprocess.check_output(['git','show',ref+':'+str(path)]))
+          before=at('56f9a6cc7c0f6d4a779d46775f50dfb548676756',root/'deferred_review.json')
+          after=json.loads((root/'deferred_review.json').read_text())
+          assert len(before['entries'])==396 and len(after['entries'])==399
+          assert all(before[k]==after[k] for k in before if k!='entries')
+          old={e['id']:e for e in before['entries']}
+          rows=[]
+          for e in after['entries']:
+              if e['id'] in old:
+                  o=old[e['id']]
+                  if e['id']=='P002-D02':
+                      assert o['status']=='OPEN' and e['status']=='RESOLVED_DOCUMENT' and not e['external_triggers']
+                      assert {k:v for k,v in o.items() if k not in ('reviews','status')}=={k:v for k,v in e.items() if k not in ('reviews','status')}
+                  else:
+                      assert {k:v for k,v in o.items() if k!='reviews'}=={k:v for k,v in e.items() if k!='reviews'}
+                  assert e['reviews'][:len(o['reviews'])]==o['reviews']
+                  assert all(r['source_page']==138 for r in e['reviews'][len(o['reviews']):])
+              for r in e['reviews']:
+                  if r['source_page']!=138: continue
+                  assert r['source_revision']=='TP3904202-P138-R0'
+                  rows.append((e,r))
+                  if r['outcome']=='NO_NEW_EVIDENCE': continue
+                  c=r['origin_review_commit']
+                  subprocess.run(['git','merge-base','--is-ancestor',c,'HEAD'],check=True)
+                  path=root/'pages'/f"p{e['origin_page']:03d}.json"
+                  p=at(c,path)
+                  assert any(x['id']==e['id'] and x['source_revision']==r['source_revision'] and x['outcome']==r['outcome'] and x['finding']==r['rationale'] and x['evidence_locator']==r['evidence_locator'] for x in p['deferred_reaudit'])
+          assert len(rows)==109 and len({e['id'] for e,r in rows})==109
+          assert sum(len(e['reviews']) for e in after['entries'])==8502
+          print('P138_HISTORY_PASS',len(rows),dict(collections.Counter(r['outcome'] for e,r in rows)))
+          print('P138_LINKED_ORIGINS',len({e['origin_page'] for e,r in rows if r['outcome']!='NO_NEW_EVIDENCE'}))
+          spec=importlib.util.spec_from_file_location('gate',root/'review_gate.py')
+          gate=importlib.util.module_from_spec(spec);spec.loader.exec_module(gate)
+          nums=[int(p.stem[1:]) for p in (root/'pages').glob('p*.json')]
+          assert sorted(nums)==list(range(1,139))
+          counts={n:len(gate.queue(after,json.loads((root/'pages'/f'p{n:03}.json').read_text()),n)) for n in sorted(nums) if n<138}
+          print('HISTORICAL_REGRESSION',sum(counts.values()),sum(x>0 for x in counts.values()))
+          print('P138_FINAL_PASS',len(after['entries']),sum(len(e['reviews']) for e in after['entries']))
           PY
-      - uses: actions/upload-artifact@v4
-        with:
-          name: p138-review-queue
-          path: p138_queue.json
