@@ -799,6 +799,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p130 S130-01–04",
           "rationale": "No numeric voltage/transient, impedance/leakage/capacitance or rating."
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p132 S132-01–04",
+          "rationale": "No numerical electrical limits, current, impedance, capacitance, leakage, accuracy or transient specifications; ideal drawing not measurement."
         }
       ]
     },
@@ -1716,6 +1723,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p131 P131-B,I",
           "rationale": "No shielding termination, C51/C132/EZK20 or knock/amplifier reference; AW central ground illustration not equivalent."
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p132 S132-02,04",
+          "rationale": "No shield termination, C1:24/31/6, raw sensor or E output, EZK20/C51 ground, C132/amplifier/knock; central/start case ground not equivalent."
         }
       ]
     },
@@ -3408,6 +3422,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p119 P119-A–I; compare origin issue",
           "rationale": "No 2/6 component or its transient/continuity data."
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p132 S132-01",
+          "rationale": "F9 shift-lock load added but no relay2/6 continuity, transients or actual operating values."
         }
       ]
     },
@@ -4097,6 +4118,14 @@
           "evidence_locator": "printed p131 P131-B",
           "rationale": "11/12 physical location highlighted; p130 supplies AW relay through F12. No physical socket tap, fuse rating, installed load current or entire fuse-load mapping.",
           "origin_review_commit": "728904ec906dbaf7a6c358bba98e676858aa4344"
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p132 S132-01",
+          "rationale": "F9:3 BL-GN→C7:8→2/45 coil; F4:2 GN-Y→C7:2→3/9. F9/F10 and F2/F4 common supply-side bridges, no other fuse element in series. No actual ratings or currents.",
+          "origin_review_commit": "1e4cd7b8f8086b34cd074f08486938137276db29"
         }
       ]
     },
@@ -4832,6 +4861,14 @@
           "evidence_locator": "printed p131 P131-B",
           "rationale": "11/12 physical location highlighted; p130 supplies AW relay through F12. No physical socket tap, fuse rating, installed load current or entire fuse-load mapping.",
           "origin_review_commit": "728904ec906dbaf7a6c358bba98e676858aa4344"
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p132 S132-01",
+          "rationale": "F9:3 BL-GN→C7:8→2/45 coil; F4:2 GN-Y→C7:2→3/9. F9/F10 and F2/F4 common supply-side bridges, no other fuse element in series. No actual ratings or currents.",
+          "origin_review_commit": "1e4cd7b8f8086b34cd074f08486938137276db29"
         }
       ]
     },
@@ -5710,6 +5747,14 @@
           "evidence_locator": "printed p131 P131-C,D",
           "rationale": "3/1 rear switch 30 R twice, literal 15-R BL-R, plus knob button illustration. Physical locator/labels, not installed mating orientation, 15I discrepancy, contact resistance, thresholds, timing or crank transients.",
           "origin_review_commit": "728904ec906dbaf7a6c358bba98e676858aa4344"
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p132 S132-01,02; M132-2",
+          "rationale": "3/1 30 R twice, 50 P and 15I BL-Y corroborate p6/p86; p103 physical 15I BL-R conflict remains. No resistance, key matrix, cranking transient or measured voltage.",
+          "origin_review_commit": "1e4cd7b8f8086b34cd074f08486938137276db29"
         }
       ]
     },
@@ -6496,6 +6541,13 @@
           "evidence_locator": "printed p131 P131-C,D",
           "rationale": "3/1 rear switch 30 R twice, literal 15-R BL-R, plus knob button illustration. Physical locator/labels, not installed mating orientation, 15I discrepancy, contact resistance, thresholds, timing or crank transients.",
           "origin_review_commit": "728904ec906dbaf7a6c358bba98e676858aa4344"
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p132 S132-01–04",
+          "rationale": "Functional schematic only; no installed part, connector physical viewing side or market lighting hardware fitment."
         }
       ]
     },
@@ -6640,6 +6692,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p130 S130-02–04",
           "rationale": "No starter50,3/40 P/N, LH30 or crank rotation; optional kickdown switch separate."
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p132 S132-02,04; M132-2",
+          "rationale": "3/40 closed in released inset, C166:6→5 with downstream starter winding return, 2/45 coil2 shares upstream J_START; p22/p42 and prior supplemental LH30 P/N idle-load mechanism consistent. No full selector matrix, exact 935 thresholds or actual stall evidence. Isolated open not series RUN interruption; shared loading/backfeed remains conditional.",
+          "origin_review_commit": "1e4cd7b8f8086b34cd074f08486938137276db29"
         }
       ],
       "thematic_cross_audits": [
@@ -7167,6 +7227,14 @@
           "evidence_locator": "printed p131 P131-B,D,E",
           "rationale": "AW 2/8 raw 15/1 BL+BL-R,31/2 SB,87/3 Y,86/4 BN,87a/5 Y-R,6 VO-W,8 BL-SB; p130 numeric/DIN order reversed, 6/G functional vs 6 physical. M46 9/87b and8/85 differ. No contact topology/rating, latch timing, suppression or actual interchange.",
           "origin_review_commit": "728904ec906dbaf7a6c358bba98e676858aa4344"
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p132 S132-04",
+          "rationale": "2/45 coil4/2 and contact1/3 distinct from 2/8 OD; series diode-like symbol and mechanically linked contact depicted. No installed relay number, socket, ratings or internal circuit proof.",
+          "origin_review_commit": "1e4cd7b8f8086b34cd074f08486938137276db29"
         }
       ]
     },
@@ -12228,6 +12296,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p131 P131-I",
           "rationale": "No C1:24,31/6 or front31/1/31/2 parenthetical variant; central ground locations only."
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p132 S132-02,04",
+          "rationale": "No shield termination, C1:24/31/6, raw sensor or E output, EZK20/C51 ground, C132/amplifier/knock; central/start case ground not equivalent."
         }
       ],
       "thematic_cross_audits": [
@@ -14374,6 +14449,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p129 P129-A,F,G,I",
           "rationale": "C2 and C117 are not illustrated; no new physical evidence for p128 dashed C2:25 Y-GR or prior LH A2, ECT, EZK feed, tach or other pin conflicts. No C2 alias or fitted orientation inferred."
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p132 S132-02,03,04",
+          "rationale": "C2:1 BL-GN, C2:43 P-SB dashed and44 BN-OR dashed, C51:5 BL-GN. These are source-local functional routes; no actual connector view, continuity, market option or electrical limits.",
+          "origin_review_commit": "1e4cd7b8f8086b34cd074f08486938137276db29"
         }
       ]
     },
@@ -14951,6 +15034,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p129 P129-F,G,I",
           "rationale": "No C1:24 or C2:10/C3:7, only M46 selected C166/C113/C15 leads."
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p132 S132-02,03",
+          "rationale": "Only C2:1/43/44 and C51:5 drawn; no original disputed ECU/ECT/OBD/tach/D+/oil/washer/diagnostic/alternator terminals or profile-specific electrical measurements; no pin equivalence inferred."
         }
       ],
       "thematic_cross_audits": [
@@ -15475,6 +15565,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p129 P129-A,F,G,I",
           "rationale": "C2 and C117 are not illustrated; no new physical evidence for p128 dashed C2:25 Y-GR or prior LH A2, ECT, EZK feed, tach or other pin conflicts. No C2 alias or fitted orientation inferred."
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p132 S132-02,03",
+          "rationale": "Only C2:1/43/44 and C51:5 drawn; no original disputed ECU/ECT/OBD/tach/D+/oil/washer/diagnostic/alternator terminals or profile-specific electrical measurements; no pin equivalence inferred."
         }
       ]
     },
@@ -15998,6 +16095,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p129 P129-A,F,G,I",
           "rationale": "C2 and C117 are not illustrated; no new physical evidence for p128 dashed C2:25 Y-GR or prior LH A2, ECT, EZK feed, tach or other pin conflicts. No C2 alias or fitted orientation inferred."
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p132 S132-02,03",
+          "rationale": "Only C2:1/43/44 and C51:5 drawn; no original disputed ECU/ECT/OBD/tach/D+/oil/washer/diagnostic/alternator terminals or profile-specific electrical measurements; no pin equivalence inferred."
         }
       ],
       "thematic_cross_audits": [
@@ -16532,6 +16636,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p129 P129-A,F,G,I",
           "rationale": "C2 and C117 are not illustrated; no new physical evidence for p128 dashed C2:25 Y-GR or prior LH A2, ECT, EZK feed, tach or other pin conflicts. No C2 alias or fitted orientation inferred."
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p132 S132-02",
+          "rationale": "C166:6/5→C2:1→C51:5→6/25:50, unnumbered starter ground; upstream branch also feeds relay coil2. No 17/1 or LH30 drawn here, no starter30 cable/31/4 proof, windings/current/timing/rotation not quantified. Separate key50, selector state and actual RPM.",
+          "origin_review_commit": "1e4cd7b8f8086b34cd074f08486938137276db29"
         }
       ],
       "thematic_cross_audits": [
@@ -17059,6 +17171,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p129 P129-A,F,G,I",
           "rationale": "C2 and C117 are not illustrated; no new physical evidence for p128 dashed C2:25 Y-GR or prior LH A2, ECT, EZK feed, tach or other pin conflicts. No C2 alias or fitted orientation inferred."
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p132 S132-02,03",
+          "rationale": "Only C2:1/43/44 and C51:5 drawn; no original disputed ECU/ECT/OBD/tach/D+/oil/washer/diagnostic/alternator terminals or profile-specific electrical measurements; no pin equivalence inferred."
         }
       ],
       "thematic_cross_audits": [
@@ -17590,6 +17709,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p129 P129-A,F,G,I",
           "rationale": "C2 and C117 are not illustrated; no new physical evidence for p128 dashed C2:25 Y-GR or prior LH A2, ECT, EZK feed, tach or other pin conflicts. No C2 alias or fitted orientation inferred."
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p132 S132-02,03",
+          "rationale": "Only C2:1/43/44 and C51:5 drawn; no original disputed ECU/ECT/OBD/tach/D+/oil/washer/diagnostic/alternator terminals or profile-specific electrical measurements; no pin equivalence inferred."
         }
       ]
     },
@@ -18091,6 +18217,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p129 P129-A,F,G,I",
           "rationale": "C2 and C117 are not illustrated; no new physical evidence for p128 dashed C2:25 Y-GR or prior LH A2, ECT, EZK feed, tach or other pin conflicts. No C2 alias or fitted orientation inferred."
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p132 S132-02,03,04",
+          "rationale": "C2:1 BL-GN, C2:43 P-SB dashed and44 BN-OR dashed, C51:5 BL-GN. These are source-local functional routes; no actual connector view, continuity, market option or electrical limits.",
+          "origin_review_commit": "1e4cd7b8f8086b34cd074f08486938137276db29"
         }
       ]
     },
@@ -20609,6 +20743,13 @@
           "rationale": "Separate 7/7 location, C51:1/8 and C2:20/21 corroborate p114; no 7/16 calibration or installed continuity.",
           "evidence_locator": "printed p115 panels C,P,Q",
           "origin_review_commit": "dc1966d2a8dd3e9026e1ba0f7994a18f50b5cd87"
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p132 S132-02,03",
+          "rationale": "Only C2:1/43/44 and C51:5 drawn; no original disputed ECU/ECT/OBD/tach/D+/oil/washer/diagnostic/alternator terminals or profile-specific electrical measurements; no pin equivalence inferred."
         }
       ],
       "thematic_cross_audits": [
@@ -21495,6 +21636,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p131 P131-B,I",
           "rationale": "No shielding termination, C51/C132/EZK20 or knock/amplifier reference; AW central ground illustration not equivalent."
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p132 S132-02,04",
+          "rationale": "No shield termination, C1:24/31/6, raw sensor or E output, EZK20/C51 ground, C132/amplifier/knock; central/start case ground not equivalent."
         }
       ]
     },
@@ -21964,6 +22112,14 @@
           "rationale": "Physical C51:1,2,8 leads only; no mating-side or electrical values.",
           "evidence_locator": "printed p115 panels P",
           "origin_review_commit": "dc1966d2a8dd3e9026e1ba0f7994a18f50b5cd87"
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p132 S132-02,03,04",
+          "rationale": "C2:1 BL-GN, C2:43 P-SB dashed and44 BN-OR dashed, C51:5 BL-GN. These are source-local functional routes; no actual connector view, continuity, market option or electrical limits.",
+          "origin_review_commit": "1e4cd7b8f8086b34cd074f08486938137276db29"
         }
       ]
     },
@@ -22904,6 +23060,14 @@
             "retained_current_status": "PARTIAL"
           },
           "origin_review_commit": "fd5e54a8a38ee909194b944ece2c235aa01662ab"
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p132 S132-02,03,04",
+          "rationale": "C7:8 BL-GN→BN-W coil feed, 5/6 P with dashed P-SB to4/3:2,7 BN→W to lock solenoid, 2 GN-Y/1 Y-BN brake switch with7/75:9 and dashed C155:4→4/16:25/4/3:7. Adds AW brake/start signal branching; no full cruise dual-input timing, physical mating orientation, fitted option or actual electrical fault behavior.",
+          "origin_review_commit": "1e4cd7b8f8086b34cd074f08486938137276db29"
         }
       ]
     },
@@ -24925,6 +25089,14 @@
           "evidence_locator": "printed p131 P131-B,I",
           "rationale": "Separate 31/31 strip and 31/10 multi-lead physical attachment; 2/8 31/2 SB. No LH pump, horn, front ground conductor identity, common impedance, loaded drop or correlation measured.",
           "origin_review_commit": "728904ec906dbaf7a6c358bba98e676858aa4344"
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p132 S132-04",
+          "rationale": "8/36 SB through C139:4 to31/31→31/10; central ground load additional to prior LH/horn/lighting paths. No shared conductor identity, impedance or correlated voltage drops measured.",
+          "origin_review_commit": "da645aedeb1d630d7b4621b1f82732f84c901e7a"
         }
       ]
     },
@@ -27446,6 +27618,14 @@
             "retained_current_status": "PARTIAL"
           },
           "origin_review_commit": "fd5e54a8a38ee909194b944ece2c235aa01662ab"
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p132 S132-02,03,04",
+          "rationale": "C7:8 BL-GN→BN-W coil feed, 5/6 P with dashed P-SB to4/3:2,7 BN→W to lock solenoid, 2 GN-Y/1 Y-BN brake switch with7/75:9 and dashed C155:4→4/16:25/4/3:7. Adds AW brake/start signal branching; no full cruise dual-input timing, physical mating orientation, fitted option or actual electrical fault behavior.",
+          "origin_review_commit": "da645aedeb1d630d7b4621b1f82732f84c901e7a"
         }
       ],
       "thematic_cross_audits": [
@@ -27916,6 +28096,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Only selected C1:22/23/26/31/32/35/36, not sender/primer pump, speed sensor, pin24, heater/window, 31/6, sealed7/33 or their orientation.",
           "evidence_locator": "printed p127 panels J/O"
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p132 S132-02,04",
+          "rationale": "No shield termination, C1:24/31/6, raw sensor or E output, EZK20/C51 ground, C132/amplifier/knock; central/start case ground not equivalent."
         }
       ],
       "thematic_cross_audits": [
@@ -28007,6 +28194,13 @@
           "rationale": "4/3 connector terminal14 Y explicitly shown; p98 B2/p30 documentary endpoint corroborated, no protocol or actual fitment.",
           "evidence_locator": "p99 original 6x physical panels; P030-D03 comparison",
           "origin_review_commit": "45eae7ccff3b24ee0fb517db8c1f50e9c8a61323"
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p132 S132-03,04",
+          "rationale": "No cruise 4/3:14 B2 protocol, stalk/actuator, B5/B6/A3 or C158. Offpage 4/3:2/7 only; no diagnostic mapping."
         }
       ]
     },
@@ -28152,6 +28346,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p129 P129-F,I",
           "rationale": "C166 pins3/4 are M46 selected leads, not stalk switch3/4; no cruise/stalk contact evidence."
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p132 S132-03,04",
+          "rationale": "No cruise 4/3:14 B2 protocol, stalk/actuator, B5/B6/A3 or C158. Offpage 4/3:2/7 only; no diagnostic mapping."
         }
       ]
     },
@@ -28255,6 +28456,14 @@
           "evidence_locator": "printed p129 P129-F,G,I",
           "rationale": "C166 physical wire-entry illustration with1 BN,2 BL,3 Y,4 BL-SB, C113:1 BN/2 BL, C15:1 Y/2 BL-SB. M46-specific evidence, not cruise or AW fitment; actual mating face and continuity unknown.",
           "origin_review_commit": "47bce8427ecf03a1fa311a7606a6101be0f1e522"
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p132 S132-02,03,04",
+          "rationale": "C7:8 BL-GN→BN-W coil feed, 5/6 P with dashed P-SB to4/3:2,7 BN→W to lock solenoid, 2 GN-Y/1 Y-BN brake switch with7/75:9 and dashed C155:4→4/16:25/4/3:7. Adds AW brake/start signal branching; no full cruise dual-input timing, physical mating orientation, fitted option or actual electrical fault behavior.",
+          "origin_review_commit": "da645aedeb1d630d7b4621b1f82732f84c901e7a"
         }
       ],
       "thematic_cross_audits": [
@@ -28427,6 +28636,14 @@
             "prior_status": "OPEN",
             "retained_current_status": "OPEN"
           }
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p132 S132-02,03,04",
+          "rationale": "C7:8 BL-GN→BN-W coil feed, 5/6 P with dashed P-SB to4/3:2,7 BN→W to lock solenoid, 2 GN-Y/1 Y-BN brake switch with7/75:9 and dashed C155:4→4/16:25/4/3:7. Adds AW brake/start signal branching; no full cruise dual-input timing, physical mating orientation, fitted option or actual electrical fault behavior.",
+          "origin_review_commit": "da645aedeb1d630d7b4621b1f82732f84c901e7a"
         }
       ]
     },
@@ -29227,6 +29444,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p129 P129-A,F,G,I",
           "rationale": "C2 and C117 are not illustrated; no new physical evidence for p128 dashed C2:25 Y-GR or prior LH A2, ECT, EZK feed, tach or other pin conflicts. No C2 alias or fitted orientation inferred."
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p132 S132-02,03",
+          "rationale": "Only C2:1/43/44 and C51:5 drawn; no original disputed ECU/ECT/OBD/tach/D+/oil/washer/diagnostic/alternator terminals or profile-specific electrical measurements; no pin equivalence inferred."
         }
       ],
       "thematic_cross_audits": [
@@ -29903,6 +30127,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p129 P129-A,F,G,I",
           "rationale": "C2 and C117 are not illustrated; no new physical evidence for p128 dashed C2:25 Y-GR or prior LH A2, ECT, EZK feed, tach or other pin conflicts. No C2 alias or fitted orientation inferred."
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p132 S132-02,03",
+          "rationale": "Only C2:1/43/44 and C51:5 drawn; no original disputed ECU/ECT/OBD/tach/D+/oil/washer/diagnostic/alternator terminals or profile-specific electrical measurements; no pin equivalence inferred."
         }
       ]
     },
@@ -30413,6 +30644,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p129 P129-A,F,G,I",
           "rationale": "C2 and C117 are not illustrated; no new physical evidence for p128 dashed C2:25 Y-GR or prior LH A2, ECT, EZK feed, tach or other pin conflicts. No C2 alias or fitted orientation inferred."
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p132 S132-02,03",
+          "rationale": "Only C2:1/43/44 and C51:5 drawn; no original disputed ECU/ECT/OBD/tach/D+/oil/washer/diagnostic/alternator terminals or profile-specific electrical measurements; no pin equivalence inferred."
         }
       ],
       "thematic_cross_audits": [
@@ -31079,6 +31317,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p131 P131-A–J",
           "rationale": "No LH D1/4/6/4/40, tach A/A6, C2:25/C117:2; optional E:1/6 VO-W not those signals."
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p132 S132-02,03",
+          "rationale": "Only C2:1/43/44 and C51:5 drawn; no original disputed ECU/ECT/OBD/tach/D+/oil/washer/diagnostic/alternator terminals or profile-specific electrical measurements; no pin equivalence inferred."
         }
       ]
     },
@@ -31881,6 +32126,14 @@
           "evidence_locator": "printed p131 P131-C,H",
           "rationale": "15/1 three selected R leads and 3/1 two 30 R; no total branch count, fitted cable gauge, alternator/starter terminal, antenna or internal rail geometry.",
           "origin_review_commit": "43ca54422e58f69afa4a3508add945169581a343"
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p132 S132-01,02",
+          "rationale": "Battery R→15/1→two 30 R leads and F2/F4 supply, plus F9/F10 bridge. No total branch count, starter30/alternator cable geometry, radio antenna branch, internal rail or physical socket evidence.",
+          "origin_review_commit": "da645aedeb1d630d7b4621b1f82732f84c901e7a"
         }
       ]
     },
@@ -31948,6 +32201,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "10/87 icon only, no D+ wire or internal diode path. Claim: D+ R via C51:4/C2:22 to cluster C:16 and 15R D:4 warning lamp diode; p41 BL label conflict. Retain existing status and external evidence requirements.",
           "evidence_locator": "printed p115 physical panels A–S and comparison p114"
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p132 S132-02,03",
+          "rationale": "Only C2:1/43/44 and C51:5 drawn; no original disputed ECU/ECT/OBD/tach/D+/oil/washer/diagnostic/alternator terminals or profile-specific electrical measurements; no pin equivalence inferred."
         }
       ],
       "thematic_cross_audits": [
@@ -32466,6 +32726,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p129 P129-A,F,G,I",
           "rationale": "C2 and C117 are not illustrated; no new physical evidence for p128 dashed C2:25 Y-GR or prior LH A2, ECT, EZK feed, tach or other pin conflicts. No C2 alias or fitted orientation inferred."
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p132 S132-02,03",
+          "rationale": "Only C2:1/43/44 and C51:5 drawn; no original disputed ECU/ECT/OBD/tach/D+/oil/washer/diagnostic/alternator terminals or profile-specific electrical measurements; no pin equivalence inferred."
         }
       ]
     },
@@ -32565,6 +32832,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p130 S130-02–04",
           "rationale": "No starter50,3/40 P/N, LH30 or crank rotation; optional kickdown switch separate."
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p132 S132-02,04; M132-2",
+          "rationale": "3/40 closed in released inset, C166:6→5 with downstream starter winding return, 2/45 coil2 shares upstream J_START; p22/p42 and prior supplemental LH30 P/N idle-load mechanism consistent. No full selector matrix, exact 935 thresholds or actual stall evidence. Isolated open not series RUN interruption; shared loading/backfeed remains conditional.",
+          "origin_review_commit": "da645aedeb1d630d7b4621b1f82732f84c901e7a"
         }
       ],
       "thematic_cross_audits": [
@@ -32660,6 +32935,14 @@
           "evidence_locator": "printed p129 P129-F,G,I",
           "rationale": "M46 physical C166:1–4 labels agree p128; no AW3/40, C166:5/6 start route, LH30, P/N state matrix or fitted AW part evidence. Distinguish shared housing from function.",
           "origin_review_commit": "47bce8427ecf03a1fa311a7606a6101be0f1e522"
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p132 S132-02",
+          "rationale": "C166:6/5→C2:1→C51:5→6/25:50, unnumbered starter ground; upstream branch also feeds relay coil2. No 17/1 or LH30 drawn here, no starter30 cable/31/4 proof, windings/current/timing/rotation not quantified. Separate key50, selector state and actual RPM.",
+          "origin_review_commit": "da645aedeb1d630d7b4621b1f82732f84c901e7a"
         }
       ],
       "thematic_cross_audits": [
@@ -32703,6 +32986,14 @@
           "rationale": "p100 6/25 terminal50, solenoid/contact, motor winding and unnumbered return schematic corroborates start actuator architecture only; no pull-in current, timing, hold or motor rotation measurement.",
           "evidence_locator": "p100 O100-01–08 and enlarged original; P042-D03 comparison",
           "origin_review_commit": "03a0b81d2008164288eda3f067f78ca91274de5d"
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p132 S132-02",
+          "rationale": "C166:6/5→C2:1→C51:5→6/25:50, unnumbered starter ground; upstream branch also feeds relay coil2. No 17/1 or LH30 drawn here, no starter30 cable/31/4 proof, windings/current/timing/rotation not quantified. Separate key50, selector state and actual RPM.",
+          "origin_review_commit": "da645aedeb1d630d7b4621b1f82732f84c901e7a"
         }
       ]
     },
@@ -32737,6 +33028,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Starter50 and unnumbered ground symbol only; no 30 cable/31/4 or measured voltage drop.",
           "evidence_locator": "p100 original schematic; P042-D04 comparison"
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p132 S132-02",
+          "rationale": "C166:6/5→C2:1→C51:5→6/25:50, unnumbered starter ground; upstream branch also feeds relay coil2. No 17/1 or LH30 drawn here, no starter30 cable/31/4 proof, windings/current/timing/rotation not quantified. Separate key50, selector state and actual RPM.",
+          "origin_review_commit": "da645aedeb1d630d7b4621b1f82732f84c901e7a"
         }
       ]
     },
@@ -32760,6 +33059,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Preparation circuit is not independent complete starter audit.",
           "evidence_locator": "p100 original schematic; P042-D05 comparison"
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p132 S132-01–04",
+          "rationale": "This source cannot complete independent exhaustive segment-to-image coverage of previous starter/lighting circuits or actual electrical specifications."
         }
       ]
     },
@@ -32846,6 +33152,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p130 S130-01–04",
           "rationale": "No fitted part number, physical starter or mating orientation."
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p132 S132-02",
+          "rationale": "C166:6 P(W)/P and5 BL-GN/BL plus C2:1/C51:5 corroborate p42; p133 lookahead C166:3/4 physical discrepancy remains open. No fitted orientation, part or reversing carrier mapping.",
+          "origin_review_commit": "da645aedeb1d630d7b4621b1f82732f84c901e7a"
         }
       ],
       "thematic_cross_audits": [
@@ -34043,6 +34357,13 @@
             "prior_status": "PARTIAL",
             "retained_current_status": "PARTIAL"
           }
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p132 S132-03",
+          "rationale": "7/75:9 brake input only; no sensing windings, 3/4/5/S, rear carrier identifiers, lamp output10/11, tail or low beam threshold, or fitted hardware."
         }
       ]
     },
@@ -34715,6 +35036,14 @@
           "evidence_locator": "printed p131 P131-B,I",
           "rationale": "Separate 31/31 strip and 31/10 multi-lead physical attachment; 2/8 31/2 SB. No LH pump, horn, front ground conductor identity, common impedance, loaded drop or correlation measured.",
           "origin_review_commit": "43ca54422e58f69afa4a3508add945169581a343"
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p132 S132-04",
+          "rationale": "8/36 SB through C139:4 to31/31→31/10; central ground load additional to prior LH/horn/lighting paths. No shared conductor identity, impedance or correlated voltage drops measured.",
+          "origin_review_commit": "6b0cb7fc3adff63a90bd8fb024c0df7290c95b57"
         }
       ]
     },
@@ -35112,6 +35441,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Radio illumination references cannot close p46 complete segment graph.",
           "evidence_locator": "printed p126 S126-03"
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p132 S132-01–04",
+          "rationale": "This source cannot complete independent exhaustive segment-to-image coverage of previous starter/lighting circuits or actual electrical specifications."
         }
       ]
     },
@@ -35581,6 +35917,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p129 P129-B,J",
           "rationale": "Physical M46 relay and central ground only; no lighting/foglamp-specific relay, connector or market variant."
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p132 S132-01–04",
+          "rationale": "Functional schematic only; no installed part, connector physical viewing side or market lighting hardware fitment."
         }
       ],
       "owner_annotations": [
@@ -36754,6 +37097,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "2/37:12 offpage only, no coil/contact/cavity/87b, physical rail/D3 or regional load evidence.",
           "evidence_locator": "printed p126 S126-03"
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p132 S132-01–04",
+          "rationale": "This source cannot complete independent exhaustive segment-to-image coverage of previous starter/lighting circuits or actual electrical specifications."
         }
       ]
     },
@@ -37885,6 +38235,13 @@
             "prior_status": "OPEN",
             "retained_current_status": "OPEN"
           }
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p132 S132-01–04",
+          "rationale": "This source cannot complete independent exhaustive segment-to-image coverage of previous starter/lighting circuits or actual electrical specifications."
         }
       ]
     },
@@ -38749,6 +39106,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "2/3:6 Y reference only, no regulator internals, load/voltage/duty/threshold or physical housing.",
           "evidence_locator": "printed p126 S126-03"
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p132 S132-01–04",
+          "rationale": "This source cannot complete independent exhaustive segment-to-image coverage of previous starter/lighting circuits or actual electrical specifications."
         }
       ]
     },
@@ -39950,6 +40314,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p131 P131-A–J",
           "rationale": "No USA/Canada headlamp/position lamp terminal or F17 path; no Canadian exhaustive or electrical observer proof."
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p132 S132-01–04",
+          "rationale": "This source cannot complete independent exhaustive segment-to-image coverage of previous starter/lighting circuits or actual electrical specifications."
         }
       ],
       "owner_annotations": [
@@ -40415,6 +40786,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p129 P129-B,J",
           "rationale": "Physical M46 relay and central ground only; no lighting/foglamp-specific relay, connector or market variant."
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p132 S132-01–04",
+          "rationale": "Functional schematic only; no installed part, connector physical viewing side or market lighting hardware fitment."
         }
       ],
       "owner_annotations": [
@@ -41225,6 +41603,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "2/37:12 offpage only, no coil/contact/cavity/87b, physical rail/D3 or regional load evidence.",
           "evidence_locator": "printed p126 S126-03"
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p132 S132-01–04",
+          "rationale": "No Canadian direct high-beam, F19/2/2, fog lamp terminals, relay2/37 or lamp load evidence."
         }
       ],
       "owner_annotations": [
@@ -41817,6 +42202,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p131 P131-A–J",
           "rationale": "No USA/Canada headlamp/position lamp terminal or F17 path; no Canadian exhaustive or electrical observer proof."
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p132 S132-01–04",
+          "rationale": "This source cannot complete independent exhaustive segment-to-image coverage of previous starter/lighting circuits or actual electrical specifications."
         }
       ]
     },
@@ -42263,6 +42655,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p129 P129-B,J",
           "rationale": "Physical M46 relay and central ground only; no lighting/foglamp-specific relay, connector or market variant."
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p132 S132-01–04",
+          "rationale": "Functional schematic only; no installed part, connector physical viewing side or market lighting hardware fitment."
         }
       ],
       "owner_annotations": [
@@ -44129,6 +44528,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C1/C98 audio/antenna illustration only; no rear lamp carrier/monitor/turn/reverse/fog wiring, D5 pins2/5/6/7/8 or rear fog lead multiplicity. Cannot infer lamp fitment.",
           "evidence_locator": "printed p127 panels D/J/O"
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p132 S132-03",
+          "rationale": "7/75:9 brake input only; no sensing windings, 3/4/5/S, rear carrier identifiers, lamp output10/11, tail or low beam threshold, or fitted hardware."
         }
       ]
     },
@@ -45527,6 +45933,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p119 P119-A–I; compare origin issue",
           "rationale": "No North American tail/plate carriers or monitor electrical behavior."
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p132 S132-01–04",
+          "rationale": "This source cannot complete independent exhaustive segment-to-image coverage of previous starter/lighting circuits or actual electrical specifications."
         }
       ]
     },
@@ -46161,6 +46574,13 @@
             "retained_current_status": "CONFLICT"
           },
           "origin_review_commit": "09c8f2585e6b896346c865f02906f6d6abe01c56"
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p132 S132-03",
+          "rationale": "7/75:9 brake input only; no sensing windings, 3/4/5/S, rear carrier identifiers, lamp output10/11, tail or low beam threshold, or fitted hardware."
         }
       ]
     },
@@ -46276,6 +46696,14 @@
             "retained_current_status": "PARTIAL"
           },
           "origin_review_commit": "fd5e54a8a38ee909194b944ece2c235aa01662ab"
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p132 S132-01,03",
+          "rationale": "Permanent F2/F4 upper supply bridge, F4:2→C7:2 GN-Y→3/9→C7:1 Y-BN→7/75:9 plus2/45 contact1 and optional module branch. No rear brake winding/output assignment, 5/S profile, towing/extra lamp fitment, current or actual observer fault proof.",
+          "origin_review_commit": "6b0cb7fc3adff63a90bd8fb024c0df7290c95b57"
         }
       ]
     },
@@ -46572,6 +47000,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C1/C98 audio/antenna illustration only; no rear lamp carrier/monitor/turn/reverse/fog wiring, D5 pins2/5/6/7/8 or rear fog lead multiplicity. Cannot infer lamp fitment.",
           "evidence_locator": "printed p127 panels D/J/O"
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p132 S132-01,03",
+          "rationale": "Permanent F2/F4 upper supply bridge, F4:2→C7:2 GN-Y→3/9→C7:1 Y-BN→7/75:9 plus2/45 contact1 and optional module branch. No rear brake winding/output assignment, 5/S profile, towing/extra lamp fitment, current or actual observer fault proof.",
+          "origin_review_commit": "6b0cb7fc3adff63a90bd8fb024c0df7290c95b57"
         }
       ]
     },
@@ -46954,6 +47390,14 @@
             "retained_current_status": "CONFLICT"
           },
           "origin_review_commit": "09c8f2585e6b896346c865f02906f6d6abe01c56"
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p132 S132-01,03",
+          "rationale": "Permanent F2/F4 upper supply bridge, F4:2→C7:2 GN-Y→3/9→C7:1 Y-BN→7/75:9 plus2/45 contact1 and optional module branch. No rear brake winding/output assignment, 5/S profile, towing/extra lamp fitment, current or actual observer fault proof.",
+          "origin_review_commit": "6b0cb7fc3adff63a90bd8fb024c0df7290c95b57"
         }
       ]
     },
@@ -47363,6 +47807,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C1/C98 audio/antenna illustration only; no rear lamp carrier/monitor/turn/reverse/fog wiring, D5 pins2/5/6/7/8 or rear fog lead multiplicity. Cannot infer lamp fitment.",
           "evidence_locator": "printed p127 panels D/J/O"
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p132 S132-01,03",
+          "rationale": "Permanent F2/F4 upper supply bridge, F4:2→C7:2 GN-Y→3/9→C7:1 Y-BN→7/75:9 plus2/45 contact1 and optional module branch. No rear brake winding/output assignment, 5/S profile, towing/extra lamp fitment, current or actual observer fault proof.",
+          "origin_review_commit": "6b0cb7fc3adff63a90bd8fb024c0df7290c95b57"
         }
       ]
     },
@@ -47562,6 +48014,13 @@
             "retained_current_status": "PARTIAL"
           },
           "origin_review_commit": "09c8f2585e6b896346c865f02906f6d6abe01c56"
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p132 S132-03",
+          "rationale": "7/75:9 brake input only; no sensing windings, 3/4/5/S, rear carrier identifiers, lamp output10/11, tail or low beam threshold, or fitted hardware."
         }
       ]
     },
@@ -47647,6 +48106,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p130 S130-02–04",
           "rationale": "No reverse3/10,C15:3/4,C166:7/8; OD connectors separate."
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p132 S132-02",
+          "rationale": "C166:5/6 start node distinct from reverse7/8, 3/10 and M46 C166:1–4/C15/C113. No reversing or M46 path, F12 tap or switch adjustment evidence."
         }
       ],
       "thematic_cross_audits": [
@@ -48084,6 +48550,13 @@
           "evidence_locator": "printed p131 P131-B,C",
           "rationale": "11/12 highlighted, 15-R BL-R, D:4 separately labelled at A. No F12 numbered taps: p130:4 vs p68:3/p102:2 remains. No F13/F11, reverse, OBD A4,15/9 or F3/F5 rail equivalence or physical continuity.",
           "origin_review_commit": "43ca54422e58f69afa4a3508add945169581a343"
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p132 S132-02",
+          "rationale": "C166:5/6 start node distinct from reverse7/8, 3/10 and M46 C166:1–4/C15/C113. No reversing or M46 path, F12 tap or switch adjustment evidence."
         }
       ],
       "thematic_cross_audits": [
@@ -48162,6 +48635,14 @@
           "evidence_locator": "printed p129 P129-F,I",
           "rationale": "M46 C166:1–4 (3 Y,4 BL-SB) and C15:1 Y/2 BL-SB selected physical leads; p68 reverse pins7/8 and C15:3/4 not shown, not vacant. AW p132/p133 start/shift-lock cavity conflict remains; no substitution.",
           "origin_review_commit": "ea36624b49e6f00465a5e1a8ea20d6ad79cc93e3"
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p132 S132-02",
+          "rationale": "C166:6 P(W)/P and5 BL-GN/BL plus C2:1/C51:5 corroborate p42; p133 lookahead C166:3/4 physical discrepancy remains open. No fitted orientation, part or reversing carrier mapping.",
+          "origin_review_commit": "6b0cb7fc3adff63a90bd8fb024c0df7290c95b57"
         }
       ],
       "thematic_cross_audits": [
@@ -48202,6 +48683,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "LH30 noted only as excluded alternate C3:5 profile; no ECU935 state thresholds, P/N semantics or stall evidence.",
           "evidence_locator": "printed p94 four state illustrations; P068-D03 comparison"
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p132 S132-02,04; M132-2",
+          "rationale": "3/40 closed in released inset, C166:6→5 with downstream starter winding return, 2/45 coil2 shares upstream J_START; p22/p42 and prior supplemental LH30 P/N idle-load mechanism consistent. No full selector matrix, exact 935 thresholds or actual stall evidence. Isolated open not series RUN interruption; shared loading/backfeed remains conditional.",
+          "origin_review_commit": "6b0cb7fc3adff63a90bd8fb024c0df7290c95b57"
         }
       ],
       "thematic_cross_audits": [
@@ -48286,6 +48775,14 @@
           "evidence_locator": "printed p129 P129-F,I",
           "rationale": "M46 C166:1–4 (3 Y,4 BL-SB) and C15:1 Y/2 BL-SB selected physical leads; p68 reverse pins7/8 and C15:3/4 not shown, not vacant. AW p132/p133 start/shift-lock cavity conflict remains; no substitution.",
           "origin_review_commit": "ea36624b49e6f00465a5e1a8ea20d6ad79cc93e3"
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p132 S132-02",
+          "rationale": "C166:6 P(W)/P and5 BL-GN/BL plus C2:1/C51:5 corroborate p42; p133 lookahead C166:3/4 physical discrepancy remains open. No fitted orientation, part or reversing carrier mapping.",
+          "origin_review_commit": "6b0cb7fc3adff63a90bd8fb024c0df7290c95b57"
         }
       ],
       "thematic_cross_audits": [
@@ -48508,6 +49005,14 @@
           "evidence_locator": "printed p130 S130-01–03",
           "rationale": "OD 15R shared supply category, D4 upstream of F12; OD 3/43 and2/8 distinct from shift-lock2/45/start inhibitor3/40. No direct RUN interruption or stall causation proven.",
           "origin_review_commit": "8eddacbeeb686066375e72bcd0ef2da57aa1bb4e"
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p132 S132-02,04; M132-2",
+          "rationale": "3/40 closed in released inset, C166:6→5 with downstream starter winding return, 2/45 coil2 shares upstream J_START; p22/p42 and prior supplemental LH30 P/N idle-load mechanism consistent. No full selector matrix, exact 935 thresholds or actual stall evidence. Isolated open not series RUN interruption; shared loading/backfeed remains conditional.",
+          "origin_review_commit": "6b0cb7fc3adff63a90bd8fb024c0df7290c95b57"
         }
       ],
       "thematic_cross_audits": [
@@ -50160,6 +50665,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C3:7 absent.",
           "evidence_locator": "printed p99 original 6x physical panels; P075-A-D01 comparison"
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p132 S132-02,03",
+          "rationale": "Only C2:1/43/44 and C51:5 drawn; no original disputed ECU/ECT/OBD/tach/D+/oil/washer/diagnostic/alternator terminals or profile-specific electrical measurements; no pin equivalence inferred."
         }
       ]
     },
@@ -50508,6 +51020,14 @@
           "rationale": "Radio A10 W/A11 BL and C9:10 SB shown; no C9:3/6, C139/D1, actual controlled-return connection or climate/seat option proof.",
           "evidence_locator": "printed p127 panels H/I",
           "origin_review_commit": "0404ff17edef4cfaa2ef3a882bcb9023cebf93db"
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p132 S132-04",
+          "rationale": "C139:2 W to solenoid, :4 SB ground are explicit shift-lock functions. No illumination branch, climate/seat option or connector physical occupancy proved.",
+          "origin_review_commit": "6b0cb7fc3adff63a90bd8fb024c0df7290c95b57"
         }
       ]
     },
@@ -51673,6 +52193,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p129 P129-B,J",
           "rationale": "Physical M46 relay and central ground only; no lighting/foglamp-specific relay, connector or market variant."
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p132 S132-01–04",
+          "rationale": "No Canadian direct high-beam, F19/2/2, fog lamp terminals, relay2/37 or lamp load evidence."
         }
       ]
     },
@@ -52632,6 +53159,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No F19 or front fog relay contact or load path. Reviewed specific claim: USA/CDN F19 output printed2 GN to fog relay2/2:86 and printed3 GN to left low beam10/70; actual tap geometry, low-beam gating and safe electrical behavior. Preserve prior status and external evidence requirements.",
           "evidence_locator": "printed p114 connector legend and upper/lower/external schematic regions"
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p132 S132-01–04",
+          "rationale": "No Canadian direct high-beam, F19/2/2, fog lamp terminals, relay2/37 or lamp load evidence."
         }
       ]
     },
@@ -53617,6 +54151,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p131 P131-B,C",
           "rationale": "No F2/F6/F9/F10/F15/F16 or X/R bridges, no F15 lower outlet."
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p132 S132-01,03,04",
+          "rationale": "15I BL-Y→F10/F9 upper bridge and F9:3 BL-GN shift-lock feed, F2/F4 permanent bridge. Adds independent load path; no F2/F6, D5:10 F9:2, flasher or seatbelt timing/contact matrix, socket geometry or common-load equivalence.",
+          "origin_review_commit": "6b0cb7fc3adff63a90bd8fb024c0df7290c95b57"
         }
       ]
     },
@@ -54337,6 +54879,14 @@
           "evidence_locator": "printed p131 P131-C,H",
           "rationale": "15/1 three selected R leads and 3/1 two 30 R; no total branch count, fitted cable gauge, alternator/starter terminal, antenna or internal rail geometry.",
           "origin_review_commit": "43ca54422e58f69afa4a3508add945169581a343"
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p132 S132-01,02",
+          "rationale": "Battery R→15/1→two 30 R leads and F2/F4 supply, plus F9/F10 bridge. No total branch count, starter30/alternator cable geometry, radio antenna branch, internal rail or physical socket evidence.",
+          "origin_review_commit": "5186d12f5c0e7b9a9122345fba4e7051fb84252a"
         }
       ]
     },
@@ -56967,6 +57517,14 @@
           "evidence_locator": "printed p131 P131-B,I",
           "rationale": "Separate 31/31 strip and 31/10 multi-lead physical attachment; 2/8 31/2 SB. No LH pump, horn, front ground conductor identity, common impedance, loaded drop or correlation measured.",
           "origin_review_commit": "43ca54422e58f69afa4a3508add945169581a343"
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p132 S132-04",
+          "rationale": "8/36 SB through C139:4 to31/31→31/10; central ground load additional to prior LH/horn/lighting paths. No shared conductor identity, impedance or correlated voltage drops measured.",
+          "origin_review_commit": "5186d12f5c0e7b9a9122345fba4e7051fb84252a"
         }
       ]
     },
@@ -57265,6 +57823,13 @@
           "rationale": "4/16:31 BL-P, C155:7 BL-P,4/3:14 Y,C11:3 GR-OR,C157:4 BL-W,C158:4 W and17/14 GN physically printed; 4/29 connector A explicitly marked, pin4 absent. 4/9 case-ground pictogram, no terminal29, no C2:11. No option fitment or active SRS connection.",
           "evidence_locator": "p99 original 6x physical panels; P098-D03 comparison",
           "origin_review_commit": "53b29b4059eacd425a134b778ea046b9dab87ae9"
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p132 S132-03,04",
+          "rationale": "No cruise 4/3:14 B2 protocol, stalk/actuator, B5/B6/A3 or C158. Offpage 4/3:2/7 only; no diagnostic mapping."
         }
       ]
     },
@@ -57369,6 +57934,13 @@
           "rationale": "p101 physical 3/78 contact terminal1 SB and8 GN-R contradict p100 terminal1 GN-R and8 SB and p74/75. Motor6/7 colors and five two-position actuator drawings corroborate p100, 3/35 W-SB shown. 3/14/C79 location only, 2/7 position only. No remap or actuation approval.",
           "evidence_locator": "p101 3/78,3/35,2/7 and actuator panels; p100 O100-07/08; p74/75",
           "origin_review_commit": "69d431bbfb44540e1871f8f38321becd06a01d90"
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p132 S132-01–04",
+          "rationale": "No central locking2/7, 3/14/3/78/3/35 or body alternatives."
         }
       ]
     },
@@ -57704,6 +58276,14 @@
           "evidence_locator": "printed p131 P131-B,C",
           "rationale": "11/12 highlighted, 15-R BL-R, D:4 separately labelled at A. No F12 numbered taps: p130:4 vs p68:3/p102:2 remains. No F13/F11, reverse, OBD A4,15/9 or F3/F5 rail equivalence or physical continuity.",
           "origin_review_commit": "7e164c354dbf040371e2dd8fba8ef20ace313c12"
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p132 S132-01,04",
+          "rationale": "F9:3 and F4:2, F9/F10 and F2/F4 supply bridge, separate15/1 and31/31→31/10 shown functionally. No F12/F5/15/9, radio X feed, 2/5 or2/37 socket labels, physical distribution or loaded drop.",
+          "origin_review_commit": "5186d12f5c0e7b9a9122345fba4e7051fb84252a"
         }
       ]
     },
@@ -58093,6 +58673,14 @@
           "rationale": "C98:1 GN-R plus W-SB and C1:23 GN-R repeated; no D5 label or F5/F3 protected feed or C1:25 route, fuse highlight conflict persists. No actual towing terminal/load or bridging.",
           "evidence_locator": "printed p127 panels D/J/M",
           "origin_review_commit": "887f97012a219d1f820145165beb2d2085a4ed6a"
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p132 S132-01,03,04",
+          "rationale": "15I BL-Y→F10/F9 upper bridge and F9:3 BL-GN shift-lock feed, F2/F4 permanent bridge. Adds independent load path; no F2/F6, D5:10 F9:2, flasher or seatbelt timing/contact matrix, socket geometry or common-load equivalence.",
+          "origin_review_commit": "5186d12f5c0e7b9a9122345fba4e7051fb84252a"
         }
       ]
     },
@@ -58213,6 +58801,13 @@
           "evidence_locator": "printed p131 P131-B,C",
           "rationale": "11/12 highlighted, 15-R BL-R, D:4 separately labelled at A. No F12 numbered taps: p130:4 vs p68:3/p102:2 remains. No F13/F11, reverse, OBD A4,15/9 or F3/F5 rail equivalence or physical continuity.",
           "origin_review_commit": "7e164c354dbf040371e2dd8fba8ef20ace313c12"
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p132 S132-02",
+          "rationale": "C166:5/6 start node distinct from reverse7/8, 3/10 and M46 C166:1–4/C15/C113. No reversing or M46 path, F12 tap or switch adjustment evidence."
         }
       ]
     },
@@ -58689,6 +59284,14 @@
           "evidence_locator": "printed p131 P131-C,D",
           "rationale": "3/1 rear switch 30 R twice, literal 15-R BL-R, plus knob button illustration. Physical locator/labels, not installed mating orientation, 15I discrepancy, contact resistance, thresholds, timing or crank transients.",
           "origin_review_commit": "7e164c354dbf040371e2dd8fba8ef20ace313c12"
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p132 S132-01,02; M132-2",
+          "rationale": "3/1 30 R twice, 50 P and 15I BL-Y corroborate p6/p86; p103 physical 15I BL-R conflict remains. No resistance, key matrix, cranking transient or measured voltage.",
+          "origin_review_commit": "5186d12f5c0e7b9a9122345fba4e7051fb84252a"
         }
       ]
     },
@@ -59063,6 +59666,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No 7/75 internal module or winding. Claim: 7/75 3/4/5 unlabeled external functions and generic winding representation versus variant-specific 5/S input/output. Retain existing status and external evidence requirements.",
           "evidence_locator": "printed p115 physical panels A–S and comparison p114"
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p132 S132-03",
+          "rationale": "7/75:9 brake input only; no sensing windings, 3/4/5/S, rear carrier identifiers, lamp output10/11, tail or low beam threshold, or fitted hardware."
         }
       ]
     },
@@ -59203,6 +59813,14 @@
           "rationale": "10/88 optical icon distinct from 10/87; cluster rear structure and 11/41 identified, no threshold/timing or internal test diode evidence.",
           "evidence_locator": "printed p115 panels A,B",
           "origin_review_commit": "eb7a7773561bec50d66edceed118888f71df27a3"
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p132 S132-03,04",
+          "rationale": "7/75:9 brake input branches with 2/45 contact1, optional C155 and other offpage lines; separate solenoid ground through31/31→31/10. Additional potential native/observer brake input loading context; no warning K/C:15/D:4, threshold, internal monitor topology, actual false warning or suppression demonstrated.",
+          "origin_review_commit": "5186d12f5c0e7b9a9122345fba4e7051fb84252a"
         }
       ]
     },
@@ -59544,6 +60162,14 @@
           "evidence_locator": "printed p131 P131-A",
           "rationale": "Physical 10/79 upward arrow holder and L:2 Y-R/D:4 BL-R; p130 distinguishes OD command vs actual gear. Owner button observation is unmeasured. Distinct from bulb-failure C:15/7/75, other lamps and D1/D2 sensor path; no PCB, diode rail, 11/41, optical loading, hydraulic or actual observer proof.",
           "origin_review_commit": "7e164c354dbf040371e2dd8fba8ef20ace313c12"
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p132 S132-03,04",
+          "rationale": "7/75:9 brake input branches with 2/45 contact1, optional C155 and other offpage lines; separate solenoid ground through31/31→31/10. Additional potential native/observer brake input loading context; no warning K/C:15/D:4, threshold, internal monitor topology, actual false warning or suppression demonstrated.",
+          "origin_review_commit": "5186d12f5c0e7b9a9122345fba4e7051fb84252a"
         }
       ]
     },
@@ -59670,6 +60296,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No 7/75 internal winding/terminal or series load fault path; only cluster lamp endpoint/diode bus. Reviewed specific claim: Module series winding/contact path as possible load-failure cause; distinguish upstream supply, internal series loss, downstream load and ground, monitor reporting fault. Preserve prior status and external evidence requirements.",
           "evidence_locator": "printed p114 connector legend and upper/lower/external schematic regions"
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p132 S132-01,03",
+          "rationale": "Permanent F2/F4 upper supply bridge, F4:2→C7:2 GN-Y→3/9→C7:1 Y-BN→7/75:9 plus2/45 contact1 and optional module branch. No rear brake winding/output assignment, 5/S profile, towing/extra lamp fitment, current or actual observer fault proof.",
+          "origin_review_commit": "5186d12f5c0e7b9a9122345fba4e7051fb84252a"
         }
       ]
     },
@@ -59844,6 +60478,14 @@
           "evidence_locator": "printed p131 P131-A",
           "rationale": "Physical 10/79 upward arrow holder and L:2 Y-R/D:4 BL-R; p130 distinguishes OD command vs actual gear. Owner button observation is unmeasured. Distinct from bulb-failure C:15/7/75, other lamps and D1/D2 sensor path; no PCB, diode rail, 11/41, optical loading, hydraulic or actual observer proof.",
           "origin_review_commit": "7e164c354dbf040371e2dd8fba8ef20ace313c12"
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p132 S132-03,04",
+          "rationale": "7/75:9 brake input branches with 2/45 contact1, optional C155 and other offpage lines; separate solenoid ground through31/31→31/10. Additional potential native/observer brake input loading context; no warning K/C:15/D:4, threshold, internal monitor topology, actual false warning or suppression demonstrated.",
+          "origin_review_commit": "5186d12f5c0e7b9a9122345fba4e7051fb84252a"
         }
       ]
     },
@@ -60143,6 +60785,13 @@
           "evidence_locator": "printed p131 P131-A",
           "rationale": "Physical 10/79 upward arrow holder and L:2 Y-R/D:4 BL-R; p130 distinguishes OD command vs actual gear. Owner button observation is unmeasured. Distinct from bulb-failure C:15/7/75, other lamps and D1/D2 sensor path; no PCB, diode rail, 11/41, optical loading, hydraulic or actual observer proof.",
           "origin_review_commit": "7e164c354dbf040371e2dd8fba8ef20ace313c12"
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p132 S132-03",
+          "rationale": "No cluster5/1 D:4/C:15, K/1, diode test bus or 11/41, speedometer, physical connector or actual optical evidence."
         }
       ]
     },
@@ -60484,6 +61133,14 @@
           "evidence_locator": "printed p131 P131-B,H,I",
           "rationale": "11/12 locator, separate 31/31 strip and 31/10 attachment, selected 15/1 three R leads. No F4/F9/F10,15/9,31/9,31/18 or radio/lighting rail equivalence, actual ground continuity or loaded drop.",
           "origin_review_commit": "7e164c354dbf040371e2dd8fba8ef20ace313c12"
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p132 S132-01,04",
+          "rationale": "F9:3 and F4:2, F9/F10 and F2/F4 supply bridge, separate15/1 and31/31→31/10 shown functionally. No F12/F5/15/9, radio X feed, 2/5 or2/37 socket labels, physical distribution or loaded drop.",
+          "origin_review_commit": "5186d12f5c0e7b9a9122345fba4e7051fb84252a"
         }
       ]
     },
@@ -60639,6 +61296,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No 7/75 module or extra brake lamp branch. Claim: Generic upper monitor pin5 common to3/4 versus lower5/S USA/CDN output and p66 third brake winding from9; actual part/variant and internal balance compensation. Retain existing status and external evidence requirements.",
           "evidence_locator": "printed p115 physical panels A–S and comparison p114"
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p132 S132-03",
+          "rationale": "7/75:9 brake input only; no sensing windings, 3/4/5/S, rear carrier identifiers, lamp output10/11, tail or low beam threshold, or fitted hardware."
         }
       ]
     },
@@ -60893,6 +61557,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p124 S124-02/03/08",
           "rationale": "Separate audio grounds and illumination off-page references do not establish loaded impedance, correlated warning/fan/pump disturbance, complete lighting or DIM-DIP graph, observer fault response or native safety warning thresholds."
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p132 S132-01,03",
+          "rationale": "Permanent F2/F4 upper supply bridge, F4:2→C7:2 GN-Y→3/9→C7:1 Y-BN→7/75:9 plus2/45 contact1 and optional module branch. No rear brake winding/output assignment, 5/S profile, towing/extra lamp fitment, current or actual observer fault proof.",
+          "origin_review_commit": "8593e6f84d1baf068ed62f5fb0109d46951592d3"
         }
       ]
     },
@@ -61023,6 +61695,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p131 P131-A",
           "rationale": "10/79 holder distinct from 10/88, no 7/75 K/1 BLY or C:15 wiring."
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p132 S132-03",
+          "rationale": "No cluster5/1 D:4/C:15, K/1, diode test bus or 11/41, speedometer, physical connector or actual optical evidence."
         }
       ]
     },
@@ -61106,6 +61785,13 @@
             "retained_current_status": "PARTIAL"
           },
           "origin_review_commit": "fd5e54a8a38ee909194b944ece2c235aa01662ab"
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p132 S132-03",
+          "rationale": "7/75:9 brake input only; no sensing windings, 3/4/5/S, rear carrier identifiers, lamp output10/11, tail or low beam threshold, or fitted hardware."
         }
       ]
     },
@@ -61214,6 +61900,14 @@
           "rationale": "10/88 separate optical icon, no brake monitor startup timing/reset behavior.",
           "evidence_locator": "printed p115 panels A",
           "origin_review_commit": "eb7a7773561bec50d66edceed118888f71df27a3"
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p132 S132-03",
+          "rationale": "C7:1/2 brake paths and3/9 Y-BN/GN-Y corroborate p108/109 functional switching, 7/75:9 input. No optical lamp behavior or reset timing on this page; no physical holder or mating face.",
+          "origin_review_commit": "8593e6f84d1baf068ed62f5fb0109d46951592d3"
         }
       ]
     },
@@ -61317,6 +62011,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No 7/75 S/5 module or winding. Claim: 7/75:5/S BL-R protected 15 rail input versus USA/CDN Y-SB output; upper3/SR and4/SL aliases unconnected, six load winding symbols versus generic p104/p106. Retain existing status and external evidence requirements.",
           "evidence_locator": "printed p115 physical panels A–S and comparison p114"
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p132 S132-03",
+          "rationale": "7/75:9 brake input only; no sensing windings, 3/4/5/S, rear carrier identifiers, lamp output10/11, tail or low beam threshold, or fitted hardware."
         }
       ]
     },
@@ -61594,6 +62295,14 @@
           "evidence_locator": "printed p131 P131-A",
           "rationale": "Physical 10/79 upward arrow holder and L:2 Y-R/D:4 BL-R; p130 distinguishes OD command vs actual gear. Owner button observation is unmeasured. Distinct from bulb-failure C:15/7/75, other lamps and D1/D2 sensor path; no PCB, diode rail, 11/41, optical loading, hydraulic or actual observer proof.",
           "origin_review_commit": "7e164c354dbf040371e2dd8fba8ef20ace313c12"
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p132 S132-01,03",
+          "rationale": "Permanent F2/F4 upper supply bridge, F4:2→C7:2 GN-Y→3/9→C7:1 Y-BN→7/75:9 plus2/45 contact1 and optional module branch. No rear brake winding/output assignment, 5/S profile, towing/extra lamp fitment, current or actual observer fault proof.",
+          "origin_review_commit": "8593e6f84d1baf068ed62f5fb0109d46951592d3"
         }
       ]
     },
@@ -61676,6 +62385,14 @@
           "evidence_locator": "printed p131 P131-A",
           "rationale": "Physical 10/79 upward arrow holder and L:2 Y-R/D:4 BL-R; p130 distinguishes OD command vs actual gear. Owner button observation is unmeasured. Distinct from bulb-failure C:15/7/75, other lamps and D1/D2 sensor path; no PCB, diode rail, 11/41, optical loading, hydraulic or actual observer proof.",
           "origin_review_commit": "7e164c354dbf040371e2dd8fba8ef20ace313c12"
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p132 S132-03",
+          "rationale": "C7:1/2 brake paths and3/9 Y-BN/GN-Y corroborate p108/109 functional switching, 7/75:9 input. No optical lamp behavior or reset timing on this page; no physical holder or mating face.",
+          "origin_review_commit": "8593e6f84d1baf068ed62f5fb0109d46951592d3"
         }
       ]
     },
@@ -61928,6 +62645,14 @@
           "evidence_locator": "printed p131 P131-B,H,I",
           "rationale": "11/12 locator, separate 31/31 strip and 31/10 attachment, selected 15/1 three R leads. No F4/F9/F10,15/9,31/9,31/18 or radio/lighting rail equivalence, actual ground continuity or loaded drop.",
           "origin_review_commit": "7e164c354dbf040371e2dd8fba8ef20ace313c12"
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p132 S132-01,04",
+          "rationale": "F9:3 and F4:2, F9/F10 and F2/F4 supply bridge, separate15/1 and31/31→31/10 shown functionally. No F12/F5/15/9, radio X feed, 2/5 or2/37 socket labels, physical distribution or loaded drop.",
+          "origin_review_commit": "8593e6f84d1baf068ed62f5fb0109d46951592d3"
         }
       ]
     },
@@ -62173,6 +62898,14 @@
           "evidence_locator": "printed p131 P131-A",
           "rationale": "Physical 10/79 upward arrow holder and L:2 Y-R/D:4 BL-R; p130 distinguishes OD command vs actual gear. Owner button observation is unmeasured. Distinct from bulb-failure C:15/7/75, other lamps and D1/D2 sensor path; no PCB, diode rail, 11/41, optical loading, hydraulic or actual observer proof.",
           "origin_review_commit": "7e164c354dbf040371e2dd8fba8ef20ace313c12"
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p132 S132-03,04",
+          "rationale": "7/75:9 brake input branches with 2/45 contact1, optional C155 and other offpage lines; separate solenoid ground through31/31→31/10. Additional potential native/observer brake input loading context; no warning K/C:15/D:4, threshold, internal monitor topology, actual false warning or suppression demonstrated.",
+          "origin_review_commit": "8593e6f84d1baf068ed62f5fb0109d46951592d3"
         }
       ]
     },
@@ -62394,6 +63127,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No 2/36 or2/5 fitted part, timing, external belt paths. Claim: 3/6 (3/5) contact matrix, F9/F10 common supply bridge, 2/36 load-dependent timing and lamp characteristics. Retain existing status and external evidence requirements.",
           "evidence_locator": "printed p115 physical panels A–S and comparison p114"
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p132 S132-01,03,04",
+          "rationale": "15I BL-Y→F10/F9 upper bridge and F9:3 BL-GN shift-lock feed, F2/F4 permanent bridge. Adds independent load path; no F2/F6, D5:10 F9:2, flasher or seatbelt timing/contact matrix, socket geometry or common-load equivalence.",
+          "origin_review_commit": "8593e6f84d1baf068ed62f5fb0109d46951592d3"
         }
       ]
     },
@@ -62607,6 +63348,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p131 P131-A,I",
           "rationale": "No B6/B7, C9/C29/C144, door/latch contact or 31/9 return."
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p132 S132-04",
+          "rationale": "No B6/B7, C9/C29/C144, door/latch or31/9; central shift-lock return distinct."
         }
       ]
     },
@@ -63006,6 +63754,14 @@
           "evidence_locator": "printed p131 P131-B,H,I",
           "rationale": "11/12 locator, separate 31/31 strip and 31/10 attachment, selected 15/1 three R leads. No F4/F9/F10,15/9,31/9,31/18 or radio/lighting rail equivalence, actual ground continuity or loaded drop.",
           "origin_review_commit": "d3ade2708734467cb9971358774ff6ed43b93ba5"
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p132 S132-01,04",
+          "rationale": "F9:3 and F4:2, F9/F10 and F2/F4 supply bridge, separate15/1 and31/31→31/10 shown functionally. No F12/F5/15/9, radio X feed, 2/5 or2/37 socket labels, physical distribution or loaded drop.",
+          "origin_review_commit": "8593e6f84d1baf068ed62f5fb0109d46951592d3"
         }
       ]
     },
@@ -63362,6 +64118,14 @@
           "evidence_locator": "printed p131 P131-B,H,I",
           "rationale": "11/12 locator, separate 31/31 strip and 31/10 attachment, selected 15/1 three R leads. No F4/F9/F10,15/9,31/9,31/18 or radio/lighting rail equivalence, actual ground continuity or loaded drop.",
           "origin_review_commit": "d3ade2708734467cb9971358774ff6ed43b93ba5"
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p132 S132-01,03,04",
+          "rationale": "15I BL-Y→F10/F9 upper bridge and F9:3 BL-GN shift-lock feed, F2/F4 permanent bridge. Adds independent load path; no F2/F6, D5:10 F9:2, flasher or seatbelt timing/contact matrix, socket geometry or common-load equivalence.",
+          "origin_review_commit": "8593e6f84d1baf068ed62f5fb0109d46951592d3"
         }
       ]
     },
@@ -63595,6 +64359,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p119 P119-A–I; compare origin issue",
           "rationale": "No 2/5 or F9/F10 labels or timing."
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p132 S132-01,04",
+          "rationale": "F9:3 and F4:2, F9/F10 and F2/F4 supply bridge, separate15/1 and31/31→31/10 shown functionally. No F12/F5/15/9, radio X feed, 2/5 or2/37 socket labels, physical distribution or loaded drop.",
+          "origin_review_commit": "8593e6f84d1baf068ed62f5fb0109d46951592d3"
         }
       ]
     },
@@ -63741,6 +64513,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p131 P131-A,I",
           "rationale": "No B6/B7, C9/C29/C144, door/latch contact or 31/9 return."
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p132 S132-04",
+          "rationale": "No B6/B7, C9/C29/C144, door/latch or31/9; central shift-lock return distinct."
         }
       ]
     },
@@ -64262,6 +65041,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p131 P131-A–J",
           "rationale": "No washer command, C2:18/32,C3:17/24, washer level, front ground or oil/brake switch evidence."
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p132 S132-02,03",
+          "rationale": "Only C2:1/43/44 and C51:5 drawn; no original disputed ECU/ECT/OBD/tach/D+/oil/washer/diagnostic/alternator terminals or profile-specific electrical measurements; no pin equivalence inferred."
         }
       ]
     },
@@ -64522,6 +65308,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p131 P131-A",
           "rationale": "No internal diode/test bus, D+ or D2 passive/S−/A2; physical E:1 separate."
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p132 S132-03",
+          "rationale": "No cluster5/1 D:4/C:15, K/1, diode test bus or 11/41, speedometer, physical connector or actual optical evidence."
         }
       ]
     },
@@ -64646,6 +65439,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p129 P129-A,F,G,I",
           "rationale": "Selected L:1/D:3 manual lamp and transmission connectors only; no E, C:12,7/7, sender, speed, tach, D2 passive, D4 feed, diode test bus, oil, washer or C2/C3 data."
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p132 S132-02,03",
+          "rationale": "Only C2:1/43/44 and C51:5 drawn; no original disputed ECU/ECT/OBD/tach/D+/oil/washer/diagnostic/alternator terminals or profile-specific electrical measurements; no pin equivalence inferred."
         }
       ]
     },
@@ -64807,6 +65607,13 @@
           "evidence_locator": "printed p131 P131-A",
           "rationale": "Physical 10/79 upward arrow holder and L:2 Y-R/D:4 BL-R; p130 distinguishes OD command vs actual gear. Owner button observation is unmeasured. Distinct from bulb-failure C:15/7/75, other lamps and D1/D2 sensor path; no PCB, diode rail, 11/41, optical loading, hydraulic or actual observer proof.",
           "origin_review_commit": "d3ade2708734467cb9971358774ff6ed43b93ba5"
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p132 S132-03",
+          "rationale": "No cluster5/1 D:4/C:15, K/1, diode test bus or 11/41, speedometer, physical connector or actual optical evidence."
         }
       ]
     },
@@ -65188,6 +65995,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p131 P131-A–J",
           "rationale": "No washer command, C2:18/32,C3:17/24, washer level, front ground or oil/brake switch evidence."
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p132 S132-02,03",
+          "rationale": "Only C2:1/43/44 and C51:5 drawn; no original disputed ECU/ECT/OBD/tach/D+/oil/washer/diagnostic/alternator terminals or profile-specific electrical measurements; no pin equivalence inferred."
         }
       ]
     },
@@ -65948,6 +66762,13 @@
           "evidence_locator": "printed p131 P131-A,H",
           "rationale": "Cluster L:2/D:4/E:1 and three selected 15/1 R leads illustrated; no actual 5/1/C1 mating side,31/6,11/41 rating or branch count.",
           "origin_review_commit": "d3ade2708734467cb9971358774ff6ed43b93ba5"
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p132 S132-03",
+          "rationale": "No cluster5/1 D:4/C:15, K/1, diode test bus or 11/41, speedometer, physical connector or actual optical evidence."
         }
       ]
     },
@@ -66325,6 +67146,14 @@
           "evidence_locator": "printed p131 P131-B,H,I",
           "rationale": "11/12 locator, separate 31/31 strip and 31/10 attachment, selected 15/1 three R leads. No F4/F9/F10,15/9,31/9,31/18 or radio/lighting rail equivalence, actual ground continuity or loaded drop.",
           "origin_review_commit": "d3ade2708734467cb9971358774ff6ed43b93ba5"
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p132 S132-01,04",
+          "rationale": "F9:3 and F4:2, F9/F10 and F2/F4 supply bridge, separate15/1 and31/31→31/10 shown functionally. No F12/F5/15/9, radio X feed, 2/5 or2/37 socket labels, physical distribution or loaded drop.",
+          "origin_review_commit": "3ddb16569a659e05b38e618f033efbf424633ec7"
         }
       ]
     },
@@ -66541,6 +67370,13 @@
           "evidence_locator": "printed p131 P131-B,I",
           "rationale": "31/31 and31/10 physical locations corroborated for AW; no radio supply, RF ground, antenna, dimmer, separate return continuity or shared impedance proof.",
           "origin_review_commit": "0d49771b2e0fad6e769eb5dd15fb9bcb57dcae73"
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p132 S132-01,04",
+          "rationale": "No radio16/1, RF/antenna, A14/A6, dimmer/X/F14/F16 or31/18; central ground not a radio continuity proof."
         }
       ]
     },
@@ -66925,6 +67761,14 @@
           "evidence_locator": "printed p131 P131-C,H",
           "rationale": "15/1 three selected R leads and 3/1 two 30 R; no total branch count, fitted cable gauge, alternator/starter terminal, antenna or internal rail geometry.",
           "origin_review_commit": "0d49771b2e0fad6e769eb5dd15fb9bcb57dcae73"
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p132 S132-01,02",
+          "rationale": "Battery R→15/1→two 30 R leads and F2/F4 supply, plus F9/F10 bridge. No total branch count, starter30/alternator cable geometry, radio antenna branch, internal rail or physical socket evidence.",
+          "origin_review_commit": "3ddb16569a659e05b38e618f033efbf424633ec7"
         }
       ]
     },
@@ -67236,6 +68080,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p131 P131-A–J",
           "rationale": "No radio16/1:9, A5/B1, dimmer/rheostat/2/37/2/3 or X/F14/F16 supply evidence."
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p132 S132-01,04",
+          "rationale": "No radio16/1, RF/antenna, A14/A6, dimmer/X/F14/F16 or31/18; central ground not a radio continuity proof."
         }
       ]
     },
@@ -67519,6 +68370,13 @@
           "evidence_locator": "printed p131 P131-B,I",
           "rationale": "31/31 and31/10 physical locations corroborated for AW; no radio supply, RF ground, antenna, dimmer, separate return continuity or shared impedance proof.",
           "origin_review_commit": "0d49771b2e0fad6e769eb5dd15fb9bcb57dcae73"
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p132 S132-01,04",
+          "rationale": "No radio16/1, RF/antenna, A14/A6, dimmer/X/F14/F16 or31/18; central ground not a radio continuity proof."
         }
       ]
     },
@@ -67861,6 +68719,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p131 P131-A–J",
           "rationale": "No radio16/1:9, A5/B1, dimmer/rheostat/2/37/2/3 or X/F14/F16 supply evidence."
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p132 S132-01,04",
+          "rationale": "No radio16/1, RF/antenna, A14/A6, dimmer/X/F14/F16 or31/18; central ground not a radio continuity proof."
         }
       ]
     },
@@ -67942,6 +68807,13 @@
           "evidence_locator": "printed p131 P131-B,H,I",
           "rationale": "11/12 locator, separate 31/31 strip and 31/10 attachment, selected 15/1 three R leads. No F4/F9/F10,15/9,31/9,31/18 or radio/lighting rail equivalence, actual ground continuity or loaded drop.",
           "origin_review_commit": "0d49771b2e0fad6e769eb5dd15fb9bcb57dcae73"
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p132 S132-01,04",
+          "rationale": "No radio16/1, RF/antenna, A14/A6, dimmer/X/F14/F16 or31/18; central ground not a radio continuity proof."
         }
       ]
     },
@@ -68119,6 +68991,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p131 P131-A–J",
           "rationale": "No radio16/1:9, A5/B1, dimmer/rheostat/2/37/2/3 or X/F14/F16 supply evidence."
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p132 S132-01,04",
+          "rationale": "No radio16/1, RF/antenna, A14/A6, dimmer/X/F14/F16 or31/18; central ground not a radio continuity proof."
         }
       ]
     },
@@ -68283,6 +69162,13 @@
           "evidence_locator": "printed p131 P131-B,I",
           "rationale": "31/31 and31/10 physical locations corroborated for AW; no radio supply, RF ground, antenna, dimmer, separate return continuity or shared impedance proof.",
           "origin_review_commit": "0d49771b2e0fad6e769eb5dd15fb9bcb57dcae73"
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p132 S132-01,04",
+          "rationale": "No radio16/1, RF/antenna, A14/A6, dimmer/X/F14/F16 or31/18; central ground not a radio continuity proof."
         }
       ]
     },
@@ -68487,6 +69373,14 @@
           "evidence_locator": "printed p131 P131-B,H,I",
           "rationale": "11/12 locator, separate 31/31 strip and 31/10 attachment, selected 15/1 three R leads. No F4/F9/F10,15/9,31/9,31/18 or radio/lighting rail equivalence, actual ground continuity or loaded drop.",
           "origin_review_commit": "0d49771b2e0fad6e769eb5dd15fb9bcb57dcae73"
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p132 S132-01,04",
+          "rationale": "F9:3 and F4:2, F9/F10 and F2/F4 supply bridge, separate15/1 and31/31→31/10 shown functionally. No F12/F5/15/9, radio X feed, 2/5 or2/37 socket labels, physical distribution or loaded drop.",
+          "origin_review_commit": "3ddb16569a659e05b38e618f033efbf424633ec7"
         }
       ]
     },
@@ -68664,6 +69558,13 @@
           "evidence_locator": "printed p131 P131-B,C",
           "rationale": "11/12 highlighted, 15-R BL-R, D:4 separately labelled at A. No F12 numbered taps: p130:4 vs p68:3/p102:2 remains. No F13/F11, reverse, OBD A4,15/9 or F3/F5 rail equivalence or physical continuity.",
           "origin_review_commit": "0d49771b2e0fad6e769eb5dd15fb9bcb57dcae73"
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p132 S132-01,04",
+          "rationale": "F9/F4 supply distinct from OD F12; no F12 taps, OD relay or D:4 upstream topology resolved."
         }
       ]
     },
@@ -68719,6 +69620,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p131 P131-A–J",
           "rationale": "No LH D1/4/6/4/40, tach A/A6, C2:25/C117:2; optional E:1/6 VO-W not those signals."
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p132 S132-02,03",
+          "rationale": "Only C2:1/43/44 and C51:5 drawn; no original disputed ECU/ECT/OBD/tach/D+/oil/washer/diagnostic/alternator terminals or profile-specific electrical measurements; no pin equivalence inferred."
         }
       ]
     },
@@ -68775,6 +69683,13 @@
           "evidence_locator": "printed p131 P131-D,E,F,G",
           "rationale": "C12:2 BL→BL,1 BN→BN; C14:2 BL-SB→BN,1 Y→Y(BL); C20 absent. AW knob3/43 and optional3/42-2 distinct from M46 C166/C113/C15 and3/42-1. Actual mating face/continuity, ground and contact adjustment not verified.",
           "origin_review_commit": "0d49771b2e0fad6e769eb5dd15fb9bcb57dcae73"
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p132 S132-02",
+          "rationale": "C166:5/6 start node distinct from reverse7/8, 3/10 and M46 C166:1–4/C15/C113. No reversing or M46 path, F12 tap or switch adjustment evidence."
         }
       ]
     },
@@ -68834,6 +69749,13 @@
           "evidence_locator": "printed p131 P131-A,E,G",
           "rationale": "AW10/79 L:2/D:4 and one-lead8/1 Y(BL), optional3/42-2 BN vs M46 10/80 L:1/D:3, two-lead8/1 and3/42-1. No actual ground, coil, hydraulic engagement or PCB/observer proof.",
           "origin_review_commit": "0d49771b2e0fad6e769eb5dd15fb9bcb57dcae73"
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p132 S132-04",
+          "rationale": "8/36 shift lock differs from OD8/1 and optional3/42-2; no OD coil/return or actual engagement evidence."
         }
       ]
     },
@@ -68926,6 +69848,14 @@
           "evidence_locator": "printed p131 P131-B,H,I",
           "rationale": "11/12 locator, separate 31/31 strip and 31/10 attachment, selected 15/1 three R leads. No F4/F9/F10,15/9,31/9,31/18 or radio/lighting rail equivalence, actual ground continuity or loaded drop.",
           "origin_review_commit": "5109e8b87210a1a4f618893d6632cef04e6dab67"
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p132 S132-01,04",
+          "rationale": "F9:3 and F4:2, F9/F10 and F2/F4 supply bridge, separate15/1 and31/31→31/10 shown functionally. No F12/F5/15/9, radio X feed, 2/5 or2/37 socket labels, physical distribution or loaded drop.",
+          "origin_review_commit": "3ddb16569a659e05b38e618f033efbf424633ec7"
         }
       ]
     },
@@ -68973,6 +69903,13 @@
           "evidence_locator": "printed p131 P131-D,E,F,G",
           "rationale": "C12:2 BL→BL,1 BN→BN; C14:2 BL-SB→BN,1 Y→Y(BL); C20 absent. AW knob3/43 and optional3/42-2 distinct from M46 C166/C113/C15 and3/42-1. Actual mating face/continuity, ground and contact adjustment not verified.",
           "origin_review_commit": "5109e8b87210a1a4f618893d6632cef04e6dab67"
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p132 S132-02",
+          "rationale": "C166:5/6 start node distinct from reverse7/8, 3/10 and M46 C166:1–4/C15/C113. No reversing or M46 path, F12 tap or switch adjustment evidence."
         }
       ]
     },
@@ -69100,6 +70037,13 @@
           "evidence_locator": "printed p131 P131-B,C",
           "rationale": "11/12 highlighted, 15-R BL-R, D:4 separately labelled at A. No F12 numbered taps: p130:4 vs p68:3/p102:2 remains. No F13/F11, reverse, OBD A4,15/9 or F3/F5 rail equivalence or physical continuity.",
           "origin_review_commit": "5109e8b87210a1a4f618893d6632cef04e6dab67"
+        },
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p132 S132-01,04",
+          "rationale": "F9/F4 supply distinct from OD F12; no F12 taps, OD relay or D:4 upstream topology resolved."
         }
       ]
     },
@@ -69329,7 +70273,15 @@
         "FINAL_TOPOLOGY"
       ],
       "requirement": "Verify optional market installation, actual ground attachment, switch threshold, coil current/voltage/suppression, hydraulic actuation and observer safety.",
-      "reviews": []
+      "reviews": [
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p132 S132-04",
+          "rationale": "8/36 shift lock differs from OD8/1 and optional3/42-2; no OD coil/return or actual engagement evidence."
+        }
+      ]
     },
     {
       "id": "P131-D05",
@@ -69357,6 +70309,189 @@
         "FINAL_TOPOLOGY"
       ],
       "requirement": "Verify fitted fuse ratings/taps, distribution/ground construction, loaded voltage drop, actual conductor count and continuity.",
+      "reviews": [
+        {
+          "source_page": 132,
+          "source_revision": "TP3904202-P132-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p132 S132-01,04",
+          "rationale": "F9:3 and F4:2, F9/F10 and F2/F4 supply bridge, separate15/1 and31/31→31/10 shown functionally. No F12/F5/15/9, radio X feed, 2/5 or2/37 socket labels, physical distribution or loaded drop.",
+          "origin_review_commit": "3ddb16569a659e05b38e618f033efbf424633ec7"
+        }
+      ]
+    },
+    {
+      "id": "P132-D01",
+      "origin_page": 132,
+      "issue": "AW C166:5/6 schematic vs p133 lookahead 3/4; 3/40 inhibitor and J_START/LH30/2/45 coil return",
+      "status": "PARTIAL",
+      "trigger_pages": [
+        133,
+        136,
+        137
+      ],
+      "watch_terms": [
+        "C166",
+        "3/40",
+        "LH30",
+        "2/45",
+        "6/25",
+        "C2:1",
+        "C51:5"
+      ],
+      "external_triggers": [
+        "OEM_SPEC",
+        "PART_NUMBER",
+        "BENCH",
+        "VEHICLE",
+        "FINAL_TOPOLOGY"
+      ],
+      "requirement": "Resolve exact source-local pin alias discrepancy without normalization, verify actual inhibitor contact matrix, adjustment, fitted connector and shared start node; distinguish measured P/N signal from key50 and actual RPM.",
+      "reviews": []
+    },
+    {
+      "id": "P132-D02",
+      "origin_page": 132,
+      "issue": "F9/F10 and F2/F4 supply bridges, F9:3/F4:2, 15I BL-Y versus earlier physical label",
+      "status": "PARTIAL",
+      "trigger_pages": [
+        133,
+        136,
+        137
+      ],
+      "watch_terms": [
+        "11/9",
+        "11/10",
+        "11/2",
+        "11/4",
+        "15I",
+        "F9",
+        "F4",
+        "3/1"
+      ],
+      "external_triggers": [
+        "OEM_SPEC",
+        "PART_NUMBER",
+        "BENCH",
+        "VEHICLE",
+        "FINAL_TOPOLOGY"
+      ],
+      "requirement": "Verify fuse/socket geometry, ratings, installed switch terminal labels, loaded supply and crank transients. Do not treat bridged supply rails as series fuses or 15I as 15R.",
+      "reviews": []
+    },
+    {
+      "id": "P132-D03",
+      "origin_page": 132,
+      "issue": "2/45 coil4/2 series diode-like symbol, contact1/3, 8/36 internal diode/contact and ground path",
+      "status": "PARTIAL",
+      "trigger_pages": [
+        133,
+        136,
+        137
+      ],
+      "watch_terms": [
+        "2/45",
+        "8/36",
+        "C139",
+        "31/31",
+        "31/10"
+      ],
+      "external_triggers": [
+        "OEM_SPEC",
+        "PART_NUMBER",
+        "BENCH",
+        "VEHICLE",
+        "FINAL_TOPOLOGY"
+      ],
+      "requirement": "Verify actual relay/solenoid parts, internal contact/diode topology, release logic and timing, coil/loaded behavior, suppression, ground continuity and observer safety; no forced actuation.",
+      "reviews": []
+    },
+    {
+      "id": "P132-D04",
+      "origin_page": 132,
+      "issue": "C7:1/2/5/6/7/8, C139:2/4 and C155:4 physical and side-specific wiring",
+      "status": "PARTIAL",
+      "trigger_pages": [
+        133,
+        136,
+        137
+      ],
+      "watch_terms": [
+        "C7",
+        "C139",
+        "C155",
+        "BN-W",
+        "GN-Y",
+        "Y-BN",
+        "P-SB"
+      ],
+      "external_triggers": [
+        "OEM_SPEC",
+        "PART_NUMBER",
+        "BENCH",
+        "VEHICLE",
+        "FINAL_TOPOLOGY"
+      ],
+      "requirement": "Verify mating orientation, cavity occupancy, continuity, side-specific wire colors, crossings and branched P node; avoid merging brake, coil, start and solenoid nodes.",
+      "reviews": []
+    },
+    {
+      "id": "P132-D05",
+      "origin_page": 132,
+      "issue": "Dashed 4/16:25,4/3:2/7 and C2:43/44 optional branch profile and brake signal loading",
+      "status": "PARTIAL",
+      "trigger_pages": [
+        133,
+        136,
+        137
+      ],
+      "watch_terms": [
+        "4/16",
+        "4/3",
+        "C2:43",
+        "C2:44",
+        "C155",
+        "7/75",
+        "BN-OR",
+        "P-SB"
+      ],
+      "external_triggers": [
+        "OEM_SPEC",
+        "PART_NUMBER",
+        "BENCH",
+        "VEHICLE",
+        "FINAL_TOPOLOGY"
+      ],
+      "requirement": "Establish exact option/module identity and target-market fitment with 1994-specific source evidence; verify brake signal branch loading and no unintended backfeed. No presumed installed option.",
+      "reviews": []
+    },
+    {
+      "id": "P132-D06",
+      "origin_page": 132,
+      "issue": "Shared J_START coil return, LH30 P/N/start discrimination and non-invasive diagnostic safety",
+      "status": "PARTIAL",
+      "trigger_pages": [
+        133,
+        136,
+        137
+      ],
+      "watch_terms": [
+        "3/40",
+        "2/45",
+        "LH30",
+        "6/25",
+        "P-shift lock",
+        "C166",
+        "3/9"
+      ],
+      "external_triggers": [
+        "OEM_SPEC",
+        "PART_NUMBER",
+        "BENCH",
+        "VEHICLE",
+        "FINAL_TOPOLOGY"
+      ],
+      "requirement": "Distinguish isolated inhibitor open, false P/N during engagement, cross-contact short/backfeed/shared supply disturbance, brake and shift-lock failure, mechanical load and actual stall. No direct RUN interruption shown; exact 935 electrical behavior and safe observer channel limits/bench/vehicle verification required.",
       "reviews": []
     }
   ],
