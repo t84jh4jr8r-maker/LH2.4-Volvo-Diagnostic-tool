@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "record_id": "TP3904202-P146-R0",
+  "record_id": "TP3904202-P146-R1",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -1052,5 +1052,31 @@
     "ledger_reviews": 9268,
     "new_items": 3,
     "pending_candidates": []
-  }
+  },
+  "deferred_reaudit": [
+    {
+      "id": "P146-D01",
+      "source_page": 147,
+      "source_revision": "TP3904202-P147-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "Physical X SB and two30 R labels, F14/F16 positions and combined3/23,3/24 controls corroborate p146; no socket outlet3/2/4, upper bridge, actual rating, installed part or switch internal timing.",
+      "evidence_locator": "printed p147 / PDF149, P147-02/04/07/09"
+    },
+    {
+      "id": "P146-D02",
+      "source_page": 147,
+      "source_revision": "TP3904202-P147-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "Physical C143/C144:8 W-BL,9 W-BN,11 W-GN match p146, not p18 color order; C144:10 OR/21 SB agree p18. C65/C66 motor1 W-BN,2 W-BL,4 W-GN distinct from p145 heater3/5. Preserve color-order conflict; actual mating orientation, fitted harness and window pins unverified.",
+      "evidence_locator": "printed p147 / PDF149, P147-01/03/08/10"
+    },
+    {
+      "id": "P146-D03",
+      "source_page": 147,
+      "source_revision": "TP3904202-P147-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "Combined3/23,3/24 physical control illustration and both mirror assembly/connector locators add physical identification; no numbered switch terminal or Mx/My, neutral, direction or contact timing evidence.",
+      "evidence_locator": "printed p147 / PDF149, P147-01/09/10"
+    }
+  ]
 }
