@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "record_id": "TP3904202-P108-R16",
+  "record_id": "TP3904202-P108-R17",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -401,6 +401,14 @@
       "outcome": "PARTIAL_EVIDENCE",
       "finding": "Physical multi-lead 31/10 ground attachment and blower two-sided connector labels corroborate named ground-point context of p158 only. No other circuit lead assignment, 31/31 continuity, shared impedance or warning/actuator/observer behavior.",
       "evidence_locator": "printed p159 / PDF161, P159-15/19"
+    },
+    {
+      "id": "P108-D03",
+      "source_page": 161,
+      "source_revision": "TP3904202-P161-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "Physical ground attachment explicitly31/10, p21 ECC/cabin fan listed31/10, but p160 ECC W-SB return explicitly31/14. New document-ID conflict, not proof of shared conductor or causality with pump, cluster or any other load. Retain distinct identifiers; verify fitted topology and loaded impedance before connection.",
+      "evidence_locator": "printed p161 / PDF163, P161-24 / p160-05 / p21"
     }
   ],
   "deferred_reaudit_prior_summary": {

@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "record_id": "TP3904202-P137-R22",
+  "record_id": "TP3904202-P137-R23",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -1957,6 +1957,14 @@
       "outcome": "PARTIAL_EVIDENCE",
       "finding": "F6:2 two R-SB wires via C160:3/4 merge at the shown load junction; F16 X SB via C19:1 is separate ECC control feed; F21:2 W feeds D1:3/A7 and cluster A:5. 15/2 upper supply bridge is documentary only. No installed rating/socket/current/continuity or rail impedance proof.",
       "evidence_locator": "printed p160 / PDF162, P160-01/03/05"
+    },
+    {
+      "id": "P137-D02",
+      "source_page": 161,
+      "source_revision": "TP3904202-P161-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "Physical ground attachment explicitly31/10, p21 ECC/cabin fan listed31/10, but p160 ECC W-SB return explicitly31/14. New document-ID conflict, not proof of shared conductor or causality with pump, cluster or any other load. Retain distinct identifiers; verify fitted topology and loaded impedance before connection.",
+      "evidence_locator": "printed p161 / PDF163, P161-24 / p160-05 / p21"
     }
   ]
 }

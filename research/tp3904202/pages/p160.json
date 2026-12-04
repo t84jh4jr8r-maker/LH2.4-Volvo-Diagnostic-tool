@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "record_id": "TP3904202-P160-R0",
+  "record_id": "TP3904202-P160-R1",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -1880,5 +1880,31 @@
     "review_audit_commit": "040eb1092aa6ec3379a4fa56f2e78b5c25bccf91",
     "ledger_blob": "ef5c2c05de77816690048a80ba952dfb5ac0ec7b",
     "pending_candidates": []
-  }
+  },
+  "deferred_reaudit": [
+    {
+      "id": "P160-D01",
+      "source_page": 161,
+      "source_revision": "TP3904202-P161-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "All six C160 pin colors and selected F6/F16/F21 fuse positions, C19/D1 and 2/10 labels corroborated. Explicit new conflict 31/14 (p160) versus31/10 (p161 and p21); preserve both, no alias or safe ground approval.",
+      "evidence_locator": "printed p161 / PDF163, P161-14/17/21/24"
+    },
+    {
+      "id": "P160-D02",
+      "source_page": 161,
+      "source_revision": "TP3904202-P161-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "All eight 2/10 selected terminals agree p160, blower leads R-SB/BL-SB, C154 LH3 separate Regina, 7/41 pin1/2 and VO printed. C163 not illustrated, no switch thresholds/transfer or fitted circuit behavior.",
+      "evidence_locator": "printed p161 / PDF163, P161-01/02/03/05/11/12/17/22"
+    },
+    {
+      "id": "P160-D03",
+      "source_page": 161,
+      "source_revision": "TP3904202-P161-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "ECC A/B housing raw leaders15,1,30,14,1,10; do not silently substitute16. 8/2 ten listed positions and six outputs, 6/27 five colors, sensors and C162/C160 labels corroborate selected p160 paths. E Y unnumbered; full orientation and all electrical characteristics remain unverified.",
+      "evidence_locator": "printed p161 / PDF163, P161-06/07/08/09/12/18/19/20/21/23"
+    }
+  ]
 }
