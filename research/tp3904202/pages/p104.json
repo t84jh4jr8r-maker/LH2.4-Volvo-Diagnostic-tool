@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "record_id": "TP3904202-P104-R26",
+  "record_id": "TP3904202-P104-R27",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -708,6 +708,14 @@
       "outcome": "PARTIAL_EVIDENCE",
       "finding": "Cluster D:4 switched supply and D:3 BN return via31/31→31/10 shown; HIC/10/77 is distinct safety-only warning. Simplified diagram omits separately drawn11/41, not proof absence. No shared warning-test behavior or direct SRS observation.",
       "evidence_locator": "printed p164 / PDF166, P164-03"
+    },
+    {
+      "id": "P104-D03",
+      "source_page": 165,
+      "source_revision": "TP3904202-P165-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "Cluster rear explicitly labels 11/41 and 10/77; D:4 BL-R and D:3 BN physical labels. Corroborates only relevant common cluster component/supply/return identity, not other warning circuits, internal trace, fuse rating, actual polarity/continuity or fitted equipment. SRS branch excluded.",
+      "evidence_locator": "printed p165 / PDF167, 5/1 panel"
     }
   ],
   "deferred_reaudit_prior_summary": {
