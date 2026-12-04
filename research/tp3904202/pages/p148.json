@@ -1,0 +1,210 @@
+{
+  "schema_version": 2,
+  "record_id": "TP3904202-P148-R0",
+  "document": {
+    "id": "TP3904202",
+    "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
+    "printed_page": 148,
+    "pdf_page_1_based": 150
+  },
+  "runtime_changes": false,
+  "vehicle_connection_approved": false,
+  "next": {
+    "printed_page": 149
+  },
+  "status": {
+    "image": "CONFIRMED",
+    "scope": "HEATED_FRONT_SEATS_NORMAL_OUTPUT",
+    "page_capture_closed": true,
+    "page_audit_complete": false,
+    "topology_approved": false,
+    "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
+    "audit_limit": "Source capture only; current-source review gate pending."
+  },
+  "topic": "Heated driver's/passenger's seat, normal output",
+  "source_locator": "SHA-256 and 173 PDF pages verified; printed148/PDF150/fitz149, full 3x and upper/lower 5x plus relay 8x directly inspected; p136 original cross-check.",
+  "source_condition": "Ignition ON and passenger's seat also ON; temperature above +26 C: heater elements switched OFF by thermostat. Thermostat activated at +14 C and deactivated at +26 C.",
+  "components": [
+    "1/1",
+    "15/1",
+    "15/2",
+    "3/1",
+    "2/6",
+    "11/8",
+    "11/9",
+    "11/10",
+    "11/23",
+    "31/31",
+    "31/10",
+    "3/15",
+    "3/16",
+    "3/17",
+    "3/18",
+    "3/22",
+    "3/20",
+    "C9",
+    "3/28",
+    "3/29",
+    "C32",
+    "C31",
+    "7/43",
+    "7/44",
+    "C33",
+    "C34",
+    "C37",
+    "C36",
+    "9/5",
+    "9/6",
+    "9/3",
+    "9/4",
+    "31/9"
+  ],
+  "observations": [
+    {
+      "id": "P148-O01",
+      "finding": "Battery1/1 negative ground pictogram, positive R to15/1; two separate R to3/1:30 and R to15/2; separate R from15/2 to2/6:1/30. No distribution port labels, fitted conductor count or ratings."
+    },
+    {
+      "id": "P148-O02",
+      "finding": "3/1:15I BL-Y reaches F10 lower-side1 and common feed to F9 lower side; F9 opposite-side4 BL-GN to 2/6 left coil terminal printed4/85. F10 other-side load not depicted. Right coil terminal printed2/31 SB to31/31, then separate SB to31/10. p136 raw left2/86 and right4/85 differs; do not silently swap or assume polarity-independent relay. 2/6:1/30 R, upper contact5/87 Y-R, lower3/87a R-SB. Graphic strokes/red traces show both output paths and not an unambiguous measured contact truth table or voltage."
+    },
+    {
+      "id": "P148-O03",
+      "finding": "2/6 upper87 Y-R through11/8 to two Y-R branches 3/15–3/18,3/22 and3/20; lower87a R-SB through11/23 then circled splice splits to C9:8 and9 R-SB. F8 tap numerals not sufficiently clear here; F23 exact socket orientation unverified. No other windows paths shown."
+    },
+    {
+      "id": "P148-O04",
+      "finding": "Driver3/28 and passenger3/29 each draw switch contacts +–S and a lamp between S and31; both drawn closed. + R-SB, S W-SB,31 SB. Each unnamed 3-way connector positions1 R-SB,2 W-SB,3 SB; retain as separate unnamed blocks, no invented C identifier. C9:8 feeds driver, C9:9 passenger. Switch lamp observes switched supply candidate, not actual heat/current or thermostat closure."
+    },
+    {
+      "id": "P148-O05",
+      "finding": "Driver3/28 S W-SB→unnamed connector2→C32:1 W-SB upstream / SB downstream→thermostat7/43 (closed graphic)→C33:2 SB→9/5 element→C33:1 SB→C37:2 SB→9/3 element→C37:1 SB→C32:2 SB→31/9. Series element candidate, not independently measured resistance. 7/43 endpoints unnumbered."
+    },
+    {
+      "id": "P148-O06",
+      "finding": "Passenger3/29 S W-SB→unnamed connector2→C31:1 W-SB upstream / SB downstream→thermostat7/44 (open graphic)→C34:2 SB→9/6 element→C34:1 SB→C36:2 SB→9/4 element→C36:1 SB→C31:2 SB→31/9. Same series architecture; red path stops at open 7/44 while return wires are not highlighted. 7/44 endpoints unnumbered."
+    },
+    {
+      "id": "P148-O07",
+      "finding": "Four SB branches join one circled junction: both switch31 through unnamed connector3, C32:2, C31:2. Junction SB to31/9, separate from relay31/31→31/10. W-SB crosses ground traces without junction; no merge. All heater-side wires printed SB despite supply-side function, never classify color alone as ground."
+    },
+    {
+      "id": "P148-O08",
+      "finding": "Printed thermostat activated +14 C and deactivated +26 C; passenger note above+26 C elements OFF. Diagram depicts driver closed and passenger open with both switches ON; supply switch state alone cannot establish thermal state. No exact equality, sensing location, tolerance, delay, thermal mass, current, element resistance or wattage printed; 12 C arithmetic separation only."
+    }
+  ],
+  "terminal_labels": {
+    "3/1": {
+      "30": [
+        "R",
+        "R"
+      ],
+      "15I": "BL-Y"
+    },
+    "2/6": {
+      "1": "30 R",
+      "2": "31 SB (p148 raw)",
+      "3": "87a R-SB",
+      "4": "85 BL-GN (p148 raw)",
+      "5": "87 Y-R"
+    },
+    "C9": {
+      "8": "R-SB",
+      "9": "R-SB"
+    },
+    "3/28": {
+      "31": "SB",
+      "+": "R-SB",
+      "S": "W-SB"
+    },
+    "3/29": {
+      "31": "SB",
+      "+": "R-SB",
+      "S": "W-SB"
+    },
+    "unnamed_driver_switch_connector": {
+      "1": "R-SB",
+      "2": "W-SB",
+      "3": "SB"
+    },
+    "unnamed_passenger_switch_connector": {
+      "1": "R-SB",
+      "2": "W-SB",
+      "3": "SB"
+    },
+    "C32": {
+      "1": [
+        "W-SB",
+        "SB"
+      ],
+      "2": "SB"
+    },
+    "C31": {
+      "1": [
+        "W-SB",
+        "SB"
+      ],
+      "2": "SB"
+    },
+    "C33": {
+      "1": "SB",
+      "2": "SB"
+    },
+    "C34": {
+      "1": "SB",
+      "2": "SB"
+    },
+    "C37": {
+      "1": "SB",
+      "2": "SB"
+    },
+    "C36": {
+      "1": "SB",
+      "2": "SB"
+    }
+  },
+  "source_conflicts": [
+    {
+      "id": "P148-C01",
+      "finding": "2/6 coil pin labels differ between original p136 (left2/86 BL-GN, right4/85 SB) and p148 (left4/85 BL-GN, right2/31 SB). External functional feed/return topology agrees; physical mapping and polarity unresolved. No unified coil cavity mapping."
+    },
+    {
+      "id": "P148-C02",
+      "finding": "p136/p148 both highlight F8/F23 paths while contact rendering ambiguous; conventional 87a assumption alone not sufficient to infer fitted relay internals or mutually exclusive power; preserve both raw drawings."
+    }
+  ],
+  "cross_references": [
+    {
+      "page": 5,
+      "finding": "F23 heated front seats, F9 bypass relay15I functions agree."
+    },
+    {
+      "page": 7,
+      "finding": "2/6 slot J overload relay for windows/seat heater consistent."
+    },
+    {
+      "page": 19,
+      "finding": "C9:8 driver and9 passenger R-SB agrees; C9:3/6 lighting and :2 parking brake absent, :10 radio ground not equivalent to31/9."
+    },
+    {
+      "page": 21,
+      "finding": "31/9 heated seats and 31/10 bypass relay allocations agree; no proof actual shared conductor with power seats/parking brake."
+    },
+    {
+      "page": 136,
+      "finding": "F8/F23 branch destinations and common F9/F10 feed agree; conflicting coil terminal numerals and DIN labels require retention."
+    },
+    {
+      "page": 137,
+      "finding": "2/6 physical locator without coil labels does not resolve conflict."
+    }
+  ],
+  "diagnostic_implications": [
+    "Common feed failure vs side-specific switch/thermostat/series element discontinuity are distinct hypotheses. Lamp lit with open thermostat is depicted, not necessarily failed heater.",
+    "Observe switch supply and return only after channel safety design; no actual heater current, load resistance, relay transient or ground drop inferred."
+  ],
+  "unresolved_items": [
+    "P148-D01 relay2/6 cavity/DIN discrepancy, F8/F9/F10/F23 socket taps, actual contacts/suppression/ratings; p149/150/151 and physical evidence.",
+    "P148-D02 actual thermostat hysteresis tolerance, 7/43/7/44 and element resistance/power, C31/C32/C33/C34/C36/C37 orientation, unnamed switch connector ID, 31/9 physical return and safe monitoring; p149–153."
+  ]
+}
