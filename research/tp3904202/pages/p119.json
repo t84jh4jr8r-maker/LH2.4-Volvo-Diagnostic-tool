@@ -16,10 +16,70 @@
     "image": "CONFIRMED",
     "scope": "AMBIENT_TEMPERATURE_GAUGE_PHYSICAL_ILLUSTRATIONS_SHARED_B230",
     "page_capture_closed": true,
-    "page_audit_complete": false,
+    "page_audit_complete": true,
     "topology_approved": false,
     "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
-    "audit_limit": "Current-source deferred review and original Python gate pending; independent exhaustive and fitted electrical verification unapproved."
+    "audit_limit": "Unchanged Python gate passed on pinned snapshot; 95 current-source dispositions and 16 linked origin findings verified. Historical capture flags and revision regression candidates retained. No independent exhaustive electrical, fitted, bench or vehicle approval.",
+    "final_source_gate": {
+      "source_revision": "TP3904202-P119-R0",
+      "checkout_commit": "3647bf7244ac5ed4af9ae320fb33402685677228",
+      "ledger_blob": "66cf7ab3912eff455de21cab2324868f0fea21fa",
+      "gate_blob": "bd6662a6b9981314161321bb96382b3c562e2af2",
+      "pending_reviews": 0,
+      "workflow_run_id": 47248961724,
+      "job_id": 144759406683,
+      "review_counts": {
+        "PARTIAL_EVIDENCE": 16,
+        "NO_NEW_EVIDENCE": 79
+      },
+      "new_items": 2,
+      "prior_revision_regression": {
+        "scope": "historical source revision candidate debt, not electrical faults",
+        "counts": {
+          "7": 9,
+          "11": 14,
+          "58": 60,
+          "60": 77,
+          "76": 49,
+          "87": 96,
+          "100": 118,
+          "103": 116,
+          "105": 70,
+          "115": 128,
+          "117": 57,
+          "118": 100
+        },
+        "total_all_pages": 4595,
+        "pages_with_candidates": 91
+      },
+      "historical_open_capture_pages": [
+        22,
+        24,
+        34,
+        36,
+        46,
+        48,
+        50,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69
+      ]
+    }
   },
   "topic": "Ambient temperature gauge — physical illustrations",
   "source_locator": "Original PDF hash verified, 173 pages; printed119/PDF121/fitz120, 596x842pt, whole 2.5x and four overlapping 5x crops inspected.",
@@ -266,7 +326,33 @@
   ],
   "sequential_review_disposition": {
     "base_commit": "f4792ea6d66e2cb81a678df1b2fb421ddbf630cd",
-    "pending_candidates": "Pending original gate",
-    "canonical_ledger_changed": false
+    "ledger_blob": "66cf7ab3912eff455de21cab2324868f0fea21fa",
+    "ledger_entries": 322,
+    "ledger_reviews": 6114,
+    "canonical_ledger_changed": true,
+    "origin_pages_changed": true,
+    "source_revision": "TP3904202-P119-R0",
+    "original_python_119_check": "PASS on pinned 3647bf7244ac5ed4af9ae320fb33402685677228",
+    "pending_candidates": [],
+    "review_counts": {
+      "PARTIAL_EVIDENCE": 16,
+      "NO_NEW_EVIDENCE": 79
+    },
+    "new_items": 2,
+    "origin_review_commits": [
+      "d1aa9e9030cf23e18dca7c53bf17d972e11a17d8",
+      "c19d5151a9f5101caa5293f47216088ac7cf6017",
+      "ef834175807985d678ddb77d16cac186a610bf3e",
+      "e5bbc1e13639bede960d94daea5a045c7ffe7f8a",
+      "30daf15855cc1ce339c1be02c72bf2046e13749f",
+      "20b69f3412dd278c532b0c63a59a756c367fef92",
+      "e8e170c2f42ad927491908e9f74d8919e6a0502f",
+      "dfc1dbc0f288119cf2c249588adb4766144cbc73",
+      "efa2c3e04e39a183e7ece942dc7974b08022f461",
+      "0842a3954533642cbf6269084f284e8cf3d7136a",
+      "047cd1a324fb052b9a7883d4c0444ddc7d778c53",
+      "806a0828422762537efdb0522aada8ec7c8fe7e9"
+    ],
+    "review_audit_commit": "3647bf7244ac5ed4af9ae320fb33402685677228"
   }
 }
