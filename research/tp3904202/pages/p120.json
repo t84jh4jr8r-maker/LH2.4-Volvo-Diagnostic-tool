@@ -16,10 +16,71 @@
     "image": "CONFIRMED",
     "scope": "RADIO_CONNECTIONS_4_DOOR_SHARED_B230",
     "page_capture_closed": true,
-    "page_audit_complete": false,
+    "page_audit_complete": true,
     "topology_approved": false,
     "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
-    "audit_limit": "Original Python deferred gate pending; installed equipment, independent exhaustive topology and electrical qualification unapproved."
+    "audit_limit": "Unchanged original Python gate passed on pinned snapshot; 124 current-source dispositions, 16 linked origin findings including 3 conflict dispositions verified. Historical capture flags and revision regression candidates remain. Independent exhaustive topology, actual fitment, electrical, bench and vehicle validation unapproved.",
+    "final_source_gate": {
+      "source_revision": "TP3904202-P120-R0",
+      "checkout_commit": "9f6b6ef0ae4a55fb218c6f1b9abcae0097c5a50d",
+      "ledger_blob": "4784704e9e40043b6bd4b8c561e7991fac43e18f",
+      "gate_blob": "bd6662a6b9981314161321bb96382b3c562e2af2",
+      "pending_reviews": 0,
+      "workflow_run_id": 47254884381,
+      "job_id": 144779533589,
+      "review_counts": {
+        "PARTIAL_EVIDENCE": 13,
+        "NO_NEW_EVIDENCE": 108,
+        "CONFLICT": 3
+      },
+      "new_items": 4,
+      "prior_revision_regression": {
+        "scope": "historical source revision candidate debt, not electrical faults",
+        "counts": {
+          "5": 7,
+          "9": 13,
+          "12": 26,
+          "21": 23,
+          "46": 39,
+          "74": 46,
+          "76": 49,
+          "96": 28,
+          "100": 118,
+          "102": 130,
+          "103": 117,
+          "118": 100
+        },
+        "total_all_pages": 4599,
+        "pages_with_candidates": 91
+      },
+      "historical_open_capture_pages": [
+        22,
+        24,
+        34,
+        36,
+        46,
+        48,
+        50,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69
+      ]
+    }
   },
   "topic": "Radio connections, 4-door",
   "source_locator": "Original PDF SHA256 verified, 173 pages; printed120/PDF122/fitz121; whole image, four overlapping enlarged quadrants and three separate 7x crops (amplifier, radio, rear antenna) inspected.",
@@ -317,8 +378,38 @@
   ],
   "sequential_review_disposition": {
     "base_commit": "5dff761901db3d54de0a06061ee4f0ddd4006d58",
-    "pending_candidates": "Pending original gate",
-    "canonical_ledger_changed": false
+    "ledger_blob": "4784704e9e40043b6bd4b8c561e7991fac43e18f",
+    "ledger_entries": 326,
+    "ledger_reviews": 6238,
+    "canonical_ledger_changed": true,
+    "origin_pages_changed": true,
+    "source_revision": "TP3904202-P120-R0",
+    "original_python_120_check": "PASS on pinned 9f6b6ef0ae4a55fb218c6f1b9abcae0097c5a50d",
+    "pending_candidates": [],
+    "review_counts": {
+      "PARTIAL_EVIDENCE": 13,
+      "NO_NEW_EVIDENCE": 108,
+      "CONFLICT": 3
+    },
+    "new_items": 4,
+    "origin_review_commits": [
+      "32e9d9fdc19ae9831ca963d71806200a56fe63ac"
+    ],
+    "origin_pages": [
+      5,
+      9,
+      12,
+      21,
+      46,
+      74,
+      76,
+      96,
+      100,
+      102,
+      103,
+      118
+    ],
+    "review_audit_commit": "9f6b6ef0ae4a55fb218c6f1b9abcae0097c5a50d"
   },
   "source_conflicts": [
     {
