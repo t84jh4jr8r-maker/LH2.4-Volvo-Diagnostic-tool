@@ -21,6 +21,18 @@ python3 -m unittest discover -s prototype -p 'test_*.py'
 
 `virtual_elm.py`는 직접 입력한 값에 응답하는 읽기 전용 ELM 형식 파서다. 통신 포트와 실차 장치 연결은 구현 범위 밖이다. [전기 검토와 시동 꺼짐 분석](../docs/DIAGNOSTIC_SOURCE_REVIEW.md#시동이-꺼지기-직전의-회로-판정)
 
+## A6 점멸 기록과 점화 OFF 활동
+
+```sh
+python3 prototype/offline_extensions.py capture.json
+```
+
+최상위 `diagnostic_capture`에 `socket: "A6"`, `trigger_us`, `pre_us`, `post_us`와 [공통 캡처 재생 형식](../docs/CODEX_MASTER_INTEGRATION.md#오프라인-명령)의 `capture`를 넣는다. `capture.raw.max_gap_us`는 기록 장치의 샘플 간격 상한이다. 각 `raw.samples` 행은 순번과 마이크로초 시각, 불리언 `values.dlc_active` 및 `values.ignition_on`을 가진다. 점화 상태는 DLC 신호와 독립적으로 확인하고 `ignition_state_verified`와 `signal_verified`로 각각의 검증 상태를 표시한다.
+
+분석 결과는 원시 샘플 행과 점화 상태 시간축을 제공한다. 점화 ON→OFF를 관측하면 두 샘플 사이의 전환 시각 범위와 OFF 중 LED 활성 샘플을 요약한다. 연속성과 두 신호가 확인되고 전체 구간에서 점화 ON이 유지되면 점멸 프레임도 검토할 수 있다. 이를 요청하려면 `mode: 1`, `response_window_verified: true`, `timing`을 함께 지정한다. `timing`에는 계측 조건에서 정한 양의 마이크로초 정수 `pulse_min_us`·`pulse_max_us`, `intra_min_us`·`intra_max_us`, `group_min_us`·`group_max_us`가 필요하다. 점화 OFF가 포함되거나 품질 조건이 부족한 구간은 코드 후보를 반환하지 않는다. `FRAME_CANDIDATE`는 펄스를 세 자리로 묶을 수 있다는 결과이며 대상 EZK의 DTC 의미는 미검증이다. DTM2 진입 때의 빠른 점멸도 문헌에 나오므로 DTM1 응답 문맥을 따로 확인한다. [Volvo 240 진단 매뉴얼 CB4–CB5](https://charm.li/Volvo/1990/240%20L4-2.3L%20SOHC%20VIN%2088%20B230F/Repair%20and%20Diagnosis/Powertrain%20Management/Computers%20and%20Control%20Systems/Testing%20and%20Inspection/Reading%20and%20Clearing%20Diagnostic%20Trouble%20Codes/Without%20Scan%20Tool/)
+
+1990년 12월 미국·캐나다용 240·245 회보는 점화를 끈 후 관성 회전 중 발생할 수 있는 소켓 6의 연속 점멸을 발전기 계자 권선 간섭으로 설명한다. 저장 자료의 OFF 활동만으로는 같은 현상이나 발전기 원인을 확정할 수 없다. 1994 940 적용성은 미검증이다. [Volvo SB 200-28-202 인쇄 1쪽](https://github.com/redblockpowered/lh-jetronic/blob/18cd59919784a22df038236d8d6df50f1b328944/oddities/ezk%20diagnostic%20led%20failure%20fix.pdf#page=1)
+
 ## 시동 증상 분류와 TPS 검토
 
 ```sh

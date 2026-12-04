@@ -1,6 +1,6 @@
 """TP31361/1 offline reference extensions; never drives a vehicle."""
 from factory_spec_engine import finite as number
-from manual_extended import decode_edges, virtual_model
+from manual_extended import FLASH_TIMING_FIELDS, decode_edges, virtual_model
 
 def result(status, **kw):
     return dict(status=status, source='TP31361/1', target_applicability='UNVERIFIED', vehicle_control_allowed=False, **kw)
@@ -33,8 +33,7 @@ def decode_voltage(samples, *, low_v, high_v, max_gap_us, active_low,
             or not number(low_v) or not number(high_v) or low_v >= high_v
             or type(max_gap_us) is not int or max_gap_us <= 0
             or not isinstance(samples, list) or len(samples) < 3
-            or timing.keys() != {'pulse_min_us', 'pulse_max_us', 'intra_min_us',
-                                 'intra_max_us', 'group_min_us', 'group_max_us'}):
+            or timing.keys() != FLASH_TIMING_FIELDS):
         return bad
 
     edges = []

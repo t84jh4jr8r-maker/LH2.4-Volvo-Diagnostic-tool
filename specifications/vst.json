@@ -471,6 +471,39 @@
       "note": "Bosch 0227400175 electrical timing requires independent verification."
     },
     {
+      "id": "vst_ez116k_diagnostic_disturbance",
+      "value": {
+        "document_id": "Volvo SB 200-28-202",
+        "bulletin_heading": "EZ-116K IGNITION SYSTEM",
+        "title": "Diode Installation to Block Diagnostic System Indicator Lamp Flashing",
+        "issued": "1990-12",
+        "market": "미국 및 캐나다",
+        "models": ["240", "245"],
+        "model_year_range": null,
+        "socket_number": 6,
+        "reported_indicator": "진단 LED의 연속 점멸",
+        "reported_disturbance_location": "발전기 계자 권선",
+        "historical_diode_kit_part": "3544336-5",
+        "target_scope": "1994 Volvo 940 GL B230FB/AW, Bosch EZ116K 0227400175의 A6에서 같은 현상이 발생하는지 미확인"
+      },
+      "unit": null,
+      "conditions": {
+        "applicability": "Volvo SB 200-28-202가 다루는 미국·캐나다 240·245 EZ-116K",
+        "operating_state": "엔진 정지 조작으로 점화를 끈 뒤 관성으로 마지막 몇 바퀴를 도는 중 발생할 수 있다. 시험 리드가 진단 장치 소켓 6에 연결되면 LED가 계속 점멸하는 형태로 나타난다."
+      },
+      "source": {
+        "title": "Volvo North America Service Bulletin 200-28-202",
+        "locator": "인쇄 1 / 3쪽, 제목 및 Diode Installation to Block Diagnostic System Indicator Lamp Flashing 본문",
+        "url": "https://github.com/redblockpowered/lh-jetronic/blob/18cd59919784a22df038236d8d6df50f1b328944/oddities/ezk%20diagnostic%20led%20failure%20fix.pdf#page=1",
+        "revision": "e1ba3e4ace9dfa9f42d19d7e5ff750edaa9af849621051afd2b662f34cea5348"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "회보는 드문 정지 중 간섭으로 서술하며 키트로 해결할 수 있다고 설명한다. 문헌은 모델연도 범위, 점멸 주기, 전압 및 DTC를 명시하지 않는다. 대상 차량에서 발전기 원인을 판정할 수 있는 조건은 별도 검증이 필요하다."
+    },
+    {
       "id": "vst_dlc_target_electrical_timing",
       "value": {
         "idle_voltage_v": null,

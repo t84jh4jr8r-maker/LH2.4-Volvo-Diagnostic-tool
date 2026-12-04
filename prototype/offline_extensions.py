@@ -46,6 +46,9 @@ def analyze_session(data, *, specs=None, rom=None, rom_offsets=None):
     if "driveability" in data:
         from driveability import analyze_driveability
         out["driveability"] = analyze_driveability(data["driveability"])
+    if "diagnostic_capture" in data:
+        from dlc_capture import analyze_diagnostic_capture
+        out["diagnostic_capture"] = analyze_diagnostic_capture(data["diagnostic_capture"])
     return out
 
 def synthetic_edges(revs=6,tooth_us=1000):
