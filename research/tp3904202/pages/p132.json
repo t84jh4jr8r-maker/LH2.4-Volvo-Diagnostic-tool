@@ -1,0 +1,275 @@
+{
+  "schema_version": 2,
+  "record_id": "TP3904202-P132-R0",
+  "document": {
+    "id": "TP3904202",
+    "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49aa34f6",
+    "printed_page": 132,
+    "pdf_page_1_based": 134
+  },
+  "runtime_changes": false,
+  "vehicle_connection_approved": false,
+  "next": {
+    "printed_page": 133
+  },
+  "status": {
+    "image": "CONFIRMED",
+    "scope": "AW_P_SHIFT_LOCK_START_INHIBITOR_BRAKE_SIGNAL",
+    "page_capture_closed": false,
+    "page_audit_complete": false,
+    "topology_approved": false,
+    "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
+    "audit_limit": "Source capture and targeted prior comparison only; cumulative origin/ledger audit and Python gate pending."
+  },
+  "topic": "P-shift lock, automatic transmission",
+  "source_locator": "Original SHA verified, 173 pages; printed132/PDF134/fitz133, whole 2.5x and four overlapping 5x crops.",
+  "components": [
+    "1/1",
+    "15/1",
+    "3/1",
+    "11/10",
+    "11/9",
+    "11/4",
+    "11/2",
+    "C166",
+    "3/40",
+    "C2",
+    "C51",
+    "6/25",
+    "C7",
+    "3/9",
+    "7/75",
+    "4/16",
+    "C155",
+    "2/45",
+    "8/36",
+    "C139",
+    "31/31",
+    "31/10",
+    "4/3"
+  ],
+  "terminal_labels": {
+    "3/1": {
+      "30": [
+        "R",
+        "R"
+      ],
+      "50": "P",
+      "15I": "BL-Y"
+    },
+    "11/9": {
+      "3": "BL-GN"
+    },
+    "11/4": {
+      "2": "GN-Y"
+    },
+    "C166": {
+      "5": [
+        "BL-GN dashed",
+        "BL"
+      ],
+      "6": [
+        "P (W)",
+        "P"
+      ]
+    },
+    "3/40": {
+      "50": "P",
+      "other_unnumbered": "BL"
+    },
+    "C2": {
+      "1": "BL-GN",
+      "43": "P-SB dashed",
+      "44": "BN-OR dashed"
+    },
+    "C51": {
+      "5": "BL-GN"
+    },
+    "6/25": {
+      "50": "BL-GN",
+      "case": "unnumbered ground"
+    },
+    "C7": {
+      "1": "Y-BN",
+      "2": "GN-Y",
+      "5": "P",
+      "6": [
+        "P",
+        "P-SB dashed"
+      ],
+      "7": [
+        "BN",
+        "W"
+      ],
+      "8": [
+        "BL-GN",
+        "BN-W"
+      ]
+    },
+    "3/9": {
+      "unnumbered": [
+        "GN-Y",
+        "Y-BN"
+      ]
+    },
+    "2/45": {
+      "1": "Y-BN",
+      "2": "P",
+      "3": "BN",
+      "4": "BN-W"
+    },
+    "7/75:9": "Y-BN",
+    "4/16:25": "Y-BN dashed",
+    "C155": {
+      "4": "Y-BN plus dashed BN-OR branch"
+    },
+    "8/36": {
+      "unnumbered": [
+        "W",
+        "SB"
+      ]
+    },
+    "C139": {
+      "2": "W",
+      "4": "SB"
+    },
+    "4/3:2": "P-SB dashed",
+    "4/3:7": "BN-OR dashed"
+  },
+  "signal_groups": [
+    {
+      "id": "S132-01",
+      "locator": "upper supply",
+      "paths": [
+        "1/1 negative→unnumbered ground",
+        "1/1 positive R→15/1→3/1:30 twice",
+        "3/1:15I BL-Y→upper 11/10 supply→upper 11/9 bridge; 11/9:3 BL-GN→C7:8→BN-W→2/45:4",
+        "15/1 R→upper11/2 supply→upper11/4 bridge; 11/4:2 GN-Y→C7:2→3/9"
+      ],
+      "limit": "F9/F10 and F2/F4 supply-side bridges; no series passage through other fuse element, no actual ratings, socket orientation or physical rail equivalence. 15I distinct from15R."
+    },
+    {
+      "id": "S132-02",
+      "locator": "left start request and inhibitor",
+      "paths": [
+        "3/1:50 P→circled branch J_START",
+        "J_START→P(W)→C166:6→P→3/40:50",
+        "3/40 other unnumbered terminal→BL→C166:5→BL-GN dashed→C2:1→BL-GN→C51:5→BL-GN→6/25:50",
+        "6/25 case→unnumbered ground",
+        "J_START→P→C7:5 lower side→P→2/45:2; P branch to C7:6 upper side"
+      ],
+      "limit": "Starter internal windings/contact depiction retained, no measured resistance or current. 3/40 normally permits starter only at allowed positions per p42 comparator; p132 inset shows closure but does not print full position matrix. Shared coil return through start-request node is not a dedicated chassis ground. p133 physical C166 numbering conflict already recorded in earlier supplemental audit; no normalization until sequential review."
+    },
+    {
+      "id": "S132-03",
+      "locator": "brake switch and signal branches",
+      "paths": [
+        "11/4:2→C7:2 GN-Y→3/9 upper contact",
+        "3/9 lower Y-BN→2/45:1",
+        "same lower Y-BN junction→C7:1→Y-BN→7/75:9",
+        "C7:1 upper branch→Y-BN→C155:4→Y-BN dashed→4/16:25",
+        "C155:4 lower node→BN-OR dashed→C2:44→4/3:7"
+      ],
+      "limit": "Retain offpage identifiers, dashed option status unspecified on p132. 4/16:25 and4/3:7 function not inferred without profile evidence; 7/75:9 p108 brake input comparator. No actual simultaneous option installation proven."
+    },
+    {
+      "id": "S132-04",
+      "locator": "relay and lock solenoid",
+      "paths": [
+        "2/45 coil branch 4 BN-W→diode-like symbol→rectangular coil→2 P",
+        "2/45 movable contact between 1 Y-BN and3 BN, mechanically linked dashed line to coil",
+        "2/45:3 BN→C7:7→W→C139:2→W→8/36",
+        "8/36 SB→C139:4→SB→31/31→SB→31/10",
+        "C7:5 P branch→C7:6→P-SB dashed→C2:43→P-SB dashed→4/3:2"
+      ],
+      "limit": "C7:5-to6 P arc crosses C7:7 BN without junction; separate nodes. 8/36 drawing includes coil-like rectangle, parallel diode and local contact/mechanical linkage; no exact polarity, internal contact truth table or suppression specs. Relay series diode symbol not assumed conventional pin mapping. No bypass/forced actuation."
+    }
+  ],
+  "operating_panels": [
+    {
+      "id": "M132-1",
+      "caption": "Main drawing (uncaptioned)",
+      "observations": [
+        "Battery and permanent F2/F4 supply to 3/9 upper contact red; 15I path not red",
+        "3/9,3/40 and2/45 contacts drawn open; shift lock solenoid not red"
+      ],
+      "limit": "Do not label definitive key/selector state from uncaptioned main image or equate unhighlighted with measured zero."
+    },
+    {
+      "id": "M132-2",
+      "caption": "Ignition on / Brake pedal pressed / Shift lock released",
+      "observations": [
+        "15I/F9 coil feed and permanent F4 feed red",
+        "3/40 closed; 3/9 and2/45 contacts drawn closed",
+        "Brake-switched output red through C7:7 and C139:2 into 8/36, with branch to 7/75:9 and optional dashed route",
+        "P return path via 3/40 and starter node not highlighted bright red"
+      ],
+      "limit": "Illustrated release state only, not full matrix. Conditional inference: coil return through starter winding when inhibitor closed and key50 not driven; during START source may change both coil terminal potentials. No quantified voltage, current, timing or all-position assertion."
+    }
+  ],
+  "source_conflicts": [
+    {
+      "id": "P132-C01",
+      "finding": "C166:6 P(W)/P and5 BL-GN/BL corroborate p42; earlier p133 lookahead reports 3/4 instead of 5/6. Keep both raw source observations until p133 sequential analysis."
+    },
+    {
+      "id": "P132-C02",
+      "finding": "15I BL-Y agrees p86/p6 and p102 functional source; p103 physical 15I BL-R twice remains conflicting. F9:3 and F4:2 raw output labels, not F12 or socket geometry."
+    },
+    {
+      "id": "P132-C03",
+      "finding": "C7:8 BL-GN→BN-W and7 BN→W,5/6 P branch vs P-SB downstream; C7:1 Y-BN distinct. Do not merge same colors or crossing without junction."
+    },
+    {
+      "id": "P132-C04",
+      "finding": "Dashed 4/16:25 and4/3:2/7 branches not assigned to primary target by page; no inferred presence or module identity without profile check."
+    }
+  ],
+  "cross_references": [
+    {
+      "page": 42,
+      "finding": "Start request C166:6/5, C2:1, C51:5 and starter50 corroborated. p132 adds relay coil path from F9 to J_START."
+    },
+    {
+      "page": 68,
+      "finding": "Reverse C166:7/8 and3/10 distinct from start inhibitor and shift lock. p68 F12 15R not p132 F9 15I."
+    },
+    {
+      "page": 86,
+      "finding": "F9/F10 upper bridge and15I BL-Y agrees; separate F9 shift lock load via C7:8. F2/F4 permanent bridge distinct from p86 F2/F6 supply illustration."
+    },
+    {
+      "page": 108,
+      "finding": "F2/F4, F4:2 GN-Y→C7:2→3/9→C7:1→7/75:9 corroborated; p132 adds 2/45 and optional module branches."
+    },
+    {
+      "page": 130,
+      "finding": "OD 2/8,3/43 and3/42-2 separate from shift lock2/45,8/36 and3/40."
+    },
+    {
+      "artifact": "aw70_aw71_inhibitor_stall_audit.json",
+      "finding": "T4 corroborated; earlier comparative OEM P/N/LH30 mechanism and limits retained; no direct RUN cut by isolated open, possible idle load compensation failure during gear engagement remains conditional."
+    }
+  ],
+  "diagnostic_implications": [
+    "Separate no-crank, P-shift lock failure, false P/N idle-load state, brake signal and running stall; 3/40 is not shown in series with LH/EZK RUN supply. Coil2 shared J_START is candidate loading/backfeed path, not proof of actual causation.",
+    "Ideal coil drive depends on terminal4 minus terminal2 potential, not simply key or brake state. Observe key50 source, actual selector state, LH30, downstream starter50, F9/15I, brake input/output and relay/solenoid state independently if validated. Do not infer starter rotation from node voltage.",
+    "No actual voltage range, transients, input impedance, leakage, capacitance, timing, loaded behavior, contact thresholds, current or suppression values. No live hookup, bridging or forced shift release."
+  ],
+  "unresolved_items": [
+    "P132-D01 candidate: C166:5/6 vs p133 lookahead3/4, actual 3/40 contact matrix and shared start node/LH30/2/45 coil return.",
+    "P132-D02 candidate: F9/F10, F2/F4 bridges, F9:3 F4:2,15I versus prior physical label and actual electrical ratings.",
+    "P132-D03 candidate: 2/45 coil and series symbol, contact1/3, 8/36 internal diode/contact and ground path, actual release logic.",
+    "P132-D04 candidate: C7:1/2/5/6/7/8, C139:2/4 and C155:4 mating face and side-specific colors.",
+    "P132-D05 candidate: dashed 4/16:25,4/3:2/7 and C2:43/44 option/profile fitment, brake branch loading.",
+    "P132-D06 candidate: diagnostic discrimination and non-invasive safety for P/N/start/shift-lock shared node, actual idle-stall mechanism vs direct RUN interruption."
+  ],
+  "sequential_review_disposition": {
+    "base_commit": "1f38a8f0f323d8ed04b75323cd2ef0488c7a511e",
+    "ledger_blob": "20e8ce614b2f4ad0c1614251776066b30bcdcc36",
+    "canonical_ledger_changed": false,
+    "origin_pages_changed": false,
+    "original_python_132_check": "NOT_RUN",
+    "status": "PENDING_FULL_REAUDIT"
+  }
+}
