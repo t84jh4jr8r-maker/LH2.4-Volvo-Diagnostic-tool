@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "record_id": "TP3904202-P020-R40",
+  "record_id": "TP3904202-P020-R41",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -854,6 +854,22 @@
       "outcome": "CONFLICT",
       "finding": "Only31/18 ground physically illustrated vs p126 separate31/9,31/10,31/11; no relabel, rear primer pump, LH main pump or seat/brake physical shared conductor.",
       "evidence_locator": "printed p127 panel B; p126"
+    },
+    {
+      "id": "P020-D01",
+      "source_page": 134,
+      "source_revision": "TP3904202-P134-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "P134-N07: 8/15:13 SB terminates at raw combined ground label 31/1,31/2. Does not select actual lug, prove both simultaneously connected or determine fan/RSR variant or impedance.",
+      "evidence_locator": "printed p134 / PDF136, P134-N07"
+    },
+    {
+      "id": "P020-D03",
+      "source_page": 134,
+      "source_revision": "TP3904202-P134-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "P134-N07: both ABS4/16:20 and34 SB join at depicted junction→31/6. Shared sensor 7/33 pair is not assigned chassis ground. Actual loaded impedance or cluster/cruise shared conductor remains unverified.",
+      "evidence_locator": "printed p134 / PDF136, P134-N07"
     }
   ]
 }
