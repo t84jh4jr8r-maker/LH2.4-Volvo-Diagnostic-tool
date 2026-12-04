@@ -1,0 +1,241 @@
+{
+  "schema_version": 1,
+  "stage_id": "S00",
+  "batch_id": "S00-B06",
+  "baseline_sha": "e3f9feea7026a3846c72822973976a93cb4a0955",
+  "source_pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
+  "method": "Verified original PDF SHA-256 and 173 physical pages; inspected printed p50–57/PDF52–59 full-page 2x renders and independent per-page 7x stalk crops, not inferred from p47/p49. Compared current pinned JSON. Targeted review, not S60 exhaustive independent conductor inventory.",
+  "inputs": [
+    {
+      "page": 50,
+      "revision": "TP3904202-P050-R4",
+      "blob": "c62ef167d3a26f61a8ca3bfdd94bf0027fb55f97"
+    },
+    {
+      "page": 51,
+      "revision": "TP3904202-P051-R0",
+      "blob": "9f2c895d567feae93b9efba5ba902749e807d91b"
+    },
+    {
+      "page": 52,
+      "revision": "TP3904202-P052-R2",
+      "blob": "408d95e859e07c2b61fcf9668fd33cfbb639549b"
+    },
+    {
+      "page": 53,
+      "revision": "TP3904202-P053-R0",
+      "blob": "dd550c30ba9b6e0aad8b1a04a75e867443a73e10"
+    },
+    {
+      "page": 54,
+      "revision": "TP3904202-P054-R3",
+      "blob": "3f6120dc1c263a4e8400cf85f48781e230715f5c"
+    },
+    {
+      "page": 55,
+      "revision": "TP3904202-P055-R0",
+      "blob": "782c3cdb9a68d595975d4c46246bb9c17acbfa48"
+    },
+    {
+      "page": 56,
+      "revision": "TP3904202-P056-R6",
+      "blob": "a1fb0f5c390e0d846b1269cfb9b7eb903eac8cc5"
+    },
+    {
+      "page": 57,
+      "revision": "TP3904202-P057-R0",
+      "blob": "e7303812c2eb328fee1121610dbc8a4535511ec3"
+    }
+  ],
+  "findings": [
+    {
+      "id": "S00-L50-01",
+      "pages": [
+        51,
+        54,
+        55,
+        56,
+        57
+      ],
+      "locators": [
+        {
+          "printed_page": 51,
+          "pdf_page": 53,
+          "bbox_pt": [
+            430,
+            650,
+            575,
+            805
+          ],
+          "scale": 7
+        },
+        {
+          "printed_page": 55,
+          "pdf_page": 57,
+          "bbox_pt": [
+            480,
+            480,
+            575,
+            625
+          ],
+          "scale": 7
+        },
+        {
+          "printed_page": 57,
+          "pdf_page": 59,
+          "bbox_pt": [
+            480,
+            480,
+            575,
+            625
+          ],
+          "scale": 7
+        }
+      ],
+      "finding": "Physical stalk 3/5 prints 56a:2 on each of p51,55,57; p51 BL, p55/p57 BL-W. Other labels 56b:1 Y-W, 30:6 R, 56:7 Y unchanged. Correct p51/p55/p57 physical descriptions and p54/p56 derived stalk_leads key; do not change schematic 56a endpoint, wire color, relay/load difference or unrelated pin5 labels.",
+      "corrections": [
+        {
+          "page": 51,
+          "oldRevision": "TP3904202-P051-R0",
+          "newRevision": "TP3904202-P051-R1",
+          "oldBlob": "9f2c895d567feae93b9efba5ba902749e807d91b",
+          "pointer": "/panels/9/finding",
+          "before": "56a/5 BL,56b/1 Y-W,56/7 Y,30/6 R",
+          "after": "56a/2 BL,56b/1 Y-W,56/7 Y,30/6 R"
+        },
+        {
+          "page": 54,
+          "oldRevision": "TP3904202-P054-R3",
+          "newRevision": "TP3904202-P054-R4",
+          "oldBlob": "3f6120dc1c263a4e8400cf85f48781e230715f5c",
+          "pointer": "/stalk_leads",
+          "before": "56a/5",
+          "after": "56a/2"
+        },
+        {
+          "page": 55,
+          "oldRevision": "TP3904202-P055-R0",
+          "newRevision": "TP3904202-P055-R1",
+          "oldBlob": "782c3cdb9a68d595975d4c46246bb9c17acbfa48",
+          "pointer": "/panels/6/finding",
+          "before": "56a/5 BL-W,56b/1 Y-W,30/6 R,56/7 Y.",
+          "after": "56a/2 BL-W,56b/1 Y-W,30/6 R,56/7 Y."
+        },
+        {
+          "page": 56,
+          "oldRevision": "TP3904202-P056-R6",
+          "newRevision": "TP3904202-P056-R7",
+          "oldBlob": "a1fb0f5c390e0d846b1269cfb9b7eb903eac8cc5",
+          "pointer": "/stalk_leads",
+          "before": "56a/5",
+          "after": "56a/2"
+        },
+        {
+          "page": 57,
+          "oldRevision": "TP3904202-P057-R0",
+          "newRevision": "TP3904202-P057-R1",
+          "oldBlob": "e7303812c2eb328fee1121610dbc8a4535511ec3",
+          "pointer": "/panels/6/finding",
+          "before": "56a/5 BL-W,56b/1 Y-W,30/6 R,56/7 Y.",
+          "after": "56a/2 BL-W,56b/1 Y-W,30/6 R,56/7 Y."
+        }
+      ],
+      "disposition": "DOCUMENT_TRANSCRIPTION_CORRECTION",
+      "historical_review_alert": {
+        "ledger_id": "P046-D01",
+        "source_page": 55,
+        "source_revision": "TP3904202-P055-R0",
+        "prior_statement": "USA stalk56a/5 BL-W and 56b/1 Y-W physical leads",
+        "disposition": "Historical raw review retained; prior 56a/5 claim superseded by p55 corrected revision and this source evidence. Re-evaluate in S30, not silent history rewrite."
+      }
+    },
+    {
+      "id": "S00-L50-02",
+      "pages": [
+        50,
+        51
+      ],
+      "locator": "p50 main circuit, p51 switch/distribution panels",
+      "finding": "GB 3/1:15I BL-Y directly to 3/2:1, 3/2:4 Y-W directly to 2/37:86, 3/5:56b Y-W directly to 7/75:6. No F25 branch or 16/1:6 in p50; p51 distribution shows 11/25 location label only. 2/50 present, 56a BL command, lamp ground4. Do not infer installed fuse absence, socket orientation or complete contact states.",
+      "disposition": "CORROBORATED_EXISTING"
+    },
+    {
+      "id": "S00-L52-01",
+      "pages": [
+        52,
+        53
+      ],
+      "locator": "p52 activation table and 2/3 regulator/switch diagram; p53 physical panel",
+      "finding": "Printed activation row 15=1,56=0, ignition II and light switch0 pictured. Regulator 2/3:3 (15I) BL from switch3/2:2; :6 (56) Y from switch4; :7 (56b) Y-W to stalk56b and monitor7/75:6; :1 (31) SB to31/10. p53 labels 1,3,6,7 and two Y-W at stalk56b:1. No other combinations, output voltage/duty, reverse-feed behavior or fitted equipment inferred.",
+      "disposition": "CORROBORATED_EXISTING"
+    },
+    {
+      "id": "S00-L52-02",
+      "pages": [
+        50,
+        52,
+        53
+      ],
+      "locator": "UK 3/2:4 lead comparison, full-page and function-specific views",
+      "finding": "p50 switch4 Y-W to 2/37:86; p52 switch4 Y to 2/3:6. Keep variant/function-specific paths distinct. P52 no 2/37 or 2/50 shown; does not establish actual coexistence or omission. p53 15/1 three R illustrated leads do not prove exhaustive supply branches.",
+      "disposition": "OPEN_VARIANT_RELATION_RETAINED"
+    },
+    {
+      "id": "S00-L54-01",
+      "pages": [
+        54,
+        55,
+        56,
+        57
+      ],
+      "locator": "p54/p56 3/5:56a BL-W and F17/F18; physical p55/p57 3/5 and lamp panels",
+      "finding": "USA/Canada direct 56a BL-W feed to F17/F18 upper region, no separate 2/50 in these views; lamp1 high, lamp2 low, lamp3 SB ground, unlike Europe/GB lamp4 ground. C2:2 BL-W, C2:3 GN; C3:1 R-W, C3:2 GN-W. Never apply direct-load path or lamp ground3 to default Korean European glass lamp architecture. No fitted part or current approval.",
+      "disposition": "CORROBORATED_EXISTING"
+    },
+    {
+      "id": "S00-L56-01",
+      "pages": [
+        54,
+        55,
+        56,
+        57
+      ],
+      "locator": "p56 title caption and 3/2 switch5; p57 switch panel; p54 external 3/2:5 reference",
+      "finding": "Canada caption explicitly automatic low beam ignition II. Two Y-W conductors at switch5 in p56 and p57; USA p54 separate box3/2:5, p55 switch panel lacks physical label5. Keep no inference of missing cavity. Both use 16/1:6 intermediate box; no F25 shown. Canadian auto function is not UK DIM-DIP or p48 Nordic F25 branch.",
+      "disposition": "CORROBORATED_EXISTING"
+    },
+    {
+      "id": "S00-L50-03",
+      "pages": [
+        50,
+        54,
+        56
+      ],
+      "locator": "F17/F18 and 5/1:C18 indicator branches",
+      "finding": "F17 lower drawn conductor supplies BL-W to left high lamp and 10/85 via C18, separate from upper common feed of F17/F18. Printed 2/3 tap labels are source-local, not installed socket orientation. D3 BN to 31/31. Preserve relay and direct stalk profile distinction.",
+      "disposition": "CORROBORATED_PARTIAL"
+    },
+    {
+      "id": "S00-L50-04",
+      "pages": [
+        50,
+        52,
+        54,
+        56
+      ],
+      "locator": "7/75 and low beam F19/F20 paths",
+      "finding": "7/75:6 Y-W common, outputs 2 GN and 7 GN-W through respective low beam fuse/load paths. GB DIM-DIP regulator path differs; no threshold, winding rating, actual current or warning output established. Separate front grounds31/1,31/2 from central ground31/31 and31/10.",
+      "disposition": "CORROBORATED_PARTIAL"
+    }
+  ],
+  "limits": [
+    "All eight source records retain existing capture/audit flags; no independent exhaustive segment proof. Source-derived corrections only to exact present alias fields and revisions.",
+    "Historical review outcomes remain immutable; explicit stale claim alert supports S30.",
+    "No automatic import into Korea target; owner market baseline unchanged."
+  ],
+  "safety": {
+    "topology_approved": false,
+    "vehicle_connection_approved": false,
+    "runtime_changes": false
+  }
+}
