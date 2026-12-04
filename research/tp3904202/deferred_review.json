@@ -23068,6 +23068,14 @@
           "evidence_locator": "printed p132 S132-02,03,04",
           "rationale": "C7:8 BL-GN→BN-W coil feed, 5/6 P with dashed P-SB to4/3:2,7 BN→W to lock solenoid, 2 GN-Y/1 Y-BN brake switch with7/75:9 and dashed C155:4→4/16:25/4/3:7. Adds AW brake/start signal branching; no full cruise dual-input timing, physical mating orientation, fitted option or actual electrical fault behavior.",
           "origin_review_commit": "1e4cd7b8f8086b34cd074f08486938137276db29"
+        },
+        {
+          "source_page": 133,
+          "source_revision": "TP3904202-P133-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p133 P133-03,05,06,09",
+          "rationale": "C7 physical 1 Y-BN,2 GN-Y,5 P,7 W,8 BL-GN; p19 relay-side7 BN/8 BN-W and p132 side transitions reconcile at document level; 6 not labelled here, so bridge not independently shown. C139 2 W/4 SB and relay 1–4 labels corroborate p132. Actual fitment, continuity and brake/clutch timing unverified.",
+          "origin_review_commit": "797db34944b4c47263ce9349a5942cebce13e796"
         }
       ]
     },
@@ -32755,7 +32763,7 @@
         "C166"
       ],
       "requirement": "Use B230/AW-specific document and independent physical/electrical evidence; no bypass, active drive, or runtime/vehicle approval.",
-      "status": "PARTIAL",
+      "status": "CONFLICT",
       "reviews": [
         {
           "source_page": 43,
@@ -32840,6 +32848,14 @@
           "evidence_locator": "printed p132 S132-02,04; M132-2",
           "rationale": "3/40 closed in released inset, C166:6→5 with downstream starter winding return, 2/45 coil2 shares upstream J_START; p22/p42 and prior supplemental LH30 P/N idle-load mechanism consistent. No full selector matrix, exact 935 thresholds or actual stall evidence. Isolated open not series RUN interruption; shared loading/backfeed remains conditional.",
           "origin_review_commit": "da645aedeb1d630d7b4621b1f82732f84c901e7a"
+        },
+        {
+          "source_page": 133,
+          "source_revision": "TP3904202-P133-R0",
+          "outcome": "CONFLICT",
+          "evidence_locator": "printed p133 P133-10; p132 S132-02; p43 physical C166",
+          "rationale": "p133 3/40 BL→C166:3, P→:4; opposite :3 BL-GN/:4 W. p42/p132 schematic and p43 physical show5/6. Source-local discrepancy verified, no alias merge; actual P/N contact matrix, adjustment and continuity unresolved.",
+          "origin_review_commit": "59c3c2f68e5cb910273f681496792d175245e062"
         }
       ],
       "thematic_cross_audits": [
@@ -32943,6 +32959,14 @@
           "evidence_locator": "printed p132 S132-02",
           "rationale": "C166:6/5→C2:1→C51:5→6/25:50, unnumbered starter ground; upstream branch also feeds relay coil2. No 17/1 or LH30 drawn here, no starter30 cable/31/4 proof, windings/current/timing/rotation not quantified. Separate key50, selector state and actual RPM.",
           "origin_review_commit": "da645aedeb1d630d7b4621b1f82732f84c901e7a"
+        },
+        {
+          "source_page": 133,
+          "source_revision": "TP3904202-P133-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p133 P133-08,10",
+          "rationale": "3/1:50 P and 3/40 physical BL/P confirmed; C166 labels conflict with p42/p132. Does not depict 17/1 or LH30 or establish key50 versus rotation, voltages or loading.",
+          "origin_review_commit": "59c3c2f68e5cb910273f681496792d175245e062"
         }
       ],
       "thematic_cross_audits": [
@@ -33084,7 +33108,7 @@
         "6/25"
       ],
       "requirement": "Use B230/AW-specific document and independent physical/electrical evidence; no bypass, active drive, or runtime/vehicle approval.",
-      "status": "PARTIAL",
+      "status": "CONFLICT",
       "reviews": [
         {
           "source_page": 68,
@@ -33160,6 +33184,14 @@
           "evidence_locator": "printed p132 S132-02",
           "rationale": "C166:6 P(W)/P and5 BL-GN/BL plus C2:1/C51:5 corroborate p42; p133 lookahead C166:3/4 physical discrepancy remains open. No fitted orientation, part or reversing carrier mapping.",
           "origin_review_commit": "da645aedeb1d630d7b4621b1f82732f84c901e7a"
+        },
+        {
+          "source_page": 133,
+          "source_revision": "TP3904202-P133-R0",
+          "outcome": "CONFLICT",
+          "evidence_locator": "printed p133 P133-10 versus p43 physical C166",
+          "rationale": "p43 physical5 BL-GN,6 P(W) vs p133 physical3 BL-GN/BL and4 W/P; actual drawing face, installed part and continuity unresolved. Do not substitute p133 cavities for p43.",
+          "origin_review_commit": "2fc7f8a04a1bfd81fc6310a0b33ecaf5c90ed5e8"
         }
       ],
       "thematic_cross_audits": [
@@ -48691,6 +48723,14 @@
           "evidence_locator": "printed p132 S132-02,04; M132-2",
           "rationale": "3/40 closed in released inset, C166:6→5 with downstream starter winding return, 2/45 coil2 shares upstream J_START; p22/p42 and prior supplemental LH30 P/N idle-load mechanism consistent. No full selector matrix, exact 935 thresholds or actual stall evidence. Isolated open not series RUN interruption; shared loading/backfeed remains conditional.",
           "origin_review_commit": "6b0cb7fc3adff63a90bd8fb024c0df7290c95b57"
+        },
+        {
+          "source_page": 133,
+          "source_revision": "TP3904202-P133-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p133 P133-08,10",
+          "rationale": "Physical start/selector components corroborated but C166 numbering conflicts; no LH30 threshold, ECU935 behavior, RPM or stall evidence.",
+          "origin_review_commit": "4f9eb9d75dc2daa2446a4a6b3bab04bcb83a6ceb"
         }
       ],
       "thematic_cross_audits": [
@@ -48783,6 +48823,14 @@
           "evidence_locator": "printed p132 S132-02",
           "rationale": "C166:6 P(W)/P and5 BL-GN/BL plus C2:1/C51:5 corroborate p42; p133 lookahead C166:3/4 physical discrepancy remains open. No fitted orientation, part or reversing carrier mapping.",
           "origin_review_commit": "6b0cb7fc3adff63a90bd8fb024c0df7290c95b57"
+        },
+        {
+          "source_page": 133,
+          "source_revision": "TP3904202-P133-R0",
+          "outcome": "CONFLICT",
+          "evidence_locator": "printed p133 P133-10 versus p132 S132-02 and p43 physical",
+          "rationale": "Earlier lookahead now independently verified against hash-matched original: p133 3/4 clearly printed at both sides, vs5/6 p132/p43. Cannot normalize or use for hookup. Reverse7/8 retained independently.",
+          "origin_review_commit": "4f9eb9d75dc2daa2446a4a6b3bab04bcb83a6ceb"
         }
       ],
       "thematic_cross_audits": [
@@ -49013,6 +49061,14 @@
           "evidence_locator": "printed p132 S132-02,04; M132-2",
           "rationale": "3/40 closed in released inset, C166:6→5 with downstream starter winding return, 2/45 coil2 shares upstream J_START; p22/p42 and prior supplemental LH30 P/N idle-load mechanism consistent. No full selector matrix, exact 935 thresholds or actual stall evidence. Isolated open not series RUN interruption; shared loading/backfeed remains conditional.",
           "origin_review_commit": "6b0cb7fc3adff63a90bd8fb024c0df7290c95b57"
+        },
+        {
+          "source_page": 133,
+          "source_revision": "TP3904202-P133-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p133 P133-01,05,08,10,11",
+          "rationale": "F9, relay2/45, ignition 15I and shifter hardware identified; no internal coil/return behavior or measured loading, backfeed or stall; p132 functional evidence unchanged.",
+          "origin_review_commit": "4f9eb9d75dc2daa2446a4a6b3bab04bcb83a6ceb"
         }
       ],
       "thematic_cross_audits": [
@@ -59292,6 +59348,14 @@
           "evidence_locator": "printed p132 S132-01,02; M132-2",
           "rationale": "3/1 30 R twice, 50 P and 15I BL-Y corroborate p6/p86; p103 physical 15I BL-R conflict remains. No resistance, key matrix, cranking transient or measured voltage.",
           "origin_review_commit": "5186d12f5c0e7b9a9122345fba4e7051fb84252a"
+        },
+        {
+          "source_page": 133,
+          "source_revision": "TP3904202-P133-R0",
+          "outcome": "CONFLICT",
+          "evidence_locator": "printed p133 P133-08 versus p103 3/1 panel",
+          "rationale": "p133 physical 15I BL-Y adds independent document comparator agreeing p6 and p132 against p103 15I BL-R twice. Do not merge 15I/15R or select wire solely by color; actual installed switch/continuity and key matrix unresolved.",
+          "origin_review_commit": "49c0af7f93eb613e4021a134223446019aede5b4"
         }
       ]
     },
@@ -70324,7 +70388,7 @@
       "id": "P132-D01",
       "origin_page": 132,
       "issue": "AW C166:5/6 schematic vs p133 lookahead 3/4; 3/40 inhibitor and J_START/LH30/2/45 coil return",
-      "status": "PARTIAL",
+      "status": "CONFLICT",
       "trigger_pages": [
         133,
         136,
@@ -70347,7 +70411,16 @@
         "FINAL_TOPOLOGY"
       ],
       "requirement": "Resolve exact source-local pin alias discrepancy without normalization, verify actual inhibitor contact matrix, adjustment, fitted connector and shared start node; distinguish measured P/N signal from key50 and actual RPM.",
-      "reviews": []
+      "reviews": [
+        {
+          "source_page": 133,
+          "source_revision": "TP3904202-P133-R0",
+          "outcome": "CONFLICT",
+          "evidence_locator": "printed p133 P133-10",
+          "rationale": "Physical3/4 both sides explicitly contradict p132 schematic5/6. Source-local pins preserved; actual fitted connector and contact matrix not resolved.",
+          "origin_review_commit": "a6e75386fe87c921eee8ee56635b21bc07058e81"
+        }
+      ]
     },
     {
       "id": "P132-D02",
@@ -70377,7 +70450,16 @@
         "FINAL_TOPOLOGY"
       ],
       "requirement": "Verify fuse/socket geometry, ratings, installed switch terminal labels, loaded supply and crank transients. Do not treat bridged supply rails as series fuses or 15I as 15R.",
-      "reviews": []
+      "reviews": [
+        {
+          "source_page": 133,
+          "source_revision": "TP3904202-P133-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p133 P133-01,08",
+          "rationale": "F4/F9 highlighted physical positions and 15I BL-Y, two30 R,50 P corroborate p132. F9/F10 and F2/F4 bridge geometry, numbered outputs and ratings not shown.",
+          "origin_review_commit": "a6e75386fe87c921eee8ee56635b21bc07058e81"
+        }
+      ]
     },
     {
       "id": "P132-D03",
@@ -70404,7 +70486,16 @@
         "FINAL_TOPOLOGY"
       ],
       "requirement": "Verify actual relay/solenoid parts, internal contact/diode topology, release logic and timing, coil/loaded behavior, suppression, ground continuity and observer safety; no forced actuation.",
-      "reviews": []
+      "reviews": [
+        {
+          "source_page": 133,
+          "source_revision": "TP3904202-P133-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p133 P133-05,07,09,11",
+          "rationale": "Relay2/45 pin labels 1 Y-BN/2 P/3 BN/4 BN-W; 8/36 on selector C139 2 W/4 SB; 31/31 strip and31/10 ground location. Internal diode/contact matrix, coil and suppression values not depicted.",
+          "origin_review_commit": "a6e75386fe87c921eee8ee56635b21bc07058e81"
+        }
+      ]
     },
     {
       "id": "P132-D04",
@@ -70433,7 +70524,16 @@
         "FINAL_TOPOLOGY"
       ],
       "requirement": "Verify mating orientation, cavity occupancy, continuity, side-specific wire colors, crossings and branched P node; avoid merging brake, coil, start and solenoid nodes.",
-      "reviews": []
+      "reviews": [
+        {
+          "source_page": 133,
+          "source_revision": "TP3904202-P133-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p133 P133-03,09",
+          "rationale": "C7 1/2/5/7/8 physical colors and C139 both-side2 W/4 SB corroborate p132 side transitions; C7:6 and C155 not labelled, actual orientation and continuity unverified.",
+          "origin_review_commit": "a6e75386fe87c921eee8ee56635b21bc07058e81"
+        }
+      ]
     },
     {
       "id": "P132-D05",
@@ -70492,6 +70592,107 @@
         "FINAL_TOPOLOGY"
       ],
       "requirement": "Distinguish isolated inhibitor open, false P/N during engagement, cross-contact short/backfeed/shared supply disturbance, brake and shift-lock failure, mechanical load and actual stall. No direct RUN interruption shown; exact 935 electrical behavior and safe observer channel limits/bench/vehicle verification required.",
+      "reviews": [
+        {
+          "source_page": 133,
+          "source_revision": "TP3904202-P133-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p133 P133-05,08,10,11",
+          "rationale": "Physical relay, key50, inhibitor and solenoid located, with C166 conflict. No evidence of actual isolated-open stall, cross-contact loading or shared start return electrical behavior. No direct RUN interruption established.",
+          "origin_review_commit": "a6e75386fe87c921eee8ee56635b21bc07058e81"
+        }
+      ]
+    },
+    {
+      "id": "P133-D01",
+      "origin_page": 133,
+      "issue": "C166 physical 3/4 versus p132/p43 5/6; actual selector connector and 3/40 adjustment",
+      "trigger_pages": [
+        136,
+        137
+      ],
+      "external_triggers": [
+        "EXACT_FITTED_PART_DOCUMENT",
+        "BENCH",
+        "VEHICLE"
+      ],
+      "watch_terms": [
+        "C166",
+        "3/40",
+        "2/45"
+      ],
+      "requirement": "Preserve both source-local assignments; verify exact installed connector, face, actual continuity and contact matrix without bridging or energizing.",
+      "status": "CONFLICT",
+      "reviews": []
+    },
+    {
+      "id": "P133-D02",
+      "origin_page": 133,
+      "issue": "C7 side-specific colors, C139 and2/45 physical pin orientation",
+      "trigger_pages": [
+        136,
+        137
+      ],
+      "external_triggers": [
+        "EXACT_FITTED_PART_DOCUMENT",
+        "BENCH",
+        "VEHICLE"
+      ],
+      "watch_terms": [
+        "C7",
+        "C139",
+        "2/45",
+        "8/36"
+      ],
+      "requirement": "Verify fitted connector face, occupancy including omitted3/4/6, side-specific continuity, relay/solenoid exact parts and electrical specifications.",
+      "status": "PARTIAL",
+      "reviews": []
+    },
+    {
+      "id": "P133-D03",
+      "origin_page": 133,
+      "issue": "3/1:15I BL-Y versus p103 BL-R; 15/1 selective R lead count",
+      "trigger_pages": [
+        136,
+        137
+      ],
+      "external_triggers": [
+        "EXACT_FITTED_PART_DOCUMENT",
+        "BENCH",
+        "VEHICLE"
+      ],
+      "watch_terms": [
+        "3/1",
+        "15I",
+        "15/1"
+      ],
+      "requirement": "Keep source labels and selective lead counts distinct; verify actual key-state matrix, continuity, branch arrangement and loaded behavior.",
+      "status": "CONFLICT",
+      "reviews": []
+    },
+    {
+      "id": "P133-D04",
+      "origin_page": 133,
+      "issue": "F4/F9 physical positions, 31/31 and31/10 and brake/shift-lock physical behavior",
+      "trigger_pages": [
+        136,
+        137
+      ],
+      "external_triggers": [
+        "EXACT_FITTED_PART_DOCUMENT",
+        "BENCH",
+        "VEHICLE"
+      ],
+      "watch_terms": [
+        "11/4",
+        "11/9",
+        "31/31",
+        "31/10",
+        "3/9",
+        "8/36"
+      ],
+      "requirement": "Verify actual fuse ratings and socket geometry, ground attachment/voltage drop, switch adjustment and solenoid electrical/physical behavior; no forced actuation.",
+      "status": "PARTIAL",
       "reviews": []
     }
   ],
