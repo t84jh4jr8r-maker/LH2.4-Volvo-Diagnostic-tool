@@ -16,10 +16,180 @@
     "image": "CONFIRMED",
     "scope": "HEATED_FRONT_SEATS_HIGH_OUTPUT",
     "page_capture_closed": true,
-    "page_audit_complete": false,
+    "page_audit_complete": true,
     "topology_approved": false,
     "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
-    "audit_limit": "Source capture only; current-source review gate pending."
+    "audit_limit": "Original Python current-page gate passed; append-only history and exact origin links. Historical regression candidates, independent exhaustive topology and physical verification remain; no vehicle connection approval.",
+    "final_source_gate": {
+      "source_revision": "TP3904202-P150-R0",
+      "checkout_commit": "1a43a09b49c05b02163aaa343661b190c80661ba",
+      "ledger_blob": "6eac8fde8012abbab490d342d81d5be8a5ce6139",
+      "gate_blob": "bd6662a6b9981314161321bb96382b3c562e2af2",
+      "pending_reviews": 0,
+      "workflow_run_id": 47327594311,
+      "review_counts": {
+        "CONFLICT": 5,
+        "PARTIAL_EVIDENCE": 40,
+        "NO_NEW_EVIDENCE": 58
+      },
+      "new_items": 2,
+      "prior_revision_regression": {
+        "scope": "Historical source revision candidate debt, not electrical faults",
+        "total_all_pages": 8822,
+        "pages_with_candidates": 126,
+        "pending_by_page": {
+          "1": 0,
+          "2": 1,
+          "3": 3,
+          "4": 2,
+          "5": 8,
+          "6": 9,
+          "7": 9,
+          "8": 11,
+          "9": 14,
+          "10": 8,
+          "11": 14,
+          "12": 26,
+          "13": 0,
+          "14": 15,
+          "15": 0,
+          "16": 15,
+          "17": 16,
+          "18": 15,
+          "19": 21,
+          "20": 33,
+          "21": 32,
+          "22": 57,
+          "23": 7,
+          "24": 63,
+          "25": 5,
+          "26": 0,
+          "27": 0,
+          "28": 23,
+          "29": 2,
+          "30": 35,
+          "31": 32,
+          "32": 0,
+          "33": 9,
+          "34": 48,
+          "35": 49,
+          "36": 58,
+          "37": 4,
+          "38": 0,
+          "39": 0,
+          "40": 39,
+          "41": 34,
+          "42": 40,
+          "43": 36,
+          "44": 0,
+          "45": 0,
+          "46": 47,
+          "47": 33,
+          "48": 42,
+          "49": 42,
+          "50": 46,
+          "51": 0,
+          "52": 45,
+          "53": 0,
+          "54": 57,
+          "55": 0,
+          "56": 57,
+          "57": 0,
+          "58": 60,
+          "59": 0,
+          "60": 77,
+          "61": 75,
+          "62": 80,
+          "63": 74,
+          "64": 43,
+          "65": 43,
+          "66": 44,
+          "67": 42,
+          "68": 71,
+          "69": 51,
+          "70": 14,
+          "71": 0,
+          "72": 61,
+          "73": 56,
+          "74": 48,
+          "75": 35,
+          "76": 52,
+          "77": 0,
+          "78": 93,
+          "79": 95,
+          "80": 98,
+          "81": 100,
+          "82": 105,
+          "83": 0,
+          "84": 78,
+          "85": 0,
+          "86": 98,
+          "87": 100,
+          "88": 60,
+          "89": 47,
+          "90": 77,
+          "91": 67,
+          "92": 56,
+          "93": 0,
+          "94": 81,
+          "95": 84,
+          "96": 39,
+          "97": 25,
+          "98": 76,
+          "99": 0,
+          "100": 122,
+          "101": 0,
+          "102": 136,
+          "103": 124,
+          "104": 95,
+          "105": 86,
+          "106": 79,
+          "107": 80,
+          "108": 95,
+          "109": 100,
+          "110": 57,
+          "111": 80,
+          "112": 97,
+          "113": 91,
+          "114": 148,
+          "115": 137,
+          "116": 62,
+          "117": 78,
+          "118": 101,
+          "119": 121,
+          "120": 133,
+          "121": 103,
+          "122": 130,
+          "123": 103,
+          "124": 148,
+          "125": 118,
+          "126": 153,
+          "127": 133,
+          "128": 102,
+          "129": 122,
+          "130": 95,
+          "131": 103,
+          "132": 149,
+          "133": 91,
+          "134": 181,
+          "135": 0,
+          "136": 194,
+          "137": 196,
+          "138": 113,
+          "139": 113,
+          "140": 81,
+          "141": 66,
+          "142": 112,
+          "143": 105,
+          "144": 138,
+          "145": 132,
+          "146": 80,
+          "147": 87,
+          "148": 103,
+          "149": 82
+        }
+      }
+    }
   },
   "topic": "Heated driver's/passenger's seat, high output",
   "source_locator": "Original SHA-256 and 173 pages verified; printed150/PDF152/fitz151, full 3x, overlapping 5x upper/lower and 8x detailed element/relay crops.",
@@ -225,5 +395,789 @@
   "unresolved_items": [
     "P150-D01 2/6 conflicting coil profiles, actual relay and socket taps, timing, suppression, ratings and fitted common supply/return; p151 and future evidence.",
     "P150-D02 high-output4/1/4/2 actual thresholds, internal protection/control, terminal2 interpretation, element branches and resistances/current, C31/C32/C33/C34/C36/C37 color/face and profile fitment; p151 and independent testing."
-  ]
+  ],
+  "sequential_review_disposition": {
+    "base_commit": "078f2c59ec4fd68de48ab9e48367fafd8ba41f97",
+    "status": "CURRENT_SOURCE_GATE_PASSED",
+    "canonical_ledger_changed": true,
+    "origin_pages_changed": true,
+    "review_decisions": [
+      {
+        "id": "P004-D04",
+        "origin_page": 4,
+        "outcome": "CONFLICT",
+        "evidence_locator": "printed p150 / PDF152, P150-O02/C01",
+        "rationale": "p150 4/85 BL-GN and2/31 SB matches p148/p149, contradicts p4/p136. Both output traces and common junction shown; no standard SPDT inference, actual relay pin selection, suppression, socket rating/taps or dynamic behavior. Preserve all source profiles."
+      },
+      {
+        "id": "P007-D02",
+        "origin_page": 7,
+        "outcome": "CONFLICT",
+        "evidence_locator": "printed p150 / PDF152, P150-O02/C01",
+        "rationale": "p150 4/85 BL-GN and2/31 SB matches p148/p149, contradicts p4/p136. Both output traces and common junction shown; no standard SPDT inference, actual relay pin selection, suppression, socket rating/taps or dynamic behavior. Preserve all source profiles."
+      },
+      {
+        "id": "P136-D01",
+        "origin_page": 136,
+        "outcome": "CONFLICT",
+        "evidence_locator": "printed p150 / PDF152, P150-O02/C01",
+        "rationale": "p150 4/85 BL-GN and2/31 SB matches p148/p149, contradicts p4/p136. Both output traces and common junction shown; no standard SPDT inference, actual relay pin selection, suppression, socket rating/taps or dynamic behavior. Preserve all source profiles."
+      },
+      {
+        "id": "P148-D01",
+        "origin_page": 148,
+        "outcome": "CONFLICT",
+        "evidence_locator": "printed p150 / PDF152, P150-O02/C01",
+        "rationale": "p150 4/85 BL-GN and2/31 SB matches p148/p149, contradicts p4/p136. Both output traces and common junction shown; no standard SPDT inference, actual relay pin selection, suppression, socket rating/taps or dynamic behavior. Preserve all source profiles."
+      },
+      {
+        "id": "P149-D01",
+        "origin_page": 149,
+        "outcome": "CONFLICT",
+        "evidence_locator": "printed p150 / PDF152, P150-O02/C01",
+        "rationale": "p150 4/85 BL-GN and2/31 SB matches p148/p149, contradicts p4/p136. Both output traces and common junction shown; no standard SPDT inference, actual relay pin selection, suppression, socket rating/taps or dynamic behavior. Preserve all source profiles."
+      },
+      {
+        "id": "P001-D02",
+        "origin_page": 1,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p150 / PDF152, P150-O03–O09/C02",
+        "rationale": "High-output seat equipment profile differs from normal p148 by protectors4/1,4/2 and load topology/colors; shared C9:8/9 supply. Actual market equipment, routing, illumination C9:3/6 or C139/D1 and fitted components not established."
+      },
+      {
+        "id": "P003-D03",
+        "origin_page": 3,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p150 / PDF152, P150-O03–O09/C02",
+        "rationale": "High-output seat equipment profile differs from normal p148 by protectors4/1,4/2 and load topology/colors; shared C9:8/9 supply. Actual market equipment, routing, illumination C9:3/6 or C139/D1 and fitted components not established."
+      },
+      {
+        "id": "P076-D02",
+        "origin_page": 76,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p150 / PDF152, P150-O03–O09/C02",
+        "rationale": "High-output seat equipment profile differs from normal p148 by protectors4/1,4/2 and load topology/colors; shared C9:8/9 supply. Actual market equipment, routing, illumination C9:3/6 or C139/D1 and fitted components not established."
+      },
+      {
+        "id": "P004-D01",
+        "origin_page": 4,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p150 / PDF152, P150-O01/O02",
+        "rationale": "Battery→15/1→two30 and15/2→2/6:1/30; separate31/31 return. Adds schematic distribution branch only, not numbered ports, full physical population, actual lug/lead/gauge, starter/generator, antenna or F12 specific path."
+      },
+      {
+        "id": "P040-D01",
+        "origin_page": 40,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p150 / PDF152, P150-O01/O02",
+        "rationale": "Battery→15/1→two30 and15/2→2/6:1/30; separate31/31 return. Adds schematic distribution branch only, not numbered ports, full physical population, actual lug/lead/gauge, starter/generator, antenna or F12 specific path."
+      },
+      {
+        "id": "P087-D02",
+        "origin_page": 87,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p150 / PDF152, P150-O01/O02",
+        "rationale": "Battery→15/1→two30 and15/2→2/6:1/30; separate31/31 return. Adds schematic distribution branch only, not numbered ports, full physical population, actual lug/lead/gauge, starter/generator, antenna or F12 specific path."
+      },
+      {
+        "id": "P121-D02",
+        "origin_page": 121,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p150 / PDF152, P150-O01/O02",
+        "rationale": "Battery→15/1→two30 and15/2→2/6:1/30; separate31/31 return. Adds schematic distribution branch only, not numbered ports, full physical population, actual lug/lead/gauge, starter/generator, antenna or F12 specific path."
+      },
+      {
+        "id": "P129-D02",
+        "origin_page": 129,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p150 / PDF152, P150-O01/O02",
+        "rationale": "Battery→15/1→two30 and15/2→2/6:1/30; separate31/31 return. Adds schematic distribution branch only, not numbered ports, full physical population, actual lug/lead/gauge, starter/generator, antenna or F12 specific path."
+      },
+      {
+        "id": "P131-D05",
+        "origin_page": 131,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p150 / PDF152, P150-O01/O02",
+        "rationale": "Battery→15/1→two30 and15/2→2/6:1/30; separate31/31 return. Adds schematic distribution branch only, not numbered ports, full physical population, actual lug/lead/gauge, starter/generator, antenna or F12 specific path."
+      },
+      {
+        "id": "P005-D01",
+        "origin_page": 5,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p150 / PDF152, P150-O01–O03",
+        "rationale": "F9 BL-GN relay feed and F8 window/F23 heater branches on same relay; F9/F10 common upstream and p148 matching relay profile. No actual fuse/relay fitment, socket tap verification, load ratings, current or physical continuity."
+      },
+      {
+        "id": "P005-D02",
+        "origin_page": 5,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p150 / PDF152, P150-O01–O03",
+        "rationale": "F9 BL-GN relay feed and F8 window/F23 heater branches on same relay; F9/F10 common upstream and p148 matching relay profile. No actual fuse/relay fitment, socket tap verification, load ratings, current or physical continuity."
+      },
+      {
+        "id": "P137-D02",
+        "origin_page": 137,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p150 / PDF152, P150-O01–O03",
+        "rationale": "F9 BL-GN relay feed and F8 window/F23 heater branches on same relay; F9/F10 common upstream and p148 matching relay profile. No actual fuse/relay fitment, socket tap verification, load ratings, current or physical continuity."
+      },
+      {
+        "id": "P006-D01",
+        "origin_page": 6,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p150 / PDF152, P150-O01/O02",
+        "rationale": "3/1 two30 R and15I BL-Y agree p6/p148, not p103 BL-R. Static ON state only, no actual crank transients, key transition thresholds, contact resistance or physical lead/rail population."
+      },
+      {
+        "id": "P103-D02",
+        "origin_page": 103,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p150 / PDF152, P150-O01/O02",
+        "rationale": "3/1 two30 R and15I BL-Y agree p6/p148, not p103 BL-R. Static ON state only, no actual crank transients, key transition thresholds, contact resistance or physical lead/rail population."
+      },
+      {
+        "id": "P133-D03",
+        "origin_page": 133,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p150 / PDF152, P150-O01/O02",
+        "rationale": "3/1 two30 R and15I BL-Y agree p6/p148, not p103 BL-R. Static ON state only, no actual crank transients, key transition thresholds, contact resistance or physical lead/rail population."
+      },
+      {
+        "id": "P141-D02",
+        "origin_page": 141,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p150 / PDF152, P150-O01/O02",
+        "rationale": "3/1 two30 R and15I BL-Y agree p6/p148, not p103 BL-R. Static ON state only, no actual crank transients, key transition thresholds, contact resistance or physical lead/rail population."
+      },
+      {
+        "id": "P143-D01",
+        "origin_page": 143,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p150 / PDF152, P150-O01/O02",
+        "rationale": "3/1 two30 R and15I BL-Y agree p6/p148, not p103 BL-R. Static ON state only, no actual crank transients, key transition thresholds, contact resistance or physical lead/rail population."
+      },
+      {
+        "id": "P019-D02",
+        "origin_page": 19,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p150 / PDF152, P150-O03/O08",
+        "rationale": "C9:8/9 R-SB matches normal and high-output supply; separate switch and protector circuits, returns via31/9. No C9:2/3/6/10 or radio ground/illumination/brake pin identity, shared impedance."
+      },
+      {
+        "id": "P021-D02",
+        "origin_page": 21,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p150 / PDF152, P150-O04–O08",
+        "rationale": "High-output protector/load grounds via C31/C32:2 and switch31 converge at31/9, consistent seat allocation. No actual common lead with power seats, parking brake or belt, loaded voltage drop."
+      },
+      {
+        "id": "P021-D01",
+        "origin_page": 21,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p150 / PDF152, P150-O02/O08",
+        "rationale": "Relay31/31→31/10 separate from seat31/9 splice. Document ground reference supports cross-page allocation only; no physical shared lead, loaded impedance, correlation with pump/mirror/lock/warnings, switch state or observation safety."
+      },
+      {
+        "id": "P046-D05",
+        "origin_page": 46,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p150 / PDF152, P150-O02/O08",
+        "rationale": "Relay31/31→31/10 separate from seat31/9 splice. Document ground reference supports cross-page allocation only; no physical shared lead, loaded impedance, correlation with pump/mirror/lock/warnings, switch state or observation safety."
+      },
+      {
+        "id": "P096-D02",
+        "origin_page": 96,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p150 / PDF152, P150-O02/O08",
+        "rationale": "Relay31/31→31/10 separate from seat31/9 splice. Document ground reference supports cross-page allocation only; no physical shared lead, loaded impedance, correlation with pump/mirror/lock/warnings, switch state or observation safety."
+      },
+      {
+        "id": "P105-D02",
+        "origin_page": 105,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p150 / PDF152, P150-O02/O08",
+        "rationale": "Relay31/31→31/10 separate from seat31/9 splice. Document ground reference supports cross-page allocation only; no physical shared lead, loaded impedance, correlation with pump/mirror/lock/warnings, switch state or observation safety."
+      },
+      {
+        "id": "P109-D02",
+        "origin_page": 109,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p150 / PDF152, P150-O02/O08",
+        "rationale": "Relay31/31→31/10 separate from seat31/9 splice. Document ground reference supports cross-page allocation only; no physical shared lead, loaded impedance, correlation with pump/mirror/lock/warnings, switch state or observation safety."
+      },
+      {
+        "id": "P138-D03",
+        "origin_page": 138,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p150 / PDF152, P150-O02/O08",
+        "rationale": "Relay31/31→31/10 separate from seat31/9 splice. Document ground reference supports cross-page allocation only; no physical shared lead, loaded impedance, correlation with pump/mirror/lock/warnings, switch state or observation safety."
+      },
+      {
+        "id": "P147-D02",
+        "origin_page": 147,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p150 / PDF152, P150-O02/O08",
+        "rationale": "Relay31/31→31/10 separate from seat31/9 splice. Document ground reference supports cross-page allocation only; no physical shared lead, loaded impedance, correlation with pump/mirror/lock/warnings, switch state or observation safety."
+      },
+      {
+        "id": "P086-D02",
+        "origin_page": 86,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p150 / PDF152, P150-O02",
+        "rationale": "15I BL-Y F10 lower1 and common F9 feed; F9 upper4 to relay BL-GN; F8/F23 outputs. Preserve other page-relative taps and no inferred physical port. No D5, F2/F4, other F10 protected branches, warning/roof/rear heater or timer operation, ratings or actual load limits."
+      },
+      {
+        "id": "P102-D02",
+        "origin_page": 102,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p150 / PDF152, P150-O02",
+        "rationale": "15I BL-Y F10 lower1 and common F9 feed; F9 upper4 to relay BL-GN; F8/F23 outputs. Preserve other page-relative taps and no inferred physical port. No D5, F2/F4, other F10 protected branches, warning/roof/rear heater or timer operation, ratings or actual load limits."
+      },
+      {
+        "id": "P110-D02",
+        "origin_page": 110,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p150 / PDF152, P150-O02",
+        "rationale": "15I BL-Y F10 lower1 and common F9 feed; F9 upper4 to relay BL-GN; F8/F23 outputs. Preserve other page-relative taps and no inferred physical port. No D5, F2/F4, other F10 protected branches, warning/roof/rear heater or timer operation, ratings or actual load limits."
+      },
+      {
+        "id": "P111-D03",
+        "origin_page": 111,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p150 / PDF152, P150-O02",
+        "rationale": "15I BL-Y F10 lower1 and common F9 feed; F9 upper4 to relay BL-GN; F8/F23 outputs. Preserve other page-relative taps and no inferred physical port. No D5, F2/F4, other F10 protected branches, warning/roof/rear heater or timer operation, ratings or actual load limits."
+      },
+      {
+        "id": "P112-D03",
+        "origin_page": 112,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p150 / PDF152, P150-O02",
+        "rationale": "15I BL-Y F10 lower1 and common F9 feed; F9 upper4 to relay BL-GN; F8/F23 outputs. Preserve other page-relative taps and no inferred physical port. No D5, F2/F4, other F10 protected branches, warning/roof/rear heater or timer operation, ratings or actual load limits."
+      },
+      {
+        "id": "P113-D02",
+        "origin_page": 113,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p150 / PDF152, P150-O02",
+        "rationale": "15I BL-Y F10 lower1 and common F9 feed; F9 upper4 to relay BL-GN; F8/F23 outputs. Preserve other page-relative taps and no inferred physical port. No D5, F2/F4, other F10 protected branches, warning/roof/rear heater or timer operation, ratings or actual load limits."
+      },
+      {
+        "id": "P132-D02",
+        "origin_page": 132,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p150 / PDF152, P150-O02",
+        "rationale": "15I BL-Y F10 lower1 and common F9 feed; F9 upper4 to relay BL-GN; F8/F23 outputs. Preserve other page-relative taps and no inferred physical port. No D5, F2/F4, other F10 protected branches, warning/roof/rear heater or timer operation, ratings or actual load limits."
+      },
+      {
+        "id": "P140-D01",
+        "origin_page": 140,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p150 / PDF152, P150-O02",
+        "rationale": "15I BL-Y F10 lower1 and common F9 feed; F9 upper4 to relay BL-GN; F8/F23 outputs. Preserve other page-relative taps and no inferred physical port. No D5, F2/F4, other F10 protected branches, warning/roof/rear heater or timer operation, ratings or actual load limits."
+      },
+      {
+        "id": "P142-D01",
+        "origin_page": 142,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p150 / PDF152, P150-O02",
+        "rationale": "15I BL-Y F10 lower1 and common F9 feed; F9 upper4 to relay BL-GN; F8/F23 outputs. Preserve other page-relative taps and no inferred physical port. No D5, F2/F4, other F10 protected branches, warning/roof/rear heater or timer operation, ratings or actual load limits."
+      },
+      {
+        "id": "P144-D01",
+        "origin_page": 144,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p150 / PDF152, P150-O02",
+        "rationale": "15I BL-Y F10 lower1 and common F9 feed; F9 upper4 to relay BL-GN; F8/F23 outputs. Preserve other page-relative taps and no inferred physical port. No D5, F2/F4, other F10 protected branches, warning/roof/rear heater or timer operation, ratings or actual load limits."
+      },
+      {
+        "id": "P145-D01",
+        "origin_page": 145,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p150 / PDF152, P150-O02",
+        "rationale": "15I BL-Y F10 lower1 and common F9 feed; F9 upper4 to relay BL-GN; F8/F23 outputs. Preserve other page-relative taps and no inferred physical port. No D5, F2/F4, other F10 protected branches, warning/roof/rear heater or timer operation, ratings or actual load limits."
+      },
+      {
+        "id": "P136-D03",
+        "origin_page": 136,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p150 / PDF152, P150-O02/O03",
+        "rationale": "F8 Y-R master3/15–3/18,3/22 and local3/20 branches distinct from F23 high-output heater branch. Shared supply relay candidate only, not actual window contact matrix, motor polarity or load coupling."
+      },
+      {
+        "id": "P148-D02",
+        "origin_page": 148,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p150 / PDF152, P150-O03–O09/C02",
+        "rationale": "Common switches and supply, different high-output4/1,4/2 and parallel-series strips. C31/C32:1 W-SB both sides, C33/C34:1 R vs p148/p149 SB; preserve normal versus high-output as separate profiles, not contradiction within one fitment. Normal thresholds +14/+26 C do not transfer. No actual connector face, thermal limit, current or safe observation."
+      },
+      {
+        "id": "P149-D02",
+        "origin_page": 149,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p150 / PDF152, P150-O03–O09/C02",
+        "rationale": "Common switches and supply, different high-output4/1,4/2 and parallel-series strips. C31/C32:1 W-SB both sides, C33/C34:1 R vs p148/p149 SB; preserve normal versus high-output as separate profiles, not contradiction within one fitment. Normal thresholds +14/+26 C do not transfer. No actual connector face, thermal limit, current or safe observation."
+      },
+      {
+        "id": "P002-D01",
+        "origin_page": 2,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p150 / PDF152, P150-O09",
+        "rationale": "Captioned protector cutout only; no numeric electrical voltage/current/transient limits or high-output thermal thresholds."
+      },
+      {
+        "id": "P002-D03",
+        "origin_page": 2,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p150 / PDF152, P150-O02/O08",
+        "rationale": "No shield termination, C51 EZK/C132 amplifier or knock wiring; seat and central return only."
+      },
+      {
+        "id": "P014-D02",
+        "origin_page": 14,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p150 / PDF152, P150-O02/O08",
+        "rationale": "No shield termination, C51 EZK/C132 amplifier or knock wiring; seat and central return only."
+      },
+      {
+        "id": "P009-D05",
+        "origin_page": 9,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p150 / PDF152, P150-O02–O08",
+        "rationale": "No C1:24,31/6 or C1:10/50/51/53. Off-page windows switch labels not specific C1 paths."
+      },
+      {
+        "id": "P009-D06",
+        "origin_page": 9,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p150 / PDF152, P150-O02–O08",
+        "rationale": "No C1:24,31/6 or C1:10/50/51/53. Off-page windows switch labels not specific C1 paths."
+      },
+      {
+        "id": "P056-D03",
+        "origin_page": 56,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p150 / PDF152, P150-O01–O09",
+        "rationale": "No market headlamp/fog/flasher circuits, 2/2/2/36 contacts or specific lamp socket/ground; seat relay2/6 distinct."
+      },
+      {
+        "id": "P082-D01",
+        "origin_page": 82,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p150 / PDF152, P150-O01–O09",
+        "rationale": "No market headlamp/fog/flasher circuits, 2/2/2/36 contacts or specific lamp socket/ground; seat relay2/6 distinct."
+      },
+      {
+        "id": "P082-D02",
+        "origin_page": 82,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p150 / PDF152, P150-O01–O09",
+        "rationale": "No market headlamp/fog/flasher circuits, 2/2/2/36 contacts or specific lamp socket/ground; seat relay2/6 distinct."
+      },
+      {
+        "id": "P084-D01",
+        "origin_page": 84,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p150 / PDF152, P150-O01–O09",
+        "rationale": "No market headlamp/fog/flasher circuits, 2/2/2/36 contacts or specific lamp socket/ground; seat relay2/6 distinct."
+      },
+      {
+        "id": "P085-D01",
+        "origin_page": 85,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p150 / PDF152, P150-O01–O09",
+        "rationale": "No market headlamp/fog/flasher circuits, 2/2/2/36 contacts or specific lamp socket/ground; seat relay2/6 distinct."
+      },
+      {
+        "id": "P086-D01",
+        "origin_page": 86,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p150 / PDF152, P150-O01–O09",
+        "rationale": "No market headlamp/fog/flasher circuits, 2/2/2/36 contacts or specific lamp socket/ground; seat relay2/6 distinct."
+      },
+      {
+        "id": "P086-D03",
+        "origin_page": 86,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p150 / PDF152, P150-O01–O09",
+        "rationale": "No market headlamp/fog/flasher circuits, 2/2/2/36 contacts or specific lamp socket/ground; seat relay2/6 distinct."
+      },
+      {
+        "id": "P060-D03",
+        "origin_page": 60,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p150 / PDF152, P150-O01–O09",
+        "rationale": "No tail winding7/75, F21/F22, plate or D5 option path."
+      },
+      {
+        "id": "P087-D01",
+        "origin_page": 87,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p150 / PDF152, P150-O03–O08",
+        "rationale": "No C1:7,C2:13,C3:3/32 lead multiplicity; seat connectors distinct."
+      },
+      {
+        "id": "P088-D01",
+        "origin_page": 88,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p150 / PDF152, P150-O01–O09",
+        "rationale": "No X/F15, horn/SRS, 2/4/3/12 washer-wiper control,6/1–6/4 or C2/C3/C63/C64; distinct seat circuit."
+      },
+      {
+        "id": "P088-D02",
+        "origin_page": 88,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p150 / PDF152, P150-O01–O09",
+        "rationale": "No X/F15, horn/SRS, 2/4/3/12 washer-wiper control,6/1–6/4 or C2/C3/C63/C64; distinct seat circuit."
+      },
+      {
+        "id": "P089-D01",
+        "origin_page": 89,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p150 / PDF152, P150-O01–O09",
+        "rationale": "No X/F15, horn/SRS, 2/4/3/12 washer-wiper control,6/1–6/4 or C2/C3/C63/C64; distinct seat circuit."
+      },
+      {
+        "id": "P089-D02",
+        "origin_page": 89,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p150 / PDF152, P150-O01–O09",
+        "rationale": "No X/F15, horn/SRS, 2/4/3/12 washer-wiper control,6/1–6/4 or C2/C3/C63/C64; distinct seat circuit."
+      },
+      {
+        "id": "P090-D01",
+        "origin_page": 90,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p150 / PDF152, P150-O01–O09",
+        "rationale": "No X/F15, horn/SRS, 2/4/3/12 washer-wiper control,6/1–6/4 or C2/C3/C63/C64; distinct seat circuit."
+      },
+      {
+        "id": "P090-D02",
+        "origin_page": 90,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p150 / PDF152, P150-O01–O09",
+        "rationale": "No X/F15, horn/SRS, 2/4/3/12 washer-wiper control,6/1–6/4 or C2/C3/C63/C64; distinct seat circuit."
+      },
+      {
+        "id": "P090-D03",
+        "origin_page": 90,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p150 / PDF152, P150-O01–O09",
+        "rationale": "No X/F15, horn/SRS, 2/4/3/12 washer-wiper control,6/1–6/4 or C2/C3/C63/C64; distinct seat circuit."
+      },
+      {
+        "id": "P091-D01",
+        "origin_page": 91,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p150 / PDF152, P150-O01–O09",
+        "rationale": "No X/F15, horn/SRS, 2/4/3/12 washer-wiper control,6/1–6/4 or C2/C3/C63/C64; distinct seat circuit."
+      },
+      {
+        "id": "P091-D02",
+        "origin_page": 91,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p150 / PDF152, P150-O01–O09",
+        "rationale": "No X/F15, horn/SRS, 2/4/3/12 washer-wiper control,6/1–6/4 or C2/C3/C63/C64; distinct seat circuit."
+      },
+      {
+        "id": "P092-D01",
+        "origin_page": 92,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p150 / PDF152, P150-O01–O09",
+        "rationale": "No X/F15, horn/SRS, 2/4/3/12 washer-wiper control,6/1–6/4 or C2/C3/C63/C64; distinct seat circuit."
+      },
+      {
+        "id": "P092-D02",
+        "origin_page": 92,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p150 / PDF152, P150-O01–O09",
+        "rationale": "No X/F15, horn/SRS, 2/4/3/12 washer-wiper control,6/1–6/4 or C2/C3/C63/C64; distinct seat circuit."
+      },
+      {
+        "id": "P093-D01",
+        "origin_page": 93,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p150 / PDF152, P150-O01–O09",
+        "rationale": "No X/F15, horn/SRS, 2/4/3/12 washer-wiper control,6/1–6/4 or C2/C3/C63/C64; distinct seat circuit."
+      },
+      {
+        "id": "P093-D02",
+        "origin_page": 93,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p150 / PDF152, P150-O01–O09",
+        "rationale": "No X/F15, horn/SRS, 2/4/3/12 washer-wiper control,6/1–6/4 or C2/C3/C63/C64; distinct seat circuit."
+      },
+      {
+        "id": "P100-D03",
+        "origin_page": 100,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p150 / PDF152, P150-O01–O09",
+        "rationale": "No F2/F5/F12/15/9, cluster A/B/C/D/E, C9:1/C29 belt, C1:26, warning/bulb monitor or radio preparation signals; seat ground not evidence of warning assertion or observation effects."
+      },
+      {
+        "id": "P104-D03",
+        "origin_page": 104,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p150 / PDF152, P150-O01–O09",
+        "rationale": "No F2/F5/F12/15/9, cluster A/B/C/D/E, C9:1/C29 belt, C1:26, warning/bulb monitor or radio preparation signals; seat ground not evidence of warning assertion or observation effects."
+      },
+      {
+        "id": "P108-D03",
+        "origin_page": 108,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p150 / PDF152, P150-O01–O09",
+        "rationale": "No F2/F5/F12/15/9, cluster A/B/C/D/E, C9:1/C29 belt, C1:26, warning/bulb monitor or radio preparation signals; seat ground not evidence of warning assertion or observation effects."
+      },
+      {
+        "id": "P109-D03",
+        "origin_page": 109,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p150 / PDF152, P150-O01–O09",
+        "rationale": "No F2/F5/F12/15/9, cluster A/B/C/D/E, C9:1/C29 belt, C1:26, warning/bulb monitor or radio preparation signals; seat ground not evidence of warning assertion or observation effects."
+      },
+      {
+        "id": "P110-D03",
+        "origin_page": 110,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p150 / PDF152, P150-O01–O09",
+        "rationale": "No F2/F5/F12/15/9, cluster A/B/C/D/E, C9:1/C29 belt, C1:26, warning/bulb monitor or radio preparation signals; seat ground not evidence of warning assertion or observation effects."
+      },
+      {
+        "id": "P111-D01",
+        "origin_page": 111,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p150 / PDF152, P150-O01–O09",
+        "rationale": "No F2/F5/F12/15/9, cluster A/B/C/D/E, C9:1/C29 belt, C1:26, warning/bulb monitor or radio preparation signals; seat ground not evidence of warning assertion or observation effects."
+      },
+      {
+        "id": "P111-D05",
+        "origin_page": 111,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p150 / PDF152, P150-O01–O09",
+        "rationale": "No F2/F5/F12/15/9, cluster A/B/C/D/E, C9:1/C29 belt, C1:26, warning/bulb monitor or radio preparation signals; seat ground not evidence of warning assertion or observation effects."
+      },
+      {
+        "id": "P113-D01",
+        "origin_page": 113,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p150 / PDF152, P150-O01–O09",
+        "rationale": "No F2/F5/F12/15/9, cluster A/B/C/D/E, C9:1/C29 belt, C1:26, warning/bulb monitor or radio preparation signals; seat ground not evidence of warning assertion or observation effects."
+      },
+      {
+        "id": "P113-D03",
+        "origin_page": 113,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p150 / PDF152, P150-O01–O09",
+        "rationale": "No F2/F5/F12/15/9, cluster A/B/C/D/E, C9:1/C29 belt, C1:26, warning/bulb monitor or radio preparation signals; seat ground not evidence of warning assertion or observation effects."
+      },
+      {
+        "id": "P114-D08",
+        "origin_page": 114,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p150 / PDF152, P150-O01–O09",
+        "rationale": "No F2/F5/F12/15/9, cluster A/B/C/D/E, C9:1/C29 belt, C1:26, warning/bulb monitor or radio preparation signals; seat ground not evidence of warning assertion or observation effects."
+      },
+      {
+        "id": "P117-D02",
+        "origin_page": 117,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p150 / PDF152, P150-O01–O09",
+        "rationale": "No F2/F5/F12/15/9, cluster A/B/C/D/E, C9:1/C29 belt, C1:26, warning/bulb monitor or radio preparation signals; seat ground not evidence of warning assertion or observation effects."
+      },
+      {
+        "id": "P119-D02",
+        "origin_page": 119,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p150 / PDF152, P150-O01–O09",
+        "rationale": "No radio/amplifier, antenna/CD, X/F14/F16/F26,2/37,C9:10,A6/A12/A14 or RF ground. Seat return31/9 and C9:8/9 cannot reconcile audio source conflicts."
+      },
+      {
+        "id": "P120-D02",
+        "origin_page": 120,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p150 / PDF152, P150-O01–O09",
+        "rationale": "No radio/amplifier, antenna/CD, X/F14/F16/F26,2/37,C9:10,A6/A12/A14 or RF ground. Seat return31/9 and C9:8/9 cannot reconcile audio source conflicts."
+      },
+      {
+        "id": "P123-D01",
+        "origin_page": 123,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p150 / PDF152, P150-O01–O09",
+        "rationale": "No radio/amplifier, antenna/CD, X/F14/F16/F26,2/37,C9:10,A6/A12/A14 or RF ground. Seat return31/9 and C9:8/9 cannot reconcile audio source conflicts."
+      },
+      {
+        "id": "P124-D02",
+        "origin_page": 124,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p150 / PDF152, P150-O01–O09",
+        "rationale": "No radio/amplifier, antenna/CD, X/F14/F16/F26,2/37,C9:10,A6/A12/A14 or RF ground. Seat return31/9 and C9:8/9 cannot reconcile audio source conflicts."
+      },
+      {
+        "id": "P125-D02",
+        "origin_page": 125,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p150 / PDF152, P150-O01–O09",
+        "rationale": "No radio/amplifier, antenna/CD, X/F14/F16/F26,2/37,C9:10,A6/A12/A14 or RF ground. Seat return31/9 and C9:8/9 cannot reconcile audio source conflicts."
+      },
+      {
+        "id": "P125-D03",
+        "origin_page": 125,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p150 / PDF152, P150-O01–O09",
+        "rationale": "No radio/amplifier, antenna/CD, X/F14/F16/F26,2/37,C9:10,A6/A12/A14 or RF ground. Seat return31/9 and C9:8/9 cannot reconcile audio source conflicts."
+      },
+      {
+        "id": "P126-D01",
+        "origin_page": 126,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p150 / PDF152, P150-O01–O09",
+        "rationale": "No radio/amplifier, antenna/CD, X/F14/F16/F26,2/37,C9:10,A6/A12/A14 or RF ground. Seat return31/9 and C9:8/9 cannot reconcile audio source conflicts."
+      },
+      {
+        "id": "P126-D04",
+        "origin_page": 126,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p150 / PDF152, P150-O01–O09",
+        "rationale": "No radio/amplifier, antenna/CD, X/F14/F16/F26,2/37,C9:10,A6/A12/A14 or RF ground. Seat return31/9 and C9:8/9 cannot reconcile audio source conflicts."
+      },
+      {
+        "id": "P127-D03",
+        "origin_page": 127,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p150 / PDF152, P150-O01–O09",
+        "rationale": "No radio/amplifier, antenna/CD, X/F14/F16/F26,2/37,C9:10,A6/A12/A14 or RF ground. Seat return31/9 and C9:8/9 cannot reconcile audio source conflicts."
+      },
+      {
+        "id": "P128-D02",
+        "origin_page": 128,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p150 / PDF152, P150-O01–O09",
+        "rationale": "No F12/15R, M46/AW overdrive relay/indicator or mechanical engagement."
+      },
+      {
+        "id": "P128-D05",
+        "origin_page": 128,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p150 / PDF152, P150-O01–O09",
+        "rationale": "No F12/15R, M46/AW overdrive relay/indicator or mechanical engagement."
+      },
+      {
+        "id": "P130-D02",
+        "origin_page": 130,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p150 / PDF152, P150-O01–O09",
+        "rationale": "No F12/15R, M46/AW overdrive relay/indicator or mechanical engagement."
+      },
+      {
+        "id": "P132-D03",
+        "origin_page": 132,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p150 / PDF152, P150-O01–O09",
+        "rationale": "No P-shift2/45,8/36, ABS4/16,8/15,F24/F4 or brake circuit; common ground/feed not state or safety proof."
+      },
+      {
+        "id": "P133-D04",
+        "origin_page": 133,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p150 / PDF152, P150-O01–O09",
+        "rationale": "No P-shift2/45,8/36, ABS4/16,8/15,F24/F4 or brake circuit; common ground/feed not state or safety proof."
+      },
+      {
+        "id": "P134-D03",
+        "origin_page": 134,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p150 / PDF152, P150-O01–O09",
+        "rationale": "No P-shift2/45,8/36, ABS4/16,8/15,F24/F4 or brake circuit; common ground/feed not state or safety proof."
+      },
+      {
+        "id": "P135-D03",
+        "origin_page": 135,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p150 / PDF152, P150-O01–O09",
+        "rationale": "No P-shift2/45,8/36, ABS4/16,8/15,F24/F4 or brake circuit; common ground/feed not state or safety proof."
+      },
+      {
+        "id": "P139-D01",
+        "origin_page": 139,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p150 / PDF152, P150-O01–O09",
+        "rationale": "No2/7 lock relay, F2, lock actuator connector or socket mapping."
+      },
+      {
+        "id": "P144-D02",
+        "origin_page": 144,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p150 / PDF152, P150-O01–O09",
+        "rationale": "No mirror switch/motor/heater C65/C66/C143/C144 or X/F14/F16; separate seat heaters."
+      },
+      {
+        "id": "P145-D02",
+        "origin_page": 145,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p150 / PDF152, P150-O01–O09",
+        "rationale": "No mirror switch/motor/heater C65/C66/C143/C144 or X/F14/F16; separate seat heaters."
+      },
+      {
+        "id": "P146-D01",
+        "origin_page": 146,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p150 / PDF152, P150-O01–O09",
+        "rationale": "No mirror switch/motor/heater C65/C66/C143/C144 or X/F14/F16; separate seat heaters."
+      }
+    ],
+    "review_counts": {
+      "CONFLICT": 5,
+      "PARTIAL_EVIDENCE": 40,
+      "NO_NEW_EVIDENCE": 58
+    },
+    "origin_pages": [
+      1,
+      3,
+      4,
+      5,
+      6,
+      7,
+      19,
+      21,
+      40,
+      46,
+      76,
+      86,
+      87,
+      96,
+      102,
+      103,
+      105,
+      109,
+      110,
+      111,
+      112,
+      113,
+      121,
+      129,
+      131,
+      132,
+      133,
+      136,
+      137,
+      138,
+      140,
+      141,
+      142,
+      143,
+      144,
+      145,
+      147,
+      148,
+      149
+    ],
+    "origin_review_commits": [
+      "1abc58dbb1b1bf0c883aa311b27afb2d3efe9b17"
+    ],
+    "review_audit_commit": "1a43a09b49c05b02163aaa343661b190c80661ba",
+    "ledger_blob": "6eac8fde8012abbab490d342d81d5be8a5ce6139",
+    "ledger_entries": 425,
+    "ledger_reviews": 9635,
+    "new_items": 2,
+    "pending_candidates": []
+  }
 }
