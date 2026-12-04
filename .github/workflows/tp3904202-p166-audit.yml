@@ -1,0 +1,116 @@
+name: TP3904202 p166 bounded append and audit
+on:
+  push:
+    branches: [research/tp3904202-page-audit]
+    paths: [.github/workflows/tp3904202-p166-audit.yml]
+permissions:
+  contents: write
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 0
+      - name: Validate exact source, append origin reviews and ledger, run original Python gate
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD^)" = 4f37d179d207940b0bb9eb6590ae8c6ca6866f97
+          test "$(git rev-parse HEAD:research/tp3904202/review_gate.py)" = bd6662a6b9981314161321bb96382b3c562e2af2
+          test "$(git rev-parse HEAD:research/tp3904202/deferred_review.json)" = 8237f9c5365e75c76b0b43787809119ceab86c09
+          test "$(git ls-remote origin refs/heads/research/tp3904202-page-audit | cut -f1)" = "$(git rev-parse HEAD)"
+          python research/tp3904202/review_gate.py --self-test
+          python research/tp3904202/review_gate.py 165 --check
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python - <<'PY'
+          import json, pathlib, sys, subprocess, copy, collections
+          root=pathlib.Path('research/tp3904202')
+          sys.path.insert(0,str(root))
+          import review_gate as g
+          def git(*a): return subprocess.check_output(['git',*a],text=True).strip()
+          def read(p): return json.loads(p.read_text(encoding='utf-8'))
+          def write(p,x): p.write_text(json.dumps(x,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+          pp=root/'pages/p166.json'; lp=root/'deferred_review.json'
+          p=read(pp); old=read(lp); d=p['sequential_review_disposition']
+          assert p['record_id']=='TP3904202-P166-R0' and not p['status']['page_audit_complete']
+          assert p['runtime_changes']==p['vehicle_connection_approved']==p['status']['topology_approved']==False
+          assert git('hash-object',str(lp))==d['expected_base_ledger_blob']
+          assert len(old['entries'])==d['expected_base_ledger_entries']==462
+          assert sum(len(e['reviews']) for e in old['entries'])==d['expected_base_ledger_reviews']==11570
+          paths=sorted((root/'pages').glob('p*.json'))
+          assert [read(q)['document']['printed_page'] for q in paths]==list(range(1,167))
+          assert all(read(q)['status']['page_audit_complete'] for q in paths[:-1])
+          due=g.queue(old,p,166); decisions=d['review_decisions']
+          assert len(due)==len(decisions)==146
+          assert {x['id'] for x in due}=={x['id'] for x in decisions}
+          assert len({x['id'] for x in decisions})==146
+          assert collections.Counter(x['outcome'] for x in decisions)=={'PARTIAL_EVIDENCE':57,'NO_NEW_EVIDENCE':89}
+          by={e['id']:e for e in old['entries']}
+          assert all(by[x['id']]['origin_page']==x['origin_page'] for x in decisions)
+          origins=sorted({x['origin_page'] for x in decisions if x['outcome']!='NO_NEW_EVIDENCE'})
+          assert origins==d['origin_pages'] and len(origins)==51
+          expected=set()
+          for n in origins:
+              path=root/'pages'/f'p{n:03d}.json'
+              a=read(path); b=copy.deepcopy(a)
+              assert a==json.loads(git('show','9fe349d126e6b0a7f520b9555d1e2e840858495d:'+str(path)))
+              prefix,rev=a['record_id'].rsplit('R',1)
+              a['record_id']=prefix+'R'+str(int(rev)+1)
+              a.setdefault('deferred_reaudit',[])
+              for x in decisions:
+                  if x['origin_page']==n and x['outcome']!='NO_NEW_EVIDENCE':
+                      assert not any(z.get('id')==x['id'] and z.get('source_page')==166 for z in a['deferred_reaudit'])
+                      a['deferred_reaudit'].append(dict(id=x['id'],source_page=166,source_revision=p['record_id'],outcome=x['outcome'],finding=x['rationale'],evidence_locator=x['evidence_locator']))
+              assert {k:v for k,v in a.items() if k not in ('record_id','deferred_reaudit')}=={k:v for k,v in b.items() if k not in ('record_id','deferred_reaudit')}
+              assert a['deferred_reaudit'][:len(b.get('deferred_reaudit',[]))]==b.get('deferred_reaudit',[])
+              write(path,a); expected.add(str(path))
+          assert set(git('diff','--name-only').splitlines())==expected
+          subprocess.run(['git','add',*[str(x) for x in sorted(expected)]],check=True)
+          subprocess.run(['git','commit','-m','Append p166 evidence to 51 exact origin pages'],check=True)
+          origin=git('rev-parse','HEAD')
+          l=copy.deepcopy(old); entries={e['id']:e for e in l['entries']}
+          for x in decisions:
+              e=entries[x['id']]
+              assert not any(r['source_page']==166 and r['source_revision']==p['record_id'] for r in e['reviews'])
+              r=dict(source_page=166,source_revision=p['record_id'],outcome=x['outcome'],rationale=x['rationale'],evidence_locator=x['evidence_locator'])
+              if x['outcome']!='NO_NEW_EVIDENCE':
+                  path=root/'pages'/f"p{e['origin_page']:03d}.json"
+                  a=json.loads(git('show',origin+':'+str(path)))
+                  assert any(z.get('id')==x['id'] and z.get('source_page')==166 and z.get('source_revision')==p['record_id'] and z.get('outcome')==x['outcome'] and z.get('finding')==x['rationale'] and z.get('evidence_locator')==x['evidence_locator'] for z in a['deferred_reaudit'])
+                  r['origin_review_commit']=origin
+              e['reviews'].append(r)
+          for e in d['proposed_new_ledger_entries']:
+              assert e['id'] not in entries and e['origin_page']==166
+              l['entries'].append(e)
+          assert len(l['entries'])==464 and sum(len(e['reviews']) for e in l['entries'])==11716
+          for a,b in zip(old['entries'],l['entries']):
+              assert {k:v for k,v in a.items() if k!='reviews'}=={k:v for k,v in b.items() if k!='reviews'}
+              assert a['reviews']==b['reviews'][:len(a['reviews'])]
+          assert {k:v for k,v in old.items() if k!='entries'}=={k:v for k,v in l.items() if k!='entries'}
+          assert not g.queue(l,p,166)
+          write(lp,l)
+          subprocess.run(['python',str(root/'review_gate.py'),'166','--check'],check=True)
+          subprocess.run(['git','add',str(lp)],check=True)
+          subprocess.run(['git','commit','-m','Append p166 verified reviews and two deferred items'],check=True)
+          ledger_commit=git('rev-parse','HEAD'); ledger_blob=git('hash-object',str(lp))
+          pending={str(n):len(g.queue(l,read(root/'pages'/f'p{n:03d}.json'),n)) for n in range(1,167)}
+          import os
+          p['status'].update(page_audit_complete=True,audit_limit='Original Python current-page gate passed; all 146 reviews and 57 exact origin links checked with append-only preservation of 51 origin pages. Historical revision debt and independent electrical and physical verification remain; no SRS electrical access or vehicle approval.',final_source_gate=dict(source_revision=p['record_id'],checkout_commit=ledger_commit,ledger_blob=ledger_blob,gate_blob=git('hash-object',str(root/'review_gate.py')),pending_reviews=0,workflow_run_id=int(os.environ['GITHUB_RUN_ID']),review_counts=d['review_counts'],new_items=2,prior_revision_regression=dict(scope='Historical source revision candidate debt, not electrical faults',total_all_pages=sum(pending.values()),pages_with_candidates=sum(v>0 for v in pending.values()),pending_by_page=pending)))
+          d.update(status='CURRENT_SOURCE_GATE_PASSED',canonical_ledger_changed=True,origin_pages_changed=True,origin_review_commits=[origin],ledger_entries=464,ledger_reviews=11716,new_items=2,ledger_blob=ledger_blob,pending_candidates=[])
+          write(pp,p)
+          subprocess.run(['python',str(root/'review_gate.py'),'166','--check'],check=True)
+          subprocess.run(['git','add',str(pp)],check=True)
+          subprocess.run(['git','commit','-m','Close p166 after original Python gate and append-only verification'],check=True)
+          print('P166_RESULT',json.dumps(dict(entries=464,reviews=11716,states=collections.Counter(e['status'] for e in l['entries']),origin_commit=origin,ledger_commit=ledger_commit,ledger_blob=ledger_blob,regression=sum(pending.values()),regression_pages=sum(v>0 for v in pending.values()),p165_pending=pending['165'],files=len(paths),pending=0)))
+          PY
+          git push origin HEAD:refs/heads/research/tp3904202-page-audit
+          git fetch origin refs/heads/research/tp3904202-page-audit
+          test "$(git rev-parse HEAD)" = "$(git rev-parse FETCH_HEAD)"
+          git checkout --detach FETCH_HEAD
+          python research/tp3904202/review_gate.py --self-test
+          python research/tp3904202/review_gate.py 166 --check
+          echo "P166_REMOTE_VERIFIED $(git rev-parse HEAD)"
+          git hash-object research/tp3904202/pages/p166.json research/tp3904202/deferred_review.json research/tp3904202/review_gate.py
