@@ -349,9 +349,9 @@
   ],
   "sequential_review_disposition": {
     "base_commit": "47d599f79b81a87062ef6d671d5fca93b7c2e567",
-    "status": "REVIEW_DECISIONS_PREPARED_ORIGINS_PENDING",
-    "canonical_ledger_changed": false,
-    "origin_pages_changed": false,
+    "status": "ORIGINS_AND_LEDGER_RECORDED_PYTHON_PENDING",
+    "canonical_ledger_changed": true,
+    "origin_pages_changed": true,
     "review_decisions": [
       {
         "id": "P001-D02",
@@ -1461,6 +1461,12 @@
       156,
       157,
       158
-    ]
+    ],
+    "origin_review_commits": [
+      "c6d312f3badc969790571803b0264a7e2fc40fbe"
+    ],
+    "ledger_entries": 448,
+    "ledger_reviews": 10670,
+    "new_items": 3
   }
 }
