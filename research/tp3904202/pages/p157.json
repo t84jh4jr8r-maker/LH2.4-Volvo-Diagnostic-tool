@@ -1,0 +1,169 @@
+{
+  "schema_version": 2,
+  "record_id": "TP3904202-P157-R0",
+  "document": {
+    "id": "TP3904202",
+    "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
+    "printed_page": 157,
+    "pdf_page_1_based": 159
+  },
+  "runtime_changes": false,
+  "vehicle_connection_approved": false,
+  "next": {
+    "printed_page": 158
+  },
+  "status": {
+    "image": "CONFIRMED",
+    "scope": "CABIN_FAN_STANDARD_HEATER_PHYSICAL_ILLUSTRATIONS",
+    "page_capture_closed": true,
+    "page_audit_complete": false,
+    "topology_approved": false,
+    "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
+    "audit_limit": "Physical panel capture only; deferred review, origin revisions and original Python gate pending."
+  },
+  "topic": "Cabin fan, standard heater — physical illustrations",
+  "source_locator": "Original SHA-256 and 173 pages verified; printed157/PDF159/fitz158, 596x842pt; full page and enlarged upper switch/resistor 7x, middle and bottom 5x inspected.",
+  "components": [
+    "3/1",
+    "4/43",
+    "20/18",
+    "15/1",
+    "6/28",
+    "11/16",
+    "C19",
+    "31/10"
+  ],
+  "panels": [
+    {
+      "id": "P157-01",
+      "locator": "top left",
+      "finding": "3/1 rear ignition switch view and separate mechanical lock cylinder. Two distinct selected30 R leads, X SB. No other terminal numbering, fitted lead count or key-state/contact matrix established."
+    },
+    {
+      "id": "P157-02",
+      "locator": "top center control face and rear connector view",
+      "finding": "Three rotary controls: fan scale0–5, air distribution pictograms and graduated temperature scale. 4/43 left connector C:1 SB, C:2 R-W; right connector B:1 Y-W, B:3 W-SB, B:4 Y-R, B:5 W-BN. B2/B6 not externally labelled; not proven empty. Physical drawing supports p156 C2 border lead and four selected B outputs, not selector internal contact timing or actual mating-side cavity orientation."
+    },
+    {
+      "id": "P157-03",
+      "locator": "top right",
+      "finding": "20/18 triangular mounting plate and three vertically stacked connector groups. Top four-way illustrated face: upper left2 W-BN, upper right4 Y-R, lower left1 Y-W, lower right3 W-SB. Middle two-way: left1 W-SB, right2 R-W. Bottom two-way: left1 W-SB, right2 R-W. Retain raw duplicate cavity numerals and physical group position. Upper group agrees p156 T alias; middle and bottom groups have identical labels so cannot individually assign M-pair vs G/bypass-pair from this drawing alone. No actual mating orientation, terminal population, resistance or thermal protection identity/rating."
+    },
+    {
+      "id": "P157-04",
+      "locator": "center overview",
+      "finding": "Red locator lines and dashed/solid routing highlights in dashboard view: ignition lock at left, 4/43 central control panel, 20/18 near right-side heater housing, C19 hanging connector near center-right, 6/28 blower housing at right, 15/1 highlighted right-side area, 11/16 central electrical unit behind lower center console, 31/10 lower right body attachment. Red lines locate regions only, not electrical continuity or measured route; gear lever depiction does not determine transmission or target fitment."
+    },
+    {
+      "id": "P157-05",
+      "locator": "middle right",
+      "finding": "15/1 covered distribution block with mounting ears and three selected R leads. No branch IDs, internal bridge, terminal numbering, actual total lead count or cable gauge; p156 depicts one incoming and two outgoing R paths only."
+    },
+    {
+      "id": "P157-06",
+      "locator": "bottom left",
+      "finding": "11/16 highlighted position in lower fuse row of central electrical panel. No rating or upper/lower socket terminal numerals; p156 upper1/lower2 remains schematic-only, p4 nominal 30 A not verified installed. Other fuse positions not highlighted."
+    },
+    {
+      "id": "P157-07",
+      "locator": "bottom center",
+      "finding": "C19 rectangular connector drawing: upper selected cavity1 SB and lower SB lead without a separate numeral. p156 C19:1 inline SB protected supply corroborated; black color does not establish ground. No independent lower-face cavity numbering or mating direction."
+    },
+    {
+      "id": "P157-08",
+      "locator": "bottom right",
+      "finding": "31/10 multi-lead body-ground attachment with ground pictogram, fastening area and separate nearby hardware. No individual wire colors or lead identities, torque, actual shared conductor or loaded impedance. 6/28 motor location shown only on overview, no motor terminals drawn."
+    }
+  ],
+  "terminal_labels": {
+    "3/1": {
+      "30": [
+        "R",
+        "R"
+      ],
+      "X": "SB"
+    },
+    "4/43": {
+      "C": {
+        "1": "SB",
+        "2": "R-W"
+      },
+      "B": {
+        "1": "Y-W",
+        "3": "W-SB",
+        "4": "Y-R",
+        "5": "W-BN"
+      }
+    },
+    "20/18": {
+      "upper_four_way": {
+        "1": "Y-W",
+        "2": "W-BN",
+        "3": "W-SB",
+        "4": "Y-R"
+      },
+      "middle_two_way": {
+        "1": "W-SB",
+        "2": "R-W"
+      },
+      "lower_two_way": {
+        "1": "W-SB",
+        "2": "R-W"
+      }
+    },
+    "15/1": [
+      "R",
+      "R",
+      "R"
+    ],
+    "11/16": "highlighted position only",
+    "C19": {
+      "upper_1": "SB",
+      "lower_unnumbered": "SB"
+    },
+    "31/10": "body-ground attachment",
+    "6/28": "location only"
+  },
+  "source_conflicts": [
+    {
+      "id": "P157-C01",
+      "finding": "4/43 B1/B3/B4/B5 and C1/C2 labels agree p156; B6 internally joined B4 in p156 and omitted externally here, not an empty cavity confirmation."
+    },
+    {
+      "id": "P157-C02",
+      "finding": "20/18 repeated 1/2 groups have identical W-SB/R-W labels; cannot resolve which middle/bottom group corresponds to p156 M-pair versus G/bypass-pair. T3 W-SB is selected feed, not the W-SB return."
+    },
+    {
+      "id": "P157-C03",
+      "finding": "3/1 X SB and F16 physical position corroborate standard heater profile, do not resolve other radio/mirror fuse/socket or X color alternatives. C19 SB is protected feed per p156, not a ground."
+    }
+  ],
+  "cross_references": [
+    {
+      "page": 156,
+      "finding": "Direct physical companion: switch and resistor pin labels agree, middle/lower pair assignment remains unverified."
+    },
+    {
+      "page": 4,
+      "finding": "Nominal F16 30 A and schematic feed; no fitted rating or physical socket direction on p157."
+    },
+    {
+      "page": 21,
+      "finding": "31/10 allocation corroborated by body attachment view; individual terminal assignments and impedance remain unknown."
+    }
+  ],
+  "diagnostic_implications": [
+    "Separate protected feed, selector output, resistor tap, bypass and motor return observations. No probe locations, wire cutting, actuation or connection approval.",
+    "For non-invasive observation, exact connector group identity, loaded voltage/current, transients, impedance, unpowered/fault behavior and FMEA/bench verification are required first. Distinguish standard heater from MCC/ECC and cabin fan from engine cooling fan."
+  ],
+  "unresolved_items": [
+    "P157-D01 Physical 20/18 two identical 1/2 groups, actual mating geometry and identification; 4/43 B6 and installed cavity population; thermal and electrical values unverified.",
+    "P157-D02 Physical F16 socket tap, C19 lower cavity, actual 15/1 and 31/10 lead identification, installed equipment and electrical safety."
+  ],
+  "sequential_review_disposition": {
+    "base_commit": "b00d2603fa46d2a69146edf7382d05f18f2f1b6a",
+    "status": "PENDING_ORIGIN_REVIEW_AND_PYTHON_GATE",
+    "canonical_ledger_changed": false,
+    "origin_pages_changed": false
+  }
+}
