@@ -9429,6 +9429,14 @@
           "evidence_locator": "printed p133 P133-03,04,09,10",
           "rationale": "Physical locator places C7 under dash and C166/C139 in console; C139 both sides2 W/4 SB; C166 3/4 vs prior5/6; no full bundle route, gauge or shielding.",
           "origin_review_commit": "97da5ffadf7919271f608f913eeb9865de7aee14"
+        },
+        {
+          "source_page": 134,
+          "source_revision": "TP3904202-P134-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "P134-N04/N05/N06 identifies source-local C1/C155 rear sensor chain, unnamed front sensor connectors with side-specific colors, and front shield-like symbols. Does not establish actual routing, gauge or connector fitment.",
+          "evidence_locator": "printed p134 P134-N04/N05/N06 identifies source-local C1/C155 rear sensor chain, unnamed front sensor connectors with side-specific colors, and front shield-like symbols. Does not establish actual routing, gauge or connector fitment.",
+          "origin_review_commit": "4caa07dfa2247a62068c9355711508093865923c"
         }
       ]
     },
@@ -9478,6 +9486,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No physical harness or ABS unit location; B:4 ABS legend only. Reviewed specific claim: Two ABS callouts and installed position. Preserve prior status and external evidence requirements.",
           "evidence_locator": "printed p114 connector legend and upper/lower/external schematic regions"
+        },
+        {
+          "source_page": 134,
+          "source_revision": "TP3904202-P134-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "P134 drawing distinguishes ABS control module4/16 from hydraulic unit8/15 and gives their separate electrical grounds and interconnections. It does not map either of the two p8 location callouts to specific fitted positions; check p135 illustration.",
+          "evidence_locator": "printed p134 P134 drawing distinguishes ABS control module4/16 from hydraulic unit8/15 and gives their separate electrical grounds and interconnections. It does not map either of the two p8 location callouts to specific fitted positions; check p135 illustration.",
+          "origin_review_commit": "4caa07dfa2247a62068c9355711508093865923c"
         }
       ]
     },
@@ -49433,6 +49449,14 @@
           "evidence_locator": "printed p133 P133-01,05,08,10,11",
           "rationale": "F9, relay2/45, ignition 15I and shifter hardware identified; no internal coil/return behavior or measured loading, backfeed or stall; p132 functional evidence unchanged.",
           "origin_review_commit": "4f9eb9d75dc2daa2446a4a6b3bab04bcb83a6ceb"
+        },
+        {
+          "source_page": 134,
+          "source_revision": "TP3904202-P134-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "P134-N02/N03/N08 distinguishes permanent F4 brake branch and 15I F24 ABS ECU feed from 15R cluster feed/D+ sense. Adds independent brake-system loads for supply-fault discrimination, but no evidence of shared inhibitor coil/start-node short or isolated-open RUN interruption.",
+          "evidence_locator": "printed p134 P134-N02/N03/N08 distinguishes permanent F4 brake branch and 15I F24 ABS ECU feed from 15R cluster feed/D+ sense. Adds independent brake-system loads for supply-fault discrimination, but no evidence of shared inhibitor coil/start-node short or isolated-open RUN interruption.",
+          "origin_review_commit": "c6e25312f83494b38358e0df12f4682195793fdd"
         }
       ],
       "thematic_cross_audits": [
@@ -67253,6 +67277,14 @@
           "evidence_locator": "printed p131 P131-A,B",
           "rationale": "Physical E:1 VO-W and 2/8 pin6 VO-W add AW-specific conditioned speed destination candidate to p130 E→6/G. p114 E1/E2 discrepancy not globally resolved; no raw D1/D2, sender, waveform, threshold, option fitment or actual cavity confirmation. P131-E BN and F optional path corroborate switch locator only.",
           "origin_review_commit": "d3ade2708734467cb9971358774ff6ed43b93ba5"
+        },
+        {
+          "source_page": 134,
+          "source_revision": "TP3904202-P134-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "P134-N03/N04 corroborates D4 15R feed and raw D1/D2 shared ABS pair. No new E conditioned output pin count, 11/41 or D3 wiring; raw and conditioned observations must remain separate.",
+          "evidence_locator": "printed p134 P134-N03/N04 corroborates D4 15R feed and raw D1/D2 shared ABS pair. No new E conditioned output pin count, 11/41 or D3 wiring; raw and conditioned observations must remain separate.",
+          "origin_review_commit": "4d562750d8494ff593bbd701cc74018813c7549b"
         }
       ]
     },
@@ -71289,6 +71321,14 @@
           "evidence_locator": "printed p133 P133-01,08",
           "rationale": "F4/F9 highlighted physical positions and 15I BL-Y, two30 R,50 P corroborate p132. F9/F10 and F2/F4 bridge geometry, numbered outputs and ratings not shown.",
           "origin_review_commit": "a6e75386fe87c921eee8ee56635b21bc07058e81"
+        },
+        {
+          "source_page": 134,
+          "source_revision": "TP3904202-P134-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "P134-N02 shows F2/F4 common permanent feed and F1/F24 common 15I BL-Y feed; 15R BL-R separately feeds warning lamps. Corroborates source distinction, not p132 F9/F10 physical taps or key-state transients.",
+          "evidence_locator": "printed p134 P134-N02 shows F2/F4 common permanent feed and F1/F24 common 15I BL-Y feed; 15R BL-R separately feeds warning lamps. Corroborates source distinction, not p132 F9/F10 physical taps or key-state transients.",
+          "origin_review_commit": "4e7006f8d6a64e91b14a0ff4ab05c470de436f2c"
         }
       ]
     },
@@ -71455,6 +71495,14 @@
           "evidence_locator": "printed p133 P133-05,08,10,11",
           "rationale": "Physical relay, key50, inhibitor and solenoid located, with C166 conflict. No evidence of actual isolated-open stall, cross-contact loading or shared start return electrical behavior. No direct RUN interruption established.",
           "origin_review_commit": "a6e75386fe87c921eee8ee56635b21bc07058e81"
+        },
+        {
+          "source_page": 134,
+          "source_revision": "TP3904202-P134-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "P134-N02 confirms dedicated ABS25 branch as independent brake-switch output consumer alongside 7/75:9. Separate ABS15 D+ sense and F24 feed. Does not demonstrate inhibitor-start circuit, stall or direct RUN interruption; brake-signal loading remains a separate diagnostic safety issue.",
+          "evidence_locator": "printed p134 P134-N02 confirms dedicated ABS25 branch as independent brake-switch output consumer alongside 7/75",
+          "origin_review_commit": "4e7006f8d6a64e91b14a0ff4ab05c470de436f2c"
         }
       ]
     },
@@ -71501,7 +71549,16 @@
       ],
       "requirement": "Verify fitted connector face, occupancy including omitted3/4/6, side-specific continuity, relay/solenoid exact parts and electrical specifications.",
       "status": "PARTIAL",
-      "reviews": []
+      "reviews": [
+        {
+          "source_page": 134,
+          "source_revision": "TP3904202-P134-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "P134-N02 corroborates C7:1 Y-BN and :2 GN-Y electrical paths and actual source C155:4→ABS25. No C139, relay2/45, C7 3–8 physical population or mating face evidence.",
+          "evidence_locator": "printed p134 P134-N02 corroborates C7",
+          "origin_review_commit": "29847b9ab359256df11c8a5f132eacf67c5d613a"
+        }
+      ]
     },
     {
       "id": "P133-D03",
@@ -71523,7 +71580,16 @@
       ],
       "requirement": "Keep source labels and selective lead counts distinct; verify actual key-state matrix, continuity, branch arrangement and loaded behavior.",
       "status": "CONFLICT",
-      "reviews": []
+      "reviews": [
+        {
+          "source_page": 134,
+          "source_revision": "TP3904202-P134-R0",
+          "outcome": "CONFLICT",
+          "rationale": "P134-N02/N03 confirms separately printed 15I BL-Y and15R BL-R, strengthening p133 versus p103 physical 15I BL-R conflict. Three R conductors drawn from15/1 in p134 are source-local functional branches, not total fitted terminal count.",
+          "evidence_locator": "printed p134 P134-N02/N03 confirms separately printed 15I BL-Y and15R BL-R, strengthening p133 versus p103 physical 15I BL-R conflict. Three R conductors drawn from15/1 in p134 are source-local functional branches, not total fitted terminal count.",
+          "origin_review_commit": "29847b9ab359256df11c8a5f132eacf67c5d613a"
+        }
+      ]
     },
     {
       "id": "P133-D04",
@@ -71548,7 +71614,16 @@
       ],
       "requirement": "Verify actual fuse ratings and socket geometry, ground attachment/voltage drop, switch adjustment and solenoid electrical/physical behavior; no forced actuation.",
       "status": "PARTIAL",
-      "reviews": []
+      "reviews": [
+        {
+          "source_page": 134,
+          "source_revision": "TP3904202-P134-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "P134-N02 shows F4 supply, C7/3/9 and distinct ABS25/7/75:9 consumers; F9, central31/31/31/10 and8/36 not drawn. No physical ratings or adjustment/actuation evidence.",
+          "evidence_locator": "printed p134 P134-N02 shows F4 supply, C7/3/9 and distinct ABS25/7/75",
+          "origin_review_commit": "29847b9ab359256df11c8a5f132eacf67c5d613a"
+        }
+      ]
     },
     {
       "id": "P134-D01",
