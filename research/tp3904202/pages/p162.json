@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "record_id": "TP3904202-P162-R0",
+  "record_id": "TP3904202-P162-R1",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -1224,5 +1224,23 @@
     "review_audit_commit": "39d0a1d82b915e0d60753c5c3ec622da6bdbfc2b",
     "ledger_blob": "a22ae7bd27555c565da28f1eb980e3431c5acb77",
     "pending_candidates": []
-  }
+  },
+  "deferred_reaudit": [
+    {
+      "id": "P162-D01",
+      "source_page": 163,
+      "source_revision": "TP3904202-P163-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "Explicit 1/2 R,2/4 BL-R,3/8 W,4/6 SB,5/5 GN disambiguates p162 outer3 inner glyph as document label 8; 7/34 inline connector1 R/2 GN and probe-side pair corroborated. Retain original p162 source reading and append this clarification. No DIN equivalence, physical socket, sensor technology, 850°C exact hysteresis or failure behavior established.",
+      "evidence_locator": "printed p163 / PDF165, P163-01/07"
+    },
+    {
+      "id": "P162-D02",
+      "source_page": 163,
+      "source_revision": "TP3904202-P163-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "Physical F12 location, 15/9 and31/31 separate strips,31/10 attachment, D:4 BL-R/C:11 W/11/41/10/74 locations and ignition15R label support p162; no numbered F12 port resolution, Korean 10/74 installation or actual shared ground/PCB continuity.",
+      "evidence_locator": "printed p163 / PDF165, P163-01/02/03/05/06/08"
+    }
+  ]
 }
