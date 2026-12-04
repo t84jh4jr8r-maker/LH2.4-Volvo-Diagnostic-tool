@@ -11,23 +11,50 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: 7d803c47f49d13be8d7d55743f6da3843c58bfa2
+          ref: 8f936231ca17f8a411659bea0e7516f11c9e9749
+          fetch-depth: 0
       - run: |
           git rev-parse HEAD
-          git rev-parse HEAD:research/tp3904202/review_gate.py
-          git rev-parse HEAD:research/tp3904202/deferred_review.json
+          test "$(git rev-parse HEAD:research/tp3904202/review_gate.py)" = bd6662a6b9981314161321bb96382b3c562e2af2
+          test "$(git rev-parse HEAD:research/tp3904202/deferred_review.json)" = cc276319d5991506cfded9a9609c099b511f617b
           python research/tp3904202/review_gate.py --self-test
-          python research/tp3904202/review_gate.py 136 --check
-          python research/tp3904202/review_gate.py 137 > p137_queue.json
+          python research/tp3904202/review_gate.py 137 --check
           python - <<'PY'
-          import json,pathlib
+          import json, subprocess, pathlib, importlib.util, collections
           root=pathlib.Path('research/tp3904202')
-          queue=json.loads(pathlib.Path('p137_queue.json').read_text())['pending_reviews']
-          print('P137_PENDING',len(queue))
-          print('MISSING',sorted(set(range(1,138))-{int(p.stem[1:]) for p in (root/'pages').glob('p*.json')}))
-          for q in queue: print(q['id'],q['issue'])
+          def at(ref,path):
+              return json.loads(subprocess.check_output(['git','show',ref+':'+str(path)]))
+          before=at('225f71e4b913389f6e9feabdc94e0469eb26b50e',root/'deferred_review.json')
+          after=json.loads((root/'deferred_review.json').read_text())
+          assert len(before['entries'])==394 and len(after['entries'])==396
+          assert all(before[k]==after[k] for k in before if k!='entries')
+          old={e['id']:e for e in before['entries']}
+          rows=[]
+          for e in after['entries']:
+              if e['id'] in old:
+                  o=old[e['id']]
+                  assert {k:v for k,v in o.items() if k!='reviews'}=={k:v for k,v in e.items() if k!='reviews'}
+                  assert e['reviews'][:len(o['reviews'])]==o['reviews']
+                  assert all(r['source_page']==137 for r in e['reviews'][len(o['reviews']):])
+              for r in e['reviews']:
+                  if r['source_page']!=137: continue
+                  assert r['source_revision']=='TP3904202-P137-R0'
+                  rows.append((e,r))
+                  if r['outcome']=='NO_NEW_EVIDENCE': continue
+                  c=r['origin_review_commit']
+                  subprocess.run(['git','merge-base','--is-ancestor',c,'HEAD'],check=True)
+                  path=root/'pages'/f"p{e['origin_page']:03d}.json"
+                  p=at(c,path)
+                  assert any(x['id']==e['id'] and x['source_revision']==r['source_revision'] and x['outcome']==r['outcome'] and x['finding']==r['rationale'] and x['evidence_locator']==r['evidence_locator'] for x in p['deferred_reaudit'])
+          assert len(rows)==196 and len({e['id'] for e,r in rows})==196
+          assert sum(len(e['reviews']) for e in after['entries'])==8393
+          print('P137_HISTORY_PASS',len(rows),dict(collections.Counter(r['outcome'] for e,r in rows)))
+          print('P137_LINKED_ORIGINS',len({e['origin_page'] for e,r in rows if r['outcome']!='NO_NEW_EVIDENCE'}))
+          spec=importlib.util.spec_from_file_location('gate',root/'review_gate.py')
+          gate=importlib.util.module_from_spec(spec);spec.loader.exec_module(gate)
+          nums=[int(p.stem[1:]) for p in (root/'pages').glob('p*.json')]
+          assert sorted(nums)==list(range(1,138))
+          counts={n:len(gate.queue(after,json.loads((root/'pages'/f'p{n:03}.json').read_text()),n)) for n in sorted(nums) if n<137}
+          print('HISTORICAL_REGRESSION',sum(counts.values()),sum(x>0 for x in counts.values()))
+          print('P137_FINAL_PASS',len(after['entries']),sum(len(e['reviews']) for e in after['entries']))
           PY
-      - uses: actions/upload-artifact@v4
-        with:
-          name: p137-review-queue
-          path: p137_queue.json
