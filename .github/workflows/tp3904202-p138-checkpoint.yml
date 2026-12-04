@@ -11,8 +11,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: 092393cfd85c1bfe6c970bf7c65e500afa4ee0
+          ref: 06552fe17ed791c8c228fd98e254fed6cefa8e4c
       - run: |
+          test "$(git rev-parse HEAD)" = 06552fe17ed791c8c228fd98e254fed6cefa8e4c
           git rev-parse HEAD
           git rev-parse HEAD:research/tp3904202/review_gate.py
           git rev-parse HEAD:research/tp3904202/deferred_review.json
