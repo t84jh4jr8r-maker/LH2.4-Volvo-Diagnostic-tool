@@ -1,0 +1,126 @@
+name: TP3904202 final index audit
+on:
+  push:
+    branches: ["research/tp3904202-page-audit"]
+    paths: [".github/workflows/tp3904202-p169-171-index-audit.yml"]
+permissions:
+  contents: write
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD^)" = df3efddf4f78f03a2987536390ea07c9f83c9cc7
+          test "$(git ls-remote origin refs/heads/research/tp3904202-page-audit | cut -f1)" = "$(git rev-parse HEAD)"
+          python research/tp3904202/review_gate.py --self-test
+          python research/tp3904202/review_gate.py 168 --check
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python - <<'PY'
+          import json,pathlib,sys,subprocess,copy,collections,os
+          root=pathlib.Path('research/tp3904202')
+          sys.path.insert(0,str(root))
+          import review_gate as g
+          def git(*a): return subprocess.check_output(['git',*a],text=True).strip()
+          def read(p): return json.loads(p.read_text(encoding='utf-8'))
+          def write(p,x): p.write_text(json.dumps(x,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+          def commit(paths,msg):
+              subprocess.run(['git','add',*[str(x) for x in paths]],check=True)
+              subprocess.run(['git','commit','-m',msg],check=True)
+              return git('rev-parse','HEAD')
+          lp=root/'deferred_review.json'; gate=root/'review_gate.py'
+          assert git('hash-object',str(lp))=='63ec2246c1217fd65a554a02a4ded131aa352aa9'
+          assert git('hash-object',str(gate))=='bd6662a6b9981314161321bb96382b3c562e2af2'
+          paths=sorted((root/'pages').glob('p*.json'))
+          assert [read(q)['document']['printed_page'] for q in paths]==list(range(1,172))
+          for q in paths[:168]:
+              assert read(q)==json.loads(git('show','df3efddf4f78f03a2987536390ea07c9f83c9cc7:'+str(q))),str(q)
+          baseline_flags={n:read(root/'pages'/f'p{n:03d}.json')['status'] for n in range(1,169)}
+          for n in (169,170,171):
+              pp=root/'pages'/f'p{n:03d}.json'; p=read(pp); old=read(lp); d=p['sequential_review_disposition']
+              assert p['record_id']==f'TP3904202-P{n}-R0' and not p['status']['page_audit_complete']
+              assert p['runtime_changes']==p['vehicle_connection_approved']==p['status']['topology_approved']==False
+              assert len(old['entries'])==d['expected_base_ledger_entries']
+              assert sum(len(e['reviews']) for e in old['entries'])==d['expected_base_ledger_reviews']
+              due=g.queue(old,p,n); decisions=d['review_decisions']
+              assert len(due)==len(decisions) and {x['id'] for x in due}=={x['id'] for x in decisions}
+              assert len({x['id'] for x in decisions})==len(decisions)
+              assert collections.Counter(x['outcome'] for x in decisions)==d['review_counts']
+              by={e['id']:e for e in old['entries']}
+              assert all(by[x['id']]['origin_page']==x['origin_page'] for x in decisions)
+              origins=sorted({x['origin_page'] for x in decisions if x['outcome']!='NO_NEW_EVIDENCE'})
+              assert origins==d['origin_pages']
+              expected=set()
+              for k in origins:
+                  path=root/'pages'/f'p{k:03d}.json'; a=read(path); b=copy.deepcopy(a)
+                  prefix,rev=a['record_id'].rsplit('R',1); a['record_id']=prefix+'R'+str(int(rev)+1)
+                  a.setdefault('deferred_reaudit',[])
+                  for x in decisions:
+                      if x['origin_page']==k and x['outcome']!='NO_NEW_EVIDENCE':
+                          assert not any(z.get('id')==x['id'] and z.get('source_page')==n for z in a['deferred_reaudit'])
+                          a['deferred_reaudit'].append(dict(id=x['id'],source_page=n,source_revision=p['record_id'],outcome=x['outcome'],finding=x['rationale'],evidence_locator=x['evidence_locator']))
+                  assert {k:v for k,v in a.items() if k not in ('record_id','deferred_reaudit')}=={k:v for k,v in b.items() if k not in ('record_id','deferred_reaudit')}
+                  assert a['deferred_reaudit'][:len(b.get('deferred_reaudit',[]))]==b.get('deferred_reaudit',[])
+                  write(path,a); expected.add(str(path))
+              assert set(git('diff','--name-only').splitlines())==expected
+              origin=commit(sorted(expected),f'Append p{n} index evidence to exact origin pages') if expected else git('rev-parse','HEAD')
+              l=copy.deepcopy(old); entries={e['id']:e for e in l['entries']}
+              for x in decisions:
+                  e=entries[x['id']]
+                  assert not any(r['source_page']==n and r['source_revision']==p['record_id'] for r in e['reviews'])
+                  r=dict(source_page=n,source_revision=p['record_id'],outcome=x['outcome'],rationale=x['rationale'],evidence_locator=x['evidence_locator'])
+                  if x['outcome']!='NO_NEW_EVIDENCE':
+                      path=root/'pages'/f"p{e['origin_page']:03d}.json"; a=json.loads(git('show',origin+':'+str(path)))
+                      assert any(z.get('id')==x['id'] and z.get('source_page')==n and z.get('source_revision')==p['record_id'] and z.get('outcome')==x['outcome'] and z.get('finding')==x['rationale'] and z.get('evidence_locator')==x['evidence_locator'] for z in a['deferred_reaudit'])
+                      r['origin_review_commit']=origin
+                  e['reviews'].append(r)
+              for e in d['proposed_new_ledger_entries']:
+                  assert e['id'] not in entries and e['origin_page']==n
+                  l['entries'].append(e)
+              assert len(l['entries'])==d['expected_after_ledger_entries'] and sum(len(e['reviews']) for e in l['entries'])==d['expected_after_ledger_reviews']
+              for a,b in zip(old['entries'],l['entries']):
+                  assert {k:v for k,v in a.items() if k!='reviews'}=={k:v for k,v in b.items() if k!='reviews'}
+                  assert a['reviews']==b['reviews'][:len(a['reviews'])]
+              assert {k:v for k,v in old.items() if k!='entries'}=={k:v for k,v in l.items() if k!='entries'}
+              assert not g.queue(l,p,n)
+              write(lp,l)
+              subprocess.run(['python',str(gate),str(n),'--check'],check=True)
+              ledger_commit=commit([lp],f'Append p{n} index reviews and deferred items'); ledger_blob=git('hash-object',str(lp))
+              pending={str(k):len(g.queue(l,read(root/'pages'/f'p{k:03d}.json'),k)) for k in range(1,n+1)}
+              p['status'].update(page_audit_complete=True,audit_limit='Original current-source Python gate passed; exact origin links and append-only history checked. Index nomenclature only, no independent circuit or vehicle validation. Historical revision debt retained.',final_source_gate=dict(source_revision=p['record_id'],checkout_commit=ledger_commit,ledger_blob=ledger_blob,gate_blob=git('hash-object',str(gate)),pending_reviews=0,workflow_run_id=int(os.environ['GITHUB_RUN_ID']),review_counts=d['review_counts'],new_items=len(d['proposed_new_ledger_entries']),prior_revision_regression=dict(scope='Historical source revision candidate debt, not electrical faults',total_all_pages=sum(pending.values()),pages_with_candidates=sum(v>0 for v in pending.values()),pending_by_page=pending)))
+              d.update(status='CURRENT_SOURCE_GATE_PASSED',canonical_ledger_changed=True,origin_pages_changed=bool(origins),origin_review_commits=[origin] if origins else [],ledger_entries=len(l['entries']),ledger_reviews=sum(len(e['reviews']) for e in l['entries']),new_items=len(d['proposed_new_ledger_entries']),ledger_blob=ledger_blob,pending_candidates=[])
+              write(pp,p); subprocess.run(['python',str(gate),str(n),'--check'],check=True)
+              close=commit([pp],f'Close p{n} after original Python gate')
+              print('INDEX_PAGE_RESULT',json.dumps(dict(page=n,close=close,counts=d['review_counts'],origins=len(origins),entries=len(l['entries']),reviews=sum(len(e['reviews']) for e in l['entries']),regression=sum(pending.values()),regression_pages=sum(v>0 for v in pending.values()),pending=0)))
+          for k,s in baseline_flags.items():
+              assert read(root/'pages'/f'p{k:03d}.json')['status']==s
+          # Official dictionary is a derived view, never a rewrite of source records.
+          ip=root/'component_index.json'; idx=read(ip)
+          expected=[{**r,'printed_page':n} for n in (168,169,170) for r in read(root/'pages'/f'p{n:03d}.json')['component_index']]
+          assert idx['entries']==expected and len({r['id'] for r in expected})==len(expected)
+          assert idx['topic_index']==read(root/'pages/p171.json')['topic_index']
+          assert len(idx['entries'])==391 and len(idx['range_aliases'])==34 and len(idx['topic_index'])==54
+          assert all(x['source_id'] in {r['id'] for r in expected} for x in idx['range_aliases'])
+          assert len({x['id'] for x in idx['range_aliases']})==len(idx['range_aliases'])
+          assert not ({x['id'] for x in idx['range_aliases']} & {r['id'] for r in expected})
+          assert all(x['id'] not in {r['id'] for r in expected} for x in idx['unlisted_examples'])
+          assert all(1<=n<=171 for x in idx['topic_index'] for n in x['printed_pages'])
+          idx.update(status='DOCUMENT_INDEX_CAPTURE_COMPLETE',verified_source_rows=len(expected),verified_range_aliases=len(idx['range_aliases']),verified_topic_rows=len(idx['topic_index']),enrichment_status='PENDING',source_gate_commit=git('rev-parse','HEAD'))
+          write(ip,idx); commit([ip],'Build verified official component and circuit topic lookup')
+          l=read(lp); pending={str(k):len(g.queue(l,read(root/'pages'/f'p{k:03d}.json'),k)) for k in range(1,172)}
+          print('INDEX_COMPLETE',json.dumps(dict(rows=len(expected),aliases=len(idx['range_aliases']),topics=len(idx['topic_index']),entries=len(l['entries']),reviews=sum(len(e['reviews']) for e in l['entries']),states=collections.Counter(e['status'] for e in l['entries']),regression=sum(pending.values()),regression_pages=sum(v>0 for v in pending.values()),current_index_gates={str(n):pending[str(n)] for n in (168,169,170,171)})))
+          assert pending['171']==0
+          
+          PY
+          git push origin HEAD:refs/heads/research/tp3904202-page-audit
+          git fetch origin refs/heads/research/tp3904202-page-audit
+          test "$(git rev-parse HEAD)" = "$(git rev-parse FETCH_HEAD)"
+          git checkout --detach FETCH_HEAD
+          python research/tp3904202/review_gate.py --self-test
+          python research/tp3904202/review_gate.py 171 --check
+          echo "INDEX_REMOTE_VERIFIED $(git rev-parse HEAD)"
+          git hash-object research/tp3904202/component_index.json research/tp3904202/pages/p169.json research/tp3904202/pages/p170.json research/tp3904202/pages/p171.json research/tp3904202/deferred_review.json research/tp3904202/review_gate.py
