@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "record_id": "TP3904202-P163-R0",
+  "record_id": "TP3904202-P163-R1",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -1300,5 +1300,15 @@
     "review_audit_commit": "288a0765fcb82832cf5517285150b56c6330d0bc",
     "ledger_blob": "2d2a153279153737ec54ea8b1fd2a0e44bdedbbb",
     "pending_candidates": []
-  }
+  },
+  "deferred_reaudit": [
+    {
+      "id": "P163-D02",
+      "source_page": 164,
+      "source_revision": "TP3904202-P164-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "SRS connector C11 distinct from 5/1 C:11 Japan warning. Shared cluster supply/return documentary reference only; no new Japan warning or relay behavior, fitted variants or fuse rating.",
+      "evidence_locator": "printed p164 / PDF166, P164-03/06"
+    }
+  ]
 }
