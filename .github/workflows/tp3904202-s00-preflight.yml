@@ -1,0 +1,69 @@
+name: TP3904202 S00 read-only preflight
+on:
+  push:
+    branches: ["research/tp3904202-page-audit"]
+    paths: [".github/workflows/tp3904202-s00-preflight.yml"]
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: bc97cc89d0ef9e739ebb591494a18fe264454252
+          fetch-depth: 0
+      - name: Run original Python gate and collect exact baseline
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = "bc97cc89d0ef9e739ebb591494a18fe264454252"
+          git merge-base --is-ancestor 48f441c78ef89729be9477f881c48c4840009e07 HEAD
+          test "$(git hash-object research/tp3904202/review_gate.py)" = "bd6662a6b9981314161321bb96382b3c562e2af2"
+          python research/tp3904202/review_gate.py --self-test
+          python research/tp3904202/review_gate.py 171 --check
+          PYTHONDONTWRITEBYTECODE=1 python - <<'PY'
+          import pathlib,json,hashlib,subprocess,collections,sys,re
+          root=pathlib.Path('research/tp3904202')
+          def git(*a): return subprocess.check_output(['git',*a])
+          head=git('rev-parse','HEAD').decode().strip()
+          assert not git('status','--porcelain','--',str(root)).strip()
+          files=[]; pages={}
+          for line in git('ls-tree','-rz',head,str(root)).split(b'\0'):
+              if not line: continue
+              meta,path=line.decode().split('\t',1)
+              mode,kind,sha=meta.split()
+              assert kind=='blob'
+              raw=git('show',head+':'+path)
+              assert pathlib.Path(path).read_bytes()==raw
+              assert hashlib.sha1(b'blob '+str(len(raw)).encode()+b'\0'+raw).hexdigest()==sha
+              f=dict(path=path,blob=sha,bytes=len(raw))
+              m=re.fullmatch(r'research/tp3904202/pages/p(\d{3})\.json',path)
+              if m:
+                  n=int(m[1]); p=json.loads(raw)
+                  assert p['document']['printed_page']==n
+                  f['record_id']=p['record_id']; pages[n]=(p,sha)
+              files.append(f)
+          sys.path.insert(0,str(root)); import review_gate as g
+          ledger=json.loads((root/'deferred_review.json').read_bytes())
+          scope=json.loads((root/'scope.json').read_bytes())
+          candidates=[]; records=[]; incomplete=[]; locator_exceptions=[]
+          for n,(p,sha) in sorted(pages.items()):
+              q=g.queue(ledger,p,n); s=p.get('status',{})
+              if s.get('page_audit_complete') is False or s.get('page_capture_closed') is False: incomplete.append(n)
+              d=p['document']
+              if d.get('pdf_page_1_based')!=n+2 or d.get('pdf_sha256')!='82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6': locator_exceptions.append(dict(page=n,document=d))
+              candidates.extend(dict(x,source_blob=sha) for x in q)
+              records.append(dict(page=n,revision=p['record_id'],blob=sha,status=s,document=d,next=p.get('next'),pending=len(q)))
+          missing=sorted(set(range(1,172))-set(pages))
+          summary=dict(head=head,files=len(files),pages=len(pages),missing=missing,explicit_incomplete=incomplete,locator_exceptions=locator_exceptions,entries=len(ledger['entries']),reviews=sum(len(e['reviews']) for e in ledger['entries']),states=dict(collections.Counter(e['status'] for e in ledger['entries'])),pending_total=len(candidates),pages_with_pending=sum(r['pending']>0 for r in records),pending_by_page={str(r['page']):r['pending'] for r in records},gate_blob=git('hash-object',str(root/'review_gate.py')).decode().strip(),ledger_blob=git('hash-object',str(root/'deferred_review.json')).decode().strip(),scope_blob=git('hash-object',str(root/'scope.json')).decode().strip(),last_record=records[-1]['revision'])
+          out=pathlib.Path('/tmp/tp3904202-s00');out.mkdir()
+          for name,data in [('summary',summary),('manifest',files),('page_records',records),('regression_candidates',candidates),('scope',scope)]:
+              (out/(name+'.json')).write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+          assert not git('status','--porcelain','--',str(root)).strip()
+          print('S00_SUMMARY '+json.dumps(summary,ensure_ascii=False))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tp3904202-s00-bc97cc89
+          path: /tmp/tp3904202-s00/
