@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "record_id": "TP3904202-P125-R0",
+  "record_id": "TP3904202-P125-R1",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -625,5 +625,47 @@
       124
     ],
     "review_audit_commit": "51ecb43e9bde03cd78cbcc5e2fbce2ed5035761b"
-  }
+  },
+  "deferred_reaudit": [
+    {
+      "id": "P125-D01",
+      "source_page": 126,
+      "source_revision": "TP3904202-P126-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "C3:35/36 functional repeated, p125 physical31/32 conflict p12 non-audio persists.",
+      "evidence_locator": "printed p126 S126-06"
+    },
+    {
+      "id": "P125-D02",
+      "source_page": 126,
+      "source_revision": "TP3904202-P126-R0",
+      "outcome": "CONFLICT",
+      "finding": "X SB vs physical X OR; F16 OR vs p124 F14 OR; physical highlights18/19/24/28/29/32/33 do not justify supply.",
+      "evidence_locator": "printed p126 S126-01; p124 10x"
+    },
+    {
+      "id": "P125-D03",
+      "source_page": 126,
+      "source_revision": "TP3904202-P126-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "A6/C9:10/31/9, A14/31/10, estate rear31/11 and RF enclosure; no31/18 relabel or C9 A12 ground inference.",
+      "evidence_locator": "printed p126 S126-02/07"
+    },
+    {
+      "id": "P125-D04",
+      "source_page": 126,
+      "source_revision": "TP3904202-P126-R0",
+      "outcome": "CONFLICT",
+      "finding": "C1:23 GN-R now functional estate,22 GN-GR also p9 dash; p12421/29 distinct. :33/34 no continuation,35/36 rear door; no physical proof.",
+      "evidence_locator": "printed p126 S126-06–08"
+    },
+    {
+      "id": "P125-D05",
+      "source_page": 126,
+      "source_revision": "TP3904202-P126-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "24 numbered positions, A7+/A8− and six speaker pairs, DIN/CD, estate16/16 not6/34; no3/52 shown. Actual impedance/fitment unknown.",
+      "evidence_locator": "printed p126 S126-04–08"
+    }
+  ]
 }
