@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "record_id": "TP3904202-P118-R0",
+  "record_id": "TP3904202-P118-R1",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -334,5 +334,31 @@
       "2bf240ab6d885ef2ffb2c36f68864e51b953e0f8"
     ],
     "review_audit_commit": "4906a159bebdb93283c7fe93825f4ad6dceba48a"
-  }
+  },
+  "deferred_reaudit": [
+    {
+      "id": "P118-D01",
+      "source_page": 119,
+      "source_revision": "TP3904202-P119-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "Physical sensor two terminals 1 GN-Y and2 GN-R, C2:38/39 and D7:5/6 agree; front bumper/grille location candidate, actual mount/curve/part and observer limits unknown.",
+      "evidence_locator": "printed p119 P119-E,F,H"
+    },
+    {
+      "id": "P118-D02",
+      "source_page": 119,
+      "source_revision": "TP3904202-P119-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "F14/F21 physical positions, B1 BL,4/4, all D7 pin colors, D3:4 dual SB physical graphic, separate31/31/31/10 and15/2. No fuse taps/current, ground impedance or electrical behavior measured.",
+      "evidence_locator": "printed p119 P119-A,B,C,G,H"
+    },
+    {
+      "id": "P118-D03",
+      "source_page": 119,
+      "source_revision": "TP3904202-P119-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "Physical 2/37 1/30 R,2/86 Y-W,3/87 W,W,4/85 SB,5/87b Y. Pin5 external wire omitted in p118 functional diagram, explicitly present here. 3/2 four labelled leads and3/1 15I BL-Y; no full contact matrix or market/part proof.",
+      "evidence_locator": "printed p119 P119-C,D,I"
+    }
+  ]
 }
