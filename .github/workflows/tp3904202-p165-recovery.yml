@@ -1,0 +1,98 @@
+name: TP3904202 p165 recovery
+on:
+  push:
+    branches: [research/tp3904202-page-audit]
+    paths: [.github/workflows/tp3904202-p165-recovery.yml]
+permissions:
+  contents: write
+jobs:
+  recover:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 0
+      - name: Verify and append only
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD^)" = a26625875ebe0f3f5ddb1aa835fcfb90fbfafdad
+          test "$(git rev-parse HEAD:research/tp3904202/review_gate.py)" = bd6662a6b9981314161321bb96382b3c562e2af2
+          python research/tp3904202/review_gate.py --self-test
+          python research/tp3904202/review_gate.py 164 --check > /tmp/p164-gate.json || true
+          python -c 'import json; print("P164 latest revision pending:",len(json.load(open("/tmp/p164-gate.json"))["pending_reviews"]))'
+          python - <<'PY'
+          import json, subprocess, pathlib, collections, sys
+          root=pathlib.Path("research/tp3904202")
+          sys.path.insert(0,str(root))
+          import review_gate as gate
+          def git(*a): return subprocess.check_output(["git",*a],text=True).strip()
+          def load(p): return json.loads(p.read_text())
+          def save(p,d): p.write_text(json.dumps(d,ensure_ascii=False,indent=2)+"\n")
+          pp=root/"pages/p165.json"; lp=root/"deferred_review.json"
+          p=load(pp); l=load(lp); s=p["sequential_review_disposition"]
+          assert p["record_id"]=="TP3904202-P165-R0"
+          assert not p["status"]["page_audit_complete"]
+          assert git("hash-object",str(lp))==s["expected_base_ledger_blob"]
+          assert len(l["entries"])==s["expected_base_ledger_entries"]
+          assert sum(len(e["reviews"]) for e in l["entries"])==s["expected_base_ledger_reviews"]
+          assert {x["id"] for x in gate.queue(l,p,165)}=={x["id"] for x in s["review_decisions"]}
+          paths=sorted((root/"pages").glob("p*.json"))
+          assert [load(q)["document"]["printed_page"] for q in paths]==list(range(1,166))
+          print("Verified page count:",len(paths))
+          origin={}
+          for sha in s["origin_review_commits"]:
+              subprocess.run(["git","merge-base","--is-ancestor",sha,"HEAD"],check=True)
+              for f in git("diff-tree","--no-commit-id","--name-only","-r",sha).splitlines():
+                  if f.startswith(str(root/"pages")+"/"):
+                      n=int(pathlib.Path(f).stem[1:]); assert n not in origin; origin[n]=sha
+          assert set(origin)==set(s["origin_pages"])
+          by={e["id"]:e for e in l["entries"]}
+          for d in s["review_decisions"]:
+              e=by[d["id"]]; assert e["origin_page"]==d["origin_page"]
+              r={k:d[k] for k in ("outcome","rationale","evidence_locator")}
+              r={"source_page":165,"source_revision":p["record_id"],**r}
+              if d["outcome"]!="NO_NEW_EVIDENCE":
+                  sha=origin[e["origin_page"]]; f=str(root/"pages"/("p%03d.json"%e["origin_page"]))
+                  o=json.loads(git("show",sha+":"+f))
+                  assert any(x.get("id")==e["id"] and x.get("source_page")==165 and x.get("source_revision")==p["record_id"] and x.get("outcome")==d["outcome"] and x.get("finding")==d["rationale"] and x.get("evidence_locator")==d["evidence_locator"] for x in o.get("deferred_reaudit",[])),e["id"]
+                  r["origin_review_commit"]=sha
+              e["reviews"].append(r)
+          for e in s["proposed_new_ledger_entries"]:
+              assert e["id"] not in by
+              l["entries"].append(e)
+          assert len(l["entries"])==s["expected_after_ledger_entries"]
+          assert sum(len(e["reviews"]) for e in l["entries"])==s["expected_after_ledger_reviews"]
+          assert not gate.queue(l,p,165)
+          save(lp,l)
+          print("Ledger entries",len(l["entries"]),"reviews",sum(len(e["reviews"]) for e in l["entries"]),"states",dict(collections.Counter(e["status"] for e in l["entries"])))
+          PY
+          python research/tp3904202/review_gate.py 165 --check
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add research/tp3904202/deferred_review.json
+          git commit -m "Append verified p165 reviews and new deferred items"
+          python - <<'PY'
+          import json, pathlib, subprocess, sys
+          root=pathlib.Path("research/tp3904202")
+          sys.path.insert(0,str(root))
+          import review_gate as gate
+          pp=root/"pages/p165.json"; p=json.loads(pp.read_text()); l=json.loads((root/"deferred_review.json").read_text()); s=p["sequential_review_disposition"]
+          def git(*a): return subprocess.check_output(["git",*a],text=True).strip()
+          assert not gate.queue(l,p,165)
+          pending={str(n):len(gate.queue(l,json.loads((root/"pages"/("p%03d.json"%n)).read_text()),n)) for n in range(1,165)}
+          import os
+          p["status"].update(page_audit_complete=True,audit_limit="Original Python current-page gate passed; append-only ledger and exact origin links verified. Historical regression candidates and electrical/physical verification remain; no SRS electrical access or vehicle approval.",final_source_gate={"source_revision":p["record_id"],"checkout_commit":git("rev-parse","HEAD"),"ledger_blob":git("hash-object",str(root/"deferred_review.json")),"gate_blob":git("hash-object",str(root/"review_gate.py")),"pending_reviews":0,"workflow_run_id":int(os.environ["GITHUB_RUN_ID"]),"review_counts":s["review_counts"],"new_items":len(s["proposed_new_ledger_entries"]),"prior_revision_regression":{"scope":"Historical source revision candidate debt, not electrical faults","total_all_pages":sum(pending.values()),"pages_with_candidates":sum(bool(x) for x in pending.values()),"pending_by_page":pending}})
+          s.update(status="CURRENT_SOURCE_GATE_PASSED",canonical_ledger_changed=True,origin_pages_changed=True)
+          pp.write_text(json.dumps(p,ensure_ascii=False,indent=2)+"\n")
+          print("Historical pending",sum(pending.values()),"pages",sum(bool(x) for x in pending.values()))
+          PY
+          python research/tp3904202/review_gate.py --self-test
+          python research/tp3904202/review_gate.py 165 --check
+          git add research/tp3904202/pages/p165.json
+          git commit -m "Close p165 after original Python gate and origin validation"
+          git push origin HEAD:refs/heads/research/tp3904202-page-audit
+          git fetch origin research/tp3904202-page-audit
+          test "$(git rev-parse HEAD)" = "$(git rev-parse FETCH_HEAD)"
+          echo "VERIFIED_REMOTE_HEAD=$(git rev-parse HEAD)"
