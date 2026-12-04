@@ -1,0 +1,190 @@
+{
+  "schema_version": 2,
+  "record_id": "TP3904202-P142-R0",
+  "document": {
+    "id": "TP3904202",
+    "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
+    "printed_page": 142,
+    "pdf_page_1_based": 144
+  },
+  "runtime_changes": false,
+  "vehicle_connection_approved": false,
+  "next": {
+    "printed_page": 143
+  },
+  "status": {
+    "image": "CONFIRMED",
+    "scope": "HEATED_REAR_WINDOW_SCHEMATIC_AND_OPERATION_STATES",
+    "page_capture_closed": true,
+    "page_audit_complete": false,
+    "topology_approved": false,
+    "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
+    "audit_limit": "Original Python gate and individual reviews pending."
+  },
+  "topic": "Heated rear window",
+  "source_locator": "Original 173-page PDF SHA-256 verified, printed142/PDF144/fitz143; full 3x, upper/lower 5x and distribution 10x crops inspected.",
+  "components": [
+    "1/1",
+    "15/1",
+    "3/1",
+    "11/10",
+    "31/31",
+    "31/10",
+    "3/8-1",
+    "C1",
+    "C22",
+    "C25",
+    "9/2",
+    "31/5",
+    "31/11"
+  ],
+  "nets": [
+    {
+      "id": "P142-N01",
+      "segments": [
+        "1/1 positive R→15/1→3/1:30 R twice",
+        "1/1 negative→unnumbered ground",
+        "3/1:15I BL-Y→11/10:1 lower supply",
+        "11/10:2 upper load BL-Y→3/8-1:4/15I"
+      ],
+      "note": "F10 raw 1/2 differs from p140 raw1/3 load tap; preserve both, actual socket construction unknown; 30 A nominal p4 only."
+    },
+    {
+      "id": "P142-N02",
+      "segments": [
+        "3/8-1:3/31 SB→31/31 strip→31/10 SB",
+        "31/31 outgoing side raw numeral6 visible"
+      ],
+      "note": "Switch indicator return separate from rear heater load returns."
+    },
+    {
+      "id": "P142-N03",
+      "segments": [
+        "3/8-1:4/15I→drawn switch contact→2/87 Y→C1:10 Y",
+        "Indicator symbol connected from switched output node to3/31; left mechanical arrow/contact graphic retained"
+      ],
+      "note": "No timer or separate relay drawn; do not conclude absent elsewhere or identify internal mechanism."
+    },
+    {
+      "id": "P142-N04",
+      "segments": [
+        "C1:10 dashed Y diagonal branch→9/2 left terminal",
+        "9/2 right terminal dashed SB horizontal branch→31/5"
+      ],
+      "note": "Unstarred branch contrasted with explicitly starred 5-door variant; candidate 4-door path, not installed proof."
+    },
+    {
+      "id": "P142-N05",
+      "segments": [
+        "C1:10 dashed Y vertical branch (* 5-door)→C22:1→Y→9/2 left",
+        "9/2 right→dashed SB→circled junction→C25:2→C22:6→circled junction→31/11"
+      ],
+      "note": "Star on lower SB branch; junctions are depicted but no unshown load connections inferred. p19 table separately lists shared C22:6 loads. Do not combine variant paths."
+    }
+  ],
+  "terminal_labels": {
+    "3/1": {
+      "30": [
+        "R",
+        "R"
+      ],
+      "15I": "BL-Y"
+    },
+    "11/10": {
+      "1": "BL-Y",
+      "2": "BL-Y"
+    },
+    "31/31": {
+      "6": "SB toward31/10"
+    },
+    "3/8-1": {
+      "4/15I": "BL-Y",
+      "2/87": "Y",
+      "3/31": "SB"
+    },
+    "C1": {
+      "10": "Y"
+    },
+    "C22": {
+      "1": "Y",
+      "6": "SB"
+    },
+    "C25": {
+      "2": "SB"
+    }
+  },
+  "state_illustrations": [
+    {
+      "id": "P142-S00",
+      "locator": "upper uncaptioned schematic",
+      "finding": "Battery R and30 rail red; switch contact drawn open, 15I and load not highlighted; no key timing inference."
+    },
+    {
+      "id": "P142-S01",
+      "locator": "lower left Ignition ON / Rear window heating OFF",
+      "finding": "15I→F10→3/8-1 input highlighted red; contact open, indicator and output/heater not highlighted. No quantitative voltage or leakage."
+    },
+    {
+      "id": "P142-S02",
+      "locator": "lower right Activation of rear window heating",
+      "finding": "Switch drawn closed, indicator rays red, Y output and both alternative supply drawings highlighted, heater grid red. Return drawings not highlighted; no simultaneous installation, measured current, duration, heat or continuity inferred."
+    }
+  ],
+  "cross_references": [
+    {
+      "page": 4,
+      "finding": "F10 30 A nominal and BL-Y; raw outlet2 vs p140 outlet3 preserved."
+    },
+    {
+      "page": 5,
+      "finding": "F10 allocation includes rear window, mirrors and sunroof; this page isolates rear window."
+    },
+    {
+      "page": 6,
+      "finding": "15I BL-Y agrees, static key II."
+    },
+    {
+      "page": 9,
+      "finding": "C1:10 Y rear heater matches."
+    },
+    {
+      "page": 19,
+      "finding": "C22:1 Y and6 SB agree estate table; dedicated 31/11 return via C25:2 shown."
+    },
+    {
+      "page": 20,
+      "finding": "31/5 rear heater and31/11 estate rear load list; p142 explicitly adds heater return to31/11 even though p20 list omits it; preserve list scope difference."
+    },
+    {
+      "page": 94,
+      "finding": "C22:6/C25:2 and31/11 shared estate wiper return context; no individual conductor/load test."
+    },
+    {
+      "page": 96,
+      "finding": "3/8-1:3/31 SB and31/31→31/10 match common return depiction; no proof of combined 3/8-2 fitment or crimp."
+    },
+    {
+      "page": 103,
+      "finding": "15I BL-Y corroborates prior evidence; p103 BL-R physical conflict remains."
+    },
+    {
+      "page": 140,
+      "finding": "F10 sunroof raw outlet3 vs rear heater raw outlet2; separate load branches, no inferred bridge/tap geometry."
+    }
+  ],
+  "diagnostic_implications": [
+    "Switch indication follows illustrated output node but does not prove heater current or thermal output; possible open load or return without indicator failure, not confirmed fault.",
+    "Separate candidate 4-door and explicitly starred 5-door paths; C22:6 shared estate return is potential correlation context, not evidence of measured voltage drop or pump causality.",
+    "No direct logger attachment, actuation, high-current bridging or assumed timer/thermal/current limit."
+  ],
+  "unresolved_items": [
+    "P142-D01 actual F10 taps/rating,3/8-1 switch/indicator/contact behavior,15I color conflict, actual thermal/current/transient limits; p143 physical follow-up.",
+    "P142-D02 actual body selection, C1/C22/C25 mating orientation and shared return junctions,31/5 vs31/11 loaded continuity, p20 list scope difference, safe observer behavior."
+  ],
+  "sequential_review_disposition": {
+    "base_commit": "518fb039b51c72c618a6d37cf7212fd9648456bc",
+    "status": "PENDING_ORIGINAL_GATE",
+    "canonical_ledger_changed": false,
+    "origin_pages_changed": false
+  }
+}
