@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "record_id": "TP3904202-P170-R0",
+  "record_id": "TP3904202-P170-R1",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -3415,5 +3415,23 @@
     "new_items": 2,
     "ledger_blob": "b1dbe675dab025883170ea72b9fdb9351663ebf1",
     "pending_candidates": []
-  }
+  },
+  "deferred_reaudit": [
+    {
+      "id": "P170-D01",
+      "source_page": 171,
+      "source_revision": "TP3904202-P171-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "Topic index confirms foldout source location; no new nominal pin or physical fitment evidence.",
+      "evidence_locator": "printed p171 / PDF173, Component list (foldout)"
+    },
+    {
+      "id": "P170-D02",
+      "source_page": 171,
+      "source_revision": "TP3904202-P171-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "Official ground topic p20; missing IDs remain source-specific, no fabricated labels.",
+      "evidence_locator": "printed p171 / PDF173, Ground connections, Component list (foldout)"
+    }
+  ]
 }
