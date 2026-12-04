@@ -11,13 +11,13 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: '67174467a85e9995847fc1ca54dd09dbb2e79e63'
+          ref: '4a7c4b04320fc34cd21efde2716243f7d9434fed'
           fetch-depth: 0
       - name: Verify pinned original gate and ledger
         shell: bash
         run: |
           set -euo pipefail
-          test "$(git rev-parse HEAD)" = "67174467a85e9995847fc1ca54dd09dbb2e79e63"
+          test "$(git rev-parse HEAD)" = "4a7c4b04320fc34cd21efde2716243f7d9434fed"
           test "$(git rev-parse HEAD:research/tp3904202/review_gate.py)" = "bd6662a6b9981314161321bb96382b3c562e2af2"
           git worktree add --detach /tmp/tp-baseline e00226ac259574fa66eb445bc3ec692d8431cd5b
           python /tmp/tp-baseline/research/tp3904202/review_gate.py 132 --check
