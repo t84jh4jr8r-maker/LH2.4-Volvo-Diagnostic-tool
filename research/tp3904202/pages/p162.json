@@ -1,0 +1,178 @@
+{
+  "schema_version": 2,
+  "record_id": "TP3904202-P162-R0",
+  "document": {
+    "id": "TP3904202",
+    "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
+    "printed_page": 162,
+    "pdf_page_1_based": 164
+  },
+  "runtime_changes": false,
+  "vehicle_connection_approved": false,
+  "next": {
+    "printed_page": 163
+  },
+  "status": {
+    "image": "CONFIRMED",
+    "scope": "JAPAN_EXHAUST_TEMP_WARNING_COMPARISON_ONLY_SHARED_SUPPLY_CLUSTER_GROUND_REFERENCE",
+    "page_capture_closed": true,
+    "page_audit_complete": false,
+    "topology_approved": false,
+    "target": "JAPAN_MARKET_COMPARISON_ONLY_KR_FITMENT_UNVERIFIED",
+    "audit_limit": "Source capture complete; original Python gate and origin review pending. No target-specific Japan equipment or physical approval."
+  },
+  "topic": "Exhaust temperature sensor (Japan)",
+  "source_locator": "Original PDF SHA256 verified, 173 pages; printed162/PDF164/fitz163, 596x842pt; full 3x, upper/bottom and relay 7x, relay 15x crops inspected.",
+  "components": [
+    "1/1",
+    "15/1",
+    "3/1",
+    "5/1",
+    "10/74",
+    "11/41",
+    "2/15",
+    "7/34",
+    "15/9",
+    "31/31",
+    "31/10",
+    "11/12"
+  ],
+  "functional_groups": [
+    {
+      "id": "P162-01",
+      "finding": "1/1 battery positive R→15/1→two distinct R wires to3/1:30, negative body-ground pictogram. 3/1:15R BL-R→circled junction to5/1 D:4 BL-R and 11/12:1 BL-R. No installed rating, ignition matrix or transient value."
+    },
+    {
+      "id": "P162-02",
+      "finding": "11/12 lower drawn1 fed from ignition 15R; upper3 BL-R→15/9 rail→2/15 external2 BL-R. Diagram vertical orientation reversed relative to p4 F12 upper1/lower3; retain port numbers, not drawing orientation as socket orientation. 15/9 actual rail tap number not labelled here. 31/31 separate rail→31/10 SB and 2/15 external4 SB. No inferred bridge between 15/9 and31/31."
+    },
+    {
+      "id": "P162-03",
+      "finding": "5/1 D:4 supply via drawn 11/41 fuse to 10/74 exhaust temperature warning bulb, other bulb terminal→5/1 C:11 W→2/15 external3. No connection to other 5/1 internal warning paths shown on this sheet; C:11 separate from C:15 bulb malfunction, C:16 D+, and C:9 LH/EZK. Does not establish target 10/74 fitment or 10/91 alternate."
+    },
+    {
+      "id": "P162-04",
+      "finding": "2/15 Japan warning relay external1 R,2 BL-R,3 W,4 SB,5 GN. 15x inner labels candidates 1→2,2→4,3→8-like/S-like glyph (ambiguous),4→6,5→5; preserve outer numbers independently, no DIN substitution. Internal control block/diagonal rectangle and mechanical dashed link to contact 3–4; internal circuitry not an executable netlist and no conventional coil polarity or fail-safe behavior assumed."
+    },
+    {
+      "id": "P162-05",
+      "finding": "7/34 probe drawing with two wires GN and R to unnumbered inline connector pin2 GN, pin1 R; through to 2/15 external5 GN and external1 R respectively. No direct chassis return symbol for either probe wire. No sensor type (thermocouple vs other), reference, voltage, resistance, calibration curve, connector part, or sensor polarity established."
+    },
+    {
+      "id": "P162-06",
+      "finding": "Lower left titled Exhaust gas temperature below 850°C: warning lamp no external rays, red highlighting runs to both lamp terminals and relay external3/contact upper node; contact drawn open. Lower right above 850°C: lamp rays shown, 3–4 contact closed and warning return not red-highlighted. Both panels show energized ignition/F12/15/9 feed. Documentary ideal state comparison: below threshold lamp off, above threshold relay provides ground-side path lamp on. Exactly850°C, hysteresis, tolerance, warmup, key-off, fail-open/short, supply-loss behavior and dynamic timing not specified. Red coloring alone does not establish measured voltage/current or polarity."
+    }
+  ],
+  "terminal_labels": {
+    "3/1": {
+      "30": [
+        "R",
+        "R"
+      ],
+      "15R": "BL-R"
+    },
+    "5/1": {
+      "C:11": "W",
+      "D:4": "BL-R"
+    },
+    "11/12": {
+      "page_relative_lower": "1 BL-R",
+      "page_relative_upper": "3 BL-R"
+    },
+    "2/15": {
+      "1": "R",
+      "2": "BL-R",
+      "3": "W",
+      "4": "SB",
+      "5": "GN",
+      "internal_alias_candidates": {
+        "1": "2",
+        "2": "4",
+        "3": "8-like or S-like; unresolved",
+        "4": "6",
+        "5": "5"
+      }
+    },
+    "7/34": {
+      "unnumbered_inline_connector": {
+        "1": "R",
+        "2": "GN"
+      }
+    },
+    "31/31": [
+      "SB to 2/15:4",
+      "SB to 31/10"
+    ],
+    "15/9": "BL-R to F12:3 and 2/15:2"
+  },
+  "market_exclusions": [
+    {
+      "endpoint": "Japan 7/34,2/15,10/74 and dedicated wiring",
+      "status": "JAPAN_COMPARISON_ONLY",
+      "note": "Explicit Japan title; not a Korean 940 default equipment claim. Shared 15R/F12/15/9/31/31/31/10 and cluster C11 information requires target-profile corroboration; no arbitrary suppression of global documentation."
+    }
+  ],
+  "source_conflicts": [
+    {
+      "id": "P162-C01",
+      "finding": "F12 labels1 and3 are consistent with p4 and p108 but physical drawing orientation reversed; do not equate upper/lower with actual socket side or confuse p130 port4."
+    },
+    {
+      "id": "P162-C02",
+      "finding": "2/15 outer3 internal glyph ambiguous in 15x source; retain unresolved alias and avoid substituting DIN terminal semantics. Compare p163 physical connector only when audited."
+    },
+    {
+      "id": "P162-C03",
+      "finding": "p114/p115 10/74 exhaust warning and 10/91 service indicator alternatives share location; p162 establishes dedicated Japan C11→10/74 function only. No Korean fitment or actual shared PCB bus resolution."
+    }
+  ],
+  "cross_references": [
+    {
+      "page": 4,
+      "finding": "F12 nominal15 A document rating; 15/9 branch from port3, ignition15R to port1; p162 reversed page orientation."
+    },
+    {
+      "page": 5,
+      "finding": "F12 load listing; exact Japan equipment and installed rating unverified."
+    },
+    {
+      "page": 21,
+      "finding": "31/10 explicitly lists Japan exhaust temperature relay; p162 shows 31/31 path."
+    },
+    {
+      "page": 104,
+      "finding": "Cluster warning D4 supply and C15 bulb malfunction separate from Japan C11."
+    },
+    {
+      "page": 108,
+      "finding": "F12:1/3 protected 15/9 rail shared as source family, not proof fitted Japan branch or shared impedance."
+    },
+    {
+      "page": 114,
+      "finding": "C11 W relay exhaust temp sensor and 10/74 lamp now directly associated for Japan, separate from 10/91 alternative; internal shared diode network unverified."
+    },
+    {
+      "page": 115,
+      "finding": "10/74 and10/91 front alternative location; Japan function not Korean fitment."
+    },
+    {
+      "page": 130,
+      "finding": "F12:4 AW branch is distinct raw label; no proof socket alias3/4."
+    }
+  ],
+  "diagnostic_implications": [
+    "Japan exhaust temperature warning not default Korean target; do not add 850°C as B230FB diagnostic limit or infer ECU sensor input. Shared rail and warning C11 documentary evidence only.",
+    "Never inject or force warning line; native warning state and observer-induced behavior under faults require bench evidence. Actual voltage/transients, input impedance/leakage/capacitance/accuracy/bandwidth, unpowered and fault behavior, ground/shield and isolation/FMEA/bench/vehicle checks unapproved."
+  ],
+  "unresolved_items": [
+    "P162-D01 Japan relay external/internal alias, 850°C documented state, actual sensor type, tolerance/hysteresis/failure behavior and installed Japan variant; comparison only.",
+    "P162-D02 Shared F12:1/3,15/9,31/31/31/10, C11 vs alternative warning location; actual Korean applicability, socket/cluster part and physical continuity."
+  ],
+  "sequential_review_disposition": {
+    "base_commit": "ca7e7379726fd237d6ff76265eebd1ca42a8c022",
+    "status": "SOURCE_CAPTURE_REVIEW_PENDING",
+    "canonical_ledger_changed": false,
+    "origin_pages_changed": false,
+    "review_decisions": []
+  }
+}
