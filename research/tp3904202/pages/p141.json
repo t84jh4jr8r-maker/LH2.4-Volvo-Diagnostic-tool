@@ -1,0 +1,149 @@
+{
+  "schema_version": 2,
+  "record_id": "TP3904202-P141-R0",
+  "document": {
+    "id": "TP3904202",
+    "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
+    "printed_page": 141,
+    "pdf_page_1_based": 143
+  },
+  "runtime_changes": false,
+  "vehicle_connection_approved": false,
+  "next": {
+    "printed_page": 142
+  },
+  "status": {
+    "image": "CONFIRMED",
+    "scope": "POWER_SUNROOF_PHYSICAL_ILLUSTRATIONS",
+    "page_capture_closed": true,
+    "page_audit_complete": false,
+    "topology_approved": false,
+    "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
+    "audit_limit": "Physical source capture only; original Python gate and individual review/origin links pending."
+  },
+  "topic": "Power sunroof physical illustrations",
+  "source_locator": "Original PDF SHA-256 and 173 pages verified; printed141/PDF143/fitz142, 596x842 pt, full 4x and upper/lower 6x crops inspected.",
+  "components": [
+    "6/15",
+    "31/17",
+    "C89",
+    "3/25",
+    "C5",
+    "15/1",
+    "3/1",
+    "11/10",
+    "31/31",
+    "31/10"
+  ],
+  "panels": [
+    {
+      "id": "P141-01",
+      "finding": "Upper left 6/15 assembly with mounting features, three unnumbered leads BL, R, BN. Leader toward front roof area; no connector terminal number, motor internal contact or installed part number."
+    },
+    {
+      "id": "P141-02",
+      "finding": "Upper car illustration sedan-style, 31/17 leader ends at upper windscreen/roof region; no separate lug drawing, conductor label or exact attachment coordinate. Red route/leader marks across front roof and dashboard area approximate physical location, not electrical edges."
+    },
+    {
+      "id": "P141-03",
+      "finding": "C89 two-position perspective housing, 2 R and 1 BL, wire entry side illustrated with external retention feature; actual mating face unverified."
+    },
+    {
+      "id": "P141-04",
+      "finding": "3/25 front rocker with roof/car pictogram, rear perspective selected terminals top-to-bottom 1 BL,2 BL-Y,4 R,3 SB. Physical label order retained; not an electrical contact matrix."
+    },
+    {
+      "id": "P141-05",
+      "finding": "C5 housing resembles C89; 2 R and1 BL. Separate leader near front cabin side; do not merge C5 and C89 into one component."
+    },
+    {
+      "id": "P141-06",
+      "finding": "15/1 covered distribution unit with three selected R leads and two mounting ears. Dash drawing has left 15/1 label and right dashed locator to same identifier; retain locators, do not infer two installed units or total conductor population."
+    },
+    {
+      "id": "P141-07",
+      "finding": "Dashboard/steering/console illustration shows red routes and leader locations, not conductor continuity, dimensions or actual vehicle configuration."
+    },
+    {
+      "id": "P141-08",
+      "finding": "3/1 circular connector perspective and ignition lock assembly, two selected 30 R labels and one 15I BL-Y label. Other cavities unlabeled, not necessarily empty; actual view/mating side and pin occupancy unverified."
+    },
+    {
+      "id": "P141-09",
+      "finding": "Distribution unit upper view highlights 11/10; underside view identifies 31/31 strip. No fuse amperage, terminal tap numerals, or actual socket mapping on this page."
+    },
+    {
+      "id": "P141-10",
+      "finding": "31/10 body attachment perspective with multiple leads, bolt and ground pictogram. No individual conductor assignments, torque or impedance."
+    }
+  ],
+  "terminal_labels": {
+    "6/15": [
+      "BL",
+      "R",
+      "BN"
+    ],
+    "3/25": {
+      "1": "BL",
+      "2": "BL-Y",
+      "3": "SB",
+      "4": "R"
+    },
+    "C5": {
+      "1": "BL",
+      "2": "R"
+    },
+    "C89": {
+      "1": "BL",
+      "2": "R"
+    },
+    "15/1": [
+      "R",
+      "R",
+      "R"
+    ],
+    "3/1": {
+      "30": [
+        "R",
+        "R"
+      ],
+      "15I": "BL-Y"
+    }
+  },
+  "cross_references": [
+    {
+      "page": 4,
+      "finding": "F10 position and 15I feed context corroborated; nominal 30 A from p4, not printed p141."
+    },
+    {
+      "page": 5,
+      "finding": "F10 sunroof load association corroborated by p140 and p141 locator, no additional load wiring."
+    },
+    {
+      "page": 6,
+      "finding": "Selected 3/1 15I BL-Y agrees p6 physical; one label versus two selected leads on p6 is not evidence of missing wire."
+    },
+    {
+      "page": 21,
+      "finding": "31/10 body attachment and 31/31 strip physically distinct; 31/17 location leader corroborates p140 separate motor ground without individual conductor identity."
+    },
+    {
+      "page": 103,
+      "finding": "3/1 physical 15I BL-Y now corroborates p6/p102/p140, conflict with two BL-R labels p103 remains unclosed pending actual variant/part evidence."
+    },
+    {
+      "page": 140,
+      "finding": "All selected 3/25, C5, C89 and 6/15 wire labels match p140; physical F10, 15/1, 3/1, 31/31, 31/10 and 31/17 references match, no internal switch truth table or motor timing."
+    }
+  ],
+  "unresolved_items": [
+    "P141-D01 actual 6/15 and 3/25 part, C5/C89 connector mating orientation, roof ground 31/17 attachment and loaded impedance, motor internal switch states and safe observation remain unverified.",
+    "P141-D02 actual 15/1 distribution placement/population, 3/1 15I color discrepancy, F10 socket/taps and separate 31/31/31/10 conductor allocation; no topology or vehicle connection approval."
+  ],
+  "sequential_review_disposition": {
+    "base_commit": "0ad1d08a6e6881886997305716844eec69803dd7",
+    "status": "PENDING_ORIGINAL_GATE",
+    "canonical_ledger_changed": false,
+    "origin_pages_changed": false
+  }
+}
