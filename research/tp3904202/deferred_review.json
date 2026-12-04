@@ -834,6 +834,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Module terminal lists show colors only; no voltage values or transient limits. Existing disposition retained.",
           "evidence_locator": "printed p135 / PDF137, P135-15, P135-19"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, caption",
+          "rationale": "Qualitative ignition ON/neutral condition, no numerical voltage or transient limits."
         }
       ]
     },
@@ -1780,6 +1787,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Twist geometry visible but no shield conductor termination, ground connection or impedance established; physical pair reviewed separately in P134-D01. Existing disposition retained.",
           "evidence_locator": "printed p135 / PDF137, P135-05, P135-06"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, O03/O04",
+          "rationale": "Window relay and bank SB returns are not shield, EZK/knock/power-stage ground evidence."
         }
       ]
     },
@@ -2452,6 +2466,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p119 P119-A–I; compare origin issue",
           "rationale": "15/2 physical underside rail location repeated; no new individual pin continuity or resistance."
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, O01/O03",
+          "rationale": "15/1→15/2 R and 15/2→2/6:1/30 R corroborate branch; rail ports and physical continuity/resistance unverified.",
+          "origin_review_commit": "8a04c62e1e832a787dddf02b2a77884566214099"
         }
       ]
     },
@@ -3521,6 +3543,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Ignition switch color and fuse locators do not show 2/6 terminals, contact resistance or transients. Existing disposition retained.",
           "evidence_locator": "printed p135 / PDF137, P135-04, P135-13"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, O02/O03; enlarged relay",
+          "rationale": "2/6 DIN 1/30,2/86,3/87a,4/85,5/87, F9 coil, F8 window and F23 heater paths corroborate p4. Both outputs red and contact graphic overlapping; simultaneous supply or transfer timing not established.",
+          "origin_review_commit": "8a04c62e1e832a787dddf02b2a77884566214099"
         }
       ]
     },
@@ -5006,6 +5036,14 @@
           "rationale": "P135-13 specifically highlights 11/1,11/2,11/4,11/24 and 7/75 in ABS physical illustration. Combined with p134 F24→4/16:1 and F4→3/9, corroborates source-local ABS fuse association; highlighted adjacent F1/F2 supply-bridge positions alone do not assign all loads or current. No fuse ratings or fitted rail/tap measurement.",
           "evidence_locator": "printed p135 P135-13 specifically highlights 11/1,11/2,11/4,11/24 and 7/75 in ABS physical illustration. Combined with p134 F24→4/16:1 and F4→3/9, corroborates source-local ABS fuse association; highlighted adjacent F1/F2 supply-bridge positions alone do not assign all loads or current. No fuse ratings or fitted rail/tap measurement.",
           "origin_review_commit": "ec40f18c89b152be3297eae408d90ad241a7914f"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, O02–O04",
+          "rationale": "F9 protected outlet4 supplies 2/6 coil; F8 feeds C144:20/C143:24; F23 arrow3/28,3/29. F9/F10 supply-side tap not two series fuses. No installed ratings/current or resolution of other fuse-load conflicts.",
+          "origin_review_commit": "8a04c62e1e832a787dddf02b2a77884566214099"
         }
       ]
     },
@@ -5915,6 +5953,14 @@
           "evidence_locator": "printed p135 P135-04 3/1 prints two R at30, BL-R at15R and BL-Y at15I. Reinforces p6/p134 and p103 15I BL-R discrepancy; no switch contact resistance or transient data.",
           "rationale": "P135-04 3/1 prints two R at30, BL-R at15R and BL-Y at15I. Reinforces p6/p134 and p103 15I BL-R discrepancy; no switch contact resistance or transient data.",
           "origin_review_commit": "f7706fd7e185ebb131b1fed1c22bb837a134507a"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "CONFLICT",
+          "evidence_locator": "printed p136 / PDF138, O01/O02",
+          "rationale": "Two30 R and15I BL-Y corroborate p6 but contradict p103 raw15I BL-R. No complete key-state matrix, contact resistance, threshold or crank transient.",
+          "origin_review_commit": "8a04c62e1e832a787dddf02b2a77884566214099"
         }
       ]
     },
@@ -6730,6 +6776,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Switch rear illustration labels 30/15I/15R but does not establish fitted part, contact state or mating orientation. Existing disposition retained.",
           "evidence_locator": "printed p135 / PDF137, P135-04"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, O01/O03",
+          "rationale": "Schematic only; no installed switch/relay part, actual socket orientation or occupancy."
         }
       ]
     },
@@ -7440,6 +7493,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "8/15 internal relay symbols have no external relay part numbers, center socket identities or physical fitment.",
           "evidence_locator": "printed p134 / PDF136 original ABS diagram; compared P007-D01 issue and required evidence"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, O01/O03",
+          "rationale": "Schematic only; no installed switch/relay part, actual socket orientation or occupancy."
         }
       ]
     },
@@ -7871,6 +7931,14 @@
           "evidence_locator": "printed p131 P131-B,D,E",
           "rationale": "AW 2/8 raw 15/1 BL+BL-R,31/2 SB,87/3 Y,86/4 BN,87a/5 Y-R,6 VO-W,8 BL-SB; p130 numeric/DIN order reversed, 6/G functional vs 6 physical. M46 9/87b and8/85 differ. No contact topology/rating, latch timing, suppression or actual interchange.",
           "origin_review_commit": "728904ec906dbaf7a6c358bba98e676858aa4344"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, O03; enlarged relay",
+          "rationale": "2/6 DIN/numeric contact and coil map corroborates p7 slot J function; F8/F23 outputs separate. Graphic/red traces not evidence of actual simultaneous closure, transfer, suppression or rating.",
+          "origin_review_commit": "8a04c62e1e832a787dddf02b2a77884566214099"
         }
       ]
     },
@@ -10164,6 +10232,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C1 selected cavities 11/12 are illustrated, but no fitted connector or mating-side/continuity evidence beyond those two leads. Existing disposition retained.",
           "evidence_locator": "printed p135 / PDF137, P135-18"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, O05/O08",
+          "rationale": "C1:50 GN,51 GR,53 P traced between C144 and C150; document endpoints, not actual connector face or measured continuity.",
+          "origin_review_commit": "a9c79b6d28a77fcea7a8ca1bcb41b5cd9acb08b2"
         }
       ]
     },
@@ -10657,6 +10733,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Only 11/12 annotated; omissions cannot establish occupancy of other cavities or resolve p9 dashes. Existing disposition retained.",
           "evidence_locator": "printed p135 / PDF137, P135-18"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, O08",
+          "rationale": "Only C1 window cavities50/51/53; other dash cavities not demonstrated vacant."
         }
       ]
     },
@@ -11190,6 +11273,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No C1:9/16/17 fuel sender/primer pump labels. Existing disposition retained.",
           "evidence_locator": "printed p135 / PDF137, P135-18"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, O08",
+          "rationale": "No C1:9/16/17 sender/primer pump."
         }
       ],
       "thematic_cross_audits": [
@@ -11727,6 +11817,13 @@
           "evidence_locator": "printed p135 P135-18 C1:11 BN-W and12 GN-W physical drawing agrees p9 and p134; P135-05/06 twisted rear sensor pair confirms color continuity claim only, not electrical continuity or calibration.",
           "rationale": "P135-18 C1:11 BN-W and12 GN-W physical drawing agrees p9 and p134; P135-05/06 twisted rear sensor pair confirms color continuity claim only, not electrical continuity or calibration.",
           "origin_review_commit": "11d44156db864e30f496d4b382bb84d29df7a95d"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, O08",
+          "rationale": "No C1:11/12 speed sensor."
         }
       ],
       "thematic_cross_audits": [
@@ -12641,6 +12738,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C1:24 not shown; 31/6 ground locator alone does not establish C1:24 continuity. Existing disposition retained.",
           "evidence_locator": "printed p135 / PDF137, P135-18, P135-03"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, O04/O08",
+          "rationale": "No C1:24/31/6 cruise ground or E speed output."
         }
       ],
       "thematic_cross_audits": [
@@ -13223,6 +13327,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C1:10/50/51/53 rear heater/window pins absent. Existing disposition retained.",
           "evidence_locator": "printed p135 / PDF137, P135-18"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, O05/O08",
+          "rationale": "C1:50 GN from3/16:1 via C144:17→C150:6 BN→3/19:3; :51 GR from3/16:2 via C144:18→C150:7 R→3/19:5; :53 P from C144:19→C150:5→3/19:4. No C1:10 heater branch, fitted continuity/current.",
+          "origin_review_commit": "a9c79b6d28a77fcea7a8ca1bcb41b5cd9acb08b2"
         }
       ]
     },
@@ -13765,6 +13877,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C1:29/35/36/38/41 not annotated. Existing disposition retained.",
           "evidence_locator": "printed p135 / PDF137, P135-18"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, O08",
+          "rationale": "C1 window group distinct from multifunction29/35/36/38/41."
         }
       ]
     },
@@ -14308,6 +14427,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Only C1:11/12 depicted and separately reviewed; no remaining endpoints, loading or voltage. Existing disposition retained.",
           "evidence_locator": "printed p135 / PDF137, P135-18"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, O08",
+          "rationale": "C1:50/51/53 gain explicit rear-left lift pair and local enable endpoints; other cavities, voltages/loading and physical continuity unverified.",
+          "origin_review_commit": "a9c79b6d28a77fcea7a8ca1bcb41b5cd9acb08b2"
         }
       ]
     },
@@ -15450,6 +15577,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C2:10 and C3:7 not depicted. Existing disposition retained.",
           "evidence_locator": "printed p135 / PDF137, P135-12"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, O09",
+          "rationale": "C3:50/51/53 window group only; no C2:10/C3:7, RSR, LH, IAC/MAF/HO2S or diagnostic paths."
         }
       ],
       "thematic_cross_audits": [
@@ -19184,6 +19318,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C3:31/32 physical audio labels only, no C2:10, C3:7/9, LH/coil/MAF/IAC/HO2S or other engine pins.",
           "evidence_locator": "printed p127 panel G"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, O09",
+          "rationale": "C3:50/51/53 window group only; no C2:10/C3:7, RSR, LH, IAC/MAF/HO2S or diagnostic paths."
         }
       ],
       "thematic_cross_audits": [
@@ -19653,6 +19794,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C3:31/32 physical audio labels only, no C2:10, C3:7/9, LH/coil/MAF/IAC/HO2S or other engine pins.",
           "evidence_locator": "printed p127 panel G"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, O09",
+          "rationale": "C3:50/51/53 window group only; no C2:10/C3:7, RSR, LH, IAC/MAF/HO2S or diagnostic paths."
         }
       ],
       "thematic_cross_audits": [
@@ -20139,6 +20287,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C3:31/32 physical audio labels only, no C2:10, C3:7/9, LH/coil/MAF/IAC/HO2S or other engine pins.",
           "evidence_locator": "printed p127 panel G"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, O09",
+          "rationale": "C3:50/51 side colors not multi-color12/30 or engine/market15/17."
         }
       ]
     },
@@ -20582,6 +20737,14 @@
           "rationale": "Physical C3:31 Y-W/32 W vs functional35/36 and p12 31 W-SB door switch,32 BL-GN repeater; physical orientation/continuity unverified.",
           "evidence_locator": "printed p127 panel G; p12/p126",
           "origin_review_commit": "af0cabf138cefab137b1db1df9991b7432c4674e"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, O09",
+          "rationale": "C3:50 BN from C144:15→GN to C149:6; :51 Y→GR to C149:7; :53 P rear enable. Downstream GN/GR/P table corroboration, not face/fitment/safety proof.",
+          "origin_review_commit": "a9c79b6d28a77fcea7a8ca1bcb41b5cd9acb08b2"
         }
       ]
     },
@@ -21071,6 +21234,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C3:31/32 physical audio labels only, no C2:10, C3:7/9, LH/coil/MAF/IAC/HO2S or other engine pins.",
           "evidence_locator": "printed p127 panel G"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, O09",
+          "rationale": "C3:50/51/53 window group only; no C2:10/C3:7, RSR, LH, IAC/MAF/HO2S or diagnostic paths."
         }
       ]
     },
@@ -22175,6 +22345,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C51:4 R and ABS31/6 locator do not show EZK20 or C132/knock/amplifier shield return. Existing disposition retained.",
           "evidence_locator": "printed p135 / PDF137, P135-11, P135-03"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, O03/O04",
+          "rationale": "Window relay and bank SB returns are not shield, EZK/knock/power-stage ground evidence."
         }
       ]
     },
@@ -23298,6 +23475,14 @@
           "rationale": "C143/C144:3 Y-W,4 W; C149/C150:8 Y-W,9 W agree p126 door sides; upstream Y-GR/BL-Y absent, no actual side/orientation.",
           "evidence_locator": "printed p127 panels C/E/K",
           "origin_review_commit": "bd0470aafaf7c1a1b7f9b833132e997ddac0b7e5"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, O05/O07–O09",
+          "rationale": "C144:15–23, C143:22–24, C149/C150:5–7 match p18 door-side color/function; upstream R→C143:23 GR-R and rear GR/GN→R/BN color changes explicitly retained; audio/mirror conflicts and actual mating side unresolved.",
+          "origin_review_commit": "a9c79b6d28a77fcea7a8ca1bcb41b5cd9acb08b2"
         }
       ]
     },
@@ -23323,7 +23508,7 @@
         "C150"
       ],
       "requirement": "Resolve exact diagram paths and variants; physical continuity, currents and safe connection require separate evidence.",
-      "status": "OPEN",
+      "status": "PARTIAL",
       "reviews": [
         {
           "source_page": 70,
@@ -23453,6 +23638,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Door speaker cavities3/4 and8/9 only; no window/mirror/door-switch/door warning/C29 circuits. C1 extra labels do not establish functions.",
           "evidence_locator": "printed p127 panels C/E/K/J"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, O04–O10",
+          "rationale": "F8→C144:20/C143:24; C144:21 SB→31/10; rear enable P C144:19 branches C1/C3:53 and window pairs C1/C3:50/51→C150/C149:6/7. Mirror circuits and measured continuity/current/safe connection pending.",
+          "origin_review_commit": "a9c79b6d28a77fcea7a8ca1bcb41b5cd9acb08b2"
         }
       ]
     },
@@ -25713,6 +25906,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Central strip31/31 and ABS ground alternatives not evidence for LH pump31/10 or shared conductor. Existing disposition retained.",
           "evidence_locator": "printed p135 / PDF137, P135-13, P135-17"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, O03–O05",
+          "rationale": "2/6:4/85 SB via31/31→31/10 and separate master bank C144:21 SB to31/10. p22 main LH pump references31/31→31/10. No proof same individual pump conductor or measured impedance/drop/stall causality.",
+          "origin_review_commit": "a9c79b6d28a77fcea7a8ca1bcb41b5cd9acb08b2"
         }
       ]
     },
@@ -28787,6 +28988,13 @@
           "evidence_locator": "printed p135 P135-03 confirms 31/6 location, P135-14/18 confirms cluster D:1/2 and C1:11/12 raw sensor leads; p134 shared ABS branch distinct from conditioned E speed output. C1:24/E not pictured.",
           "rationale": "P135-03 confirms 31/6 location, P135-14/18 confirms cluster D:1/2 and C1:11/12 raw sensor leads; p134 shared ABS branch distinct from conditioned E speed output. C1:24/E not pictured.",
           "origin_review_commit": "d96e71be7f1da6730169f3d38f54427b70599ed7"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, O04/O08",
+          "rationale": "No C1:24/31/6 cruise ground or E speed output."
         }
       ],
       "thematic_cross_audits": [
@@ -32939,6 +33147,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "15/1 selective four R and switch30 R not generator B+ cable, starter lug or gauge/drop evidence. Existing disposition retained.",
           "evidence_locator": "printed p135 / PDF137, P135-09, P135-04"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, O01",
+          "rationale": "15/1 two R feeds to ignition30 and separate R to15/2. No generator/starter cable, gauge, lugs or loaded drop evidence.",
+          "origin_review_commit": "de469b88bed76d4f639f0a4a96f6f7d6a14cb800"
         }
       ]
     },
@@ -35965,6 +36181,14 @@
           "evidence_locator": "printed p135 P135-13/17 locates central31/31 separately and two alternate hydraulic unit positions by31/1 and31/2. Corroborates p20 ground alternatives without common conductor impedance or target allocation.",
           "rationale": "P135-13/17 locates central31/31 separately and two alternate hydraulic unit positions by31/1 and31/2. Corroborates p20 ground alternatives without common conductor impedance or target allocation.",
           "origin_review_commit": "1ccf3542a139e379d5e1d62e66c2cef5b41d804c"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, O03/O04",
+          "rationale": "Window return C144:21 and relay31/31 separately drawn to31/10; no shared lighting/fan/pump conductor, loaded impedance or correlated disturbance established.",
+          "origin_review_commit": "de469b88bed76d4f639f0a4a96f6f7d6a14cb800"
         }
       ]
     },
@@ -36873,6 +37097,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No fitted lighting relay or market-specific lamp connector/continuity; C2 ABS subset only. Existing disposition retained.",
           "evidence_locator": "printed p135 / PDF137, P135-12, P135-13"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, O03/O04/O09",
+          "rationale": "No lighting market hardware, lamp/stalk connector, Canadian circuit or physical ground/socket mapping."
         }
       ],
       "owner_annotations": [
@@ -41812,6 +42043,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C2 ABS subset not USA fitted lamp/stalk/relay hardware or routing. Existing disposition retained.",
           "evidence_locator": "printed p135 / PDF137, P135-12"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, O03/O04/O09",
+          "rationale": "No lighting market hardware, lamp/stalk connector, Canadian circuit or physical ground/socket mapping."
         }
       ],
       "owner_annotations": [
@@ -43263,6 +43501,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "ABS physical fuse/grounds do not verify Canadian lighting topology or safe input. Existing disposition retained.",
           "evidence_locator": "printed p135 / PDF137, P135-13, P135-17"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, O03/O04/O09",
+          "rationale": "No lighting market hardware, lamp/stalk connector, Canadian circuit or physical ground/socket mapping."
         }
       ]
     },
@@ -43730,6 +43975,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No Canadian lighting switch six leads or housing/part evidence. Existing disposition retained.",
           "evidence_locator": "printed p135 / PDF137, P135-12"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, O03/O04/O09",
+          "rationale": "No lighting market hardware, lamp/stalk connector, Canadian circuit or physical ground/socket mapping."
         }
       ],
       "owner_annotations": [
@@ -44957,6 +45209,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C1:11/12 sensor leads only; no tail lamp color/carrier evidence. Existing disposition retained.",
           "evidence_locator": "printed p135 / PDF137, P135-18"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, O08",
+          "rationale": "C1:50/51/53 only; no tail, plate, brake, reversing, D5/towing or lamp-body variant."
         }
       ]
     },
@@ -46107,6 +46366,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No C22/C25 or rear lamp carrier, plate ground or body-specific fitment. Existing disposition retained.",
           "evidence_locator": "printed p135 / PDF137, P135-18"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, O08",
+          "rationale": "C1:50/51/53 only; no tail, plate, brake, reversing, D5/towing or lamp-body variant."
         }
       ]
     },
@@ -46846,6 +47112,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No F25, C1:26/27, D5 or Canadian switch contacts shown. Existing disposition retained.",
           "evidence_locator": "printed p135 / PDF137, P135-18, P135-13"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, O08",
+          "rationale": "C1:50/51/53 only; no tail, plate, brake, reversing, D5/towing or lamp-body variant."
         }
       ]
     },
@@ -47544,6 +47817,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C1 sensor pair only; no North American lamp carriers or C22/C25. Existing disposition retained.",
           "evidence_locator": "printed p135 / PDF137, P135-18"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, O08",
+          "rationale": "C1:50/51/53 only; no tail, plate, brake, reversing, D5/towing or lamp-body variant."
         }
       ]
     },
@@ -49092,6 +49372,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "F4/C7 physical supply corroboration linked in p64 and p134; no C1:28/D5, NA extra lamp topology or installed towing. Existing disposition retained.",
           "evidence_locator": "printed p135 / PDF137, P135-10, P135-13, P135-18"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, O08",
+          "rationale": "C1:50/51/53 only; no tail, plate, brake, reversing, D5/towing or lamp-body variant."
         }
       ]
     },
@@ -49876,6 +50163,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "15R label alone not reverse lamp F12 path, D5:8 or switched SB/ground identity. Existing disposition retained.",
           "evidence_locator": "printed p135 / PDF137, P135-04, P135-18"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, O08",
+          "rationale": "C1:50/51/53 only; no tail, plate, brake, reversing, D5/towing or lamp-body variant."
         }
       ],
       "thematic_cross_audits": [
@@ -50604,6 +50898,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Door speaker cavities3/4 and8/9 only; no window/mirror/door-switch/door warning/C29 circuits. C1 extra labels do not establish functions.",
           "evidence_locator": "printed p127 panels C/E/K/J"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, O05",
+          "rationale": "C144 window group15–23, not :1 or F5/cluster light feed."
         }
       ],
       "thematic_cross_audits": [
@@ -51585,6 +51886,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Door speaker cavities3/4 and8/9 only; no window/mirror/door-switch/door warning/C29 circuits. C1 extra labels do not establish functions.",
           "evidence_locator": "printed p127 panels C/E/K/J"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, O08",
+          "rationale": "C150:5–7 window group, not interior lamp3/33 BL-SB parenthetical colors."
         }
       ]
     },
@@ -52435,6 +52743,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p133 P133-09",
           "rationale": "C139 2 W/4 SB depicted for 8/36 lock solenoid; no C9/D1 illumination or climate/seat option evidence, no cross-function merge."
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, O03–O10",
+          "rationale": "No C9/C139/D1 illumination or climate/seat-option branches; F23 arrow alone not fitment."
         }
       ]
     },
@@ -53621,6 +53936,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C2 ABS cavities not named-market fog lamp connector or fitment. Existing disposition retained.",
           "evidence_locator": "printed p135 / PDF137, P135-12"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No fog lamps or beam-switch/body/market profile, F19/F25, 3/5 or lamp carriers."
         }
       ]
     },
@@ -54075,6 +54397,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "BL-W is ABS4/16:32, not stalk3/5 56a/2. Existing disposition retained.",
           "evidence_locator": "printed p135 / PDF137, P135-19"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No fog lamps or beam-switch/body/market profile, F19/F25, 3/5 or lamp carriers."
         }
       ]
     },
@@ -54423,6 +54752,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C1 sensor pair, no estate/sedan rear fog lamp GR leads. Existing disposition retained.",
           "evidence_locator": "printed p135 / PDF137, P135-18"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No fog lamps or beam-switch/body/market profile, F19/F25, 3/5 or lamp carriers."
         }
       ]
     },
@@ -54629,6 +54965,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "7/75 location only; no F19 taps, fog relay86 or low-beam path. Existing disposition retained.",
           "evidence_locator": "printed p135 / PDF137, P135-13"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No fog lamps or beam-switch/body/market profile, F19/F25, 3/5 or lamp carriers."
         }
       ]
     },
@@ -54723,6 +55066,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p131 P131-B",
           "rationale": "Physical AW2/8 relay labels do not resolve p82 fog2/2 graphic/contact discrepancy."
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, O03",
+          "rationale": "2/6 87/87a graphic distinct from 2/2 fog relay, does not resolve p82 caption/contact conflict."
         }
       ]
     },
@@ -54957,6 +55307,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "ABS BL-W lead does not address USA/CDN stalk3/5 56a/2 discrepancy. Existing disposition retained.",
           "evidence_locator": "printed p135 / PDF137, P135-19"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No fog lamps or beam-switch/body/market profile, F19/F25, 3/5 or lamp carriers."
         }
       ]
     },
@@ -55098,6 +55455,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "2/37:12 offpage only, no coil/contact/cavity/87b, physical rail/D3 or regional load evidence.",
           "evidence_locator": "printed p126 S126-03"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No fog lamps or beam-switch/body/market profile, F19/F25, 3/5 or lamp carriers."
         }
       ]
     },
@@ -55228,6 +55592,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C1/C98 audio/antenna illustration only; no rear lamp carrier/monitor/turn/reverse/fog wiring, D5 pins2/5/6/7/8 or rear fog lead multiplicity. Cannot infer lamp fitment.",
           "evidence_locator": "printed p127 panels D/J/O"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No fog lamps or beam-switch/body/market profile, F19/F25, 3/5 or lamp carriers."
         }
       ]
     },
@@ -55348,6 +55719,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "10/94/95 and A:1/C:2 legend only; no flasher alias or F2/F9 switch input logic. Reviewed specific claim: 2/36 turn/hazard flasher dedicated p86 49/49a/31 versus p7 slot G wording 'Headlight flasher'; numeric4/3/2 aliases and actual hardware. Preserve prior status and external evidence requirements.",
           "evidence_locator": "printed p114 connector legend and upper/lower/external schematic regions"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, O03–O10",
+          "rationale": "No 2/36 flasher, direction/hazard lamps, 3/59/3/7 or market ground path."
         }
       ]
     },
@@ -55659,6 +56037,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "F2 highlight and 15I/15R switch colors do not show F9, F2/F6 bridge, R node or protected output. Existing disposition retained.",
           "evidence_locator": "printed p135 / PDF137, P135-13, P135-04"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, O02/O03",
+          "rationale": "15I BL-Y common F9/F10 supply side; F9 outlet4 BL-GN to2/6:2/86. F9 and F10 not series; no hazard F2, switch15/R or installed tap evidence.",
+          "origin_review_commit": "de469b88bed76d4f639f0a4a96f6f7d6a14cb800"
         }
       ]
     },
@@ -55828,6 +56214,13 @@
             "prior_status": "PARTIAL",
             "retained_current_status": "PARTIAL"
           }
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, O03–O10",
+          "rationale": "No 2/36 flasher, direction/hazard lamps, 3/59/3/7 or market ground path."
         }
       ]
     },
@@ -55903,6 +56296,13 @@
           "rationale": "p125 C3:32 W contrasts p87 :32 GN and p12 :32 BL-GN; C3:31 Y-W also differs from p12. Do not combine same-number different source labels or infer actual splice.",
           "evidence_locator": "printed p125 panels G",
           "origin_review_commit": "d0ce2ba8e208e66dc3a23561a4bb67dbe6f1fa41"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, O08/O09",
+          "rationale": "No C1:7, C2:13 lead multiplicity or C3:3/32."
         }
       ]
     },
@@ -56409,6 +56809,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Four selected R leads and central strip are source-local locators; no F2/F9 rail geometry or 15/1 multiple location selection. Existing disposition retained.",
           "evidence_locator": "printed p135 / PDF137, P135-09, P135-13"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, O01–O04",
+          "rationale": "15/1 two30 R paths and central15/2 R, F9/F10 supply junction, separate31/31/31/10 references; no physical port/socket geometry, full branch population or F2.",
+          "origin_review_commit": "de469b88bed76d4f639f0a4a96f6f7d6a14cb800"
         }
       ]
     },
@@ -56648,6 +57056,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No X/F15, 2/4, 3/12 or wash-wipe/horn components; 4/16:6/4 sensor pin numerals not component6/4.",
           "evidence_locator": "printed p134 / PDF136 original ABS diagram; compared P088-D01 issue and required evidence"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No horn/SRS column, washer/wiper2/4/3/12, F15/F16 X-feed, C63/C64, motor park or washer market variant."
         }
       ]
     },
@@ -56766,6 +57181,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "SRS legend/HIC reference only; no horn circuit, brush or switch; no SRS connection. Reviewed specific claim: C2:4 Y and C2:17 BL-SB two horn parallel circuit; SRS R stub vs non-SRS contact/brush SB path and unnumbered grounds. Preserve prior status and external evidence requirements.",
           "evidence_locator": "printed p114 connector legend and upper/lower/external schematic regions"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No horn/SRS column, washer/wiper2/4/3/12, F15/F16 X-feed, C63/C64, motor park or washer market variant."
         }
       ]
     },
@@ -56996,6 +57418,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "3/2:4 radio dimmer not horn/wiper3/12 or53a.",
           "evidence_locator": "printed p126 S126-03"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No horn/SRS column, washer/wiper2/4/3/12, F15/F16 X-feed, C63/C64, motor park or washer market variant."
         }
       ]
     },
@@ -57107,6 +57536,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No SRS/non-SRS horn brush or wheel physical layout. Reviewed specific claim: SRS and non-SRS horn column BL-SB versus wheel-side R/SB and unnumbered ground; actual contact geometry and fitted variant. Preserve prior status and external evidence requirements.",
           "evidence_locator": "printed p114 connector legend and upper/lower/external schematic regions"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No horn/SRS column, washer/wiper2/4/3/12, F15/F16 X-feed, C63/C64, motor park or washer market variant."
         }
       ]
     },
@@ -57345,6 +57781,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p131 P131-B,C",
           "rationale": "No F2/F6/F9/F10/F15/F16 or X/R bridges, no F15 lower outlet."
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No horn/SRS column, washer/wiper2/4/3/12, F15/F16 X-feed, C63/C64, motor park or washer market variant."
         }
       ]
     },
@@ -57521,6 +57964,13 @@
             "retained_current_status": "PARTIAL"
           },
           "origin_review_commit": "09c8f2585e6b896346c865f02906f6d6abe01c56"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No horn/SRS column, washer/wiper2/4/3/12, F15/F16 X-feed, C63/C64, motor park or washer market variant."
         }
       ]
     },
@@ -57620,6 +58070,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No washer6/2, C63/C64, C2:4/18 or C3:15/17; ABS pin6/4 is not motor6/4.",
           "evidence_locator": "printed p134 / PDF136 original ABS diagram; compared P090-D03 issue and required evidence"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No horn/SRS column, washer/wiper2/4/3/12, F15/F16 X-feed, C63/C64, motor park or washer market variant."
         }
       ]
     },
@@ -57786,6 +58243,13 @@
             "retained_current_status": "PARTIAL"
           },
           "origin_review_commit": "09c8f2585e6b896346c865f02906f6d6abe01c56"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No horn/SRS column, washer/wiper2/4/3/12, F15/F16 X-feed, C63/C64, motor park or washer market variant."
         }
       ]
     },
@@ -57870,6 +58334,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No C63/C64 or washer6/2 physical connectors; front ABS unnamed connectors separate.",
           "evidence_locator": "printed p134 / PDF136 original ABS diagram; compared P091-D02 issue and required evidence"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No horn/SRS column, washer/wiper2/4/3/12, F15/F16 X-feed, C63/C64, motor park or washer market variant."
         }
       ]
     },
@@ -57929,6 +58400,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Rear motor6/32 not front6/1 or31/16.",
           "evidence_locator": "printed p95 physical illustrations; P092-D01 comparison"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No horn/SRS column, washer/wiper2/4/3/12, F15/F16 X-feed, C63/C64, motor park or washer market variant."
         }
       ]
     },
@@ -58101,6 +58579,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C2:18, C3:17 and washer6/2 not illustrated; hydraulic ground alternatives do not assign washer variants. Existing disposition retained.",
           "evidence_locator": "printed p135 / PDF137, P135-12, P135-17"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No horn/SRS column, washer/wiper2/4/3/12, F15/F16 X-feed, C63/C64, motor park or washer market variant."
         }
       ]
     },
@@ -58242,6 +58727,13 @@
             "prior_status": "PARTIAL",
             "retained_current_status": "PARTIAL"
           }
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No horn/SRS column, washer/wiper2/4/3/12, F15/F16 X-feed, C63/C64, motor park or washer market variant."
         }
       ]
     },
@@ -58291,6 +58783,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Rear6/32 not front6/1 connector or31/16.",
           "evidence_locator": "printed p95 physical illustrations; P093-D02 comparison"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No horn/SRS column, washer/wiper2/4/3/12, F15/F16 X-feed, C63/C64, motor park or washer market variant."
         }
       ]
     },
@@ -59096,6 +59595,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "31/31 locator only; no 3/8-1/-2,9/1 or31/10 return construction. Existing disposition retained.",
           "evidence_locator": "printed p135 / PDF137, P135-13"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, O04",
+          "rationale": "31/31→31/10 window relay only; no 3/8-1/3/8-2 or9/1 terminal3/physical construction."
         }
       ]
     },
@@ -59920,6 +60426,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "F2 and31/31 locators without F5/F12/15/9/D3 paths. Existing disposition retained.",
           "evidence_locator": "printed p135 / PDF137, P135-13"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, O03/O04",
+          "rationale": "Other ground branches only, no F2/F5/F12/15/9, D3 or measured supply/drop."
         }
       ]
     },
@@ -60338,6 +60851,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "7/75 casing only, no D5 pins, F3/F9 taps or towing capacity. Existing disposition retained.",
           "evidence_locator": "printed p135 / PDF137, P135-13"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, O02/O03",
+          "rationale": "F9 outlet4 BL-GN to2/6:2 distinct from p102 D5:10 tap2; D5:9, rear wiring, socket indexing/current and towing feed conflict unresolved.",
+          "origin_review_commit": "2f76a181f7f1f7f6b013c0a8f481c3eac4db2e85"
         }
       ]
     },
@@ -60601,6 +61122,13 @@
           "rationale": "C98:1 GN-R plus W-SB and C1:23 GN-R repeated; no D5 label or F5/F3 protected feed or C1:25 route, fuse highlight conflict persists. No actual towing terminal/load or bridging.",
           "evidence_locator": "printed p127 panels D/J/M",
           "origin_review_commit": "f0073625bd2bba2baaca2dedda364f7f74a06215"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, O08",
+          "rationale": "C1:50/51/53 distinct from :25/:29; D5 absent."
         }
       ]
     },
@@ -60980,6 +61508,14 @@
           "evidence_locator": "printed p135 P135-04 physical 3/1 explicitly prints 15I BL-Y and15R BL-R, while p103 physical 15I BL-R remains conflicting raw source. No actual switch pin/wire selection or resolution.",
           "rationale": "P135-04 physical 3/1 explicitly prints 15I BL-Y and15R BL-R, while p103 physical 15I BL-R remains conflicting raw source. No actual switch pin/wire selection or resolution.",
           "origin_review_commit": "8ccf00611737ddbf9aee56327bd29e7ae1acb477"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "CONFLICT",
+          "evidence_locator": "printed p136 / PDF138, O01/O02",
+          "rationale": "15I BL-Y agrees p6/p102, contradicts p103 physical BL-R twice; two30 R shown,15R not depicted. No fitted switch relabel.",
+          "origin_review_commit": "2f76a181f7f1f7f6b013c0a8f481c3eac4db2e85"
         }
       ]
     },
@@ -61182,6 +61718,13 @@
           "evidence_locator": "printed p131 P131-B,C",
           "rationale": "11/12 highlighted, 15-R BL-R, D:4 separately labelled at A. No F12 numbered taps: p130:4 vs p68:3/p102:2 remains. No F13/F11, reverse, OBD A4,15/9 or F3/F5 rail equivalence or physical continuity.",
           "origin_review_commit": "7e164c354dbf040371e2dd8fba8ef20ace313c12"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, O02/O04",
+          "rationale": "F8/F9/F10/F23 only, no F3/F5/F12 or physical panel labels."
         }
       ]
     },
@@ -61908,6 +62451,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "D:4 BL-R and31/31 location repeated; C:15/K/module8,2/4 and31/10 not shown, no new bulb-monitor reference evidence. Existing disposition retained.",
           "evidence_locator": "printed p135 / PDF137, P135-13, P135-14"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, O03/O04/O10",
+          "rationale": "No7/75 K/C:15,10/88,D:4,2/4, physical warning connector or observer false warning evidence."
         }
       ]
     },
@@ -62253,6 +62803,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No C:15/K/10/88 or injected fault test; ABS warning branch distinct from bulb warning. Existing disposition retained.",
           "evidence_locator": "printed p135 / PDF137, P135-13, P135-14"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, O03/O04/O10",
+          "rationale": "No7/75 K/C:15,10/88,D:4,2/4, physical warning connector or observer false warning evidence."
         }
       ]
     },
@@ -62573,6 +63130,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "D:4 repeated but C:15/K/1/31/8 and10/88 holder not shown; no new fitted monitor or PCB evidence. Existing disposition retained.",
           "evidence_locator": "printed p135 / PDF137, P135-13, P135-14"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, O03/O04/O10",
+          "rationale": "No7/75 K/C:15,10/88,D:4,2/4, physical warning connector or observer false warning evidence."
         }
       ]
     },
@@ -62945,6 +63509,14 @@
           "rationale": "P135-09 shows four selected R leads at15/1 compared with three in p105 and other source-local counts. P135-13 shows physical31/31 strip separately from alternate hydraulic31/1/31/2 positions P135-17. No exhaustive count, continuity or 2/4:31/1/31/10 relation established.",
           "evidence_locator": "printed p135 P135-09 shows four selected R leads at15/1 compared with three in p105 and other source-local counts. P135-13 shows physical31/31 strip separately from alternate hydraulic31/1/31/2 positions P135-17. No exhaustive count, continuity or 2/4:31/1/31/10 relation established.",
           "origin_review_commit": "e1b0327b0ec07df19cd0b1b428f6b74eebfebc1f"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, O01/O03/O04",
+          "rationale": "15/1 two ignition feeds and central branch,31/31 relay and separate driver return meet31/10. No 2/4 dual leads, actual physical lead total or branch impedance.",
+          "origin_review_commit": "2f76a181f7f1f7f6b013c0a8f481c3eac4db2e85"
         }
       ]
     },
@@ -63397,6 +63969,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No extra brake lamp output10 or5/S or31/13 return; ABS ground alternatives unrelated. Existing disposition retained.",
           "evidence_locator": "printed p135 / PDF137, P135-13, P135-17"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No bulb monitor, brake lamps, K/C:15,D:4,F4/F12,S/5,C7 or warning holder; no reset/latch, observer suppression or extra lamp variants."
         }
       ]
     },
@@ -63548,6 +64127,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No K/1 or C:15/10/88 label; no BLY/BL-Y comparison. Existing disposition retained.",
           "evidence_locator": "printed p135 / PDF137, P135-13, P135-14"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No bulb monitor, brake lamps, K/C:15,D:4,F4/F12,S/5,C7 or warning holder; no reset/latch, observer suppression or extra lamp variants."
         }
       ]
     },
@@ -63782,6 +64368,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No brake-monitor startup/healthy brake sequence, timing or fitted monitor variant. Existing disposition retained.",
           "evidence_locator": "printed p135 / PDF137, P135-13, P135-14"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No bulb monitor, brake lamps, K/C:15,D:4,F4/F12,S/5,C7 or warning holder; no reset/latch, observer suppression or extra lamp variants."
         }
       ]
     },
@@ -63906,6 +64499,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "7/75 locator only; no 5/S,3/SR,4/SL or six winding geometry. Existing disposition retained.",
           "evidence_locator": "printed p135 / PDF137, P135-13"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No bulb monitor, brake lamps, K/C:15,D:4,F4/F12,S/5,C7 or warning holder; no reset/latch, observer suppression or extra lamp variants."
         }
       ]
     },
@@ -64213,6 +64813,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "D:4/F4 locators repeated, no F12/15/9/S/5 or31/10/31/13 separation/observer state evidence. Existing disposition retained.",
           "evidence_locator": "printed p135 / PDF137, P135-13, P135-14"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No bulb monitor, brake lamps, K/C:15,D:4,F4/F12,S/5,C7 or warning holder; no reset/latch, observer suppression or extra lamp variants."
         }
       ]
     },
@@ -64325,6 +64932,13 @@
           "evidence_locator": "printed p135 P135-10 confirms two Y-BN at C7:1 and GN-Y at2, P135-14 D:4 BL-R. 7/75 physical location only; 10/88/C:15/K and C1:3/4 unshown.",
           "rationale": "P135-10 confirms two Y-BN at C7:1 and GN-Y at2, P135-14 D:4 BL-R. 7/75 physical location only; 10/88/C:15/K and C1:3/4 unshown.",
           "origin_review_commit": "6890c36369887b967f2ebbe16280b84989edf908"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No bulb monitor, brake lamps, K/C:15,D:4,F4/F12,S/5,C7 or warning holder; no reset/latch, observer suppression or extra lamp variants."
         }
       ]
     },
@@ -64608,6 +65222,14 @@
           "rationale": "P135-13 shows F4 and31/31 physical locations, P135-09 four selected R leads at15/1. p135 does not depict F12,15/9 or31/10 or numbered fuse taps; no physical common-rail assignment.",
           "evidence_locator": "printed p135 P135-13 shows F4 and31/31 physical locations, P135-09 four selected R leads at15/1. p135 does not depict F12,15/9 or31/10 or numbered fuse taps; no physical common-rail assignment.",
           "origin_review_commit": "cd90cebc2dc0841b77ee06635d7a25cd40d77645"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, O01/O03/O04",
+          "rationale": "15/1 and separate31/31/31/10 corroborated; no F4/F12/15/9 or physical tap/load evidence.",
+          "origin_review_commit": "2f76a181f7f1f7f6b013c0a8f481c3eac4db2e85"
         }
       ]
     },
@@ -64882,6 +65504,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No 10/88/C:15 or fault assertion/suppression tests; other lamp holders not same signal. Existing disposition retained.",
           "evidence_locator": "printed p135 / PDF137, P135-13, P135-14"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No bulb monitor, brake lamps, K/C:15,D:4,F4/F12,S/5,C7 or warning holder; no reset/latch, observer suppression or extra lamp variants."
         }
       ]
     },
@@ -64993,6 +65622,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No 2/36 or2/5 fitted part, timing, external belt paths. Claim: 2/36 seat belt reminder versus Korea-listed 2/5 warning/key profile, fitted part and warning duration. Retain existing status and external evidence requirements.",
           "evidence_locator": "printed p115 physical panels A–S and comparison p114"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No belt/key warning2/36 or Korea2/5, B:6/7,C9/C29,3/44 or fitted identity/timing/observer safety."
         }
       ]
     },
@@ -65118,6 +65754,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p133 P133-01",
           "rationale": "F9 location only; no F10 bridge, 3/6/3/5 switch or flasher timing/load."
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, O02/O03",
+          "rationale": "F9/F10 shared15I feed and F9 BL-GN coil outlet corroborated, not 2/36,3/6/3/5 state or lamp timing.",
+          "origin_review_commit": "ced98002ae43f682fadef521910919ad42bbf747"
         }
       ]
     },
@@ -65345,6 +65989,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p133 P133-07",
           "rationale": "31/10 lug depiction without C9/C29, buckle circuit or SRS safety/observer response."
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No belt/key warning2/36 or Korea2/5, B:6/7,C9/C29,3/44 or fitted identity/timing/observer safety."
         }
       ]
     },
@@ -65457,6 +66108,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Only radio C9:10/A/B, C3:31/32 and31/18. No warning K/8/D4, belt C9:1/C29, flasher, washer, cluster D/E, F9 or observer fault evidence.",
           "evidence_locator": "printed p127 panels B/G/H/I"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No belt/key warning2/36 or Korea2/5, B:6/7,C9/C29,3/44 or fitted identity/timing/observer safety."
         }
       ]
     },
@@ -65541,6 +66199,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No 2/36/2/5, C29 or F9/F10 labels; ground31/10/31/31 only, no new belt profile evidence. Claim: 2/36 load timing, switch state matrix, B:6/B:7 electrical limits. Retain existing status and external evidence requirements.",
           "evidence_locator": "printed p115 physical panels A–S and comparison p114"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No belt/key warning2/36 or Korea2/5, B:6/7,C9/C29,3/44 or fitted identity/timing/observer safety."
         }
       ]
     },
@@ -65774,6 +66439,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "15/1 and31/31 locators repeated, no F9/F10 taps,31/9 or31/10. Existing disposition retained.",
           "evidence_locator": "printed p135 / PDF137, P135-09, P135-13"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, O01–O04",
+          "rationale": "15/1 to3/1/15/2, F9/F10 supply and31/31/31/10 shown; no physical socket,31/9 or actual belt return.",
+          "origin_review_commit": "ced98002ae43f682fadef521910919ad42bbf747"
         }
       ]
     },
@@ -65890,6 +66563,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Only radio C9:10/A/B, C3:31/32 and31/18. No warning K/8/D4, belt C9:1/C29, flasher, washer, cluster D/E, F9 or observer fault evidence.",
           "evidence_locator": "printed p127 panels B/G/H/I"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No belt/key warning2/36 or Korea2/5, B:6/7,C9/C29,3/44 or fitted identity/timing/observer safety."
         }
       ]
     },
@@ -65946,6 +66626,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No 2/5 key/buckle contacts, F9/F10 or C144. Claim: Korea 2/5 fitted part, slot B, complete terminal orientation and S/SU/GF2/GF/L behavior. Retain existing status and external evidence requirements.",
           "evidence_locator": "printed p115 physical panels A–S and comparison p114"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No belt/key warning2/36 or Korea2/5, B:6/7,C9/C29,3/44 or fitted identity/timing/observer safety."
         }
       ]
     },
@@ -66000,6 +66687,13 @@
           "rationale": "10/78 and rear B location only; no B6/B7 wire roles or C9:1.",
           "evidence_locator": "printed p115 panels A,B",
           "origin_review_commit": "eb7a7773561bec50d66edceed118888f71df27a3"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No belt/key warning2/36 or Korea2/5, B:6/7,C9/C29,3/44 or fitted identity/timing/observer safety."
         }
       ]
     },
@@ -66152,6 +66846,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No F9/F10 bridge, C1:13, C144:2 or C2:35. Existing disposition retained.",
           "evidence_locator": "printed p135 / PDF137, P135-13, P135-18, P135-12"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, O02–O04",
+          "rationale": "F9/F10 common supply; F9 outlet4 to2/6. Do not infer identity with belt-module outlet3/4 by color/number; no C1:13/C144:2/C2:35.",
+          "origin_review_commit": "ced98002ae43f682fadef521910919ad42bbf747"
         }
       ]
     },
@@ -66205,6 +66907,13 @@
           "rationale": "Physical belt indicator supports optical observation independent from bulb monitor; no key warning timing or observer effect.",
           "evidence_locator": "printed p115 panels A,B",
           "origin_review_commit": "eb7a7773561bec50d66edceed118888f71df27a3"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No belt/key warning2/36 or Korea2/5, B:6/7,C9/C29,3/44 or fitted identity/timing/observer safety."
         }
       ]
     },
@@ -66337,6 +67046,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C1:26 and cluster B:7 absent; no towing color comparison. Existing disposition retained.",
           "evidence_locator": "printed p135 / PDF137, P135-18, P135-14"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, O08",
+          "rationale": "C1 window group not :26 towing or B:7 variant."
         }
       ]
     },
@@ -66428,6 +67144,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "15I label repeated but 2/5/F9/F10 or warning timing absent. Existing disposition retained.",
           "evidence_locator": "printed p135 / PDF137, P135-04, P135-13"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, O02/O03",
+          "rationale": "F9/F10 supply and F9 outlet4 for2/6; no 2/5 actual socket, warning duration/state.",
+          "origin_review_commit": "ced98002ae43f682fadef521910919ad42bbf747"
         }
       ]
     },
@@ -66588,6 +67312,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p133 P133-07",
           "rationale": "31/10 ground point without door/latch or C1/C144/C29 connection."
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, O04/O05",
+          "rationale": "C144:15–23 and31/10 distinct from C144:2, C29 latch/31/9; no W-SB door-switch evidence."
         }
       ]
     },
@@ -66728,6 +67459,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No E connector legend or C:12; selected B/D/C leads not complete cavity/fitment evidence. Existing disposition retained.",
           "evidence_locator": "printed p135 / PDF137, P135-14"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No cluster5/1 E/D/C/A internals,11/41, warning diodes, sender, washer-level, tach, RHEO/HIC or warning observer effects."
         }
       ]
     },
@@ -66874,6 +67612,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No cluster interior rail,11/41,4/4,4/5,10/74/91 or blank lamp state. Existing disposition retained.",
           "evidence_locator": "printed p135 / PDF137, P135-14"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No cluster5/1 E/D/C/A internals,11/41, warning diodes, sender, washer-level, tach, RHEO/HIC or warning observer effects."
         }
       ]
     },
@@ -67020,6 +67765,13 @@
           "evidence_locator": "printed p135 P135-14 confirms D:1 GN-W and D:2 BN-W, P135-18 C1:11/12 and P135-05/06 rear sensor/enclosure. p134 branches to 4/16; no E output, tach or sender behavior inferred.",
           "rationale": "P135-14 confirms D:1 GN-W and D:2 BN-W, P135-18 C1:11/12 and P135-05/06 rear sensor/enclosure. p134 branches to 4/16; no E output, tach or sender behavior inferred.",
           "origin_review_commit": "aee5867136d8f5a640074119f74a53f84a0acaff"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No cluster5/1 E/D/C/A internals,11/41, warning diodes, sender, washer-level, tach, RHEO/HIC or warning observer effects."
         }
       ]
     },
@@ -67176,6 +67928,13 @@
           "evidence_locator": "printed p135 P135-08 confirms brake fluid reservoir switch 7/4 VO/SB and P135-12 C2:19 VO; p134 shows31/2 return. No washer/oil switch variant evidence.",
           "rationale": "P135-08 confirms brake fluid reservoir switch 7/4 VO/SB and P135-12 C2:19 VO; p134 shows31/2 return. No washer/oil switch variant evidence.",
           "origin_review_commit": "aee5867136d8f5a640074119f74a53f84a0acaff"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No cluster5/1 E/D/C/A internals,11/41, warning diodes, sender, washer-level, tach, RHEO/HIC or warning observer effects."
         }
       ]
     },
@@ -67325,6 +68084,13 @@
           "evidence_locator": "printed p135 P135-14 identifies individual physical holders 10/82 ABS,10/84 brake,10/87 charge and B:4 GN, B:2 VO, C:16 R, D:4 BL-R. Separate observed physical lamp positions from internal bus/observer behavior; no numerical safety or fault truth table.",
           "rationale": "P135-14 identifies individual physical holders 10/82 ABS,10/84 brake,10/87 charge and B:4 GN, B:2 VO, C:16 R, D:4 BL-R. Separate observed physical lamp positions from internal bus/observer behavior; no numerical safety or fault truth table.",
           "origin_review_commit": "aee5867136d8f5a640074119f74a53f84a0acaff"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No cluster5/1 E/D/C/A internals,11/41, warning diodes, sender, washer-level, tach, RHEO/HIC or warning observer effects."
         }
       ]
     },
@@ -67482,6 +68248,13 @@
           "evidence_locator": "printed p135 P135-14 corroborates physical 10/87 and 10/84 holders plus C:16 R and D:4 BL-R; no internal diode geometry. P135-02 C155:3 R/P physical transition supports separate ABS D+ sensing from p134.",
           "rationale": "P135-14 corroborates physical 10/87 and 10/84 holders plus C:16 R and D:4 BL-R; no internal diode geometry. P135-02 C155:3 R/P physical transition supports separate ABS D+ sensing from p134.",
           "origin_review_commit": "aee5867136d8f5a640074119f74a53f84a0acaff"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No cluster5/1 E/D/C/A internals,11/41, warning diodes, sender, washer-level, tach, RHEO/HIC or warning observer effects."
         }
       ]
     },
@@ -67627,6 +68400,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C2:16/18/32 and C3 not annotated; C51:4 D+ unrelated to oil/washer variants. Existing disposition retained.",
           "evidence_locator": "printed p135 / PDF137, P135-11, P135-12"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No cluster5/1 E/D/C/A internals,11/41, warning diodes, sender, washer-level, tach, RHEO/HIC or warning observer effects."
         }
       ]
     },
@@ -67818,6 +68598,13 @@
           "evidence_locator": "printed p135 P135-03 31/6 location, P135-14 D:4 BL-R and D:2 BN-W corroborate, 31/31 physical-only in P135-13. No internal E, A2, D3, 11/41 evidence.",
           "rationale": "P135-03 31/6 location, P135-14 D:4 BL-R and D:2 BN-W corroborate, 31/31 physical-only in P135-13. No internal E, A2, D3, 11/41 evidence.",
           "origin_review_commit": "aee5867136d8f5a640074119f74a53f84a0acaff"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No cluster5/1 E/D/C/A internals,11/41, warning diodes, sender, washer-level, tach, RHEO/HIC or warning observer effects."
         }
       ]
     },
@@ -67954,6 +68741,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No E or D7/5/3 numbering; selected D1/2/4 not new fitment evidence. Existing disposition retained.",
           "evidence_locator": "printed p135 / PDF137, P135-14"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No cluster physical/optical/sender panels; C3 window group distinct from :24, no C2:32."
         }
       ]
     },
@@ -68091,6 +68885,13 @@
           "evidence_locator": "printed p135 P135-14 D:1 GN-W, D:2 BN-W, D:4 BL-R and P135-05/06 sensor pair reinforce p115 labels; no D3 or S polarity measurement.",
           "rationale": "P135-14 D:1 GN-W, D:2 BN-W, D:4 BL-R and P135-05/06 sensor pair reinforce p115 labels; no D3 or S polarity measurement.",
           "origin_review_commit": "8f60866fd1b542eae2d37eeb306f010266aa8f73"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No cluster physical/optical/sender panels; C3 window group distinct from :24, no C2:32."
         }
       ]
     },
@@ -68250,6 +69051,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C3:24 and C2:32 absent; ABS grounds do not determine washer variant. Existing disposition retained.",
           "evidence_locator": "printed p135 / PDF137, P135-12, P135-17"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No cluster physical/optical/sender panels; C3 window group distinct from :24, no C2:32."
         }
       ]
     },
@@ -68315,6 +69123,13 @@
           "evidence_locator": "printed p135 P135-08 reservoir 7/4 and VO/SB lead labels corroborate physical location; no trip threshold/contact state.",
           "rationale": "P135-08 reservoir 7/4 and VO/SB lead labels corroborate physical location; no trip threshold/contact state.",
           "origin_review_commit": "8f60866fd1b542eae2d37eeb306f010266aa8f73"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No cluster physical/optical/sender panels; C3 window group distinct from :24, no C2:32."
         }
       ]
     },
@@ -68454,6 +69269,13 @@
           "evidence_locator": "printed p135 P135-14 provides separate ABS, brake warning and charge warning optical labels and rear holders, no energization or observer disturbance test.",
           "rationale": "P135-14 provides separate ABS, brake warning and charge warning optical labels and rear holders, no energization or observer disturbance test.",
           "origin_review_commit": "8f60866fd1b542eae2d37eeb306f010266aa8f73"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No cluster physical/optical/sender panels; C3 window group distinct from :24, no C2:32."
         }
       ]
     },
@@ -68515,6 +69337,13 @@
           "evidence_locator": "printed p135 P135-06 depicts 7/33 at rear differential toothed wheel with BN/GN-W leads; no tooth count, waveform, exact sensor part or calibration.",
           "rationale": "P135-06 depicts 7/33 at rear differential toothed wheel with BN/GN-W leads; no tooth count, waveform, exact sensor part or calibration.",
           "origin_review_commit": "844a929bf610e5d921daed82c5bb3228a742da75"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No7/33 speed sensor, C1:11/12,D:1/2/4,11/41,E,31/6 or sensor/cluster physical face; 15/1 drawing not physical lead count."
         }
       ]
     },
@@ -68638,6 +69467,13 @@
           "evidence_locator": "printed p135 P135-14/18 confirms D2 BN-W/D1 GN-W physically; p134 establishes shared pair with ABS 4/16. P135 does not depict internal cluster S−/A2 passive network or observer limits.",
           "rationale": "P135-14/18 confirms D2 BN-W/D1 GN-W physically; p134 establishes shared pair with ABS 4/16. P135 does not depict internal cluster S−/A2 passive network or observer limits.",
           "origin_review_commit": "844a929bf610e5d921daed82c5bb3228a742da75"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No7/33 speed sensor, C1:11/12,D:1/2/4,11/41,E,31/6 or sensor/cluster physical face; 15/1 drawing not physical lead count."
         }
       ]
     },
@@ -68748,6 +69584,13 @@
           "evidence_locator": "printed p135 P135-05/06 confirms twisted pair on each side of unnumbered enclosure, BN-W→BN color transition and GN-W unchanged; P135-03 confirms 31/6 location. No physical seal/ground identity or termination impedance.",
           "rationale": "P135-05/06 confirms twisted pair on each side of unnumbered enclosure, BN-W→BN color transition and GN-W unchanged; P135-03 confirms 31/6 location. No physical seal/ground identity or termination impedance.",
           "origin_review_commit": "844a929bf610e5d921daed82c5bb3228a742da75"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No7/33 speed sensor, C1:11/12,D:1/2/4,11/41,E,31/6 or sensor/cluster physical face; 15/1 drawing not physical lead count."
         }
       ]
     },
@@ -68874,6 +69717,13 @@
           "evidence_locator": "printed p135 P135-14 confirms D:4 BL-R physical lead, D:1/2 sensor pair. No 11/41, E output or speed/trip logic here.",
           "rationale": "P135-14 confirms D:4 BL-R physical lead, D:1/2 sensor pair. No 11/41, E output or speed/trip logic here.",
           "origin_review_commit": "844a929bf610e5d921daed82c5bb3228a742da75"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No7/33 speed sensor, C1:11/12,D:1/2/4,11/41,E,31/6 or sensor/cluster physical face; 15/1 drawing not physical lead count."
         }
       ]
     },
@@ -68983,6 +69833,13 @@
           "evidence_locator": "printed p135 physical illustrations: P135-05/06 repeats the unnumbered enclosure and twisted BN-W/GN-W to BN/GN-W pair seen on original p117, adds rear differential toothed wheel location. Ring-like feature not identified as ground, no seal/part number or terminal numbering.",
           "rationale": "P135-05/06 repeats the unnumbered enclosure and twisted BN-W/GN-W to BN/GN-W pair seen on original p117, adds rear differential toothed wheel location. Ring-like feature not identified as ground, no seal/part number or terminal numbering.",
           "origin_review_commit": "6c986ece4224ac59227aba177913394db3666de0"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No7/33 speed sensor, C1:11/12,D:1/2/4,11/41,E,31/6 or sensor/cluster physical face; 15/1 drawing not physical lead count."
         }
       ]
     },
@@ -69152,6 +70009,13 @@
           "evidence_locator": "printed p135 physical illustrations: P135-03/09/14/18 confirms 31/6 ring location, D1 GN-W, D2 BN-W, D4 BL-R and C1:11/12; p135 has four selected R leads versus three on original p117, not a complete distribution count. C1:24/A:2/11/41 not shown.",
           "rationale": "P135-03/09/14/18 confirms 31/6 ring location, D1 GN-W, D2 BN-W, D4 BL-R and C1:11/12; p135 has four selected R leads versus three on original p117, not a complete distribution count. C1:24/A:2/11/41 not shown.",
           "origin_review_commit": "6c986ece4224ac59227aba177913394db3666de0"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No7/33 speed sensor, C1:11/12,D:1/2/4,11/41,E,31/6 or sensor/cluster physical face; 15/1 drawing not physical lead count."
         }
       ]
     },
@@ -69191,6 +70055,13 @@
           "evidence_locator": "printed p119 P119-E,F,H",
           "rationale": "Physical sensor two terminals 1 GN-Y and2 GN-R, C2:38/39 and D7:5/6 agree; front bumper/grille location candidate, actual mount/curve/part and observer limits unknown.",
           "origin_review_commit": "806a0828422762537efdb0522aada8ec7c8fe7e9"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No7/69,D7/C2,F14/F21,B:1,D3:4,2/37 or F25 market circuit; shared rails not actual physical lead evidence."
         }
       ]
     },
@@ -69287,6 +70158,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No F14/X, F21, B:1 dimmer or D3:4 reference.",
           "evidence_locator": "printed p134 / PDF136 original ABS diagram; compared P118-D02 issue and required evidence"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No7/69,D7/C2,F14/F21,B:1,D3:4,2/37 or F25 market circuit; shared rails not actual physical lead evidence."
         }
       ]
     },
@@ -69383,6 +70261,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "A5/A6 integrated colors only, no 2/37 relay or alias/market F25 evidence.",
           "evidence_locator": "printed p127 panel I"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No7/69,D7/C2,F14/F21,B:1,D3:4,2/37 or F25 market circuit; shared rails not actual physical lead evidence."
         }
       ]
     },
@@ -69413,7 +70298,15 @@
         "FINAL_TOPOLOGY"
       ],
       "requirement": "Verify fitted mating faces, cavity indexing, bracket/part, sensor R(T), transfer and qualified input; carry P118-D01.",
-      "reviews": []
+      "reviews": [
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No7/69,D7/C2,F14/F21,B:1,D3:4,2/37 or F25 market circuit; shared rails not actual physical lead evidence."
+        }
+      ]
     },
     {
       "id": "P119-D02",
@@ -69565,6 +70458,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "15/1 four selected R and31/31 locator not 2/37:5/87b, D3:4 or rail connectivity. Existing disposition retained.",
           "evidence_locator": "printed p135 / PDF137, P135-09, P135-13"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No7/69,D7/C2,F14/F21,B:1,D3:4,2/37 or F25 market circuit; shared rails not actual physical lead evidence."
         }
       ]
     },
@@ -69668,6 +70568,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p133 P133-04",
           "rationale": "Dashboard locator includes generic console, no radio/amplifier/DIN/speaker/antenna terminal or load."
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No audio/amplifier DIN port, speaker cavities, radio feeds/dimmer, C98/C21/antenna or D5/C1:29; relay DIN distinct."
         }
       ]
     },
@@ -69802,6 +70709,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p133 P133-01,07",
           "rationale": "F4/F9 and ground location not F26/F14/F5, rheostat or electrical observer limits."
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No audio/amplifier DIN port, speaker cavities, radio feeds/dimmer, C98/C21/antenna or D5/C1:29; relay DIN distinct."
         }
       ]
     },
@@ -69892,6 +70806,13 @@
           "rationale": "Estate 16/16 instead of motor6/34, C98/junction1/3/4 and optional switch3/52; CD dashed GN-SB here vs GN-BN functional, no C21 or actual switch state.",
           "evidence_locator": "printed p127 panels D/N",
           "origin_review_commit": "5d24fe195d2ada279933ba8266cf8a170232f53a"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No audio/amplifier DIN port, speaker cavities, radio feeds/dimmer, C98/C21/antenna or D5/C1:29; relay DIN distinct."
         }
       ]
     },
@@ -69994,6 +70915,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C1:11/12 only; no D5:9/F5/C1:29/C98:1 or F3/C1:25 comparison. Existing disposition retained.",
           "evidence_locator": "printed p135 / PDF137, P135-18"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No audio/amplifier DIN port, speaker cavities, radio feeds/dimmer, C98/C21/antenna or D5/C1:29; relay DIN distinct."
         }
       ]
     },
@@ -70092,6 +71020,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p133 P133-04",
           "rationale": "No radio/amplifier connector, speaker labels or C143."
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No audio/amplifier DIN port, speaker cavities, radio feeds/dimmer, C98/C21/antenna or D5/C1:29; relay DIN distinct."
         }
       ]
     },
@@ -70236,6 +71171,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Four selected R without P-SB or C21 antenna junction; no actual radio distribution. Existing disposition retained.",
           "evidence_locator": "printed p135 / PDF137, P135-09"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No audio/amplifier DIN port, speaker cavities, radio feeds/dimmer, C98/C21/antenna or D5/C1:29; relay DIN distinct."
         }
       ]
     },
@@ -70307,6 +71249,13 @@
           "rationale": "Estate16/16 and side-window16/9 corroborated, physical3/52 optional switch despite functional direct command; C1:22 R-SB vs p126 GN-GR and p122:21. No RF/actual switch proof.",
           "evidence_locator": "printed p127 panels D/N/O/J",
           "origin_review_commit": "53f8ea67266143d47fb7220fc55330c5689ff6c0"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No estate audio RF/antenna/CD, C98/C21,3/52,31/11, speaker pins or D5; door window group and distribution distinct."
         }
       ]
     },
@@ -70385,6 +71334,13 @@
           "rationale": "Estate integrated B10 Y-GR/B5 GN-SB/B6 Y-SB distinct from external amp; six speaker locations only, no shelf drawn; no resolution of external polarity ambiguity or loads.",
           "evidence_locator": "printed p127 panels I/C/E/K/O",
           "origin_review_commit": "53f8ea67266143d47fb7220fc55330c5689ff6c0"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No estate audio RF/antenna/CD, C98/C21,3/52,31/11, speaker pins or D5; door window group and distribution distinct."
         }
       ]
     },
@@ -70471,6 +71427,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No C1:29, C98:1, D5/F5/F3 CD supply. Existing disposition retained.",
           "evidence_locator": "printed p135 / PDF137, P135-18"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No estate audio RF/antenna/CD, C98/C21,3/52,31/11, speaker pins or D5; door window group and distribution distinct."
         }
       ]
     },
@@ -70589,6 +71552,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "15/1/C1 ABS drawing not radio16/1:9 GN-R/P-SB lead. Existing disposition retained.",
           "evidence_locator": "printed p135 / PDF137, P135-09, P135-18"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No estate audio RF/antenna/CD, C98/C21,3/52,31/11, speaker pins or D5; door window group and distribution distinct."
         }
       ]
     },
@@ -70652,6 +71622,13 @@
           "rationale": "Estate16/16 and rear antenna pattern, 3/52 dashed switch depiction repeated; functional p122/126 direct command still distinct. No fitted option or default contact.",
           "evidence_locator": "printed p127 panels D/N/O",
           "origin_review_commit": "a3546c506527a08005eb955d7b4a79677ea98087"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No estate audio RF/antenna/CD, C98/C21,3/52,31/11, speaker pins or D5; door window group and distribution distinct."
         }
       ]
     },
@@ -70717,6 +71694,13 @@
           "rationale": "C98 selected1/3/4, CD dashed GN-SB vs p126 GN-BN, separate31/18 depiction rather than31/11, no C21. No actual continuity or ground equivalence.",
           "evidence_locator": "printed p127 panels D/B",
           "origin_review_commit": "a3546c506527a08005eb955d7b4a79677ea98087"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No estate audio RF/antenna/CD, C98/C21,3/52,31/11, speaker pins or D5; door window group and distribution distinct."
         }
       ]
     },
@@ -70789,6 +71773,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p133 P133-04",
           "rationale": "No integrated A/B radio pinout, speaker signs or output topology."
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No integrated radio A/B, RF/dimmer, F26/F14/F16, speaker cavities3/4 or8/9,C3:31/32/35/36,C1:23/29,D5,31/18 or actual audio hardware."
         }
       ]
     },
@@ -70907,6 +71898,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "15/1 locator and ABS hydraulic ground not radio A14/A6/RF ground or F26. Existing disposition retained.",
           "evidence_locator": "printed p135 / PDF137, P135-09, P135-17"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No integrated radio A/B, RF/dimmer, F26/F14/F16, speaker cavities3/4 or8/9,C3:31/32/35/36,C1:23/29,D5,31/18 or actual audio hardware."
         }
       ]
     },
@@ -71007,6 +72005,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Cluster D/B/C ABS terminals not A5 dimmer or 2/37/2/3 rheostat. Existing disposition retained.",
           "evidence_locator": "printed p135 / PDF137, P135-14"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No integrated radio A/B, RF/dimmer, F26/F14/F16, speaker cavities3/4 or8/9,C3:31/32/35/36,C1:23/29,D5,31/18 or actual audio hardware."
         }
       ]
     },
@@ -71081,6 +72086,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C1:11/12 only; no C144 or shelf speaker. Existing disposition retained.",
           "evidence_locator": "printed p135 / PDF137, P135-18"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No integrated radio A/B, RF/dimmer, F26/F14/F16, speaker cavities3/4 or8/9,C3:31/32/35/36,C1:23/29,D5,31/18 or actual audio hardware."
         }
       ]
     },
@@ -71156,6 +72168,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No D5:9/C1:29 or25/C98:1/F5/F3 evidence. Existing disposition retained.",
           "evidence_locator": "printed p135 / PDF137, P135-18"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No integrated radio A/B, RF/dimmer, F26/F14/F16, speaker cavities3/4 or8/9,C3:31/32/35/36,C1:23/29,D5,31/18 or actual audio hardware."
         }
       ]
     },
@@ -71207,6 +72226,13 @@
           "rationale": "Same C3:31/32 physical labels as p125, not resolution of p12 non-audio and functional35/36; no probe.",
           "evidence_locator": "printed p127 panel G",
           "origin_review_commit": "4b2fe9e6d56a922d5a2121804885ab4a9e5fcb0c"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No integrated radio A/B, RF/dimmer, F26/F14/F16, speaker cavities3/4 or8/9,C3:31/32/35/36,C1:23/29,D5,31/18 or actual audio hardware."
         }
       ]
     },
@@ -71320,6 +72346,13 @@
           "evidence_locator": "printed p135 P135-13 explicitly highlights F24 within ABS physical illustration, with p134 F24 BL-GN ABS ECU feed. An F24 highlight on p125 radio illustration cannot establish radio supply from F24; distinct source-local evidence, no exclusion of other actual shared loads.",
           "rationale": "P135-13 explicitly highlights F24 within ABS physical illustration, with p134 F24 BL-GN ABS ECU feed. An F24 highlight on p125 radio illustration cannot establish radio supply from F24; distinct source-local evidence, no exclusion of other actual shared loads.",
           "origin_review_commit": "40788603ccee182239ad96f0ca2aa46e89562e87"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No integrated radio A/B, RF/dimmer, F26/F14/F16, speaker cavities3/4 or8/9,C3:31/32/35/36,C1:23/29,D5,31/18 or actual audio hardware."
         }
       ]
     },
@@ -71415,6 +72448,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p133 P133-07",
           "rationale": "31/10 lug only, no 31/18,31/9,31/13,31/35 or radio C9:10 reference mapping."
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No integrated radio A/B, RF/dimmer, F26/F14/F16, speaker cavities3/4 or8/9,C3:31/32/35/36,C1:23/29,D5,31/18 or actual audio hardware."
         }
       ]
     },
@@ -71482,6 +72522,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C1:23/29 not annotated; no shelf GN-R evidence. Existing disposition retained.",
           "evidence_locator": "printed p135 / PDF137, P135-18"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No integrated radio A/B, RF/dimmer, F26/F14/F16, speaker cavities3/4 or8/9,C3:31/32/35/36,C1:23/29,D5,31/18 or actual audio hardware."
         }
       ]
     },
@@ -71535,6 +72582,13 @@
           "rationale": "A/B keyed 24 positions, estate B5/B6/B10 variants and 16/16 instead of6/34; 3/52 option shown; CD GN-SB not GN-BN. Actual part/polarity/load unknown.",
           "evidence_locator": "printed p127 panels I/D/N",
           "origin_review_commit": "4b2fe9e6d56a922d5a2121804885ab4a9e5fcb0c"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No integrated radio A/B, RF/dimmer, F26/F14/F16, speaker cavities3/4 or8/9,C3:31/32/35/36,C1:23/29,D5,31/18 or actual audio hardware."
         }
       ]
     },
@@ -71634,6 +72688,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "15I/15R and F1/F2/F4/F24 not ACC X OR, F14/F16 outlet or radio/climate allocation. Existing disposition retained.",
           "evidence_locator": "printed p135 / PDF137, P135-04, P135-09, P135-13"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No estate radio A/B, ACC/X, antenna/CD, dimmer, speaker groups,31/18/31/11; C1/C3:50/51/53 and rear door5–7 are distinct from audio/towing conflicts."
         }
       ]
     },
@@ -71693,6 +72754,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C1:22/23/21/29 absent, no D5 estate branch. Existing disposition retained.",
           "evidence_locator": "printed p135 / PDF137, P135-18"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No estate radio A/B, ACC/X, antenna/CD, dimmer, speaker groups,31/18/31/11; C1/C3:50/51/53 and rear door5–7 are distinct from audio/towing conflicts."
         }
       ]
     },
@@ -71751,6 +72819,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C1:33/34 and C3:35/36/C143:3 or radio B10/B5/B6 absent. Existing disposition retained.",
           "evidence_locator": "printed p135 / PDF137, P135-18, P135-12"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No estate radio A/B, ACC/X, antenna/CD, dimmer, speaker groups,31/18/31/11; C1/C3:50/51/53 and rear door5–7 are distinct from audio/towing conflicts."
         }
       ]
     },
@@ -71840,6 +72915,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p133 P133-07",
           "rationale": "31/10 lug alone, no 16/16 antenna RF/control or 31/9/31/11 return."
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No estate radio A/B, ACC/X, antenna/CD, dimmer, speaker groups,31/18/31/11; C1/C3:50/51/53 and rear door5–7 are distinct from audio/towing conflicts."
         }
       ]
     },
@@ -71924,6 +73006,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "ABS cluster B2/B4/D/C labels not A5/B1 dimmer path. Existing disposition retained.",
           "evidence_locator": "printed p135 / PDF137, P135-14"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No estate radio A/B, ACC/X, antenna/CD, dimmer, speaker groups,31/18/31/11; C1/C3:50/51/53 and rear door5–7 are distinct from audio/towing conflicts."
         }
       ]
     },
@@ -71972,6 +73061,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C1:22/23/26/31/32 omitted; cannot resolve estate pin colors. Existing disposition retained.",
           "evidence_locator": "printed p135 / PDF137, P135-18"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No estate radio A/B, ACC/X, antenna/CD, dimmer, speaker groups,31/18/31/11; C1/C3:50/51/53 and rear door5–7 are distinct from audio/towing conflicts."
         }
       ]
     },
@@ -72005,7 +73101,15 @@
         "FINAL_TOPOLOGY"
       ],
       "requirement": "Verify actual cavity orientation, speaker pair and non-audio functions independently. Do not substitute or connect 31/32 based on illustration.",
-      "reviews": []
+      "reviews": [
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No estate radio A/B, ACC/X, antenna/CD, dimmer, speaker groups,31/18/31/11; C1/C3:50/51/53 and rear door5–7 are distinct from audio/towing conflicts."
+        }
+      ]
     },
     {
       "id": "P127-D03",
@@ -72103,6 +73207,13 @@
           "evidence_locator": "printed p135 P135-13 explicitly highlights F24 as part of ABS physical illustration and p134 F24 BL-GN ABS ECU feed. F24 highlight on p127 is not proof of integrated radio supply; X feed, radio fuses, radio ground and actual shared load unresolved.",
           "rationale": "P135-13 explicitly highlights F24 as part of ABS physical illustration and p134 F24 BL-GN ABS ECU feed. F24 highlight on p127 is not proof of integrated radio supply; X feed, radio fuses, radio ground and actual shared load unresolved.",
           "origin_review_commit": "36b443111bad6e4772a36af92bfc3fab1019c973"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No estate radio A/B, ACC/X, antenna/CD, dimmer, speaker groups,31/18/31/11; C1/C3:50/51/53 and rear door5–7 are distinct from audio/towing conflicts."
         }
       ]
     },
@@ -72150,6 +73261,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No C98/D5/16/16/3/52 or CD command/color. Existing disposition retained.",
           "evidence_locator": "printed p135 / PDF137, P135-18"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No estate radio A/B, ACC/X, antenna/CD, dimmer, speaker groups,31/18/31/11; C1/C3:50/51/53 and rear door5–7 are distinct from audio/towing conflicts."
         }
       ]
     },
@@ -72187,7 +73305,15 @@
         "FINAL_TOPOLOGY"
       ],
       "requirement": "Verify exact part, actual pin occupancy and mating orientation, polarity, speaker impedance and interface safety. Keep radio, CD/AMP and speaker return profiles separate; no grounding of speaker returns.",
-      "reviews": []
+      "reviews": [
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No estate radio A/B, ACC/X, antenna/CD, dimmer, speaker groups,31/18/31/11; C1/C3:50/51/53 and rear door5–7 are distinct from audio/towing conflicts."
+        }
+      ]
     },
     {
       "id": "P128-D01",
@@ -72240,6 +73366,13 @@
           "evidence_locator": "printed p131 P131-B,D,E",
           "rationale": "AW 2/8 raw 15/1 BL+BL-R,31/2 SB,87/3 Y,86/4 BN,87a/5 Y-R,6 VO-W,8 BL-SB; p130 numeric/DIN order reversed, 6/G functional vs 6 physical. M46 9/87b and8/85 differ. No contact topology/rating, latch timing, suppression or actual interchange.",
           "origin_review_commit": "0d49771b2e0fad6e769eb5dd15fb9bcb57dcae73"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No M46 2/8,F12,C166/C15/C113,C117/C2:25,8/1,10/80 or actual interlock/mechanical engagement."
         }
       ]
     },
@@ -72323,6 +73456,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "15R and 15/1 repeated; F12 numbered taps and M46 load drop unshown. Existing disposition retained.",
           "evidence_locator": "printed p135 / PDF137, P135-04, P135-09, P135-13"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No M46 2/8,F12,C166/C15/C113,C117/C2:25,8/1,10/80 or actual interlock/mechanical engagement."
         }
       ]
     },
@@ -72399,6 +73539,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C2:25/C117:2 not depicted; Y-GR on ABS4/16:17 distinct from M46 diagnostic branch. Existing disposition retained.",
           "evidence_locator": "printed p135 / PDF137, P135-12, P135-19"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No M46 2/8,F12,C166/C15/C113,C117/C2:25,8/1,10/80 or actual interlock/mechanical engagement."
         }
       ]
     },
@@ -72469,6 +73616,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p133 P133-10",
           "rationale": "AW inhibitor 3/40 and C166 3/4 conflict pertains starter/shift-lock, no M46 C113/C15 or gearbox contact evidence."
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No M46 2/8,F12,C166/C15/C113,C117/C2:25,8/1,10/80 or actual interlock/mechanical engagement."
         }
       ]
     },
@@ -72556,6 +73710,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "31/31 locator and ABS warning holders do not depict M46 10/80 or8/1 engagement. Existing disposition retained.",
           "evidence_locator": "printed p135 / PDF137, P135-13, P135-14"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No M46 2/8,F12,C166/C15/C113,C117/C2:25,8/1,10/80 or actual interlock/mechanical engagement."
         }
       ]
     },
@@ -72601,6 +73762,13 @@
           "evidence_locator": "printed p131 P131-B,D,E",
           "rationale": "AW 2/8 raw 15/1 BL+BL-R,31/2 SB,87/3 Y,86/4 BN,87a/5 Y-R,6 VO-W,8 BL-SB; p130 numeric/DIN order reversed, 6/G functional vs 6 physical. M46 9/87b and8/85 differ. No contact topology/rating, latch timing, suppression or actual interchange.",
           "origin_review_commit": "5109e8b87210a1a4f618893d6632cef04e6dab67"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No M46 2/8,F12,C166/C15/C113,C117/C2:25,8/1,10/80 or actual interlock/mechanical engagement."
         }
       ]
     },
@@ -72678,6 +73846,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "15/1 selected four R versus three in p129 already known as selective illustrations; F12:1/4 and31/10 absent. Existing disposition retained.",
           "evidence_locator": "printed p135 / PDF137, P135-09, P135-13"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No M46 2/8,F12,C166/C15/C113,C117/C2:25,8/1,10/80 or actual interlock/mechanical engagement."
         }
       ]
     },
@@ -72739,6 +73914,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p133 P133-10",
           "rationale": "AW C166 physical 3/4 belongs to shift-lock context; no M46 C113/C15 pin/part/continuity evidence."
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No M46 2/8,F12,C166/C15/C113,C117/C2:25,8/1,10/80 or actual interlock/mechanical engagement."
         }
       ]
     },
@@ -72802,6 +73984,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No M46 8/1,3/42-1 or10/80 holder. Existing disposition retained.",
           "evidence_locator": "printed p135 / PDF137, P135-14"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No M46 2/8,F12,C166/C15/C113,C117/C2:25,8/1,10/80 or actual interlock/mechanical engagement."
         }
       ]
     },
@@ -72840,6 +74029,13 @@
           "evidence_locator": "printed p131 P131-B,D,E",
           "rationale": "AW 2/8 raw 15/1 BL+BL-R,31/2 SB,87/3 Y,86/4 BN,87a/5 Y-R,6 VO-W,8 BL-SB; p130 numeric/DIN order reversed, 6/G functional vs 6 physical. M46 9/87b and8/85 differ. No contact topology/rating, latch timing, suppression or actual interchange.",
           "origin_review_commit": "5109e8b87210a1a4f618893d6632cef04e6dab67"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No AW 2/8,F12,C12/C14/C20,3/42-2,8/1,10/79,E/L/D or kickdown/gear state; BN is a window wire."
         }
       ]
     },
@@ -72908,6 +74104,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "15R/D:4 repeated; F12 protected relay feed and31/10 not depicted. Existing disposition retained.",
           "evidence_locator": "printed p135 / PDF137, P135-04, P135-13, P135-14"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No AW 2/8,F12,C12/C14/C20,3/42-2,8/1,10/79,E/L/D or kickdown/gear state; BN is a window wire."
         }
       ]
     },
@@ -72962,6 +74165,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "D:4 repeated, no L:2/10/79 or 8/1/hydraulic gear state. Existing disposition retained.",
           "evidence_locator": "printed p135 / PDF137, P135-14"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No AW 2/8,F12,C12/C14/C20,3/42-2,8/1,10/79,E/L/D or kickdown/gear state; BN is a window wire."
         }
       ]
     },
@@ -72999,6 +74209,13 @@
           "evidence_locator": "printed p131 P131-D,E,F,G",
           "rationale": "C12:2 BL→BL,1 BN→BN; C14:2 BL-SB→BN,1 Y→Y(BL); C20 absent. AW knob3/43 and optional3/42-2 distinct from M46 C166/C113/C15 and3/42-1. Actual mating face/continuity, ground and contact adjustment not verified.",
           "origin_review_commit": "5109e8b87210a1a4f618893d6632cef04e6dab67"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No AW 2/8,F12,C12/C14/C20,3/42-2,8/1,10/79,E/L/D or kickdown/gear state; BN is a window wire."
         }
       ]
     },
@@ -73041,6 +74258,13 @@
           "evidence_locator": "printed p131 P131-A,B",
           "rationale": "Physical E:1 VO-W and 2/8 pin6 VO-W add AW-specific conditioned speed destination candidate to p130 E→6/G. p114 E1/E2 discrepancy not globally resolved; no raw D1/D2, sender, waveform, threshold, option fitment or actual cavity confirmation. P131-E BN and F optional path corroborate switch locator only.",
           "origin_review_commit": "5109e8b87210a1a4f618893d6632cef04e6dab67"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No AW 2/8,F12,C12/C14/C20,3/42-2,8/1,10/79,E/L/D or kickdown/gear state; BN is a window wire."
         }
       ]
     },
@@ -73069,7 +74293,15 @@
         "FINAL_TOPOLOGY"
       ],
       "requirement": "Verify actual relay part, mating cavity, functional versus physical alias, latch/contact/suppression/rating and optional equipment. No M46 interchange.",
-      "reviews": []
+      "reviews": [
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No AW 2/8,F12,C12/C14/C20,3/42-2,8/1,10/79,E/L/D or kickdown/gear state; BN is a window wire."
+        }
+      ]
     },
     {
       "id": "P131-D02",
@@ -73114,6 +74346,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No E:1 VO-W, L:2 or10/79 arrow holder, D:4 alone not new OD evidence. Existing disposition retained.",
           "evidence_locator": "printed p135 / PDF137, P135-14"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No AW 2/8,F12,C12/C14/C20,3/42-2,8/1,10/79,E/L/D or kickdown/gear state; BN is a window wire."
         }
       ]
     },
@@ -73141,7 +74380,15 @@
         "FINAL_TOPOLOGY"
       ],
       "requirement": "Verify actual mating faces, cavity/occupancy, wire color variants and contact/continuity including C20. No assumption from omitted drawing.",
-      "reviews": []
+      "reviews": [
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No AW 2/8,F12,C12/C14/C20,3/42-2,8/1,10/79,E/L/D or kickdown/gear state; BN is a window wire."
+        }
+      ]
     },
     {
       "id": "P131-D04",
@@ -73194,6 +74441,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "BN on rear sensor distinct from AW3/42-2, no 8/1 physical lead. Existing disposition retained.",
           "evidence_locator": "printed p135 / PDF137, P135-06"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No AW 2/8,F12,C12/C14/C20,3/42-2,8/1,10/79,E/L/D or kickdown/gear state; BN is a window wire."
         }
       ]
     },
@@ -73253,6 +74507,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "15/1 selective four R and31/31 locator not F12 socket taps or31/10; no exhaustive population. Existing disposition retained.",
           "evidence_locator": "printed p135 / PDF137, P135-09, P135-13"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No AW 2/8,F12,C12/C14/C20,3/42-2,8/1,10/79,E/L/D or kickdown/gear state; BN is a window wire."
         }
       ]
     },
@@ -73291,6 +74552,13 @@
           "evidence_locator": "printed p133 P133-10",
           "rationale": "Physical3/4 both sides explicitly contradict p132 schematic5/6. Source-local pins preserved; actual fitted connector and contact matrix not resolved.",
           "origin_review_commit": "a6e75386fe87c921eee8ee56635b21bc07058e81"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No AW inhibitor3/40,C166,J_START/LH30,2/45/8/36,C7/C139/C155,ABS/cruise brake or start/stall behavior; shared F9/ground not these signals."
         }
       ]
     },
@@ -73346,6 +74614,14 @@
           "evidence_locator": "printed p135 P135-04 confirms 15I BL-Y and15R BL-R; P135-13 highlights F2/F4 but not numbered taps F4:2 or F9:3. p103 discrepancy persists.",
           "rationale": "P135-04 confirms 15I BL-Y and15R BL-R; P135-13 highlights F2/F4 but not numbered taps F4:2 or F9:3. p103 discrepancy persists.",
           "origin_review_commit": "e47a8ffbaafeede1b7f50572b5a5563fe61e34ce"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, O01–O04",
+          "rationale": "15I BL-Y, F9/F10 common feed, F9 outlet4→2/6 distinct from p132 outlet3 shift lock; no F2/F4 or actual socket geometry.",
+          "origin_review_commit": "f02d0f443b2f6e8a677439775689fcc796314f1f"
         }
       ]
     },
@@ -73389,6 +74665,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "31/31 strip locator only, no 2/45 contact/coil or8/36 diode/ground. Existing disposition retained.",
           "evidence_locator": "printed p135 / PDF137, P135-13"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No AW inhibitor3/40,C166,J_START/LH30,2/45/8/36,C7/C139/C155,ABS/cruise brake or start/stall behavior; shared F9/ground not these signals."
         }
       ]
     },
@@ -73443,6 +74726,13 @@
           "evidence_locator": "printed p135 P135-10 C7:1 two Y-BN and2 GN-Y; P135-02 C155:4 Y-BN on both sides physically confirms ABS branch; C7:5/6/7/8 and C139 unshown.",
           "rationale": "P135-10 C7:1 two Y-BN and2 GN-Y; P135-02 C155:4 Y-BN on both sides physically confirms ABS branch; C7:5/6/7/8 and C139 unshown.",
           "origin_review_commit": "e47a8ffbaafeede1b7f50572b5a5563fe61e34ce"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No AW inhibitor3/40,C166,J_START/LH30,2/45/8/36,C7/C139/C155,ABS/cruise brake or start/stall behavior; shared F9/ground not these signals."
         }
       ]
     },
@@ -73497,6 +74787,13 @@
           "evidence_locator": "printed p135 P135-02 and19 confirm C155:4 and 4/16:25 Y-BN physical labels, and P135-10 C7:1 dual Y-BN. P134 solid path corroborates option when present; no cruise or C2:43/44 evidence.",
           "rationale": "P135-02 and19 confirm C155:4 and 4/16:25 Y-BN physical labels, and P135-10 C7:1 dual Y-BN. P134 solid path corroborates option when present; no cruise or C2:43/44 evidence.",
           "origin_review_commit": "e47a8ffbaafeede1b7f50572b5a5563fe61e34ce"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No AW inhibitor3/40,C166,J_START/LH30,2/45/8/36,C7/C139/C155,ABS/cruise brake or start/stall behavior; shared F9/ground not these signals."
         }
       ]
     },
@@ -73543,6 +74840,13 @@
           "rationale": "P134-N02 confirms dedicated ABS25 branch as independent brake-switch output consumer alongside 7/75:9. Separate ABS15 D+ sense and F24 feed. Does not demonstrate inhibitor-start circuit, stall or direct RUN interruption; brake-signal loading remains a separate diagnostic safety issue.",
           "evidence_locator": "printed p134 P134-N02 confirms dedicated ABS25 branch as independent brake-switch output consumer alongside 7/75",
           "origin_review_commit": "4e7006f8d6a64e91b14a0ff4ab05c470de436f2c"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No AW inhibitor3/40,C166,J_START/LH30,2/45/8/36,C7/C139/C155,ABS/cruise brake or start/stall behavior; shared F9/ground not these signals."
         }
       ]
     },
@@ -73566,7 +74870,15 @@
       ],
       "requirement": "Preserve both source-local assignments; verify exact installed connector, face, actual continuity and contact matrix without bridging or energizing.",
       "status": "CONFLICT",
-      "reviews": []
+      "reviews": [
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No AW inhibitor3/40,C166,J_START/LH30,2/45/8/36,C7/C139/C155,ABS/cruise brake or start/stall behavior; shared F9/ground not these signals."
+        }
+      ]
     },
     {
       "id": "P133-D02",
@@ -73605,6 +74917,13 @@
           "evidence_locator": "printed p135 P135-10 confirms C7:1 dual Y-BN and2 GN-Y physical labels; not evidence for C139 or2/45, C7 other pins or actual mating face.",
           "rationale": "P135-10 confirms C7:1 dual Y-BN and2 GN-Y physical labels; not evidence for C139 or2/45, C7 other pins or actual mating face.",
           "origin_review_commit": "00b71df24854d437b8a8c933002f3d75b1b07581"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, whole diagram",
+          "rationale": "No AW inhibitor3/40,C166,J_START/LH30,2/45/8/36,C7/C139/C155,ABS/cruise brake or start/stall behavior; shared F9/ground not these signals."
         }
       ]
     },
@@ -73644,6 +74963,14 @@
           "evidence_locator": "printed p135 P135-04 15I BL-Y and15R BL-R strengthen p133 versus p103 physical 15I BL-R conflict. P135-09 four R leads same selective count as p133; no actual total or wire selection.",
           "rationale": "P135-04 15I BL-Y and15R BL-R strengthen p133 versus p103 physical 15I BL-R conflict. P135-09 four R leads same selective count as p133; no actual total or wire selection.",
           "origin_review_commit": "00b71df24854d437b8a8c933002f3d75b1b07581"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "CONFLICT",
+          "evidence_locator": "printed p136 / PDF138, O01/O02",
+          "rationale": "Two30 R and15I BL-Y support p133 and contradict p103 BL-R; selective R lead count and cranking behavior not proven.",
+          "origin_review_commit": "f02d0f443b2f6e8a677439775689fcc796314f1f"
         }
       ]
     },
@@ -73686,6 +75013,14 @@
           "evidence_locator": "printed p135 P135-13 F4 and31/31 physical locators corroborate; F9,31/10 and shift lock 8/36 not shown. No rating, adjustment or actuation evidence.",
           "rationale": "P135-13 F4 and31/31 physical locators corroborate; F9,31/10 and shift lock 8/36 not shown. No rating, adjustment or actuation evidence.",
           "origin_review_commit": "00b71df24854d437b8a8c933002f3d75b1b07581"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, O02–O04",
+          "rationale": "F9/F10 supply and F9 coil outlet,31/31→31/10 corroborate general rail; no F4,2/45,8/36 actual socket or interlock test.",
+          "origin_review_commit": "f02d0f443b2f6e8a677439775689fcc796314f1f"
         }
       ]
     },
@@ -73781,6 +75116,13 @@
           "evidence_locator": "printed p135 physical illustrations: P135-02 newly shows C155:1 BL-GN on both sides; p134 draws F24→4/16:1 without that intermediate connector. P135-13/17 shows F1/F2/F4/F24 positions and two alternate hydraulic placements; 31/31 is physical-only, no new return net. Actual protection, fuse taps/rating and ground selection unresolved.",
           "rationale": "P135-02 newly shows C155:1 BL-GN on both sides; p134 draws F24→4/16:1 without that intermediate connector. P135-13/17 shows F1/F2/F4/F24 positions and two alternate hydraulic placements; 31/31 is physical-only, no new return net. Actual protection, fuse taps/rating and ground selection unresolved.",
           "origin_review_commit": "0002bd43dc4963fb3a64c4dc63eef2fabd891899"
+        },
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, O01–O04",
+          "rationale": "No ABS4/16,8/15,F24/F4 or hydraulic ground; 15/1 and31/31 window branches not ABS hardware/safety proof."
         }
       ]
     },
@@ -73910,6 +75252,114 @@
       ],
       "requirement": "Verify actual hardware and mating face, fuse taps/rating, independent ground topology, electrical limits and safe unpowered/fault behavior before any observer connection.",
       "status": "PARTIAL",
+      "reviews": [
+        {
+          "source_page": 136,
+          "source_revision": "TP3904202-P136-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p136 / PDF138, O01–O04",
+          "rationale": "No ABS4/16,8/15,F24/F4 or hydraulic ground; 15/1 and31/31 window branches not ABS hardware/safety proof."
+        }
+      ]
+    },
+    {
+      "id": "P136-D01",
+      "origin_page": 136,
+      "issue": "2/6 raw 87/87a graphic and both red branches, F8/F9/F10/F23 feed and tap geometry, actual relay changeover and transients",
+      "trigger_pages": [
+        137,
+        148,
+        149,
+        150
+      ],
+      "external_triggers": [
+        "EXACT_FITTED_PART_DOCUMENT",
+        "BENCH",
+        "VEHICLE"
+      ],
+      "watch_terms": [
+        "2/6",
+        "11/8",
+        "11/9",
+        "11/10",
+        "11/23",
+        "87a",
+        "3/28",
+        "3/29"
+      ],
+      "requirement": "Resolve document-specific F8/F9/F10/F23 paths and actual socket tap labels; establish fitted relay contact/coil state, overlap/transfer, suppression, ratings, loaded voltage and safe interface by independent bench/vehicle evidence. Red trace alone not live-voltage proof.",
+      "status": "PARTIAL",
+      "reviews": []
+    },
+    {
+      "id": "P136-D02",
+      "origin_page": 136,
+      "issue": "C86 faint cavity numerals and C144/C143/C1/C3/C149/C150 color transitions and fitted door connector orientation",
+      "trigger_pages": [
+        137,
+        144,
+        145,
+        146,
+        147
+      ],
+      "external_triggers": [
+        "EXACT_FITTED_PART_DOCUMENT",
+        "BENCH",
+        "VEHICLE"
+      ],
+      "watch_terms": [
+        "C84",
+        "C85",
+        "C86",
+        "C87",
+        "C144",
+        "C143",
+        "C149",
+        "C150",
+        "C1:50",
+        "C1:51",
+        "C1:53",
+        "C3:50",
+        "C3:51",
+        "C3:53"
+      ],
+      "requirement": "Reconcile physical connector views and both-side colors; verify actual cavities, harness variant, continuity and independent segment-to-image coverage. Do not assign C86 faint numeral as confirmed fitted pin.",
+      "status": "PARTIAL",
+      "reviews": []
+    },
+    {
+      "id": "P136-D03",
+      "origin_page": 136,
+      "issue": "Master/local window switch neutral and pressed states, rear enable3/22, differential motor polarity, actual supply/ground coupling and non-invasive observation safety",
+      "trigger_pages": [
+        137,
+        148,
+        149,
+        150
+      ],
+      "external_triggers": [
+        "EXACT_FITTED_PART_DOCUMENT",
+        "BENCH",
+        "VEHICLE"
+      ],
+      "watch_terms": [
+        "3/15",
+        "3/16",
+        "3/17",
+        "3/18",
+        "3/19",
+        "3/20",
+        "3/21",
+        "3/22",
+        "6/9",
+        "6/10",
+        "6/11",
+        "6/12",
+        "31/10",
+        "31/31"
+      ],
+      "requirement": "Establish fitted switch truth table and local/master interlock under simultaneous commands, actual direction, end-stop/inductive and overcurrent behavior, independent ground path/drop and isolation/input limits including fault and unpowered behavior. No direct motor actuation or observer hookup authorization.",
+      "status": "OPEN",
       "reviews": []
     }
   ],
