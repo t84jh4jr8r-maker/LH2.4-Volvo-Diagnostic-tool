@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "record_id": "TP3904202-P149-R0",
+  "record_id": "TP3904202-P149-R1",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -1045,5 +1045,23 @@
     "ledger_reviews": 9532,
     "new_items": 2,
     "pending_candidates": []
-  }
+  },
+  "deferred_reaudit": [
+    {
+      "id": "P149-D01",
+      "source_page": 150,
+      "source_revision": "TP3904202-P150-R0",
+      "outcome": "CONFLICT",
+      "finding": "p150 4/85 BL-GN and2/31 SB matches p148/p149, contradicts p4/p136. Both output traces and common junction shown; no standard SPDT inference, actual relay pin selection, suppression, socket rating/taps or dynamic behavior. Preserve all source profiles.",
+      "evidence_locator": "printed p150 / PDF152, P150-O02/C01"
+    },
+    {
+      "id": "P149-D02",
+      "source_page": 150,
+      "source_revision": "TP3904202-P150-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "Common switches and supply, different high-output4/1,4/2 and parallel-series strips. C31/C32:1 W-SB both sides, C33/C34:1 R vs p148/p149 SB; preserve normal versus high-output as separate profiles, not contradiction within one fitment. Normal thresholds +14/+26 C do not transfer. No actual connector face, thermal limit, current or safe observation.",
+      "evidence_locator": "printed p150 / PDF152, P150-O03–O09/C02"
+    }
+  ]
 }

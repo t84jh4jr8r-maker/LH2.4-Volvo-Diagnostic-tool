@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "record_id": "TP3904202-P148-R1",
+  "record_id": "TP3904202-P148-R2",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -1150,6 +1150,22 @@
       "outcome": "PARTIAL_EVIDENCE",
       "finding": "Both switch connector1 R-SB,2 W-SB,3 SB and C31/C32:1 W-SB/2 SB, other side SB/SB corroborate p148. Paired element connectors all SB, physical cavities not numbered; 7/43/7/44 spring-like illustration/two SB leads and31/9 location add physical context only. No thermal thresholds, element resistance, series continuity, connector face or safety proof.",
       "evidence_locator": "printed p149 / PDF151, P149-03–12"
+    },
+    {
+      "id": "P148-D01",
+      "source_page": 150,
+      "source_revision": "TP3904202-P150-R0",
+      "outcome": "CONFLICT",
+      "finding": "p150 4/85 BL-GN and2/31 SB matches p148/p149, contradicts p4/p136. Both output traces and common junction shown; no standard SPDT inference, actual relay pin selection, suppression, socket rating/taps or dynamic behavior. Preserve all source profiles.",
+      "evidence_locator": "printed p150 / PDF152, P150-O02/C01"
+    },
+    {
+      "id": "P148-D02",
+      "source_page": 150,
+      "source_revision": "TP3904202-P150-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "Common switches and supply, different high-output4/1,4/2 and parallel-series strips. C31/C32:1 W-SB both sides, C33/C34:1 R vs p148/p149 SB; preserve normal versus high-output as separate profiles, not contradiction within one fitment. Normal thresholds +14/+26 C do not transfer. No actual connector face, thermal limit, current or safe observation.",
+      "evidence_locator": "printed p150 / PDF152, P150-O03–O09/C02"
     }
   ]
 }
