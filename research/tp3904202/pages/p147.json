@@ -15,11 +15,177 @@
   "status": {
     "image": "CONFIRMED",
     "scope": "POWER_DOOR_MIRROR_ADJUSTMENT_PHYSICAL_ILLUSTRATIONS",
-    "page_capture_closed": false,
-    "page_audit_complete": false,
+    "page_capture_closed": true,
+    "page_audit_complete": true,
     "topology_approved": false,
     "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
-    "audit_limit": "Source capture pending original Python gate and remote confirmation."
+    "audit_limit": "Original Python current-page gate passed; append-only history and exact origin links. Historical regression candidates, independent exhaustive topology and physical verification remain; no vehicle connection approval.",
+    "final_source_gate": {
+      "source_revision": "TP3904202-P147-R0",
+      "checkout_commit": "5cd0274e07cfcf62607c04dcdb8fa0f08944c590",
+      "ledger_blob": "f91756650449b12a40faeb5a0081ade110b76e44",
+      "gate_blob": "bd6662a6b9981314161321bb96382b3c562e2af2",
+      "pending_reviews": 0,
+      "workflow_run_id": 47323543221,
+      "review_counts": {
+        "PARTIAL_EVIDENCE": 39,
+        "NO_NEW_EVIDENCE": 43
+      },
+      "new_items": 2,
+      "prior_revision_regression": {
+        "scope": "Historical source revision candidate debt, not electrical faults",
+        "total_all_pages": 8460,
+        "pages_with_candidates": 123,
+        "pending_by_page": {
+          "1": 0,
+          "2": 1,
+          "3": 3,
+          "4": 2,
+          "5": 8,
+          "6": 9,
+          "7": 9,
+          "8": 11,
+          "9": 14,
+          "10": 8,
+          "11": 14,
+          "12": 26,
+          "13": 0,
+          "14": 15,
+          "15": 0,
+          "16": 15,
+          "17": 16,
+          "18": 15,
+          "19": 21,
+          "20": 33,
+          "21": 32,
+          "22": 57,
+          "23": 7,
+          "24": 63,
+          "25": 5,
+          "26": 0,
+          "27": 0,
+          "28": 23,
+          "29": 2,
+          "30": 35,
+          "31": 32,
+          "32": 0,
+          "33": 9,
+          "34": 48,
+          "35": 49,
+          "36": 58,
+          "37": 4,
+          "38": 0,
+          "39": 0,
+          "40": 36,
+          "41": 34,
+          "42": 40,
+          "43": 36,
+          "44": 0,
+          "45": 0,
+          "46": 47,
+          "47": 33,
+          "48": 42,
+          "49": 42,
+          "50": 46,
+          "51": 0,
+          "52": 45,
+          "53": 0,
+          "54": 57,
+          "55": 0,
+          "56": 57,
+          "57": 0,
+          "58": 60,
+          "59": 0,
+          "60": 77,
+          "61": 75,
+          "62": 80,
+          "63": 74,
+          "64": 43,
+          "65": 43,
+          "66": 44,
+          "67": 42,
+          "68": 71,
+          "69": 51,
+          "70": 14,
+          "71": 0,
+          "72": 61,
+          "73": 56,
+          "74": 48,
+          "75": 35,
+          "76": 49,
+          "77": 0,
+          "78": 93,
+          "79": 95,
+          "80": 98,
+          "81": 100,
+          "82": 105,
+          "83": 0,
+          "84": 78,
+          "85": 0,
+          "86": 98,
+          "87": 98,
+          "88": 60,
+          "89": 47,
+          "90": 77,
+          "91": 67,
+          "92": 56,
+          "93": 0,
+          "94": 81,
+          "95": 84,
+          "96": 38,
+          "97": 25,
+          "98": 76,
+          "99": 0,
+          "100": 122,
+          "101": 0,
+          "102": 134,
+          "103": 124,
+          "104": 95,
+          "105": 86,
+          "106": 79,
+          "107": 80,
+          "108": 95,
+          "109": 100,
+          "110": 57,
+          "111": 73,
+          "112": 97,
+          "113": 86,
+          "114": 148,
+          "115": 137,
+          "116": 62,
+          "117": 78,
+          "118": 101,
+          "119": 121,
+          "120": 133,
+          "121": 99,
+          "122": 130,
+          "123": 103,
+          "124": 148,
+          "125": 118,
+          "126": 153,
+          "127": 133,
+          "128": 102,
+          "129": 120,
+          "130": 95,
+          "131": 101,
+          "132": 136,
+          "133": 91,
+          "134": 181,
+          "135": 0,
+          "136": 194,
+          "137": 196,
+          "138": 112,
+          "139": 113,
+          "140": 62,
+          "141": 64,
+          "142": 104,
+          "143": 104,
+          "144": 130,
+          "145": 125,
+          "146": 80
+        }
+      }
+    }
   },
   "topic": "Power door mirrors — physical illustrations",
   "source_locator": "Original SHA-256 verified, 173 pages; printed147/PDF149/fitz148, 596x842pt. Full 3x plus overlapping upper/lower 5x visual inspection.",
@@ -164,5 +330,634 @@
   "unresolved_items": [
     "P147-D01 actual C65/C66 and C143/C144 mating orientation and fitted color order versus p18, connector population and harness route, part numbers.",
     "P147-D02 3/23/3/24 switch internal state and axis mapping, F14/F16 socket and rating, X timing, actual31/10 common return and observation safety."
-  ]
+  ],
+  "sequential_review_disposition": {
+    "base_commit": "446c9fa44d48d099d5150b74db42390ad23fe909",
+    "status": "CURRENT_SOURCE_GATE_PASSED",
+    "canonical_ledger_changed": true,
+    "origin_pages_changed": true,
+    "review_decisions": [
+      {
+        "id": "P003-D03",
+        "origin_page": 3,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p147 / PDF149, P147-01/03/05/08–10",
+        "rationale": "Physical mirror assemblies and door harness locators support equipment/routing candidate; no installed market, handedness, gauge, shielding, measured length or mating face proof."
+      },
+      {
+        "id": "P008-D01",
+        "origin_page": 8,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p147 / PDF149, P147-01/03/05/08–10",
+        "rationale": "Physical mirror assemblies and door harness locators support equipment/routing candidate; no installed market, handedness, gauge, shielding, measured length or mating face proof."
+      },
+      {
+        "id": "P008-D02",
+        "origin_page": 8,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p147 / PDF149, P147-01/03/05/08–10",
+        "rationale": "Physical mirror assemblies and door harness locators support equipment/routing candidate; no installed market, handedness, gauge, shielding, measured length or mating face proof."
+      },
+      {
+        "id": "P005-D02",
+        "origin_page": 5,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p147 / PDF149, P147-02/04/07/09",
+        "rationale": "Physical X SB and two30 R labels, F14/F16 positions and combined3/23,3/24 controls corroborate p146; no socket outlet3/2/4, upper bridge, actual rating, installed part or switch internal timing."
+      },
+      {
+        "id": "P006-D01",
+        "origin_page": 6,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p147 / PDF149, P147-02/04/07/09",
+        "rationale": "Physical X SB and two30 R labels, F14/F16 positions and combined3/23,3/24 controls corroborate p146; no socket outlet3/2/4, upper bridge, actual rating, installed part or switch internal timing."
+      },
+      {
+        "id": "P006-D03",
+        "origin_page": 6,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p147 / PDF149, P147-02/04/07/09",
+        "rationale": "Physical X SB and two30 R labels, F14/F16 positions and combined3/23,3/24 controls corroborate p146; no socket outlet3/2/4, upper bridge, actual rating, installed part or switch internal timing."
+      },
+      {
+        "id": "P094-D02",
+        "origin_page": 94,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p147 / PDF149, P147-02/04/07/09",
+        "rationale": "Physical X SB and two30 R labels, F14/F16 positions and combined3/23,3/24 controls corroborate p146; no socket outlet3/2/4, upper bridge, actual rating, installed part or switch internal timing."
+      },
+      {
+        "id": "P096-D01",
+        "origin_page": 96,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p147 / PDF149, P147-02/04/07/09",
+        "rationale": "Physical X SB and two30 R labels, F14/F16 positions and combined3/23,3/24 controls corroborate p146; no socket outlet3/2/4, upper bridge, actual rating, installed part or switch internal timing."
+      },
+      {
+        "id": "P118-D02",
+        "origin_page": 118,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p147 / PDF149, P147-02/04/07/09",
+        "rationale": "Physical X SB and two30 R labels, F14/F16 positions and combined3/23,3/24 controls corroborate p146; no socket outlet3/2/4, upper bridge, actual rating, installed part or switch internal timing."
+      },
+      {
+        "id": "P120-D02",
+        "origin_page": 120,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p147 / PDF149, P147-02/04/07/09",
+        "rationale": "Physical X SB and two30 R labels, F14/F16 positions and combined3/23,3/24 controls corroborate p146; no socket outlet3/2/4, upper bridge, actual rating, installed part or switch internal timing."
+      },
+      {
+        "id": "P125-D02",
+        "origin_page": 125,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p147 / PDF149, P147-02/04/07/09",
+        "rationale": "Physical X SB and two30 R labels, F14/F16 positions and combined3/23,3/24 controls corroborate p146; no socket outlet3/2/4, upper bridge, actual rating, installed part or switch internal timing."
+      },
+      {
+        "id": "P126-D01",
+        "origin_page": 126,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p147 / PDF149, P147-02/04/07/09",
+        "rationale": "Physical X SB and two30 R labels, F14/F16 positions and combined3/23,3/24 controls corroborate p146; no socket outlet3/2/4, upper bridge, actual rating, installed part or switch internal timing."
+      },
+      {
+        "id": "P127-D03",
+        "origin_page": 127,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p147 / PDF149, P147-02/04/07/09",
+        "rationale": "Physical X SB and two30 R labels, F14/F16 positions and combined3/23,3/24 controls corroborate p146; no socket outlet3/2/4, upper bridge, actual rating, installed part or switch internal timing."
+      },
+      {
+        "id": "P146-D01",
+        "origin_page": 146,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p147 / PDF149, P147-02/04/07/09",
+        "rationale": "Physical X SB and two30 R labels, F14/F16 positions and combined3/23,3/24 controls corroborate p146; no socket outlet3/2/4, upper bridge, actual rating, installed part or switch internal timing."
+      },
+      {
+        "id": "P018-D01",
+        "origin_page": 18,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p147 / PDF149, P147-01/03/08/10",
+        "rationale": "Physical C143/C144:8 W-BL,9 W-BN,11 W-GN match p146, not p18 color order; C144:10 OR/21 SB agree p18. C65/C66 motor1 W-BN,2 W-BL,4 W-GN distinct from p145 heater3/5. Preserve color-order conflict; actual mating orientation, fitted harness and window pins unverified."
+      },
+      {
+        "id": "P018-D02",
+        "origin_page": 18,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p147 / PDF149, P147-01/03/08/10",
+        "rationale": "Physical C143/C144:8 W-BL,9 W-BN,11 W-GN match p146, not p18 color order; C144:10 OR/21 SB agree p18. C65/C66 motor1 W-BN,2 W-BL,4 W-GN distinct from p145 heater3/5. Preserve color-order conflict; actual mating orientation, fitted harness and window pins unverified."
+      },
+      {
+        "id": "P136-D02",
+        "origin_page": 136,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p147 / PDF149, P147-01/03/08/10",
+        "rationale": "Physical C143/C144:8 W-BL,9 W-BN,11 W-GN match p146, not p18 color order; C144:10 OR/21 SB agree p18. C65/C66 motor1 W-BN,2 W-BL,4 W-GN distinct from p145 heater3/5. Preserve color-order conflict; actual mating orientation, fitted harness and window pins unverified."
+      },
+      {
+        "id": "P137-D01",
+        "origin_page": 137,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p147 / PDF149, P147-01/03/08/10",
+        "rationale": "Physical C143/C144:8 W-BL,9 W-BN,11 W-GN match p146, not p18 color order; C144:10 OR/21 SB agree p18. C65/C66 motor1 W-BN,2 W-BL,4 W-GN distinct from p145 heater3/5. Preserve color-order conflict; actual mating orientation, fitted harness and window pins unverified."
+      },
+      {
+        "id": "P144-D02",
+        "origin_page": 144,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p147 / PDF149, P147-01/03/08/10",
+        "rationale": "Physical C143/C144:8 W-BL,9 W-BN,11 W-GN match p146, not p18 color order; C144:10 OR/21 SB agree p18. C65/C66 motor1 W-BN,2 W-BL,4 W-GN distinct from p145 heater3/5. Preserve color-order conflict; actual mating orientation, fitted harness and window pins unverified."
+      },
+      {
+        "id": "P145-D02",
+        "origin_page": 145,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p147 / PDF149, P147-01/03/08/10",
+        "rationale": "Physical C143/C144:8 W-BL,9 W-BN,11 W-GN match p146, not p18 color order; C144:10 OR/21 SB agree p18. C65/C66 motor1 W-BN,2 W-BL,4 W-GN distinct from p145 heater3/5. Preserve color-order conflict; actual mating orientation, fitted harness and window pins unverified."
+      },
+      {
+        "id": "P146-D02",
+        "origin_page": 146,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p147 / PDF149, P147-01/03/08/10",
+        "rationale": "Physical C143/C144:8 W-BL,9 W-BN,11 W-GN match p146, not p18 color order; C144:10 OR/21 SB agree p18. C65/C66 motor1 W-BN,2 W-BL,4 W-GN distinct from p145 heater3/5. Preserve color-order conflict; actual mating orientation, fitted harness and window pins unverified."
+      },
+      {
+        "id": "P021-D01",
+        "origin_page": 21,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p147 / PDF149, P147-06/08",
+        "rationale": "C144:21 SB and physical31/10 multi-lead ground attachment corroborate p146 and p18 shared window/mirror ground context. No individual conductor mapping, measured impedance or causal pump/lock/fan/lighting fault proof; no31/31 shown."
+      },
+      {
+        "id": "P046-D05",
+        "origin_page": 46,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p147 / PDF149, P147-06/08",
+        "rationale": "C144:21 SB and physical31/10 multi-lead ground attachment corroborate p146 and p18 shared window/mirror ground context. No individual conductor mapping, measured impedance or causal pump/lock/fan/lighting fault proof; no31/31 shown."
+      },
+      {
+        "id": "P136-D03",
+        "origin_page": 136,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p147 / PDF149, P147-06/08",
+        "rationale": "C144:21 SB and physical31/10 multi-lead ground attachment corroborate p146 and p18 shared window/mirror ground context. No individual conductor mapping, measured impedance or causal pump/lock/fan/lighting fault proof; no31/31 shown."
+      },
+      {
+        "id": "P138-D03",
+        "origin_page": 138,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p147 / PDF149, P147-06/08",
+        "rationale": "C144:21 SB and physical31/10 multi-lead ground attachment corroborate p146 and p18 shared window/mirror ground context. No individual conductor mapping, measured impedance or causal pump/lock/fan/lighting fault proof; no31/31 shown."
+      },
+      {
+        "id": "P040-D01",
+        "origin_page": 40,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p147 / PDF149, P147-04/06/07",
+        "rationale": "15/1 three selected R leads and two dashed location references, two30 R and separate31/10 attachment corroborate physical context. No total count, actual lead allocation,31/31 rail, other fuse, generator/starter or antenna path."
+      },
+      {
+        "id": "P087-D02",
+        "origin_page": 87,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p147 / PDF149, P147-04/06/07",
+        "rationale": "15/1 three selected R leads and two dashed location references, two30 R and separate31/10 attachment corroborate physical context. No total count, actual lead allocation,31/31 rail, other fuse, generator/starter or antenna path."
+      },
+      {
+        "id": "P105-D02",
+        "origin_page": 105,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p147 / PDF149, P147-04/06/07",
+        "rationale": "15/1 three selected R leads and two dashed location references, two30 R and separate31/10 attachment corroborate physical context. No total count, actual lead allocation,31/31 rail, other fuse, generator/starter or antenna path."
+      },
+      {
+        "id": "P109-D02",
+        "origin_page": 109,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p147 / PDF149, P147-04/06/07",
+        "rationale": "15/1 three selected R leads and two dashed location references, two30 R and separate31/10 attachment corroborate physical context. No total count, actual lead allocation,31/31 rail, other fuse, generator/starter or antenna path."
+      },
+      {
+        "id": "P111-D03",
+        "origin_page": 111,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p147 / PDF149, P147-04/06/07",
+        "rationale": "15/1 three selected R leads and two dashed location references, two30 R and separate31/10 attachment corroborate physical context. No total count, actual lead allocation,31/31 rail, other fuse, generator/starter or antenna path."
+      },
+      {
+        "id": "P117-D02",
+        "origin_page": 117,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p147 / PDF149, P147-04/06/07",
+        "rationale": "15/1 three selected R leads and two dashed location references, two30 R and separate31/10 attachment corroborate physical context. No total count, actual lead allocation,31/31 rail, other fuse, generator/starter or antenna path."
+      },
+      {
+        "id": "P119-D02",
+        "origin_page": 119,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p147 / PDF149, P147-04/06/07",
+        "rationale": "15/1 three selected R leads and two dashed location references, two30 R and separate31/10 attachment corroborate physical context. No total count, actual lead allocation,31/31 rail, other fuse, generator/starter or antenna path."
+      },
+      {
+        "id": "P121-D02",
+        "origin_page": 121,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p147 / PDF149, P147-04/06/07",
+        "rationale": "15/1 three selected R leads and two dashed location references, two30 R and separate31/10 attachment corroborate physical context. No total count, actual lead allocation,31/31 rail, other fuse, generator/starter or antenna path."
+      },
+      {
+        "id": "P129-D02",
+        "origin_page": 129,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p147 / PDF149, P147-04/06/07",
+        "rationale": "15/1 three selected R leads and two dashed location references, two30 R and separate31/10 attachment corroborate physical context. No total count, actual lead allocation,31/31 rail, other fuse, generator/starter or antenna path."
+      },
+      {
+        "id": "P131-D05",
+        "origin_page": 131,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p147 / PDF149, P147-04/06/07",
+        "rationale": "15/1 three selected R leads and two dashed location references, two30 R and separate31/10 attachment corroborate physical context. No total count, actual lead allocation,31/31 rail, other fuse, generator/starter or antenna path."
+      },
+      {
+        "id": "P137-D02",
+        "origin_page": 137,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p147 / PDF149, P147-04/06/07",
+        "rationale": "15/1 three selected R leads and two dashed location references, two30 R and separate31/10 attachment corroborate physical context. No total count, actual lead allocation,31/31 rail, other fuse, generator/starter or antenna path."
+      },
+      {
+        "id": "P088-D01",
+        "origin_page": 88,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p147 / PDF149, P147-02/07",
+        "rationale": "X SB and F16/F14 physical positions corroborate X-fed p146 context; no F15 branch or tap2/3, horn/wiper switch states or supply bridge visible."
+      },
+      {
+        "id": "P090-D01",
+        "origin_page": 90,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p147 / PDF149, P147-02/07",
+        "rationale": "X SB and F16/F14 physical positions corroborate X-fed p146 context; no F15 branch or tap2/3, horn/wiper switch states or supply bridge visible."
+      },
+      {
+        "id": "P146-D03",
+        "origin_page": 146,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p147 / PDF149, P147-01/09/10",
+        "rationale": "Combined3/23,3/24 physical control illustration and both mirror assembly/connector locators add physical identification; no numbered switch terminal or Mx/My, neutral, direction or contact timing evidence."
+      },
+      {
+        "id": "P002-D03",
+        "origin_page": 2,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p147 / PDF149, P147-01–10",
+        "rationale": "No shield, EZK, knock sensor or C51/C132 ground termination; mirror physical illustrations only."
+      },
+      {
+        "id": "P014-D02",
+        "origin_page": 14,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p147 / PDF149, P147-01–10",
+        "rationale": "No shield, EZK, knock sensor or C51/C132 ground termination; mirror physical illustrations only."
+      },
+      {
+        "id": "P005-D01",
+        "origin_page": 5,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p147 / PDF149, P147-02",
+        "rationale": "Fuse position highlights only; no installed rating or actual equipment measurement."
+      },
+      {
+        "id": "P009-D05",
+        "origin_page": 9,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p147 / PDF149, P147-03/08",
+        "rationale": "No C1:24,31/6 or rear heater/window C1:10/50/51/53; door mirror connectors only."
+      },
+      {
+        "id": "P009-D06",
+        "origin_page": 9,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p147 / PDF149, P147-03/08",
+        "rationale": "No C1:24,31/6 or rear heater/window C1:10/50/51/53; door mirror connectors only."
+      },
+      {
+        "id": "P056-D03",
+        "origin_page": 56,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p147 / PDF149, P147-01–10",
+        "rationale": "No Canadian lighting or actual lamp/socket market proof."
+      },
+      {
+        "id": "P070-D02",
+        "origin_page": 70,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p147 / PDF149, P147-03/08",
+        "rationale": "C144:8/9/10/11/21 and C143:8/9/11 only; no F5 or door warning C144:1/2, 5/1C:1, C29, seatbelt or B:6/7 evidence."
+      },
+      {
+        "id": "P110-D03",
+        "origin_page": 110,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p147 / PDF149, P147-03/08",
+        "rationale": "C144:8/9/10/11/21 and C143:8/9/11 only; no F5 or door warning C144:1/2, 5/1C:1, C29, seatbelt or B:6/7 evidence."
+      },
+      {
+        "id": "P113-D03",
+        "origin_page": 113,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p147 / PDF149, P147-03/08",
+        "rationale": "C144:8/9/10/11/21 and C143:8/9/11 only; no F5 or door warning C144:1/2, 5/1C:1, C29, seatbelt or B:6/7 evidence."
+      },
+      {
+        "id": "P096-D02",
+        "origin_page": 96,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p147 / PDF149, P147-02/06/07/09",
+        "rationale": "X SB and F14/F16 only; no F10,15I BL-Y/BL-R, heater switch3/8-1/2, dual crimp or lighter series return through31/31; physical15/1/31/10 context not new heater evidence."
+      },
+      {
+        "id": "P103-D02",
+        "origin_page": 103,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p147 / PDF149, P147-02/06/07/09",
+        "rationale": "X SB and F14/F16 only; no F10,15I BL-Y/BL-R, heater switch3/8-1/2, dual crimp or lighter series return through31/31; physical15/1/31/10 context not new heater evidence."
+      },
+      {
+        "id": "P133-D03",
+        "origin_page": 133,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p147 / PDF149, P147-02/06/07/09",
+        "rationale": "X SB and F14/F16 only; no F10,15I BL-Y/BL-R, heater switch3/8-1/2, dual crimp or lighter series return through31/31; physical15/1/31/10 context not new heater evidence."
+      },
+      {
+        "id": "P140-D01",
+        "origin_page": 140,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p147 / PDF149, P147-02/06/07/09",
+        "rationale": "X SB and F14/F16 only; no F10,15I BL-Y/BL-R, heater switch3/8-1/2, dual crimp or lighter series return through31/31; physical15/1/31/10 context not new heater evidence."
+      },
+      {
+        "id": "P141-D02",
+        "origin_page": 141,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p147 / PDF149, P147-02/06/07/09",
+        "rationale": "X SB and F14/F16 only; no F10,15I BL-Y/BL-R, heater switch3/8-1/2, dual crimp or lighter series return through31/31; physical15/1/31/10 context not new heater evidence."
+      },
+      {
+        "id": "P142-D01",
+        "origin_page": 142,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p147 / PDF149, P147-02/06/07/09",
+        "rationale": "X SB and F14/F16 only; no F10,15I BL-Y/BL-R, heater switch3/8-1/2, dual crimp or lighter series return through31/31; physical15/1/31/10 context not new heater evidence."
+      },
+      {
+        "id": "P143-D01",
+        "origin_page": 143,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p147 / PDF149, P147-02/06/07/09",
+        "rationale": "X SB and F14/F16 only; no F10,15I BL-Y/BL-R, heater switch3/8-1/2, dual crimp or lighter series return through31/31; physical15/1/31/10 context not new heater evidence."
+      },
+      {
+        "id": "P145-D01",
+        "origin_page": 145,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p147 / PDF149, P147-02/06/07/09",
+        "rationale": "X SB and F14/F16 only; no F10,15I BL-Y/BL-R, heater switch3/8-1/2, dual crimp or lighter series return through31/31; physical15/1/31/10 context not new heater evidence."
+      },
+      {
+        "id": "P104-D03",
+        "origin_page": 104,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p147 / PDF149, P147-01–10",
+        "rationale": "No warning module, bulb monitor, D:4/K/C:15,7/75,F4/F12/15/9,10/88 or cluster C/D/A/E/11/41; physical ground locator not proof of warning behavior."
+      },
+      {
+        "id": "P108-D03",
+        "origin_page": 108,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p147 / PDF149, P147-01–10",
+        "rationale": "No warning module, bulb monitor, D:4/K/C:15,7/75,F4/F12/15/9,10/88 or cluster C/D/A/E/11/41; physical ground locator not proof of warning behavior."
+      },
+      {
+        "id": "P109-D03",
+        "origin_page": 109,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p147 / PDF149, P147-01–10",
+        "rationale": "No warning module, bulb monitor, D:4/K/C:15,7/75,F4/F12/15/9,10/88 or cluster C/D/A/E/11/41; physical ground locator not proof of warning behavior."
+      },
+      {
+        "id": "P114-D08",
+        "origin_page": 114,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p147 / PDF149, P147-01–10",
+        "rationale": "No warning module, bulb monitor, D:4/K/C:15,7/75,F4/F12/15/9,10/88 or cluster C/D/A/E/11/41; physical ground locator not proof of warning behavior."
+      },
+      {
+        "id": "P121-D01",
+        "origin_page": 121,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p147 / PDF149, P147-01–10",
+        "rationale": "No audio speaker/radio/amplifier socket, antenna/CD wiring, F26/F5, D5 or C98. Mirror connector8/9/11 and C144:10/21 not audio pin mapping; no radio grounding or actual fitment evidence."
+      },
+      {
+        "id": "P122-D02",
+        "origin_page": 122,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p147 / PDF149, P147-01–10",
+        "rationale": "No audio speaker/radio/amplifier socket, antenna/CD wiring, F26/F5, D5 or C98. Mirror connector8/9/11 and C144:10/21 not audio pin mapping; no radio grounding or actual fitment evidence."
+      },
+      {
+        "id": "P123-D01",
+        "origin_page": 123,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p147 / PDF149, P147-01–10",
+        "rationale": "No audio speaker/radio/amplifier socket, antenna/CD wiring, F26/F5, D5 or C98. Mirror connector8/9/11 and C144:10/21 not audio pin mapping; no radio grounding or actual fitment evidence."
+      },
+      {
+        "id": "P123-D03",
+        "origin_page": 123,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p147 / PDF149, P147-01–10",
+        "rationale": "No audio speaker/radio/amplifier socket, antenna/CD wiring, F26/F5, D5 or C98. Mirror connector8/9/11 and C144:10/21 not audio pin mapping; no radio grounding or actual fitment evidence."
+      },
+      {
+        "id": "P124-D02",
+        "origin_page": 124,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p147 / PDF149, P147-01–10",
+        "rationale": "No audio speaker/radio/amplifier socket, antenna/CD wiring, F26/F5, D5 or C98. Mirror connector8/9/11 and C144:10/21 not audio pin mapping; no radio grounding or actual fitment evidence."
+      },
+      {
+        "id": "P124-D04",
+        "origin_page": 124,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p147 / PDF149, P147-01–10",
+        "rationale": "No audio speaker/radio/amplifier socket, antenna/CD wiring, F26/F5, D5 or C98. Mirror connector8/9/11 and C144:10/21 not audio pin mapping; no radio grounding or actual fitment evidence."
+      },
+      {
+        "id": "P125-D03",
+        "origin_page": 125,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p147 / PDF149, P147-01–10",
+        "rationale": "No audio speaker/radio/amplifier socket, antenna/CD wiring, F26/F5, D5 or C98. Mirror connector8/9/11 and C144:10/21 not audio pin mapping; no radio grounding or actual fitment evidence."
+      },
+      {
+        "id": "P125-D05",
+        "origin_page": 125,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p147 / PDF149, P147-01–10",
+        "rationale": "No audio speaker/radio/amplifier socket, antenna/CD wiring, F26/F5, D5 or C98. Mirror connector8/9/11 and C144:10/21 not audio pin mapping; no radio grounding or actual fitment evidence."
+      },
+      {
+        "id": "P126-D03",
+        "origin_page": 126,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p147 / PDF149, P147-01–10",
+        "rationale": "No audio speaker/radio/amplifier socket, antenna/CD wiring, F26/F5, D5 or C98. Mirror connector8/9/11 and C144:10/21 not audio pin mapping; no radio grounding or actual fitment evidence."
+      },
+      {
+        "id": "P126-D04",
+        "origin_page": 126,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p147 / PDF149, P147-01–10",
+        "rationale": "No audio speaker/radio/amplifier socket, antenna/CD wiring, F26/F5, D5 or C98. Mirror connector8/9/11 and C144:10/21 not audio pin mapping; no radio grounding or actual fitment evidence."
+      },
+      {
+        "id": "P127-D05",
+        "origin_page": 127,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p147 / PDF149, P147-01–10",
+        "rationale": "No audio speaker/radio/amplifier socket, antenna/CD wiring, F26/F5, D5 or C98. Mirror connector8/9/11 and C144:10/21 not audio pin mapping; no radio grounding or actual fitment evidence."
+      },
+      {
+        "id": "P128-D02",
+        "origin_page": 128,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p147 / PDF149, P147-01–10",
+        "rationale": "No F12/15R, D:4, M46/AW overdrive2/8,8/1,10/80 or3/42-2; no transmission evidence."
+      },
+      {
+        "id": "P128-D05",
+        "origin_page": 128,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p147 / PDF149, P147-01–10",
+        "rationale": "No F12/15R, D:4, M46/AW overdrive2/8,8/1,10/80 or3/42-2; no transmission evidence."
+      },
+      {
+        "id": "P130-D02",
+        "origin_page": 130,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p147 / PDF149, P147-01–10",
+        "rationale": "No F12/15R, D:4, M46/AW overdrive2/8,8/1,10/80 or3/42-2; no transmission evidence."
+      },
+      {
+        "id": "P131-D04",
+        "origin_page": 131,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p147 / PDF149, P147-01–10",
+        "rationale": "No F12/15R, D:4, M46/AW overdrive2/8,8/1,10/80 or3/42-2; no transmission evidence."
+      },
+      {
+        "id": "P132-D02",
+        "origin_page": 132,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p147 / PDF149, P147-02/06/07",
+        "rationale": "No F9/F10/F2/F4 bridge,15I,2/45,8/36 or ABS F24/F4; physical X and F14/F16 distinct."
+      },
+      {
+        "id": "P132-D03",
+        "origin_page": 132,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p147 / PDF149, P147-02/06/07",
+        "rationale": "No F9/F10/F2/F4 bridge,15I,2/45,8/36 or ABS F24/F4; physical X and F14/F16 distinct."
+      },
+      {
+        "id": "P133-D04",
+        "origin_page": 133,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p147 / PDF149, P147-02/06/07",
+        "rationale": "No F9/F10/F2/F4 bridge,15I,2/45,8/36 or ABS F24/F4; physical X and F14/F16 distinct."
+      },
+      {
+        "id": "P134-D03",
+        "origin_page": 134,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p147 / PDF149, P147-02/06/07",
+        "rationale": "No F9/F10/F2/F4 bridge,15I,2/45,8/36 or ABS F24/F4; physical X and F14/F16 distinct."
+      },
+      {
+        "id": "P138-D02",
+        "origin_page": 138,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p147 / PDF149, P147-03/08–10",
+        "rationale": "No lock relay2/7,F2,C79/C23,3/78 or lock command/motor pins; adjacent switch controls unlabelled, no lock state evidence."
+      },
+      {
+        "id": "P139-D01",
+        "origin_page": 139,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p147 / PDF149, P147-03/08–10",
+        "rationale": "No lock relay2/7,F2,C79/C23,3/78 or lock command/motor pins; adjacent switch controls unlabelled, no lock state evidence."
+      },
+      {
+        "id": "P139-D02",
+        "origin_page": 139,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p147 / PDF149, P147-03/08–10",
+        "rationale": "No lock relay2/7,F2,C79/C23,3/78 or lock command/motor pins; adjacent switch controls unlabelled, no lock state evidence."
+      }
+    ],
+    "review_counts": {
+      "PARTIAL_EVIDENCE": 39,
+      "NO_NEW_EVIDENCE": 43
+    },
+    "origin_pages": [
+      3,
+      5,
+      6,
+      8,
+      18,
+      21,
+      40,
+      46,
+      87,
+      88,
+      90,
+      94,
+      96,
+      105,
+      109,
+      111,
+      117,
+      118,
+      119,
+      120,
+      121,
+      125,
+      126,
+      127,
+      129,
+      131,
+      136,
+      137,
+      138,
+      144,
+      145,
+      146
+    ],
+    "origin_review_commits": [
+      "7a5d89088cf9ee967c9f0f3c6164433fac77df29"
+    ],
+    "review_audit_commit": "5cd0274e07cfcf62607c04dcdb8fa0f08944c590",
+    "ledger_blob": "f91756650449b12a40faeb5a0081ade110b76e44",
+    "ledger_entries": 419,
+    "ledger_reviews": 9350,
+    "new_items": 2,
+    "pending_candidates": []
+  }
 }
