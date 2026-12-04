@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "record_id": "TP3904202-P140-R0",
+  "record_id": "TP3904202-P140-R1",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -709,5 +709,23 @@
     "original_python_140_check": "PASS on pinned bd1b8767c9dd85015868bbcc1519b5844d070d0b",
     "review_audit_commit": "bd1b8767c9dd85015868bbcc1519b5844d070d0b",
     "staged_decisions_commit": "f2770dd09b274226c8b6819af73d099b14c5c6db"
-  }
+  },
+  "deferred_reaudit": [
+    {
+      "id": "P140-D01",
+      "source_page": 141,
+      "source_revision": "TP3904202-P141-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "C5/C89:1 BL,2 R,3/25:1 BL,2 BL-Y,3 SB,4 R,6/15 BL/R/BN agree p140; 31/17 locator separate from31/31 and31/10; F10 position and physical15I BL-Y corroborated. Actual mating face, socket/taps, rating, loaded impedance and p103 conflict remain.",
+      "evidence_locator": "printed p141 / PDF143, P141-01–10"
+    },
+    {
+      "id": "P140-D02",
+      "source_page": 141,
+      "source_revision": "TP3904202-P141-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "Physical6/15 three leads,3/25 rocker and four selected terminal labels, C5/C89 corroborated; no internal changeover, diagonal symbol, position/stop logic, current or safe observation evidence.",
+      "evidence_locator": "printed p141 / PDF143, P141-01/03–05"
+    }
+  ]
 }
