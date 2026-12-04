@@ -236,6 +236,18 @@
     {
       "page": 101,
       "finding": "Physical 2/7/F2 and actuator locator corroboration; contact1/8 conflict not resolved."
+    },
+    {
+      "page": 2,
+      "finding": "Exact deferred p2 legend example, p138 lower captions and red state overlays; document example cross-reference only resolved."
+    },
+    {
+      "page": 74,
+      "finding": "3/78 separate motor and contact terminal groups; motor6 R-W/7 BL-R in p138, contact1/8 unwired; p74 lamp return and p101 contact alias conflict remain."
+    },
+    {
+      "page": 86,
+      "finding": "F2 outlet2 for hazard, p138 9x crop confirms raw printed3 load and1 supply for central lock; no actual socket indexing inferred."
     }
   ],
   "diagnostic_implications": [
@@ -250,8 +262,800 @@
   ],
   "sequential_review_disposition": {
     "base_commit": "56f9a6cc7c0f6d4a779d46775f50dfb548676756",
-    "status": "PENDING_ORIGINAL_GATE_AND_REAUDIT",
+    "status": "REVIEW_DECISIONS_STAGED_ORIGIN_LEDGER_PENDING",
     "canonical_ledger_changed": false,
-    "origin_pages_changed": false
+    "origin_pages_changed": false,
+    "review_counts": {
+      "NO_NEW_EVIDENCE": 91,
+      "RESOLVED_DOCUMENT": 1,
+      "PARTIAL_EVIDENCE": 17
+    },
+    "origin_pages": [
+      2,
+      5,
+      7,
+      8,
+      9,
+      12,
+      18,
+      21,
+      46,
+      74,
+      86,
+      87,
+      100,
+      132
+    ],
+    "review_decisions": [
+      {
+        "id": "P002-D01",
+        "origin_page": 2,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p138 / PDF140, P138-S00–02",
+        "rationale": "State overlays supply/return qualitative evidence, not numeric voltage, pulse duration or current."
+      },
+      {
+        "id": "P002-D02",
+        "origin_page": 2,
+        "outcome": "RESOLVED_DOCUMENT",
+        "evidence_locator": "printed p138 / PDF140, P138-N01–06 and S00–02; p2 example",
+        "rationale": "Deferred document cross-reference to p138 now captured: complete page-local source/return, control switch and actuator branch diagram plus two captioned state overlays. Separate actual topology, relay input ambiguity, physical/electrical approval remain pending under p138-specific items."
+      },
+      {
+        "id": "P002-D03",
+        "origin_page": 2,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p138 / PDF140, P138-N02",
+        "rationale": "Relay return SB and command reference branch are not shield terminations, EZK/power-stage/knock sensor grounding or actual impedance evidence."
+      },
+      {
+        "id": "P003-D01",
+        "origin_page": 3,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p138 / PDF140, P138-N01–06",
+        "rationale": "Schematic rather than physical example on p139; no component placement drawing."
+      },
+      {
+        "id": "P005-D02",
+        "origin_page": 5,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p138 / PDF140, P138-N01",
+        "rationale": "F2 permanent R output to2/7:1, printed upper3/lower1 visible in 9x crop; distinct lock load path, not measured current or actual fuse rating. Other F2 listed loads not pictured; no F2 series relationship with other fuses."
+      },
+      {
+        "id": "P006-D03",
+        "origin_page": 6,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p138 / PDF140, P138-N01–03",
+        "rationale": "No ignition switch or installed equipment/viewing orientation evidence."
+      },
+      {
+        "id": "P007-D01",
+        "origin_page": 7,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p138 / PDF140, P138-N01–03 and S00–02",
+        "rationale": "2/7 six labeled external pins 1/2/3/4/5/9 and document relay output/contact/control topology corroborate slot L function; no actual part number, socket mating face or timing."
+      },
+      {
+        "id": "P008-D01",
+        "origin_page": 8,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p138 / PDF140, P138-N04–06",
+        "rationale": "Document dashed rear branches via C23 to6/8 and directly to3/78, dashed motor-side6/36. Preserve conditional body/option candidates; no installed variant/harness location."
+      },
+      {
+        "id": "P008-D02",
+        "origin_page": 8,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p138 / PDF140, P138-N03–06",
+        "rationale": "Explicit connector cavities, color alternatives and branch topology for central lock; no cable gauge, shielding, physical routing or actual mating face."
+      },
+      {
+        "id": "P009-D01",
+        "origin_page": 9,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p138 / PDF140, P138-N05/06",
+        "rationale": "C1:38 R-W and41 BL-R now explicitly connect rear door and dashed rear closure branches. Document continuity only, actual viewing orientation and fitment unverified."
+      },
+      {
+        "id": "P009-D02",
+        "origin_page": 9,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p138 / PDF140, P138-N05",
+        "rationale": "Only C1:38/41 central lock labels, no evidence for unannotated/dash cavities."
+      },
+      {
+        "id": "P009-D03",
+        "origin_page": 9,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p138 / PDF140, P138-N05",
+        "rationale": "C1 central lock38/41 only, not sender/primer pump9/16/17 or speed sensor11/12."
+      },
+      {
+        "id": "P009-D04",
+        "origin_page": 9,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p138 / PDF140, P138-N05",
+        "rationale": "C1 central lock38/41 only, not sender/primer pump9/16/17 or speed sensor11/12."
+      },
+      {
+        "id": "P009-D05",
+        "origin_page": 9,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p138 / PDF140, P138-N02/05",
+        "rationale": "C1:24/31/6 and speed output absent; central lock31/10 is distinct."
+      },
+      {
+        "id": "P009-D06",
+        "origin_page": 9,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p138 / PDF140, P138-N05",
+        "rationale": "C1:38/41 central lock, not window/heater10/50/51/53."
+      },
+      {
+        "id": "P009-D07",
+        "origin_page": 9,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p138 / PDF140, P138-N05/06",
+        "rationale": "C1:38 R-W unlock and41 BL-R lock connect C150:1/2 to6/7 and dashed C23:1/2→6/8 and3/78:6/7; corroborates listed rear door/tailgate/trunk functions. C1:29/35/36 not depicted; actual variant unverified."
+      },
+      {
+        "id": "P009-D08",
+        "origin_page": 9,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p138 / PDF140, P138-N05/06",
+        "rationale": "C1:38/41 explicit door and dashed rear closure endpoints, different from other pins. No actual voltage/loading or complete C1 endpoint approval."
+      },
+      {
+        "id": "P004-D06",
+        "origin_page": 4,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p138 / PDF140, P138-N05",
+        "rationale": "C3:38/41 lock output pair only, no C2:10/C3:7 RSR, engine ECU or diagnostic/MAF/IAC/HO2S paths."
+      },
+      {
+        "id": "P012-D01",
+        "origin_page": 12,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p138 / PDF140, P138-N05",
+        "rationale": "C3:38/41 lock output pair only, no C2:10/C3:7 RSR, engine ECU or diagnostic/MAF/IAC/HO2S paths."
+      },
+      {
+        "id": "P012-D02",
+        "origin_page": 12,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p138 / PDF140, P138-N05",
+        "rationale": "C3:38/41 lock output pair only, no C2:10/C3:7 RSR, engine ECU or diagnostic/MAF/IAC/HO2S paths."
+      },
+      {
+        "id": "P012-D03",
+        "origin_page": 12,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p138 / PDF140, P138-N05",
+        "rationale": "C3:38/41 not multi-color12/30 or engine/market15/17."
+      },
+      {
+        "id": "P012-D04",
+        "origin_page": 12,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p138 / PDF140, P138-N05",
+        "rationale": "C3:38 R-W/41 BL-R exact source-table matches and explicit C149:1/2→6/6 path. Actual connector face, electrical limits and continuity pending."
+      },
+      {
+        "id": "P012-D05",
+        "origin_page": 12,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p138 / PDF140, P138-N05",
+        "rationale": "C3:38/41 lock output pair only, no C2:10/C3:7 RSR, engine ECU or diagnostic/MAF/IAC/HO2S paths."
+      },
+      {
+        "id": "P014-D02",
+        "origin_page": 14,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p138 / PDF140, P138-N02",
+        "rationale": "Relay return SB and command reference branch are not shield terminations, EZK/power-stage/knock sensor grounding or actual impedance evidence."
+      },
+      {
+        "id": "P018-D01",
+        "origin_page": 18,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p138 / PDF140, P138-N03–05",
+        "rationale": "C144:12 BN-SB(SB),13 GN-SB(GN-W),14 Y-SB(Y-W) and C143/C144:5/6, C149/C150:1/2 corroborate p18 table; C79 side colors and reference input pair new detailed corroboration. No installed orientation or unrelated audio/mirror conflict resolution."
+      },
+      {
+        "id": "P018-D02",
+        "origin_page": 18,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p138 / PDF140, P138-N03–05",
+        "rationale": "Door connector lock cavities12–14/5/6/1/2 separate from window/mirror power and ground; no window/mirror routing evidence."
+      },
+      {
+        "id": "P021-D01",
+        "origin_page": 21,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p138 / PDF140, P138-N02/N04–06 and S00–02",
+        "rationale": "2/7:2 SB→31/31→31/10 carries document central locking common return; p21 lists relay/motor load and LH main pump. No shared individual conductor, measured loaded drop, current or stall causality."
+      },
+      {
+        "id": "P030-D02",
+        "origin_page": 30,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p138 / PDF140, P138-N02/05",
+        "rationale": "C1:24/31/6 and speed output absent; central lock31/10 is distinct."
+      },
+      {
+        "id": "P040-D01",
+        "origin_page": 40,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p138 / PDF140, P138-N01",
+        "rationale": "Battery→15/1 branch for F2 only; no generator B+, starter lugs, gauge or loaded drop."
+      },
+      {
+        "id": "P046-D05",
+        "origin_page": 46,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p138 / PDF140, P138-N01/02 and S00–02",
+        "rationale": "F2 central locking relay and actuator common return via31/31→31/10 add intermittent body-load coupling candidate; no proof same pump/lighting/fan conductor or impedance/causality."
+      },
+      {
+        "id": "P047-D01",
+        "origin_page": 47,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p138 / PDF140, P138-N01–06",
+        "rationale": "Lock relay and C3 lock pins only; no market lighting relay/stalk/socket hardware, Canadian segment audit or actual physical ground mapping."
+      },
+      {
+        "id": "P055-D01",
+        "origin_page": 55,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p138 / PDF140, P138-N01–06",
+        "rationale": "Lock relay and C3 lock pins only; no market lighting relay/stalk/socket hardware, Canadian segment audit or actual physical ground mapping."
+      },
+      {
+        "id": "P056-D03",
+        "origin_page": 56,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p138 / PDF140, P138-N01–06",
+        "rationale": "Lock relay and C3 lock pins only; no market lighting relay/stalk/socket hardware, Canadian segment audit or actual physical ground mapping."
+      },
+      {
+        "id": "P057-D01",
+        "origin_page": 57,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p138 / PDF140, P138-N01–06",
+        "rationale": "Lock relay and C3 lock pins only; no market lighting relay/stalk/socket hardware, Canadian segment audit or actual physical ground mapping."
+      },
+      {
+        "id": "P060-D01",
+        "origin_page": 60,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p138 / PDF140, P138-N05/06",
+        "rationale": "C1 central lock38/41 and dashed rear actuators only; no tail/plate/brake/reverse lamp or D5/towing branch evidence."
+      },
+      {
+        "id": "P061-D01",
+        "origin_page": 61,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p138 / PDF140, P138-N05/06",
+        "rationale": "C1 central lock38/41 and dashed rear actuators only; no tail/plate/brake/reverse lamp or D5/towing branch evidence."
+      },
+      {
+        "id": "P062-D02",
+        "origin_page": 62,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p138 / PDF140, P138-N05/06",
+        "rationale": "C1 central lock38/41 and dashed rear actuators only; no tail/plate/brake/reverse lamp or D5/towing branch evidence."
+      },
+      {
+        "id": "P063-D01",
+        "origin_page": 63,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p138 / PDF140, P138-N05/06",
+        "rationale": "C1 central lock38/41 and dashed rear actuators only; no tail/plate/brake/reverse lamp or D5/towing branch evidence."
+      },
+      {
+        "id": "P066-D02",
+        "origin_page": 66,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p138 / PDF140, P138-N05/06",
+        "rationale": "C1 central lock38/41 and dashed rear actuators only; no tail/plate/brake/reverse lamp or D5/towing branch evidence."
+      },
+      {
+        "id": "P068-D02",
+        "origin_page": 68,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p138 / PDF140, P138-N05/06",
+        "rationale": "C1 central lock38/41 and dashed rear actuators only; no tail/plate/brake/reverse lamp or D5/towing branch evidence."
+      },
+      {
+        "id": "P070-D02",
+        "origin_page": 70,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p138 / PDF140, P138-N03/04",
+        "rationale": "C144 lock pins5/6/12–14 not warning-light1, F5 or cluster feed."
+      },
+      {
+        "id": "P073-D03",
+        "origin_page": 73,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p138 / PDF140, P138-N05",
+        "rationale": "C150 lock pins1/2, not 3/33 door-switch color or contact."
+      },
+      {
+        "id": "P074-D02",
+        "origin_page": 74,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p138 / PDF140, P138-N06/S01/S02",
+        "rationale": "3/78 motor6 R-W and7 BL-R dashed branches explicitly shown; independent contact8/1 present but both externally unwired. Ideal motor polarity reverses with state overlays; no contact wire assignment, latch/selector coupling or 3/35/10/25 evidence; p101 conflict retained."
+      },
+      {
+        "id": "P080-D01",
+        "origin_page": 80,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p138 / PDF140, P138-N05",
+        "rationale": "C1/C3 lock pair distinct from fog lamp hardware, stalk, rear lamp carrier and regional body profile."
+      },
+      {
+        "id": "P081-D02",
+        "origin_page": 81,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p138 / PDF140, P138-N05",
+        "rationale": "C1/C3 lock pair distinct from fog lamp hardware, stalk, rear lamp carrier and regional body profile."
+      },
+      {
+        "id": "P086-D02",
+        "origin_page": 86,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p138 / PDF140, P138-N01; 9x fuse crop",
+        "rationale": "Permanent F2 lower1 R supply and upper3 R output to2/7:1; p86 F2 outlet2 to hazard30 is distinct page-local load tap, not contradiction by orientation. No F6/F9/F10 bridge or actual physical terminal indexing."
+      },
+      {
+        "id": "P087-D02",
+        "origin_page": 87,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p138 / PDF140, P138-N01/02",
+        "rationale": "15/1→F2 R feed, F2 load3/supply1 candidate and31/31→31/10 depicted. No physical rail or socket geometry, actual F9 tap or distribution occupancy."
+      },
+      {
+        "id": "P096-D02",
+        "origin_page": 96,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p138 / PDF140, P138-N02",
+        "rationale": "Central lock2/7 ground path, not cigar lighter9/1 or3/8-1/3/8-2 terminal3."
+      },
+      {
+        "id": "P100-D02",
+        "origin_page": 100,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p138 / PDF140, P138-N02–06/S00–02",
+        "rationale": "Dedicated central locking corroborates p100 2/7 external map, C79 and C144 command and motor branches; adds C144:12 BN-SB(SB) reference, switch3/14 numbered1–3, polarity overlays, dashed6/36 and rear alternatives. 3/78 contact1/8 wire colors absent and input state graphics ambiguous; actual body and dynamics remain unverified."
+      },
+      {
+        "id": "P100-D03",
+        "origin_page": 100,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p138 / PDF140, P138-N01/02",
+        "rationale": "Dedicated F2 load3 R to2/7:1 from 15/1; 2/7:2 SB via31/31→31/10. No F5/F12/D3/15/9 preparation paths, installed socket or loaded drop evidence."
+      },
+      {
+        "id": "P104-D03",
+        "origin_page": 104,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p138 / PDF140, P138-N02",
+        "rationale": "Relay2/7 return only, no7/75 K/C:15,D:4,2/4 or bulb warning path/safe monitor evidence."
+      },
+      {
+        "id": "P105-D02",
+        "origin_page": 105,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p138 / PDF140, P138-N01/02",
+        "rationale": "Schematic common rails already known; no physical15/1 lead population or 2/4:31/1 multiplicity/termination."
+      },
+      {
+        "id": "P108-D03",
+        "origin_page": 108,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p138 / PDF140, P138-N01/02",
+        "rationale": "F2/central lock reference only; no F4/F12/15/9, D:4,S/5, bulb warning or physical fuse/ground panel."
+      },
+      {
+        "id": "P109-D02",
+        "origin_page": 109,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p138 / PDF140, P138-N01/02",
+        "rationale": "F2/central lock reference only; no F4/F12/15/9, D:4,S/5, bulb warning or physical fuse/ground panel."
+      },
+      {
+        "id": "P109-D03",
+        "origin_page": 109,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p138 / PDF140, P138-N01/02",
+        "rationale": "F2/central lock reference only; no F4/F12/15/9, D:4,S/5, bulb warning or physical fuse/ground panel."
+      },
+      {
+        "id": "P110-D03",
+        "origin_page": 110,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p138 / PDF140, P138-N01/02/03",
+        "rationale": "No seat-belt/key-warning circuit B:6/7,C9/C29,3/44,31/9, F9/F10, C1:13/C144:2/C2:35 or physical sockets."
+      },
+      {
+        "id": "P111-D03",
+        "origin_page": 111,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p138 / PDF140, P138-N01/02/03",
+        "rationale": "No seat-belt/key-warning circuit B:6/7,C9/C29,3/44,31/9, F9/F10, C1:13/C144:2/C2:35 or physical sockets."
+      },
+      {
+        "id": "P112-D03",
+        "origin_page": 112,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p138 / PDF140, P138-N01/02/03",
+        "rationale": "No seat-belt/key-warning circuit B:6/7,C9/C29,3/44,31/9, F9/F10, C1:13/C144:2/C2:35 or physical sockets."
+      },
+      {
+        "id": "P113-D01",
+        "origin_page": 113,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p138 / PDF140, P138-N05",
+        "rationale": "C1:38/41 not C1:26 towing or B:7 variant."
+      },
+      {
+        "id": "P113-D03",
+        "origin_page": 113,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p138 / PDF140, P138-N02/03",
+        "rationale": "C144 command pins12–14 and motor5/6 not C144:2, C29 or latch W-SB/31/9 return."
+      },
+      {
+        "id": "P114-D04",
+        "origin_page": 114,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p138 / PDF140, P138-N05",
+        "rationale": "C3 lock38/41 distinct from :24 washer-level or turbo ICM5, C2:16/18/32 absent."
+      },
+      {
+        "id": "P114-D07",
+        "origin_page": 114,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p138 / PDF140, P138-N05",
+        "rationale": "C3 lock38/41 distinct from :24 washer-level or turbo ICM5, C2:16/18/32 absent."
+      },
+      {
+        "id": "P114-D08",
+        "origin_page": 114,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p138 / PDF140, P138-N01/02",
+        "rationale": "No cluster11/41,C:1,D:4,A:2,D:3,D:2/E internals; relay ground only."
+      },
+      {
+        "id": "P115-D03",
+        "origin_page": 115,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p138 / PDF140, P138-N05",
+        "rationale": "C3 lock38/41 distinct from :24 washer-level or turbo ICM5, C2:16/18/32 absent."
+      },
+      {
+        "id": "P116-D03",
+        "origin_page": 116,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p138 / PDF140, P138-N01/05",
+        "rationale": "C1 lock38/41 and15/1 schematic only; no7/33 sealed enclosure, sensor11/12,31/6,5/1,11/41 or physical lead count."
+      },
+      {
+        "id": "P117-D01",
+        "origin_page": 117,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p138 / PDF140, P138-N01/05",
+        "rationale": "C1 lock38/41 and15/1 schematic only; no7/33 sealed enclosure, sensor11/12,31/6,5/1,11/41 or physical lead count."
+      },
+      {
+        "id": "P117-D02",
+        "origin_page": 117,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p138 / PDF140, P138-N01/05",
+        "rationale": "C1 lock38/41 and15/1 schematic only; no7/33 sealed enclosure, sensor11/12,31/6,5/1,11/41 or physical lead count."
+      },
+      {
+        "id": "P119-D02",
+        "origin_page": 119,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p138 / PDF140, P138-N01/02",
+        "rationale": "No2/37:5/87b,D3:4,15/2 or actual physical leads; common ground reference only."
+      },
+      {
+        "id": "P120-D02",
+        "origin_page": 120,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p138 / PDF140, P138-N01–06",
+        "rationale": "No radio/dimmer F26/F14/F5 or speaker cavities3/4, C1:29,D5/C98/C21 or physical distribution leads."
+      },
+      {
+        "id": "P120-D04",
+        "origin_page": 120,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p138 / PDF140, P138-N01–06",
+        "rationale": "No radio/dimmer F26/F14/F5 or speaker cavities3/4, C1:29,D5/C98/C21 or physical distribution leads."
+      },
+      {
+        "id": "P121-D01",
+        "origin_page": 121,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p138 / PDF140, P138-N01–06",
+        "rationale": "No radio/dimmer F26/F14/F5 or speaker cavities3/4, C1:29,D5/C98/C21 or physical distribution leads."
+      },
+      {
+        "id": "P121-D02",
+        "origin_page": 121,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p138 / PDF140, P138-N01–06",
+        "rationale": "No radio/dimmer F26/F14/F5 or speaker cavities3/4, C1:29,D5/C98/C21 or physical distribution leads."
+      },
+      {
+        "id": "P122-D02",
+        "origin_page": 122,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p138 / PDF140, P138-N01–06",
+        "rationale": "No estate audio, RF, C98/C21, D5, speaker pins or radio16/1; door lock pins and15/1 schematic distinct."
+      },
+      {
+        "id": "P122-D03",
+        "origin_page": 122,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p138 / PDF140, P138-N01–06",
+        "rationale": "No estate audio, RF, C98/C21, D5, speaker pins or radio16/1; door lock pins and15/1 schematic distinct."
+      },
+      {
+        "id": "P123-D01",
+        "origin_page": 123,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p138 / PDF140, P138-N01–06",
+        "rationale": "No estate audio, RF, C98/C21, D5, speaker pins or radio16/1; door lock pins and15/1 schematic distinct."
+      },
+      {
+        "id": "P123-D03",
+        "origin_page": 123,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p138 / PDF140, P138-N01–06",
+        "rationale": "No estate audio, RF, C98/C21, D5, speaker pins or radio16/1; door lock pins and15/1 schematic distinct."
+      },
+      {
+        "id": "P124-D02",
+        "origin_page": 124,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p138 / PDF140, P138-N01–06",
+        "rationale": "No integrated audio A/B, RF/dimmer, F26/F14/F16, X, speaker cavities, C3:31/32/35/36, C1:23/29,D5 or31/18; lock circuit does not resolve audio conflicts."
+      },
+      {
+        "id": "P124-D04",
+        "origin_page": 124,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p138 / PDF140, P138-N01–06",
+        "rationale": "No integrated audio A/B, RF/dimmer, F26/F14/F16, X, speaker cavities, C3:31/32/35/36, C1:23/29,D5 or31/18; lock circuit does not resolve audio conflicts."
+      },
+      {
+        "id": "P124-D05",
+        "origin_page": 124,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p138 / PDF140, P138-N01–06",
+        "rationale": "No integrated audio A/B, RF/dimmer, F26/F14/F16, X, speaker cavities, C3:31/32/35/36, C1:23/29,D5 or31/18; lock circuit does not resolve audio conflicts."
+      },
+      {
+        "id": "P125-D01",
+        "origin_page": 125,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p138 / PDF140, P138-N01–06",
+        "rationale": "No integrated audio A/B, RF/dimmer, F26/F14/F16, X, speaker cavities, C3:31/32/35/36, C1:23/29,D5 or31/18; lock circuit does not resolve audio conflicts."
+      },
+      {
+        "id": "P125-D02",
+        "origin_page": 125,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p138 / PDF140, P138-N01–06",
+        "rationale": "No integrated audio A/B, RF/dimmer, F26/F14/F16, X, speaker cavities, C3:31/32/35/36, C1:23/29,D5 or31/18; lock circuit does not resolve audio conflicts."
+      },
+      {
+        "id": "P125-D03",
+        "origin_page": 125,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p138 / PDF140, P138-N01–06",
+        "rationale": "No integrated audio A/B, RF/dimmer, F26/F14/F16, X, speaker cavities, C3:31/32/35/36, C1:23/29,D5 or31/18; lock circuit does not resolve audio conflicts."
+      },
+      {
+        "id": "P125-D04",
+        "origin_page": 125,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p138 / PDF140, P138-N01–06",
+        "rationale": "No integrated audio A/B, RF/dimmer, F26/F14/F16, X, speaker cavities, C3:31/32/35/36, C1:23/29,D5 or31/18; lock circuit does not resolve audio conflicts."
+      },
+      {
+        "id": "P125-D05",
+        "origin_page": 125,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p138 / PDF140, P138-N01–06",
+        "rationale": "No integrated audio A/B, RF/dimmer, F26/F14/F16, X, speaker cavities, C3:31/32/35/36, C1:23/29,D5 or31/18; lock circuit does not resolve audio conflicts."
+      },
+      {
+        "id": "P126-D01",
+        "origin_page": 126,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p138 / PDF140, P138-N01–06",
+        "rationale": "No estate radio A/B, ACC/X, antenna/CD/dimmer, audio speaker groups,31/18/31/11 or D5. C1/C3:38/41 and door lock cavities distinct from unresolved audio/towing pins."
+      },
+      {
+        "id": "P126-D02",
+        "origin_page": 126,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p138 / PDF140, P138-N01–06",
+        "rationale": "No estate radio A/B, ACC/X, antenna/CD/dimmer, audio speaker groups,31/18/31/11 or D5. C1/C3:38/41 and door lock cavities distinct from unresolved audio/towing pins."
+      },
+      {
+        "id": "P126-D03",
+        "origin_page": 126,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p138 / PDF140, P138-N01–06",
+        "rationale": "No estate radio A/B, ACC/X, antenna/CD/dimmer, audio speaker groups,31/18/31/11 or D5. C1/C3:38/41 and door lock cavities distinct from unresolved audio/towing pins."
+      },
+      {
+        "id": "P126-D04",
+        "origin_page": 126,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p138 / PDF140, P138-N01–06",
+        "rationale": "No estate radio A/B, ACC/X, antenna/CD/dimmer, audio speaker groups,31/18/31/11 or D5. C1/C3:38/41 and door lock cavities distinct from unresolved audio/towing pins."
+      },
+      {
+        "id": "P127-D01",
+        "origin_page": 127,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p138 / PDF140, P138-N01–06",
+        "rationale": "No estate radio A/B, ACC/X, antenna/CD/dimmer, audio speaker groups,31/18/31/11 or D5. C1/C3:38/41 and door lock cavities distinct from unresolved audio/towing pins."
+      },
+      {
+        "id": "P127-D02",
+        "origin_page": 127,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p138 / PDF140, P138-N01–06",
+        "rationale": "No estate radio A/B, ACC/X, antenna/CD/dimmer, audio speaker groups,31/18/31/11 or D5. C1/C3:38/41 and door lock cavities distinct from unresolved audio/towing pins."
+      },
+      {
+        "id": "P127-D03",
+        "origin_page": 127,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p138 / PDF140, P138-N01–06",
+        "rationale": "No estate radio A/B, ACC/X, antenna/CD/dimmer, audio speaker groups,31/18/31/11 or D5. C1/C3:38/41 and door lock cavities distinct from unresolved audio/towing pins."
+      },
+      {
+        "id": "P127-D04",
+        "origin_page": 127,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p138 / PDF140, P138-N01–06",
+        "rationale": "No estate radio A/B, ACC/X, antenna/CD/dimmer, audio speaker groups,31/18/31/11 or D5. C1/C3:38/41 and door lock cavities distinct from unresolved audio/towing pins."
+      },
+      {
+        "id": "P127-D05",
+        "origin_page": 127,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p138 / PDF140, P138-N01–06",
+        "rationale": "No estate radio A/B, ACC/X, antenna/CD/dimmer, audio speaker groups,31/18/31/11 or D5. C1/C3:38/41 and door lock cavities distinct from unresolved audio/towing pins."
+      },
+      {
+        "id": "P128-D02",
+        "origin_page": 128,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p138 / PDF140, P138-N01–06",
+        "rationale": "No M46/AW2/8, F12,15R,D:4,8/1,10/80 or actual gear state/relay geometry. 15/1 and central ground schematic not physical lead population; BN-SB switch reference is not AW solenoid BN."
+      },
+      {
+        "id": "P128-D05",
+        "origin_page": 128,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p138 / PDF140, P138-N01–06",
+        "rationale": "No M46/AW2/8, F12,15R,D:4,8/1,10/80 or actual gear state/relay geometry. 15/1 and central ground schematic not physical lead population; BN-SB switch reference is not AW solenoid BN."
+      },
+      {
+        "id": "P129-D02",
+        "origin_page": 129,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p138 / PDF140, P138-N01–06",
+        "rationale": "No M46/AW2/8, F12,15R,D:4,8/1,10/80 or actual gear state/relay geometry. 15/1 and central ground schematic not physical lead population; BN-SB switch reference is not AW solenoid BN."
+      },
+      {
+        "id": "P130-D02",
+        "origin_page": 130,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p138 / PDF140, P138-N01–06",
+        "rationale": "No M46/AW2/8, F12,15R,D:4,8/1,10/80 or actual gear state/relay geometry. 15/1 and central ground schematic not physical lead population; BN-SB switch reference is not AW solenoid BN."
+      },
+      {
+        "id": "P131-D04",
+        "origin_page": 131,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p138 / PDF140, P138-N01–06",
+        "rationale": "No M46/AW2/8, F12,15R,D:4,8/1,10/80 or actual gear state/relay geometry. 15/1 and central ground schematic not physical lead population; BN-SB switch reference is not AW solenoid BN."
+      },
+      {
+        "id": "P131-D05",
+        "origin_page": 131,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p138 / PDF140, P138-N01–06",
+        "rationale": "No M46/AW2/8, F12,15R,D:4,8/1,10/80 or actual gear state/relay geometry. 15/1 and central ground schematic not physical lead population; BN-SB switch reference is not AW solenoid BN."
+      },
+      {
+        "id": "P132-D02",
+        "origin_page": 132,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p138 / PDF140, P138-N01",
+        "rationale": "F2 separate permanent path and candidate load3/supply1; p132 F4 brake supply shared bridge not depicted and no F9/F10 or15I evidence. Distinguish F2 multiple outlet numbers; actual socket unresolved."
+      },
+      {
+        "id": "P132-D03",
+        "origin_page": 132,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p138 / PDF140, P138-N02",
+        "rationale": "No2/45 diode/coil or8/36 shift lock; 31/31→31/10 lock return alone not interlock evidence."
+      },
+      {
+        "id": "P133-D03",
+        "origin_page": 133,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p138 / PDF140, P138-N01/02",
+        "rationale": "No3/1:15I color or physical15/1 population/F4/F9 positions,2/45/8/36 actual shift-lock evidence."
+      },
+      {
+        "id": "P133-D04",
+        "origin_page": 133,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p138 / PDF140, P138-N01/02",
+        "rationale": "No3/1:15I color or physical15/1 population/F4/F9 positions,2/45/8/36 actual shift-lock evidence."
+      },
+      {
+        "id": "P134-D03",
+        "origin_page": 134,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p138 / PDF140, P138-N01/02",
+        "rationale": "No ABS4/16,8/15,F24/F4 or hydraulic ground; F2 central lock branch distinct."
+      },
+      {
+        "id": "P135-D03",
+        "origin_page": 135,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p138 / PDF140, P138-N01/02",
+        "rationale": "No ABS4/16,8/15,F24/F4 or hydraulic ground; F2 central lock branch distinct."
+      },
+      {
+        "id": "P136-D02",
+        "origin_page": 136,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p138 / PDF140, P138-N03–06",
+        "rationale": "Lock command/motor pins12–14/5/6/1/2 are distinct from window15–23/5–7, C3:50/51 and C84–C87. No resolution of C86 or physical mating face."
+      },
+      {
+        "id": "P136-D03",
+        "origin_page": 136,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p138 / PDF140, P138-S00–02",
+        "rationale": "Central lock output polarity reversal is a different circuit; not master/local window contact state,3/22 or actual motor/ground measurements."
+      },
+      {
+        "id": "P137-D01",
+        "origin_page": 137,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p138 / PDF140, P138-N03–06",
+        "rationale": "Lock command/motor pins12–14/5/6/1/2 are distinct from window15–23/5–7, C3:50/51 and C84–C87. No resolution of C86 or physical mating face."
+      },
+      {
+        "id": "P137-D02",
+        "origin_page": 137,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p138 / PDF140, P138-N01/02",
+        "rationale": "F2 and2/7 lock schematic, no2/6, F8/F9, physical distribution or actual rail geometry/impedance."
+      }
+    ],
+    "checkpoint_validation": {
+      "checkout_commit": "092393cfd85c1bfe6c970bf7c65e500afa4ee0",
+      "gate_blob": "bd6662a6b9981314161321bb96382b3c562e2af2",
+      "ledger_blob": "cc276319d5991506cfded9a9609c099b511f617b",
+      "p138_candidate_count_js": 109
+    }
   }
 }
