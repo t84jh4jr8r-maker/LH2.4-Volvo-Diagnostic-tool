@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "record_id": "TP3904202-P152-R0",
+  "record_id": "TP3904202-P152-R1",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -1075,5 +1075,23 @@
     "ledger_reviews": 9798,
     "new_items": 2,
     "pending_candidates": []
-  }
+  },
+  "deferred_reaudit": [
+    {
+      "id": "P152-D01",
+      "source_page": 153,
+      "source_revision": "TP3904202-P153-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "Physical 3/1 X SB/two30 R, F3/F15 locators, 15/2 rail, 15/1 three selected R leads, C157 and C39 selected colors, 31/9 attachment and 3/26 housing corroborate p152. No numbered socket taps, actual STOP/relay logic, timing, measured supply/return or 3/27 installation.",
+      "evidence_locator": "printed p153 / PDF155, P153-01–06/08/11/C02/C03"
+    },
+    {
+      "id": "P152-D02",
+      "source_page": 153,
+      "source_revision": "TP3904202-P153-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "C157 dashed Y branch depiction, C39:1 R-SB/2 OR/3 SB, C41 six selected leads and C42 both ends agree p152; 6/16–19 locators and 3/26 housing corroborate direct profile. No C40/3/27 panel, fitted mating faces, exact dashed termination, motor polarity/current or memory-seat diagnostic path proof.",
+      "evidence_locator": "printed p153 / PDF155, P153-05/07–11/C01"
+    }
+  ]
 }
