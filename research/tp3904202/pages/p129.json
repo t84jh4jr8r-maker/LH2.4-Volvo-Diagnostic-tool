@@ -15,11 +15,83 @@
   "status": {
     "image": "CONFIRMED",
     "scope": "M46_OVERDRIVE_PHYSICAL_ILLUSTRATIONS_B230_COMPARISON",
-    "page_capture_closed": false,
-    "page_audit_complete": false,
+    "page_capture_closed": true,
+    "page_audit_complete": true,
     "topology_approved": false,
     "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
-    "audit_limit": "Verified original, whole 3x and four 7x regions; physical illustration not actual fitted hardware. Pending canonical ledger, origin revision and original gate."
+    "audit_limit": "Original unchanged Python gate and immutable history/origin verification passed on pinned snapshot; 97 dispositions and 46 linked findings across 31 actual origin pages. Historical revision candidates and open captures remain; independent exhaustive topology, actual fitment, electrical, bench and vehicle verification unapproved.",
+    "final_source_gate": {
+      "source_revision": "TP3904202-P129-R0",
+      "checkout_commit": "96da6c099effa13add2651ab4abafcdba6d1c1e5",
+      "ledger_blob": "bf69661e8aa1a81b3add0f23811716057502f8c2",
+      "gate_blob": "bd6662a6b9981314161321bb96382b3c562e2af2",
+      "pending_reviews": 0,
+      "workflow_run_id": 47272664747,
+      "job_id": 144838778929,
+      "review_counts": {
+        "NO_NEW_EVIDENCE": 51,
+        "PARTIAL_EVIDENCE": 46
+      },
+      "new_items": 4,
+      "prior_revision_regression": {
+        "scope": "Historical source revision candidate debt, not electrical faults",
+        "total_all_pages": 5996,
+        "pages_with_candidates": 104
+      },
+      "historical_open_capture_pages": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        24,
+        26,
+        27,
+        34,
+        36,
+        38,
+        39,
+        44,
+        45,
+        46,
+        48,
+        50,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69
+      ]
+    }
   },
   "topic": "M 46 Overdrive — physical illustrations",
   "source_locator": "Original SHA verified, 173 pages; printed129/PDF131/fitz130, whole 3x, four 7x crops covering all panels.",
@@ -270,789 +342,58 @@
   ],
   "sequential_review_disposition": {
     "base_commit": "a4a89d73d3e7e4987facb5cbfcf4eafe52f2adff",
-    "ledger_blob": "6f5407ba863269a2f85a9e150ecc9ed28341b47a",
-    "canonical_ledger_changed": false,
-    "origin_pages_changed": false,
-    "original_python_129_check": "PENDING",
-    "pending_candidate_ids": [
-      "P001-D02",
-      "P002-D03",
-      "P004-D05",
-      "P005-D01",
-      "P005-D02",
-      "P006-D01",
-      "P006-D03",
-      "P007-D01",
-      "P007-D02",
-      "P007-D06",
-      "P008-D01",
-      "P008-D02",
-      "P009-D05",
-      "P010-D01",
-      "P004-D06",
-      "P011-D01",
-      "P011-D02",
-      "P011-D03",
-      "P011-D04",
-      "P011-D05",
-      "P011-D06",
-      "P014-D02",
-      "P021-D01",
-      "P022-D01",
-      "P022-D04",
-      "P024-D01",
-      "P028-D08",
-      "P030-D04",
-      "P031-D01",
-      "P034-D06",
-      "P035-D02",
-      "P036-D03",
-      "P036-D04",
-      "P040-D01",
-      "P041-D01",
-      "P042-D01",
-      "P042-D02",
-      "P043-D01",
-      "P046-D05",
-      "P047-D01",
-      "P055-D01",
-      "P056-D03",
-      "P057-D01",
-      "P068-D01",
-      "P068-D02",
-      "P069-D01",
-      "P068-D04",
-      "P080-D01",
-      "P087-D02",
-      "P096-D02",
-      "P098-D02",
-      "P100-D03",
-      "P102-D03",
-      "P103-D02",
-      "P103-D03",
-      "P104-D03",
-      "P105-D01",
-      "P105-D02",
-      "P108-D03",
-      "P109-D02",
-      "P109-D03",
-      "P110-D03",
-      "P111-D03",
-      "P112-D03",
-      "P113-D03",
-      "P114-D01",
-      "P114-D02",
-      "P114-D03",
-      "P114-D04",
-      "P114-D05",
-      "P114-D06",
-      "P114-D07",
-      "P114-D08",
-      "P115-D01",
-      "P115-D02",
-      "P115-D03",
-      "P115-D05",
-      "P116-D02",
-      "P116-D04",
-      "P117-D02",
-      "P119-D02",
-      "P120-D02",
-      "P121-D02",
-      "P123-D01",
-      "P124-D02",
-      "P124-D03",
-      "P125-D02",
-      "P125-D03",
-      "P126-D01",
-      "P126-D04",
-      "P126-D05",
-      "P127-D03",
-      "P128-D01",
-      "P128-D02",
-      "P128-D03",
-      "P128-D04",
-      "P128-D05"
+    "ledger_blob": "bf69661e8aa1a81b3add0f23811716057502f8c2",
+    "canonical_ledger_changed": true,
+    "origin_pages_changed": true,
+    "original_python_129_check": "PASS on pinned 96da6c099effa13add2651ab4abafcdba6d1c1e5",
+    "pending_candidate_ids": [],
+    "ledger_entries": 363,
+    "ledger_reviews": 7273,
+    "source_revision": "TP3904202-P129-R0",
+    "pending_candidates": [],
+    "review_counts": {
+      "NO_NEW_EVIDENCE": 51,
+      "PARTIAL_EVIDENCE": 46
+    },
+    "new_items": 4,
+    "origin_review_commits": [
+      "47bce8427ecf03a1fa311a7606a6101be0f1e522",
+      "ea36624b49e6f00465a5e1a8ea20d6ad79cc93e3",
+      "641a6f3d36d2f56d59feedfb3d66f0c84a3c0f1b"
     ],
-    "pending_review_plan": [
-      {
-        "id": "P001-D02",
-        "origin_page": 1,
-        "outcome": "NO_NEW_EVIDENCE",
-        "evidence_locator": "printed p129 P129-K",
-        "rationale": "Sedan drawing and M46 selected physical panels do not establish fitted Korean market or target AW harness, model options or market selection."
-      },
-      {
-        "id": "P002-D03",
-        "origin_page": 2,
-        "outcome": "NO_NEW_EVIDENCE",
-        "evidence_locator": "printed p129 P129-B,E,H,J",
-        "rationale": "Ground locations and actuator SB ground symbol only; no shield termination or C51/C132/EZK ground detail."
-      },
-      {
-        "id": "P004-D05",
-        "origin_page": 4,
-        "outcome": "NO_NEW_EVIDENCE",
-        "evidence_locator": "printed p129 P129-A–K",
-        "rationale": "Physical location and selected leads only; not source image for p4/p22/p24/p28 independent executable segment inventory. Red leaders not conductors."
-      },
-      {
-        "id": "P005-D01",
-        "origin_page": 5,
-        "outcome": "NO_NEW_EVIDENCE",
-        "evidence_locator": "printed p129 P129-B",
-        "rationale": "F12 physical locator and labels1/4, no fuse ampere marking or installed equipment proof."
-      },
-      {
-        "id": "P005-D02",
-        "origin_page": 5,
-        "outcome": "PARTIAL_EVIDENCE",
-        "evidence_locator": "printed p129 P129-B",
-        "rationale": "F12 selected physical labels1 BL-R and4 BL-R corroborate p128 M46 path; p68 outlet3 and p102 outlet2 remain distinct. No F13/F11/15/9 continuity, other fuse taps, installed rating or loaded drop verified."
-      },
-      {
-        "id": "P006-D01",
-        "origin_page": 6,
-        "outcome": "PARTIAL_EVIDENCE",
-        "evidence_locator": "printed p129 P129-C",
-        "rationale": "Two 30 R and literal15/R BL-R physical labels corroborate the M46 ignition supply; no15I or X, contact matrix, resistance or crank thresholds measured."
-      },
-      {
-        "id": "P006-D03",
-        "origin_page": 6,
-        "outcome": "PARTIAL_EVIDENCE",
-        "evidence_locator": "printed p129 P129-B,C",
-        "rationale": "Physical ignition switch and relay/fuse illustrations identify selected positions; no actual part number or fitted socket orientation."
-      },
-      {
-        "id": "P007-D01",
-        "origin_page": 7,
-        "outcome": "PARTIAL_EVIDENCE",
-        "evidence_locator": "printed p129 P129-B,D,E",
-        "rationale": "Physical 2/8 relay location and six aliases including dual BL,BL-R at1/15, 2/31 SB,3/87 Y,4/86 BN,8/85 BL-SB,9/87b Y-GR corroborate p128 M46. Switch shapes documented; no AW interchange, latch timing, internal contacts, suppression, rating or actual fitment."
-      },
-      {
-        "id": "P007-D02",
-        "origin_page": 7,
-        "outcome": "PARTIAL_EVIDENCE",
-        "evidence_locator": "printed p129 P129-B,D,E",
-        "rationale": "Physical 2/8 relay location and six aliases including dual BL,BL-R at1/15, 2/31 SB,3/87 Y,4/86 BN,8/85 BL-SB,9/87b Y-GR corroborate p128 M46. Switch shapes documented; no AW interchange, latch timing, internal contacts, suppression, rating or actual fitment."
-      },
-      {
-        "id": "P007-D06",
-        "origin_page": 7,
-        "outcome": "PARTIAL_EVIDENCE",
-        "evidence_locator": "printed p129 P129-B,D,E",
-        "rationale": "Physical 2/8 relay location and six aliases including dual BL,BL-R at1/15, 2/31 SB,3/87 Y,4/86 BN,8/85 BL-SB,9/87b Y-GR corroborate p128 M46. Switch shapes documented; no AW interchange, latch timing, internal contacts, suppression, rating or actual fitment."
-      },
-      {
-        "id": "P008-D01",
-        "origin_page": 8,
-        "outcome": "NO_NEW_EVIDENCE",
-        "evidence_locator": "printed p129 P129-K",
-        "rationale": "Sedan drawing and M46 selected physical panels do not establish fitted Korean market or target AW harness, model options or market selection."
-      },
-      {
-        "id": "P008-D02",
-        "origin_page": 8,
-        "outcome": "PARTIAL_EVIDENCE",
-        "evidence_locator": "printed p129 P129-F,G,I",
-        "rationale": "Selected keyed C166/C113/C15 housings and lead entry depiction provide document-level connector shape and colors; no actual gauge, shield or cable routing."
-      },
-      {
-        "id": "P009-D05",
-        "origin_page": 9,
-        "outcome": "NO_NEW_EVIDENCE",
-        "evidence_locator": "printed p129 P129-F,G,I",
-        "rationale": "No C1:24 or C2:10/C3:7, only M46 selected C166/C113/C15 leads."
-      },
-      {
-        "id": "P010-D01",
-        "origin_page": 10,
-        "outcome": "NO_NEW_EVIDENCE",
-        "evidence_locator": "printed p129 P129-A,F,G,I",
-        "rationale": "C2 and C117 are not illustrated; no new physical evidence for p128 dashed C2:25 Y-GR or prior LH A2, ECT, EZK feed, tach or other pin conflicts. No C2 alias or fitted orientation inferred."
-      },
-      {
-        "id": "P004-D06",
-        "origin_page": 4,
-        "outcome": "NO_NEW_EVIDENCE",
-        "evidence_locator": "printed p129 P129-F,G,I",
-        "rationale": "No C1:24 or C2:10/C3:7, only M46 selected C166/C113/C15 leads."
-      },
-      {
-        "id": "P011-D01",
-        "origin_page": 11,
-        "outcome": "NO_NEW_EVIDENCE",
-        "evidence_locator": "printed p129 P129-A,F,G,I",
-        "rationale": "C2 and C117 are not illustrated; no new physical evidence for p128 dashed C2:25 Y-GR or prior LH A2, ECT, EZK feed, tach or other pin conflicts. No C2 alias or fitted orientation inferred."
-      },
-      {
-        "id": "P011-D02",
-        "origin_page": 11,
-        "outcome": "NO_NEW_EVIDENCE",
-        "evidence_locator": "printed p129 P129-A,F,G,I",
-        "rationale": "C2 and C117 are not illustrated; no new physical evidence for p128 dashed C2:25 Y-GR or prior LH A2, ECT, EZK feed, tach or other pin conflicts. No C2 alias or fitted orientation inferred."
-      },
-      {
-        "id": "P011-D03",
-        "origin_page": 11,
-        "outcome": "NO_NEW_EVIDENCE",
-        "evidence_locator": "printed p129 P129-A,F,G,I",
-        "rationale": "C2 and C117 are not illustrated; no new physical evidence for p128 dashed C2:25 Y-GR or prior LH A2, ECT, EZK feed, tach or other pin conflicts. No C2 alias or fitted orientation inferred."
-      },
-      {
-        "id": "P011-D04",
-        "origin_page": 11,
-        "outcome": "NO_NEW_EVIDENCE",
-        "evidence_locator": "printed p129 P129-A,F,G,I",
-        "rationale": "C2 and C117 are not illustrated; no new physical evidence for p128 dashed C2:25 Y-GR or prior LH A2, ECT, EZK feed, tach or other pin conflicts. No C2 alias or fitted orientation inferred."
-      },
-      {
-        "id": "P011-D05",
-        "origin_page": 11,
-        "outcome": "NO_NEW_EVIDENCE",
-        "evidence_locator": "printed p129 P129-A,F,G,I",
-        "rationale": "C2 and C117 are not illustrated; no new physical evidence for p128 dashed C2:25 Y-GR or prior LH A2, ECT, EZK feed, tach or other pin conflicts. No C2 alias or fitted orientation inferred."
-      },
-      {
-        "id": "P011-D06",
-        "origin_page": 11,
-        "outcome": "NO_NEW_EVIDENCE",
-        "evidence_locator": "printed p129 P129-A,F,G,I",
-        "rationale": "C2 and C117 are not illustrated; no new physical evidence for p128 dashed C2:25 Y-GR or prior LH A2, ECT, EZK feed, tach or other pin conflicts. No C2 alias or fitted orientation inferred."
-      },
-      {
-        "id": "P014-D02",
-        "origin_page": 14,
-        "outcome": "NO_NEW_EVIDENCE",
-        "evidence_locator": "printed p129 P129-B,E,H,J",
-        "rationale": "Ground locations and actuator SB ground symbol only; no shield termination or C51/C132/EZK ground detail."
-      },
-      {
-        "id": "P021-D01",
-        "origin_page": 21,
-        "outcome": "PARTIAL_EVIDENCE",
-        "evidence_locator": "printed p129 P129-A,B,J,K",
-        "rationale": "Separate physical31/31 strip and31/10 multi-lead attachment; clusterD:3 BN and 2/8:2/31 SB shown at separate locations. 15/1 three R leads selected. No individual return continuity, common impedance or load correlation; no other fuse or switch topology."
-      },
-      {
-        "id": "P022-D01",
-        "origin_page": 22,
-        "outcome": "NO_NEW_EVIDENCE",
-        "evidence_locator": "printed p129 P129-A–K",
-        "rationale": "Physical location and selected leads only; not source image for p4/p22/p24/p28 independent executable segment inventory. Red leaders not conductors."
-      },
-      {
-        "id": "P022-D04",
-        "origin_page": 22,
-        "outcome": "PARTIAL_EVIDENCE",
-        "evidence_locator": "printed p129 P129-B",
-        "rationale": "F12 selected physical labels1 BL-R and4 BL-R corroborate p128 M46 path; p68 outlet3 and p102 outlet2 remain distinct. No F13/F11/15/9 continuity, other fuse taps, installed rating or loaded drop verified."
-      },
-      {
-        "id": "P024-D01",
-        "origin_page": 24,
-        "outcome": "NO_NEW_EVIDENCE",
-        "evidence_locator": "printed p129 P129-A–K",
-        "rationale": "Physical location and selected leads only; not source image for p4/p22/p24/p28 independent executable segment inventory. Red leaders not conductors."
-      },
-      {
-        "id": "P028-D08",
-        "origin_page": 28,
-        "outcome": "NO_NEW_EVIDENCE",
-        "evidence_locator": "printed p129 P129-A–K",
-        "rationale": "Physical location and selected leads only; not source image for p4/p22/p24/p28 independent executable segment inventory. Red leaders not conductors."
-      },
-      {
-        "id": "P030-D04",
-        "origin_page": 30,
-        "outcome": "NO_NEW_EVIDENCE",
-        "evidence_locator": "printed p129 P129-F,I",
-        "rationale": "C166 pins3/4 are M46 selected leads, not stalk switch3/4; no cruise/stalk contact evidence."
-      },
-      {
-        "id": "P031-D01",
-        "origin_page": 31,
-        "outcome": "PARTIAL_EVIDENCE",
-        "evidence_locator": "printed p129 P129-F,G,I",
-        "rationale": "C166 physical wire-entry illustration with1 BN,2 BL,3 Y,4 BL-SB, C113:1 BN/2 BL, C15:1 Y/2 BL-SB. M46-specific evidence, not cruise or AW fitment; actual mating face and continuity unknown."
-      },
-      {
-        "id": "P034-D06",
-        "origin_page": 34,
-        "outcome": "NO_NEW_EVIDENCE",
-        "evidence_locator": "printed p129 P129-A,F,G,I",
-        "rationale": "C2 and C117 are not illustrated; no new physical evidence for p128 dashed C2:25 Y-GR or prior LH A2, ECT, EZK feed, tach or other pin conflicts. No C2 alias or fitted orientation inferred."
-      },
-      {
-        "id": "P035-D02",
-        "origin_page": 35,
-        "outcome": "NO_NEW_EVIDENCE",
-        "evidence_locator": "printed p129 P129-A,F,G,I",
-        "rationale": "C2 and C117 are not illustrated; no new physical evidence for p128 dashed C2:25 Y-GR or prior LH A2, ECT, EZK feed, tach or other pin conflicts. No C2 alias or fitted orientation inferred."
-      },
-      {
-        "id": "P036-D03",
-        "origin_page": 36,
-        "outcome": "NO_NEW_EVIDENCE",
-        "evidence_locator": "printed p129 P129-A,F,G,I",
-        "rationale": "C2 and C117 are not illustrated; no new physical evidence for p128 dashed C2:25 Y-GR or prior LH A2, ECT, EZK feed, tach or other pin conflicts. No C2 alias or fitted orientation inferred."
-      },
-      {
-        "id": "P036-D04",
-        "origin_page": 36,
-        "outcome": "NO_NEW_EVIDENCE",
-        "evidence_locator": "printed p129 P129-A,F,G,I",
-        "rationale": "C2 and C117 are not illustrated; no new physical evidence for p128 dashed C2:25 Y-GR or prior LH A2, ECT, EZK feed, tach or other pin conflicts. No C2 alias or fitted orientation inferred."
-      },
-      {
-        "id": "P040-D01",
-        "origin_page": 40,
-        "outcome": "PARTIAL_EVIDENCE",
-        "evidence_locator": "printed p129 P129-B,K",
-        "rationale": "15/1 housing and three unindexed R leads, separate dashed car locator; supports selective distribution illustration only. No alternator/antenna branch, physical rail/socket mapping, actual total conductor count or drop."
-      },
-      {
-        "id": "P041-D01",
-        "origin_page": 41,
-        "outcome": "NO_NEW_EVIDENCE",
-        "evidence_locator": "printed p129 P129-A,F,G,I",
-        "rationale": "C2 and C117 are not illustrated; no new physical evidence for p128 dashed C2:25 Y-GR or prior LH A2, ECT, EZK feed, tach or other pin conflicts. No C2 alias or fitted orientation inferred."
-      },
-      {
-        "id": "P042-D01",
-        "origin_page": 42,
-        "outcome": "PARTIAL_EVIDENCE",
-        "evidence_locator": "printed p129 P129-F,G,I",
-        "rationale": "M46 physical C166:1–4 labels agree p128; no AW3/40, C166:5/6 start route, LH30, P/N state matrix or fitted AW part evidence. Distinguish shared housing from function."
-      },
-      {
-        "id": "P042-D02",
-        "origin_page": 42,
-        "outcome": "PARTIAL_EVIDENCE",
-        "evidence_locator": "printed p129 P129-F,G,I",
-        "rationale": "M46 physical C166:1–4 labels agree p128; no AW3/40, C166:5/6 start route, LH30, P/N state matrix or fitted AW part evidence. Distinguish shared housing from function."
-      },
-      {
-        "id": "P043-D01",
-        "origin_page": 43,
-        "outcome": "PARTIAL_EVIDENCE",
-        "evidence_locator": "printed p129 P129-F,G,I",
-        "rationale": "M46 physical C166:1–4 labels agree p128; no AW3/40, C166:5/6 start route, LH30, P/N state matrix or fitted AW part evidence. Distinguish shared housing from function."
-      },
-      {
-        "id": "P046-D05",
-        "origin_page": 46,
-        "outcome": "PARTIAL_EVIDENCE",
-        "evidence_locator": "printed p129 P129-A,B,J,K",
-        "rationale": "Separate physical31/31 strip and31/10 multi-lead attachment; clusterD:3 BN and 2/8:2/31 SB shown at separate locations. 15/1 three R leads selected. No individual return continuity, common impedance or load correlation; no other fuse or switch topology."
-      },
-      {
-        "id": "P047-D01",
-        "origin_page": 47,
-        "outcome": "NO_NEW_EVIDENCE",
-        "evidence_locator": "printed p129 P129-B,J",
-        "rationale": "Physical M46 relay and central ground only; no lighting/foglamp-specific relay, connector or market variant."
-      },
-      {
-        "id": "P055-D01",
-        "origin_page": 55,
-        "outcome": "NO_NEW_EVIDENCE",
-        "evidence_locator": "printed p129 P129-B,J",
-        "rationale": "Physical M46 relay and central ground only; no lighting/foglamp-specific relay, connector or market variant."
-      },
-      {
-        "id": "P056-D03",
-        "origin_page": 56,
-        "outcome": "NO_NEW_EVIDENCE",
-        "evidence_locator": "printed p129 P129-B,J",
-        "rationale": "Physical M46 relay and central ground only; no lighting/foglamp-specific relay, connector or market variant."
-      },
-      {
-        "id": "P057-D01",
-        "origin_page": 57,
-        "outcome": "NO_NEW_EVIDENCE",
-        "evidence_locator": "printed p129 P129-B,J",
-        "rationale": "Physical M46 relay and central ground only; no lighting/foglamp-specific relay, connector or market variant."
-      },
-      {
-        "id": "P068-D01",
-        "origin_page": 68,
-        "outcome": "PARTIAL_EVIDENCE",
-        "evidence_locator": "printed p129 P129-F,I",
-        "rationale": "M46 C166:1–4 (3 Y,4 BL-SB) and C15:1 Y/2 BL-SB selected physical leads; p68 reverse pins7/8 and C15:3/4 not shown, not vacant. AW p132/p133 start/shift-lock cavity conflict remains; no substitution."
-      },
-      {
-        "id": "P068-D02",
-        "origin_page": 68,
-        "outcome": "PARTIAL_EVIDENCE",
-        "evidence_locator": "printed p129 P129-B",
-        "rationale": "F12 selected physical labels1 BL-R and4 BL-R corroborate p128 M46 path; p68 outlet3 and p102 outlet2 remain distinct. No F13/F11/15/9 continuity, other fuse taps, installed rating or loaded drop verified."
-      },
-      {
-        "id": "P069-D01",
-        "origin_page": 69,
-        "outcome": "PARTIAL_EVIDENCE",
-        "evidence_locator": "printed p129 P129-F,I",
-        "rationale": "M46 C166:1–4 (3 Y,4 BL-SB) and C15:1 Y/2 BL-SB selected physical leads; p68 reverse pins7/8 and C15:3/4 not shown, not vacant. AW p132/p133 start/shift-lock cavity conflict remains; no substitution."
-      },
-      {
-        "id": "P068-D04",
-        "origin_page": 68,
-        "outcome": "PARTIAL_EVIDENCE",
-        "evidence_locator": "printed p129 P129-F,I",
-        "rationale": "M46 C166:1–4 (3 Y,4 BL-SB) and C15:1 Y/2 BL-SB selected physical leads; p68 reverse pins7/8 and C15:3/4 not shown, not vacant. AW p132/p133 start/shift-lock cavity conflict remains; no substitution."
-      },
-      {
-        "id": "P080-D01",
-        "origin_page": 80,
-        "outcome": "NO_NEW_EVIDENCE",
-        "evidence_locator": "printed p129 P129-B,J",
-        "rationale": "Physical M46 relay and central ground only; no lighting/foglamp-specific relay, connector or market variant."
-      },
-      {
-        "id": "P087-D02",
-        "origin_page": 87,
-        "outcome": "PARTIAL_EVIDENCE",
-        "evidence_locator": "printed p129 P129-B,K",
-        "rationale": "15/1 housing and three unindexed R leads, separate dashed car locator; supports selective distribution illustration only. No alternator/antenna branch, physical rail/socket mapping, actual total conductor count or drop."
-      },
-      {
-        "id": "P096-D02",
-        "origin_page": 96,
-        "outcome": "PARTIAL_EVIDENCE",
-        "evidence_locator": "printed p129 P129-A,B,J,K",
-        "rationale": "Separate physical31/31 strip and31/10 multi-lead attachment; clusterD:3 BN and 2/8:2/31 SB shown at separate locations. 15/1 three R leads selected. No individual return continuity, common impedance or load correlation; no other fuse or switch topology."
-      },
-      {
-        "id": "P098-D02",
-        "origin_page": 98,
-        "outcome": "PARTIAL_EVIDENCE",
-        "evidence_locator": "printed p129 P129-B",
-        "rationale": "F12 selected physical labels1 BL-R and4 BL-R corroborate p128 M46 path; p68 outlet3 and p102 outlet2 remain distinct. No F13/F11/15/9 continuity, other fuse taps, installed rating or loaded drop verified."
-      },
-      {
-        "id": "P100-D03",
-        "origin_page": 100,
-        "outcome": "PARTIAL_EVIDENCE",
-        "evidence_locator": "printed p129 P129-B",
-        "rationale": "F12 selected physical labels1 BL-R and4 BL-R corroborate p128 M46 path; p68 outlet3 and p102 outlet2 remain distinct. No F13/F11/15/9 continuity, other fuse taps, installed rating or loaded drop verified."
-      },
-      {
-        "id": "P102-D03",
-        "origin_page": 102,
-        "outcome": "PARTIAL_EVIDENCE",
-        "evidence_locator": "printed p129 P129-B",
-        "rationale": "F12 selected physical labels1 BL-R and4 BL-R corroborate p128 M46 path; p68 outlet3 and p102 outlet2 remain distinct. No F13/F11/15/9 continuity, other fuse taps, installed rating or loaded drop verified."
-      },
-      {
-        "id": "P103-D02",
-        "origin_page": 103,
-        "outcome": "PARTIAL_EVIDENCE",
-        "evidence_locator": "printed p129 P129-C",
-        "rationale": "Two 30 R and literal15/R BL-R physical labels corroborate the M46 ignition supply; no15I or X, contact matrix, resistance or crank thresholds measured."
-      },
-      {
-        "id": "P103-D03",
-        "origin_page": 103,
-        "outcome": "PARTIAL_EVIDENCE",
-        "evidence_locator": "printed p129 P129-B",
-        "rationale": "F12 selected physical labels1 BL-R and4 BL-R corroborate p128 M46 path; p68 outlet3 and p102 outlet2 remain distinct. No F13/F11/15/9 continuity, other fuse taps, installed rating or loaded drop verified."
-      },
-      {
-        "id": "P104-D03",
-        "origin_page": 104,
-        "outcome": "PARTIAL_EVIDENCE",
-        "evidence_locator": "printed p129 P129-A,B,J,K",
-        "rationale": "Separate physical31/31 strip and31/10 multi-lead attachment; clusterD:3 BN and 2/8:2/31 SB shown at separate locations. 15/1 three R leads selected. No individual return continuity, common impedance or load correlation; no other fuse or switch topology."
-      },
-      {
-        "id": "P105-D01",
-        "origin_page": 105,
-        "outcome": "PARTIAL_EVIDENCE",
-        "evidence_locator": "printed p129 P129-A",
-        "rationale": "Rear 5/1 manual bulb holder10/80, L:1 Y-GR and D:3 BN separate marked lead positions; no 7/75, D:4/C:15 or actual PCB/cluster fitment."
-      },
-      {
-        "id": "P105-D02",
-        "origin_page": 105,
-        "outcome": "PARTIAL_EVIDENCE",
-        "evidence_locator": "printed p129 P129-A,B,J,K",
-        "rationale": "Separate physical31/31 strip and31/10 multi-lead attachment; clusterD:3 BN and 2/8:2/31 SB shown at separate locations. 15/1 three R leads selected. No individual return continuity, common impedance or load correlation; no other fuse or switch topology."
-      },
-      {
-        "id": "P108-D03",
-        "origin_page": 108,
-        "outcome": "PARTIAL_EVIDENCE",
-        "evidence_locator": "printed p129 P129-B",
-        "rationale": "F12 selected physical labels1 BL-R and4 BL-R corroborate p128 M46 path; p68 outlet3 and p102 outlet2 remain distinct. No F13/F11/15/9 continuity, other fuse taps, installed rating or loaded drop verified."
-      },
-      {
-        "id": "P109-D02",
-        "origin_page": 109,
-        "outcome": "PARTIAL_EVIDENCE",
-        "evidence_locator": "printed p129 P129-B",
-        "rationale": "F12 selected physical labels1 BL-R and4 BL-R corroborate p128 M46 path; p68 outlet3 and p102 outlet2 remain distinct. No F13/F11/15/9 continuity, other fuse taps, installed rating or loaded drop verified."
-      },
-      {
-        "id": "P109-D03",
-        "origin_page": 109,
-        "outcome": "NO_NEW_EVIDENCE",
-        "evidence_locator": "printed p129 P129-A,J",
-        "rationale": "Manual10/80 and physical ground31/10 only, no 10/88, belt, door latch, C29 or specific fault-state evidence."
-      },
-      {
-        "id": "P110-D03",
-        "origin_page": 110,
-        "outcome": "NO_NEW_EVIDENCE",
-        "evidence_locator": "printed p129 P129-A,J",
-        "rationale": "Manual10/80 and physical ground31/10 only, no 10/88, belt, door latch, C29 or specific fault-state evidence."
-      },
-      {
-        "id": "P111-D03",
-        "origin_page": 111,
-        "outcome": "PARTIAL_EVIDENCE",
-        "evidence_locator": "printed p129 P129-A,B,J,K",
-        "rationale": "Separate physical31/31 strip and31/10 multi-lead attachment; clusterD:3 BN and 2/8:2/31 SB shown at separate locations. 15/1 three R leads selected. No individual return continuity, common impedance or load correlation; no other fuse or switch topology."
-      },
-      {
-        "id": "P112-D03",
-        "origin_page": 112,
-        "outcome": "PARTIAL_EVIDENCE",
-        "evidence_locator": "printed p129 P129-A,B,J,K",
-        "rationale": "Separate physical31/31 strip and31/10 multi-lead attachment; clusterD:3 BN and 2/8:2/31 SB shown at separate locations. 15/1 three R leads selected. No individual return continuity, common impedance or load correlation; no other fuse or switch topology."
-      },
-      {
-        "id": "P113-D03",
-        "origin_page": 113,
-        "outcome": "NO_NEW_EVIDENCE",
-        "evidence_locator": "printed p129 P129-A,J",
-        "rationale": "Manual10/80 and physical ground31/10 only, no 10/88, belt, door latch, C29 or specific fault-state evidence."
-      },
-      {
-        "id": "P114-D01",
-        "origin_page": 114,
-        "outcome": "NO_NEW_EVIDENCE",
-        "evidence_locator": "printed p129 P129-A,F,G,I",
-        "rationale": "Selected L:1/D:3 manual lamp and transmission connectors only; no E, C:12,7/7, sender, speed, tach, D2 passive, D4 feed, diode test bus, oil, washer or C2/C3 data."
-      },
-      {
-        "id": "P114-D02",
-        "origin_page": 114,
-        "outcome": "PARTIAL_EVIDENCE",
-        "evidence_locator": "printed p129 P129-A,H",
-        "rationale": "Manual10/80 highlighted holder and L:1 Y-GR/D:3 BN physical labels corroborate p128; separate from automatic10/79. 8/1 Y and SB with ground symbol shown; no actual optical state, lamp test rail, loaded behavior or observer interference test."
-      },
-      {
-        "id": "P114-D03",
-        "origin_page": 114,
-        "outcome": "NO_NEW_EVIDENCE",
-        "evidence_locator": "printed p129 P129-A,F,G,I",
-        "rationale": "Selected L:1/D:3 manual lamp and transmission connectors only; no E, C:12,7/7, sender, speed, tach, D2 passive, D4 feed, diode test bus, oil, washer or C2/C3 data."
-      },
-      {
-        "id": "P114-D04",
-        "origin_page": 114,
-        "outcome": "NO_NEW_EVIDENCE",
-        "evidence_locator": "printed p129 P129-A,F,G,I",
-        "rationale": "Selected L:1/D:3 manual lamp and transmission connectors only; no E, C:12,7/7, sender, speed, tach, D2 passive, D4 feed, diode test bus, oil, washer or C2/C3 data."
-      },
-      {
-        "id": "P114-D05",
-        "origin_page": 114,
-        "outcome": "PARTIAL_EVIDENCE",
-        "evidence_locator": "printed p129 P129-A,H",
-        "rationale": "Manual10/80 highlighted holder and L:1 Y-GR/D:3 BN physical labels corroborate p128; separate from automatic10/79. 8/1 Y and SB with ground symbol shown; no actual optical state, lamp test rail, loaded behavior or observer interference test."
-      },
-      {
-        "id": "P114-D06",
-        "origin_page": 114,
-        "outcome": "NO_NEW_EVIDENCE",
-        "evidence_locator": "printed p129 P129-A,F,G,I",
-        "rationale": "Selected L:1/D:3 manual lamp and transmission connectors only; no E, C:12,7/7, sender, speed, tach, D2 passive, D4 feed, diode test bus, oil, washer or C2/C3 data."
-      },
-      {
-        "id": "P114-D07",
-        "origin_page": 114,
-        "outcome": "NO_NEW_EVIDENCE",
-        "evidence_locator": "printed p129 P129-A,F,G,I",
-        "rationale": "Selected L:1/D:3 manual lamp and transmission connectors only; no E, C:12,7/7, sender, speed, tach, D2 passive, D4 feed, diode test bus, oil, washer or C2/C3 data."
-      },
-      {
-        "id": "P114-D08",
-        "origin_page": 114,
-        "outcome": "PARTIAL_EVIDENCE",
-        "evidence_locator": "printed p129 P129-A,B,J,K",
-        "rationale": "Separate physical31/31 strip and31/10 multi-lead attachment; clusterD:3 BN and 2/8:2/31 SB shown at separate locations. 15/1 three R leads selected. No individual return continuity, common impedance or load correlation; no other fuse or switch topology."
-      },
-      {
-        "id": "P115-D01",
-        "origin_page": 115,
-        "outcome": "PARTIAL_EVIDENCE",
-        "evidence_locator": "printed p129 P129-A",
-        "rationale": "Rear cluster physical D:3 BN and L:1 Y-GR selected; no D1/D2/D4/E or actual mating orientation/PCB/reference impedance evidence."
-      },
-      {
-        "id": "P115-D02",
-        "origin_page": 115,
-        "outcome": "PARTIAL_EVIDENCE",
-        "evidence_locator": "printed p129 P129-A",
-        "rationale": "Rear cluster physical D:3 BN and L:1 Y-GR selected; no D1/D2/D4/E or actual mating orientation/PCB/reference impedance evidence."
-      },
-      {
-        "id": "P115-D03",
-        "origin_page": 115,
-        "outcome": "NO_NEW_EVIDENCE",
-        "evidence_locator": "printed p129 P129-A,F,G,I",
-        "rationale": "Selected L:1/D:3 manual lamp and transmission connectors only; no E, C:12,7/7, sender, speed, tach, D2 passive, D4 feed, diode test bus, oil, washer or C2/C3 data."
-      },
-      {
-        "id": "P115-D05",
-        "origin_page": 115,
-        "outcome": "PARTIAL_EVIDENCE",
-        "evidence_locator": "printed p129 P129-A,H",
-        "rationale": "Manual10/80 highlighted holder and L:1 Y-GR/D:3 BN physical labels corroborate p128; separate from automatic10/79. 8/1 Y and SB with ground symbol shown; no actual optical state, lamp test rail, loaded behavior or observer interference test."
-      },
-      {
-        "id": "P116-D02",
-        "origin_page": 116,
-        "outcome": "NO_NEW_EVIDENCE",
-        "evidence_locator": "printed p129 P129-A,F,G,I",
-        "rationale": "Selected L:1/D:3 manual lamp and transmission connectors only; no E, C:12,7/7, sender, speed, tach, D2 passive, D4 feed, diode test bus, oil, washer or C2/C3 data."
-      },
-      {
-        "id": "P116-D04",
-        "origin_page": 116,
-        "outcome": "NO_NEW_EVIDENCE",
-        "evidence_locator": "printed p129 P129-A,F,G,I",
-        "rationale": "Selected L:1/D:3 manual lamp and transmission connectors only; no E, C:12,7/7, sender, speed, tach, D2 passive, D4 feed, diode test bus, oil, washer or C2/C3 data."
-      },
-      {
-        "id": "P117-D02",
-        "origin_page": 117,
-        "outcome": "PARTIAL_EVIDENCE",
-        "evidence_locator": "printed p129 P129-A,K",
-        "rationale": "Rear cluster L:1/D:3 physical leads and 15/1 three selected R, no C1,31/6 or11/41 rating or actual fitted orientation."
-      },
-      {
-        "id": "P119-D02",
-        "origin_page": 119,
-        "outcome": "PARTIAL_EVIDENCE",
-        "evidence_locator": "printed p129 P129-A,B,J,K",
-        "rationale": "Separate physical31/31 strip and31/10 multi-lead attachment; clusterD:3 BN and 2/8:2/31 SB shown at separate locations. 15/1 three R leads selected. No individual return continuity, common impedance or load correlation; no other fuse or switch topology."
-      },
-      {
-        "id": "P120-D02",
-        "origin_page": 120,
-        "outcome": "NO_NEW_EVIDENCE",
-        "evidence_locator": "printed p129 P129-A,B,C,J,K",
-        "rationale": "Physical M46 F12 and ignition30/15/R, central distribution and ground only; no X, radio ACC/fuse14/16/26, antenna, rheostat, radio A/B,31/18 or radio-specific circuit."
-      },
-      {
-        "id": "P121-D02",
-        "origin_page": 121,
-        "outcome": "PARTIAL_EVIDENCE",
-        "evidence_locator": "printed p129 P129-B,K",
-        "rationale": "15/1 housing and three unindexed R leads, separate dashed car locator; supports selective distribution illustration only. No alternator/antenna branch, physical rail/socket mapping, actual total conductor count or drop."
-      },
-      {
-        "id": "P123-D01",
-        "origin_page": 123,
-        "outcome": "NO_NEW_EVIDENCE",
-        "evidence_locator": "printed p129 P129-A,B,C,J,K",
-        "rationale": "Physical M46 F12 and ignition30/15/R, central distribution and ground only; no X, radio ACC/fuse14/16/26, antenna, rheostat, radio A/B,31/18 or radio-specific circuit."
-      },
-      {
-        "id": "P124-D02",
-        "origin_page": 124,
-        "outcome": "NO_NEW_EVIDENCE",
-        "evidence_locator": "printed p129 P129-A,B,C,J,K",
-        "rationale": "Physical M46 F12 and ignition30/15/R, central distribution and ground only; no X, radio ACC/fuse14/16/26, antenna, rheostat, radio A/B,31/18 or radio-specific circuit."
-      },
-      {
-        "id": "P124-D03",
-        "origin_page": 124,
-        "outcome": "NO_NEW_EVIDENCE",
-        "evidence_locator": "printed p129 P129-A,B,C,J,K",
-        "rationale": "Physical M46 F12 and ignition30/15/R, central distribution and ground only; no X, radio ACC/fuse14/16/26, antenna, rheostat, radio A/B,31/18 or radio-specific circuit."
-      },
-      {
-        "id": "P125-D02",
-        "origin_page": 125,
-        "outcome": "NO_NEW_EVIDENCE",
-        "evidence_locator": "printed p129 P129-A,B,C,J,K",
-        "rationale": "Physical M46 F12 and ignition30/15/R, central distribution and ground only; no X, radio ACC/fuse14/16/26, antenna, rheostat, radio A/B,31/18 or radio-specific circuit."
-      },
-      {
-        "id": "P125-D03",
-        "origin_page": 125,
-        "outcome": "NO_NEW_EVIDENCE",
-        "evidence_locator": "printed p129 P129-A,B,C,J,K",
-        "rationale": "Physical M46 F12 and ignition30/15/R, central distribution and ground only; no X, radio ACC/fuse14/16/26, antenna, rheostat, radio A/B,31/18 or radio-specific circuit."
-      },
-      {
-        "id": "P126-D01",
-        "origin_page": 126,
-        "outcome": "NO_NEW_EVIDENCE",
-        "evidence_locator": "printed p129 P129-A,B,C,J,K",
-        "rationale": "Physical M46 F12 and ignition30/15/R, central distribution and ground only; no X, radio ACC/fuse14/16/26, antenna, rheostat, radio A/B,31/18 or radio-specific circuit."
-      },
-      {
-        "id": "P126-D04",
-        "origin_page": 126,
-        "outcome": "NO_NEW_EVIDENCE",
-        "evidence_locator": "printed p129 P129-A,B,C,J,K",
-        "rationale": "Physical M46 F12 and ignition30/15/R, central distribution and ground only; no X, radio ACC/fuse14/16/26, antenna, rheostat, radio A/B,31/18 or radio-specific circuit."
-      },
-      {
-        "id": "P126-D05",
-        "origin_page": 126,
-        "outcome": "NO_NEW_EVIDENCE",
-        "evidence_locator": "printed p129 P129-A,B,C,J,K",
-        "rationale": "Physical M46 F12 and ignition30/15/R, central distribution and ground only; no X, radio ACC/fuse14/16/26, antenna, rheostat, radio A/B,31/18 or radio-specific circuit."
-      },
-      {
-        "id": "P127-D03",
-        "origin_page": 127,
-        "outcome": "NO_NEW_EVIDENCE",
-        "evidence_locator": "printed p129 P129-A,B,C,J,K",
-        "rationale": "Physical M46 F12 and ignition30/15/R, central distribution and ground only; no X, radio ACC/fuse14/16/26, antenna, rheostat, radio A/B,31/18 or radio-specific circuit."
-      },
-      {
-        "id": "P128-D01",
-        "origin_page": 128,
-        "outcome": "PARTIAL_EVIDENCE",
-        "evidence_locator": "printed p129 P129-B,D,E",
-        "rationale": "All six aliases including dual 1/15 BL and BL-R, selected relay location and request/interlock shapes corroborate p128; actual part/socket, latch, timings, rating and AW comparison pending."
-      },
-      {
-        "id": "P128-D02",
-        "origin_page": 128,
-        "outcome": "PARTIAL_EVIDENCE",
-        "evidence_locator": "printed p129 P129-B,C,J,K",
-        "rationale": "F12:1/4 BL-R selected physical labels; literal15/R BL-R and two30 R, 15/1 three R, 31/31 and31/10 physically identified. No other fuse taps, actual rails, drop, rating or continuity."
-      },
-      {
-        "id": "P128-D03",
-        "origin_page": 128,
-        "outcome": "NO_NEW_EVIDENCE",
-        "evidence_locator": "printed p129 P129-A,F,G,I",
-        "rationale": "C2 and C117 are not illustrated; no new physical evidence for p128 dashed C2:25 Y-GR or prior LH A2, ECT, EZK feed, tach or other pin conflicts. No C2 alias or fitted orientation inferred."
-      },
-      {
-        "id": "P128-D04",
-        "origin_page": 128,
-        "outcome": "PARTIAL_EVIDENCE",
-        "evidence_locator": "printed p129 P129-D,E,F,G,I",
-        "rationale": "C166:1 BN/2 BL/3 Y/4 BL-SB, C113:1 BN/2 BL, C15:1 Y/2 BL-SB and selected switch leads match p128 corresponding sides. GN/GR other side not shown; no mating-face, actual cavity occupancy or contact/adjustment proof."
-      },
-      {
-        "id": "P128-D05",
-        "origin_page": 128,
-        "outcome": "PARTIAL_EVIDENCE",
-        "evidence_locator": "printed p129 P129-A,B,E,H,J",
-        "rationale": "10/80 selected rear holder, L:1 Y-GR, D:3 BN, actuator8/1 Y and SB ground symbol, one-lead threaded interlock3/42-1 and central grounds corroborated. 31/28 not explicitly labelled here; no electrical rating, body continuity, hydraulic engagement or observer safety proof."
-      }
-    ]
+    "origin_pages": [
+      5,
+      6,
+      7,
+      8,
+      21,
+      22,
+      31,
+      40,
+      42,
+      43,
+      46,
+      68,
+      69,
+      87,
+      96,
+      98,
+      100,
+      102,
+      103,
+      104,
+      105,
+      108,
+      109,
+      111,
+      112,
+      114,
+      115,
+      117,
+      119,
+      121,
+      128
+    ],
+    "review_audit_commit": "96da6c099effa13add2651ab4abafcdba6d1c1e5"
   }
 }
