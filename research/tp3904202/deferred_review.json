@@ -4912,6 +4912,14 @@
           "evidence_locator": "printed p133 P133-01,05,06,08",
           "rationale": "F4 and F9 are highlighted separately on central assembly, and 2/45 relay, 3/9 switch, 3/1:15I BL-Y shown. Corroborates p132 shift-lock fuse associations physically, not rated current, socket taps or all other load associations.",
           "origin_review_commit": "d0345c5604be9edf8a4614f2125b61b35949e234"
+        },
+        {
+          "source_page": 134,
+          "source_revision": "TP3904202-P134-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "P134-N02: 11/1 and11/24 share drawn 15I BL-Y feed; F24 outlet BL-GN to ABS4/16:1. 11/2 and11/4 share permanent R feed; F4 GN-Y through C7:2/3/9/C7:1 to brake signal branch. Rating, socket terminal numerals, physical rail and current not established.",
+          "evidence_locator": "printed p134 / PDF136, P134-N02",
+          "origin_review_commit": "d3ab9bad8f10976bd10644974fb938e91ffb6674"
         }
       ]
     },
@@ -11499,6 +11507,14 @@
           "evidence_locator": "printed p130 S130-04",
           "rationale": "19/3 E unnumbered optional VO-W to2/8:6/G adds conditioned output destination, not raw C1:11/12 sensor pair, E count/orientation, C12 cluster cavity, waveform or calibrated speed. No raw/conditioned merge.",
           "origin_review_commit": "d5ecc2a5ee66417c9edca5ecb8d916969a9f4a4c"
+        },
+        {
+          "source_page": 134,
+          "source_revision": "TP3904202-P134-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "P134-N04: C1:12 GN-W fans out to 5/1D:1 and C155:6→ABS4/16:7; C1:11 BN-W fans out to 5/1D:2 and C155:5→ABS4/16:9. Sensor-side connector1 BN/BN-W and2 GN-W/GN-W. Confirms shared raw pair in source; waveform, polarity, actual continuity and safe loading not established.",
+          "evidence_locator": "printed p134 / PDF136, P134-N04",
+          "origin_review_commit": "19e0cc3701c3309f7719a042dd87a20cc89e7ad5"
         }
       ],
       "thematic_cross_audits": [
@@ -14023,6 +14039,14 @@
           "rationale": "C1:22 R-SB vs p126 GN-GR and p9 dash,23 GN-R vs dash,26 R-SB vs p9 W,31 Y-W vs BN-OR,32 W vs dash. Physical view without proven mating orientation, no automatic aliases/vacancy or probe approval.",
           "evidence_locator": "printed p127 panel J; p9/p126",
           "origin_review_commit": "31a4ec3146546085636a9d58c52058179f62eeb9"
+        },
+        {
+          "source_page": 134,
+          "source_revision": "TP3904202-P134-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "P134-N04 adds C1:11/12 ABS endpoint via C155:5/6 and shared instrument D1/D2; no other C1 cavities or electrical limits.",
+          "evidence_locator": "printed p134 / PDF136, P134-N04 adds C1",
+          "origin_review_commit": "19e0cc3701c3309f7719a042dd87a20cc89e7ad5"
         }
       ]
     },
@@ -23179,6 +23203,14 @@
           "evidence_locator": "printed p133 P133-03,05,06,09",
           "rationale": "C7 physical 1 Y-BN,2 GN-Y,5 P,7 W,8 BL-GN; p19 relay-side7 BN/8 BN-W and p132 side transitions reconcile at document level; 6 not labelled here, so bridge not independently shown. C139 2 W/4 SB and relay 1–4 labels corroborate p132. Actual fitment, continuity and brake/clutch timing unverified.",
           "origin_review_commit": "797db34944b4c47263ce9349a5942cebce13e796"
+        },
+        {
+          "source_page": 134,
+          "source_revision": "TP3904202-P134-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "P134-N02: C7:2 GN-Y from permanent F4 and :1 Y-BN after 3/9 branches to 7/75:9 and C155:4→4/16:25. Independent source corroborates brake ABS path previously dashed on p132; C7 5/6/7/8, clutch, shift lock timing and fitment remain separate.",
+          "evidence_locator": "printed p134 / PDF136, P134-N02",
+          "origin_review_commit": "56bf48fa29d21fbd04c626001aa7cf23a64b4688"
         }
       ]
     },
@@ -23913,6 +23945,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p131 P131-I",
           "rationale": "No C1:24,31/6 or front31/1/31/2 parenthetical variant; central ground locations only."
+        },
+        {
+          "source_page": 134,
+          "source_revision": "TP3904202-P134-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "P134-N07: 8/15:13 SB terminates at raw combined ground label 31/1,31/2. Does not select actual lug, prove both simultaneously connected or determine fan/RSR variant or impedance.",
+          "evidence_locator": "printed p134 / PDF136, P134-N07",
+          "origin_review_commit": "759e5703cedb48372ab55d98a31cc959ef1b25b4"
         }
       ]
     },
@@ -24038,6 +24078,14 @@
           "evidence_locator": "p117 bottom center and C1",
           "rationale": "31/6 ring terminal shown at lower body/door-aperture region; C1:24 BN-GR and A:2 BN-GR physical corroboration, no ABS merge or loaded impedance.",
           "origin_review_commit": "97a7972577c011fa06c7745907147d94b6c10009"
+        },
+        {
+          "source_page": 134,
+          "source_revision": "TP3904202-P134-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "P134-N07: both ABS4/16:20 and34 SB join at depicted junction→31/6. Shared sensor 7/33 pair is not assigned chassis ground. Actual loaded impedance or cluster/cruise shared conductor remains unverified.",
+          "evidence_locator": "printed p134 / PDF136, P134-N07",
+          "origin_review_commit": "759e5703cedb48372ab55d98a31cc959ef1b25b4"
         }
       ],
       "thematic_cross_audits": [
@@ -32288,6 +32336,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p133 P133-02,08",
           "rationale": "Selective distribution R leads and ignition30, no generator B+, starter terminal30, cable gauge or loaded voltage drop; selective count recorded P087-D02."
+        },
+        {
+          "source_page": 134,
+          "source_revision": "TP3904202-P134-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "P134-N01 adds separate battery R branch feeding 8/15:6/10; 15/1 separate battery supply. Does not alter p40 B+ starter/alternator path or establish cable rating, fuse link or loaded drop.",
+          "evidence_locator": "printed p134 / PDF136, P134-N01 adds separate battery R branch feeding 8/15",
+          "origin_review_commit": "7e733300fd3f9da051ce602bb5c019ce33f91e6b"
         }
       ]
     },
@@ -32362,6 +32418,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p132 S132-02,03",
           "rationale": "Only C2:1/43/44 and C51:5 drawn; no original disputed ECU/ECT/OBD/tach/D+/oil/washer/diagnostic/alternator terminals or profile-specific electrical measurements; no pin equivalence inferred."
+        },
+        {
+          "source_page": 134,
+          "source_revision": "TP3904202-P134-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "P134-N08: D+ R via C51:4 and C2:22 to cluster C:16, with new junction R→C155:3 R/P→ABS4/16:15. D:4 BL-R→15R. Simplified 10/87 symbol does not settle p41 BL conflict, internal diode or regulator behavior.",
+          "evidence_locator": "printed p134 / PDF136, P134-N08",
+          "origin_review_commit": "7e733300fd3f9da051ce602bb5c019ce33f91e6b"
         }
       ],
       "thematic_cross_audits": [
@@ -32458,7 +32522,16 @@
       ],
       "requirement": "Use B230-specific source and independent physical/electrical evidence; no live connection or threshold approval.",
       "status": "OPEN",
-      "reviews": []
+      "reviews": [
+        {
+          "source_page": 134,
+          "source_revision": "TP3904202-P134-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "P134-N08 confirms another load/sense branch on D+ through C155:3 to ABS4/16:15. Separate from B+; actual input loading and charging/fault correlation not measured.",
+          "evidence_locator": "printed p134 / PDF136, P134-N08 confirms another load/sense branch on D+ through C155",
+          "origin_review_commit": "7e733300fd3f9da051ce602bb5c019ce33f91e6b"
+        }
+      ]
     },
     {
       "id": "P040-D06",
@@ -46911,6 +46984,14 @@
           "evidence_locator": "printed p133 P133-01,03,05,06,09",
           "rationale": "Physical F4/F9, C7 1/2 and 3/9 GN-Y/Y-BN, relay and C139/solenoid corroborate p132 AW brake circuit; no measured switching sequence/current or proof of cruise actuation.",
           "origin_review_commit": "cd5aad57eef3689314f0a59642c2c264745fecc4"
+        },
+        {
+          "source_page": 134,
+          "source_revision": "TP3904202-P134-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "P134-N02 confirms permanent F4 GN-Y→C7:2→3/9→C7:1 Y-BN→7/75:9 and C155:4→ABS4/16:25. ABS input is a distinct consumer. No contact timing, cruise disengagement or actual brake current established.",
+          "evidence_locator": "printed p134 / PDF136, P134-N02 confirms permanent F4 GN-Y→C7",
+          "origin_review_commit": "9d13fec99fdd07f2be4b1b40653f9bde1b8a6191"
         }
       ]
     },
@@ -47215,6 +47296,14 @@
           "evidence_locator": "printed p132 S132-01,03",
           "rationale": "Permanent F2/F4 upper supply bridge, F4:2→C7:2 GN-Y→3/9→C7:1 Y-BN→7/75:9 plus2/45 contact1 and optional module branch. No rear brake winding/output assignment, 5/S profile, towing/extra lamp fitment, current or actual observer fault proof.",
           "origin_review_commit": "6b0cb7fc3adff63a90bd8fb024c0df7290c95b57"
+        },
+        {
+          "source_page": 134,
+          "source_revision": "TP3904202-P134-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "P134-N02 confirms 7/75:9 Y-BN input-side branch shared with ABS brake signal; outputs10/11, additional lamp branch, D5 and windings not drawn.",
+          "evidence_locator": "printed p134 / PDF136, P134-N02 confirms 7/75",
+          "origin_review_commit": "9d13fec99fdd07f2be4b1b40653f9bde1b8a6191"
         }
       ]
     },
@@ -71218,6 +71307,121 @@
         "8/36"
       ],
       "requirement": "Verify actual fuse ratings and socket geometry, ground attachment/voltage drop, switch adjustment and solenoid electrical/physical behavior; no forced actuation.",
+      "status": "PARTIAL",
+      "reviews": []
+    },
+    {
+      "id": "P134-D01",
+      "origin_page": 134,
+      "issue": "Shared rear 7/33 sensor pair and 7/31/32 shield geometry, fitted sensor/connector and observer loading",
+      "trigger_pages": [
+        135
+      ],
+      "external_triggers": [
+        "EXACT_FITTED_PART_DOCUMENT",
+        "BENCH",
+        "VEHICLE"
+      ],
+      "watch_terms": [
+        "7/33",
+        "7/31",
+        "7/32",
+        "C155",
+        "4/16"
+      ],
+      "requirement": "Verify exact fitted sensor part/side, face, waveform, impedance, shield termination and passive observer loading/fault behavior for both instrument and ABS; no connection.",
+      "status": "PARTIAL",
+      "reviews": []
+    },
+    {
+      "id": "P134-D02",
+      "origin_page": 134,
+      "issue": "8/15 relay-like symbols, three valve coils, diode, motor and hydraulic function",
+      "trigger_pages": [
+        135
+      ],
+      "external_triggers": [
+        "EXACT_FITTED_PART_DOCUMENT",
+        "BENCH",
+        "VEHICLE"
+      ],
+      "watch_terms": [
+        "8/15",
+        "4/16"
+      ],
+      "requirement": "Verify exact part, internal circuit, contact states, valve allocation and ratings from OEM/bench evidence; no actuation.",
+      "status": "PARTIAL",
+      "reviews": []
+    },
+    {
+      "id": "P134-D03",
+      "origin_page": 134,
+      "issue": "ABS F24 15I, permanent battery hydraulic branch, F4 brake switch and ground allocation",
+      "trigger_pages": [
+        135
+      ],
+      "external_triggers": [
+        "EXACT_FITTED_PART_DOCUMENT",
+        "BENCH",
+        "VEHICLE"
+      ],
+      "watch_terms": [
+        "11/24",
+        "11/4",
+        "31/6",
+        "31/1",
+        "31/2",
+        "8/15",
+        "15/1"
+      ],
+      "requirement": "Verify actual fuse/socket, branch protection, ground allocation, loaded behavior and transient limits.",
+      "status": "PARTIAL",
+      "reviews": []
+    },
+    {
+      "id": "P134-D04",
+      "origin_page": 134,
+      "issue": "ABS D+ input15, brake input25 and warning29 via C155:2/3/4; warning and charge-lamp interactions",
+      "trigger_pages": [
+        135
+      ],
+      "external_triggers": [
+        "EXACT_FITTED_PART_DOCUMENT",
+        "BENCH",
+        "VEHICLE"
+      ],
+      "watch_terms": [
+        "C155",
+        "10/82",
+        "10/84",
+        "10/87",
+        "4/16",
+        "7/4",
+        "3/9"
+      ],
+      "requirement": "Verify mating side, R/P transition, internal warning behavior and electrical safety; distinguish native fault and observer interference.",
+      "status": "PARTIAL",
+      "reviews": []
+    },
+    {
+      "id": "P134-D05",
+      "origin_page": 134,
+      "issue": "ABS A3 endpoint and exact installed module protocol",
+      "trigger_pages": [
+        135
+      ],
+      "external_triggers": [
+        "EXACT_FITTED_PART_DOCUMENT",
+        "BENCH",
+        "VEHICLE"
+      ],
+      "watch_terms": [
+        "4/16",
+        "17/11",
+        "C155",
+        "C2"
+      ],
+      "requirement": "Verify installed module and A3/C155:7/C2:12 continuity and protocol; no active interrogation or live approval.",
       "status": "PARTIAL",
       "reviews": []
     }
