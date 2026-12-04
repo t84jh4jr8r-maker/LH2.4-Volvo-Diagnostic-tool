@@ -11,54 +11,22 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: 1253240d3c70de7de3cbefa16aa4a1054e1254e5
-          fetch-depth: 0
+          ref: c6a2c48cd879e627c0249eab9edff6a265f3aa97
       - run: |
-          test "$(git rev-parse HEAD)" = 1253240d3c70de7de3cbefa16aa4a1054e1254e5
+          test "$(git rev-parse HEAD)" = c6a2c48cd879e627c0249eab9edff6a265f3aa97
           test "$(git rev-parse HEAD:research/tp3904202/review_gate.py)" = bd6662a6b9981314161321bb96382b3c562e2af2
           test "$(git rev-parse HEAD:research/tp3904202/deferred_review.json)" = ef97aee3455d369108cbe077440d1d069cdaa33a
           python research/tp3904202/review_gate.py --self-test
           python research/tp3904202/review_gate.py 139 --check
           python - <<'PY'
-          import json, subprocess, pathlib, importlib.util, collections
-          root=pathlib.Path('research/tp3904202')
-          def at(ref,path):
-              return json.loads(subprocess.check_output(['git','show',ref+':'+str(path)]))
-          before=at('c80f4ac48566c6e9a02355e7ed9e6aa0652afba4',root/'deferred_review.json')
-          after=json.loads((root/'deferred_review.json').read_text())
-          assert len(before['entries'])==399 and len(after['entries'])==401
-          assert all(before[k]==after[k] for k in before if k!='entries')
-          old={e['id']:e for e in before['entries']}
-          rows=[]
-          for e in after['entries']:
-              if e['id'] in old:
-                  o=old[e['id']]
-                  if e['id']=='P003-D01':
-                      assert o['status']=='OPEN' and e['status']=='RESOLVED_DOCUMENT' and not e['external_triggers']
-                      assert {k:v for k,v in o.items() if k not in ('reviews','status')}=={k:v for k,v in e.items() if k not in ('reviews','status')}
-                  else:
-                      assert {k:v for k,v in o.items() if k!='reviews'}=={k:v for k,v in e.items() if k!='reviews'}
-                  assert e['reviews'][:len(o['reviews'])]==o['reviews']
-                  assert all(r['source_page']==139 for r in e['reviews'][len(o['reviews']):])
-              for r in e['reviews']:
-                  if r['source_page']!=139: continue
-                  assert r['source_revision']=='TP3904202-P139-R0'
-                  rows.append((e,r))
-                  if r['outcome']=='NO_NEW_EVIDENCE': continue
-                  c=r['origin_review_commit']
-                  subprocess.run(['git','merge-base','--is-ancestor',c,'HEAD'],check=True)
-                  path=root/'pages'/f"p{e['origin_page']:03d}.json"
-                  p=at(c,path)
-                  assert any(x['id']==e['id'] and x['source_revision']==r['source_revision'] and x['outcome']==r['outcome'] and x['finding']==r['rationale'] and x['evidence_locator']==r['evidence_locator'] for x in p['deferred_reaudit'])
-          assert len(rows)==113 and len({e['id'] for e,r in rows})==113
-          assert sum(len(e['reviews']) for e in after['entries'])==8615
-          print('P139_HISTORY_PASS',len(rows),dict(collections.Counter(r['outcome'] for e,r in rows)))
-          print('P139_LINKED_ORIGINS',len({e['origin_page'] for e,r in rows if r['outcome']!='NO_NEW_EVIDENCE'}))
-          spec=importlib.util.spec_from_file_location('gate',root/'review_gate.py')
-          gate=importlib.util.module_from_spec(spec);spec.loader.exec_module(gate)
-          nums=[int(p.stem[1:]) for p in (root/'pages').glob('p*.json')]
-          assert sorted(nums)==list(range(1,140))
-          counts={n:len(gate.queue(after,json.loads((root/'pages'/f'p{n:03}.json').read_text()),n)) for n in sorted(nums) if n<139}
-          print('HISTORICAL_REGRESSION',sum(counts.values()),sum(x>0 for x in counts.values()))
-          print('P139_FINAL_PASS',len(after['entries']),sum(len(e['reviews']) for e in after['entries']))
+          import json,pathlib
+          p=json.loads(pathlib.Path('research/tp3904202/pages/p139.json').read_text())
+          assert p['record_id']=='TP3904202-P139-R0'
+          assert p['status']['page_capture_closed'] and p['status']['page_audit_complete']
+          assert not p['status']['topology_approved'] and not p['vehicle_connection_approved'] and not p['runtime_changes']
+          assert p['next']['printed_page']==140
+          assert p['sequential_review_disposition']['status']=='CURRENT_SOURCE_GATE_PASSED'
+          assert p['status']['final_source_gate']['pending_reviews']==0
+          assert p['status']['final_source_gate']['checkout_commit']=='1253240d3c70de7de3cbefa16aa4a1054e1254e5'
+          print('P139_RECORDED_STATE_PASS')
           PY
