@@ -1,0 +1,292 @@
+{
+  "schema_version": 2,
+  "record_id": "TP3904202-P160-R0",
+  "document": {
+    "id": "TP3904202",
+    "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
+    "printed_page": 160,
+    "pdf_page_1_based": 162
+  },
+  "runtime_changes": false,
+  "vehicle_connection_approved": false,
+  "next": {
+    "printed_page": 161
+  },
+  "status": {
+    "image": "CONFIRMED",
+    "scope": "ECC_FUNCTION_DIAGRAM_SHARED_B230_LH24_REGINA_ENDPOINT_EXCLUDED",
+    "page_capture_closed": false,
+    "page_audit_complete": false,
+    "topology_approved": false,
+    "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
+    "audit_limit": "Full source and overlapping 6x crops inspected; cross-reference review and original Python gate pending. No physical approval."
+  },
+  "topic": "Electronic Climate Control (ECC)",
+  "source_locator": "Original PDF SHA256 verified, 173 pages; printed160/PDF162/fitz161, 596x842pt; full 3x and overlapping upper/middle/lower 6x source images inspected.",
+  "components": [
+    "1/1",
+    "15/1",
+    "15/2",
+    "3/1",
+    "3/2",
+    "11/2",
+    "11/6",
+    "11/16",
+    "11/21",
+    "8/3",
+    "31/60",
+    "C54",
+    "C163",
+    "7/41",
+    "7/53",
+    "C154",
+    "C161",
+    "4/23",
+    "4/25",
+    "C3",
+    "C2",
+    "C51",
+    "6/26",
+    "5/1",
+    "D1",
+    "C160",
+    "C19",
+    "4/6",
+    "8/2",
+    "6/35",
+    "6/28",
+    "2/10",
+    "31/14",
+    "6/27",
+    "7/9",
+    "7/10",
+    "7/11",
+    "7/12",
+    "C162"
+  ],
+  "functional_groups": [
+    {
+      "id": "P160-01",
+      "finding": "Battery 1/1 positive R to 15/1. Four selected R outgoing routes: left to F2 supply, second to 15/2 bus feeding F2/F6, two to ignition 3/1 terminal30. 3/1 X SB to F16; 3/2:4 to F21. F16:2 SB perimeter to C19:1 SB→junction ECC A1/A2 and 8/2:1. F21:2 W→junction 5/1A:5 and D1:3→ECC A7. F6:2 two R-SB conductors via C160:3/4→same drawn junction feeding blower6/28:1, 2/10:1 and ECC A21. F2 load not continued. SB powered paths not ground by color. Fuse ratings not printed here."
+    },
+    {
+      "id": "P160-02",
+      "finding": "Clutch8/3 unnumbered connector pin1 SB at clutch, GN-R below; separate dashed optional pin2 SB→31/60 and body symbol. Left 7/41 symbol endpoint dashed GN-R via C154 raw diagonal3/1→junction 4/23:14 LH and excluded 4/25:15 Regina, via C54:2 GN-R(GN-SB) to clutch pin1. Alternate dashed route clutch pin1→C163:2 GN-R→same left 7/41 endpoint. Right 7/41 endpoint via dashed GN-R directly to C161:1 or alternate C163:1 then C161:1; C161:1→7/53 left terminal GN-R, right terminal GN-R→2/10:2. Switch symbols have no printed pin numerals or thresholds. p159 LH C154:3 housing evidence constrains profile reading, not pin3-to-pin1 continuity; no pressure switch bypass or command approved."
+    },
+    {
+      "id": "P160-03",
+      "finding": "4/23:15 LH GN-Y dashed via C3:21→D1:2→GN ECC A23 (color changes at D1). 6/26 D+ R via C51:4/C2:22→junction 5/1C:16 and D1:4→ECC A20 R. 5/1B:1 BL via D1:1→A16. 5/1E Y via C160:2→A6. 6/35 dashed Y→A5, shown as off-page component endpoint, no internal detail. F21 W via D1:3→A7 and 5/1A:5. D1 is inline housing separate from cluster connector D. No signal direction, scaling, logic or waveform beyond diagram."
+    },
+    {
+      "id": "P160-04",
+      "finding": "8/2 valve block six illustrated coils with shared internal conductor via diode to pin1 SB (F16 feed). Six distinct outputs: 4 Y-GR→A11, 5 GN-Y→A13, 6 GN-W→A14, 7 Y-R→A10, 8 BN-W→A12, 9 GN-SB→A15. Positions2,3,10 drawn no external lead; not proof absent. No vacuum routing, polarity assumptions beyond symbol, coil current, suppression/transients or truth table."
+    },
+    {
+      "id": "P160-05",
+      "finding": "6/28 blower pin1 R-SB protected F6, pin2 BL-SB→2/10:1A. 2/10 upper region 1A enters drawn semiconductor/contact assembly, pin6 P→ECC A19, pin4 VO→A8, pin2A W-SB→junction 31/14 and ECC A3/A4. Lower region common feed pin1 R-SB to two coil symbols and contact; pin3 BL-R→A22, pin5 BN→A9; pin2 GN-R→7/53. Upper internal semiconductor/relay symbol not reduced to simple resistor or direct hard short, no DIN aliases, switching mode or duty/transfer function asserted. No rating."
+    },
+    {
+      "id": "P160-06",
+      "finding": "6/27 servo motor pins1 R-W→A17 and 2 W-SB→A18; potentiometer endpoints3 GR-W→A27,5 GN-R→A29, wiper4 Y-BN→A28. Distinct from MCC 4/40 and standard 4/43 terminal mapping despite shared component ID. No resistance, motor polarity, actual end stops or ADC range."
+    },
+    {
+      "id": "P160-07",
+      "finding": "7/9 two-lead sensor pin2 OR→B1 and pin4 OR→B2. 7/10 pin3 GN→C162:1→B3, pin5 GN→C162:2→B4. 7/11 pin4 SB→B5, pin2 SB→B6; no direct ground symbol. 7/12 three leads R/Y/BL to unnumbered connector 3/1/2, Y changes to Y-W; via C160:6/1/5 to B7 R/B8 Y-W/B9 BL. No sensor transfer curves, pin functions or reference ground inferred. B10 no external line."
+    }
+  ],
+  "terminal_labels": {
+    "4/6": {
+      "A": {
+        "1": "SB",
+        "2": "SB",
+        "3": "W-SB",
+        "4": "W-SB",
+        "5": "Y (dashed 6/35)",
+        "6": "Y",
+        "7": "W",
+        "8": "VO",
+        "9": "BN",
+        "10": "Y-R",
+        "11": "Y-GR",
+        "12": "BN-W",
+        "13": "GN-Y",
+        "14": "GN-W",
+        "15": "GN-SB",
+        "16": "BL",
+        "17": "R-W",
+        "18": "W-SB",
+        "19": "P",
+        "20": "R",
+        "21": "R-SB",
+        "22": "BL-R",
+        "23": "GN",
+        "24": "no external line",
+        "25": "no external line",
+        "26": "no external line",
+        "27": "GR-W",
+        "28": "Y-BN",
+        "29": "GN-R",
+        "30": "no external line"
+      },
+      "B": {
+        "1": "OR",
+        "2": "OR",
+        "3": "GN",
+        "4": "GN",
+        "5": "SB",
+        "6": "SB",
+        "7": "R",
+        "8": "Y-W",
+        "9": "BL",
+        "10": "no external line"
+      }
+    },
+    "8/2": {
+      "1": "SB",
+      "2": "no external line",
+      "3": "no external line",
+      "4": "Y-GR",
+      "5": "GN-Y",
+      "6": "GN-W",
+      "7": "Y-R",
+      "8": "BN-W",
+      "9": "GN-SB",
+      "10": "no external line"
+    },
+    "2/10": {
+      "1": "R-SB",
+      "2": "GN-R",
+      "3": "BL-R",
+      "4": "VO",
+      "5": "BN",
+      "6": "P",
+      "1A": "BL-SB",
+      "2A": "W-SB"
+    },
+    "6/27": {
+      "1": "R-W",
+      "2": "W-SB",
+      "3": "GR-W",
+      "4": "Y-BN",
+      "5": "GN-R"
+    },
+    "6/28": {
+      "1": "R-SB",
+      "2": "BL-SB"
+    },
+    "C160": {
+      "1": "Y-W",
+      "2": "Y",
+      "3": "R-SB",
+      "4": "R-SB",
+      "5": "BL",
+      "6": "R"
+    },
+    "C162": {
+      "1": "GN",
+      "2": "GN"
+    },
+    "C163": {
+      "1": "GN-R",
+      "2": "GN-R"
+    },
+    "C161": {
+      "1": "GN-R"
+    },
+    "C154": {
+      "raw": "diagonal 3/1 GN-R",
+      "LH24_candidate": "3 per p159"
+    },
+    "C54": {
+      "2": "GN-R / GN-R(GN-SB)"
+    },
+    "C19": {
+      "1": "SB"
+    },
+    "C3": {
+      "21": "GN-Y"
+    },
+    "C2": {
+      "22": "R"
+    },
+    "C51": {
+      "4": "R"
+    },
+    "D1": {
+      "1": "BL",
+      "2": "GN-Y/GN",
+      "3": "W",
+      "4": "R"
+    },
+    "7/9": {
+      "2": "OR",
+      "4": "OR"
+    },
+    "7/10": {
+      "3": "GN",
+      "5": "GN"
+    },
+    "7/11": {
+      "2": "SB",
+      "4": "SB"
+    },
+    "7/12": {
+      "unnumbered_connector": {
+        "1": "Y / Y-W",
+        "2": "BL",
+        "3": "R"
+      }
+    }
+  },
+  "excluded_endpoints": [
+    {
+      "endpoint": "4/25:15",
+      "status": "EXCLUDED_REGINA_PROFILE",
+      "note": "Dashed alternate ECU endpoint only; preserve raw schematic, no target connection."
+    }
+  ],
+  "source_conflicts": [
+    {
+      "id": "P160-C01",
+      "finding": "A23 GN after D1:2, upstream GN-Y; preserve color boundary; not interchangeable with MCC A9 or standard climate A mapping."
+    },
+    {
+      "id": "P160-C02",
+      "finding": "C154 3/1 raw diagonal and C163 alternate dashed GN-R routes are profile alternatives, not simultaneous merged target topology. p159 physical LH2.4 pin3 vs Regina housing evidence."
+    },
+    {
+      "id": "P160-C03",
+      "finding": "ECC F6 blower feed and F16 control feed differ from MCC F16 blower architecture; 2/10 semiconductor/contact assembly distinct from MCC 20/18 resistor group. No substitution."
+    },
+    {
+      "id": "P160-C04",
+      "finding": "ECC6/27 pins and colors differ from MCC p158/159 actuator. Same component identifier is not shared harness pinout."
+    }
+  ],
+  "cross_references": [
+    {
+      "page": 159,
+      "finding": "Physical MCC comparator confirms distinct control housing and LH C154 profile candidate; ECC counterpart p161 not yet audited."
+    },
+    {
+      "page": 158,
+      "finding": "MCC comparator for distinct feeds, servo, D1 and pressure branches."
+    }
+  ],
+  "diagnostic_implications": [
+    "Separate candidate observations for clutch pressure chain LH14, climate LH15, D+ A20, ECC blower feed and return, relay power/control, valve outputs, motor and potentiometer terminals, sensor pairs; never merge or drive signals on documentary evidence alone.",
+    "No voltage/transient range, impedance, leakage, capacitance, bandwidth, accuracy, unpowered/fault behavior, ground/shield or USB isolation, FMEA, bench or vehicle verification approved."
+  ],
+  "unresolved_items": [
+    "P160-D01 ECC F6/F16/F21 distribution, C160/C19/D1 and 31/14 actual continuity and rating.",
+    "P160-D02 ECC 2/10 semiconductor/contact and coil function, blower load, pressure switch/clutch path and LH14/15 mapping/fitment.",
+    "P160-D03 4/6 A/B pinout, six valve outputs, servo and sensor transfer functions; 6/35 optional endpoint and actual ECC fitment."
+  ],
+  "sequential_review_disposition": {
+    "base_commit": "a632c3aced1aa7fbf2e77854a9845d3c61a53aec",
+    "status": "SOURCE_CAPTURE_REVIEW_PENDING",
+    "canonical_ledger_changed": false,
+    "origin_pages_changed": false,
+    "review_decisions": []
+  }
+}
