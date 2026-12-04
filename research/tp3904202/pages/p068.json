@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "record_id": "TP3904202-P068-R20",
+  "record_id": "TP3904202-P068-R21",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -471,6 +471,14 @@
       "outcome": "PARTIAL_EVIDENCE",
       "finding": "F9, relay2/45, ignition 15I and shifter hardware identified; no internal coil/return behavior or measured loading, backfeed or stall; p132 functional evidence unchanged.",
       "evidence_locator": "printed p133 P133-01,05,08,10,11"
+    },
+    {
+      "id": "P068-D05",
+      "source_page": 134,
+      "source_revision": "TP3904202-P134-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "P134-N02/N03/N08 distinguishes permanent F4 brake branch and 15I F24 ABS ECU feed from 15R cluster feed/D+ sense. Adds independent brake-system loads for supply-fault discrimination, but no evidence of shared inhibitor coil/start-node short or isolated-open RUN interruption.",
+      "evidence_locator": "printed p134 P134-N02/N03/N08 distinguishes permanent F4 brake branch and 15I F24 ABS ECU feed from 15R cluster feed/D+ sense. Adds independent brake-system loads for supply-fault discrimination, but no evidence of shared inhibitor coil/start-node short or isolated-open RUN interruption."
     }
   ]
 }
