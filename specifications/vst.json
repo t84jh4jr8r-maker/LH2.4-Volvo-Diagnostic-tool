@@ -471,6 +471,38 @@
       "note": "Bosch 0227400175 electrical timing requires independent verification."
     },
     {
+      "id": "vst_940_b230ft_historical_flash_format",
+      "value": {
+        "digit_count": 3,
+        "digit_range": [1, 9],
+        "inter_digit_gap_nominal_ms": 3000,
+        "inter_digit_gap_tolerance_ms": null,
+        "sockets": {"2": "MFI", "6": "ignition"},
+        "control_functions": {
+          "1": "stored fault-code read with engine stopped",
+          "2": "selected input signal confirmation",
+          "3": "selected output signal test"
+        }
+      },
+      "unit": null,
+      "conditions": {
+        "applicability": "Volvo 940 MY1994 B230FT, VIN 86, 제조사 정비 문헌의 OBD 설명",
+        "operating_state": "진단 장치 LED에서 읽는 문헌상의 응답 형식 및 소켓 배정",
+        "corroborating_1993_b230fd_manual_initiation": "https://charm.li/Volvo/1993/940%20L4-2320cc%202.3L%20SOHC%20VIN%2083%20B230FD/Repair%20and%20Diagnosis/Powertrain%20Management/Computers%20and%20Control%20Systems/Testing%20and%20Inspection/Reading%20and%20Clearing%20Diagnostic%20Trouble%20Codes/CB.%20Manual%20Initiation/"
+      },
+      "source": {
+        "title": "Volvo 940 MY1994 B230FT service information, On Board Diagnostic System",
+        "locator": "Control Functions 1–3, Code Example 및 Diagnostic Socket Operation",
+        "url": "https://lemon-manuals.la/Volvo/1994/940%20L4-2320cc%202.3L%20SOHC%20Turbo%20VIN%2086%20B230FT/Repair%20and%20Diagnosis/Powertrain%20Management/Description%20and%20Operation/On%20Board%20Diagnostic%20System/",
+        "revision": "LEMON 매뉴얼 보존 HTML SHA-256 50ec60ca92770201c76514beea325629e848f2ca34dcc13c69a30454b05adb18"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "3초는 B230FT 문헌의 명목 간격이다. B230FD CB1–CB6는 소켓과 기능의 비교 근거다. 두 서비스 문헌은 독립 실측에 해당하지 않으며, 대상 935/175의 디코딩 허용오차나 전기 한계를 설정하지 않는다."
+    },
+    {
       "id": "vst_ez116k_diagnostic_disturbance",
       "value": {
         "document_id": "Volvo SB 200-28-202",
@@ -552,6 +584,68 @@
         "target_status": "UNVERIFIED"
       },
       "note": "This is the historical inline acquisition path. Numeric Monitor streaming at the target DLC remains unverified. SM 23-211 p. 1 describes comparison with programmed references and storage of deviations in the workshop or during road testing. Its original inline adapter requires a de-energized ECU during connection or removal."
+    },
+    {
+      "id": "vst_monitor_740_940_ea1_idling",
+      "value": {
+        "procedure": "Monitor Test EA1",
+        "display": "IDLING",
+        "observed_function": "throttle idle contact status",
+        "diagram_id_740_940": "23 00085A",
+        "diagram_id_200": "23 00096A",
+        "diagram_terminals": ["LH 2", "EZK 7"],
+        "display_threshold_v": null,
+        "display_filter": null,
+        "update_period_ms": null
+      },
+      "unit": null,
+      "conditions": {
+        "applicability": "TP32053/1 예비판 LH 2.4/EZ116K. EA의 740/940 회로도 적용 범위는 인쇄 15쪽의 MY92 주석을 따른다.",
+        "operating_state": "가속페달을 밟지 않고 엔진을 시동한 다음 Monitor Test 화면의 공회전 접점 표시 확인"
+      },
+      "source": {
+        "title": "Volvo TP32053/1 Preliminary Edition",
+        "locator": "EA1 및 740/940 회로도, 인쇄 17쪽 / 보관 PDF 4쪽",
+        "url": "https://ozvolvo.org/archive/?book=d229ebbd15",
+        "revision": "c157d1d0cdb89b86fc614e273db681b99350bdb589ded45cb56c65bb750424f4"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "IDLING은 Monitor Test의 접점 상태 표시다. 같은 쪽의 1.2 V는 Running Test 진입 때의 비교 조건이며 Monitor 표시의 판정값은 미확인이다. 740/940과 200 도면의 스로틀 접점 하네스 번호 표기를 각 문헌에 그대로 둔다."
+    },
+    {
+      "id": "vst_monitor_940_b230fd_inline_acquisition",
+      "value": {
+        "connection_path": ["MFI, DI and power-stage harness adapters", "extension harness", "branch box", "Volvo ST"],
+        "monitor_idle_contact_display_with_di_only": true,
+        "monitor_idle_source_when_both_modules_connected": null,
+        "example_measurement_points": {
+          "maf": "MFI 7 to ground",
+          "battery_mfi": "MFI 35",
+          "battery_di_only": "DI 6"
+        },
+        "idling_internal_adapter_mapping": null,
+        "idling_dlc_request": null,
+        "idling_dlc_response_encoding": null
+      },
+      "unit": null,
+      "conditions": {
+        "applicability": "Volvo 940 MY1993 B230FD, MFI LH 2.4와 DI EZ116K 서비스 절차",
+        "operating_state": "해당 메모리 카세트와 인라인 어댑터로 Monitor Test를 실행한 서비스 구성",
+        "monitor_section": "https://lemon-manuals.org.ua/Volvo/1993/940%20L4-2320cc%202.3L%20SOHC%20VIN%2083%20B230FD/Repair%20and%20Diagnosis/Powertrain%20Management/Computers%20and%20Control%20Systems/Testing%20and%20Inspection/Scan%20Tool%20Testing%20and%20Procedures/V.%20Monitor%20Test%20Volvo%20ST/"
+      },
+      "source": {
+        "title": "Volvo 940 MY1993 B230FD service information, Volvo Scan Tool",
+        "locator": "QA1 연결, TA1 IDLING 점검 및 V Monitor Test 표시 설명",
+        "url": "https://lemon-manuals.org.ua/Volvo/1993/940%20L4-2320cc%202.3L%20SOHC%20VIN%2083%20B230FD/Repair%20and%20Diagnosis/Powertrain%20Management/Computers%20and%20Control%20Systems/Testing%20and%20Inspection/Scan%20Tool%20Testing%20and%20Procedures/Q.%20Volvo%20Scan%20Tool%20%28ST%29/QA.%20Connecting%20The%20Volvo%20Scan%20Tool%20%28ST%29/"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "이 연결은 940 계열의 인라인 Monitor Test 근거다. 일부 표시의 실제 입력 단자는 문헌에 직접 명시된다. IDLING 전용 내부 결선, 양쪽 ECU 연결 시 소스 선택, 대상 B230FB DLC 전송은 미확인이다."
     },
     {
       "id": "vst_monitor_engine_rpm",

@@ -16,6 +16,14 @@
 
 고장 후보는 1994년 자연흡기 배선에서 실제로 공유하는 공급 경로에 맞춘다. 현물 없이도 공급선 상실과 동일한 파형을 보일 수 있는 다른 원인을 비교할 수 있다. [SM 23-211 전체](https://www.240.se/litteratur/sm23-211.pdf) · [TP32134/1, Monitor 절](https://www.240.se/litteratur/tp32134.pdf#page=235) · [1994년식 릴레이 관측 한계 연구](RSR_RESEARCH.md)
 
+### 740/940 Monitor Test의 공회전 표시
+
+TP32053/1 예비판 인쇄 17쪽 EA1은 가속페달을 밟지 않고 시동한 뒤 Monitor Test 화면의 `IDLING` 표시를 확인한다. 같은 쪽 상단의 **740/940 도면은 `23 00085A`**이고 하단의 200 도면은 `23 00096A`다. 740/940 도면의 주황색 공회전 접점 신호는 LH 2와 EZK 7로 갈라진다. 이 도면의 적용 범위는 매뉴얼 인쇄 15쪽의 MY92 주석을 따른다. **1.2 V는 EA의 Running Test 진입 비교 조건**이다. Monitor 화면의 `IDLING` 판정 전압, 필터, 갱신 주기는 명시되지 않는다. [TP32053/1 예비판 보존본](https://ozvolvo.org/archive/?book=d229ebbd15)
+
+Volvo 1993 940 B230FD의 QA1은 **ECU 하네스의 MFI·DI·파워스테이지 어댑터 → 연장 하네스 → 분기함 → Volvo ST** 연결을 설명한다. TA1은 그 진단 흐름에서 `IDLING`을 확인한다. V 절은 테스터가 신호를 계측하며 **DI만 연결해도 공회전 접점이 표시**된다고 명시한다. 같은 절은 MAF를 MFI 7 대 접지, 배터리를 MFI 35 또는 DI만 연결 시 DI 6에서 측정한다고 설명한다. 두 ECU를 모두 연결했을 때 MFI를 우선한다는 설명은 RPM과 배터리 전압에 해당한다. [1993 940 QA1 연결](https://lemon-manuals.org.ua/Volvo/1993/940%20L4-2320cc%202.3L%20SOHC%20VIN%2083%20B230FD/Repair%20and%20Diagnosis/Powertrain%20Management/Computers%20and%20Control%20Systems/Testing%20and%20Inspection/Scan%20Tool%20Testing%20and%20Procedures/Q.%20Volvo%20Scan%20Tool%20%28ST%29/QA.%20Connecting%20The%20Volvo%20Scan%20Tool%20%28ST%29/) · [1993 940 V 표시 항목](https://lemon-manuals.org.ua/Volvo/1993/940%20L4-2320cc%202.3L%20SOHC%20VIN%2083%20B230FD/Repair%20and%20Diagnosis/Powertrain%20Management/Computers%20and%20Control%20Systems/Testing%20and%20Inspection/Scan%20Tool%20Testing%20and%20Procedures/V.%20Monitor%20Test%20Volvo%20ST/)
+
+940 계열에서 확인한 역사적 Monitor Test는 인라인 계측 경로를 사용한다. 1994년판 SB 28-914의 적용표에서도 LH/EZK 계측 행의 **카세트 9510022-8, LH 어댑터 9510019-4, EZK 어댑터 9813055-2**와 별도 DLC 진단 행의 **OBD 카세트 9511425-2, 리드 9511340-3**을 구분한다. 어댑터 내부의 공회전 신호 결선과 처리 위치, 두 ECU 연결 시 `IDLING` 신호 선택, 대상 B230FB의 DLC 데이터 전송은 별도 검증이 필요하다. 이 근거를 `python3 sensor_reference.py --spec vst`에서 EA1과 940 인라인 계측 항목으로 조회할 수 있다. [SB 28-914 1994년 적용표](https://charm.li/images/IMP68Q313/euro650/627692823/)
+
 ## 진단 소켓에서 확인된 기능
 
 | 기록 경로 | 문헌 근거 | 대상 모듈에서 미확인인 것 |
@@ -31,6 +39,8 @@
 ## 점멸과 측정 박스
 
 TP31361/1 인쇄 24·26·29·31쪽의 240 연료계 절차에서 버튼을 한 번, 두 번, 세 번 눌러 DTM 1·2·3을 선택한다. 한 번 누르는 시간은 1–3초, 세 자리 코드의 숫자 묶음 사이는 3초다. 28쪽 코드 삭제 설명은 각각 5초 초과 두 번이며, 첫 입력을 놓고 3초 뒤 켜지는 LED가 두 번째 입력의 기준이다. TP32134/1 41–42쪽은 코드 조회를 약 1초, 삭제 각 입력을 약 5초로 표기한다. 이 차이를 판본별로 기록했다. 점멸 하나의 폭, 선로 극성·임계전압, 대상 수신기의 허용오차는 빈 값으로 둔다. [TP31361/1 고정본](https://github.com/redblockpowered/lh-jetronic/blob/18cd59919784a22df038236d8d6df50f1b328944/oddities/LH2.4%20Fault%20Tracing.pdf) · [TP32134/1 수동 조회](https://www.240.se/litteratur/tp32134.pdf#page=43)
+
+1994 940 B230FT의 OBD 본문은 **1~9 범위의 세 자리와 자리 사이 3초**, 소켓 **2 연료분사**, **6 점화**, 기능 **1 저장 코드 조회·2 입력 확인·3 출력 시험**을 설명한다. 1993 B230FD CB1–CB6는 소켓과 기능을 교차 확인한다. 같은 제조사 문헌의 비교이며, 대상 B230FB의 실제 시간 허용오차와 지원 기능은 미확인이다. 디코더는 기록에서 검증한 타이밍을 입력받는다. [1994 B230FT OBD](https://lemon-manuals.la/Volvo/1994/940%20L4-2320cc%202.3L%20SOHC%20Turbo%20VIN%2086%20B230FT/Repair%20and%20Diagnosis/Powertrain%20Management/Description%20and%20Operation/On%20Board%20Diagnostic%20System/) · [1993 B230FD CB1–CB6](https://charm.li/Volvo/1993/940%20L4-2320cc%202.3L%20SOHC%20VIN%2083%20B230FD/Repair%20and%20Diagnosis/Powertrain%20Management/Computers%20and%20Control%20Systems/Testing%20and%20Inspection/Reading%20and%20Clearing%20Diagnostic%20Trouble%20Codes/CB.%20Manual%20Initiation/)
 
 TP32134/1 26쪽의 흐름은 연료·점화 고장코드 기록에서 시작해 증상이 남으면 증상표로, 그래도 남으면 측정 박스로 이어진다. **168쪽은 VST와 측정 박스를 동시에 연결하면 측정값이 틀릴 수 있다고 명시한다.** 182쪽은 ECU 어댑터가 물린 상태에서 테스터 전원이 빠지면 제어계에 영향을 줄 수 있다고 설명한다. 소프트웨어에서는 두 출처의 기록을 함께 검토할 수 있다. 입력 회로를 설계할 때에는 연결 상태와 전원 OFF 상태의 부하를 각각 검증해야 한다. 차량 측 추가 배선은 설계에서 제외한다. [정비 흐름도](https://www.240.se/litteratur/tp32134.pdf#page=28) · [측정 박스 주의](https://www.240.se/litteratur/tp32134.pdf#page=170) · [VST 어댑터 조건](https://www.240.se/litteratur/tp32134.pdf#page=184)
 
