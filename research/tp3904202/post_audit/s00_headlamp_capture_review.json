@@ -1,0 +1,252 @@
+{
+  "schema_version": 1,
+  "stage_id": "S00",
+  "batch_id": "S00-B05",
+  "baseline_sha": "0a7d127ec81d4faaf7aa444e256c2cf6960629ee",
+  "source_pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
+  "method": "Original PDF byte count and SHA verified locally; printed 46–49/PDF48–51 rendered 2.5x and 6x targeted crops. Compared exact source page records and relevant historical ledger reviews. Same-session targeted audit, not S60 independent exhaustive proof.",
+  "inputs": [
+    {
+      "page": 46,
+      "revision": "TP3904202-P046-R87",
+      "blob": "d0b224aa6294fa3c79e942f5ec02b35ba6cef19f"
+    },
+    {
+      "page": 47,
+      "revision": "TP3904202-P047-R3",
+      "blob": "e7790267ec77ec105717aac7cc119621adba714e"
+    },
+    {
+      "page": 48,
+      "revision": "TP3904202-P048-R13",
+      "blob": "89a843d76f19652158177927c154939e9f54d940"
+    },
+    {
+      "page": 49,
+      "revision": "TP3904202-P049-R2",
+      "blob": "0b44c8fd7385d3739e4d6f108f418861820425c2"
+    }
+  ],
+  "findings": [
+    {
+      "id": "S00-L46-01",
+      "pages": [
+        46,
+        47,
+        48,
+        49
+      ],
+      "locators": [
+        {
+          "printed_page": 47,
+          "pdf_page": 49,
+          "bbox_pt": [
+            420,
+            650,
+            575,
+            810
+          ],
+          "scale": 6
+        },
+        {
+          "printed_page": 49,
+          "pdf_page": 51,
+          "bbox_pt": [
+            420,
+            650,
+            575,
+            810
+          ],
+          "scale": 6
+        }
+      ],
+      "finding": "Both physical illustrations label BL at 3/5 as 56a:2, Y-W as 56b:1, Y as 56:7 and R as 30:6. Correct the erroneous 56a/5 transcription in p47/p49 and p46 L04 reference to p47; schematic functional 56a endpoint unchanged. No change to electrical connectivity, installed housing orientation, switch matrix or other market profiles.",
+      "disposition": "DOCUMENT_TRANSCRIPTION_CORRECTION",
+      "corrections": [
+        {
+          "page": 46,
+          "oldRevision": "TP3904202-P046-R87",
+          "newRevision": "TP3904202-P046-R88",
+          "oldBlob": "d0b224aa6294fa3c79e942f5ec02b35ba6cef19f",
+          "pointer": "/circuits/3/note",
+          "before": "p47 physical aliases 56a/5,56b/1,56/7,30/6 as printed. Exact stalk latching and momentary contact matrix not extracted from this drawing; highlighted modes are separate evidence.",
+          "after": "p47 physical aliases 56a/2,56b/1,56/7,30/6 as printed. Exact stalk latching and momentary contact matrix not extracted from this drawing; highlighted modes are separate evidence."
+        },
+        {
+          "page": 47,
+          "oldRevision": "TP3904202-P047-R3",
+          "newRevision": "TP3904202-P047-R4",
+          "oldBlob": "e7790267ec77ec105717aac7cc119621adba714e",
+          "pointer": "/panels/9/finding",
+          "before": "56a/5 BL,56b/1 Y-W,56/7 Y,30/6 R",
+          "after": "56a/2 BL,56b/1 Y-W,56/7 Y,30/6 R"
+        },
+        {
+          "page": 49,
+          "oldRevision": "TP3904202-P049-R2",
+          "newRevision": "TP3904202-P049-R3",
+          "oldBlob": "0b44c8fd7385d3739e4d6f108f418861820425c2",
+          "pointer": "/panels/9/finding",
+          "before": "56a/5 BL,56b/1 Y-W,56/7 Y,30/6 R",
+          "after": "56a/2 BL,56b/1 Y-W,56/7 Y,30/6 R"
+        }
+      ],
+      "related_ledger": [
+        "P046-D01",
+        "P047-D01",
+        "P048-D02",
+        "P049-D01"
+      ],
+      "historical_note": "p79,p81,p83 reviews of P046-D01 already record 56a/2 BL in those source panels; p55 USA review records 56a/5 BL-W and is not corrected by inference. Keep prior outcomes and evaluate other profiles at their own original pages."
+    },
+    {
+      "id": "S00-L46-02",
+      "pages": [
+        46,
+        48
+      ],
+      "locators": [
+        {
+          "printed_page": 46,
+          "pdf_page": 48,
+          "bbox_pt": [
+            125,
+            288,
+            400,
+            530
+          ],
+          "scale": 6
+        },
+        {
+          "printed_page": 48,
+          "pdf_page": 50,
+          "bbox_pt": [
+            35,
+            275,
+            325,
+            538
+          ],
+          "scale": 6
+        }
+      ],
+      "finding": "F25:1 is a tap on 3/1:15I BL-Y / switch3/2:1 supply. P46 lower fuse side has no drawn external lead; p48 F25:2 GR-R to 3/2:2. P48 caption specifies ignition II, light switch 0 automatic low beam and removal of fuse25 to disconnect that function. Keep regional function distinct from general p46 and Korean actual market fitment unverified.",
+      "disposition": "CORROBORATED_EXISTING",
+      "related_ledger": [
+        "P046-D01",
+        "P048-D01"
+      ]
+    },
+    {
+      "id": "S00-L46-03",
+      "pages": [
+        46,
+        47,
+        48,
+        49
+      ],
+      "locators": [
+        {
+          "printed_page": 46,
+          "pdf_page": 48,
+          "bbox_pt": [
+            125,
+            288,
+            400,
+            530
+          ],
+          "scale": 6
+        },
+        {
+          "printed_page": 48,
+          "pdf_page": 50,
+          "bbox_pt": [
+            35,
+            275,
+            325,
+            538
+          ],
+          "scale": 6
+        }
+      ],
+      "finding": "High-beam lamp indicator 10/85 at 5/1:C18 BL-W goes to drawn lower F17 conductor; D:3 BN to 31/31. Relay2/50:3 BL-W goes to drawn shared upper F17/F18 feed; two drawn conductors at F17 are distinct. Left lamp C2:2 BL-W; right C3:1 R-W. Preserve prior p46 R1/p48 N48-05 correction and exact physical socket alias uncertainty.",
+      "disposition": "CORROBORATED_PARTIAL",
+      "related_ledger": [
+        "P046-D02",
+        "P048-D03"
+      ]
+    },
+    {
+      "id": "S00-L46-04",
+      "pages": [
+        46,
+        47,
+        48,
+        49
+      ],
+      "locator": "Full source main circuits and distribution/connector panels",
+      "finding": "2/37 aliases 30/1,86/2,87/3,85/4,87b/5; 2/50 aliases 30/1,86/2,87/3,85/4. 2/50:5/87a rest contact appears in schematic without external lead; not listed in physical panels. Distinguish drawn rest contact and real energized state; no physical unused cavity or coil rating inferred.",
+      "disposition": "CORROBORATED_PARTIAL",
+      "related_ledger": [
+        "P046-D03",
+        "P047-D01"
+      ]
+    },
+    {
+      "id": "S00-L46-05",
+      "pages": [
+        46,
+        47,
+        48,
+        49
+      ],
+      "locator": "P46/p48 7/75 and F19/F20; p47/p49 terminal label list",
+      "finding": "7/75 input 56B/6 Y-W; 56BL/2 GN and 56BR/7 GN-W via separate low-beam fuse branches F19/F20 to C2:3 and C3:2 respectively. No failure threshold, monitor internals, actual load or warning-lamp output inferred from this subcircuit.",
+      "disposition": "CORROBORATED_PARTIAL",
+      "related_ledger": [
+        "P046-D04"
+      ]
+    },
+    {
+      "id": "S00-L46-06",
+      "pages": [
+        46,
+        47,
+        48,
+        49
+      ],
+      "locator": "Lamp and ground callouts, 31/31 distribution and 31/10",
+      "finding": "Left assembly 10/68,69,70 terminal4 SB to 31/2; right 10/64,65,66 terminal4 SB to 31/1. 2/37,2/50 and instrument D:3 use 31/31 route with 31/10 shown. Physical common impedance and fan/pump interference not proven.",
+      "disposition": "CORROBORATED_PARTIAL",
+      "related_ledger": [
+        "P046-D05"
+      ]
+    },
+    {
+      "id": "S00-L46-07",
+      "pages": [
+        46,
+        47,
+        48,
+        49
+      ],
+      "locator": "3/2 switch and 16/1:6 source figures; p47/p49 physical switch lead panels",
+      "finding": "General p46 depicts separate box 3/2:5 with two Y-W routes, p47 physical panel does not label terminal5; p49 regional panel explicitly lists two Y-W at5, GR-R at2, BL-Y at1, R at3,Y-W at4,W at7. Preserve this distinction and do not fill p47 physical omission from p49. Internal 16/1:6 and 3/2/3/5 complete state matrix remain unresolved.",
+      "disposition": "OPEN_RETAINED",
+      "related_ledger": [
+        "P046-D01",
+        "P048-D02",
+        "P049-D01"
+      ]
+    }
+  ],
+  "limits": [
+    "No full independent atomic conductor coverage; retain p46/p48 page_capture_closed=false and all existing audit flags.",
+    "Only exact 56a alias transcription in three current records corrected, prior record strings retained here and Git history; no global replacement of other market labels.",
+    "S30 candidate reviews remain pending and must be calculated at revised source revisions."
+  ],
+  "safety": {
+    "topology_approved": false,
+    "vehicle_connection_approved": false,
+    "runtime_changes": false
+  }
+}
