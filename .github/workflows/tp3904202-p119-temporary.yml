@@ -11,12 +11,12 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: '3647bf7244ac5ed4af9ae320fb33402685677228'
+          ref: '2a24ced11e51ebc413558f9a977f78e0263c5884'
       - name: Validate original gate and ledger
         shell: bash
         run: |
           set -euo pipefail
-          test "$(git rev-parse HEAD)" = '3647bf7244ac5ed4af9ae320fb33402685677228'
+          test "$(git rev-parse HEAD)" = '2a24ced11e51ebc413558f9a977f78e0263c5884'
           test "$(git hash-object research/tp3904202/review_gate.py)" = bd6662a6b9981314161321bb96382b3c562e2af2
           test "$(git hash-object research/tp3904202/deferred_review.json)" = 66cf7ab3912eff455de21cab2324868f0fea21fa
           python research/tp3904202/review_gate.py --self-test
@@ -33,6 +33,7 @@ jobs:
           assert all(p['document']['printed_page']==n for n,p in pages.items())
           assert all(not p.get('runtime_changes',False) and not p.get('vehicle_connection_approved',False) for p in pages.values())
           assert pages[119]['status']['page_capture_closed'] is True
+          assert pages[119]['status']['page_audit_complete'] is True
           print('HISTORICAL_OPEN_CAPTURE',sorted(n for n in pages if pages[n].get('status',{}).get('page_capture_closed',True) is False))
           rows=[(e,r) for e in l['entries'] for r in e['reviews'] if r.get('source_page')==119 and r.get('source_revision')==pages[119]['record_id']]
           assert len(rows)==95 and len({e['id'] for e,r in rows})==95
