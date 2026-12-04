@@ -9,6 +9,7 @@
 | `sensor_reference.py --vst-report` | [연구보고서 01](docs/VST_REPORT_01.md)의 VST 채널·진단 소켓·점멸 조작 기준을 오프라인 조회 |
 | [RSR 회로 연구](docs/RSR_RESEARCH.md) | 1994 순정 회로 대조와 합성 파형 SIL 결과 |
 | `stall_trace.py` | 시동 꺼짐 회로 후보 조회 및 기록된 CPS 파형의 차동·공통 모드 전압 분석 |
+| [시동 증상 분류와 TPS 검토](prototype/README.md#시동-증상-분류와-tps-검토) | 무크랭크·크랭킹 중 시동 불발·운전 중 꺼짐 구분과 공회전 스위치 비교 |
 | `capture_replay.py` | 저장된 원신호·파생 신호의 사건 전후 재생과 품질 확인 |
 | [오프라인 호스트 프로토타입](prototype/README.md) | 기록된 점멸코드·타이밍·분사·차속 분석과 Virtual ELM 응답 |
 | [R9 부품 연구](docs/COMPONENT_RESEARCH_R9.md) | 부품 번호 및 CPS·ECT·IAC·점화·MAF 기록 분석 |

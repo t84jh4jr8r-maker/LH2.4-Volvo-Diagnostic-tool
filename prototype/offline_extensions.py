@@ -1,12 +1,18 @@
 """Host-only diagnostic extensions. No physical transport or actuation."""
 import argparse
 import json
+from pathlib import Path
 import queue
+import sys
 
 from factory_spec_engine import load_specs
 from integrated import engine_state, dtc, run
 from offline_quality import idle_metrics
 from rom_reference import load_offsets, load_rom
+
+PROJECT_ROOT = str(Path(__file__).resolve().parents[1])
+if PROJECT_ROOT not in sys.path:
+    sys.path.insert(0, PROJECT_ROOT)
 
 COUNTERS=('dropped_crank_edges','dropped_samples','tx_overruns')
 def history_verified(meta):
@@ -37,6 +43,9 @@ def analyze_session(data, *, specs=None, rom=None, rom_offsets=None):
     if "component_research" in data:
         from component_research import analyze as analyze_components
         out["component_research"] = analyze_components(data["component_research"], rom)
+    if "driveability" in data:
+        from driveability import analyze_driveability
+        out["driveability"] = analyze_driveability(data["driveability"])
     return out
 
 def synthetic_edges(revs=6,tooth_us=1000):

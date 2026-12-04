@@ -26,16 +26,16 @@
       "value": {
         "engine_ecu_terminal": "LH 30",
         "through": "C3:5",
-        "source": "ignition switch terminal 50 request"
+        "source": "junction shared with ignition switch terminal 50, upstream of AW inhibitor 3/40"
       },
       "unit": null,
       "conditions": {
         "applicability": "1994 Volvo 940 GL B230FB, AW automatic, Bosch LH 935 and EZK 175",
-        "operating_state": "Crank request circuit"
+        "operating_state": "Shared START path and documented P/N sensing context during RUN"
       },
       "source": {
         "title": "Volvo 940 Wiring Diagrams, TP3904202",
-        "locator": "printed pp. 22, 42, 130",
+        "locator": "printed pp. 22, 42, 130; TP3904202-P022-R12 and P042-R4",
         "url": "https://ozvolvo.org/archive/?book=908864f399",
         "revision": "1994"
       },
@@ -43,7 +43,7 @@
         "status": "CONFIRMED",
         "target_status": "UNVERIFIED"
       },
-      "note": "This terminal observes the START request upstream of starter inhibition. Actual starter operation requires independent observation."
+      "note": "LH 30 is an observation of the shared node. The high state can also be associated with an open P/N path during RUN. Independent key/source, gear, downstream voltage and rotation observations are needed for localization. The installed voltage and connector cavity identities remain unverified."
     },
     {
       "id": "aw_transmission_starter_and_selector_locks",
@@ -65,7 +65,7 @@
         "status": "CONFIRMED",
         "target_status": "UNVERIFIED"
       },
-      "note": "The two drawings describe different circuits. A reading on LH 30 alone gives limited information about selector position or starter engagement."
+      "note": "The starter inhibitor and selector lock are separate. TP3904202 printed pp. 22 and 34 show the engine 15R supply separately from the START branch. An ordinary 3/40 contact opening does not directly interrupt the 15R path."
     },
     {
       "id": "aw_transmission_vss_to_lh",

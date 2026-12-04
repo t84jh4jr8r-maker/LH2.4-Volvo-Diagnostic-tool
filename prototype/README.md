@@ -21,6 +21,24 @@ python3 -m unittest discover -s prototype -p 'test_*.py'
 
 `virtual_elm.py`는 직접 입력한 값에 응답하는 읽기 전용 ELM 형식 파서다. 통신 포트와 실차 장치 연결은 구현 범위 밖이다. [전기 검토와 시동 꺼짐 분석](../docs/DIAGNOSTIC_SOURCE_REVIEW.md#시동이-꺼지기-직전의-회로-판정)
 
+## 시동 증상 분류와 TPS 검토
+
+```sh
+python3 prototype/offline_extensions.py examples/driveability_synthetic.json
+```
+
+`driveability`는 대상 B230FB/AW 프로파일과 한 사건의 저장된 관측을 받아 증상, 점검 순서, 회로 후보와 보류 사유를 반환한다. 전체 구간을 기록한 공통 시계와 관측값 검토가 필요하다. 관측이 없으면 `null` 또는 생략을 사용한다. 합성 예제에서는 키 START 중 P/N으로 확인했지만 3/40 입력에 있는 전압이 출력에서 사라져 스위치 주변 경로를 후보로 표시한다. [합성 예제](../examples/driveability_synthetic.json)
+
+| 증상 | 분류에 필요한 관측 |
+| --- | --- |
+| 크랭크축이 돌지 않음 | 엔진 정지 상태에서 시동을 시도했고, 그 구간의 크랭크축 회전 부재를 독립적으로 관측했다. |
+| 크랭킹은 되지만 시동 불발 | 엔진 정지 상태에서 크랭크축이 도는 것을 관측했고, 시동 시도 끝에 자체 운전으로 이어지지 않았다. |
+| 운전 중 시동 꺼짐 | 운전하던 엔진이 독립적으로 확인한 키 RUN 상태에서 꺼졌다. 기존 시동 꺼짐 분석에 `events`와 회전·시각 정보를 넘겨 신호 소실 순서를 확인한다. |
+
+`start_attempted`는 키 조작을 별도로 관측한 값이다. `crankshaft_rotated_during_start`는 스타터 제어선이나 ECU RPM 에지와 독립적인 관측으로 입력한다. LH 30의 관측값은 공유 노드의 상태로 보고한다. `key50_source_ok`, `selector_p_or_n`, `inhibitor_input_ok`, `inhibitor_output_ok`, `starter_terminal50_ok`에는 각각 확인한 항목만 넣는다. `observations.key_in_run`은 증상 시점의 RUN 관측이고, `events.key_in_run`은 별도로 관측한 RUN에서 OFF로의 전환이다. 전환이 첫 사건이면 키 OFF로 표시하고, 다른 신호 소실과 시각이 겹치면 분류를 보류한다. 릴레이 출력과 후속 신호의 순서 대조에는 `events`가 필요하다. [시동과 P/N 근거](../docs/DIAGNOSTIC_SOURCE_REVIEW.md#시동이-꺼지기-직전의-회로-판정)
+
+같은 JSON의 `component_research.tps`는 저장된 LH 2·EZK 7 공회전 스위치 전압을 각각 LH 5·EZK 20 기준으로 검토한다. 전원과 기록 무결성, 기준점, 교정, 불확실성을 확인하고 두 채널을 동시에 기록한 경우에만 양쪽의 역사적 VST 1.2 V 기준 분류를 비교한다. 경계와 불확실성이 겹치면 비교를 보류한다. 불일치 후보는 조사 방향에 참고하며 시동 원인 판정을 바꾸지 않는다. LH 3 전부하는 원시 전압 관측으로 제한된다. [TPS 문헌·정적 연구](https://github.com/t84jh4jr8r-maker/LH2.4-Volvo-Diagnostic-tool/blob/a69ae0dad9a9d52d9d3674f62a3a2cdc12cbdcd2/docs/TPS_RESEARCH.md)
+
 ## ECT 전압 기록 검토
 
 ```sh

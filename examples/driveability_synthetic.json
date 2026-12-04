@@ -1,0 +1,33 @@
+{
+  "driveability": {
+    "profile": {"model_year": 1994, "vehicle": "Volvo 940 GL", "engine": "B230FB", "transmission": "AW", "lh": "0280000935", "ezk": "0227400175"},
+    "provenance": "synthetic",
+    "capture": {"history_complete": true, "common_timebase": true, "observation_window_verified": true},
+    "observations": {
+      "engine_running_before": false,
+      "engine_running_after": false,
+      "start_attempted": true,
+      "crankshaft_rotated_during_start": false,
+      "battery_supply_ok": true,
+      "key50_source_ok": true,
+      "selector_p_or_n": true,
+      "lh30_high": true,
+      "inhibitor_input_ok": true,
+      "inhibitor_output_ok": false,
+      "starter_terminal50_ok": false
+    }
+  },
+  "component_research": {
+    "profile": {"model_year": 1994, "vehicle": "Volvo 940 GL", "engine": "B230FB", "transmission": "AW", "lh": "0280000935", "ezk": "0227400175"},
+    "provenance": "synthetic",
+    "tps": {
+      "powered": true,
+      "capture_integrity_verified": true,
+      "simultaneous_verified": true,
+      "channels": {
+        "lh": {"reference_point": "LH 5", "reference_verified": true, "calibration_verified": true, "voltage_v": 0.11, "uncertainty_v": 0.02},
+        "ezk": {"reference_point": "EZK 20", "reference_verified": true, "calibration_verified": true, "voltage_v": 0.12, "uncertainty_v": 0.02}
+      }
+    }
+  }
+}

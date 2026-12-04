@@ -71,6 +71,17 @@ def load_catalog(directory=CATALOG_DIR):
     return {domain: load_domain(domain, directory) for domain in DOMAINS}
 
 
+def target_profile():
+    """Return the shared offline capture identity for the owner-confirmed vehicle."""
+    target = next(record["value"] for record in load_domain("vehicle_b230fb")["records"]
+                  if record["id"] == "vehicle_b230fb_owner_profile")
+    return {
+        "model_year": target["model_year"], "vehicle": f'{target["make"]} {target["model"]}',
+        "engine": target["engine"], "transmission": target["transmission"].split()[0],
+        "lh": target["fuel_ecu"], "ezk": target["ignition_ecu"],
+    }
+
+
 def sensor_observations(signal=None):
     """Return the existing sensor-query fields from the central catalog."""
     rows = []

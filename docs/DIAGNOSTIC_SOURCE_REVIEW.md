@@ -163,7 +163,7 @@ python3 stall_trace.py <<'JSON'
 JSON
 ```
 
-스타터가 돌지 않는 증상은 START 요청, AW 시동 금지 스위치와 스타터 공급을 먼저 확인하는 별도 분기다. LH 30은 START 요청의 관측값이다. 크랭킹 중 시동 불발과 실제 꺼짐은 운전 조건과 기록을 따로 남긴다. [시동 회로 대조](LH24_CONNECTOR_REFERENCE.md#mitchell-1994-volvo-940-배선-pdf)
+크랭크축이 돌지 않는 증상은 START 요청, AW 시동 금지 스위치와 스타터 공급을 먼저 확인하는 별도 분기다. LH 30은 START와 RUN 중 P/N 감지에 공유되는 노드다. 키의 실제 START 출력, 기어 위치, 스위치 이후 전압과 크랭크축 회전은 별도로 관측한다. 3/40 접점의 일반적인 개방으로 엔진의 15R 공급이 직접 끊기는 경로는 도면에 없다. [시동 증상 오프라인 분류](../prototype/README.md#시동-증상-분류와-tps-검토) · [TP3904202 전원 경로 대조](https://github.com/t84jh4jr8r-maker/LH2.4-Volvo-Diagnostic-tool/blob/fa985295db3a051c2c2724013adc55f00bb4dc58/research/tp3904202/aw70_aw71_inhibitor_stall_audit.json)
 
 ### 크랭크 센서 저장 파형 요약
 

@@ -109,6 +109,143 @@
       "note": "Also branches toward LH."
     },
     {
+      "id": "tps_recorded_voltage_points",
+      "value": {
+        "lh": {"signal_pin": "LH 2", "reference_point": "LH 5", "net": "idle_shared"},
+        "ezk": {"signal_pin": "EZK 7", "reference_point": "EZK 20", "net": "idle_shared"},
+        "wot_lh": {"signal_pin": "LH 3", "reference_point": "LH 5", "net": "wot_candidate"}
+      },
+      "unit": null,
+      "conditions": {
+        "applicability": "1994 940 B230FB 배선도와 역사적 TP32053/1 정비 절차에 따른 측정점 후보",
+        "operating_state": "전원이 인가된 상태에서 이미 저장한 ECU 단자별 전압 기록 검토"
+      },
+      "source": {
+        "title": "1994 940 배선도 TP3904202 및 Volvo TP32053/1",
+        "locator": "TP3904202 인쇄 22·34쪽, TP32053/1 EA·EB·ED 인쇄 17–19·21쪽",
+        "url": "https://ozvolvo.org/archive/?book=908864f399",
+        "revision": "1994"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "LH 2와 EZK 7은 스위치 3/50의 공회전 신호를 공유한다. 대상 차량의 LH 3 전부하 경로 및 ECU 기준점 적용성은 미검증이다."
+    },
+    {
+      "id": "tps_historical_vst_idle_boundary",
+      "value": 1.2,
+      "unit": "V",
+      "conditions": {
+        "applicability": "Volvo 700/900 LH 2.4용 VST 절차의 역사적 비교 기준",
+        "operating_state": "EA의 Running Test 진입과 EB의 LH 2·EZK 7 상태 비교"
+      },
+      "source": {
+        "title": "Volvo TP32053/1",
+        "locator": "EA·EB 인쇄 17–19쪽, 동기 공회전 비교는 EB 인쇄 18쪽",
+        "url": "https://ozvolvo.org/archive/?book=d229ebbd15"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "EB3의 전압계 지시값은 닫힌 접점 약 0 V, 열린 접점 약 12 V다. VST 경계와 측정 불확실성이 겹치면 보류한다. 935·175의 입력 전환 임계값은 미확인이다."
+    },
+    {
+      "id": "tps_historical_unpowered_harness_resistance",
+      "value": {"min": 2000, "max": 3000},
+      "unit": "Ω",
+      "conditions": {
+        "applicability": "Volvo 240 LH 2.4 TP31361/1의 검사 E9",
+        "operating_state": "LH ECU 분리, 키 OFF, 공회전 접점을 연 상태의 하네스 저항"
+      },
+      "source": {
+        "title": "Volvo TP31361/1",
+        "locator": "E9, 인쇄 41–42쪽",
+        "url": "https://manualzz.com/doc/6286537/volvo-lh-jetronic-2.4-fuel-system-service-manual"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "분리 상태의 하네스 검사값이다. 전원이 인가된 ECU의 풀업과 등가 출력 임피던스는 미검증이다."
+    },
+    {
+      "id": "tps_mechanical_switch_part_candidate",
+      "value": {"bosch": "0280120325", "volvo": "3517068-7", "type": "dual_contact_switch"},
+      "unit": null,
+      "conditions": {
+        "applicability": "Volvo 240 LH2.4의 문헌상 부품이며 1994 940 B230FB 장착품 후보",
+        "operating_state": "카탈로그와 차량 부품 식별 정보 대조"
+      },
+      "source": {
+        "title": "Volvo TP31361/1 및 700/900 Data Sheet 1991–1994 Group 23",
+        "locator": "TP31361/1 인쇄 2쪽, 그룹 23 비교 자료 PDF 15쪽",
+        "url": "https://github.com/redblockpowered/lh-jetronic/blob/18cd59919784a22df038236d8d6df50f1b328944/oddities/LH2.4%20Fault%20Tracing.pdf#page=4"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "기계식 접점의 연속 개도 환산은 정의되지 않는다. Bosch 접점 번호를 하네스 단자 번호로 사용할 근거는 미확인이다."
+    },
+    {
+      "id": "tps_lh935_firmware_observations",
+      "value": {
+        "upstream_commit": "18cd59919784a22df038236d8d6df50f1b328944",
+        "image_count": 2,
+        "different_byte_count": 9702,
+        "candidate_wot_flag_and_adder_zero_both": true,
+        "dtc_213_triplet_present_both": true,
+        "physical_pin_to_cpu_bit": null,
+        "target_wot_behavior": null,
+        "target_dtc_213_dispatch": null,
+        "target_dtm2_333_response": null
+      },
+      "unit": null,
+      "conditions": {
+        "applicability": "고정 업스트림의 두 935 ROM 이미지에서 대조한 정적 관측",
+        "operating_state": "기존 파일의 Git blob 식별 확인 후 읽기 전용 분석"
+      },
+      "source": {
+        "title": "B230FB TPS 정적 펌웨어 근거",
+        "locator": "tps_firmware_evidence.json, 업스트림 935 v1010205 및 v1010307",
+        "url": "https://github.com/t84jh4jr8r-maker/LH2.4-Volvo-Diagnostic-tool/blob/a69ae0dad9a9d52d9d3674f62a3a2cdc12cbdcd2/research/tps/tps_firmware_evidence.json"
+      },
+      "verification": {
+        "status": "CONFIRMED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "확인은 두 파일의 정적 관측에 한한다. XDF 표식, 장착 ROM, 진단 응답과 실제 입력 기능은 미검증이다. 전부하 또는 역사적 코드의 부재를 결함으로 분류할 근거가 없다."
+    },
+    {
+      "id": "tps_provisional_shared_input_loading",
+      "value": {
+        "channel_input_ohm": 10000000,
+        "channels": 2,
+        "assumed_source_resistance_ohm": [2000, 15000],
+        "assumed_source_v": 16,
+        "calculated_drop_v": [0.0064, 0.0479],
+        "proposed_total_perturbation_v": 0.05,
+        "measured_powered_source_resistance_ohm": null
+      },
+      "unit": null,
+      "conditions": {
+        "applicability": "두 등가 계측 입력을 병렬로 둔 모델의 가정",
+        "operating_state": "순수 저항성 정상 상태. 과도, 접지, 누설과 정전용량 제외"
+      },
+      "source": {
+        "title": "TPS 전기 검증 연구",
+        "locator": "TPS_HARDWARE_REQUIREMENTS.md, 병렬 입력 부하 계산",
+        "url": "https://github.com/t84jh4jr8r-maker/LH2.4-Volvo-Diagnostic-tool/blob/a69ae0dad9a9d52d9d3674f62a3a2cdc12cbdcd2/docs/TPS_HARDWARE_REQUIREMENTS.md"
+      },
+      "verification": {
+        "status": "CALCULATED",
+        "target_status": "UNVERIFIED"
+      },
+      "note": "계산은 가정 범위의 로딩만 나타낸다. 대상 연결과 부품 승인에는 실제 입력 구성·과도·재현 측정이 필요하다."
+    },
+    {
       "id": "tps_r9_tps_type",
       "value": "switch",
       "unit": "type",

@@ -219,6 +219,15 @@ def _candidate(rule, observations):
     }
 
 
+def match_circuit_observations(observations, rules=RULES):
+    """Return circuit candidates for matching, independently qualified observations."""
+    return [
+        _candidate(rule, dict(rule.observations))
+        for rule in rules
+        if all(observations.get(signal) is expected for signal, expected in rule.observations.items())
+    ]
+
+
 def _capture_issues(capture):
     issues = []
     if capture.get("history_complete") is not True:
@@ -422,11 +431,7 @@ def analyze_stall(record):
     if issues:
         return {"status": "NOT_TESTED", "issues": issues, "candidates": [], **report}
 
-    candidates = [
-        _candidate(rule, dict(rule.observations))
-        for rule in RULES
-        if all(observations.get(signal) is expected for signal, expected in rule.observations.items())
-    ]
+    candidates = match_circuit_observations(observations)
     return {
         "status": "SUSPECTED" if candidates else "INCONCLUSIVE",
         "candidates": candidates,

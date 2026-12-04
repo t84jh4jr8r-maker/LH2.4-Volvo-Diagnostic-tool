@@ -9,8 +9,9 @@ from component_observation import claim_value, normalize_part, require_number, r
 from component_edges import cps_polarity, ignition_reference
 from component_iac import fan_event, iac_checks
 from component_sensors import ect_capture, ect_reference, maf_reference
+from component_tps import tps_snapshot
 from rom_reference import load_rom, require_rom
-from specifications import load_catalog
+from specifications import load_catalog, target_profile
 
 
 REFERENCE_ROM_SHA256 = {
@@ -24,17 +25,9 @@ ANALYZERS = {
     "cps": cps_polarity,
     "ignition": ignition_reference,
     "maf": maf_reference,
+    "tps": tps_snapshot,
     "fan_event": fan_event,
 }
-
-
-def target_profile():
-    target = claim_value("vehicle_b230fb", "vehicle_b230fb_owner_profile")
-    return {
-        "model_year": target["model_year"], "vehicle": f'{target["make"]} {target["model"]}',
-        "engine": target["engine"], "transmission": target["transmission"].split()[0],
-        "lh": target["fuel_ecu"], "ezk": target["ignition_ecu"],
-    }
 
 
 def load_db():
