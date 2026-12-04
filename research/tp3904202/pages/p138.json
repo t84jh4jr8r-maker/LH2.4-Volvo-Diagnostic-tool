@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "record_id": "TP3904202-P138-R0",
+  "record_id": "TP3904202-P138-R1",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -1159,5 +1159,31 @@
     "original_python_138_check": "PASS on pinned 7026d1339a54428cf232fb78833791b5d17e2335",
     "review_audit_commit": "7026d1339a54428cf232fb78833791b5d17e2335",
     "staged_decisions_commit": "06552fe17ed791c8c228fd98e254fed6cefa8e4c"
-  }
+  },
+  "deferred_reaudit": [
+    {
+      "id": "P138-D01",
+      "source_page": 139,
+      "source_revision": "TP3904202-P139-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "2/7 six external terminal wire list agrees p138, including two colors at2; C79 pins1–3 and 3/14 three leads corroborate. No relay internal state, input timing, part number, actual socket map or fuse amperage.",
+      "evidence_locator": "printed p139 / PDF141, P139-05/06/18"
+    },
+    {
+      "id": "P138-D02",
+      "source_page": 139,
+      "source_revision": "TP3904202-P139-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "Five two-pin motor connectors and C144/C143/C79/C1/C3/C149/C150/C23 labels match p138. 3/78 selected motor6/7 confirmed physically in document; contact1/8 not marked. Actual mating sides and optional equipment unverified.",
+      "evidence_locator": "printed p139 / PDF141, P139-01–17/19"
+    },
+    {
+      "id": "P138-D03",
+      "source_page": 139,
+      "source_revision": "TP3904202-P139-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "Physical31/31 strip and31/10 attachment and 2/7 wire list corroborate schematic ground reference; no motor waveform/current, loaded impedance, safe limits or vehicle connection.",
+      "evidence_locator": "printed p139 / PDF141, P139-09/18"
+    }
+  ]
 }
