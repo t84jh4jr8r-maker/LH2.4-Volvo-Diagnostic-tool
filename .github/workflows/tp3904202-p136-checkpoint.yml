@@ -11,30 +11,79 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: e171889029fb6561bb398f135060c87917834c85
+          ref: 3bd062c2cda8515b5205defe43b5ac1149017665
+          fetch-depth: 0
       - run: |
+          set -e
           git rev-parse HEAD
-          git ls-tree -r HEAD research/tp3904202
-          git rev-parse HEAD:research/tp3904202/review_gate.py
+          test "$(git rev-parse HEAD:research/tp3904202/review_gate.py)" = bd6662a6b9981314161321bb96382b3c562e2af2
+          test "$(git rev-parse HEAD:research/tp3904202/deferred_review.json)" = 12391ad9f3cf6f51c519f06d3cd9268459338a4a
           python research/tp3904202/review_gate.py --self-test
-          python research/tp3904202/review_gate.py 135 --check
-          python research/tp3904202/review_gate.py 136 > p136_queue.json
+          python research/tp3904202/review_gate.py 136 --check
           python - <<'PY'
-          import json, pathlib, importlib.util
+          import json,pathlib,subprocess,collections,importlib.util,re
           root=pathlib.Path('research/tp3904202')
-          spec=importlib.util.spec_from_file_location('gate',root/'review_gate.py')
-          gate=importlib.util.module_from_spec(spec);spec.loader.exec_module(gate)
-          ledger=json.loads((root/'deferred_review.json').read_text())
-          queue=json.loads(pathlib.Path('p136_queue.json').read_text())['pending_reviews']
-          print('P136_PENDING',len(queue))
-          for q in queue: print(q['id'],q['issue'],'; '.join(q['reasons']))
-          nums=[int(p.stem[1:]) for p in (root/'pages').glob('p*.json')]
-          print('MISSING',sorted(set(range(1,137))-set(nums)))
-          print('LEDGER',len(ledger['entries']),sum(len(e['reviews']) for e in ledger['entries']))
-          counts={n:len(gate.queue(ledger,json.loads((root/'pages'/f'p{n:03}.json').read_text()),n)) for n in sorted(nums) if n<136}
-          print('REGRESSION',sum(counts.values()),sum(x>0 for x in counts.values()))
+          baseline='998d2b1ff8c4bcb50c0edbf2646f793005985ca2'
+          def git(*a): return subprocess.check_output(['git',*a])
+          def old(p): return json.loads(git('show',baseline+':'+str(p)))
+          def load(p): return json.loads(p.read_text())
+          ledger=load(root/'deferred_review.json')
+          previous=old(root/'deferred_review.json')
+          assert {k:v for k,v in ledger.items() if k!='entries'}=={k:v for k,v in previous.items() if k!='entries'}
+          assert len(previous['entries'])==391 and len(ledger['entries'])==394
+          assert sum(len(e['reviews']) for e in previous['entries'])==8009
+          assert sum(len(e['reviews']) for e in ledger['entries'])==8197
+          oldmap={e['id']:e for e in previous['entries']}
+          for i,e in enumerate(ledger['entries'][:391]):
+              prior=previous['entries'][i]
+              assert e['id']==prior['id']
+              assert e['reviews'][:len(prior['reviews'])]==prior['reviews']
+              assert {k:v for k,v in e.items() if k not in ('reviews','status')}=={k:v for k,v in prior.items() if k not in ('reviews','status')}
+              if e['id']=='P018-D02': assert prior['status']=='OPEN' and e['status']=='PARTIAL'
+              else: assert e['status']==prior['status']
+          assert [e['id'] for e in ledger['entries'][391:]]==['P136-D01','P136-D02','P136-D03']
+          page=load(root/'pages/p136.json')
+          decisions={r['id']:r for r in page['sequential_review_disposition']['review_decisions']}
+          assert len(decisions)==188
+          counts=collections.Counter()
+          links=collections.defaultdict(list)
+          for e in ledger['entries']:
+              for r in e['reviews']:
+                  if r['source_page']!=136: continue
+                  assert r['source_revision']==page['record_id']
+                  d=decisions[e['id']]
+                  for k in ('outcome','evidence_locator','rationale'): assert r[k]==d[k]
+                  counts[r['outcome']]+=1
+                  if r['outcome']!='NO_NEW_EVIDENCE':
+                      commit=r['origin_review_commit']; n=e['origin_page']; path=root/'pages'/f'p{n:03}.json'
+                      subprocess.check_call(['git','merge-base','--is-ancestor',commit,'HEAD'])
+                      linked=json.loads(git('show',commit+':'+str(path)))
+                      finding={'id':e['id'],'source_page':136,'source_revision':page['record_id'],'outcome':r['outcome'],'finding':r['rationale'],'evidence_locator':r['evidence_locator']}
+                      assert finding in linked['deferred_reaudit']
+                      assert finding in load(path)['deferred_reaudit']
+                      links[n].append(finding)
+          assert counts=={'NO_NEW_EVIDENCE':161,'PARTIAL_EVIDENCE':24,'CONFLICT':3}
+          assert len(links)==22
+          for n,findings in links.items():
+              path=root/'pages'/f'p{n:03}.json'
+              before=old(path); after=load(path)
+              assert after['deferred_reaudit']==before.get('deferred_reaudit',[])+findings
+              assert int(after['record_id'].split('-R')[-1])==int(before['record_id'].split('-R')[-1])+1
+              assert {k:v for k,v in after.items() if k not in ('record_id','deferred_reaudit')}=={k:v for k,v in before.items() if k not in ('record_id','deferred_reaudit')}
+          for path in [root/'deferred_review.json',root/'pages/p136.json',*[root/'pages'/f'p{n:03}.json' for n in links]]:
+              assert path.read_text()==json.dumps(load(path),ensure_ascii=False,indent=2)+'\n',str(path)
+          pages={int(p.stem[1:]):p for p in (root/'pages').glob('p*.json')}
+          assert set(range(1,137))<=set(pages)
+          spec=importlib.util.spec_from_file_location('gate',root/'review_gate.py');gate=importlib.util.module_from_spec(spec);spec.loader.exec_module(gate)
+          pending={n:len(gate.queue(ledger,load(p),n)) for n,p in sorted(pages.items())}
+          open_captures=[n for n,p in sorted(pages.items()) if n<136 and not load(p).get('status',{}).get('page_capture_closed',False)]
+          print('IMMUTABLE_HISTORY_OK',len(previous['entries']),8009)
+          print('REVIEWS',dict(counts),'LINKS',sum(map(len,links.values())),'ORIGIN_PAGES',sorted(links))
+          print('LEDGER',len(ledger['entries']),sum(len(e['reviews']) for e in ledger['entries']),dict(collections.Counter(e['status'] for e in ledger['entries'])))
+          print('REGRESSION',sum(v for n,v in pending.items() if n<136),sum(v>0 for n,v in pending.items() if n<136))
+          print('HISTORICAL_OPEN_CAPTURES',open_captures)
+          print('P136_PENDING',pending[136])
+          assert pending[136]==0
+          assert not page['runtime_changes'] and not page['vehicle_connection_approved'] and not page['status']['topology_approved']
+          print('P136_FULL_LEDGER_AND_ORIGIN_VALIDATION_PASS')
           PY
-      - uses: actions/upload-artifact@v4
-        with:
-          name: p136-review-queue
-          path: p136_queue.json
