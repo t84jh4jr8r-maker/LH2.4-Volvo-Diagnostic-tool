@@ -59,12 +59,12 @@ jobs:
           assert counts=={'NO_NEW_EVIDENCE':123,'PARTIAL_EVIDENCE':45,'CONFLICT':3},counts
           assert [e['id'] for e in now['entries'][-3:]]==['P135-D01','P135-D02','P135-D03']
           assert all(not e['reviews'] for e in now['entries'][-3:])
-          for before,after in zip(data[:-1],data[:-1]):
-              file=root/'pages'/f"p{before['document']['printed_page']:03d}.json"
+          for after in data[:-1]:
+              file=root/'pages'/f"p{after['document']['printed_page']:03d}.json"
               orig=old_json(file,'ce12230c79e46d7c984af801c97dca3846813db0')
               for k,v in orig.items():
                   if k=='record_id': continue
-                  if k=='deferred_reaudit':
+                  if k=='deferred_reaudit' and isinstance(v,list):
                       assert v==after[k][:len(v)],file
                   else: assert v==after[k],(file,k)
           spec=importlib.util.spec_from_file_location('gate',root/'review_gate.py')
