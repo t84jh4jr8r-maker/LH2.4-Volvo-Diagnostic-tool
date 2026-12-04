@@ -35358,6 +35358,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p133 P133-01,07",
           "rationale": "Central strip and body lug repeated, no front lamp/fan/pump ground allocation, correlated disturbance or impedance measurement."
+        },
+        {
+          "source_page": 134,
+          "source_revision": "TP3904202-P134-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "P134-N07 adds ABS hydraulic8/15:13 SB to raw31/1,31/2 and ECU20/34 to31/6. Front shared-ground allocation evidence, not a measured common conductor or lighting/fan/pump disturbance.",
+          "evidence_locator": "printed p134 P134-N07 adds ABS hydraulic8/15",
+          "origin_review_commit": "940754143770f225c2c1be3e1e9eca7baa5bb4d1"
         }
       ]
     },
@@ -48174,6 +48182,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p133 P133-01,06",
           "rationale": "F4 position and 3/9 already documented; no North American profile, towing, C1:28/D5 or extra lamp. No new dedicated circuit evidence."
+        },
+        {
+          "source_page": 134,
+          "source_revision": "TP3904202-P134-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "P134-N02 independently shows permanent F2/F4 common supply and F4 GN-Y through C7/3/9 to7/75:9 and ABS25. No North American rear branch, market assignment, D5, C1:28, actual fuse/switch ratings or complete p66 audit.",
+          "evidence_locator": "printed p134 P134-N02 independently shows permanent F2/F4 common supply and F4 GN-Y through C7/3/9 to7/75",
+          "origin_review_commit": "7255109181f934dc499de5a625b9298345aacaf5"
         }
       ]
     },
@@ -60671,6 +60687,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p133 P133-01,07",
           "rationale": "Physical shared grounds previously known; no D:4/K/C:15/module8 or measured reference behavior."
+        },
+        {
+          "source_page": 134,
+          "source_revision": "TP3904202-P134-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "P134-N03 shows D:4 BL-R as feed to brake fluid10/84 and ABS10/82. B:4 GN joins ABS29 and hydraulic11, distinct from K/C:15. No module8 return, 31/31 or actual reference impedance.",
+          "evidence_locator": "printed p134 P134-N03 shows D",
+          "origin_review_commit": "9739505fbe933da4096210cc15756cc705c3d3c2"
         }
       ]
     },
@@ -60987,6 +61011,14 @@
           "evidence_locator": "printed p132 S132-03,04",
           "rationale": "7/75:9 brake input branches with 2/45 contact1, optional C155 and other offpage lines; separate solenoid ground through31/31→31/10. Additional potential native/observer brake input loading context; no warning K/C:15/D:4, threshold, internal monitor topology, actual false warning or suppression demonstrated.",
           "origin_review_commit": "5186d12f5c0e7b9a9122345fba4e7051fb84252a"
+        },
+        {
+          "source_page": 134,
+          "source_revision": "TP3904202-P134-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "P134-N02/N03/N08 expands independent brake signal and shared cluster-supply loads: ABS25 on brake-switch output, ABS29/hydraulic11 on ABS lamp, D+ to ABS15. These are additional observer fault-correlation candidates; no measured false assertion/suppression of 10/88, K or C:15.",
+          "evidence_locator": "printed p134 P134-N02/N03/N08 expands independent brake signal and shared cluster-supply loads",
+          "origin_review_commit": "9739505fbe933da4096210cc15756cc705c3d3c2"
         }
       ]
     },
@@ -62819,6 +62851,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p133 P133-01,06,07",
           "rationale": "F4 location and brake switch lead colors corroborate previous p109/p132 but no D:4, F12/15/9, S/5, 31/13 or failure/observer evidence."
+        },
+        {
+          "source_page": 134,
+          "source_revision": "TP3904202-P134-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "P134-N02/N03 confirms permanent F4→C7/3/9→7/75:9 plus ABS25 branch and separate 15R D:4 supply to ABS/brake-fluid lamps. 5/S protected F12 feed and 31/10/31/13 not drawn. No measured brownout/observer effect.",
+          "evidence_locator": "printed p134 P134-N02/N03 confirms permanent F4→C7/3/9→7/75",
+          "origin_review_commit": "ef2811968d27875ef4b33be55ae3d12d0f8450f9"
         }
       ]
     },
@@ -66492,6 +66532,14 @@
           "evidence_locator": "printed p131 P131-A",
           "rationale": "Physical 10/79 upward arrow holder and L:2 Y-R/D:4 BL-R; p130 distinguishes OD command vs actual gear. Owner button observation is unmeasured. Distinct from bulb-failure C:15/7/75, other lamps and D1/D2 sensor path; no PCB, diode rail, 11/41, optical loading, hydraulic or actual observer proof.",
           "origin_review_commit": "d3ade2708734467cb9971358774ff6ed43b93ba5"
+        },
+        {
+          "source_page": 134,
+          "source_revision": "TP3904202-P134-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "P134-N04 shows D1 GN-W and D2 BN-W raw signals branching to ABS7/9 via C155; independent from ECU20/34 ground31/6. D4 15R feed corroborated, D3/E not shown; no differential/common-mode or electrical qualification.",
+          "evidence_locator": "printed p134 P134-N04 shows D1 GN-W and D2 BN-W raw signals branching to ABS7/9 via C155; independent from ECU20/34 ground31/6. D4 15R feed corroborated, D3/E not shown; no differential/common-mode or electrical qualification.",
+          "origin_review_commit": "7739fe4184b53f436abc0f37d7c38d8ab5cfac88"
         }
       ]
     },
@@ -66686,6 +66734,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p117 physical panels and central route; p116 comparison",
           "rationale": "No temperature/fuel sender or switch state evidence beyond physical speed pickup; no curve, matrix, or actual fitment."
+        },
+        {
+          "source_page": 134,
+          "source_revision": "TP3904202-P134-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "P134-N03 shows 7/4 float switch VO→C2:19→B2 brake-fluid lamp, SB→31/2. No mechanical threshold, contact state matrix, installed part or safe observer loading.",
+          "evidence_locator": "printed p134 P134-N03 shows 7/4 float switch VO→C2",
+          "origin_review_commit": "7739fe4184b53f436abc0f37d7c38d8ab5cfac88"
         }
       ]
     },
@@ -66809,6 +66865,14 @@
           "evidence_locator": "printed p131 P131-A",
           "rationale": "Physical 10/79 upward arrow holder and L:2 Y-R/D:4 BL-R; p130 distinguishes OD command vs actual gear. Owner button observation is unmeasured. Distinct from bulb-failure C:15/7/75, other lamps and D1/D2 sensor path; no PCB, diode rail, 11/41, optical loading, hydraulic or actual observer proof.",
           "origin_review_commit": "d3ade2708734467cb9971358774ff6ed43b93ba5"
+        },
+        {
+          "source_page": 134,
+          "source_revision": "TP3904202-P134-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "P134-N03/N08 documents B:2 brake-fluid and B:4 ABS lamp, D:4 shared 15R feed and D+→C:16 charge lamp plus ABS15. Not an optical/PCB diode-test or observer immunity verification.",
+          "evidence_locator": "printed p134 P134-N03/N08 documents B",
+          "origin_review_commit": "7739fe4184b53f436abc0f37d7c38d8ab5cfac88"
         }
       ]
     },
@@ -67282,6 +67346,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p130 S130-04",
           "rationale": "E destination only; no 7/33,D1/D2,S−/A2, winding/passive/seal/routing evidence."
+        },
+        {
+          "source_page": 134,
+          "source_revision": "TP3904202-P134-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "P134-N04 shows unnamed two-terminal rear sensor connector1 BN↔BN-W and2 GN-W both sides, with twist-like drawing; new parallel ABS route. No enclosure ID, actual seal, cable geometry or third terminal.",
+          "evidence_locator": "printed p134 P134-N04 shows unnamed two-terminal rear sensor connector1 BN↔BN-W and2 GN-W both sides, with twist-like drawing; new parallel ABS route. No enclosure ID, actual seal, cable geometry or third terminal.",
+          "origin_review_commit": "79589f96c1b9e49ff9fe5e22b07e0e8715d8b482"
         }
       ]
     },
@@ -67435,6 +67507,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p133 P133-02,07",
           "rationale": "Four selective R leads add distribution comparison logged P087-D02/P105-D02; no5/1/C1,31/6 or11/41. No new fitted branch count or continuity."
+        },
+        {
+          "source_page": 134,
+          "source_revision": "TP3904202-P134-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "P134-N04/N07 confirms C1:11/12 to instrument and ABS, ABS20/34 ground31/6 separately. No physical ring terminal/face orientation, 11/41 rating or fitted 15/1 count.",
+          "evidence_locator": "printed p134 P134-N04/N07 confirms C1",
+          "origin_review_commit": "79589f96c1b9e49ff9fe5e22b07e0e8715d8b482"
         }
       ]
     },
