@@ -1,0 +1,457 @@
+{
+  "schema_version": 2,
+  "record_id": "TP3904202-P158-R0",
+  "document": {
+    "id": "TP3904202",
+    "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
+    "printed_page": 158,
+    "pdf_page_1_based": 160
+  },
+  "runtime_changes": false,
+  "vehicle_connection_approved": false,
+  "next": {
+    "printed_page": 159
+  },
+  "status": {
+    "image": "CONFIRMED",
+    "scope": "MCC_FUNCTION_DIAGRAM_SHARED_B230_LH24_REGINA_ENDPOINT_EXCLUDED",
+    "page_capture_closed": true,
+    "page_audit_complete": false,
+    "topology_approved": false,
+    "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
+    "audit_limit": "Deferred review and original Python gate pending."
+  },
+  "topic": "Manual Climate Control (MCC)",
+  "source_locator": "SHA-256 verified, 173 pages; printed158/PDF160/fitz159, 596x842pt; full 3x, three overlapping 5x regions, 9x switch, pressure/ECU, servo and fuse regions inspected. Limited identity lookahead p168/169, not full capture.",
+  "source_condition": "Printed: fan must be ON at any speed for climate operation, signal from 4/40B:6 to 4/40A:7; shown fan speed 1, climate unit ON. Red highlights document state only; not measured voltage/current, not a complete multi-speed truth table.",
+  "components": [
+    "1/1",
+    "15/1",
+    "3/1",
+    "11/16",
+    "C19",
+    "20/18",
+    "6/28",
+    "4/40",
+    "6/27",
+    "31/10",
+    "6/26",
+    "C51",
+    "C2",
+    "5/1",
+    "D1",
+    "C3",
+    "4/23",
+    "8/3",
+    "31/60",
+    "C54",
+    "C154",
+    "C163",
+    "C161",
+    "7/41",
+    "7/53"
+  ],
+  "excluded_endpoints": [
+    {
+      "endpoint": "4/25:15",
+      "identity": "Regina MFI per p168",
+      "wire": "GN-R",
+      "region": "lower left common A/C junction",
+      "status": "EXCLUDED_REGINA_PROFILE",
+      "note": "Preserve printed alternative, never merge into LH2.4 target ECU or assume both installed."
+    }
+  ],
+  "observations": [
+    {
+      "id": "P158-O01",
+      "finding": "1/1 positive R→15/1→two R to3/1:30; negative ground pictogram. 3/1 X SB→11/16 upper1/lower2 SB→C19:1 SB→junction J_X_F16. Branches to4/40 C:1 SB and A:12 SB. 15I printed at ignition symbol but no external wire here; no F14/F15 bridge. F16 nominal30 A in p4, no measured current or installed rating."
+    },
+    {
+      "id": "P158-O02",
+      "finding": "4/40 B/C selector 0–5, movable common C:1 touching stationary1. Stationary0 no visible output. Stationary1→B:4 Y-R and marked junction to B:6 Y-R→A:7. Stationary2→B:5 W-BN;3→B:3 W-SB;4→B:1 Y-W;5→C:2 R-W. B:6 external MCC signal differs p156 4/43 B6 no external lead drawn. Printed any-speed precondition retained independently of visible speed1 contact geometry; actual enable levels/timing and other positions unverified."
+    },
+    {
+      "id": "P158-O03",
+      "finding": "20/18 three terminal groups 1,2 / 1,2 / 4,2,3,1. Use page-local motor-feed pair M, return/bypass pair G and four-tap T only, not physical connector names. T4 Y-R from B4→first resistor→T2 W-BN from B5→second→T3 W-SB from B3→third→T1 Y-W from B1→fourth→temperature-marked series symbol→M2 positive junction→G2 R-W to C2 bypass. No numeric resistance, protector type or threshold."
+    },
+    {
+      "id": "P158-O04",
+      "finding": "20/18 M2 R-W→unnamed motor connector2→SB→6/28; 6/28 other SB→unnamed connector1→W-SB→marked J_GROUND→31/10 and M1 W-SB. M1 internally linked G1 W-SB→4/40 A:1. Return bridge crosses positive junction path without marked connection. Distinct W-SB resistor tap T3, motor return and A1 reference must not be joined solely by color. Both motor-side leads SB; no motor terminal numbers printed on motor symbol itself."
+    },
+    {
+      "id": "P158-O05",
+      "finding": "6/27 (p168 raw identity 'Servo motor, throttle control'; MCC context, not engine TPS) shows variable resistor ends5 and3, wiper4, separate motor1/2 with + at1 as drawn. A:14 BL-R→6/27:5; A:3 GR-W→:3; A:4 GR-R→:4; A:5 GN-R→:1; A:2 Y-GN→:2. No mechanical function, end-stop, command polarity truth table, range, reference voltage, feedback transfer or driver internals established."
+    },
+    {
+      "id": "P158-O06",
+      "finding": "6/26 D+ R→C51:4→C2:22→marked J_DPLUS→5/1 C:16 R and D1:4 R→4/40 A:8. p14/p40 confirm named D+ route. Distinct from battery B+ and F16 X; no D+ measured threshold, alternator ripple, charging/engine-running logic or loading allowance."
+    },
+    {
+      "id": "P158-O07",
+      "finding": "LH2.4 4/23:15 dashed GN-Y→C3:21 dashed GN-Y→D1:2→solid GN-Y→4/40 A:9. Preserve dashed segments and variant uncertainty; p22/24 offpage MCC destination now directly shown. No signal direction, polarity, analog/digital semantics, waveform or timing proven."
+    },
+    {
+      "id": "P158-O08",
+      "finding": "4/40 A:10 GN-R→7/53 two-terminal bridged contact symbol (p169 low-pressure sensor A/C)→GN-R→C161:1 junction. C161:1 left joins solid GN-R branch to right terminal of7/41 and GN-R through C163:1→GN-SB to same right-side terminal region. 7/41 (p169 high-pressure sensor A/C) two-terminal bridged symbol. Left terminal region has GN-R to C163:2→GN-SB to clutch connector1 and GN-R to diagonal-marked C154 raw3/1→J_AC. Preserve two drawn routes with raw connector labels, do not interpret as simultaneous fitted parallel paths without variant evidence."
+    },
+    {
+      "id": "P158-O09",
+      "finding": "J_AC marked lower left GN-R to LH4/23:14, to printed alternative4/25:15 excluded Regina, to C154 raw diagonal3/1 via GN-R, and to C54:2 via GN-R (GN-SB). C54:2 upper GN-R→unnamed clutch connector1 joins GN-SB from C163:2; SB lead to8/3 solenoid coupling. 8/3 has solid local ground symbol plus dashed SB→unnamed connector2→SB→31/60 alternative. No common physical ground or actual pressure thresholds, compressor command direction, relay internals, clutch current or engagement feedback assumed."
+    },
+    {
+      "id": "P158-O10",
+      "finding": "4/40 A:11 W→D1:3 W→marked junction→5/1 A:5 W; A:13 BL→D1:1 BL→marked junction→5/1 B:1 BL. p114 rheostat associations; neither actual dimming curve, internal MCC lamp connection nor voltage level established. A:6 not drawn; no empty cavity assumption. A connector shown only external terminals; no internal module logic."
+    }
+  ],
+  "terminal_labels": {
+    "3/1": {
+      "30": [
+        "R",
+        "R"
+      ],
+      "X": "SB",
+      "15I": "label only"
+    },
+    "11/16": {
+      "upper1": "SB",
+      "lower2": "SB"
+    },
+    "C19": {
+      "1": "SB"
+    },
+    "4/40": {
+      "C": {
+        "1": "SB",
+        "2": "R-W"
+      },
+      "B": {
+        "1": "Y-W",
+        "3": "W-SB",
+        "4": "Y-R",
+        "5": "W-BN",
+        "6": "Y-R"
+      },
+      "A": {
+        "1": "W-SB",
+        "2": "Y-GN",
+        "3": "GR-W",
+        "4": "GR-R",
+        "5": "GN-R",
+        "7": "Y-R",
+        "8": "R",
+        "9": "GN-Y",
+        "10": "GN-R",
+        "11": "W",
+        "12": "SB",
+        "13": "BL",
+        "14": "BL-R"
+      }
+    },
+    "20/18": {
+      "M_page_local": {
+        "1": "W-SB",
+        "2": "R-W"
+      },
+      "G_page_local": {
+        "1": "W-SB",
+        "2": "R-W"
+      },
+      "T_page_local": {
+        "1": "Y-W",
+        "2": "W-BN",
+        "3": "W-SB",
+        "4": "Y-R"
+      }
+    },
+    "unnamed_blower_connector": {
+      "1": [
+        "W-SB",
+        "SB"
+      ],
+      "2": [
+        "R-W",
+        "SB"
+      ]
+    },
+    "6/27": {
+      "1": "GN-R",
+      "2": "Y-GN",
+      "3": "GR-W",
+      "4": "GR-R",
+      "5": "BL-R"
+    },
+    "C51": {
+      "4": "R"
+    },
+    "C2": {
+      "22": "R"
+    },
+    "C3": {
+      "21": "GN-Y dashed"
+    },
+    "D1": {
+      "1": "BL",
+      "2": "GN-Y dashed/solid",
+      "3": "W",
+      "4": "R"
+    },
+    "5/1": {
+      "A:5": "W",
+      "B:1": "BL",
+      "C:16": "R"
+    },
+    "C54": {
+      "2": [
+        "GN-R",
+        "GN-R (GN-SB)"
+      ]
+    },
+    "C154": {
+      "raw_diagonal": "3 / 1",
+      "wire": "GN-R"
+    },
+    "C163": {
+      "1": [
+        "GN-SB",
+        "GN-R"
+      ],
+      "2": [
+        "GN-SB",
+        "GN-R"
+      ]
+    },
+    "C161": {
+      "1": "GN-R"
+    },
+    "4/23": {
+      "14": "GN-R",
+      "15": "GN-Y dashed"
+    },
+    "unnamed_clutch_connector": {
+      "1": "SB to clutch; GN-R and GN-SB branches",
+      "2": "SB dashed ground alternative"
+    }
+  },
+  "document_edges": [
+    [
+      "4/40 B:6",
+      "Y-R",
+      "4/40 A:7"
+    ],
+    [
+      "4/40 A:1",
+      "W-SB",
+      "20/18 G:1"
+    ],
+    [
+      "4/40 A:2",
+      "Y-GN",
+      "6/27:2"
+    ],
+    [
+      "4/40 A:3",
+      "GR-W",
+      "6/27:3"
+    ],
+    [
+      "4/40 A:4",
+      "GR-R",
+      "6/27:4"
+    ],
+    [
+      "4/40 A:5",
+      "GN-R",
+      "6/27:1"
+    ],
+    [
+      "4/40 A:14",
+      "BL-R",
+      "6/27:5"
+    ],
+    [
+      "6/26 D+",
+      "R",
+      "C51:4",
+      "C2:22",
+      "J_DPLUS",
+      "D1:4",
+      "4/40 A:8"
+    ],
+    [
+      "J_DPLUS",
+      "R",
+      "5/1 C:16"
+    ],
+    [
+      "4/23:15",
+      "GN-Y dashed",
+      "C3:21",
+      "D1:2",
+      "GN-Y solid",
+      "4/40 A:9"
+    ],
+    [
+      "4/40 A:10",
+      "GN-R",
+      "7/53",
+      "C161:1"
+    ],
+    [
+      "C161:1",
+      "GN-R",
+      "7/41 right"
+    ],
+    [
+      "C161:1",
+      "GN-R",
+      "C163:1",
+      "GN-SB",
+      "7/41 right"
+    ],
+    [
+      "7/41 left",
+      "GN-R",
+      "C154 raw3/1",
+      "J_AC"
+    ],
+    [
+      "7/41 left",
+      "GN-R",
+      "C163:2",
+      "GN-SB",
+      "unnamed clutch connector1"
+    ],
+    [
+      "J_AC",
+      "GN-R (GN-SB)",
+      "C54:2",
+      "GN-R",
+      "unnamed clutch connector1"
+    ],
+    [
+      "J_AC",
+      "GN-R",
+      "4/23:14"
+    ],
+    [
+      "unnamed clutch connector1",
+      "SB",
+      "8/3"
+    ],
+    [
+      "8/3",
+      "SB dashed",
+      "unnamed clutch connector2",
+      "31/60"
+    ],
+    [
+      "4/40 A:11",
+      "W",
+      "D1:3",
+      "5/1 A:5"
+    ],
+    [
+      "4/40 A:13",
+      "BL",
+      "D1:1",
+      "5/1 B:1"
+    ],
+    [
+      "J_X_F16",
+      "SB",
+      "4/40 A:12"
+    ]
+  ],
+  "source_conflicts": [
+    {
+      "id": "P158-C01",
+      "finding": "Standard heater4/43 B6 is internal only in p156/157; MCC4/40 B6 external Y-R→A7 and G1→A1. Keep variants separate. Printed any-speed enable precondition and speed1 visible B4/B6 junction are not proof of static voltage at B6 for every position."
+    },
+    {
+      "id": "P158-C02",
+      "finding": "C154 raw diagonal 3/1 on p158 differs simplified C154:3 reference in p16/17/22/24. Preserve both side labels and no renumbering; no physical 3-to-1 equivalence with unrelated connector C154:1 cooling fan route. C163 dual paths and GN-R/GN-SB alternative need p159 and actual fitment."
+    },
+    {
+      "id": "P158-C03",
+      "finding": "LH4/23:14 and alternative Regina4/25:15 drawn at shared J_AC; retain excluded alternative without merging ECUs. Distinct LH14 clutch/pressure node versus LH15 MCC A9 path; no direction or semantics inferred."
+    },
+    {
+      "id": "P158-C04",
+      "finding": "F16 supply, X SB and return allocation corroborate p156 standard heater, but A12 feed/A1 return and two motor-side SB wires are MCC-specific; 31/10 is not inferred common physical conductor with LH pump. No proof motor pairs M/G correspond to p157 middle/bottom positions."
+    }
+  ],
+  "cross_references": [
+    {
+      "page": 4,
+      "finding": "F16 nominal30 A/X supply; p158 upper1/lower2."
+    },
+    {
+      "page": 14,
+      "finding": "C51:4 R D+."
+    },
+    {
+      "page": 16,
+      "finding": "C54:2 GN-R A/C coupling; C154:3 GN-R high-pressure sensor; compare raw p158 3/1."
+    },
+    {
+      "page": 17,
+      "finding": "Same C54/C154 roles, profile-specific."
+    },
+    {
+      "page": 21,
+      "finding": "31/10 return point."
+    },
+    {
+      "page": 22,
+      "finding": "B230FB LH14 GN-R A/C pressure/clutch branch and LH15 GN-Y C3:21 D1:2 MCC A9 directly continued."
+    },
+    {
+      "page": 24,
+      "finding": "Turbo LH14/LH15 similar documented paths, not actual fitment."
+    },
+    {
+      "page": 28,
+      "finding": "Cooling fan C154:1/2 distinct from raw diagonal C154 3/1, 7/38/7/40 distinct from 7/41 and 7/53."
+    },
+    {
+      "page": 40,
+      "finding": "D+ C51:4 C2:22 and cluster C16, new D1:4→MCC A8 branch."
+    },
+    {
+      "page": 114,
+      "finding": "A5 W/B1 BL rheostat references, cluster C16 D+."
+    },
+    {
+      "page": 156,
+      "finding": "Standard blower speed resistor and feed comparison."
+    },
+    {
+      "page": 157,
+      "finding": "Physical pair ambiguity retained."
+    },
+    {
+      "page": 168,
+      "finding": "Limited identity lookahead 4/40,4/23,4/25,6/27,6/28."
+    },
+    {
+      "page": 169,
+      "finding": "Limited identity lookahead 7/41 high-pressure,7/53 low-pressure,8/3 clutch."
+    }
+  ],
+  "diagnostic_implications": [
+    "Potential distinct observational channels MCC request-related LH15, pressure/clutch node LH14, D+ A8, fan selector enable A7, protected feed A12, return reference A1, servo command and feedback pairs. All documentary candidates only. Do not label LH14/LH15 as confirmed input/output or infer active state from red paths.",
+    "Pressure safety paths, clutch control, D+ excitation, rheostat and servo must never be driven or bridged by logger. Each needs measured steady/transient ranges, min impedance, max leakage and capacitance, accuracy/bandwidth, unpowered/fault behavior, isolation/ground FMEA and bench validation. No connection approved."
+  ],
+  "unresolved_items": [
+    "P158-D01 MCC X/F16 feed, A1/A12, B6→A7 any-speed condition versus displayed contact geometry, actual blower/resistor groups and currents.",
+    "P158-D02 LH14/LH15 distinct pressure/clutch versus MCC link; dashed C3/D1; C154 diagonal3/1, C163/C161 variants, 31/60 return and fitted pressure/contact conditions.",
+    "P158-D03 D+ C51:4 C2:22 D1:4 A8 and cluster C16; A11/A13 rheostat loads, reference and input safety.",
+    "P158-D04 6/27 motor1/2 and resistive feedback3/4/5: fitted function, ranges, position/drive behavior and observer safety."
+  ],
+  "sequential_review_disposition": {
+    "base_commit": "f43a952997e43259e9fa46bd47ce622ad27eca8c",
+    "status": "PENDING_ORIGIN_REVIEW_AND_PYTHON_GATE",
+    "canonical_ledger_changed": false,
+    "origin_pages_changed": false
+  }
+}
