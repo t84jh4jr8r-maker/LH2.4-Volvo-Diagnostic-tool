@@ -944,6 +944,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p152 / PDF154, P152-O01–O08",
           "rationale": "No numeric voltage/current/transients, motor load or safe input limits."
+        },
+        {
+          "source_page": 153,
+          "source_revision": "TP3904202-P153-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p153 / PDF155, P153-01–11",
+          "rationale": "No numeric operating voltage, transients, current, motor load or observer electrical limits printed; physical red highlighting is not measured voltage."
         }
       ]
     },
@@ -2024,6 +2031,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p152 / PDF154, P152-O01–O08",
           "rationale": "No shield, EZK C51 or C132 amplifier/knock path."
+        },
+        {
+          "source_page": 153,
+          "source_revision": "TP3904202-P153-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p153 / PDF155, P153-06/07",
+          "rationale": "No shield termination, C51/C132 EZK/knock sensor path or shield construction; body and motor lead locators only."
         }
       ]
     },
@@ -2554,6 +2568,14 @@
           "evidence_locator": "printed p152 / PDF154, P152-O03–O08",
           "rationale": "Direct-switch seat profile, four motor pairs and solid/dashed 3/27 branches document equipment and connector paths; actual market/body, gauge, shielding, routing and mating faces unverified; p98 diagnostic profile separate.",
           "origin_review_commit": "cbb0d0a4d1847a696bd3dd7753565033e2a139d2"
+        },
+        {
+          "source_page": 153,
+          "source_revision": "TP3904202-P153-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p153 / PDF155, P153-01–11",
+          "rationale": "Direct power-seat physical switch, four motor locators, connector labels and dashboard/seat harness references provide equipment/harness evidence; no actual market/body option, harness gauge, shielding, measured routing, full connector population or mating orientation.",
+          "origin_review_commit": "48702c8e95dfc0c7efda59cb8d635247d41e998e"
         }
       ]
     },
@@ -2839,6 +2861,14 @@
           "evidence_locator": "printed p152 / PDF154, P152-O01/O02",
           "rationale": "15/1 two30 R and separate R feeds to F2/F3/F6 supply and15/2; R-SB from15/2 to F6. Schematic paths only, no numbered physical rail ports, full lead count, loaded drop, starter/generator, antenna or other relay-specific ground evidence.",
           "origin_review_commit": "cbb0d0a4d1847a696bd3dd7753565033e2a139d2"
+        },
+        {
+          "source_page": 153,
+          "source_revision": "TP3904202-P153-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p153 / PDF155, P153-02/03/04/C02",
+          "rationale": "15/1 three selected R leads and separate15/2 red rail locator corroborate physical distribution profile; count is selective, not total population. No actual bus ports, continuity, resistance, load drop, other fuse locations, other component-specific wiring or 31/31/31/10 evidence. Existing relay and radio discrepancies remain.",
+          "origin_review_commit": "48702c8e95dfc0c7efda59cb8d635247d41e998e"
         }
       ]
     },
@@ -4804,6 +4834,14 @@
           "evidence_locator": "printed p152 / PDF154, P152-O01/O02",
           "rationale": "F3 power and F15 control agree p5 allocations and p4 nominal ratings; actual fuse values, socket geometry and load current unverified.",
           "origin_review_commit": "cbb0d0a4d1847a696bd3dd7753565033e2a139d2"
+        },
+        {
+          "source_page": 153,
+          "source_revision": "TP3904202-P153-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p153 / PDF155, P153-02/C02",
+          "rationale": "11/3 and11/15 highlighted physical positions corroborate p5 power-seat allocation and p152 supply/control split. No fuse rating printed here, socket outlet numbers, measured current or installed fuse proof.",
+          "origin_review_commit": "48702c8e95dfc0c7efda59cb8d635247d41e998e"
         }
       ]
     },
@@ -5699,6 +5737,14 @@
           "evidence_locator": "printed p151 / PDF153, P151-05",
           "rationale": "2/6 and F9/F10/F23 positions plus selected wire list corroborate p150; no F8 callout, actual fuse/socket taps, ratings, rail continuity or contact behavior.",
           "origin_review_commit": "a757bfa62ad5da5d98302afcde095de1fe239ed9"
+        },
+        {
+          "source_page": 153,
+          "source_revision": "TP3904202-P153-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p153 / PDF155, P153-02/C02",
+          "rationale": "11/3 and11/15 highlighted physical positions corroborate p5 power-seat allocation and p152 supply/control split. No fuse rating printed here, socket outlet numbers, measured current or installed fuse proof.",
+          "origin_review_commit": "48702c8e95dfc0c7efda59cb8d635247d41e998e"
         }
       ]
     },
@@ -6728,6 +6774,14 @@
           "evidence_locator": "printed p152 / PDF154, P152-O01/O02/O04",
           "rationale": "Two30 R and X SB feed corroborate separate X-dependent control and constant feed; no 15I color reconciliation, actual key timing, cranking voltage, contact resistance or physical lead count.",
           "origin_review_commit": "cbb0d0a4d1847a696bd3dd7753565033e2a139d2"
+        },
+        {
+          "source_page": 153,
+          "source_revision": "TP3904202-P153-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p153 / PDF155, P153-01/02/C02",
+          "rationale": "3/1 selected two30 R and X SB corroborate p152; physical F3/F15 locators only. No 15I/15R/50, F14/F16 or radio/mirror/shift-lock branch, actual key timing, contact resistance or cranking voltage. Existing variant and color conflicts retained.",
+          "origin_review_commit": "48702c8e95dfc0c7efda59cb8d635247d41e998e"
         }
       ]
     },
@@ -7642,6 +7696,14 @@
           "evidence_locator": "printed p152 / PDF154, P152-O03–O08",
           "rationale": "Direct-switch seat profile, four motor pairs and solid/dashed 3/27 branches document equipment and connector paths; actual market/body, gauge, shielding, routing and mating faces unverified; p98 diagnostic profile separate.",
           "origin_review_commit": "cbb0d0a4d1847a696bd3dd7753565033e2a139d2"
+        },
+        {
+          "source_page": 153,
+          "source_revision": "TP3904202-P153-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p153 / PDF155, P153-01–11",
+          "rationale": "Direct power-seat physical switch, four motor locators, connector labels and dashboard/seat harness references provide equipment/harness evidence; no actual market/body option, harness gauge, shielding, measured routing, full connector population or mating orientation.",
+          "origin_review_commit": "48702c8e95dfc0c7efda59cb8d635247d41e998e"
         }
       ]
     },
@@ -8412,6 +8474,13 @@
           "evidence_locator": "printed p149 / PDF151, P149-01/02",
           "rationale": "Physical locations2/6, F9/F10/F23 and selected relay wire list corroborate p148; no F8 callout or fuse tap/rating, coil DIN numbering or fitted identity; actual pin selection, current and continuity remain unverified.",
           "origin_review_commit": "a3e43a6829df39e41b46d9cea8e01fa358ad898a"
+        },
+        {
+          "source_page": 153,
+          "source_revision": "TP3904202-P153-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p153 / PDF155, P153-02/11",
+          "rationale": "No relay part number, 2/6 coil terminal or F8/F9/F10/F23 locator, socket mapping or switch internal relay behavior. F3/F15 position only."
         }
       ]
     },
@@ -9821,6 +9890,14 @@
           "evidence_locator": "printed p151 / PDF153, P151-01–12/C02",
           "rationale": "High-output equipment identified by protector4/1,4/2 and distinct selected connector colors/lead multiplicity, physical seat underside, switch and ground locators; actual installed variant, market, harness gauge/shield, full population, measured routing or mating face not established.",
           "origin_review_commit": "a757bfa62ad5da5d98302afcde095de1fe239ed9"
+        },
+        {
+          "source_page": 153,
+          "source_revision": "TP3904202-P153-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p153 / PDF155, P153-01–11",
+          "rationale": "Direct power-seat physical switch, four motor locators, connector labels and dashboard/seat harness references provide equipment/harness evidence; no actual market/body option, harness gauge, shielding, measured routing, full connector population or mating orientation.",
+          "origin_review_commit": "48702c8e95dfc0c7efda59cb8d635247d41e998e"
         }
       ]
     },
@@ -10762,6 +10839,14 @@
           "evidence_locator": "printed p152 / PDF154, P152-O03–O08",
           "rationale": "Direct-switch seat profile, four motor pairs and solid/dashed 3/27 branches document equipment and connector paths; actual market/body, gauge, shielding, routing and mating faces unverified; p98 diagnostic profile separate.",
           "origin_review_commit": "cbb0d0a4d1847a696bd3dd7753565033e2a139d2"
+        },
+        {
+          "source_page": 153,
+          "source_revision": "TP3904202-P153-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p153 / PDF155, P153-01–11",
+          "rationale": "Direct power-seat physical switch, four motor locators, connector labels and dashboard/seat harness references provide equipment/harness evidence; no actual market/body option, harness gauge, shielding, measured routing, full connector population or mating orientation.",
+          "origin_review_commit": "48702c8e95dfc0c7efda59cb8d635247d41e998e"
         }
       ]
     },
@@ -14195,6 +14280,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p152 / PDF154, P152-O01–O08",
           "rationale": "No C1:24/31/6, D5, F25/F12/15R, brake/tail winding7/75, fog/stalk or market lamp paths; seat circuit distinct."
+        },
+        {
+          "source_page": 153,
+          "source_revision": "TP3904202-P153-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p153 / PDF155, P153-06",
+          "rationale": "No C1:24 or 31/6 ground depiction; 31/9 distinct."
         }
       ],
       "thematic_cross_audits": [
@@ -24239,6 +24331,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p152 / PDF154, P152-O01–O08",
           "rationale": "No shield, EZK C51 or C132 amplifier/knock path."
+        },
+        {
+          "source_page": 153,
+          "source_revision": "TP3904202-P153-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p153 / PDF155, P153-06/07",
+          "rationale": "No shield termination, C51/C132 EZK/knock sensor path or shield construction; body and motor lead locators only."
         }
       ]
     },
@@ -28127,6 +28226,13 @@
           "evidence_locator": "printed p151 / PDF153, P151-05/06",
           "rationale": "Separate physical31/31 central strip and31/9 seat attachment. No31/10 body attachment here or individually traced connection between grounds, pump/mirror/lock/lighting state, loaded drop or safe observation.",
           "origin_review_commit": "a757bfa62ad5da5d98302afcde095de1fe239ed9"
+        },
+        {
+          "source_page": 153,
+          "source_revision": "TP3904202-P153-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p153 / PDF155, P153-02/06/C03",
+          "rationale": "15/2 red rail and 31/9 seat attachment only; 31/31 and 31/10 are not identified on this illustration. No new evidence for the referenced load, signal or relay path, shared ground impedance, warning behavior or motor-control state."
         }
       ]
     },
@@ -28336,6 +28442,14 @@
           "evidence_locator": "printed p152 / PDF154, P152-O03/O04",
           "rationale": "C39:3 solid and C40:3 dashed SB→31/9 corroborate power-seat allocation; no measured common lead, actual dashed option, parking brake or belt switch continuity.",
           "origin_review_commit": "cbb0d0a4d1847a696bd3dd7753565033e2a139d2"
+        },
+        {
+          "source_page": 153,
+          "source_revision": "TP3904202-P153-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p153 / PDF155, P153-06/08/C03",
+          "rationale": "31/9 body attachment and direct-seat C39:3 SB corroborate p21/p152 seat ground allocation. No individual lead assignment, shared conductor with heater, belt, parking brake or radio, loaded impedance, heater/protector circuits or actual option proof.",
+          "origin_review_commit": "48702c8e95dfc0c7efda59cb8d635247d41e998e"
         }
       ]
     },
@@ -35600,6 +35714,14 @@
           "evidence_locator": "printed p152 / PDF154, P152-O01/O02",
           "rationale": "15/1 two30 R and separate R feeds to F2/F3/F6 supply and15/2; R-SB from15/2 to F6. Schematic paths only, no numbered physical rail ports, full lead count, loaded drop, starter/generator, antenna or other relay-specific ground evidence.",
           "origin_review_commit": "cbb0d0a4d1847a696bd3dd7753565033e2a139d2"
+        },
+        {
+          "source_page": 153,
+          "source_revision": "TP3904202-P153-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p153 / PDF155, P153-02/03/04/C02",
+          "rationale": "15/1 three selected R leads and separate15/2 red rail locator corroborate physical distribution profile; count is selective, not total population. No actual bus ports, continuity, resistance, load drop, other fuse locations, other component-specific wiring or 31/31/31/10 evidence. Existing relay and radio discrepancies remain.",
+          "origin_review_commit": "48702c8e95dfc0c7efda59cb8d635247d41e998e"
         }
       ]
     },
@@ -38761,6 +38883,13 @@
           "evidence_locator": "printed p151 / PDF153, P151-05/06",
           "rationale": "Separate physical31/31 central strip and31/9 seat attachment. No31/10 body attachment here or individually traced connection between grounds, pump/mirror/lock/lighting state, loaded drop or safe observation.",
           "origin_review_commit": "a757bfa62ad5da5d98302afcde095de1fe239ed9"
+        },
+        {
+          "source_page": 153,
+          "source_revision": "TP3904202-P153-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p153 / PDF155, P153-02/06/C03",
+          "rationale": "15/2 red rail and 31/9 seat attachment only; 31/31 and 31/10 are not identified on this illustration. No new evidence for the referenced load, signal or relay path, shared ground impedance, warning behavior or motor-control state."
         }
       ]
     },
@@ -57867,6 +57996,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p152 / PDF154, P152-O01–O08",
           "rationale": "No C1:24/31/6, D5, F25/F12/15R, brake/tail winding7/75, fog/stalk or market lamp paths; seat circuit distinct."
+        },
+        {
+          "source_page": 153,
+          "source_revision": "TP3904202-P153-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p153 / PDF155, P153-01–11/C01",
+          "rationale": "BL-W is only a comparison reference to p98 C157:4; no stalk3/5,56a or foglight wire depicted."
         }
       ]
     },
@@ -58896,6 +59032,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p152 / PDF154, P152-O01–O08",
           "rationale": "No C1:24/31/6, D5, F25/F12/15R, brake/tail winding7/75, fog/stalk or market lamp paths; seat circuit distinct."
+        },
+        {
+          "source_page": 153,
+          "source_revision": "TP3904202-P153-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p153 / PDF155, P153-01–11/C01",
+          "rationale": "BL-W is only a comparison reference to p98 C157:4; no stalk3/5,56a or foglight wire depicted."
         }
       ]
     },
@@ -60767,6 +60910,14 @@
           "evidence_locator": "printed p152 / PDF154, P152-O01/O02",
           "rationale": "15/1 two30 R and separate R feeds to F2/F3/F6 supply and15/2; R-SB from15/2 to F6. Schematic paths only, no numbered physical rail ports, full lead count, loaded drop, starter/generator, antenna or other relay-specific ground evidence.",
           "origin_review_commit": "cbb0d0a4d1847a696bd3dd7753565033e2a139d2"
+        },
+        {
+          "source_page": 153,
+          "source_revision": "TP3904202-P153-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p153 / PDF155, P153-02/03/04/C02",
+          "rationale": "15/1 three selected R leads and separate15/2 red rail locator corroborate physical distribution profile; count is selective, not total population. No actual bus ports, continuity, resistance, load drop, other fuse locations, other component-specific wiring or 31/31/31/10 evidence. Existing relay and radio discrepancies remain.",
+          "origin_review_commit": "48702c8e95dfc0c7efda59cb8d635247d41e998e"
         }
       ]
     },
@@ -61058,6 +61209,14 @@
           "evidence_locator": "printed p152 / PDF154, P152-O02",
           "rationale": "X SB→F15/F16 common supply, F15 lower3 Y corroborates p88 contrary to p90 lower2. Seat branch distinct from horn/wiper; actual socket taps and loads remain unresolved.",
           "origin_review_commit": "cbb0d0a4d1847a696bd3dd7753565033e2a139d2"
+        },
+        {
+          "source_page": 153,
+          "source_revision": "TP3904202-P153-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p153 / PDF155, P153-01/02/C02",
+          "rationale": "X SB and 11/15 physical fuse locator support the common X-feed family, but no numbered lower outlet, F16, horn/wiper relay/switch or specific supply bridge evidence. F15 lower2/lower3 conflict remains.",
+          "origin_review_commit": "48702c8e95dfc0c7efda59cb8d635247d41e998e"
         }
       ]
     },
@@ -61891,6 +62050,14 @@
           "evidence_locator": "printed p152 / PDF154, P152-O02",
           "rationale": "X SB→F15/F16 common supply, F15 lower3 Y corroborates p88 contrary to p90 lower2. Seat branch distinct from horn/wiper; actual socket taps and loads remain unresolved.",
           "origin_review_commit": "cbb0d0a4d1847a696bd3dd7753565033e2a139d2"
+        },
+        {
+          "source_page": 153,
+          "source_revision": "TP3904202-P153-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p153 / PDF155, P153-01/02/C02",
+          "rationale": "X SB and 11/15 physical fuse locator support the common X-feed family, but no numbered lower outlet, F16, horn/wiper relay/switch or specific supply bridge evidence. F15 lower2/lower3 conflict remains.",
+          "origin_review_commit": "48702c8e95dfc0c7efda59cb8d635247d41e998e"
         }
       ]
     },
@@ -64082,6 +64249,13 @@
           "evidence_locator": "printed p151 / PDF153, P151-05/06",
           "rationale": "Separate physical31/31 central strip and31/9 seat attachment. No31/10 body attachment here or individually traced connection between grounds, pump/mirror/lock/lighting state, loaded drop or safe observation.",
           "origin_review_commit": "a757bfa62ad5da5d98302afcde095de1fe239ed9"
+        },
+        {
+          "source_page": 153,
+          "source_revision": "TP3904202-P153-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p153 / PDF155, P153-02/06/C03",
+          "rationale": "15/2 red rail and 31/9 seat attachment only; 31/31 and 31/10 are not identified on this illustration. No new evidence for the referenced load, signal or relay path, shared ground impedance, warning behavior or motor-control state."
         }
       ]
     },
@@ -64471,6 +64645,14 @@
           "evidence_locator": "printed p152 / PDF154, P152-O03/O07/O08/C02",
           "rationale": "C157:1/2 supply/control only; p98 C157:4 BL-W→C158:4 diagnostic route and4/29A absent. Direct motor profile and diagnostic/memory equipment distinct pending actual fitment. No OBD B6 protocol or SRS/ABS/cruise proof.",
           "origin_review_commit": "cbb0d0a4d1847a696bd3dd7753565033e2a139d2"
+        },
+        {
+          "source_page": 153,
+          "source_revision": "TP3904202-P153-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p153 / PDF155, P153-05/07–11/C01",
+          "rationale": "C157 selected1 W-SB/GR-R and2 Y with dashed Y, four motor locators and direct switch corroborate p152 direct-seat profile. p98 C157:4 BL-W/C158:4/4/29A diagnostic profile absent on this sheet; no proof of cavity absence, OBD protocol or other diagnostic options.",
+          "origin_review_commit": "48702c8e95dfc0c7efda59cb8d635247d41e998e"
         }
       ]
     },
@@ -65070,6 +65252,13 @@
           "evidence_locator": "printed p152 / PDF154, P152-O01/O02",
           "rationale": "F2/F3/F6 common drawn supply and separate X/F15/F16 feed; no F9/F10, F5/F12/15/9 or actual socket geometry.",
           "origin_review_commit": "cbb0d0a4d1847a696bd3dd7753565033e2a139d2"
+        },
+        {
+          "source_page": 153,
+          "source_revision": "TP3904202-P153-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p153 / PDF155, P153-02/06/C03",
+          "rationale": "15/2 red rail and 31/9 seat attachment only; 31/31 and 31/10 are not identified on this illustration. No new evidence for the referenced load, signal or relay path, shared ground impedance, warning behavior or motor-control state."
         }
       ]
     },
@@ -65550,6 +65739,14 @@
           "evidence_locator": "printed p152 / PDF154, P152-O01/O02/C01",
           "rationale": "F3 lower2 W-SB supplies C157:1 versus p102 D5:9 F3 lower3 and later F5 towing alternatives. Separate documented power-seat load; no D5/C1/C98 route, actual tap equivalence or towing option resolution.",
           "origin_review_commit": "cbb0d0a4d1847a696bd3dd7753565033e2a139d2"
+        },
+        {
+          "source_page": 153,
+          "source_revision": "TP3904202-P153-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p153 / PDF155, P153-02/05/C02",
+          "rationale": "11/3 physical position and C157:1 W-SB/GR-R corroborate p152 direct-seat protected supply, not D5/C1/C98 towing path. No outlet number, F5 locator, branch equivalence or towing variant reconciliation.",
+          "origin_review_commit": "48702c8e95dfc0c7efda59cb8d635247d41e998e"
         }
       ]
     },
@@ -66331,6 +66528,14 @@
           "evidence_locator": "printed p152 / PDF154, P152-O01/O02/O04",
           "rationale": "Two30 R and X SB feed corroborate separate X-dependent control and constant feed; no 15I color reconciliation, actual key timing, cranking voltage, contact resistance or physical lead count.",
           "origin_review_commit": "cbb0d0a4d1847a696bd3dd7753565033e2a139d2"
+        },
+        {
+          "source_page": 153,
+          "source_revision": "TP3904202-P153-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p153 / PDF155, P153-01/02/C02",
+          "rationale": "3/1 selected two30 R and X SB corroborate p152; physical F3/F15 locators only. No 15I/15R/50, F14/F16 or radio/mirror/shift-lock branch, actual key timing, contact resistance or cranking voltage. Existing variant and color conflicts retained.",
+          "origin_review_commit": "48702c8e95dfc0c7efda59cb8d635247d41e998e"
         }
       ]
     },
@@ -66555,6 +66760,14 @@
           "evidence_locator": "printed p152 / PDF154, P152-O01/O02/C01",
           "rationale": "F3 lower2 W-SB supplies C157:1 versus p102 D5:9 F3 lower3 and later F5 towing alternatives. Separate documented power-seat load; no D5/C1/C98 route, actual tap equivalence or towing option resolution.",
           "origin_review_commit": "cbb0d0a4d1847a696bd3dd7753565033e2a139d2"
+        },
+        {
+          "source_page": 153,
+          "source_revision": "TP3904202-P153-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p153 / PDF155, P153-02/05/C02",
+          "rationale": "11/3 physical position and C157:1 W-SB/GR-R corroborate p152 direct-seat protected supply, not D5/C1/C98 towing path. No outlet number, F5 locator, branch equivalence or towing variant reconciliation.",
+          "origin_review_commit": "48702c8e95dfc0c7efda59cb8d635247d41e998e"
         }
       ]
     },
@@ -67393,6 +67606,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p151 / PDF153, P151-01–12",
           "rationale": "No F2/F5/F12/15/9, cluster A/B/C/D/E, C9:1/C29 latch, C1:26, warning/bulb monitor or radio preparation signal. Physical ground locators alone do not establish warning behavior or observer effects."
+        },
+        {
+          "source_page": 153,
+          "source_revision": "TP3904202-P153-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p153 / PDF155, P153-02/06/C03",
+          "rationale": "15/2 red rail and 31/9 seat attachment only; 31/31 and 31/10 are not identified on this illustration. No new evidence for the referenced load, signal or relay path, shared ground impedance, warning behavior or motor-control state."
         }
       ]
     },
@@ -68593,6 +68813,14 @@
           "evidence_locator": "printed p152 / PDF154, P152-O01/O02",
           "rationale": "15/1 two30 R and separate R feeds to F2/F3/F6 supply and15/2; R-SB from15/2 to F6. Schematic paths only, no numbered physical rail ports, full lead count, loaded drop, starter/generator, antenna or other relay-specific ground evidence.",
           "origin_review_commit": "cbb0d0a4d1847a696bd3dd7753565033e2a139d2"
+        },
+        {
+          "source_page": 153,
+          "source_revision": "TP3904202-P153-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p153 / PDF155, P153-02/03/04/C02",
+          "rationale": "15/1 three selected R leads and separate15/2 red rail locator corroborate physical distribution profile; count is selective, not total population. No actual bus ports, continuity, resistance, load drop, other fuse locations, other component-specific wiring or 31/31/31/10 evidence. Existing relay and radio discrepancies remain.",
+          "origin_review_commit": "48702c8e95dfc0c7efda59cb8d635247d41e998e"
         }
       ]
     },
@@ -70555,6 +70783,14 @@
           "evidence_locator": "printed p152 / PDF154, P152-O01/O02",
           "rationale": "15/1 two30 R and separate R feeds to F2/F3/F6 supply and15/2; R-SB from15/2 to F6. Schematic paths only, no numbered physical rail ports, full lead count, loaded drop, starter/generator, antenna or other relay-specific ground evidence.",
           "origin_review_commit": "cbb0d0a4d1847a696bd3dd7753565033e2a139d2"
+        },
+        {
+          "source_page": 153,
+          "source_revision": "TP3904202-P153-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p153 / PDF155, P153-02/03/04/C02",
+          "rationale": "15/1 three selected R leads and separate15/2 red rail locator corroborate physical distribution profile; count is selective, not total population. No actual bus ports, continuity, resistance, load drop, other fuse locations, other component-specific wiring or 31/31/31/10 evidence. Existing relay and radio discrepancies remain.",
+          "origin_review_commit": "48702c8e95dfc0c7efda59cb8d635247d41e998e"
         }
       ]
     },
@@ -71613,6 +71849,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p152 / PDF154, P152-O01–O08",
           "rationale": "No warning/cluster, C9:1/C29 belt, specified C1/C144/C2 pins or31/6; 31/9 reference alone not warning behavior proof."
+        },
+        {
+          "source_page": 153,
+          "source_revision": "TP3904202-P153-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p153 / PDF155, P153-05/06/08",
+          "rationale": "No instrument warning, C1/C9/C29/C144 or seatbelt switch path. C157 W-SB and 31/9 power-seat reference do not establish warning ground or signal behavior."
         }
       ]
     },
@@ -72233,6 +72476,14 @@
           "evidence_locator": "printed p152 / PDF154, P152-O03/O04/O08",
           "rationale": "Power-seat C39:3 solid and C40:3 dashed returns to31/9 independent of heater connectors and radio/belt references; no shared physical lead, thermal/relay behavior, radio/seatbelt signal or impedance resolution.",
           "origin_review_commit": "cbb0d0a4d1847a696bd3dd7753565033e2a139d2"
+        },
+        {
+          "source_page": 153,
+          "source_revision": "TP3904202-P153-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p153 / PDF155, P153-06/08/C03",
+          "rationale": "31/9 body attachment and direct-seat C39:3 SB corroborate p21/p152 seat ground allocation. No individual lead assignment, shared conductor with heater, belt, parking brake or radio, loaded impedance, heater/protector circuits or actual option proof.",
+          "origin_review_commit": "48702c8e95dfc0c7efda59cb8d635247d41e998e"
         }
       ]
     },
@@ -72808,6 +73059,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p152 / PDF154, P152-O01–O08",
           "rationale": "No warning/cluster, C9:1/C29 belt, specified C1/C144/C2 pins or31/6; 31/9 reference alone not warning behavior proof."
+        },
+        {
+          "source_page": 153,
+          "source_revision": "TP3904202-P153-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p153 / PDF155, P153-05/06/08",
+          "rationale": "No instrument warning, C1/C9/C29/C144 or seatbelt switch path. C157 W-SB and 31/9 power-seat reference do not establish warning ground or signal behavior."
         }
       ]
     },
@@ -73098,6 +73356,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p152 / PDF154, P152-O01–O08",
           "rationale": "No warning/cluster, C9:1/C29 belt, specified C1/C144/C2 pins or31/6; 31/9 reference alone not warning behavior proof."
+        },
+        {
+          "source_page": 153,
+          "source_revision": "TP3904202-P153-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p153 / PDF155, P153-05/06/08",
+          "rationale": "No instrument warning, C1/C9/C29/C144 or seatbelt switch path. C157 W-SB and 31/9 power-seat reference do not establish warning ground or signal behavior."
         }
       ]
     },
@@ -73560,6 +73825,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p152 / PDF154, P152-O01–O08",
           "rationale": "No warning/cluster, C9:1/C29 belt, specified C1/C144/C2 pins or31/6; 31/9 reference alone not warning behavior proof."
+        },
+        {
+          "source_page": 153,
+          "source_revision": "TP3904202-P153-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p153 / PDF155, P153-05/06/08",
+          "rationale": "No instrument warning, C1/C9/C29/C144 or seatbelt switch path. C157 W-SB and 31/9 power-seat reference do not establish warning ground or signal behavior."
         }
       ]
     },
@@ -75028,6 +75300,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p151 / PDF153, P151-01–12",
           "rationale": "No F2/F5/F12/15/9, cluster A/B/C/D/E, C9:1/C29 latch, C1:26, warning/bulb monitor or radio preparation signal. Physical ground locators alone do not establish warning behavior or observer effects."
+        },
+        {
+          "source_page": 153,
+          "source_revision": "TP3904202-P153-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p153 / PDF155, P153-02/06/C03",
+          "rationale": "15/2 red rail and 31/9 seat attachment only; 31/31 and 31/10 are not identified on this illustration. No new evidence for the referenced load, signal or relay path, shared ground impedance, warning behavior or motor-control state."
         }
       ]
     },
@@ -76725,6 +77004,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p152 / PDF154, P152-O01–O08",
           "rationale": "No warning/cluster, C9:1/C29 belt, specified C1/C144/C2 pins or31/6; 31/9 reference alone not warning behavior proof."
+        },
+        {
+          "source_page": 153,
+          "source_revision": "TP3904202-P153-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p153 / PDF155, P153-02/03/04/C02",
+          "rationale": "15/1 three selected R leads and separate15/2 red rail locator corroborate physical distribution profile; count is selective, not total population. No actual bus ports, continuity, resistance, load drop, other fuse locations, other component-specific wiring or 31/31/31/10 evidence. Existing relay and radio discrepancies remain.",
+          "origin_review_commit": "48702c8e95dfc0c7efda59cb8d635247d41e998e"
         }
       ]
     },
@@ -77338,6 +77625,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p152 / PDF154, P152-O01–O08",
           "rationale": "No2/37,D3,radio16/1,C98,C21,31/11 or actual radio/antenna connection."
+        },
+        {
+          "source_page": 153,
+          "source_revision": "TP3904202-P153-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p153 / PDF155, P153-02/03/04/C02",
+          "rationale": "15/1 three selected R leads and separate15/2 red rail locator corroborate physical distribution profile; count is selective, not total population. No actual bus ports, continuity, resistance, load drop, other fuse locations, other component-specific wiring or 31/31/31/10 evidence. Existing relay and radio discrepancies remain.",
+          "origin_review_commit": "48702c8e95dfc0c7efda59cb8d635247d41e998e"
         }
       ]
     },
@@ -77973,6 +78268,14 @@
           "evidence_locator": "printed p152 / PDF154, P152-O01/O02/C01",
           "rationale": "F3 lower2 W-SB supplies C157:1 versus p102 D5:9 F3 lower3 and later F5 towing alternatives. Separate documented power-seat load; no D5/C1/C98 route, actual tap equivalence or towing option resolution.",
           "origin_review_commit": "cbb0d0a4d1847a696bd3dd7753565033e2a139d2"
+        },
+        {
+          "source_page": 153,
+          "source_revision": "TP3904202-P153-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p153 / PDF155, P153-02/05/C02",
+          "rationale": "11/3 physical position and C157:1 W-SB/GR-R corroborate p152 direct-seat protected supply, not D5/C1/C98 towing path. No outlet number, F5 locator, branch equivalence or towing variant reconciliation.",
+          "origin_review_commit": "48702c8e95dfc0c7efda59cb8d635247d41e998e"
         }
       ]
     },
@@ -78413,6 +78716,14 @@
           "evidence_locator": "printed p152 / PDF154, P152-O01/O02",
           "rationale": "15/1 two30 R and separate R feeds to F2/F3/F6 supply and15/2; R-SB from15/2 to F6. Schematic paths only, no numbered physical rail ports, full lead count, loaded drop, starter/generator, antenna or other relay-specific ground evidence.",
           "origin_review_commit": "cbb0d0a4d1847a696bd3dd7753565033e2a139d2"
+        },
+        {
+          "source_page": 153,
+          "source_revision": "TP3904202-P153-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p153 / PDF155, P153-02/03/04/C02",
+          "rationale": "15/1 three selected R leads and separate15/2 red rail locator corroborate physical distribution profile; count is selective, not total population. No actual bus ports, continuity, resistance, load drop, other fuse locations, other component-specific wiring or 31/31/31/10 evidence. Existing relay and radio discrepancies remain.",
+          "origin_review_commit": "48702c8e95dfc0c7efda59cb8d635247d41e998e"
         }
       ]
     },
@@ -78811,6 +79122,14 @@
           "evidence_locator": "printed p152 / PDF154, P152-O01/O02/C01",
           "rationale": "F3 lower2 W-SB supplies C157:1 versus p102 D5:9 F3 lower3 and later F5 towing alternatives. Separate documented power-seat load; no D5/C1/C98 route, actual tap equivalence or towing option resolution.",
           "origin_review_commit": "cbb0d0a4d1847a696bd3dd7753565033e2a139d2"
+        },
+        {
+          "source_page": 153,
+          "source_revision": "TP3904202-P153-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p153 / PDF155, P153-02/05/C02",
+          "rationale": "11/3 physical position and C157:1 W-SB/GR-R corroborate p152 direct-seat protected supply, not D5/C1/C98 towing path. No outlet number, F5 locator, branch equivalence or towing variant reconciliation.",
+          "origin_review_commit": "48702c8e95dfc0c7efda59cb8d635247d41e998e"
         }
       ]
     },
@@ -79048,6 +79367,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p152 / PDF154, P152-O01–O08",
           "rationale": "No2/37,D3,radio16/1,C98,C21,31/11 or actual radio/antenna connection."
+        },
+        {
+          "source_page": 153,
+          "source_revision": "TP3904202-P153-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p153 / PDF155, P153-02/03/04/C02",
+          "rationale": "15/1 three selected R leads and separate15/2 red rail locator corroborate physical distribution profile; count is selective, not total population. No actual bus ports, continuity, resistance, load drop, other fuse locations, other component-specific wiring or 31/31/31/10 evidence. Existing relay and radio discrepancies remain.",
+          "origin_review_commit": "48702c8e95dfc0c7efda59cb8d635247d41e998e"
         }
       ]
     },
@@ -79635,6 +79962,14 @@
           "evidence_locator": "printed p152 / PDF154, P152-O03/O04/O08",
           "rationale": "Power-seat C39:3 solid and C40:3 dashed returns to31/9 independent of heater connectors and radio/belt references; no shared physical lead, thermal/relay behavior, radio/seatbelt signal or impedance resolution.",
           "origin_review_commit": "cbb0d0a4d1847a696bd3dd7753565033e2a139d2"
+        },
+        {
+          "source_page": 153,
+          "source_revision": "TP3904202-P153-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p153 / PDF155, P153-06/08/C03",
+          "rationale": "31/9 body attachment and direct-seat C39:3 SB corroborate p21/p152 seat ground allocation. No individual lead assignment, shared conductor with heater, belt, parking brake or radio, loaded impedance, heater/protector circuits or actual option proof.",
+          "origin_review_commit": "48702c8e95dfc0c7efda59cb8d635247d41e998e"
         }
       ]
     },
@@ -80032,6 +80367,14 @@
           "evidence_locator": "printed p152 / PDF154, P152-O01/O02/C01",
           "rationale": "F3 lower2 W-SB supplies C157:1 versus p102 D5:9 F3 lower3 and later F5 towing alternatives. Separate documented power-seat load; no D5/C1/C98 route, actual tap equivalence or towing option resolution.",
           "origin_review_commit": "cbb0d0a4d1847a696bd3dd7753565033e2a139d2"
+        },
+        {
+          "source_page": 153,
+          "source_revision": "TP3904202-P153-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p153 / PDF155, P153-02/05/C02",
+          "rationale": "11/3 physical position and C157:1 W-SB/GR-R corroborate p152 direct-seat protected supply, not D5/C1/C98 towing path. No outlet number, F5 locator, branch equivalence or towing variant reconciliation.",
+          "origin_review_commit": "48702c8e95dfc0c7efda59cb8d635247d41e998e"
         }
       ]
     },
@@ -80346,6 +80689,14 @@
           "evidence_locator": "printed p152 / PDF154, P152-O02",
           "rationale": "X SB and common F15/F16 supply corroborate ignition X profile; no X OR, F14 outlet, radio ACC, mirror or climate downstream path; actual socket and timing unverified.",
           "origin_review_commit": "cbb0d0a4d1847a696bd3dd7753565033e2a139d2"
+        },
+        {
+          "source_page": 153,
+          "source_revision": "TP3904202-P153-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p153 / PDF155, P153-01/02/C02",
+          "rationale": "3/1 selected two30 R and X SB corroborate p152; physical F3/F15 locators only. No 15I/15R/50, F14/F16 or radio/mirror/shift-lock branch, actual key timing, contact resistance or cranking voltage. Existing variant and color conflicts retained.",
+          "origin_review_commit": "48702c8e95dfc0c7efda59cb8d635247d41e998e"
         }
       ]
     },
@@ -80563,6 +80914,14 @@
           "evidence_locator": "printed p152 / PDF154, P152-O03/O04/O08",
           "rationale": "Power-seat C39:3 solid and C40:3 dashed returns to31/9 independent of heater connectors and radio/belt references; no shared physical lead, thermal/relay behavior, radio/seatbelt signal or impedance resolution.",
           "origin_review_commit": "cbb0d0a4d1847a696bd3dd7753565033e2a139d2"
+        },
+        {
+          "source_page": 153,
+          "source_revision": "TP3904202-P153-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p153 / PDF155, P153-06/08/C03",
+          "rationale": "31/9 body attachment and direct-seat C39:3 SB corroborate p21/p152 seat ground allocation. No individual lead assignment, shared conductor with heater, belt, parking brake or radio, loaded impedance, heater/protector circuits or actual option proof.",
+          "origin_review_commit": "48702c8e95dfc0c7efda59cb8d635247d41e998e"
         }
       ]
     },
@@ -81023,6 +81382,14 @@
           "evidence_locator": "printed p152 / PDF154, P152-O02",
           "rationale": "X SB and common F15/F16 supply corroborate ignition X profile; no X OR, F14 outlet, radio ACC, mirror or climate downstream path; actual socket and timing unverified.",
           "origin_review_commit": "cbb0d0a4d1847a696bd3dd7753565033e2a139d2"
+        },
+        {
+          "source_page": 153,
+          "source_revision": "TP3904202-P153-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p153 / PDF155, P153-01/02/C02",
+          "rationale": "3/1 selected two30 R and X SB corroborate p152; physical F3/F15 locators only. No 15I/15R/50, F14/F16 or radio/mirror/shift-lock branch, actual key timing, contact resistance or cranking voltage. Existing variant and color conflicts retained.",
+          "origin_review_commit": "48702c8e95dfc0c7efda59cb8d635247d41e998e"
         }
       ]
     },
@@ -81146,6 +81513,14 @@
           "evidence_locator": "printed p152 / PDF154, P152-O01/O02/C01",
           "rationale": "F3 lower2 W-SB supplies C157:1 versus p102 D5:9 F3 lower3 and later F5 towing alternatives. Separate documented power-seat load; no D5/C1/C98 route, actual tap equivalence or towing option resolution.",
           "origin_review_commit": "cbb0d0a4d1847a696bd3dd7753565033e2a139d2"
+        },
+        {
+          "source_page": 153,
+          "source_revision": "TP3904202-P153-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p153 / PDF155, P153-02/05/C02",
+          "rationale": "11/3 physical position and C157:1 W-SB/GR-R corroborate p152 direct-seat protected supply, not D5/C1/C98 towing path. No outlet number, F5 locator, branch equivalence or towing variant reconciliation.",
+          "origin_review_commit": "48702c8e95dfc0c7efda59cb8d635247d41e998e"
         }
       ]
     },
@@ -81486,6 +81861,14 @@
           "evidence_locator": "printed p152 / PDF154, P152-O03/O04/O08",
           "rationale": "Power-seat C39:3 solid and C40:3 dashed returns to31/9 independent of heater connectors and radio/belt references; no shared physical lead, thermal/relay behavior, radio/seatbelt signal or impedance resolution.",
           "origin_review_commit": "cbb0d0a4d1847a696bd3dd7753565033e2a139d2"
+        },
+        {
+          "source_page": 153,
+          "source_revision": "TP3904202-P153-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p153 / PDF155, P153-06/08/C03",
+          "rationale": "31/9 body attachment and direct-seat C39:3 SB corroborate p21/p152 seat ground allocation. No individual lead assignment, shared conductor with heater, belt, parking brake or radio, loaded impedance, heater/protector circuits or actual option proof.",
+          "origin_review_commit": "48702c8e95dfc0c7efda59cb8d635247d41e998e"
         }
       ]
     },
@@ -81972,6 +82355,14 @@
           "evidence_locator": "printed p152 / PDF154, P152-O03/O04/O08",
           "rationale": "Power-seat C39:3 solid and C40:3 dashed returns to31/9 independent of heater connectors and radio/belt references; no shared physical lead, thermal/relay behavior, radio/seatbelt signal or impedance resolution.",
           "origin_review_commit": "cbb0d0a4d1847a696bd3dd7753565033e2a139d2"
+        },
+        {
+          "source_page": 153,
+          "source_revision": "TP3904202-P153-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p153 / PDF155, P153-01/02/C02",
+          "rationale": "3/1 selected two30 R and X SB corroborate p152; physical F3/F15 locators only. No 15I/15R/50, F14/F16 or radio/mirror/shift-lock branch, actual key timing, contact resistance or cranking voltage. Existing variant and color conflicts retained.",
+          "origin_review_commit": "48702c8e95dfc0c7efda59cb8d635247d41e998e"
         }
       ]
     },
@@ -82452,6 +82843,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p152 / PDF154, P152-O01–O08",
           "rationale": "No F12/15R, M46/AW relay,D:4 or transmission operation."
+        },
+        {
+          "source_page": 153,
+          "source_revision": "TP3904202-P153-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p153 / PDF155, P153-01–03",
+          "rationale": "No F12/15R, transmission/ABS supply or function path; general15/1 physical housing and F3/F15 locators only."
         }
       ]
     },
@@ -82825,6 +83223,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p151 / PDF153, P151-01–12",
           "rationale": "No F12/15R, M46/AW OD relay, indicator or mechanical engagement evidence."
+        },
+        {
+          "source_page": 153,
+          "source_revision": "TP3904202-P153-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p153 / PDF155, P153-02/06/C03",
+          "rationale": "15/2 red rail and 31/9 seat attachment only; 31/31 and 31/10 are not identified on this illustration. No new evidence for the referenced load, signal or relay path, shared ground impedance, warning behavior or motor-control state."
         }
       ]
     },
@@ -83100,6 +83505,14 @@
           "evidence_locator": "printed p152 / PDF154, P152-O01/O02",
           "rationale": "15/1 two30 R and separate R feeds to F2/F3/F6 supply and15/2; R-SB from15/2 to F6. Schematic paths only, no numbered physical rail ports, full lead count, loaded drop, starter/generator, antenna or other relay-specific ground evidence.",
           "origin_review_commit": "cbb0d0a4d1847a696bd3dd7753565033e2a139d2"
+        },
+        {
+          "source_page": 153,
+          "source_revision": "TP3904202-P153-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p153 / PDF155, P153-02/03/04/C02",
+          "rationale": "15/1 three selected R leads and separate15/2 red rail locator corroborate physical distribution profile; count is selective, not total population. No actual bus ports, continuity, resistance, load drop, other fuse locations, other component-specific wiring or 31/31/31/10 evidence. Existing relay and radio discrepancies remain.",
+          "origin_review_commit": "48702c8e95dfc0c7efda59cb8d635247d41e998e"
         }
       ]
     },
@@ -83498,6 +83911,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p152 / PDF154, P152-O01–O08",
           "rationale": "No F12/15R, M46/AW relay,D:4 or transmission operation."
+        },
+        {
+          "source_page": 153,
+          "source_revision": "TP3904202-P153-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p153 / PDF155, P153-01–03",
+          "rationale": "No F12/15R, transmission/ABS supply or function path; general15/1 physical housing and F3/F15 locators only."
         }
       ]
     },
@@ -84124,6 +84544,14 @@
           "evidence_locator": "printed p152 / PDF154, P152-O01/O02",
           "rationale": "15/1 two30 R and separate R feeds to F2/F3/F6 supply and15/2; R-SB from15/2 to F6. Schematic paths only, no numbered physical rail ports, full lead count, loaded drop, starter/generator, antenna or other relay-specific ground evidence.",
           "origin_review_commit": "cbb0d0a4d1847a696bd3dd7753565033e2a139d2"
+        },
+        {
+          "source_page": 153,
+          "source_revision": "TP3904202-P153-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p153 / PDF155, P153-02/03/04/C02",
+          "rationale": "15/1 three selected R leads and separate15/2 red rail locator corroborate physical distribution profile; count is selective, not total population. No actual bus ports, continuity, resistance, load drop, other fuse locations, other component-specific wiring or 31/31/31/10 evidence. Existing relay and radio discrepancies remain.",
+          "origin_review_commit": "48702c8e95dfc0c7efda59cb8d635247d41e998e"
         }
       ]
     },
@@ -84363,6 +84791,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p152 / PDF154, P152-O01–O08",
           "rationale": "No F9/F10,F4,ABS F24 or shift lock/ABS; F2 shared supply not F2/F4 bridge proof."
+        },
+        {
+          "source_page": 153,
+          "source_revision": "TP3904202-P153-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p153 / PDF155, P153-01/02/C02",
+          "rationale": "3/1 selected two30 R and X SB corroborate p152; physical F3/F15 locators only. No 15I/15R/50, F14/F16 or radio/mirror/shift-lock branch, actual key timing, contact resistance or cranking voltage. Existing variant and color conflicts retained.",
+          "origin_review_commit": "48702c8e95dfc0c7efda59cb8d635247d41e998e"
         }
       ]
     },
@@ -84518,6 +84954,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p151 / PDF153, P151-01–12",
           "rationale": "No P-shift2/45,8/36 or ABS4/16/8/15/F24/F4 brake circuit; common central strip/fuse locators not state or safety evidence."
+        },
+        {
+          "source_page": 153,
+          "source_revision": "TP3904202-P153-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p153 / PDF155, P153-02/06/C03",
+          "rationale": "15/2 red rail and 31/9 seat attachment only; 31/31 and 31/10 are not identified on this illustration. No new evidence for the referenced load, signal or relay path, shared ground impedance, warning behavior or motor-control state."
         }
       ]
     },
@@ -84977,6 +85420,14 @@
           "evidence_locator": "printed p152 / PDF154, P152-O01/O02/O04",
           "rationale": "Two30 R and X SB feed corroborate separate X-dependent control and constant feed; no 15I color reconciliation, actual key timing, cranking voltage, contact resistance or physical lead count.",
           "origin_review_commit": "cbb0d0a4d1847a696bd3dd7753565033e2a139d2"
+        },
+        {
+          "source_page": 153,
+          "source_revision": "TP3904202-P153-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p153 / PDF155, P153-01/02/C02",
+          "rationale": "3/1 selected two30 R and X SB corroborate p152; physical F3/F15 locators only. No 15I/15R/50, F14/F16 or radio/mirror/shift-lock branch, actual key timing, contact resistance or cranking voltage. Existing variant and color conflicts retained.",
+          "origin_review_commit": "48702c8e95dfc0c7efda59cb8d635247d41e998e"
         }
       ]
     },
@@ -85133,6 +85584,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p151 / PDF153, P151-01–12",
           "rationale": "No P-shift2/45,8/36 or ABS4/16/8/15/F24/F4 brake circuit; common central strip/fuse locators not state or safety evidence."
+        },
+        {
+          "source_page": 153,
+          "source_revision": "TP3904202-P153-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p153 / PDF155, P153-02/06/C03",
+          "rationale": "15/2 red rail and 31/9 seat attachment only; 31/31 and 31/10 are not identified on this illustration. No new evidence for the referenced load, signal or relay path, shared ground impedance, warning behavior or motor-control state."
         }
       ]
     },
@@ -85347,6 +85805,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p152 / PDF154, P152-O01–O08",
           "rationale": "No F9/F10,F4,ABS F24 or shift lock/ABS; F2 shared supply not F2/F4 bridge proof."
+        },
+        {
+          "source_page": 153,
+          "source_revision": "TP3904202-P153-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p153 / PDF155, P153-01–03",
+          "rationale": "No F12/15R, transmission/ABS supply or function path; general15/1 physical housing and F3/F15 locators only."
         }
       ]
     },
@@ -85574,6 +86039,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p151 / PDF153, P151-01–12",
           "rationale": "No P-shift2/45,8/36 or ABS4/16/8/15/F24/F4 brake circuit; common central strip/fuse locators not state or safety evidence."
+        },
+        {
+          "source_page": 153,
+          "source_revision": "TP3904202-P153-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p153 / PDF155, P153-02/06/C03",
+          "rationale": "15/2 red rail and 31/9 seat attachment only; 31/31 and 31/10 are not identified on this illustration. No new evidence for the referenced load, signal or relay path, shared ground impedance, warning behavior or motor-control state."
         }
       ]
     },
@@ -85932,6 +86404,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p151 / PDF153, P151-01/05",
           "rationale": "No window master/local switch or motor pins/contact matrix; seat switches and relay wire list not actual window behavior or load coupling."
+        },
+        {
+          "source_page": 153,
+          "source_revision": "TP3904202-P153-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p153 / PDF155, P153-02/06/C03",
+          "rationale": "15/2 red rail and 31/9 seat attachment only; 31/31 and 31/10 are not identified on this illustration. No new evidence for the referenced load, signal or relay path, shared ground impedance, warning behavior or motor-control state."
         }
       ]
     },
@@ -86164,6 +86643,14 @@
           "evidence_locator": "printed p152 / PDF154, P152-O01/O02",
           "rationale": "15/1 two30 R and separate R feeds to F2/F3/F6 supply and15/2; R-SB from15/2 to F6. Schematic paths only, no numbered physical rail ports, full lead count, loaded drop, starter/generator, antenna or other relay-specific ground evidence.",
           "origin_review_commit": "cbb0d0a4d1847a696bd3dd7753565033e2a139d2"
+        },
+        {
+          "source_page": 153,
+          "source_revision": "TP3904202-P153-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p153 / PDF155, P153-02/03/04/C02",
+          "rationale": "15/1 three selected R leads and separate15/2 red rail locator corroborate physical distribution profile; count is selective, not total population. No actual bus ports, continuity, resistance, load drop, other fuse locations, other component-specific wiring or 31/31/31/10 evidence. Existing relay and radio discrepancies remain.",
+          "origin_review_commit": "48702c8e95dfc0c7efda59cb8d635247d41e998e"
         }
       ]
     },
@@ -86409,6 +86896,13 @@
           "evidence_locator": "printed p151 / PDF153, P151-05/06",
           "rationale": "Separate physical31/31 central strip and31/9 seat attachment. No31/10 body attachment here or individually traced connection between grounds, pump/mirror/lock/lighting state, loaded drop or safe observation.",
           "origin_review_commit": "a757bfa62ad5da5d98302afcde095de1fe239ed9"
+        },
+        {
+          "source_page": 153,
+          "source_revision": "TP3904202-P153-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p153 / PDF155, P153-02/06/C03",
+          "rationale": "15/2 red rail and 31/9 seat attachment only; 31/31 and 31/10 are not identified on this illustration. No new evidence for the referenced load, signal or relay path, shared ground impedance, warning behavior or motor-control state."
         }
       ]
     },
@@ -86535,6 +87029,13 @@
           "evidence_locator": "printed p152 / PDF154, P152-O01",
           "rationale": "F2 supply common with F3/F6 only; no F2 lock output,2/7 relay or lock motor/contact state; actual socket, timing and rating unverified.",
           "origin_review_commit": "cbb0d0a4d1847a696bd3dd7753565033e2a139d2"
+        },
+        {
+          "source_page": 153,
+          "source_revision": "TP3904202-P153-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p153 / PDF155, P153-02/06/C03",
+          "rationale": "15/2 red rail and 31/9 seat attachment only; 31/31 and 31/10 are not identified on this illustration. No new evidence for the referenced load, signal or relay path, shared ground impedance, warning behavior or motor-control state."
         }
       ]
     },
@@ -86724,6 +87225,13 @@
           "evidence_locator": "printed p151 / PDF153, P151-05/11",
           "rationale": "Adjacent F9/F10 positions and15I BL-Y physical labels corroborate source location only, not new bridge or socket tap evidence. No D5, F2/F4, other protected F10 branches, specific warning/roof/rear heater timer/load behavior or actual rating.",
           "origin_review_commit": "a757bfa62ad5da5d98302afcde095de1fe239ed9"
+        },
+        {
+          "source_page": 153,
+          "source_revision": "TP3904202-P153-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p153 / PDF155, P153-02/06/C03",
+          "rationale": "15/2 red rail and 31/9 seat attachment only; 31/31 and 31/10 are not identified on this illustration. No new evidence for the referenced load, signal or relay path, shared ground impedance, warning behavior or motor-control state."
         }
       ]
     },
@@ -86914,6 +87422,14 @@
           "evidence_locator": "printed p152 / PDF154, P152-O01/O02",
           "rationale": "15/1 two30 R and separate R feeds to F2/F3/F6 supply and15/2; R-SB from15/2 to F6. Schematic paths only, no numbered physical rail ports, full lead count, loaded drop, starter/generator, antenna or other relay-specific ground evidence.",
           "origin_review_commit": "cbb0d0a4d1847a696bd3dd7753565033e2a139d2"
+        },
+        {
+          "source_page": 153,
+          "source_revision": "TP3904202-P153-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p153 / PDF155, P153-02/03/04/C02",
+          "rationale": "15/1 three selected R leads and separate15/2 red rail locator corroborate physical distribution profile; count is selective, not total population. No actual bus ports, continuity, resistance, load drop, other fuse locations, other component-specific wiring or 31/31/31/10 evidence. Existing relay and radio discrepancies remain.",
+          "origin_review_commit": "48702c8e95dfc0c7efda59cb8d635247d41e998e"
         }
       ]
     },
@@ -87024,6 +87540,13 @@
           "evidence_locator": "printed p151 / PDF153, P151-05/11",
           "rationale": "Adjacent F9/F10 positions and15I BL-Y physical labels corroborate source location only, not new bridge or socket tap evidence. No D5, F2/F4, other protected F10 branches, specific warning/roof/rear heater timer/load behavior or actual rating.",
           "origin_review_commit": "a757bfa62ad5da5d98302afcde095de1fe239ed9"
+        },
+        {
+          "source_page": 153,
+          "source_revision": "TP3904202-P153-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p153 / PDF155, P153-02/06/C03",
+          "rationale": "15/2 red rail and 31/9 seat attachment only; 31/31 and 31/10 are not identified on this illustration. No new evidence for the referenced load, signal or relay path, shared ground impedance, warning behavior or motor-control state."
         }
       ]
     },
@@ -87189,6 +87712,14 @@
           "evidence_locator": "printed p152 / PDF154, P152-O01/O02",
           "rationale": "15/1 two30 R and separate R feeds to F2/F3/F6 supply and15/2; R-SB from15/2 to F6. Schematic paths only, no numbered physical rail ports, full lead count, loaded drop, starter/generator, antenna or other relay-specific ground evidence.",
           "origin_review_commit": "cbb0d0a4d1847a696bd3dd7753565033e2a139d2"
+        },
+        {
+          "source_page": 153,
+          "source_revision": "TP3904202-P153-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p153 / PDF155, P153-02/03/04/C02",
+          "rationale": "15/1 three selected R leads and separate15/2 red rail locator corroborate physical distribution profile; count is selective, not total population. No actual bus ports, continuity, resistance, load drop, other fuse locations, other component-specific wiring or 31/31/31/10 evidence. Existing relay and radio discrepancies remain.",
+          "origin_review_commit": "48702c8e95dfc0c7efda59cb8d635247d41e998e"
         }
       ]
     },
@@ -87523,6 +88054,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p152 / PDF154, P152-O01–O08",
           "rationale": "No2/6,F8/F9/F10/F23 or heater relay coil mapping, timer3/8-2 or suppression evidence; F3/F15 distinct."
+        },
+        {
+          "source_page": 153,
+          "source_revision": "TP3904202-P153-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p153 / PDF155, P153-02/03/04/C02",
+          "rationale": "15/1 three selected R leads and separate15/2 red rail locator corroborate physical distribution profile; count is selective, not total population. No actual bus ports, continuity, resistance, load drop, other fuse locations, other component-specific wiring or 31/31/31/10 evidence. Existing relay and radio discrepancies remain.",
+          "origin_review_commit": "48702c8e95dfc0c7efda59cb8d635247d41e998e"
         }
       ]
     },
@@ -87678,6 +88217,14 @@
           "evidence_locator": "printed p152 / PDF154, P152-O02",
           "rationale": "X SB and common F15/F16 supply corroborate ignition X profile; no X OR, F14 outlet, radio ACC, mirror or climate downstream path; actual socket and timing unverified.",
           "origin_review_commit": "cbb0d0a4d1847a696bd3dd7753565033e2a139d2"
+        },
+        {
+          "source_page": 153,
+          "source_revision": "TP3904202-P153-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p153 / PDF155, P153-01/02/C02",
+          "rationale": "3/1 selected two30 R and X SB corroborate p152; physical F3/F15 locators only. No 15I/15R/50, F14/F16 or radio/mirror/shift-lock branch, actual key timing, contact resistance or cranking voltage. Existing variant and color conflicts retained.",
+          "origin_review_commit": "48702c8e95dfc0c7efda59cb8d635247d41e998e"
         }
       ]
     },
@@ -87902,6 +88449,14 @@
           "evidence_locator": "printed p152 / PDF154, P152-O02",
           "rationale": "X SB and common F15/F16 supply corroborate ignition X profile; no X OR, F14 outlet, radio ACC, mirror or climate downstream path; actual socket and timing unverified.",
           "origin_review_commit": "cbb0d0a4d1847a696bd3dd7753565033e2a139d2"
+        },
+        {
+          "source_page": 153,
+          "source_revision": "TP3904202-P153-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p153 / PDF155, P153-01/02/C02",
+          "rationale": "3/1 selected two30 R and X SB corroborate p152; physical F3/F15 locators only. No 15I/15R/50, F14/F16 or radio/mirror/shift-lock branch, actual key timing, contact resistance or cranking voltage. Existing variant and color conflicts retained.",
+          "origin_review_commit": "48702c8e95dfc0c7efda59cb8d635247d41e998e"
         }
       ]
     },
@@ -87974,6 +88529,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p152 / PDF154, P152-O01–O08",
           "rationale": "No2/6,F8/F9/F10/F23 or heater relay coil mapping, timer3/8-2 or suppression evidence; F3/F15 distinct."
+        },
+        {
+          "source_page": 153,
+          "source_revision": "TP3904202-P153-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p153 / PDF155, P153-02/11",
+          "rationale": "No relay part number, 2/6 coil terminal or F8/F9/F10/F23 locator, socket mapping or switch internal relay behavior. F3/F15 position only."
         }
       ]
     },
@@ -88057,6 +88619,14 @@
           "evidence_locator": "printed p152 / PDF154, P152-O03/O04/O08",
           "rationale": "Power-seat C39:3 solid and C40:3 dashed returns to31/9 independent of heater connectors and radio/belt references; no shared physical lead, thermal/relay behavior, radio/seatbelt signal or impedance resolution.",
           "origin_review_commit": "cbb0d0a4d1847a696bd3dd7753565033e2a139d2"
+        },
+        {
+          "source_page": 153,
+          "source_revision": "TP3904202-P153-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p153 / PDF155, P153-06/08/C03",
+          "rationale": "31/9 body attachment and direct-seat C39:3 SB corroborate p21/p152 seat ground allocation. No individual lead assignment, shared conductor with heater, belt, parking brake or radio, loaded impedance, heater/protector circuits or actual option proof.",
+          "origin_review_commit": "48702c8e95dfc0c7efda59cb8d635247d41e998e"
         }
       ]
     },
@@ -88121,6 +88691,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p152 / PDF154, P152-O01–O08",
           "rationale": "No2/6,F8/F9/F10/F23 or heater relay coil mapping, timer3/8-2 or suppression evidence; F3/F15 distinct."
+        },
+        {
+          "source_page": 153,
+          "source_revision": "TP3904202-P153-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p153 / PDF155, P153-02/03/04/C02",
+          "rationale": "15/1 three selected R leads and separate15/2 red rail locator corroborate physical distribution profile; count is selective, not total population. No actual bus ports, continuity, resistance, load drop, other fuse locations, other component-specific wiring or 31/31/31/10 evidence. Existing relay and radio discrepancies remain.",
+          "origin_review_commit": "48702c8e95dfc0c7efda59cb8d635247d41e998e"
         }
       ]
     },
@@ -88191,6 +88769,14 @@
           "evidence_locator": "printed p152 / PDF154, P152-O03/O04/O08",
           "rationale": "Power-seat C39:3 solid and C40:3 dashed returns to31/9 independent of heater connectors and radio/belt references; no shared physical lead, thermal/relay behavior, radio/seatbelt signal or impedance resolution.",
           "origin_review_commit": "cbb0d0a4d1847a696bd3dd7753565033e2a139d2"
+        },
+        {
+          "source_page": 153,
+          "source_revision": "TP3904202-P153-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p153 / PDF155, P153-06/08/C03",
+          "rationale": "31/9 body attachment and direct-seat C39:3 SB corroborate p21/p152 seat ground allocation. No individual lead assignment, shared conductor with heater, belt, parking brake or radio, loaded impedance, heater/protector circuits or actual option proof.",
+          "origin_review_commit": "48702c8e95dfc0c7efda59cb8d635247d41e998e"
         }
       ]
     },
@@ -88245,6 +88831,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p152 / PDF154, P152-O01–O08",
           "rationale": "No2/6,F8/F9/F10/F23 or heater relay coil mapping, timer3/8-2 or suppression evidence; F3/F15 distinct."
+        },
+        {
+          "source_page": 153,
+          "source_revision": "TP3904202-P153-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p153 / PDF155, P153-02/11",
+          "rationale": "No relay part number, 2/6 coil terminal or F8/F9/F10/F23 locator, socket mapping or switch internal relay behavior. F3/F15 position only."
         }
       ]
     },
@@ -88309,6 +88902,14 @@
           "evidence_locator": "printed p152 / PDF154, P152-O03/O04/O08",
           "rationale": "Power-seat C39:3 solid and C40:3 dashed returns to31/9 independent of heater connectors and radio/belt references; no shared physical lead, thermal/relay behavior, radio/seatbelt signal or impedance resolution.",
           "origin_review_commit": "cbb0d0a4d1847a696bd3dd7753565033e2a139d2"
+        },
+        {
+          "source_page": 153,
+          "source_revision": "TP3904202-P153-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p153 / PDF155, P153-06/08/C03",
+          "rationale": "31/9 body attachment and direct-seat C39:3 SB corroborate p21/p152 seat ground allocation. No individual lead assignment, shared conductor with heater, belt, parking brake or radio, loaded impedance, heater/protector circuits or actual option proof.",
+          "origin_review_commit": "48702c8e95dfc0c7efda59cb8d635247d41e998e"
         }
       ]
     },
@@ -88355,6 +88956,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p152 / PDF154, P152-O01–O08",
           "rationale": "No2/6,F8/F9/F10/F23 or heater relay coil mapping, timer3/8-2 or suppression evidence; F3/F15 distinct."
+        },
+        {
+          "source_page": 153,
+          "source_revision": "TP3904202-P153-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p153 / PDF155, P153-02/03/04/C02",
+          "rationale": "15/1 three selected R leads and separate15/2 red rail locator corroborate physical distribution profile; count is selective, not total population. No actual bus ports, continuity, resistance, load drop, other fuse locations, other component-specific wiring or 31/31/31/10 evidence. Existing relay and radio discrepancies remain.",
+          "origin_review_commit": "48702c8e95dfc0c7efda59cb8d635247d41e998e"
         }
       ]
     },
@@ -88405,6 +89014,14 @@
           "evidence_locator": "printed p152 / PDF154, P152-O03/O04/O08",
           "rationale": "Power-seat C39:3 solid and C40:3 dashed returns to31/9 independent of heater connectors and radio/belt references; no shared physical lead, thermal/relay behavior, radio/seatbelt signal or impedance resolution.",
           "origin_review_commit": "cbb0d0a4d1847a696bd3dd7753565033e2a139d2"
+        },
+        {
+          "source_page": 153,
+          "source_revision": "TP3904202-P153-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p153 / PDF155, P153-06/08/C03",
+          "rationale": "31/9 body attachment and direct-seat C39:3 SB corroborate p21/p152 seat ground allocation. No individual lead assignment, shared conductor with heater, belt, parking brake or radio, loaded impedance, heater/protector circuits or actual option proof.",
+          "origin_review_commit": "48702c8e95dfc0c7efda59cb8d635247d41e998e"
         }
       ]
     },
@@ -88444,7 +89061,16 @@
       ],
       "requirement": "Verify exact fitted fuse outlets and X/STOP/relay contact logic, loaded voltage/current/transients and ground impedance; retain page-relative F3/F15 tap conflicts.",
       "status": "PARTIAL",
-      "reviews": []
+      "reviews": [
+        {
+          "source_page": 153,
+          "source_revision": "TP3904202-P153-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p153 / PDF155, P153-01–06/08/11/C02/C03",
+          "rationale": "Physical 3/1 X SB/two30 R, F3/F15 locators, 15/2 rail, 15/1 three selected R leads, C157 and C39 selected colors, 31/9 attachment and 3/26 housing corroborate p152. No numbered socket taps, actual STOP/relay logic, timing, measured supply/return or 3/27 installation.",
+          "origin_review_commit": "48702c8e95dfc0c7efda59cb8d635247d41e998e"
+        }
+      ]
     },
     {
       "id": "P152-D02",
@@ -88486,6 +89112,96 @@
         "4/29A"
       ],
       "requirement": "Verify fitted equipment and cavity mating faces, dashed passenger branches, motor differential polarity/direction/inrush and separate p98 diagnostic route; no observer hookup approval.",
+      "status": "PARTIAL",
+      "reviews": [
+        {
+          "source_page": 153,
+          "source_revision": "TP3904202-P153-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p153 / PDF155, P153-05/07–11/C01",
+          "rationale": "C157 dashed Y branch depiction, C39:1 R-SB/2 OR/3 SB, C41 six selected leads and C42 both ends agree p152; 6/16–19 locators and 3/26 housing corroborate direct profile. No C40/3/27 panel, fitted mating faces, exact dashed termination, motor polarity/current or memory-seat diagnostic path proof.",
+          "origin_review_commit": "48702c8e95dfc0c7efda59cb8d635247d41e998e"
+        }
+      ]
+    },
+    {
+      "id": "P153-D01",
+      "origin_page": 153,
+      "issue": "Physical power seat F3/F15 positions, selective15/1 leads,15/2 and31/9",
+      "trigger_pages": [
+        154,
+        155,
+        156,
+        157,
+        158,
+        159,
+        160,
+        161,
+        168,
+        169,
+        170,
+        171
+      ],
+      "external_triggers": [
+        "OEM_SPEC",
+        "PART_NUMBER",
+        "BENCH",
+        "VEHICLE",
+        "FINAL_TOPOLOGY"
+      ],
+      "watch_terms": [
+        "11/3",
+        "11/15",
+        "15/1",
+        "15/2",
+        "31/9",
+        "3/1"
+      ],
+      "requirement": "Verify fitted socket tap numbers and ratings, actual distribution continuity/lead count and 31/9 loaded impedance, X/STOP behavior and transients.",
+      "status": "PARTIAL",
+      "reviews": []
+    },
+    {
+      "id": "P153-D02",
+      "origin_page": 153,
+      "issue": "Physical direct power seat connector labels, dashed Y and distinct diagnostic profile",
+      "trigger_pages": [
+        154,
+        155,
+        156,
+        157,
+        158,
+        159,
+        160,
+        161,
+        168,
+        169,
+        170,
+        171
+      ],
+      "external_triggers": [
+        "OEM_SPEC",
+        "PART_NUMBER",
+        "BENCH",
+        "VEHICLE",
+        "FINAL_TOPOLOGY"
+      ],
+      "watch_terms": [
+        "C157",
+        "C158",
+        "C39",
+        "C40",
+        "C41",
+        "C42",
+        "6/16",
+        "6/17",
+        "6/18",
+        "6/19",
+        "3/26",
+        "3/27",
+        "4/29A"
+      ],
+      "requirement": "Verify fitted cavity orientation, dashed Y termination, C40/3/27 option, motor differential polarity/current and diagnostic equipment fitment; no safe connection approval.",
       "status": "PARTIAL",
       "reviews": []
     }
