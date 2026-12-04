@@ -1,0 +1,161 @@
+{
+  "schema_version": 2,
+  "record_id": "TP3904202-P143-R0",
+  "document": {
+    "id": "TP3904202",
+    "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
+    "printed_page": 143,
+    "pdf_page_1_based": 145
+  },
+  "runtime_changes": false,
+  "vehicle_connection_approved": false,
+  "next": {
+    "printed_page": 144
+  },
+  "status": {
+    "image": "CONFIRMED",
+    "scope": "HEATED_REAR_WINDOW_PHYSICAL_ILLUSTRATIONS",
+    "page_capture_closed": true,
+    "page_audit_complete": false,
+    "topology_approved": false,
+    "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
+    "audit_limit": "Physical source capture; original Python gate and review links pending."
+  },
+  "topic": "Heated rear window physical illustrations",
+  "source_locator": "Original SHA-256 verified, 173 pages, printed143/PDF145/fitz144, 596x842 pt; full 3x and overlapping upper/lower 5x crops inspected.",
+  "components": [
+    "31/10",
+    "15/1",
+    "31/5",
+    "9/2",
+    "C1",
+    "C22",
+    "C25",
+    "31/11",
+    "3/1",
+    "3/8-1",
+    "11/10",
+    "31/31"
+  ],
+  "panels": [
+    {
+      "id": "P143-01",
+      "finding": "31/10 multi-lead body ground plate, fastener and pointer; leader to cabin region. Individual conductor allocation/impedance unknown."
+    },
+    {
+      "id": "P143-02",
+      "finding": "15/1 enclosed block with two mounting ears and three selected R leads. Two dashed location references in sedan overview, one explicit 15/1 label at front and one from block toward cabin. No duplicate-unit or total lead count inference."
+    },
+    {
+      "id": "P143-03",
+      "finding": "31/5 rear window edge ring/fastener-like ground attachment, enlarged symbol pointer and leader to sedan rear glass. No exact bolt torque, lead number or loaded continuity."
+    },
+    {
+      "id": "P143-04",
+      "finding": "9/2 grid illustration left Y, right SB, right ground symbol caption 31/5,31/11. Two leaders to sedan rear glass and estate rear glass respectively. Alternative body context, not both grounds assumed simultaneously; no resistance/current/temperature rating."
+    },
+    {
+      "id": "P143-05",
+      "finding": "C1 multi-position connector perspective selected cavity10 Y, no other labels; actual mating side and cavity population unknown."
+    },
+    {
+      "id": "P143-06",
+      "finding": "C22 tailgate opening harness illustration, selected1 Y and6 SB. Other leads unlabeled, no inferred vacancy or physical splice geometry."
+    },
+    {
+      "id": "P143-07",
+      "finding": "Estate rear view: 31/11 leader toward left rear lamp/side area; C25 text at lower left tailgate/lamp region, no pin or conductor label attached to C25 here. Red route-like marks along rear wheel area, side and tailgate/glass, not continuity or measured geometry."
+    },
+    {
+      "id": "P143-08",
+      "finding": "Dashboard overview, red switch marker right of steering column, ignition leader near steering column, distribution block leader from lower console. Generic lever illustration not transmission fitment evidence."
+    },
+    {
+      "id": "P143-09",
+      "finding": "3/1 circular connector and lock, two selected30 R leads and one15I BL-Y label. Other unnumbered cavities not necessarily empty; no contact matrix."
+    },
+    {
+      "id": "P143-10",
+      "finding": "3/8-1 front rocker shows rear window heating pictogram and round feature; rear perspective selected2 Y,3 SB,4 BL-Y from top to bottom. Matches p142 schematic terminal colors; no internal switch contact/timer or indicator proof from physical view."
+    },
+    {
+      "id": "P143-11",
+      "finding": "11/10 highlighted fuse position and separate underside 31/31 central rail. No rating or outlet terminal numbers, physical bridge/tap geometry unverified."
+    }
+  ],
+  "terminal_labels": {
+    "9/2": [
+      "Y",
+      "SB"
+    ],
+    "C1": {
+      "10": "Y"
+    },
+    "C22": {
+      "1": "Y",
+      "6": "SB"
+    },
+    "C25": "location only",
+    "15/1": [
+      "R",
+      "R",
+      "R"
+    ],
+    "3/1": {
+      "30": [
+        "R",
+        "R"
+      ],
+      "15I": "BL-Y"
+    },
+    "3/8-1": {
+      "2": "Y",
+      "3": "SB",
+      "4": "BL-Y"
+    }
+  },
+  "cross_references": [
+    {
+      "page": 9,
+      "finding": "C1:10 Y physical label matches table and p142."
+    },
+    {
+      "page": 19,
+      "finding": "C22:1 Y and6 SB match table and p142; C25:2 not printed p143."
+    },
+    {
+      "page": 20,
+      "finding": "31/5 and31/11 physical locators and explicit9/2 ground caption corroborate p142 body alternatives. p20 list omission remains preserved."
+    },
+    {
+      "page": 94,
+      "finding": "C22/C25 and31/11 estate rear locations consistent, no C25:2 pin new physical proof."
+    },
+    {
+      "page": 96,
+      "finding": "3/8-1:3 SB confirms component terminal label, not dual crimp or lighter series contact."
+    },
+    {
+      "page": 97,
+      "finding": "Rear-window-only switch pictogram and 2/3/4 labels corroborate p142; no3/8-2 fitment."
+    },
+    {
+      "page": 103,
+      "finding": "15I BL-Y physical label agrees p6,p141; p103 conflict retained."
+    },
+    {
+      "page": 142,
+      "finding": "All selected switch and heater feed/return labels match; no F10 tap2 confirmation physically; preserve p140 tap3."
+    }
+  ],
+  "unresolved_items": [
+    "P143-D01 actual 3/8-1 part/mating side, F10 taps/rating, switch and thermal behavior, 15I conflict, selected15/1 leads,31/31/31/10 loaded impedance.",
+    "P143-D02 actual body fitment, C1/C22/C25 physical continuity and mating faces,31/5/31/11 attachment and shared rear conductor impedance; no pump causality or connection approval."
+  ],
+  "sequential_review_disposition": {
+    "base_commit": "355a1ae8de99d640a61a7409fcae31c410845e2f",
+    "status": "PENDING_ORIGINAL_GATE",
+    "canonical_ledger_changed": false,
+    "origin_pages_changed": false
+  }
+}
