@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "record_id": "TP3904202-P145-R0",
+  "record_id": "TP3904202-P145-R1",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -1301,5 +1301,15 @@
     "ledger_reviews": 9191,
     "new_items": 2,
     "pending_candidates": []
-  }
+  },
+  "deferred_reaudit": [
+    {
+      "id": "P145-D02",
+      "source_page": 146,
+      "source_revision": "TP3904202-P146-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "C144/C143 pins8/9/11 mirror motor paths agree function but W-BL/W-BN/W-GN versus p18 BL-W/BN-W/GN-W; C144:10 OR/21 SB agree table. C65/C66 motor1/2/4 distinct from heater3/5. Actual mating face, harness gauge/route and unrelated door circuits unverified.",
+      "evidence_locator": "printed p146 / PDF148, P146-N03/N04"
+    }
+  ]
 }
