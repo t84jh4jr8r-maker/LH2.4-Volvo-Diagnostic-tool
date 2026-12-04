@@ -15,11 +15,11 @@
   "status": {
     "image": "CONFIRMED",
     "scope": "ECC_FUNCTION_DIAGRAM_SHARED_B230_LH24_REGINA_ENDPOINT_EXCLUDED",
-    "page_capture_closed": false,
+    "page_capture_closed": true,
     "page_audit_complete": false,
     "topology_approved": false,
     "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
-    "audit_limit": "Full source and overlapping 6x crops inspected; cross-reference review and original Python gate pending. No physical approval."
+    "audit_limit": "Source capture complete, review decisions recorded; original Python queue/origin/ledger verification pending."
   },
   "topic": "Electronic Climate Control (ECC)",
   "source_locator": "Original PDF SHA256 verified, 173 pages; printed160/PDF162/fitz161, 596x842pt; full 3x and overlapping upper/middle/lower 6x source images inspected.",
@@ -271,6 +271,46 @@
     {
       "page": 158,
       "finding": "MCC comparator for distinct feeds, servo, D1 and pressure branches."
+    },
+    {
+      "page": 4,
+      "finding": "F6 and F2 common supply family; F16 X and F21 lighting feed distinct. Exact physical socket/rating unverified."
+    },
+    {
+      "page": 5,
+      "finding": "ECC F6 load and F16 control association corroborated; F21 illumination branch."
+    },
+    {
+      "page": 16,
+      "finding": "LH C154:3 high-pressure branch distinct from C154:1/2 fan requests."
+    },
+    {
+      "page": 17,
+      "finding": "NA C54:2 clutch and C154:3 high-pressure branch; no continuity inferred through raw 3/1 alias."
+    },
+    {
+      "page": 22,
+      "finding": "NA LH14 GN-R via C154:3 and C54:2; LH15 GN-Y C3:21 D1:2 to ECC A23 GN directly corroborated."
+    },
+    {
+      "page": 24,
+      "finding": "Turbo comparison same LH14 and LH15 profile; B230GT and target fitment not inferred."
+    },
+    {
+      "page": 28,
+      "finding": "C154:1/2 cooling-fan control separate; pressure switch7/41 not 7/38 or7/40."
+    },
+    {
+      "page": 40,
+      "finding": "D+ C51:4/C2:22 R to cluster C:16 and ECC A20 via D1:4; p41 color conflict remains."
+    },
+    {
+      "page": 76,
+      "finding": "D1:3 W→ECC A7 and D1:1 BL→ECC A16, 5/1A:5/B:1 illumination rails."
+    },
+    {
+      "page": 156,
+      "finding": "Standard heater F16 blower and31/10 return not transferable to ECC F6/31/14 and 2/10."
     }
   ],
   "diagnostic_implications": [
@@ -284,9 +324,1373 @@
   ],
   "sequential_review_disposition": {
     "base_commit": "a632c3aced1aa7fbf2e77854a9845d3c61a53aec",
-    "status": "SOURCE_CAPTURE_REVIEW_PENDING",
+    "status": "REVIEW_DECISIONS_RECORDED_PYTHON_PENDING",
     "canonical_ledger_changed": false,
     "origin_pages_changed": false,
-    "review_decisions": []
+    "review_decisions": [
+      {
+        "id": "P002-D03",
+        "origin_page": 2,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01/05/07",
+        "rationale": "ECC 31/14 and optional clutch31/60 are shown; no engine shield, C1:24, main-pump31/10 shared conductor or loaded drop evidence."
+      },
+      {
+        "id": "P003-D03",
+        "origin_page": 3,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01/02/03/04/05/06/07",
+        "rationale": "ECC equipment profile and named inline connections C160/C19/C162/C163/D1 are document routes; independent valve, blower, motor and sensor paths distinguish options. No actual harness, gauge, shielding or fitment proof."
+      },
+      {
+        "id": "P004-D01",
+        "origin_page": 4,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01/03/05",
+        "rationale": "F6:2 two R-SB wires via C160:3/4 merge at the shown load junction; F16 X SB via C19:1 is separate ECC control feed; F21:2 W feeds D1:3/A7 and cluster A:5. 15/2 upper supply bridge is documentary only. No installed rating/socket/current/continuity or rail impedance proof."
+      },
+      {
+        "id": "P004-D02",
+        "origin_page": 4,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01/03",
+        "rationale": "3/2:4 feeds F21:2 W in ECC page, independently corroborating illumination supply endpoint; no additional market switch truth table or headlamp fitment."
+      },
+      {
+        "id": "P005-D01",
+        "origin_page": 5,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01/03/05",
+        "rationale": "F6:2 two R-SB wires via C160:3/4 merge at the shown load junction; F16 X SB via C19:1 is separate ECC control feed; F21:2 W feeds D1:3/A7 and cluster A:5. 15/2 upper supply bridge is documentary only. No installed rating/socket/current/continuity or rail impedance proof."
+      },
+      {
+        "id": "P005-D02",
+        "origin_page": 5,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01/03/05",
+        "rationale": "F6:2 two R-SB wires via C160:3/4 merge at the shown load junction; F16 X SB via C19:1 is separate ECC control feed; F21:2 W feeds D1:3/A7 and cluster A:5. 15/2 upper supply bridge is documentary only. No installed rating/socket/current/continuity or rail impedance proof."
+      },
+      {
+        "id": "P006-D01",
+        "origin_page": 6,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01",
+        "rationale": "3/1 two30 R supply and X SB→F16:2 are explicitly drawn; no full ignition state matrix, 15I/15R color, actual switch resistance or transient evidence."
+      },
+      {
+        "id": "P008-D01",
+        "origin_page": 8,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01/02/03/04/05/06/07",
+        "rationale": "ECC equipment profile and named inline connections C160/C19/C162/C163/D1 are document routes; independent valve, blower, motor and sensor paths distinguish options. No actual harness, gauge, shielding or fitment proof."
+      },
+      {
+        "id": "P008-D02",
+        "origin_page": 8,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01/02/03/04/05/06/07",
+        "rationale": "ECC equipment profile and named inline connections C160/C19/C162/C163/D1 are document routes; independent valve, blower, motor and sensor paths distinguish options. No actual harness, gauge, shielding or fitment proof."
+      },
+      {
+        "id": "P009-D05",
+        "origin_page": 9,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01/05/07",
+        "rationale": "ECC 31/14 and optional clutch31/60 are shown; no engine shield, C1:24, main-pump31/10 shared conductor or loaded drop evidence."
+      },
+      {
+        "id": "P010-D01",
+        "origin_page": 10,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-03",
+        "rationale": "C2:22 R and C51:4 R D+ route to cluster C:16 and D1:4/ECC A20; supports documented selected pins only, no other cavities, physical viewing side or continuity."
+      },
+      {
+        "id": "P004-D06",
+        "origin_page": 4,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-02/03",
+        "rationale": "C2:22 D+ and C3:21 LH15 only; no new evidence for the separately identified C2/C3 cavity, OBD, RSR, ECT, IAC/MAF or accessory circuit named in this item."
+      },
+      {
+        "id": "P011-D01",
+        "origin_page": 11,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-02/03",
+        "rationale": "C2:22 D+ and C3:21 LH15 only; no new evidence for the separately identified C2/C3 cavity, OBD, RSR, ECT, IAC/MAF or accessory circuit named in this item."
+      },
+      {
+        "id": "P011-D02",
+        "origin_page": 11,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-02/03",
+        "rationale": "C2:22 D+ and C3:21 LH15 only; no new evidence for the separately identified C2/C3 cavity, OBD, RSR, ECT, IAC/MAF or accessory circuit named in this item."
+      },
+      {
+        "id": "P011-D03",
+        "origin_page": 11,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-03",
+        "rationale": "C2:22 R and C51:4 R D+ route to cluster C:16 and D1:4/ECC A20; supports documented selected pins only, no other cavities, physical viewing side or continuity."
+      },
+      {
+        "id": "P011-D04",
+        "origin_page": 11,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-02/03",
+        "rationale": "C2:22 D+ and C3:21 LH15 only; no new evidence for the separately identified C2/C3 cavity, OBD, RSR, ECT, IAC/MAF or accessory circuit named in this item."
+      },
+      {
+        "id": "P011-D05",
+        "origin_page": 11,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-02/03",
+        "rationale": "C2:22 D+ and C3:21 LH15 only; no new evidence for the separately identified C2/C3 cavity, OBD, RSR, ECT, IAC/MAF or accessory circuit named in this item."
+      },
+      {
+        "id": "P011-D06",
+        "origin_page": 11,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-03",
+        "rationale": "C2:22 R and C51:4 R D+ route to cluster C:16 and D1:4/ECC A20; supports documented selected pins only, no other cavities, physical viewing side or continuity."
+      },
+      {
+        "id": "P012-D01",
+        "origin_page": 12,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-02/03",
+        "rationale": "C2:22 D+ and C3:21 LH15 only; no new evidence for the separately identified C2/C3 cavity, OBD, RSR, ECT, IAC/MAF or accessory circuit named in this item."
+      },
+      {
+        "id": "P012-D02",
+        "origin_page": 12,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-02/03",
+        "rationale": "C2:22 D+ and C3:21 LH15 only; no new evidence for the separately identified C2/C3 cavity, OBD, RSR, ECT, IAC/MAF or accessory circuit named in this item."
+      },
+      {
+        "id": "P012-D03",
+        "origin_page": 12,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-02/03",
+        "rationale": "C2:22 D+ and C3:21 LH15 only; no new evidence for the separately identified C2/C3 cavity, OBD, RSR, ECT, IAC/MAF or accessory circuit named in this item."
+      },
+      {
+        "id": "P012-D04",
+        "origin_page": 12,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-03",
+        "rationale": "4/23:15 GN-Y→C3:21→D1:2→GN at 4/6A:23 confirms ECC alternate endpoint distinct from MCC 4/40 A9 GN-Y. LH14 pressure path separate. No direction/logic/protocol or electrical levels."
+      },
+      {
+        "id": "P012-D05",
+        "origin_page": 12,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-03",
+        "rationale": "4/23:15 GN-Y→C3:21→D1:2→GN at 4/6A:23 confirms ECC alternate endpoint distinct from MCC 4/40 A9 GN-Y. LH14 pressure path separate. No direction/logic/protocol or electrical levels."
+      },
+      {
+        "id": "P014-D01",
+        "origin_page": 14,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-02/03",
+        "rationale": "C2:22 D+ and C3:21 LH15 only; no new evidence for the separately identified C2/C3 cavity, OBD, RSR, ECT, IAC/MAF or accessory circuit named in this item."
+      },
+      {
+        "id": "P014-D02",
+        "origin_page": 14,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01/05/07",
+        "rationale": "ECC 31/14 and optional clutch31/60 are shown; no engine shield, C1:24, main-pump31/10 shared conductor or loaded drop evidence."
+      },
+      {
+        "id": "P014-D06",
+        "origin_page": 14,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-03",
+        "rationale": "C2:22 R and C51:4 R D+ route to cluster C:16 and D1:4/ECC A20; supports documented selected pins only, no other cavities, physical viewing side or continuity."
+      },
+      {
+        "id": "P016-D01",
+        "origin_page": 16,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-02/03",
+        "rationale": "LH C54:2 GN-R(GN-SB) clutch and C154 raw3/1 GN-R pressure branch; LH2.4 pin3 constrained by p16/17 and p159 separate housing, not pin3-to-pin1 bridge. C154:1/2 fan paths not drawn. C3:21 GN-Y via D1:2 becomes GN at ECC A23. No actual variant or pressure threshold."
+      },
+      {
+        "id": "P016-D02",
+        "origin_page": 16,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-02/03",
+        "rationale": "LH C54:2 GN-R(GN-SB) clutch and C154 raw3/1 GN-R pressure branch; LH2.4 pin3 constrained by p16/17 and p159 separate housing, not pin3-to-pin1 bridge. C154:1/2 fan paths not drawn. C3:21 GN-Y via D1:2 becomes GN at ECC A23. No actual variant or pressure threshold."
+      },
+      {
+        "id": "P017-D01",
+        "origin_page": 17,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-02/03",
+        "rationale": "LH C54:2 GN-R(GN-SB) clutch and C154 raw3/1 GN-R pressure branch; LH2.4 pin3 constrained by p16/17 and p159 separate housing, not pin3-to-pin1 bridge. C154:1/2 fan paths not drawn. C3:21 GN-Y via D1:2 becomes GN at ECC A23. No actual variant or pressure threshold."
+      },
+      {
+        "id": "P017-D02",
+        "origin_page": 17,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-02/03",
+        "rationale": "LH C54:2 GN-R(GN-SB) clutch and C154 raw3/1 GN-R pressure branch; LH2.4 pin3 constrained by p16/17 and p159 separate housing, not pin3-to-pin1 bridge. C154:1/2 fan paths not drawn. C3:21 GN-Y via D1:2 becomes GN at ECC A23. No actual variant or pressure threshold."
+      },
+      {
+        "id": "P017-D03",
+        "origin_page": 17,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-02/03",
+        "rationale": "LH C54:2 GN-R(GN-SB) clutch and C154 raw3/1 GN-R pressure branch; LH2.4 pin3 constrained by p16/17 and p159 separate housing, not pin3-to-pin1 bridge. C154:1/2 fan paths not drawn. C3:21 GN-Y via D1:2 becomes GN at ECC A23. No actual variant or pressure threshold."
+      },
+      {
+        "id": "P021-D01",
+        "origin_page": 21,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01/05/07",
+        "rationale": "ECC 31/14 and optional clutch31/60 are shown; no engine shield, C1:24, main-pump31/10 shared conductor or loaded drop evidence."
+      },
+      {
+        "id": "P022-D01",
+        "origin_page": 22,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-02/03",
+        "rationale": "Selected LH14/15 pressure/climate routes only; no exhaustive independent full engine circuit inventory, alternate edition title resolution or low-pressure fan switch7/38 pin/threshold evidence."
+      },
+      {
+        "id": "P022-D05",
+        "origin_page": 22,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-03",
+        "rationale": "4/23:15 GN-Y→C3:21→D1:2→GN at 4/6A:23 confirms ECC alternate endpoint distinct from MCC 4/40 A9 GN-Y. LH14 pressure path separate. No direction/logic/protocol or electrical levels."
+      },
+      {
+        "id": "P022-D07",
+        "origin_page": 22,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-02/03",
+        "rationale": "LH C54:2 GN-R(GN-SB) clutch and C154 raw3/1 GN-R pressure branch; LH2.4 pin3 constrained by p16/17 and p159 separate housing, not pin3-to-pin1 bridge. C154:1/2 fan paths not drawn. C3:21 GN-Y via D1:2 becomes GN at ECC A23. No actual variant or pressure threshold."
+      },
+      {
+        "id": "P022-D08",
+        "origin_page": 22,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-03",
+        "rationale": "4/23:15 GN-Y→C3:21→D1:2→GN at 4/6A:23 confirms ECC alternate endpoint distinct from MCC 4/40 A9 GN-Y. LH14 pressure path separate. No direction/logic/protocol or electrical levels."
+      },
+      {
+        "id": "P023-D01",
+        "origin_page": 23,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-02/03",
+        "rationale": "Selected LH14/15 pressure/climate routes only; no exhaustive independent full engine circuit inventory, alternate edition title resolution or low-pressure fan switch7/38 pin/threshold evidence."
+      },
+      {
+        "id": "P024-D01",
+        "origin_page": 24,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-02/03",
+        "rationale": "Selected LH14/15 pressure/climate routes only; no exhaustive independent full engine circuit inventory, alternate edition title resolution or low-pressure fan switch7/38 pin/threshold evidence."
+      },
+      {
+        "id": "P024-D06",
+        "origin_page": 24,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-02/03",
+        "rationale": "C2:22 D+ and C3:21 LH15 only; no new evidence for the separately identified C2/C3 cavity, OBD, RSR, ECT, IAC/MAF or accessory circuit named in this item."
+      },
+      {
+        "id": "P028-D01",
+        "origin_page": 28,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-02/03",
+        "rationale": "Selected LH14/15 pressure/climate routes only; no exhaustive independent full engine circuit inventory, alternate edition title resolution or low-pressure fan switch7/38 pin/threshold evidence."
+      },
+      {
+        "id": "P028-D05",
+        "origin_page": 28,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-02/03",
+        "rationale": "Selected LH14/15 pressure/climate routes only; no exhaustive independent full engine circuit inventory, alternate edition title resolution or low-pressure fan switch7/38 pin/threshold evidence."
+      },
+      {
+        "id": "P028-D07",
+        "origin_page": 28,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-02/03",
+        "rationale": "LH C54:2 GN-R(GN-SB) clutch and C154 raw3/1 GN-R pressure branch; LH2.4 pin3 constrained by p16/17 and p159 separate housing, not pin3-to-pin1 bridge. C154:1/2 fan paths not drawn. C3:21 GN-Y via D1:2 becomes GN at ECC A23. No actual variant or pressure threshold."
+      },
+      {
+        "id": "P030-D04",
+        "origin_page": 30,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01/03",
+        "rationale": "Only ECC F21 lighting feed and D1 illumination connection; no headlamp/stalk/fog lamp relay contact matrix, other market option, tail lamp winding/carrier or physical socket evidence for this item."
+      },
+      {
+        "id": "P034-D05",
+        "origin_page": 34,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-02/03",
+        "rationale": "C2:22 D+ and C3:21 LH15 only; no new evidence for the separately identified C2/C3 cavity, OBD, RSR, ECT, IAC/MAF or accessory circuit named in this item."
+      },
+      {
+        "id": "P034-D06",
+        "origin_page": 34,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-02/03",
+        "rationale": "C2:22 D+ and C3:21 LH15 only; no new evidence for the separately identified C2/C3 cavity, OBD, RSR, ECT, IAC/MAF or accessory circuit named in this item."
+      },
+      {
+        "id": "P035-D02",
+        "origin_page": 35,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-02/03",
+        "rationale": "C2:22 D+ and C3:21 LH15 only; no new evidence for the separately identified C2/C3 cavity, OBD, RSR, ECT, IAC/MAF or accessory circuit named in this item."
+      },
+      {
+        "id": "P036-D03",
+        "origin_page": 36,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-02/03",
+        "rationale": "C2:22 D+ and C3:21 LH15 only; no new evidence for the separately identified C2/C3 cavity, OBD, RSR, ECT, IAC/MAF or accessory circuit named in this item."
+      },
+      {
+        "id": "P036-D04",
+        "origin_page": 36,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-02/03",
+        "rationale": "C2:22 D+ and C3:21 LH15 only; no new evidence for the separately identified C2/C3 cavity, OBD, RSR, ECT, IAC/MAF or accessory circuit named in this item."
+      },
+      {
+        "id": "P040-D01",
+        "origin_page": 40,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01/03",
+        "rationale": "15/1 has four selected outgoing R lines, including two to3/1:30; D+ is separate, not B+. No cable cross-section, actual lugs/branch count, regulator performance, measured load or KVL evidence."
+      },
+      {
+        "id": "P040-D02",
+        "origin_page": 40,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-03",
+        "rationale": "C2:22 R and C51:4 R D+ route to cluster C:16 and D1:4/ECC A20; supports documented selected pins only, no other cavities, physical viewing side or continuity."
+      },
+      {
+        "id": "P040-D04",
+        "origin_page": 40,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01/03/05",
+        "rationale": "Selected ECC feeds and D+ path only, no alternator rating, regulator setpoint, measured ripple or independent full charging circuit inventory."
+      },
+      {
+        "id": "P040-D05",
+        "origin_page": 40,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01/03",
+        "rationale": "15/1 has four selected outgoing R lines, including two to3/1:30; D+ is separate, not B+. No cable cross-section, actual lugs/branch count, regulator performance, measured load or KVL evidence."
+      },
+      {
+        "id": "P040-D06",
+        "origin_page": 40,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01/03/05",
+        "rationale": "Selected ECC feeds and D+ path only, no alternator rating, regulator setpoint, measured ripple or independent full charging circuit inventory."
+      },
+      {
+        "id": "P041-D01",
+        "origin_page": 41,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-03",
+        "rationale": "C2:22 R and C51:4 R D+ route to cluster C:16 and D1:4/ECC A20; supports documented selected pins only, no other cavities, physical viewing side or continuity."
+      },
+      {
+        "id": "P046-D01",
+        "origin_page": 46,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01/03",
+        "rationale": "3/2:4 feeds F21:2 W in ECC page, independently corroborating illumination supply endpoint; no additional market switch truth table or headlamp fitment."
+      },
+      {
+        "id": "P046-D06",
+        "origin_page": 46,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01/03",
+        "rationale": "Only ECC F21 lighting feed and D1 illumination connection; no headlamp/stalk/fog lamp relay contact matrix, other market option, tail lamp winding/carrier or physical socket evidence for this item."
+      },
+      {
+        "id": "P047-D01",
+        "origin_page": 47,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01/03",
+        "rationale": "Only ECC F21 lighting feed and D1 illumination connection; no headlamp/stalk/fog lamp relay contact matrix, other market option, tail lamp winding/carrier or physical socket evidence for this item."
+      },
+      {
+        "id": "P048-D01",
+        "origin_page": 48,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01/03",
+        "rationale": "Only ECC F21 lighting feed and D1 illumination connection; no headlamp/stalk/fog lamp relay contact matrix, other market option, tail lamp winding/carrier or physical socket evidence for this item."
+      },
+      {
+        "id": "P048-D02",
+        "origin_page": 48,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01/03",
+        "rationale": "Only ECC F21 lighting feed and D1 illumination connection; no headlamp/stalk/fog lamp relay contact matrix, other market option, tail lamp winding/carrier or physical socket evidence for this item."
+      },
+      {
+        "id": "P049-D01",
+        "origin_page": 49,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01/03",
+        "rationale": "Only ECC F21 lighting feed and D1 illumination connection; no headlamp/stalk/fog lamp relay contact matrix, other market option, tail lamp winding/carrier or physical socket evidence for this item."
+      },
+      {
+        "id": "P050-D01",
+        "origin_page": 50,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01/03",
+        "rationale": "3/2:4 feeds F21:2 W in ECC page, independently corroborating illumination supply endpoint; no additional market switch truth table or headlamp fitment."
+      },
+      {
+        "id": "P051-D01",
+        "origin_page": 51,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01/03",
+        "rationale": "Only ECC F21 lighting feed and D1 illumination connection; no headlamp/stalk/fog lamp relay contact matrix, other market option, tail lamp winding/carrier or physical socket evidence for this item."
+      },
+      {
+        "id": "P052-D01",
+        "origin_page": 52,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01/03",
+        "rationale": "Only ECC F21 lighting feed and D1 illumination connection; no headlamp/stalk/fog lamp relay contact matrix, other market option, tail lamp winding/carrier or physical socket evidence for this item."
+      },
+      {
+        "id": "P053-D01",
+        "origin_page": 53,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01/03",
+        "rationale": "Only ECC F21 lighting feed and D1 illumination connection; no headlamp/stalk/fog lamp relay contact matrix, other market option, tail lamp winding/carrier or physical socket evidence for this item."
+      },
+      {
+        "id": "P054-D02",
+        "origin_page": 54,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01/03",
+        "rationale": "Only ECC F21 lighting feed and D1 illumination connection; no headlamp/stalk/fog lamp relay contact matrix, other market option, tail lamp winding/carrier or physical socket evidence for this item."
+      },
+      {
+        "id": "P055-D01",
+        "origin_page": 55,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01/03",
+        "rationale": "Only ECC F21 lighting feed and D1 illumination connection; no headlamp/stalk/fog lamp relay contact matrix, other market option, tail lamp winding/carrier or physical socket evidence for this item."
+      },
+      {
+        "id": "P056-D01",
+        "origin_page": 56,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01/03",
+        "rationale": "3/2:4 feeds F21:2 W in ECC page, independently corroborating illumination supply endpoint; no additional market switch truth table or headlamp fitment."
+      },
+      {
+        "id": "P057-D01",
+        "origin_page": 57,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01/03",
+        "rationale": "Only ECC F21 lighting feed and D1 illumination connection; no headlamp/stalk/fog lamp relay contact matrix, other market option, tail lamp winding/carrier or physical socket evidence for this item."
+      },
+      {
+        "id": "P058-D03",
+        "origin_page": 58,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01/03",
+        "rationale": "F21:2 W→5/1A:5 and D1:3/ECC A7; 5/1B:1 BL→D1:1/ECC A16. 3/2:4 feed shown but no tail monitor, F22 or internal rheostat details. Controlled return distinct from 31/14."
+      },
+      {
+        "id": "P060-D02",
+        "origin_page": 60,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01/03",
+        "rationale": "Only ECC F21 lighting feed and D1 illumination connection; no headlamp/stalk/fog lamp relay contact matrix, other market option, tail lamp winding/carrier or physical socket evidence for this item."
+      },
+      {
+        "id": "P060-D03",
+        "origin_page": 60,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01/03",
+        "rationale": "F21:2 W→5/1A:5 and D1:3/ECC A7; 5/1B:1 BL→D1:1/ECC A16. 3/2:4 feed shown but no tail monitor, F22 or internal rheostat details. Controlled return distinct from 31/14."
+      },
+      {
+        "id": "P062-D02",
+        "origin_page": 62,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01/03",
+        "rationale": "Only ECC F21 lighting feed and D1 illumination connection; no headlamp/stalk/fog lamp relay contact matrix, other market option, tail lamp winding/carrier or physical socket evidence for this item."
+      },
+      {
+        "id": "P062-D03",
+        "origin_page": 62,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01/03",
+        "rationale": "Only ECC F21 lighting feed and D1 illumination connection; no headlamp/stalk/fog lamp relay contact matrix, other market option, tail lamp winding/carrier or physical socket evidence for this item."
+      },
+      {
+        "id": "P072-D02",
+        "origin_page": 72,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01/03/04/07",
+        "rationale": "No door contact circuit, horn/wiper contact or OBD A5/A6 circuit, audio DIN pinout, preparation relay, or other unrelated terminal function in ECC. Shared labels do not identify those circuits."
+      },
+      {
+        "id": "P076-D02",
+        "origin_page": 76,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01/03",
+        "rationale": "F21:2 W→5/1A:5 and D1:3/ECC A7; 5/1B:1 BL→D1:1/ECC A16. 3/2:4 feed shown but no tail monitor, F22 or internal rheostat details. Controlled return distinct from 31/14."
+      },
+      {
+        "id": "P079-D01",
+        "origin_page": 79,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01/03",
+        "rationale": "Only ECC F21 lighting feed and D1 illumination connection; no headlamp/stalk/fog lamp relay contact matrix, other market option, tail lamp winding/carrier or physical socket evidence for this item."
+      },
+      {
+        "id": "P080-D01",
+        "origin_page": 80,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01/03",
+        "rationale": "Only ECC F21 lighting feed and D1 illumination connection; no headlamp/stalk/fog lamp relay contact matrix, other market option, tail lamp winding/carrier or physical socket evidence for this item."
+      },
+      {
+        "id": "P086-D02",
+        "origin_page": 86,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01/03/05",
+        "rationale": "F6:2 two R-SB wires via C160:3/4 merge at the shown load junction; F16 X SB via C19:1 is separate ECC control feed; F21:2 W feeds D1:3/A7 and cluster A:5. 15/2 upper supply bridge is documentary only. No installed rating/socket/current/continuity or rail impedance proof."
+      },
+      {
+        "id": "P087-D02",
+        "origin_page": 87,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01/03/05",
+        "rationale": "F6:2 two R-SB wires via C160:3/4 merge at the shown load junction; F16 X SB via C19:1 is separate ECC control feed; F21:2 W feeds D1:3/A7 and cluster A:5. 15/2 upper supply bridge is documentary only. No installed rating/socket/current/continuity or rail impedance proof."
+      },
+      {
+        "id": "P088-D01",
+        "origin_page": 88,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01/03/04/07",
+        "rationale": "No door contact circuit, horn/wiper contact or OBD A5/A6 circuit, audio DIN pinout, preparation relay, or other unrelated terminal function in ECC. Shared labels do not identify those circuits."
+      },
+      {
+        "id": "P089-D01",
+        "origin_page": 89,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01/03",
+        "rationale": "Only ECC F21 lighting feed and D1 illumination connection; no headlamp/stalk/fog lamp relay contact matrix, other market option, tail lamp winding/carrier or physical socket evidence for this item."
+      },
+      {
+        "id": "P090-D01",
+        "origin_page": 90,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01/03/05",
+        "rationale": "F6:2 two R-SB wires via C160:3/4 merge at the shown load junction; F16 X SB via C19:1 is separate ECC control feed; F21:2 W feeds D1:3/A7 and cluster A:5. 15/2 upper supply bridge is documentary only. No installed rating/socket/current/continuity or rail impedance proof."
+      },
+      {
+        "id": "P098-D01",
+        "origin_page": 98,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01/03/04/07",
+        "rationale": "No door contact circuit, horn/wiper contact or OBD A5/A6 circuit, audio DIN pinout, preparation relay, or other unrelated terminal function in ECC. Shared labels do not identify those circuits."
+      },
+      {
+        "id": "P100-D03",
+        "origin_page": 100,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01/03/04/07",
+        "rationale": "No door contact circuit, horn/wiper contact or OBD A5/A6 circuit, audio DIN pinout, preparation relay, or other unrelated terminal function in ECC. Shared labels do not identify those circuits."
+      },
+      {
+        "id": "P103-D02",
+        "origin_page": 103,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01",
+        "rationale": "3/1 two30 R supply and X SB→F16:2 are explicitly drawn; no full ignition state matrix, 15I/15R color, actual switch resistance or transient evidence."
+      },
+      {
+        "id": "P105-D01",
+        "origin_page": 105,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-03/04",
+        "rationale": "Only external cluster connections; no internal cluster warning rail, diode test bus, D1/D2 cluster terminals, bulb-holder geometry, A2/D3 reference or native loading mechanism."
+      },
+      {
+        "id": "P105-D02",
+        "origin_page": 105,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01/03",
+        "rationale": "15/1 has four selected outgoing R lines, including two to3/1:30; D+ is separate, not B+. No cable cross-section, actual lugs/branch count, regulator performance, measured load or KVL evidence."
+      },
+      {
+        "id": "P109-D02",
+        "origin_page": 109,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01/03",
+        "rationale": "15/1 has four selected outgoing R lines, including two to3/1:30; D+ is separate, not B+. No cable cross-section, actual lugs/branch count, regulator performance, measured load or KVL evidence."
+      },
+      {
+        "id": "P111-D03",
+        "origin_page": 111,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01/03",
+        "rationale": "15/1 has four selected outgoing R lines, including two to3/1:30; D+ is separate, not B+. No cable cross-section, actual lugs/branch count, regulator performance, measured load or KVL evidence."
+      },
+      {
+        "id": "P113-D01",
+        "origin_page": 113,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-03/05/06",
+        "rationale": "No specific towing, overdrive relay/indicator, gear switch, AW solenoid or shift-lock connector/actuator evidence. ECC wire colors/servo are different circuits."
+      },
+      {
+        "id": "P114-D01",
+        "origin_page": 114,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-03",
+        "rationale": "5/1E Y→C160:2→ECC A6; D+ C:16 R and illumination A:5/B:1 branches separately drawn. No clarification of E cavity number, internal warning circuit, speed waveform or safe loading."
+      },
+      {
+        "id": "P114-D02",
+        "origin_page": 114,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-03/04",
+        "rationale": "Only external cluster connections; no internal cluster warning rail, diode test bus, D1/D2 cluster terminals, bulb-holder geometry, A2/D3 reference or native loading mechanism."
+      },
+      {
+        "id": "P114-D03",
+        "origin_page": 114,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-03",
+        "rationale": "5/1E Y→C160:2→ECC A6; D+ C:16 R and illumination A:5/B:1 branches separately drawn. No clarification of E cavity number, internal warning circuit, speed waveform or safe loading."
+      },
+      {
+        "id": "P114-D04",
+        "origin_page": 114,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-02/03",
+        "rationale": "C2:22 D+ and C3:21 LH15 only; no new evidence for the separately identified C2/C3 cavity, OBD, RSR, ECT, IAC/MAF or accessory circuit named in this item."
+      },
+      {
+        "id": "P114-D05",
+        "origin_page": 114,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-03",
+        "rationale": "5/1E Y→C160:2→ECC A6; D+ C:16 R and illumination A:5/B:1 branches separately drawn. No clarification of E cavity number, internal warning circuit, speed waveform or safe loading."
+      },
+      {
+        "id": "P114-D06",
+        "origin_page": 114,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-03/04",
+        "rationale": "Only external cluster connections; no internal cluster warning rail, diode test bus, D1/D2 cluster terminals, bulb-holder geometry, A2/D3 reference or native loading mechanism."
+      },
+      {
+        "id": "P114-D07",
+        "origin_page": 114,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-02/03",
+        "rationale": "C2:22 D+ and C3:21 LH15 only; no new evidence for the separately identified C2/C3 cavity, OBD, RSR, ECT, IAC/MAF or accessory circuit named in this item."
+      },
+      {
+        "id": "P114-D08",
+        "origin_page": 114,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-03/04",
+        "rationale": "Only external cluster connections; no internal cluster warning rail, diode test bus, D1/D2 cluster terminals, bulb-holder geometry, A2/D3 reference or native loading mechanism."
+      },
+      {
+        "id": "P115-D01",
+        "origin_page": 115,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-03",
+        "rationale": "5/1E Y→C160:2→ECC A6; D+ C:16 R and illumination A:5/B:1 branches separately drawn. No clarification of E cavity number, internal warning circuit, speed waveform or safe loading."
+      },
+      {
+        "id": "P115-D02",
+        "origin_page": 115,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-03/04",
+        "rationale": "Only external cluster connections; no internal cluster warning rail, diode test bus, D1/D2 cluster terminals, bulb-holder geometry, A2/D3 reference or native loading mechanism."
+      },
+      {
+        "id": "P115-D03",
+        "origin_page": 115,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-02/03",
+        "rationale": "C2:22 D+ and C3:21 LH15 only; no new evidence for the separately identified C2/C3 cavity, OBD, RSR, ECT, IAC/MAF or accessory circuit named in this item."
+      },
+      {
+        "id": "P115-D05",
+        "origin_page": 115,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-03",
+        "rationale": "5/1E Y→C160:2→ECC A6; D+ C:16 R and illumination A:5/B:1 branches separately drawn. No clarification of E cavity number, internal warning circuit, speed waveform or safe loading."
+      },
+      {
+        "id": "P116-D02",
+        "origin_page": 116,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-03/04",
+        "rationale": "Only external cluster connections; no internal cluster warning rail, diode test bus, D1/D2 cluster terminals, bulb-holder geometry, A2/D3 reference or native loading mechanism."
+      },
+      {
+        "id": "P116-D04",
+        "origin_page": 116,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-03",
+        "rationale": "5/1E Y→C160:2→ECC A6; D+ C:16 R and illumination A:5/B:1 branches separately drawn. No clarification of E cavity number, internal warning circuit, speed waveform or safe loading."
+      },
+      {
+        "id": "P117-D02",
+        "origin_page": 117,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01/03",
+        "rationale": "15/1 has four selected outgoing R lines, including two to3/1:30; D+ is separate, not B+. No cable cross-section, actual lugs/branch count, regulator performance, measured load or KVL evidence."
+      },
+      {
+        "id": "P118-D02",
+        "origin_page": 118,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01/03",
+        "rationale": "F21:2 W→5/1A:5 and D1:3/ECC A7; 5/1B:1 BL→D1:1/ECC A16. 3/2:4 feed shown but no tail monitor, F22 or internal rheostat details. Controlled return distinct from 31/14."
+      },
+      {
+        "id": "P118-D03",
+        "origin_page": 118,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01/03",
+        "rationale": "3/2:4 feeds F21:2 W in ECC page, independently corroborating illumination supply endpoint; no additional market switch truth table or headlamp fitment."
+      },
+      {
+        "id": "P119-D02",
+        "origin_page": 119,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01/03",
+        "rationale": "15/1 has four selected outgoing R lines, including two to3/1:30; D+ is separate, not B+. No cable cross-section, actual lugs/branch count, regulator performance, measured load or KVL evidence."
+      },
+      {
+        "id": "P120-D01",
+        "origin_page": 120,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01/03/04/07",
+        "rationale": "No door contact circuit, horn/wiper contact or OBD A5/A6 circuit, audio DIN pinout, preparation relay, or other unrelated terminal function in ECC. Shared labels do not identify those circuits."
+      },
+      {
+        "id": "P121-D01",
+        "origin_page": 121,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01/03/04/07",
+        "rationale": "No door contact circuit, horn/wiper contact or OBD A5/A6 circuit, audio DIN pinout, preparation relay, or other unrelated terminal function in ECC. Shared labels do not identify those circuits."
+      },
+      {
+        "id": "P121-D02",
+        "origin_page": 121,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01/03",
+        "rationale": "15/1 has four selected outgoing R lines, including two to3/1:30; D+ is separate, not B+. No cable cross-section, actual lugs/branch count, regulator performance, measured load or KVL evidence."
+      },
+      {
+        "id": "P123-D01",
+        "origin_page": 123,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01/03",
+        "rationale": "15/1 has four selected outgoing R lines, including two to3/1:30; D+ is separate, not B+. No cable cross-section, actual lugs/branch count, regulator performance, measured load or KVL evidence."
+      },
+      {
+        "id": "P124-D01",
+        "origin_page": 124,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01/03/04/07",
+        "rationale": "No door contact circuit, horn/wiper contact or OBD A5/A6 circuit, audio DIN pinout, preparation relay, or other unrelated terminal function in ECC. Shared labels do not identify those circuits."
+      },
+      {
+        "id": "P124-D02",
+        "origin_page": 124,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01/03",
+        "rationale": "15/1 has four selected outgoing R lines, including two to3/1:30; D+ is separate, not B+. No cable cross-section, actual lugs/branch count, regulator performance, measured load or KVL evidence."
+      },
+      {
+        "id": "P124-D03",
+        "origin_page": 124,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01/03",
+        "rationale": "3/2:4 feeds F21:2 W in ECC page, independently corroborating illumination supply endpoint; no additional market switch truth table or headlamp fitment."
+      },
+      {
+        "id": "P124-D04",
+        "origin_page": 124,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-02/03",
+        "rationale": "C2:22 D+ and C3:21 LH15 only; no new evidence for the separately identified C2/C3 cavity, OBD, RSR, ECT, IAC/MAF or accessory circuit named in this item."
+      },
+      {
+        "id": "P125-D01",
+        "origin_page": 125,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-02/03",
+        "rationale": "C2:22 D+ and C3:21 LH15 only; no new evidence for the separately identified C2/C3 cavity, OBD, RSR, ECT, IAC/MAF or accessory circuit named in this item."
+      },
+      {
+        "id": "P125-D02",
+        "origin_page": 125,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01",
+        "rationale": "3/1 two30 R supply and X SB→F16:2 are explicitly drawn; no full ignition state matrix, 15I/15R color, actual switch resistance or transient evidence."
+      },
+      {
+        "id": "P126-D01",
+        "origin_page": 126,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01/03/05",
+        "rationale": "F6:2 two R-SB wires via C160:3/4 merge at the shown load junction; F16 X SB via C19:1 is separate ECC control feed; F21:2 W feeds D1:3/A7 and cluster A:5. 15/2 upper supply bridge is documentary only. No installed rating/socket/current/continuity or rail impedance proof."
+      },
+      {
+        "id": "P126-D03",
+        "origin_page": 126,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-02/03",
+        "rationale": "C2:22 D+ and C3:21 LH15 only; no new evidence for the separately identified C2/C3 cavity, OBD, RSR, ECT, IAC/MAF or accessory circuit named in this item."
+      },
+      {
+        "id": "P126-D05",
+        "origin_page": 126,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01/03",
+        "rationale": "3/2:4 feeds F21:2 W in ECC page, independently corroborating illumination supply endpoint; no additional market switch truth table or headlamp fitment."
+      },
+      {
+        "id": "P127-D02",
+        "origin_page": 127,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-02/03",
+        "rationale": "C2:22 D+ and C3:21 LH15 only; no new evidence for the separately identified C2/C3 cavity, OBD, RSR, ECT, IAC/MAF or accessory circuit named in this item."
+      },
+      {
+        "id": "P127-D03",
+        "origin_page": 127,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01/03/05",
+        "rationale": "F6:2 two R-SB wires via C160:3/4 merge at the shown load junction; F16 X SB via C19:1 is separate ECC control feed; F21:2 W feeds D1:3/A7 and cluster A:5. 15/2 upper supply bridge is documentary only. No installed rating/socket/current/continuity or rail impedance proof."
+      },
+      {
+        "id": "P128-D02",
+        "origin_page": 128,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01/03",
+        "rationale": "15/1 has four selected outgoing R lines, including two to3/1:30; D+ is separate, not B+. No cable cross-section, actual lugs/branch count, regulator performance, measured load or KVL evidence."
+      },
+      {
+        "id": "P128-D03",
+        "origin_page": 128,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-02/03",
+        "rationale": "C2:22 D+ and C3:21 LH15 only; no new evidence for the separately identified C2/C3 cavity, OBD, RSR, ECT, IAC/MAF or accessory circuit named in this item."
+      },
+      {
+        "id": "P128-D05",
+        "origin_page": 128,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-03/05/06",
+        "rationale": "No specific towing, overdrive relay/indicator, gear switch, AW solenoid or shift-lock connector/actuator evidence. ECC wire colors/servo are different circuits."
+      },
+      {
+        "id": "P129-D02",
+        "origin_page": 129,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01/03",
+        "rationale": "15/1 has four selected outgoing R lines, including two to3/1:30; D+ is separate, not B+. No cable cross-section, actual lugs/branch count, regulator performance, measured load or KVL evidence."
+      },
+      {
+        "id": "P129-D04",
+        "origin_page": 129,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-03/05/06",
+        "rationale": "No specific towing, overdrive relay/indicator, gear switch, AW solenoid or shift-lock connector/actuator evidence. ECC wire colors/servo are different circuits."
+      },
+      {
+        "id": "P130-D02",
+        "origin_page": 130,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01/03",
+        "rationale": "15/1 has four selected outgoing R lines, including two to3/1:30; D+ is separate, not B+. No cable cross-section, actual lugs/branch count, regulator performance, measured load or KVL evidence."
+      },
+      {
+        "id": "P131-D01",
+        "origin_page": 131,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-03/05/06",
+        "rationale": "No specific towing, overdrive relay/indicator, gear switch, AW solenoid or shift-lock connector/actuator evidence. ECC wire colors/servo are different circuits."
+      },
+      {
+        "id": "P131-D02",
+        "origin_page": 131,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-03/05/06",
+        "rationale": "No specific towing, overdrive relay/indicator, gear switch, AW solenoid or shift-lock connector/actuator evidence. ECC wire colors/servo are different circuits."
+      },
+      {
+        "id": "P131-D04",
+        "origin_page": 131,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-03/05/06",
+        "rationale": "No specific towing, overdrive relay/indicator, gear switch, AW solenoid or shift-lock connector/actuator evidence. ECC wire colors/servo are different circuits."
+      },
+      {
+        "id": "P131-D05",
+        "origin_page": 131,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01/03",
+        "rationale": "15/1 has four selected outgoing R lines, including two to3/1:30; D+ is separate, not B+. No cable cross-section, actual lugs/branch count, regulator performance, measured load or KVL evidence."
+      },
+      {
+        "id": "P132-D02",
+        "origin_page": 132,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01/03",
+        "rationale": "15/1 has four selected outgoing R lines, including two to3/1:30; D+ is separate, not B+. No cable cross-section, actual lugs/branch count, regulator performance, measured load or KVL evidence."
+      },
+      {
+        "id": "P132-D04",
+        "origin_page": 132,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-03/05/06",
+        "rationale": "No specific towing, overdrive relay/indicator, gear switch, AW solenoid or shift-lock connector/actuator evidence. ECC wire colors/servo are different circuits."
+      },
+      {
+        "id": "P133-D03",
+        "origin_page": 133,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01",
+        "rationale": "3/1 two30 R supply and X SB→F16:2 are explicitly drawn; no full ignition state matrix, 15I/15R color, actual switch resistance or transient evidence."
+      },
+      {
+        "id": "P134-D03",
+        "origin_page": 134,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01/03",
+        "rationale": "15/1 has four selected outgoing R lines, including two to3/1:30; D+ is separate, not B+. No cable cross-section, actual lugs/branch count, regulator performance, measured load or KVL evidence."
+      },
+      {
+        "id": "P134-D05",
+        "origin_page": 134,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-02/03",
+        "rationale": "C2:22 D+ and C3:21 LH15 only; no new evidence for the separately identified C2/C3 cavity, OBD, RSR, ECT, IAC/MAF or accessory circuit named in this item."
+      },
+      {
+        "id": "P137-D02",
+        "origin_page": 137,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01/03/05",
+        "rationale": "F6:2 two R-SB wires via C160:3/4 merge at the shown load junction; F16 X SB via C19:1 is separate ECC control feed; F21:2 W feeds D1:3/A7 and cluster A:5. 15/2 upper supply bridge is documentary only. No installed rating/socket/current/continuity or rail impedance proof."
+      },
+      {
+        "id": "P138-D01",
+        "origin_page": 138,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01/05/06",
+        "rationale": "ECC F6/F16/F21 and 31/14 only; no F2 central lock relay/contact, F10 sunroof or heated window/mirror feed, motor or switch, seat element/relay/thermostat or power-seat motor/feedback topology. Scheduled comparison does not establish new device-specific evidence."
+      },
+      {
+        "id": "P138-D03",
+        "origin_page": 138,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01/05/07",
+        "rationale": "ECC 31/14 and optional clutch31/60 are shown; no engine shield, C1:24, main-pump31/10 shared conductor or loaded drop evidence."
+      },
+      {
+        "id": "P139-D01",
+        "origin_page": 139,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01/05/06",
+        "rationale": "ECC F6/F16/F21 and 31/14 only; no F2 central lock relay/contact, F10 sunroof or heated window/mirror feed, motor or switch, seat element/relay/thermostat or power-seat motor/feedback topology. Scheduled comparison does not establish new device-specific evidence."
+      },
+      {
+        "id": "P140-D01",
+        "origin_page": 140,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01/05/06",
+        "rationale": "ECC F6/F16/F21 and 31/14 only; no F2 central lock relay/contact, F10 sunroof or heated window/mirror feed, motor or switch, seat element/relay/thermostat or power-seat motor/feedback topology. Scheduled comparison does not establish new device-specific evidence."
+      },
+      {
+        "id": "P141-D02",
+        "origin_page": 141,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01",
+        "rationale": "3/1 two30 R supply and X SB→F16:2 are explicitly drawn; no full ignition state matrix, 15I/15R color, actual switch resistance or transient evidence."
+      },
+      {
+        "id": "P142-D01",
+        "origin_page": 142,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01/05/06",
+        "rationale": "ECC F6/F16/F21 and 31/14 only; no F2 central lock relay/contact, F10 sunroof or heated window/mirror feed, motor or switch, seat element/relay/thermostat or power-seat motor/feedback topology. Scheduled comparison does not establish new device-specific evidence."
+      },
+      {
+        "id": "P143-D01",
+        "origin_page": 143,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01/03",
+        "rationale": "15/1 has four selected outgoing R lines, including two to3/1:30; D+ is separate, not B+. No cable cross-section, actual lugs/branch count, regulator performance, measured load or KVL evidence."
+      },
+      {
+        "id": "P144-D01",
+        "origin_page": 144,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01/05/06",
+        "rationale": "ECC F6/F16/F21 and 31/14 only; no F2 central lock relay/contact, F10 sunroof or heated window/mirror feed, motor or switch, seat element/relay/thermostat or power-seat motor/feedback topology. Scheduled comparison does not establish new device-specific evidence."
+      },
+      {
+        "id": "P144-D02",
+        "origin_page": 144,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01/05/06",
+        "rationale": "ECC F6/F16/F21 and 31/14 only; no F2 central lock relay/contact, F10 sunroof or heated window/mirror feed, motor or switch, seat element/relay/thermostat or power-seat motor/feedback topology. Scheduled comparison does not establish new device-specific evidence."
+      },
+      {
+        "id": "P144-D03",
+        "origin_page": 144,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01/05/06",
+        "rationale": "ECC F6/F16/F21 and 31/14 only; no F2 central lock relay/contact, F10 sunroof or heated window/mirror feed, motor or switch, seat element/relay/thermostat or power-seat motor/feedback topology. Scheduled comparison does not establish new device-specific evidence."
+      },
+      {
+        "id": "P145-D01",
+        "origin_page": 145,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01/03",
+        "rationale": "15/1 has four selected outgoing R lines, including two to3/1:30; D+ is separate, not B+. No cable cross-section, actual lugs/branch count, regulator performance, measured load or KVL evidence."
+      },
+      {
+        "id": "P145-D02",
+        "origin_page": 145,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01/05/06",
+        "rationale": "ECC F6/F16/F21 and 31/14 only; no F2 central lock relay/contact, F10 sunroof or heated window/mirror feed, motor or switch, seat element/relay/thermostat or power-seat motor/feedback topology. Scheduled comparison does not establish new device-specific evidence."
+      },
+      {
+        "id": "P146-D01",
+        "origin_page": 146,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01",
+        "rationale": "3/1 two30 R supply and X SB→F16:2 are explicitly drawn; no full ignition state matrix, 15I/15R color, actual switch resistance or transient evidence."
+      },
+      {
+        "id": "P146-D02",
+        "origin_page": 146,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01/05/06",
+        "rationale": "ECC F6/F16/F21 and 31/14 only; no F2 central lock relay/contact, F10 sunroof or heated window/mirror feed, motor or switch, seat element/relay/thermostat or power-seat motor/feedback topology. Scheduled comparison does not establish new device-specific evidence."
+      },
+      {
+        "id": "P146-D03",
+        "origin_page": 146,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01/05/06",
+        "rationale": "ECC F6/F16/F21 and 31/14 only; no F2 central lock relay/contact, F10 sunroof or heated window/mirror feed, motor or switch, seat element/relay/thermostat or power-seat motor/feedback topology. Scheduled comparison does not establish new device-specific evidence."
+      },
+      {
+        "id": "P147-D01",
+        "origin_page": 147,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01/05/06",
+        "rationale": "ECC F6/F16/F21 and 31/14 only; no F2 central lock relay/contact, F10 sunroof or heated window/mirror feed, motor or switch, seat element/relay/thermostat or power-seat motor/feedback topology. Scheduled comparison does not establish new device-specific evidence."
+      },
+      {
+        "id": "P147-D02",
+        "origin_page": 147,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01",
+        "rationale": "3/1 two30 R supply and X SB→F16:2 are explicitly drawn; no full ignition state matrix, 15I/15R color, actual switch resistance or transient evidence."
+      },
+      {
+        "id": "P148-D01",
+        "origin_page": 148,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01/05/06",
+        "rationale": "ECC F6/F16/F21 and 31/14 only; no F2 central lock relay/contact, F10 sunroof or heated window/mirror feed, motor or switch, seat element/relay/thermostat or power-seat motor/feedback topology. Scheduled comparison does not establish new device-specific evidence."
+      },
+      {
+        "id": "P148-D02",
+        "origin_page": 148,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01/05/06",
+        "rationale": "ECC F6/F16/F21 and 31/14 only; no F2 central lock relay/contact, F10 sunroof or heated window/mirror feed, motor or switch, seat element/relay/thermostat or power-seat motor/feedback topology. Scheduled comparison does not establish new device-specific evidence."
+      },
+      {
+        "id": "P149-D01",
+        "origin_page": 149,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01/03/05",
+        "rationale": "F6:2 two R-SB wires via C160:3/4 merge at the shown load junction; F16 X SB via C19:1 is separate ECC control feed; F21:2 W feeds D1:3/A7 and cluster A:5. 15/2 upper supply bridge is documentary only. No installed rating/socket/current/continuity or rail impedance proof."
+      },
+      {
+        "id": "P149-D02",
+        "origin_page": 149,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01/05/06",
+        "rationale": "ECC F6/F16/F21 and 31/14 only; no F2 central lock relay/contact, F10 sunroof or heated window/mirror feed, motor or switch, seat element/relay/thermostat or power-seat motor/feedback topology. Scheduled comparison does not establish new device-specific evidence."
+      },
+      {
+        "id": "P150-D01",
+        "origin_page": 150,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01/05/06",
+        "rationale": "ECC F6/F16/F21 and 31/14 only; no F2 central lock relay/contact, F10 sunroof or heated window/mirror feed, motor or switch, seat element/relay/thermostat or power-seat motor/feedback topology. Scheduled comparison does not establish new device-specific evidence."
+      },
+      {
+        "id": "P150-D02",
+        "origin_page": 150,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01/05/06",
+        "rationale": "ECC F6/F16/F21 and 31/14 only; no F2 central lock relay/contact, F10 sunroof or heated window/mirror feed, motor or switch, seat element/relay/thermostat or power-seat motor/feedback topology. Scheduled comparison does not establish new device-specific evidence."
+      },
+      {
+        "id": "P151-D01",
+        "origin_page": 151,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01/03/05",
+        "rationale": "F6:2 two R-SB wires via C160:3/4 merge at the shown load junction; F16 X SB via C19:1 is separate ECC control feed; F21:2 W feeds D1:3/A7 and cluster A:5. 15/2 upper supply bridge is documentary only. No installed rating/socket/current/continuity or rail impedance proof."
+      },
+      {
+        "id": "P151-D02",
+        "origin_page": 151,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01/05/06",
+        "rationale": "ECC F6/F16/F21 and 31/14 only; no F2 central lock relay/contact, F10 sunroof or heated window/mirror feed, motor or switch, seat element/relay/thermostat or power-seat motor/feedback topology. Scheduled comparison does not establish new device-specific evidence."
+      },
+      {
+        "id": "P152-D01",
+        "origin_page": 152,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01/05/06",
+        "rationale": "ECC F6/F16/F21 and 31/14 only; no F2 central lock relay/contact, F10 sunroof or heated window/mirror feed, motor or switch, seat element/relay/thermostat or power-seat motor/feedback topology. Scheduled comparison does not establish new device-specific evidence."
+      },
+      {
+        "id": "P152-D02",
+        "origin_page": 152,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01/05/06",
+        "rationale": "ECC F6/F16/F21 and 31/14 only; no F2 central lock relay/contact, F10 sunroof or heated window/mirror feed, motor or switch, seat element/relay/thermostat or power-seat motor/feedback topology. Scheduled comparison does not establish new device-specific evidence."
+      },
+      {
+        "id": "P153-D01",
+        "origin_page": 153,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01/03/05",
+        "rationale": "F6:2 two R-SB wires via C160:3/4 merge at the shown load junction; F16 X SB via C19:1 is separate ECC control feed; F21:2 W feeds D1:3/A7 and cluster A:5. 15/2 upper supply bridge is documentary only. No installed rating/socket/current/continuity or rail impedance proof."
+      },
+      {
+        "id": "P153-D02",
+        "origin_page": 153,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01/05/06",
+        "rationale": "ECC F6/F16/F21 and 31/14 only; no F2 central lock relay/contact, F10 sunroof or heated window/mirror feed, motor or switch, seat element/relay/thermostat or power-seat motor/feedback topology. Scheduled comparison does not establish new device-specific evidence."
+      },
+      {
+        "id": "P154-D01",
+        "origin_page": 154,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01/03/05",
+        "rationale": "F6:2 two R-SB wires via C160:3/4 merge at the shown load junction; F16 X SB via C19:1 is separate ECC control feed; F21:2 W feeds D1:3/A7 and cluster A:5. 15/2 upper supply bridge is documentary only. No installed rating/socket/current/continuity or rail impedance proof."
+      },
+      {
+        "id": "P154-D02",
+        "origin_page": 154,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-02/03",
+        "rationale": "C2:22 D+ and C3:21 LH15 only; no new evidence for the separately identified C2/C3 cavity, OBD, RSR, ECT, IAC/MAF or accessory circuit named in this item."
+      },
+      {
+        "id": "P154-D03",
+        "origin_page": 154,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01/05/06",
+        "rationale": "ECC F6/F16/F21 and 31/14 only; no F2 central lock relay/contact, F10 sunroof or heated window/mirror feed, motor or switch, seat element/relay/thermostat or power-seat motor/feedback topology. Scheduled comparison does not establish new device-specific evidence."
+      },
+      {
+        "id": "P155-D01",
+        "origin_page": 155,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-02/03",
+        "rationale": "C2:22 D+ and C3:21 LH15 only; no new evidence for the separately identified C2/C3 cavity, OBD, RSR, ECT, IAC/MAF or accessory circuit named in this item."
+      },
+      {
+        "id": "P155-D02",
+        "origin_page": 155,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01/05/06",
+        "rationale": "ECC F6/F16/F21 and 31/14 only; no F2 central lock relay/contact, F10 sunroof or heated window/mirror feed, motor or switch, seat element/relay/thermostat or power-seat motor/feedback topology. Scheduled comparison does not establish new device-specific evidence."
+      },
+      {
+        "id": "P155-D03",
+        "origin_page": 155,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01/03/05",
+        "rationale": "F6:2 two R-SB wires via C160:3/4 merge at the shown load junction; F16 X SB via C19:1 is separate ECC control feed; F21:2 W feeds D1:3/A7 and cluster A:5. 15/2 upper supply bridge is documentary only. No installed rating/socket/current/continuity or rail impedance proof."
+      },
+      {
+        "id": "P156-D01",
+        "origin_page": 156,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01/05/06",
+        "rationale": "ECC 6/28:1 R-SB F6, :2 BL-SB to2/10:1A; F16 control feed not MCC blower feed. Return 31/14 via 2/10:2A and ECC A3/A4; no MCC resistor group, no equality to31/10. Actual electrical states and fitment unverified."
+      },
+      {
+        "id": "P156-D02",
+        "origin_page": 156,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01/05/06",
+        "rationale": "ECC 6/28:1 R-SB F6, :2 BL-SB to2/10:1A; F16 control feed not MCC blower feed. Return 31/14 via 2/10:2A and ECC A3/A4; no MCC resistor group, no equality to31/10. Actual electrical states and fitment unverified."
+      },
+      {
+        "id": "P157-D01",
+        "origin_page": 157,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01/05/06",
+        "rationale": "ECC 6/28:1 R-SB F6, :2 BL-SB to2/10:1A; F16 control feed not MCC blower feed. Return 31/14 via 2/10:2A and ECC A3/A4; no MCC resistor group, no equality to31/10. Actual electrical states and fitment unverified."
+      },
+      {
+        "id": "P157-D02",
+        "origin_page": 157,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01/05/06",
+        "rationale": "ECC 6/28:1 R-SB F6, :2 BL-SB to2/10:1A; F16 control feed not MCC blower feed. Return 31/14 via 2/10:2A and ECC A3/A4; no MCC resistor group, no equality to31/10. Actual electrical states and fitment unverified."
+      },
+      {
+        "id": "P158-D01",
+        "origin_page": 158,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01/05/06",
+        "rationale": "ECC 6/28:1 R-SB F6, :2 BL-SB to2/10:1A; F16 control feed not MCC blower feed. Return 31/14 via 2/10:2A and ECC A3/A4; no MCC resistor group, no equality to31/10. Actual electrical states and fitment unverified."
+      },
+      {
+        "id": "P158-D02",
+        "origin_page": 158,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-02/03",
+        "rationale": "LH C54:2 GN-R(GN-SB) clutch and C154 raw3/1 GN-R pressure branch; LH2.4 pin3 constrained by p16/17 and p159 separate housing, not pin3-to-pin1 bridge. C154:1/2 fan paths not drawn. C3:21 GN-Y via D1:2 becomes GN at ECC A23. No actual variant or pressure threshold."
+      },
+      {
+        "id": "P158-D03",
+        "origin_page": 158,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-03/06",
+        "rationale": "ECC A20 D+ versus MCC A8; A7 W/A16 BL illumination versus MCC A11/A13; 6/27 motor pins1/2 R-W/W-SB and feedback3/4/5 GR-W/Y-BN/GN-R vs MCC pin colors. No motor polarity/feedback calibration, connector interchange or actual fitted unit."
+      },
+      {
+        "id": "P158-D04",
+        "origin_page": 158,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-03/06",
+        "rationale": "ECC A20 D+ versus MCC A8; A7 W/A16 BL illumination versus MCC A11/A13; 6/27 motor pins1/2 R-W/W-SB and feedback3/4/5 GR-W/Y-BN/GN-R vs MCC pin colors. No motor polarity/feedback calibration, connector interchange or actual fitted unit."
+      },
+      {
+        "id": "P159-D01",
+        "origin_page": 159,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-02/03",
+        "rationale": "LH C54:2 GN-R(GN-SB) clutch and C154 raw3/1 GN-R pressure branch; LH2.4 pin3 constrained by p16/17 and p159 separate housing, not pin3-to-pin1 bridge. C154:1/2 fan paths not drawn. C3:21 GN-Y via D1:2 becomes GN at ECC A23. No actual variant or pressure threshold."
+      },
+      {
+        "id": "P159-D02",
+        "origin_page": 159,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-01/05/06",
+        "rationale": "ECC 6/28:1 R-SB F6, :2 BL-SB to2/10:1A; F16 control feed not MCC blower feed. Return 31/14 via 2/10:2A and ECC A3/A4; no MCC resistor group, no equality to31/10. Actual electrical states and fitment unverified."
+      },
+      {
+        "id": "P159-D03",
+        "origin_page": 159,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p160 / PDF162, P160-03/06",
+        "rationale": "ECC A20 D+ versus MCC A8; A7 W/A16 BL illumination versus MCC A11/A13; 6/27 motor pins1/2 R-W/W-SB and feedback3/4/5 GR-W/Y-BN/GN-R vs MCC pin colors. No motor polarity/feedback calibration, connector interchange or actual fitted unit."
+      }
+    ],
+    "review_counts": {
+      "NO_NEW_EVIDENCE": 98,
+      "PARTIAL_EVIDENCE": 87
+    },
+    "origin_pages": [
+      3,
+      4,
+      5,
+      6,
+      8,
+      10,
+      11,
+      12,
+      14,
+      16,
+      17,
+      22,
+      28,
+      40,
+      41,
+      46,
+      50,
+      56,
+      58,
+      60,
+      76,
+      86,
+      87,
+      90,
+      103,
+      105,
+      109,
+      111,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      121,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      137,
+      141,
+      143,
+      145,
+      146,
+      147,
+      149,
+      151,
+      153,
+      154,
+      155,
+      156,
+      157,
+      158,
+      159
+    ]
   }
 }
