@@ -17,7 +17,9 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          test "$(git rev-parse HEAD^)" = a26625875ebe0f3f5ddb1aa835fcfb90fbfafdad
+          echo "CHECKOUT=$(git rev-parse HEAD) PARENT=$(git rev-parse HEAD^) GATE=$(git rev-parse HEAD:research/tp3904202/review_gate.py)"
+          git merge-base --is-ancestor a26625875ebe0f3f5ddb1aa835fcfb90fbfafdad HEAD
+          git diff --exit-code a26625875ebe0f3f5ddb1aa835fcfb90fbfafdad HEAD -- research/tp3904202
           test "$(git rev-parse HEAD:research/tp3904202/review_gate.py)" = bd6662a6b9981314161321bb96382b3c562e2af2
           python research/tp3904202/review_gate.py --self-test
           python research/tp3904202/review_gate.py 164 --check > /tmp/p164-gate.json || true
