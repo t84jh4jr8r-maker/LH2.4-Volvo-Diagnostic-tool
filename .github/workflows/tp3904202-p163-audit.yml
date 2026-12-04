@@ -1,0 +1,119 @@
+name: TP3904202 p163 audit
+on:
+  push:
+    branches: ['research/tp3904202-page-audit']
+    paths: ['.github/workflows/tp3904202-p163-audit.yml']
+permissions:
+  contents: write
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 0
+      - name: Preserve origins and ledger, verify exact source and publish
+        shell: bash
+        run: |
+          set -euo pipefail
+          export PYTHONDONTWRITEBYTECODE=1
+          git config user.name "TP3904202 research audit"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          test "$(git rev-parse HEAD^)" = "c385bf2b9269b3dd0d0366380107db1cb027e31d"
+          test "$(git rev-parse HEAD:research/tp3904202/review_gate.py)" = "bd6662a6b9981314161321bb96382b3c562e2af2"
+          test "$(git rev-parse HEAD:research/tp3904202/deferred_review.json)" = "a22ae7bd27555c565da28f1eb980e3431c5acb77"
+          git merge-base --is-ancestor 48f441c78ef89729be9477f881c48c4840009e07 HEAD
+          test "$(git rev-parse HEAD:research/tp3904202/pages/p163.json)" = "4523389411e02dcc16a655479db1aa368dd911e2"
+          python research/tp3904202/review_gate.py --self-test
+          python research/tp3904202/review_gate.py 162 --check
+          python - <<'PY'
+          import json, pathlib, collections, importlib.util, re, copy
+          root=pathlib.Path('research/tp3904202')
+          read=lambda p:json.loads(p.read_text(encoding='utf-8'))
+          def write(p,j): p.write_text(json.dumps(j,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+          p=read(root/'pages/p163.json'); l=read(root/'deferred_review.json'); d=p['sequential_review_disposition']
+          spec=importlib.util.spec_from_file_location('gate',root/'review_gate.py'); g=importlib.util.module_from_spec(spec);spec.loader.exec_module(g)
+          q=g.queue(l,p,163); assert len(q)==127
+          assert {x['id'] for x in q}=={x['id'] for x in d['review_decisions']}
+          assert len(d['review_decisions'])==len(q)
+          assert len(l['entries'])==456 and sum(len(e['reviews']) for e in l['entries'])==11155
+          c=collections.Counter(x['outcome'] for x in d['review_decisions']);assert c=={'PARTIAL_EVIDENCE':46,'NO_NEW_EVIDENCE':81}
+          nums=sorted({x['origin_page'] for x in d['review_decisions'] if x['outcome']=='PARTIAL_EVIDENCE'}); assert nums==d['origin_pages'] and len(nums)==29
+          for n in nums:
+              path=root/'pages'/f'p{n:03d}.json'; j=read(path); old=copy.deepcopy(j)
+              j['record_id']=re.sub(r'R(\d+)$',lambda m:'R'+str(int(m[1])+1),j['record_id'])
+              assert j['record_id']!=old['record_id']
+              a=j.setdefault('deferred_reaudit',[])
+              for x in d['review_decisions']:
+                  if x['origin_page']==n and x['outcome']=='PARTIAL_EVIDENCE':
+                      assert not any(y.get('source_page')==163 and y.get('id')==x['id'] for y in a)
+                      a.append(dict(id=x['id'],source_page=163,source_revision=p['record_id'],outcome=x['outcome'],finding=x['rationale'],evidence_locator=x['evidence_locator']))
+              assert all(j[k]==v for k,v in old.items() if k not in ('record_id','deferred_reaudit'))
+              assert a[:len(old.get('deferred_reaudit',[]))]==old.get('deferred_reaudit',[])
+              write(path,j)
+          print('Verified queue',len(q),'origin pages',len(nums),'decisions',c)
+          PY
+          git add research/tp3904202/pages
+          git commit -m "Reaudit 29 origin pages against p163 Japan physical warning evidence"
+          export ORIGIN_COMMIT="$(git rev-parse HEAD)"
+          python - <<'PY'
+          import json,pathlib,os,copy,collections,subprocess,importlib.util
+          root=pathlib.Path('research/tp3904202');read=lambda p:json.loads(p.read_text(encoding='utf-8'))
+          def write(p,j):p.write_text(json.dumps(j,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+          ppath=root/'pages/p163.json';lpath=root/'deferred_review.json';p=read(ppath);l=read(lpath);old=copy.deepcopy(l);d=p['sequential_review_disposition'];c=os.environ['ORIGIN_COMMIT']
+          lookup={e['id']:e for e in l['entries']}
+          for x in d['review_decisions']:
+              e=lookup[x['id']]
+              assert e['origin_page']==x['origin_page']
+              assert not any(v['source_page']==163 for v in e['reviews'])
+              v=dict(source_page=163,source_revision=p['record_id'],outcome=x['outcome'],rationale=x['rationale'],evidence_locator=x['evidence_locator'])
+              if x['outcome']=='PARTIAL_EVIDENCE':
+                  path=str(root/'pages'/f"p{x['origin_page']:03d}.json"); j=json.loads(subprocess.check_output(['git','show',c+':'+path],text=True))
+                  assert j==read(pathlib.Path(path))
+                  assert any(y['id']==x['id'] and y['source_page']==163 and y['source_revision']==p['record_id'] and y['finding']==x['rationale'] and y['evidence_locator']==x['evidence_locator'] for y in j['deferred_reaudit'])
+                  v['origin_review_commit']=c
+              e['reviews'].append(v)
+          new=[
+          ('P163-D01','Japan 2/15 relay aliases and 7/34 probe physical connector; comparison only',['2/15','7/34','10/74'],'Physical list explicitly 1/2 R,2/4 BL-R,3/8 W,4/6 SB,5/5 GN resolves p162 document glyph at outer3. Verify actual part/socket orientation, sensor technology/transfer, installed routing and electrical limits only for comparison; no target fitment or hookup.'),
+          ('P163-D02','Japan cluster C11/10/74 and shared F12/15/9/31/31 physical illustrations',['5/1','C:11','10/74','10/91','11/41','11/12','15/9','31/31','31/10','15/1'],'Preserve physical C11 W/D4 BL-R, selected 10/74 holder, 11/41 and F12 locations, separate rails and three selected R leads. Verify fitted variant, actual numbered F12 taps, cluster PCB and shared return construction. No Korean Japan-specific fitment or physical approval.')]
+          for i,issue,terms,req in new:
+              assert i not in lookup
+              l['entries'].append(dict(id=i,origin_page=163,issue=issue,trigger_pages=[164,168,169,170,171],external_triggers=['OEM_SPEC','PART_NUMBER','BENCH','VEHICLE','FINAL_TOPOLOGY'],watch_terms=terms,requirement=req,status='PARTIAL',reviews=[]))
+          for a,b in zip(old['entries'],l['entries']):
+              assert all(b[k]==v for k,v in a.items() if k!='reviews')
+              assert b['reviews'][:len(a['reviews'])]==a['reviews']
+          assert all(l[k]==v for k,v in old.items() if k!='entries')
+          d.update(status='ORIGINS_AND_LEDGER_RECORDED_PYTHON_PENDING',canonical_ledger_changed=True,origin_pages_changed=True,origin_review_commits=[c],ledger_entries=len(l['entries']),ledger_reviews=sum(len(e['reviews']) for e in l['entries']),new_items=2)
+          assert d['ledger_entries']==458 and d['ledger_reviews']==11282
+          spec=importlib.util.spec_from_file_location('gate',root/'review_gate.py');g=importlib.util.module_from_spec(spec);spec.loader.exec_module(g);assert not g.queue(l,p,163)
+          write(lpath,l);write(ppath,p);print('Ledger append verified',d['ledger_entries'],d['ledger_reviews'],'origin',c)
+          PY
+          git add research/tp3904202/deferred_review.json research/tp3904202/pages/p163.json
+          git commit -m "Append p163 review ledger with exact origin links"
+          export AUDIT_COMMIT="$(git rev-parse HEAD)"
+          export LEDGER_BLOB="$(git rev-parse HEAD:research/tp3904202/deferred_review.json)"
+          python research/tp3904202/review_gate.py 163 --check
+          python - <<'PY'
+          import json,pathlib,os,importlib.util
+          root=pathlib.Path('research/tp3904202');read=lambda p:json.loads(p.read_text(encoding='utf-8'))
+          path=root/'pages/p163.json';p=read(path);l=read(root/'deferred_review.json')
+          spec=importlib.util.spec_from_file_location('gate',root/'review_gate.py');g=importlib.util.module_from_spec(spec);spec.loader.exec_module(g)
+          pages=sorted((root/'pages').glob('p[0-9][0-9][0-9].json'));assert [int(f.stem[1:]) for f in pages]==list(range(1,164))
+          pending={str(n):len(g.queue(l,read(f),n)) for n,f in enumerate(pages,1)};assert pending['163']==0
+          reg=dict(scope='Historical source revision candidate debt, not electrical faults',total_all_pages=sum(pending.values()),pages_with_candidates=sum(v>0 for v in pending.values()),pending_by_page={k:v for k,v in pending.items() if k!='163'})
+          d=p['sequential_review_disposition'];d.update(status='CURRENT_SOURCE_GATE_PASSED',review_audit_commit=os.environ['AUDIT_COMMIT'],ledger_blob=os.environ['LEDGER_BLOB'],pending_candidates=[])
+          p['status'].update(page_audit_complete=True,audit_limit='Original Python current-page gate passed; append-only history and exact origin links verified. Historical regression candidates, independent exhaustive topology and physical verification remain; no vehicle connection approval.',final_source_gate=dict(source_revision=p['record_id'],checkout_commit=os.environ['AUDIT_COMMIT'],ledger_blob=os.environ['LEDGER_BLOB'],gate_blob='bd6662a6b9981314161321bb96382b3c562e2af2',pending_reviews=0,workflow_run_id=int(os.environ['GITHUB_RUN_ID']),review_counts=d['review_counts'],new_items=2,prior_revision_regression=reg))
+          path.write_text(json.dumps(p,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+          print('Pages contiguous',len(pages),'historical candidate debt',reg['total_all_pages'],reg['pages_with_candidates'])
+          PY
+          python research/tp3904202/review_gate.py --self-test
+          python research/tp3904202/review_gate.py 163 --check
+          git add research/tp3904202/pages/p163.json
+          git commit -m "Close p163 Japan physical comparison document audit after original Python gate"
+          git diff --check
+          git push origin HEAD:refs/heads/research/tp3904202-page-audit
+          git fetch origin research/tp3904202-page-audit
+          test "$(git rev-parse HEAD)" = "$(git rev-parse FETCH_HEAD)"
+          git log -3 --format='%H %s'
+          git rev-parse HEAD:research/tp3904202/pages/p163.json HEAD:research/tp3904202/deferred_review.json HEAD:research/tp3904202/review_gate.py
