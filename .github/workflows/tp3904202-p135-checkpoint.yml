@@ -12,6 +12,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: f3f14cec9e5ada905ce36e7e9a7fdfedff518e0c
+          fetch-depth: 0
       - name: Original gate and checkpoint
         run: |
           set -e
