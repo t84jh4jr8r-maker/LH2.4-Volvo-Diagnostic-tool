@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "record_id": "TP3904202-P068-R19",
+  "record_id": "TP3904202-P068-R20",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -447,6 +447,30 @@
       "outcome": "PARTIAL_EVIDENCE",
       "finding": "3/40 closed in released inset, C166:6→5 with downstream starter winding return, 2/45 coil2 shares upstream J_START; p22/p42 and prior supplemental LH30 P/N idle-load mechanism consistent. No full selector matrix, exact 935 thresholds or actual stall evidence. Isolated open not series RUN interruption; shared loading/backfeed remains conditional.",
       "evidence_locator": "printed p132 S132-02,04; M132-2"
+    },
+    {
+      "id": "P068-D04",
+      "source_page": 133,
+      "source_revision": "TP3904202-P133-R0",
+      "outcome": "CONFLICT",
+      "finding": "Earlier lookahead now independently verified against hash-matched original: p133 3/4 clearly printed at both sides, vs5/6 p132/p43. Cannot normalize or use for hookup. Reverse7/8 retained independently.",
+      "evidence_locator": "printed p133 P133-10 versus p132 S132-02 and p43 physical"
+    },
+    {
+      "id": "P068-D03",
+      "source_page": 133,
+      "source_revision": "TP3904202-P133-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "Physical start/selector components corroborated but C166 numbering conflicts; no LH30 threshold, ECU935 behavior, RPM or stall evidence.",
+      "evidence_locator": "printed p133 P133-08,10"
+    },
+    {
+      "id": "P068-D05",
+      "source_page": 133,
+      "source_revision": "TP3904202-P133-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "F9, relay2/45, ignition 15I and shifter hardware identified; no internal coil/return behavior or measured loading, backfeed or stall; p132 functional evidence unchanged.",
+      "evidence_locator": "printed p133 P133-01,05,08,10,11"
     }
   ]
 }
