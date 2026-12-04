@@ -1,0 +1,40 @@
+name: TP3904202 p135 checkpoint
+on:
+  push:
+    branches: [research/tp3904202-page-audit]
+    paths: ['.github/workflows/tp3904202-p135-checkpoint.yml']
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: f3f14cec9e5ada905ce36e7e9a7fdfedff518e0c
+      - name: Original gate and checkpoint
+        run: |
+          set -e
+          test "$(git rev-parse HEAD)" = "f3f14cec9e5ada905ce36e7e9a7fdfedff518e0c"
+          git merge-base --is-ancestor 48f441c78ef89729be9477f881c48c4840009e07 HEAD
+          test "$(git hash-object research/tp3904202/review_gate.py)" = "bd6662a6b9981314161321bb96382b3c562e2af2"
+          python research/tp3904202/review_gate.py --self-test
+          python research/tp3904202/review_gate.py 134 --check
+          python - <<'PY'
+          import json, pathlib, importlib.util, collections
+          root=pathlib.Path('research/tp3904202')
+          pages=sorted((root/'pages').glob('p*.json'))
+          nums=[json.loads(p.read_text())['document']['printed_page'] for p in pages]
+          assert nums==list(range(1,136)),nums
+          spec=importlib.util.spec_from_file_location('gate',root/'review_gate.py')
+          gate=importlib.util.module_from_spec(spec)
+          spec.loader.exec_module(gate)
+          ledger=json.loads((root/'deferred_review.json').read_text())
+          print('page files:',len(pages),'entries:',len(ledger['entries']),'reviews:',sum(len(e['reviews']) for e in ledger['entries']))
+          print('ledger statuses:',collections.Counter(e['status'] for e in ledger['entries']))
+          q=gate.queue(ledger,json.loads(pages[-1].read_text()),135)
+          print('p135 pending:',len(q))
+          print('IDs:',','.join(x['id'] for x in q))
+          old=[(n,len(gate.queue(ledger,json.loads(p.read_text()),n))) for n,p in zip(nums[:-1],pages[:-1])]
+          print('historical candidate debt:',sum(c for n,c in old),'pages:',sum(c>0 for n,c in old))
+          PY
