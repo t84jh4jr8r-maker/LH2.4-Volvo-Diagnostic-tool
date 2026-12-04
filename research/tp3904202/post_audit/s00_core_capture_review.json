@@ -1,0 +1,284 @@
+{
+  "schema_version": 1,
+  "stage_id": "S00",
+  "batch_id": "S00-B03",
+  "baseline_sha": "2c88651bc46c1b3175778ae5ad9a126d1c17d702",
+  "source_pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
+  "method": "Direct visual reread of p22/PDF24 and p34/PDF36 at whole-page 3x plus 5x–7x targeted crops; p23/PDF25 and p35/PDF37 physical illustrations, p2/PDF4 legend and p3/PDF5 nomenclature reread. Comparison with original JSON and relevant ledger/thematic closure records. Same reviewing session, not independent S60 audit.",
+  "inputs": [
+    {
+      "page": 22,
+      "revision": "TP3904202-P022-R25",
+      "blob": "db6ab84c1d83d2a1d8b1c92b2aa2e20e52c0d2c7"
+    },
+    {
+      "page": 23,
+      "revision": "TP3904202-P023-R2",
+      "blob": "947965fcbd3a5bbd2303194bf81b963f33ce98a7"
+    },
+    {
+      "page": 34,
+      "revision": "TP3904202-P034-R6",
+      "blob": "44576cbace87ba3a7fbfafd723e1f78146917074"
+    },
+    {
+      "page": 35,
+      "revision": "TP3904202-P035-R2",
+      "blob": "7adde3e7b2f460759b0e462d5446cc01beb1c782"
+    }
+  ],
+  "findings": [
+    {
+      "id": "S00-C22-01",
+      "page": 22,
+      "locator": {
+        "pdf_page": 24,
+        "bbox_pt": [
+          400,
+          606,
+          470,
+          690
+        ],
+        "scale": 7,
+        "reference": "p2 color-code legend"
+      },
+      "prior_json_pointer": "/circuits/1/note",
+      "prior_raw": "Coil 2–1, switched contact 4–3; diagram state depicted energized; actual resistance, thresholds and part number not established. C3:9 not RSR terminal 2 on p22.",
+      "correction": "Coil 2–1, switched contact 4–3. Raw contact blade is separated from the stationary terminal-4 contact; both supply paths are drawn in system-voltage red (p2 legend). Do not infer actual energized/de-energized state from the combined graphic. Actual resistance, thresholds and part number not established. C3:9 not RSR terminal 2 on p22. Prior wording 'diagram state depicted energized' superseded as a state inference; see post_audit/s00_core_capture_review.json, S00-C22-01.",
+      "disposition": "CORRECT_UNSUPPORTED_STATE_INFERENCE",
+      "related_ledger": [
+        "P022-D06"
+      ],
+      "limit": "No contact timing, actual relay state or suppression/driver measurement inferred. No historical ledger review changed."
+    },
+    {
+      "id": "S00-C22-02",
+      "page": 22,
+      "locator": {
+        "pdf_page": 24,
+        "bbox_pt": [
+          0,
+          595,
+          255,
+          810
+        ],
+        "scale": 5,
+        "reference": "p2 screened-wire glyph; p23 C300 drawing"
+      },
+      "finding": "C300:4 SB sensor-side to GN at LH24; separate BN drawn from LH5 toward screened-wire depiction, no branching-point symbol joining GN. W/W heater leads to 1 and 2. C300:1 P supply via C3:8; :2 SB to 31/1. C300 illustration prints BN on body, P1/SB2/GN4 and W1/W2/SB4. This supports existing closure audit 075-D, not new physical shield termination evidence.",
+      "disposition": "EXISTING_PARTIAL_EVIDENCE_CORROBORATED",
+      "related_ledger": [
+        "P022-D02"
+      ]
+    },
+    {
+      "id": "S00-C22-03",
+      "page": 22,
+      "locator": {
+        "pdf_page": 24,
+        "bbox_pt": [
+          0,
+          595,
+          255,
+          810
+        ],
+        "scale": 5
+      },
+      "finding": "C105/18/1 solid bridge glyph across unnumbered positions, upper SB to LH19, lower BN via C55:8 to 31/33 junction; C123/18/2 dashed bridge with AUTO label arrow, upper BN branch from C105 lower, lower BN-SB to LH29; no actual fitted jumper state asserted.",
+      "disposition": "EXISTING_OPEN_ITEM_RETAINED",
+      "related_ledger": [
+        "P022-D03"
+      ]
+    },
+    {
+      "id": "S00-C22-04",
+      "page": 22,
+      "locator": {
+        "pdf_page": 24,
+        "bbox_pt": [
+          280,
+          170,
+          560,
+          385
+        ],
+        "scale": 5
+      },
+      "finding": "3/1:15R BL-R enters 11/12 upper depiction, bridge line toward 11/13 upper depiction; BL to C3:10 and the diagnostic/EZK supply branch; lower 11/13 BL-BN toward C2:50 FD PAIR. Distinguish graphic from physical fuse ports, exact rating and switch state. 2/23 coil 2–4 with diode cathode side 2; existing 075-D supports; no measured polarity.",
+      "disposition": "EXISTING_PARTIAL_EVIDENCE_CORROBORATED",
+      "related_ledger": [
+        "P022-D04",
+        "P022-D06"
+      ]
+    },
+    {
+      "id": "S00-C22-05",
+      "page": 22,
+      "locator": {
+        "pdf_page": 24,
+        "bbox_pt": [
+          15,
+          50,
+          260,
+          385
+        ],
+        "scale": 5
+      },
+      "finding": "MAF1 BN via C132:4 to 31/33; physical p23 C132:4 BN agrees, p14 C132:5 discrepancy remains. LH6 BL-GN internal return symbol, LH7 BL-R inward arrow and LH8 BL-W outward arrow in source. LH23 Y-W dashed B200/230G only; do not import to FB. D1:2 GN-Y to LH15, two alternative offpage labels 4/6:23 and 4/40:9; p160 review corroborates ECC branch but Korean MCC fitment baseline is separate. No waveform inferred.",
+      "disposition": "DOCUMENT_SYMBOLS_AND_EXISTING_CONFLICTS_RECORDED",
+      "related_ledger": [
+        "P022-D05",
+        "P014-D05",
+        "P022-D08"
+      ]
+    },
+    {
+      "id": "S00-C22-06",
+      "page": 22,
+      "locator": {
+        "pdf_page": 24,
+        "bbox_pt": [
+          245,
+          490,
+          560,
+          815
+        ],
+        "scale": 5
+      },
+      "finding": "LH10 BL-SB C154:1 with 7/38:1 and 2/11B:1, LH11 W-SB C154:2 with 2/11B:2 and 7/40:2. Dedicated fan circuit conflict remains P028-C01. LH12 GN-W through C3:24/C2:25 to 17/11:A2, A4 BL supply, A8 SB 31/2. LH30 P-W via C3:5 to P branch 3/1:50, 17/1:1 and P(W) 6/25:50; prior AW P/N audit semantics retained. LH34 VO-W C3:25 to 5/1E, exact terminal from later instrument evidence required.",
+      "disposition": "EXISTING_PARTIAL_EVIDENCE_CORROBORATED",
+      "related_ledger": [
+        "P022-D07",
+        "P022-D08",
+        "P028-D01"
+      ]
+    },
+    {
+      "id": "S00-C34-01",
+      "page": 34,
+      "locator": {
+        "pdf_page": 36,
+        "bbox_pt": [
+          205,
+          140,
+          510,
+          410
+        ],
+        "scale": 5
+      },
+      "finding": "3/1:15R BL-R branch point to R then C3:6 BL then coil15; crosses permanent B+ red conductor without branch dot, not a net join. F1/F2 B+ depiction and F12/F13 ignition depiction separate. EZK5 BN C2:9 and EZK6 BL C2:28. Coil1 R-W via C132:1 shared with 4/15:1 and C2:27 to 5/1A:6. No primary transient values inferred.",
+      "disposition": "EXISTING_PARTIAL_EVIDENCE_CORROBORATED",
+      "related_ledger": [
+        "P034-D03",
+        "P034-D06"
+      ]
+    },
+    {
+      "id": "S00-C34-02",
+      "page": 34,
+      "locator": {
+        "pdf_page": 36,
+        "bbox_pt": [
+          240,
+          365,
+          560,
+          810
+        ],
+        "scale": 5,
+        "reference": "p35 4/15 connector panel"
+      },
+      "finding": "4/15 terminals printed 1,5,3,2,4; command GR to 5 from EZK16, thick dark shield depiction to 3, SB power ground 2 to C132:2/31/32. p35 prints GR for both 3 and 5; preserve source discrepancy and avoid merging shield with signal or ground. FD dashed EZK14 branch to ground and FD EZK15/22 EGR branches separated from FB.",
+      "disposition": "EXISTING_CONFLICT_RETAINED",
+      "related_ledger": [
+        "P034-D02",
+        "P034-D07",
+        "P035-D01"
+      ]
+    },
+    {
+      "id": "S00-C34-03",
+      "page": 34,
+      "locator": {
+        "pdf_page": 36,
+        "bbox_pt": [
+          35,
+          515,
+          350,
+          715
+        ],
+        "scale": 5,
+        "reference": "p35 C156 and 7/24 panels"
+      },
+      "finding": "C156:1 R to EZK10, :2 BL to EZK23, :3 SB to EZK11; shield glyph around R/BL. Knock 7/24:1 GN C132:6 to EZK13, :2 SB C132:7 to EZK12; internal return glyphs not proof of chassis ground. Separate physical ground 31/33 from EZK20 via C51:3 BN (BN-SB).",
+      "disposition": "EXISTING_PARTIAL_EVIDENCE_CORROBORATED",
+      "related_ledger": [
+        "P034-D01",
+        "P034-D04",
+        "P034-D07"
+      ]
+    },
+    {
+      "id": "S00-CROSS-01",
+      "pages": [
+        22,
+        34
+      ],
+      "locator": {
+        "p22": {
+          "pdf_page": 24,
+          "bbox_pt": [
+            165,
+            350,
+            265,
+            650
+          ],
+          "scale": 6
+        },
+        "p34": {
+          "pdf_page": 36,
+          "bbox_pt": [
+            225,
+            470,
+            340,
+            570
+          ],
+          "scale": 7
+        }
+      },
+      "finding": "Four LH/EZK endpoints agree. EZK17 Y-GR to LH1 via C2:29/C3:18; EZK4 GR-R to LH28 via C2:37/C3:19; LH25 Y to EZK8 via C55:2/C50:7. LH22 and EZK3 both show broad outward arrows with internal return-like glyph, joined through C3:11/C2:26 with 5/1C:9 branch. This is not proof of two active drivers or a bidirectional protocol; distinguish raw symbol observations from electrical direction. Already captured endpoint topology in closure audit 075-C.",
+      "disposition": "RAW_SYMBOLS_ADDED_TO_SUPPLEMENT_NO_SEMANTIC_PROMOTION",
+      "related_ledger": [
+        "P022-D08",
+        "P034-D05"
+      ]
+    },
+    {
+      "id": "S00-CROSS-02",
+      "pages": [
+        22,
+        23,
+        34,
+        35
+      ],
+      "locator": "Whole page source, ECU terminal columns and physical panels",
+      "finding": "p22 record enumerates cavities 1–35, not drawn 16,26,27,32; p34 1–25, not drawn 9,18,19,21,24,25. No claim of physical unused cavity. p23 title Regina although LH identifiers shown; p35 C2:32 BN illustration without p34 trace; preserve both discrepancies.",
+      "disposition": "INVENTORY_AND_EXISTING_CONFLICTS_CORROBORATED",
+      "related_ledger": [
+        "P022-D01",
+        "P023-D01",
+        "P023-D02",
+        "P034-D08",
+        "P035-D02"
+      ]
+    }
+  ],
+  "remaining_conditions": [
+    "S50 atomic conductor segment graph and S60 independent full visual coverage not complete. No full edge-by-edge source enumeration or independent reviewer in this batch.",
+    "Keep p22 and p34 original capture/audit flags false. Existing unresolved and review outcomes not replaced; distinguish source capture from topology and physical evidence.",
+    "S30 all pending candidates, including p22 revision change, remain pending until individually evaluated."
+  ],
+  "safety": {
+    "topology_approved": false,
+    "vehicle_connection_approved": false,
+    "runtime_changes": false
+  }
+}
