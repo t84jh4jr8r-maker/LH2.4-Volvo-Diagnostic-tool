@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "record_id": "TP3904202-P052-R0",
+  "record_id": "TP3904202-P052-R1",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -156,5 +156,15 @@
     "UK market DIM-DIP fitment and coexistence with p50; target Korea fitment unverified.",
     "Full contact matrix, regulator part number, circuit, output duty/voltage/current, reverse-feed behavior and safe measurement.",
     "Physical fuse/connector orientation, continuity, impedance and independent exhaustive segment audit."
+  ],
+  "deferred_reaudit": [
+    {
+      "id": "P052-D01",
+      "source_page": 124,
+      "source_revision": "TP3904202-P124-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "New literal 2/3:6 Y off-page continuation from3/2:4 Y-W and2/37:12, supports DIM-DIP-related branch candidate only; p124 does not identify fitted UK hardware or coexistence with all other variants.",
+      "evidence_locator": "printed p124 S124-03"
+    }
   ]
 }
