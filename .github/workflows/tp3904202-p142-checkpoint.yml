@@ -1,114 +1,52 @@
-name: TP3904202 p142 guarded append checkpoint
+name: TP3904202 p142 final checkpoint
 on:
   push:
     branches: [research/tp3904202-page-audit]
     paths: ['.github/workflows/tp3904202-p142-checkpoint.yml']
 permissions:
-  contents: write
+  contents: read
 jobs:
   audit:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: ${{ github.sha }}
+          ref: ded77d7c59b69657174b16cff87e805e0a8594ec
           fetch-depth: 0
       - run: |
-          test "$(git rev-parse HEAD^)" = 1ff3752b42ba90d41bb98b3c0cf0b0abd847a67d
+          test "$(git rev-parse HEAD)" = ded77d7c59b69657174b16cff87e805e0a8594ec
           test "$(git rev-parse HEAD:research/tp3904202/review_gate.py)" = bd6662a6b9981314161321bb96382b3c562e2af2
-          test "$(git rev-parse HEAD:research/tp3904202/deferred_review.json)" = 791119ec51373d0eb4310e0391c10cb3ef0633b9
-          test "$(git rev-parse HEAD:research/tp3904202/pages/p142.json)" = bc1c3b0fbab26febf856ed62819ae0b0b4b34f79
+          test "$(git rev-parse HEAD:research/tp3904202/deferred_review.json)" = b5c01f6fc26e2733fac53bb26c47db538a617e3d
+          test "$(git rev-parse HEAD:research/tp3904202/pages/p142.json)" = 8d61e7c193629b62e14d07355c41234ec5fab6b5
           python research/tp3904202/review_gate.py --self-test
-          python research/tp3904202/review_gate.py 141 --check
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python research/tp3904202/review_gate.py 142 --check
           python - <<'PY'
-          import json, pathlib, subprocess, collections, importlib.util, copy, re
+          import json,pathlib,subprocess,collections
           root=pathlib.Path('research/tp3904202')
-          lf=root/'deferred_review.json'
-          before=json.loads(lf.read_text())
-          after=copy.deepcopy(before)
+          def at(ref,path): return json.loads(subprocess.check_output(['git','show',ref+':'+str(path)]))
+          before=at('518fb039b51c72c618a6d37cf7212fd9648456bc',root/'deferred_review.json')
+          after=json.loads((root/'deferred_review.json').read_text())
           p=json.loads((root/'pages/p142.json').read_text())
-          assert p['record_id']=='TP3904202-P142-R0' and p['status']['page_audit_complete']==False
-          assert len(before['entries'])==405 and sum(len(e['reviews']) for e in before['entries'])==8733
-          spec=importlib.util.spec_from_file_location('gate',root/'review_gate.py')
-          gate=importlib.util.module_from_spec(spec);spec.loader.exec_module(gate)
-          q=gate.queue(before,p,142)
-          ds=p['sequential_review_disposition']['review_decisions']
-          assert len(q)==len(ds)==103 and {x['id'] for x in q}=={x['id'] for x in ds}
-          assert len({x['id'] for x in ds})==103
-          assert collections.Counter(x['outcome'] for x in ds)=={'NO_NEW_EVIDENCE':66,'PARTIAL_EVIDENCE':37}
-          byid={e['id']:e for e in after['entries']}
-          origins=collections.defaultdict(list)
-          for x in ds:
-              e=byid[x['id']]
-              assert x['origin_page']==e['origin_page'] and not any(r['source_page']==142 for r in e['reviews'])
-              assert x['evidence_locator'] and x['rationale']
-              if x['outcome']!='NO_NEW_EVIDENCE':
-                  origins[x['origin_page']].append(x)
-          assert len(origins)==34
-          for n,xs in sorted(origins.items()):
-              path=root/'pages'/f'p{n:03d}.json'
-              old=json.loads(path.read_text())
-              o=copy.deepcopy(old)
-              hist=o.setdefault('deferred_reaudit',[])
-              if isinstance(hist,dict):
-                  assert n==95 and isinstance(hist.get('later_findings'),list)
-                  arr=hist['later_findings']
-                  prior=old['deferred_reaudit']['later_findings']
-              else:
-                  assert isinstance(hist,list)
-                  arr=hist
-                  prior=old.get('deferred_reaudit',[])
-              assert not any(x.get('source_revision')==p['record_id'] for x in arr)
-              arr.extend(dict(id=x['id'],source_page=142,source_revision=p['record_id'],outcome=x['outcome'],finding=x['rationale'],evidence_locator=x['evidence_locator']) for x in xs)
-              o['record_id']=re.sub(r'R(\d+)$',lambda m:'R'+str(int(m[1])+1),o['record_id'])
-              assert o['record_id']!=old['record_id']
-              assert {k:v for k,v in old.items() if k not in ('record_id','deferred_reaudit')}=={k:v for k,v in o.items() if k not in ('record_id','deferred_reaudit')}
-              assert arr[:len(prior)]==prior
-              if isinstance(hist,dict):
-                  assert {k:v for k,v in hist.items() if k!='later_findings'}=={k:v for k,v in old['deferred_reaudit'].items() if k!='later_findings'}
-              path.write_text(json.dumps(o,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
-          changed=set(subprocess.check_output(['git','diff','--name-only'],text=True).splitlines())
-          assert changed=={str(root/'pages'/f'p{n:03d}.json') for n in origins}
-          subprocess.run(['git','add',*sorted(changed)],check=True)
-          subprocess.run(['git','commit','-m','research(tp3904202): link p142 evidence to 34 origin pages'],check=True)
-          c=subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip()
-          print('P142_ORIGIN_COMMIT',c)
-          for x in ds:
-              e=byid[x['id']]
-              r=dict(source_page=142,source_revision=p['record_id'],outcome=x['outcome'],evidence_locator=x['evidence_locator'],rationale=x['rationale'])
-              if x['outcome']!='NO_NEW_EVIDENCE':
-                  path=root/'pages'/f"p{e['origin_page']:03d}.json"
-                  o=json.loads(subprocess.check_output(['git','show',c+':'+str(path)]))
-                  assert any(y['id']==x['id'] and y['source_revision']==p['record_id'] and y['outcome']==r['outcome'] and y['finding']==r['rationale'] and y['evidence_locator']==r['evidence_locator'] for y in (o['deferred_reaudit']['later_findings'] if isinstance(o['deferred_reaudit'],dict) else o['deferred_reaudit']))
-                  r['origin_review_commit']=c
-              e['reviews'].append(r)
-          after['entries'].extend([
-              dict(id='P142-D01',origin_page=142,issue='F10 raw outlets2/3, 3/8-1 switch/indicator, 15I color conflict and heater electrical limits',trigger_pages=[143,144,145,156,157,158,159,160,161,168,169,170,171],external_triggers=['OEM_SPEC','PART_NUMBER','BENCH','VEHICLE','FINAL_TOPOLOGY'],watch_terms=['11/10','3/8-1','3/8-2','15I','9/2','31/31','31/10'],requirement='Verify actual F10 rating/taps, switch part/contact/indicator and timing, electrical and thermal current/transients, 15I physical color discrepancy and safe passive observation. Preserve F10 raw2 heater and raw3 sunroof; no connection or actuation approval.',status='PARTIAL',reviews=[]),
-              dict(id='P142-D02',origin_page=142,issue='Rear heater body variant, C1:10/C22:1/6/C25:2, 31/5 vs31/11 and p20 ground-list omission',trigger_pages=[143,144,145,168,169,170,171],external_triggers=['OEM_SPEC','BENCH','VEHICLE','FINAL_TOPOLOGY'],watch_terms=['C1','C22','C25','9/2','31/5','31/11'],requirement='Verify actual body fitment, connector mating sides and branch construction, individual shared rear return conductors, loaded ground impedance and p20 list scope difference. Do not merge 4-/5-door paths or infer pump causality from shared documentary reference.',status='PARTIAL',reviews=[])
-          ])
+          assert p['status']['page_audit_complete'] and not p['status']['topology_approved'] and not p['vehicle_connection_approved']
+          assert len(before['entries'])==405 and len(after['entries'])==407
           assert all(before[k]==after[k] for k in before if k!='entries')
           for old,new in zip(before['entries'],after['entries']):
               assert {k:v for k,v in old.items() if k!='reviews'}=={k:v for k,v in new.items() if k!='reviews'}
               assert new['reviews'][:len(old['reviews'])]==old['reviews']
               assert all(r['source_page']==142 for r in new['reviews'][len(old['reviews']):])
-          assert len(after['entries'])==407 and sum(len(e['reviews']) for e in after['entries'])==8836
           rows=[(e,r) for e in after['entries'] for r in e['reviews'] if r['source_page']==142]
-          assert len(rows)==103 and collections.Counter(r['outcome'] for e,r in rows)=={'NO_NEW_EVIDENCE':66,'PARTIAL_EVIDENCE':37}
+          assert len(rows)==103 and len({e['id'] for e,r in rows})==103
+          assert collections.Counter(r['outcome'] for e,r in rows)=={'NO_NEW_EVIDENCE':66,'PARTIAL_EVIDENCE':37}
+          for e,r in rows:
+              assert r['source_revision']==p['record_id']
+              if r['outcome']=='NO_NEW_EVIDENCE': continue
+              c=r['origin_review_commit']
+              subprocess.run(['git','merge-base','--is-ancestor',c,'HEAD'],check=True)
+              o=at(c,root/'pages'/f"p{e['origin_page']:03d}.json")
+              assert any(x['id']==e['id'] and x['source_revision']==r['source_revision'] and x['outcome']==r['outcome'] and x['finding']==r['rationale'] and x['evidence_locator']==r['evidence_locator'] for x in o['deferred_reaudit'])
           assert len({e['origin_page'] for e,r in rows if r['outcome']!='NO_NEW_EVIDENCE'})==34
-          assert gate.queue(after,p,142)==[]
-          nums=sorted(int(p.stem[1:]) for p in (root/'pages').glob('p*.json'))
-          assert nums==list(range(1,143))
-          counts={n:len(gate.queue(after,json.loads((root/'pages'/f'p{n:03}.json').read_text()),n)) for n in nums if n<142}
-          print('HISTORICAL_REGRESSION',sum(counts.values()),sum(x>0 for x in counts.values()))
-          print('P142_HISTORY_PASS',len(rows),'LINKED_ORIGINS',34,'TOTALS',407,8836)
-          lf.write_text(json.dumps(after,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+          assert sum(len(e['reviews']) for e in after['entries'])==8836
+          assert sorted(int(p.stem[1:]) for p in (root/'pages').glob('p*.json'))==list(range(1,143))
+          print('P142_FINAL_PASS',len(rows),len(after['entries']),sum(len(e['reviews']) for e in after['entries']))
+          print('STATUS_COUNTS',dict(collections.Counter(e['status'] for e in after['entries'])))
           PY
-          python research/tp3904202/review_gate.py 142 --check
-          test "$(git diff --name-only)" = research/tp3904202/deferred_review.json
-          git add research/tp3904202/deferred_review.json
-          git commit -m "research(tp3904202): append p142 103 reviews and two verification items"
-          git push origin HEAD:refs/heads/research/tp3904202-page-audit
-          git rev-parse HEAD
-          git rev-parse HEAD:research/tp3904202/deferred_review.json
