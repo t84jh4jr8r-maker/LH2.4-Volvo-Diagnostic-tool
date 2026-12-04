@@ -13,12 +13,12 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: 601f238f6411c8e53cebe383a2c9a534b5c808a6
+          ref: a9d7b97ccc86bcef5c7d6a8e8761623e111606d0
           fetch-depth: 0
       - name: Original gate and immutable history
         run: |
           set -e
-          test "$(git rev-parse HEAD)" = "601f238f6411c8e53cebe383a2c9a534b5c808a6"
+          test "$(git rev-parse HEAD)" = "a9d7b97ccc86bcef5c7d6a8e8761623e111606d0"
           test "$(git rev-parse HEAD:research/tp3904202/review_gate.py)" = "bd6662a6b9981314161321bb96382b3c562e2af2"
           test "$(git rev-parse HEAD:research/tp3904202/deferred_review.json)" = "f1cba35fedf08ed150b26fc811afd1b8b0c9c5dd"
           python research/tp3904202/review_gate.py --self-test
@@ -36,6 +36,8 @@ jobs:
           assert p['document']['pdf_sha256']=='82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6'
           assert p['document']['printed_page']==134 and p['document']['pdf_page_1_based']==136
           assert p['runtime_changes'] is False and p['vehicle_connection_approved'] is False
+          assert p['status']['page_audit_complete'] is True and p['status']['page_capture_closed'] is True
+          assert p['status']['final_source_gate']['pending_reviews']==0
           for e in prior['entries']:
               now=current[e['id']]
               assert all(now[k]==v for k,v in e.items() if k!='reviews')
