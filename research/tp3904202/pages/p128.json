@@ -1,0 +1,355 @@
+{
+  "schema_version": 2,
+  "record_id": "TP3904202-P128-R0",
+  "document": {
+    "id": "TP3904202",
+    "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
+    "printed_page": 128,
+    "pdf_page_1_based": 130
+  },
+  "runtime_changes": false,
+  "vehicle_connection_approved": false,
+  "next": {
+    "printed_page": 129
+  },
+  "status": {
+    "image": "CONFIRMED",
+    "scope": "M46_OVERDRIVE_TRANSMISSION_SPECIFIC_B230_COMPARISON",
+    "page_capture_closed": false,
+    "page_audit_complete": false,
+    "topology_approved": false,
+    "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
+    "audit_limit": "Original p128 full and 7x relay, connector and state regions inspected; p129 physical lookahead only. Pending canonical ledger candidate dispositions, linked origin revisions and original Python gate. Not applicable to AW by alias."
+  },
+  "topic": "M 46 Overdrive",
+  "source_locator": "Verified original SHA256 and 173 pages; printed128/PDF130/fitz129, whole 3x and 7x upper/relay/switch/state crops. p129 3x lookahead only.",
+  "components": [
+    "1/1",
+    "15/1",
+    "3/1",
+    "11/12",
+    "2/8",
+    "31/31",
+    "31/10",
+    "31/28",
+    "5/1",
+    "10/80",
+    "C117",
+    "C2",
+    "C166",
+    "C15",
+    "C113",
+    "3/42-1",
+    "3/43",
+    "8/1"
+  ],
+  "terminal_labels": {
+    "3/1": {
+      "30": [
+        "R",
+        "R"
+      ],
+      "15R": "BL-R"
+    },
+    "11/12": {
+      "1": "BL-R supply",
+      "4": "BL-R to relay; fuse symbol side orientation not physical cavity"
+    },
+    "2/8": {
+      "1/15": "BL-R from F12 and BL to switch",
+      "2/31": "SB to 31/31",
+      "3/87": "Y to C166:3",
+      "4/86": "BN to C166:1",
+      "8/85": "BL-SB to C166:4",
+      "9/87b": "Y-GR to cluster L:1 and dashed C2:25/C117:2; suffix b confirmed by p129 lookahead"
+    },
+    "5/1": {
+      "D:3": "BN",
+      "L:1": "Y-GR",
+      "lamp": "10/80"
+    },
+    "C117": {
+      "2": "Y-GR dashed"
+    },
+    "C2": {
+      "25": "Y-GR dashed"
+    },
+    "C166": {
+      "1": "BN both sides",
+      "2": "BL both sides",
+      "3": "Y upper, GN lower",
+      "4": "BL-SB upper, GR lower"
+    },
+    "C15": {
+      "1": "GN upper, Y lower",
+      "2": "GR upper, BL-SB lower",
+      "3": "number only",
+      "4": "number only"
+    },
+    "C113": {
+      "1": "BN both sides",
+      "2": "BL both sides"
+    },
+    "3/42-1": {
+      "unnumbered": "BL-SB to contact; other contact/body ground symbol not numbered"
+    },
+    "3/43": {
+      "unnumbered": [
+        "BL",
+        "BN"
+      ]
+    },
+    "8/1": {
+      "unnumbered": [
+        "Y",
+        "SB"
+      ]
+    }
+  },
+  "source_segments": [
+    {
+      "id": "S128-01",
+      "locator": "top right",
+      "paths": [
+        "1/1+ R→15/1; negative unnumbered ground",
+        "15/1→two R conductors→3/1:30 twice",
+        "3/1:15R BL-R→circled junction→11/12:1",
+        "11/12:4 BL-R→2/8:1/15"
+      ],
+      "limit": "F12 outlet4 explicit vs p68:3 and p102:2. Do not collapse socket ports or infer physical bus geometry/rating."
+    },
+    {
+      "id": "S128-02",
+      "locator": "central relay supply and request",
+      "paths": [
+        "2/8:1/15→BL→C166:2→C113:2→3/43 left contact",
+        "3/43 right contact→BN→C113:1→C166:1→2/8:4/86",
+        "2/8:8/85 BL-SB→C166:4→GR→C15:2→BL-SB→3/42-1→unnumbered ground"
+      ],
+      "limit": "3/43 request contact and 3/42-1 gear-related ground interlock distinguished; no internal latch timing, switch rating or measured contact matrix."
+    },
+    {
+      "id": "S128-03",
+      "locator": "relay output and solenoid",
+      "paths": [
+        "2/8:3/87 Y→C166:3→GN→C15:1→Y→8/1",
+        "8/1 other terminal SB→31/28"
+      ],
+      "limit": "Color changes at C166/C15 literal. 8/1 coil-like actuator; no current, polarity, pressure or mechanical engagement feedback inferred."
+    },
+    {
+      "id": "S128-04",
+      "locator": "indicator branch and optional dashed route",
+      "paths": [
+        "2/8:9/87b Y-GR→5/1 L:1→10/80→D:3 BN→31/31",
+        "2/8:9/87b Y-GR dashed→C2:25→C117:2 (outer continuation not shown)"
+      ],
+      "limit": "Output3 and9 depicted joined within relay at contact output; do not equate actual internal resistance or AW socket. C2:25 Y-GR distinct from LH A2 diagnostic color variants; unresolved profile/cavity conflict, no merge."
+    },
+    {
+      "id": "S128-05",
+      "locator": "relay and ground",
+      "paths": [
+        "2/8:2/31 SB→31/31→SB→31/10",
+        "5/1 D:3 BN→31/31"
+      ],
+      "limit": "Shared drawn ground strip but distinct conductors and unknown loaded impedance. 3/42-1 unnumbered ground and 8/1 31/28 kept separate."
+    },
+    {
+      "id": "S128-06",
+      "locator": "relay internal schematic",
+      "paths": [
+        "1/15 movable contact to paired 3/87 and9/87b output, open in overview",
+        "K control block connected to 85,86,31 and supply15; coil-like symbol and dashed mechanical link to contact",
+        "Additional vertical symbol on 87-to-31 internal branch retained without assigning device or conductivity"
+      ],
+      "limit": "Electronic relay abstraction not simple generic five-pin relay. Do not interpret apparent internal symbol as short or infer suppression/pin polarity, truth table beyond drawn states."
+    }
+  ],
+  "mode_illustrations": [
+    {
+      "id": "M128-1",
+      "caption": "Engaging overdrive, Gear lever in 4th gear",
+      "observations": "15R and F12 red; 3/43 and 3/42-1 drawn closed, relay contact closed; 3/87 and9/87b output routes red including dashed C2/C117; 8/1 energized depiction and 10/80 rays.",
+      "limit": "Document command/output indication not hydraulic engagement measurement."
+    },
+    {
+      "id": "M128-2",
+      "caption": "Downshift from 4th gear, overdrive disengages automatically",
+      "observations": "15R/F12 still red; 3/42-1 and3/43 drawn open; 85 line red, 86 return line not highlighted; relay output contact open, solenoid and lamp unhighlighted.",
+      "limit": "No sequence timing or open-switch terminal voltage inferred from coloring."
+    },
+    {
+      "id": "M128-3",
+      "caption": "Disengaging overdrive, gear lever in 4th gear",
+      "observations": "15R/F12 red, both switches drawn closed and request/interlock branches red; relay output contact open, 8/1 and10/80 not highlighted.",
+      "limit": "Same illustrated switch states as engagement but different relay output; state/history dependence at document level, not a complete measured latch state machine."
+    }
+  ],
+  "source_conflicts": [
+    {
+      "id": "P128-C01",
+      "finding": "C2:25 dashed Y-GR to C117:2 vs p11/p22/p24/p98/p99 LH A2 GN-W/GN-GR/GN-R variants. Keep M46 and engine diagnostic profile distinct; no C2:25 physical merge."
+    },
+    {
+      "id": "P128-C02",
+      "finding": "F12 outlet4 vs p68 outlet3 and p102 outlet2; p129 physical1/4 BL-R lookahead supports p128 only, not actual multi-port continuity."
+    },
+    {
+      "id": "P128-C03",
+      "finding": "2/8 M46 1/15,2/31,3/87,4/86,8/85,9/87b and cluster10/80 L:1 vs automatic profile not yet sequentially verified. p7 same component ID does not authorize interchange."
+    },
+    {
+      "id": "P128-C04",
+      "finding": "C166:3/4 M46 actuator/interlock vs AW p133 lookahead 3/4 start/shift-lock physical conflict; C166:5/6 AW start and7/8 reverse remain separately recorded. C15:1/2 M46 vs3/4 reversing; p129 physical Y/BL-SB C15 and C166 upper leads corroborate only selected side."
+    }
+  ],
+  "cross_references": [
+    {
+      "page": 7,
+      "finding": "Overdrive relay 2/8 identified; transmission-specific paths now available for M46 only."
+    },
+    {
+      "page": 5,
+      "finding": "F12 listed overdrive/reverse/other functions; separate load paths, no ratings inferred from p128."
+    },
+    {
+      "page": 11,
+      "finding": "C2:25 engine diagnostic variants, dashed M46 route not merged."
+    },
+    {
+      "page": 21,
+      "finding": "31/31 central strip to31/10; separate31/28 actuator ground and unnumbered interlock."
+    },
+    {
+      "page": 42,
+      "finding": "AW inhibitor C166:5/6 distinct from M46 pins1–4."
+    },
+    {
+      "page": 68,
+      "finding": "F12 port3 and C166:7/8 reverse switch vs M46 port4 and C166:1–4."
+    },
+    {
+      "page": 102,
+      "finding": "F12 apparent outlet2 and C15:3/4 reverse, preserve alternatives."
+    },
+    {
+      "page": 114,
+      "finding": "10/80 manual L:1 vs10/79 aut./gearshift indicator L:2; D:3 BN common reference drawn, not proven impedance."
+    },
+    {
+      "page": 129,
+      "finding": "Lookahead only: physical relay aliases incl9/87b, F12:1/4, C166:1 BN/2 BL/3 Y/4 BL-SB, C113:1 BN/2 BL, C15:1 Y/2 BL-SB, 3/42-1 BL-SB, 8/1 Y/SB and cluster L:1/D:3. Sequential audit pending."
+    }
+  ],
+  "diagnostic_implications": [
+    "M46 output command, switch request, 4th gear permissive, lamp and solenoid ground are separate diagnostic observations; actual overdrive engagement requires mechanical evidence. No direct AW application or stall causality.",
+    "Do not short C2:25, bridge F12 ports, force 85/86 or 87 output, or ground indicator/actuator lines. Verify fitted transmission, OEM part, ranges/transients, input impedance/leakage/capacitance, accuracy/bandwidth, unpowered/fault behavior, grounding/shield/USB isolation, FMEA, bench and vehicle before monitoring."
+  ],
+  "unresolved_items": [
+    "P128-D01: M46 2/8 electronic latch, output aliases, AW separation, installed relay and actual switching behavior.",
+    "P128-D02: F12:4 vs :3/:2 and actual fuse/socket feed topology, 15R supply and loaded drops.",
+    "P128-D03: C2:25/C117:2 dashed Y-GR vs LH A2 diagnostic profiles; exact option, pin and destination.",
+    "P128-D04: C166/C15/C113 side colors and transmission profile, 3/42-1 and3/43 contact/adjustment, actual fitment.",
+    "P128-D05: 10/80 and 8/1 command vs hydraulic engagement, separate ground paths and safe observer electrical design."
+  ],
+  "sequential_review_disposition": {
+    "base_commit": "71d182ecb1cb568237bc029431715f5a89d01067",
+    "canonical_ledger_changed": false,
+    "origin_pages_changed": false,
+    "original_python_128_check": "PENDING",
+    "ledger_blob": "4df564f342b1a992f7c6b690c8ebe08019930431",
+    "pending_candidate_ids": [
+      "P002-D01",
+      "P002-D03",
+      "P005-D01",
+      "P005-D02",
+      "P006-D01",
+      "P006-D03",
+      "P007-D01",
+      "P007-D02",
+      "P007-D06",
+      "P009-D05",
+      "P010-D01",
+      "P004-D06",
+      "P011-D01",
+      "P011-D02",
+      "P011-D03",
+      "P011-D04",
+      "P011-D05",
+      "P011-D06",
+      "P014-D02",
+      "P021-D01",
+      "P022-D04",
+      "P030-D04",
+      "P031-D01",
+      "P034-D06",
+      "P035-D02",
+      "P036-D03",
+      "P036-D04",
+      "P040-D01",
+      "P041-D01",
+      "P042-D01",
+      "P042-D02",
+      "P043-D01",
+      "P046-D05",
+      "P047-D01",
+      "P055-D01",
+      "P056-D03",
+      "P057-D01",
+      "P068-D01",
+      "P068-D02",
+      "P069-D01",
+      "P068-D04",
+      "P068-D05",
+      "P075-C-D01",
+      "P080-D01",
+      "P086-D02",
+      "P087-D02",
+      "P090-D01",
+      "P096-D02",
+      "P098-D02",
+      "P100-D03",
+      "P102-D03",
+      "P103-D02",
+      "P103-D03",
+      "P104-D03",
+      "P105-D01",
+      "P105-D02",
+      "P108-D03",
+      "P109-D02",
+      "P109-D03",
+      "P110-D03",
+      "P111-D03",
+      "P112-D03",
+      "P113-D03",
+      "P114-D01",
+      "P114-D02",
+      "P114-D03",
+      "P114-D04",
+      "P114-D05",
+      "P114-D06",
+      "P114-D07",
+      "P114-D08",
+      "P115-D01",
+      "P115-D02",
+      "P115-D03",
+      "P115-D05",
+      "P116-D02",
+      "P116-D04",
+      "P117-D02",
+      "P119-D02",
+      "P120-D02",
+      "P121-D02",
+      "P123-D01",
+      "P124-D02",
+      "P124-D03",
+      "P125-D02",
+      "P125-D03",
+      "P126-D01",
+      "P126-D04",
+      "P126-D05",
+      "P127-D03"
+    ]
+  }
+}
