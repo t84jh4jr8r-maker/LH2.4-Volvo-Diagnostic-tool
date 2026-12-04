@@ -1,0 +1,229 @@
+{
+  "schema_version": 2,
+  "record_id": "TP3904202-P150-R0",
+  "document": {
+    "id": "TP3904202",
+    "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
+    "printed_page": 150,
+    "pdf_page_1_based": 152
+  },
+  "runtime_changes": false,
+  "vehicle_connection_approved": false,
+  "next": {
+    "printed_page": 151
+  },
+  "status": {
+    "image": "CONFIRMED",
+    "scope": "HEATED_FRONT_SEATS_HIGH_OUTPUT",
+    "page_capture_closed": true,
+    "page_audit_complete": false,
+    "topology_approved": false,
+    "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
+    "audit_limit": "Source capture only; current-source review gate pending."
+  },
+  "topic": "Heated driver's/passenger's seat, high output",
+  "source_locator": "Original SHA-256 and 173 pages verified; printed150/PDF152/fitz151, full 3x, overlapping 5x upper/lower and 8x detailed element/relay crops.",
+  "source_condition": "Ignition and switches ON but current supply to seats broken by overheat protector.",
+  "components": [
+    "1/1",
+    "15/1",
+    "15/2",
+    "3/1",
+    "2/6",
+    "11/9",
+    "11/10",
+    "11/8",
+    "11/23",
+    "31/31",
+    "31/10",
+    "3/15",
+    "3/16",
+    "3/17",
+    "3/18",
+    "3/22",
+    "3/20",
+    "C9",
+    "3/28",
+    "3/29",
+    "C32",
+    "C31",
+    "4/1",
+    "4/2",
+    "C33",
+    "C34",
+    "C37",
+    "C36",
+    "9/5",
+    "9/6",
+    "9/3",
+    "9/4",
+    "31/9"
+  ],
+  "observations": [
+    {
+      "id": "P150-O01",
+      "finding": "Battery1/1 negative ground pictogram; positive R→15/1, two separate R→3/1:30 and R→15/2. Separate R from15/2 to relay2/6:1/30. No numbered rail ports, fitted lead count or conductor ratings."
+    },
+    {
+      "id": "P150-O02",
+      "finding": "3/1:15I BL-Y enters F10 lower1 and same-side F9 supply bus; opposite F9 upper4 BL-GN→2/6:4/85; coil opposite2/31 SB→31/31→31/10. 2/6:1/30 R,5/87 Y-R→F8 and3/87a R-SB→F23. Horizontal black contact stroke and common drawn output junction, both output traces highlighted. No standard SPDT assumption, actual contact state table or coil suppression polarity. F8 lower two branches to3/15–3/18,3/22 and3/20; no exact F8/F23 physical outlet number inferred."
+    },
+    {
+      "id": "P150-O03",
+      "finding": "F23 R-SB outgoing circled splice splits into C9:8 driver and9 passenger. Each switch3/28 or3/29 has + R-SB, S W-SB,31 SB and drawn closed +–S, lit lamp graphic between S and31; unnamed 3-way connector1 R-SB/2 W-SB/3 SB on each side. Retain distinct unnamed blocks. Both switches ON does not imply actual heater current."
+    },
+    {
+      "id": "P150-O04",
+      "finding": "Driver S W-SB→unnamed connector2→C32:1 W-SB on BOTH sides→4/1:4. Within4/1 top4 and2 drawn joined; temperature-dependent block °C between2 and1, mechanical linkage-like stroke toward open contact4–3. :1 SB→C33:2 and C32:2 return; :3 R→C33:1. Open contact drawn; red highlight stops before :3. No 7/43 discrete thermostat in this high-output profile. No exact internal electronics, actual sensing resistance, threshold or switching mechanism inferred."
+    },
+    {
+      "id": "P150-O05",
+      "finding": "Passenger analog: S W-SB→unnamed connector2→C31:1 W-SB both sides→4/2:4, internal2/4 drawn common, temperature block2–1, open4–3, :1 SB→C34:2 and C31:2, :3 R→C34:1. No 7/44 discrete thermostat depicted. Independent left/right protectors with both open in captioned state."
+    },
+    {
+      "id": "P150-O06",
+      "finding": "Driver C33:1 R feeds right common node between TWO distinct resistive strips in9/5. Upper strip left SB→C33:2 directly; lower strip left SB→C37:2→9/3→C37:1→C33:2. Thus document equivalent when4/1 contact closed is parallel branches [upper9/5 strip] and [lower9/5 strip series9/3], not p148 simple two-element series. C33:2 SB also joins4/1:1 and C32:2; no resistance, current, power or physical strip construction inferred."
+    },
+    {
+      "id": "P150-O07",
+      "finding": "Passenger C34:1 R→common right node of two9/6 strips. Upper strip left SB→C34:2; lower strip left SB→C36:2→9/4→C36:1→C34:2. C34:2 joins4/2:1 and C31:2. Separate parallel-branch profile, not actual physical fitment or measured continuity."
+    },
+    {
+      "id": "P150-O08",
+      "finding": "Both switch31 SB via unnamed connector3 and both C32/C31:2 returns meet one circled splice SB→31/9. Other wire crossings lack junction; no electrical merge. Separate relay31/31→31/10. No C9:10 ground shown. 31/9 branch common in source only; no loaded impedance or common lead with other functions."
+    },
+    {
+      "id": "P150-O09",
+      "finding": "Caption explicitly states switches ON but overheat protectors interrupt seat current; open4/1 and4/2 agree with graphic. Normal-output p148 +14/+26 thresholds NOT printed here, do not import them. Red trace is schematic condition, not measured voltage; not enough to establish absence of all current at protector control circuit, fault or backfeed."
+    }
+  ],
+  "terminal_labels": {
+    "3/1": {
+      "30": [
+        "R",
+        "R"
+      ],
+      "15I": "BL-Y"
+    },
+    "2/6": {
+      "1": "30 R",
+      "2": "31 SB",
+      "3": "87a R-SB",
+      "4": "85 BL-GN",
+      "5": "87 Y-R"
+    },
+    "C9": {
+      "8": "R-SB",
+      "9": "R-SB"
+    },
+    "3/28": {
+      "31": "SB",
+      "+": "R-SB",
+      "S": "W-SB"
+    },
+    "3/29": {
+      "31": "SB",
+      "+": "R-SB",
+      "S": "W-SB"
+    },
+    "unnamed_driver_switch_connector": {
+      "1": "R-SB",
+      "2": "W-SB",
+      "3": "SB"
+    },
+    "unnamed_passenger_switch_connector": {
+      "1": "R-SB",
+      "2": "W-SB",
+      "3": "SB"
+    },
+    "C32": {
+      "1": "W-SB",
+      "2": "SB"
+    },
+    "C31": {
+      "1": "W-SB",
+      "2": "SB"
+    },
+    "4/1": {
+      "1": "SB",
+      "2": "internal temperature block feed, joined4",
+      "3": "R",
+      "4": "W-SB"
+    },
+    "4/2": {
+      "1": "SB",
+      "2": "internal temperature block feed, joined4",
+      "3": "R",
+      "4": "W-SB"
+    },
+    "C33": {
+      "1": "R",
+      "2": "SB"
+    },
+    "C34": {
+      "1": "R",
+      "2": "SB"
+    },
+    "C37": {
+      "1": "SB",
+      "2": "SB"
+    },
+    "C36": {
+      "1": "SB",
+      "2": "SB"
+    }
+  },
+  "conditional_document_model": {
+    "profile": "high output only",
+    "driver": "R_upper9/5 || (R_lower9/5 + R_9/3)",
+    "passenger": "R_upper9/6 || (R_lower9/6 + R_9/4)",
+    "condition": "protector load contact 4–3 closed; source shows open",
+    "numeric_values": "UNVERIFIED",
+    "runtime_enabled": false
+  },
+  "source_conflicts": [
+    {
+      "id": "P150-C01",
+      "finding": "2/6 4/85 BL-GN and2/31 SB again agrees p148 and p149 wire list, contradicts p4/p136 2/86 BL-GN and4/85 SB. Preserve page-local alternatives; no global physical mapping."
+    },
+    {
+      "id": "P150-C02",
+      "finding": "Normal p148 and high-output p150 reuse C31/C32/C33/C34/C36/C37 and element IDs but load topology, controller IDs and colors differ. p148 C31/C32:1 W-SB→SB; p150 W-SB both sides. p148 C33/C34 both SB; p150:1 R and:2 SB with extra branches. Keep distinct equipment profiles; p149 normal-output physical locator cannot establish high-output installed assembly."
+    }
+  ],
+  "cross_references": [
+    {
+      "page": 4,
+      "finding": "F23 nominal25 A listed; 2/6 coil mapping conflict retained; no numeric rating in p150."
+    },
+    {
+      "page": 19,
+      "finding": "C9:8/9 R-SB matches; no radio/illumination/belt/parking-brake pins."
+    },
+    {
+      "page": 21,
+      "finding": "31/9 seat return and separate31/10 bypass relay return agree allocation; no measured shared impedance."
+    },
+    {
+      "page": 136,
+      "finding": "F8 window and F23 seat branches, F9/F10 feed consistent; 2/6 coil mapping conflict."
+    },
+    {
+      "page": 148,
+      "finding": "Common upstream, distinct high-output 4/1,4/2 instead of7/43,7/44; two strips plus additional element in parallel/series topology, color transition differences and separate profile. No transfer of normal thermostat values."
+    },
+    {
+      "page": 149,
+      "finding": "2/6 wire list supports p150; normal-output selected C31/C32 and element connector color differs downstream; high-output physical p151 pending."
+    }
+  ],
+  "diagnostic_implications": [
+    "Distinguish commanded switch lamp from protector cutout and heater current; both seat load paths off in documented state even when both switches ON.",
+    "High-output profile load fault isolation requires independent branch resistances; cannot reuse normal-output series model or infer power from label high output.",
+    "No input channel safety, real operating voltage/current, transient, resistance or actual installed equipment verified."
+  ],
+  "unresolved_items": [
+    "P150-D01 2/6 conflicting coil profiles, actual relay and socket taps, timing, suppression, ratings and fitted common supply/return; p151 and future evidence.",
+    "P150-D02 high-output4/1/4/2 actual thresholds, internal protection/control, terminal2 interpretation, element branches and resistances/current, C31/C32/C33/C34/C36/C37 color/face and profile fitment; p151 and independent testing."
+  ]
+}
