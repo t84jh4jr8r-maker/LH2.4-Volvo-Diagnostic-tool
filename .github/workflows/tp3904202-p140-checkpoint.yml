@@ -11,12 +11,13 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: bd1b8767c9dd85015868bbcc1519b5844d070d0b
+          ref: 0a7f9262d3bc40c4ac58deaf67aeb87b540ddece
           fetch-depth: 0
       - run: |
-          test "$(git rev-parse HEAD)" = bd1b8767c9dd85015868bbcc1519b5844d070d0b
+          test "$(git rev-parse HEAD)" = 0a7f9262d3bc40c4ac58deaf67aeb87b540ddece
           test "$(git rev-parse HEAD:research/tp3904202/review_gate.py)" = bd6662a6b9981314161321bb96382b3c562e2af2
           test "$(git rev-parse HEAD:research/tp3904202/deferred_review.json)" = be60c5bcf27cfb881262af35f666d5353d281098
+          test "$(git rev-parse HEAD:research/tp3904202/pages/p140.json)" = 2b0677e566465aa0a93257aeabe5e54a20773685
           python research/tp3904202/review_gate.py --self-test
           python research/tp3904202/review_gate.py 139 --check
           python research/tp3904202/review_gate.py 140 --check
