@@ -1,0 +1,33 @@
+name: TP3904202 p138 checkpoint
+on:
+  push:
+    branches: [research/tp3904202-page-audit]
+    paths: ['.github/workflows/tp3904202-p138-checkpoint.yml']
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 092393cfd85c1bfe6c970bf7c65e500afa4ee0
+      - run: |
+          git rev-parse HEAD
+          git rev-parse HEAD:research/tp3904202/review_gate.py
+          git rev-parse HEAD:research/tp3904202/deferred_review.json
+          python research/tp3904202/review_gate.py --self-test
+          python research/tp3904202/review_gate.py 137 --check
+          python research/tp3904202/review_gate.py 138 > p138_queue.json
+          python - <<'PY'
+          import json,pathlib
+          root=pathlib.Path('research/tp3904202')
+          q=json.loads(pathlib.Path('p138_queue.json').read_text())['pending_reviews']
+          print('P138_PENDING',len(q))
+          print('MISSING',sorted(set(range(1,139))-{int(p.stem[1:]) for p in (root/'pages').glob('p*.json')}))
+          for e in q: print(e['id'],e['issue'])
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: p138-review-queue
+          path: p138_queue.json
