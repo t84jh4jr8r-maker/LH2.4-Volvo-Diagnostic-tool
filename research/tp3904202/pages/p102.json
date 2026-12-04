@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "record_id": "TP3904202-P102-R6",
+  "record_id": "TP3904202-P102-R7",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -357,6 +357,14 @@
       "outcome": "CONFLICT",
       "finding": "Explicit contradictory supply source: p102 F3 lower3 through C1:25 W-SB to D5:9, p120 F5 through C1:29 GN-R and C98:1 W-SB branch to same D5:9 label. Do not combine F3/F5 or bridge; actual profile, current and isolation remain unresolved.",
       "evidence_locator": "printed p120 S120-06; P120-C01"
+    },
+    {
+      "id": "P102-D02",
+      "source_page": 124,
+      "source_revision": "TP3904202-P124-R0",
+      "outcome": "CONFLICT",
+      "finding": "D5:9 W-SB branches from C98:1 via F5/C1:29 GN-R, with explicit *** not for USA/CDN. p102 F3/C1:25 source remains contradictory; market boundary does not resolve supply or permit bridging.",
+      "evidence_locator": "printed p124 S124-07"
     }
   ],
   "deferred_reaudit_prior_summary": {
