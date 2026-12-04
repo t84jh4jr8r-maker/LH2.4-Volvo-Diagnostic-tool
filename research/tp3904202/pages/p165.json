@@ -19,7 +19,7 @@
     "page_audit_complete": false,
     "topology_approved": false,
     "target": "SRS_ELECTRICAL_OBSERVATION_EXCLUDED",
-    "audit_limit": "Physical illustrations captured; mandatory ledger/origin reviews and original Python verification pending. No SRS electrical connection or deployment graph."
+    "audit_limit": "Original panels captured, 140 candidate reviews prepared and 50 origin pages committed; canonical ledger and Python gate pending due to transport errors. No SRS electrical connection or deployment graph."
   },
   "topic": "SRS Supplemental Restraint System (airbag) physical illustrations",
   "source_locator": "Original PDF SHA256 verified, 33042916 bytes, 173 pages; printed165/PDF167/fitz166, 596x842pt; full 3x and overlapping top/bottom 5x crops directly inspected.",
@@ -168,14 +168,14 @@
     "Korean official-import MCC baseline unchanged; no inference of installed restraint market or variant."
   ],
   "unresolved_items": [
-    "Candidate new ledger item: 11/41 physical identity vs simplified p164 schematic; exact cluster trace/fuse rating not established.",
-    "Candidate new ledger item: F15/F16 physical label color versus upstream port1 bridge; actual side, protection and continuity unknown."
+    "P165-D01 Preserve p165 explicit 11/41 physical label vs simplified p164 and p114 reference. No exact internal fuse path, rating, fitted cluster hardware or direct SRS access; optical stock warning only.",
+    "P165-D02 Retain physical color labels and supply-side bridge independently; no numbered socket side, protection, amperage or complete branch count. Shared non-SRS circuit evidence only; no restraint probing or connection."
   ],
   "sequential_review_disposition": {
     "base_commit": "c37507558ccd49a66a378970e7b54a4e99d439dd",
-    "status": "REVIEW_DECISIONS_PREPARED_ORIGIN_LEDGER_PENDING",
+    "status": "ORIGINS_COMMITTED_LEDGER_PENDING_TRANSPORT_ERROR",
     "canonical_ledger_changed": false,
-    "origin_pages_changed": false,
+    "origin_pages_changed": true,
     "review_decisions": [
       {
         "id": "P002-D03",
@@ -1213,6 +1213,79 @@
       162,
       163,
       164
-    ]
+    ],
+    "origin_review_commits": [
+      "4e93acdbb180b1c923d69b29d53e93b5ababd48b",
+      "e431d282245d06091fe9567cfadec0af9eb45b89",
+      "9ecdfd35477275d39cc51b14e834118017dd9d43",
+      "af3ed14069f1f36be4464219de319d5b9725ff30",
+      "887c538d1d7607db426b5ffd88dd7d9a55935d03"
+    ],
+    "proposed_new_ledger_entries": [
+      {
+        "id": "P165-D01",
+        "origin_page": 165,
+        "issue": "Cluster internal 11/41 physical identification vs simplified SRS schematic",
+        "trigger_pages": [
+          166,
+          167,
+          168,
+          169,
+          170,
+          171
+        ],
+        "external_triggers": [
+          "OEM_SPEC",
+          "PART_NUMBER",
+          "BENCH",
+          "VEHICLE",
+          "FINAL_TOPOLOGY"
+        ],
+        "watch_terms": [
+          "11/41",
+          "5/1",
+          "10/77",
+          "4/5"
+        ],
+        "requirement": "Preserve p165 explicit 11/41 physical label vs simplified p164 and p114 reference. No exact internal fuse path, rating, fitted cluster hardware or direct SRS access; optical stock warning only.",
+        "status": "PARTIAL",
+        "reviews": []
+      },
+      {
+        "id": "P165-D02",
+        "origin_page": 165,
+        "issue": "Physical 11/15 Y and 11/16 SB labels vs p164 supply-side bridge",
+        "trigger_pages": [
+          166,
+          167,
+          168,
+          169,
+          170,
+          171
+        ],
+        "external_triggers": [
+          "OEM_SPEC",
+          "PART_NUMBER",
+          "BENCH",
+          "VEHICLE",
+          "FINAL_TOPOLOGY"
+        ],
+        "watch_terms": [
+          "11/15",
+          "11/16",
+          "15/1",
+          "3/1"
+        ],
+        "requirement": "Retain physical color labels and supply-side bridge independently; no numbered socket side, protection, amperage or complete branch count. Shared non-SRS circuit evidence only; no restraint probing or connection.",
+        "status": "PARTIAL",
+        "reviews": []
+      }
+    ],
+    "expected_base_ledger_blob": "c0f6afee87668af26dc457b088338fbcaa13fe82",
+    "expected_base_ledger_entries": 460,
+    "expected_base_ledger_reviews": 11430,
+    "expected_after_ledger_entries": 462,
+    "expected_after_ledger_reviews": 11570,
+    "transport_note": "Direct create_tree/update_file/create_blob all failed with h2 body read error for 5.30 MB ledger; no canonical ledger update claimed. A separately scoped one-time append transaction can reconstruct exact approved decisions from this checkpoint without changing gate/schema or original records."
   }
 }
