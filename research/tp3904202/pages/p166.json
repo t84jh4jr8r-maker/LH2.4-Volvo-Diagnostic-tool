@@ -1,0 +1,170 @@
+{
+  "schema_version": 2,
+  "record_id": "TP3904202-P166-R0",
+  "document": {
+    "id": "TP3904202",
+    "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
+    "printed_page": 166,
+    "pdf_page_1_based": 168
+  },
+  "runtime_changes": false,
+  "vehicle_connection_approved": false,
+  "next": {
+    "printed_page": 167
+  },
+  "status": {
+    "image": "CONFIRMED",
+    "scope": "USA_CANADA_SRS_COMPARISON_ONLY_SHARED_NON_SRS_EVIDENCE",
+    "page_capture_closed": true,
+    "page_audit_complete": false,
+    "topology_approved": false,
+    "target": "SRS_ELECTRICAL_OBSERVATION_EXCLUDED",
+    "audit_limit": "Original images inspected; mandatory reviews and Python gate pending."
+  },
+  "topic": "SRS Supplemental Restraint System (airbag) USA, Canada",
+  "source_locator": "Original 33042916-byte, 173-page PDF SHA256 verified; printed166/PDF168/fitz167, 596x842pt; full 3x and overlapping 5x top/bottom rendered and inspected. Compared p164 general-market drawing directly.",
+  "components": [
+    "1/1",
+    "15/1",
+    "3/1",
+    "11/15",
+    "11/16",
+    "5/1",
+    "4/5",
+    "10/77",
+    "31/31",
+    "31/10",
+    "6/26",
+    "C2",
+    "C51",
+    "17/11",
+    "4/9",
+    "C11",
+    "C91",
+    "C92",
+    "C121",
+    "C151",
+    "8/30",
+    "8/34",
+    "8/33",
+    "8/31"
+  ],
+  "functional_groups": [
+    {
+      "id": "P166-01",
+      "finding": "Upper-right supply: battery 1/1 negative ground symbol, two R positive leads to 15/1 and two R from 15/1 to separate 3/1:30 positions. X SB and 15R BL-R separate; crossing without junction dot. Matches p164 selected schematic; no switch-state matrix, contact resistance, gauge or measured voltage."
+    },
+    {
+      "id": "P166-02",
+      "finding": "11/16 and 11/15 upstream ports both marked 1, joined by depicted bridge fed by X SB. Dedicated SRS branch leaves this depicted supply-side bridge; not a depicted fused outlet. No actual fuse rating/protection or safe SRS test point inferred. Same selected upstream drawing as p164."
+    },
+    {
+      "id": "P166-03",
+      "finding": "Cluster 5/1 D:4 BL-R supply and D:3 BN return to 31/31 then 31/10 SB; 4/5 HIC and 10/77 SRS symbol shown. Dedicated B:12 BN-SB SRS interface excluded from electrical logger. 11/41 is not separately depicted here; p165/p114 show it. No internal trace, lamp-check logic or fitment inferred."
+    },
+    {
+      "id": "P166-04",
+      "finding": "6/26 D+ R selected shared path via C51:4 and C2:22, splice symbol at dedicated SRS branch; no 5/1 C:16 continuation drawn on this sheet. Corroborates p164 shared path, not p41 alternator label conflict or actual D+ electrical characteristics. No logger use of restraint-side branch."
+    },
+    {
+      "id": "P166-05",
+      "finding": "17/11 B diagnostic housing and C2 appear in dedicated restraint diagnostic route; market drawing is not proof of general LH/EZK diagnostic protocol or installed sockets. No SRS-specific electrical access or protocol work."
+    },
+    {
+      "id": "P166-06",
+      "finding": "4/9 restraint module terminal assignments visibly differ from p164 on multiple connections even though the same component and harness identifiers occur. Do not merge general and USA/Canada SRS pin maps or infer actual Korean SRS fitment. C11, C91, C92, C121, C151 and 8/30,8/34,8/33,8/31 retained solely as excluded source index labels. Separate module ground symbol does not identify 31/10 or another numbered ground. No deployment topology, pin-to-initiator mapping, testing or simulation transcribed."
+    }
+  ],
+  "terminal_labels": {
+    "3/1": {
+      "30": [
+        "R",
+        "R"
+      ],
+      "X": "SB",
+      "15R": "BL-R"
+    },
+    "11/15": "upstream1",
+    "11/16": "upstream1",
+    "5/1": {
+      "D:4": "BL-R",
+      "D:3": "BN",
+      "B:12": "BN-SB SRS EXCLUDED"
+    },
+    "C2": {
+      "22": "R D+ shared reference"
+    },
+    "C51": {
+      "4": "R D+ shared reference"
+    },
+    "31/31": "BN from cluster D:3; SB toward31/10"
+  },
+  "market_exclusions": [
+    {
+      "profile": "USA/Canada",
+      "decision": "COMPARISON_ONLY_SRS_ELECTRICAL_EXCLUDED",
+      "basis": "Explicit p166 heading; p164 general SRS diagram differs in module terminal assignments. Korean headlamp/MCC owner evidence is not proof of SRS market variant. Actual module part number and vehicle-specific restraint architecture unverified."
+    }
+  ],
+  "source_conflicts": [
+    {
+      "id": "P166-C01",
+      "finding": "p164 and p166 use same 4/9 identifier but differing terminal assignments. Preserve separate market profiles; not a source contradiction to be reconciled into one graph."
+    },
+    {
+      "id": "P166-C02",
+      "finding": "p166 simplified HIC/10/77 drawing omits separate 11/41 as p164 does; p165 and p114 explicitly identify 11/41. Diagram granularity does not prove fuse absent or bypassed."
+    },
+    {
+      "id": "P166-C03",
+      "finding": "F15/F16 upper1 bridge shown; not evidence of protected load tap; p165 physical Y/SB marking does not identify socket side."
+    }
+  ],
+  "excluded_endpoints": [
+    {
+      "endpoint": "SRS 4/9, 4/5 SRS branch, 10/77 electrical interface, 17/11 B SRS branch, C11, C91, C92, C121, C151, 8/30, 8/34, 8/33, 8/31",
+      "status": "SAFETY_REFERENCE_ONLY_NO_CONNECTION",
+      "note": "No direct restraint monitoring, probing, energizing, continuity/resistance testing, bypass, simulation or protocol access; optical stock warning only. Refer restraint service to qualified OEM procedures."
+    }
+  ],
+  "cross_references": [
+    {
+      "page": 164,
+      "finding": "Shared supply/cluster return/D+ schematic matches; 4/9 terminal assignments differ by profile."
+    },
+    {
+      "page": 165,
+      "finding": "Physical labels, 11/41 identity and F15/F16 illustrations; USA/Canada physical page not yet reviewed."
+    },
+    {
+      "page": 114,
+      "finding": "11/41 and cluster HIC/10/77 reference; no internal trace confirmation."
+    },
+    {
+      "page": 40,
+      "finding": "C51:4/C2:22 R D+ corroboration only."
+    },
+    {
+      "page": 21,
+      "finding": "31/31/31/10 shared cluster ground family."
+    },
+    {
+      "page": 6,
+      "finding": "X and 15R distinct."
+    }
+  ],
+  "diagnostic_implications": [
+    "No SRS electrical logger channel in any market. Only independently validated non-SRS common source locations may be considered.",
+    "No Korean SRS fitment inferred from headlamp or MCC owner market baseline; no ECU, runtime, FMEA, bench or vehicle approval."
+  ],
+  "unresolved_items": [
+    "P166-D01 SRS module market-profile identity and differing terminal assignment; maintain safety exclusion, actual part number unverified.",
+    "P166-D02 Shared non-SRS supply/return/D+ reference; no actual electrical rating, protected socket or internal PCB path established."
+  ],
+  "sequential_review_disposition": {
+    "base_commit": "9fe349d126e6b0a7f520b9555d1e2e840858495d",
+    "status": "PENDING_MANDATORY_REVIEW",
+    "canonical_ledger_changed": false,
+    "origin_pages_changed": false
+  }
+}
