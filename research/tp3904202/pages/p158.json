@@ -450,8 +450,1257 @@
   ],
   "sequential_review_disposition": {
     "base_commit": "f43a952997e43259e9fa46bd47ce622ad27eca8c",
-    "status": "PENDING_ORIGIN_REVIEW_AND_PYTHON_GATE",
+    "status": "REVIEW_DECISIONS_PREPARED_ORIGINS_PENDING",
     "canonical_ledger_changed": false,
-    "origin_pages_changed": false
+    "origin_pages_changed": false,
+    "review_decisions": [
+      {
+        "id": "P001-D02",
+        "origin_page": 1,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01/O02/O04/C01/C04",
+        "rationale": "MCC profile 4/40, F16 upper1/lower2 X SB, C19:1 and split C1/A12 protected feed; distinct from standard heater4/43. No fitted fuse rating, current, option identification or simultaneous installation proof."
+      },
+      {
+        "id": "P002-D01",
+        "origin_page": 2,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01–10",
+        "rationale": "Red highlighted operating condition and wiring topology only, no numeric levels, transients or safe loading."
+      },
+      {
+        "id": "P002-D03",
+        "origin_page": 2,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01–10",
+        "rationale": "31/10 and D+ C51:4 only in relevant areas; no engine shield, EZK20/C132, C1:24 or31/6 conductor evidence."
+      },
+      {
+        "id": "P004-D04",
+        "origin_page": 4,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01–10",
+        "rationale": "MCC function diagram depicts blower, servo, pressure/clutch, D+, LH14/LH15 and illumination; no issue-specific new evidence for 2/6 actual continuity and transients. Previous status and required verification retained."
+      },
+      {
+        "id": "P005-D01",
+        "origin_page": 5,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01/O02/O04/C01/C04",
+        "rationale": "MCC profile 4/40, F16 upper1/lower2 X SB, C19:1 and split C1/A12 protected feed; distinct from standard heater4/43. No fitted fuse rating, current, option identification or simultaneous installation proof."
+      },
+      {
+        "id": "P005-D02",
+        "origin_page": 5,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01/O02/O04/C01/C04",
+        "rationale": "MCC profile 4/40, F16 upper1/lower2 X SB, C19:1 and split C1/A12 protected feed; distinct from standard heater4/43. No fitted fuse rating, current, option identification or simultaneous installation proof."
+      },
+      {
+        "id": "P006-D01",
+        "origin_page": 6,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01",
+        "rationale": "3/1 two30 R and X SB→F16 upper1/lower2. 15I label only; no key-state/contact resistance, crank transients or other switched path."
+      },
+      {
+        "id": "P006-D03",
+        "origin_page": 6,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01–10",
+        "rationale": "MCC function diagram depicts blower, servo, pressure/clutch, D+, LH14/LH15 and illumination; no issue-specific new evidence for Installed equipment and orientation. Previous status and required verification retained."
+      },
+      {
+        "id": "P007-D01",
+        "origin_page": 7,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01–10",
+        "rationale": "MCC function diagram depicts blower, servo, pressure/clutch, D+, LH14/LH15 and illumination; no issue-specific new evidence for Installed relay part numbers and socket pins. Previous status and required verification retained."
+      },
+      {
+        "id": "P008-D02",
+        "origin_page": 8,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O04/O06–09/C02",
+        "rationale": "Shared connector evidence specifically C51:4/C2:22 D+ and C3:21/D1:2 LH15, C54:2 and raw C154 diagonal3/1 pressure paths, C163/C161 alternatives. Only relevant connector paths corroborated; no physical mating view, actual continuity, gauge, shield or installed profile."
+      },
+      {
+        "id": "P009-D05",
+        "origin_page": 9,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01–10",
+        "rationale": "31/10 and D+ C51:4 only in relevant areas; no engine shield, EZK20/C132, C1:24 or31/6 conductor evidence."
+      },
+      {
+        "id": "P009-D06",
+        "origin_page": 9,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01–10",
+        "rationale": "MCC function diagram depicts blower, servo, pressure/clutch, D+, LH14/LH15 and illumination; no issue-specific new evidence for C1 rear heater/window load pins 10,50,51,53. Previous status and required verification retained."
+      },
+      {
+        "id": "P010-D01",
+        "origin_page": 10,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O04/O06–09/C02",
+        "rationale": "Shared connector evidence specifically C51:4/C2:22 D+ and C3:21/D1:2 LH15, C54:2 and raw C154 diagonal3/1 pressure paths, C163/C161 alternatives. Only relevant connector paths corroborated; no physical mating view, actual continuity, gauge, shield or installed profile."
+      },
+      {
+        "id": "P004-D06",
+        "origin_page": 4,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01–10",
+        "rationale": "Only issue-specific connector paths on this sheet are D+ C51:4/C2:22 and LH15 C3:21; no relevant other cavity or original circuit evidence for C2:10 and C3:7 branch selection."
+      },
+      {
+        "id": "P011-D01",
+        "origin_page": 11,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01–10",
+        "rationale": "Only issue-specific connector paths on this sheet are D+ C51:4/C2:22 and LH15 C3:21; no relevant other cavity or original circuit evidence for EZK C2 pin 9 second BN marking and pin 25 color variants."
+      },
+      {
+        "id": "P011-D02",
+        "origin_page": 11,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01–10",
+        "rationale": "Only issue-specific connector paths on this sheet are D+ C51:4/C2:22 and LH15 C3:21; no relevant other cavity or original circuit evidence for C2 pins 20/21 temperature sensor identity."
+      },
+      {
+        "id": "P011-D03",
+        "origin_page": 11,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O06",
+        "rationale": "D+ R→C51:4→C2:22→junction to cluster C16 and D1:4→MCC A8. Corroborates p14/p40 generator D+ route and adds MCC branch; no proof of p41 color dispute, alternator terminal geometry, starter/ignition amplifier paths or measured charging state."
+      },
+      {
+        "id": "P011-D04",
+        "origin_page": 11,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01–10",
+        "rationale": "Only issue-specific connector paths on this sheet are D+ C51:4/C2:22 and LH15 C3:21; no relevant other cavity or original circuit evidence for C2 OBD A/B and ICM links."
+      },
+      {
+        "id": "P011-D05",
+        "origin_page": 11,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01–10",
+        "rationale": "Only issue-specific connector paths on this sheet are D+ C51:4/C2:22 and LH15 C3:21; no relevant other cavity or original circuit evidence for C2 pins 32/33 turbo/other branch and fitted options."
+      },
+      {
+        "id": "P011-D06",
+        "origin_page": 11,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O04/O06–09/C02",
+        "rationale": "Shared connector evidence specifically C51:4/C2:22 D+ and C3:21/D1:2 LH15, C54:2 and raw C154 diagonal3/1 pressure paths, C163/C161 alternatives. Only relevant connector paths corroborated; no physical mating view, actual continuity, gauge, shield or installed profile."
+      },
+      {
+        "id": "P012-D01",
+        "origin_page": 12,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01–10",
+        "rationale": "Only issue-specific connector paths on this sheet are D+ C51:4/C2:22 and LH15 C3:21; no relevant other cavity or original circuit evidence for C3:7 and C3:9 apparent RSR terminal 2 overlap; identify target topology."
+      },
+      {
+        "id": "P012-D02",
+        "origin_page": 12,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01–10",
+        "rationale": "Only issue-specific connector paths on this sheet are D+ C51:4/C2:22 and LH15 C3:21; no relevant other cavity or original circuit evidence for C3:6 and C3:24 LH12 diagnostic path vs coil15; C3:5/7 LH30 engine variant."
+      },
+      {
+        "id": "P012-D03",
+        "origin_page": 12,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01–10",
+        "rationale": "Only issue-specific connector paths on this sheet are D+ C51:4/C2:22 and LH15 C3:21; no relevant other cavity or original circuit evidence for C3 pins 12 and 30 multiple wire color labels; national/engine conditions at 15/17."
+      },
+      {
+        "id": "P012-D04",
+        "origin_page": 12,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O04/O06–09/C02",
+        "rationale": "Shared connector evidence specifically C51:4/C2:22 D+ and C3:21/D1:2 LH15, C54:2 and raw C154 diagonal3/1 pressure paths, C163/C161 alternatives. Only relevant connector paths corroborated; no physical mating view, actual continuity, gauge, shield or installed profile."
+      },
+      {
+        "id": "P012-D05",
+        "origin_page": 12,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01–10",
+        "rationale": "Only issue-specific connector paths on this sheet are D+ C51:4/C2:22 and LH15 C3:21; no relevant other cavity or original circuit evidence for C3 LH endpoints, IAC, MAF and HO2S heater shared context."
+      },
+      {
+        "id": "P014-D01",
+        "origin_page": 14,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01–10",
+        "rationale": "Only issue-specific connector paths on this sheet are D+ C51:4/C2:22 and LH15 C3:21; no relevant other cavity or original circuit evidence for C51 ECT :1/:8 versus fuel/ignition :7; sensor identity and endpoints."
+      },
+      {
+        "id": "P014-D02",
+        "origin_page": 14,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01–10",
+        "rationale": "31/10 and D+ C51:4 only in relevant areas; no engine shield, EZK20/C132, C1:24 or31/6 conductor evidence."
+      },
+      {
+        "id": "P014-D06",
+        "origin_page": 14,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O04/O06–09/C02",
+        "rationale": "Shared connector evidence specifically C51:4/C2:22 D+ and C3:21/D1:2 LH15, C54:2 and raw C154 diagonal3/1 pressure paths, C163/C161 alternatives. Only relevant connector paths corroborated; no physical mating view, actual continuity, gauge, shield or installed profile."
+      },
+      {
+        "id": "P016-D01",
+        "origin_page": 16,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O08/O09",
+        "rationale": "C54:2 GN-R / GN-R(GN-SB) A/C clutch branch to common pressure/ECU node, plus C163 alternative. No C55/IAC/TPS/MAF terminal or turbo accessory fitment evidence; preserve NA/turbo options."
+      },
+      {
+        "id": "P016-D02",
+        "origin_page": 16,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O08/O09/C02/C03",
+        "rationale": "7/41 high-pressure A/C, 7/53 low-pressure A/C and clutch8/3 connected via C161/C163 and raw diagonal C154 3/1, LH14 GN-R; distinguish from cooling fan7/38,7/40 and LH10/11 C154:1/2. Preserve apparent dashed direct routes/alternatives, no terminal renumbering, pressure thresholds, polarity or physical fitment."
+      },
+      {
+        "id": "P017-D01",
+        "origin_page": 17,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O08/O09",
+        "rationale": "C54:2 GN-R / GN-R(GN-SB) A/C clutch branch to common pressure/ECU node, plus C163 alternative. No C55/IAC/TPS/MAF terminal or turbo accessory fitment evidence; preserve NA/turbo options."
+      },
+      {
+        "id": "P017-D02",
+        "origin_page": 17,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O08/O09/C02/C03",
+        "rationale": "7/41 high-pressure A/C, 7/53 low-pressure A/C and clutch8/3 connected via C161/C163 and raw diagonal C154 3/1, LH14 GN-R; distinguish from cooling fan7/38,7/40 and LH10/11 C154:1/2. Preserve apparent dashed direct routes/alternatives, no terminal renumbering, pressure thresholds, polarity or physical fitment."
+      },
+      {
+        "id": "P017-D03",
+        "origin_page": 17,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O04/O06–09/C02",
+        "rationale": "Shared connector evidence specifically C51:4/C2:22 D+ and C3:21/D1:2 LH15, C54:2 and raw C154 diagonal3/1 pressure paths, C163/C161 alternatives. Only relevant connector paths corroborated; no physical mating view, actual continuity, gauge, shield or installed profile."
+      },
+      {
+        "id": "P021-D01",
+        "origin_page": 21,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O04/C04",
+        "rationale": "6/28 return SB→unnamed connector1 W-SB→marked ground junction to31/10 and resistor M1, G1→MCC A1. Corroborates named shared return allocation, no physical common lead with LH pump or lighting and no loaded impedance/causal disturbance."
+      },
+      {
+        "id": "P022-D01",
+        "origin_page": 22,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O07–09/C02/C03",
+        "rationale": "MCC p158 continues LH14 pressure/clutch node and LH15 C3:21/D1:2→A9, supporting discrete offpage edges; does not constitute independent exhaustive p22/p24 segment audit or executable approved topology."
+      },
+      {
+        "id": "P022-D05",
+        "origin_page": 22,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O07/C03",
+        "rationale": "Exact MCC offpage path LH4/23:15 dashed GN-Y→C3:21→D1:2→solid GN-Y→4/40 A9 confirmed in drawing; ECC alternative4/6:23 remains separate. Actual profile, direction, waveform and electrical limits unresolved."
+      },
+      {
+        "id": "P022-D07",
+        "origin_page": 22,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O08/O09/C02/C03",
+        "rationale": "7/41 high-pressure A/C, 7/53 low-pressure A/C and clutch8/3 connected via C161/C163 and raw diagonal C154 3/1, LH14 GN-R; distinguish from cooling fan7/38,7/40 and LH10/11 C154:1/2. Preserve apparent dashed direct routes/alternatives, no terminal renumbering, pressure thresholds, polarity or physical fitment."
+      },
+      {
+        "id": "P022-D08",
+        "origin_page": 22,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O06–10/C03",
+        "rationale": "MCC A9 direct endpoint of LH15, separate LH14 pressure/clutch node, D+ A8 and cluster rheostat endpoints now visible; no LH/EZK signal protocol, semantics, measured levels or safe connection inferred."
+      },
+      {
+        "id": "P023-D01",
+        "origin_page": 23,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01–10",
+        "rationale": "MCC explicitly draws LH4/23 and separate excluded Regina4/25 alternative; does not resolve p23 printed heading/illustration conflict."
+      },
+      {
+        "id": "P024-D01",
+        "origin_page": 24,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O07–09/C02/C03",
+        "rationale": "MCC p158 continues LH14 pressure/clutch node and LH15 C3:21/D1:2→A9, supporting discrete offpage edges; does not constitute independent exhaustive p22/p24 segment audit or executable approved topology."
+      },
+      {
+        "id": "P024-D06",
+        "origin_page": 24,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O08/O09",
+        "rationale": "C54:2 GN-R / GN-R(GN-SB) A/C clutch branch to common pressure/ECU node, plus C163 alternative. No C55/IAC/TPS/MAF terminal or turbo accessory fitment evidence; preserve NA/turbo options."
+      },
+      {
+        "id": "P028-D01",
+        "origin_page": 28,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01–10",
+        "rationale": "7/41 and7/53 are A/C pressure devices, not 7/38 or7/40 cooling fan pressure devices; no pin conflict resolution, thresholds, hysteresis or fan thermal strategy."
+      },
+      {
+        "id": "P028-D05",
+        "origin_page": 28,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01–10",
+        "rationale": "7/41 and7/53 are A/C pressure devices, not 7/38 or7/40 cooling fan pressure devices; no pin conflict resolution, thresholds, hysteresis or fan thermal strategy."
+      },
+      {
+        "id": "P028-D07",
+        "origin_page": 28,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O08/O09/C02/C03",
+        "rationale": "7/41 high-pressure A/C, 7/53 low-pressure A/C and clutch8/3 connected via C161/C163 and raw diagonal C154 3/1, LH14 GN-R; distinguish from cooling fan7/38,7/40 and LH10/11 C154:1/2. Preserve apparent dashed direct routes/alternatives, no terminal renumbering, pressure thresholds, polarity or physical fitment."
+      },
+      {
+        "id": "P034-D05",
+        "origin_page": 34,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01–10",
+        "rationale": "MCC function diagram depicts blower, servo, pressure/clutch, D+, LH14/LH15 and illumination; no issue-specific new evidence for EZK3/4/8/17 and LH22/28/25/1 signal semantics, direction, timing and amplitude. Previous status and required verification retained."
+      },
+      {
+        "id": "P034-D06",
+        "origin_page": 34,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01–10",
+        "rationale": "Only issue-specific connector paths on this sheet are D+ C51:4/C2:22 and LH15 C3:21; no relevant other cavity or original circuit evidence for EZK5 permanent and EZK6 switched supply fuse ports, C2:9 alternatives, physical continuity and thresholds."
+      },
+      {
+        "id": "P035-D02",
+        "origin_page": 35,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01–10",
+        "rationale": "Only issue-specific connector paths on this sheet are D+ C51:4/C2:22 and LH15 C3:21; no relevant other cavity or original circuit evidence for C2:32 BN illustrated without corresponding NA p34 route; exact profile and fitment."
+      },
+      {
+        "id": "P036-D03",
+        "origin_page": 36,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01–10",
+        "rationale": "Only issue-specific connector paths on this sheet are D+ C51:4/C2:22 and LH15 C3:21; no relevant other cavity or original circuit evidence for Turbo EZK5 C2:32 vs NA C2:9, F1 printed ports, actual supply and ground measurement."
+      },
+      {
+        "id": "P036-D04",
+        "origin_page": 36,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01–10",
+        "rationale": "Only issue-specific connector paths on this sheet are D+ C51:4/C2:22 and LH15 C3:21; no relevant other cavity or original circuit evidence for Turbo tach branch p36 raw 5/1:A no terminal numeral; dedicated cluster circuit required."
+      },
+      {
+        "id": "P040-D01",
+        "origin_page": 40,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01/O06",
+        "rationale": "15/1 R distribution and separate D+ R C51:4/C2:22→cluster C16/D1:4 MCC A8. Adds load/observation branch to charging indication circuit; no B+ cable detail, alternator rating, waveform, complete independent p40 audit or KVL measurement/approved input."
+      },
+      {
+        "id": "P040-D02",
+        "origin_page": 40,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O06",
+        "rationale": "D+ R→C51:4→C2:22→junction to cluster C16 and D1:4→MCC A8. Corroborates p14/p40 generator D+ route and adds MCC branch; no proof of p41 color dispute, alternator terminal geometry, starter/ignition amplifier paths or measured charging state."
+      },
+      {
+        "id": "P040-D04",
+        "origin_page": 40,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01/O06",
+        "rationale": "15/1 R distribution and separate D+ R C51:4/C2:22→cluster C16/D1:4 MCC A8. Adds load/observation branch to charging indication circuit; no B+ cable detail, alternator rating, waveform, complete independent p40 audit or KVL measurement/approved input."
+      },
+      {
+        "id": "P040-D05",
+        "origin_page": 40,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01/O06",
+        "rationale": "15/1 R distribution and separate D+ R C51:4/C2:22→cluster C16/D1:4 MCC A8. Adds load/observation branch to charging indication circuit; no B+ cable detail, alternator rating, waveform, complete independent p40 audit or KVL measurement/approved input."
+      },
+      {
+        "id": "P040-D06",
+        "origin_page": 40,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01/O06",
+        "rationale": "15/1 R distribution and separate D+ R C51:4/C2:22→cluster C16/D1:4 MCC A8. Adds load/observation branch to charging indication circuit; no B+ cable detail, alternator rating, waveform, complete independent p40 audit or KVL measurement/approved input."
+      },
+      {
+        "id": "P041-D01",
+        "origin_page": 41,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O06",
+        "rationale": "D+ R→C51:4→C2:22→junction to cluster C16 and D1:4→MCC A8. Corroborates p14/p40 generator D+ route and adds MCC branch; no proof of p41 color dispute, alternator terminal geometry, starter/ignition amplifier paths or measured charging state."
+      },
+      {
+        "id": "P046-D05",
+        "origin_page": 46,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O04/C04",
+        "rationale": "6/28 return SB→unnamed connector1 W-SB→marked ground junction to31/10 and resistor M1, G1→MCC A1. Corroborates named shared return allocation, no physical common lead with LH pump or lighting and no loaded impedance/causal disturbance."
+      },
+      {
+        "id": "P047-D01",
+        "origin_page": 47,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01–10",
+        "rationale": "Only issue-specific connector paths on this sheet are D+ C51:4/C2:22 and LH15 C3:21; no relevant other cavity or original circuit evidence for Actual fitted lighting relay/connector orientation, physical continuity and market-specific hardware."
+      },
+      {
+        "id": "P055-D01",
+        "origin_page": 55,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01–10",
+        "rationale": "Only issue-specific connector paths on this sheet are D+ C51:4/C2:22 and LH15 C3:21; no relevant other cavity or original circuit evidence for USA fitted lamp, stalk and relay part numbers, physical connector viewing side and harness routing."
+      },
+      {
+        "id": "P056-D03",
+        "origin_page": 56,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01–10",
+        "rationale": "MCC function diagram depicts blower, servo, pressure/clutch, D+, LH14/LH15 and illumination; no issue-specific new evidence for Independent complete Canadian segment audit and safe non-invasive input design; physical ground and socket mapping. Previous status and required verification retained."
+      },
+      {
+        "id": "P057-D01",
+        "origin_page": 57,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01–10",
+        "rationale": "Only issue-specific connector paths on this sheet are D+ C51:4/C2:22 and LH15 C3:21; no relevant other cavity or original circuit evidence for Canada actual switch five labeled positions/six leads, housing orientation, part numbers and harness routing."
+      },
+      {
+        "id": "P076-D02",
+        "origin_page": 76,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O10",
+        "rationale": "MCC A11 W→D1:3→cluster A5 W and A13 BL→D1:1→cluster B1 BL. Adds climate illumination/rheostat external paths, no internal lamp/load transfer curve, connector mating, seat options or installed variants."
+      },
+      {
+        "id": "P080-D01",
+        "origin_page": 80,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01–10",
+        "rationale": "Only issue-specific connector paths on this sheet are D+ C51:4/C2:22 and LH15 C3:21; no relevant other cavity or original circuit evidence for Named p80 market front foglamp pins1/2 versus p78/p79 pins3/4; exact lamp hardware/connector cavity and body fitment."
+      },
+      {
+        "id": "P087-D02",
+        "origin_page": 87,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01/O04/C04",
+        "rationale": "Common 15/1 battery distribution, two30 R and F16 X feed, documented cabin fan return to31/10 where relevant. No evidence of other fuse/relay/rail socket geometry, selected lead count, distinct circuit branches, actual shared conductor or loaded impedance; prior alternatives retained."
+      },
+      {
+        "id": "P088-D01",
+        "origin_page": 88,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01/C04",
+        "rationale": "MCC X SB→F16 upper1/lower2→C19:1 split to C1 and A12, corroborates p156 standard heater F16 profile. No F14/F15 shared bridge, radio ACC OR, mirror path or resolution of other protected outlet alternatives."
+      },
+      {
+        "id": "P090-D01",
+        "origin_page": 90,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01/C04",
+        "rationale": "MCC X SB→F16 upper1/lower2→C19:1 split to C1 and A12, corroborates p156 standard heater F16 profile. No F14/F15 shared bridge, radio ACC OR, mirror path or resolution of other protected outlet alternatives."
+      },
+      {
+        "id": "P096-D02",
+        "origin_page": 96,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O04/C04",
+        "rationale": "Documented additional MCC reference and blower return through named31/10, only relevant to shared ground-point context. No other issue-specific actuator/warning path, 31/31 rail continuity, actual shared impedance or induced fault behavior. Preserve prior evidence."
+      },
+      {
+        "id": "P103-D02",
+        "origin_page": 103,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01",
+        "rationale": "3/1 X SB and two30 R, 15I label with no external lead. Does not resolve 15I BL-R versus BL-Y or other fuse bridges and actual fitted terminals."
+      },
+      {
+        "id": "P104-D03",
+        "origin_page": 104,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O04/C04",
+        "rationale": "Documented additional MCC reference and blower return through named31/10, only relevant to shared ground-point context. No other issue-specific actuator/warning path, 31/31 rail continuity, actual shared impedance or induced fault behavior. Preserve prior evidence."
+      },
+      {
+        "id": "P105-D01",
+        "origin_page": 105,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01–10",
+        "rationale": "MCC function diagram depicts blower, servo, pressure/clutch, D+, LH14/LH15 and illumination; no issue-specific new evidence for Physical cluster D:4/C:15 and 7/75 K/1,31/8, actual mating side/cavity orientation, fitted module/cluster identity and warning bulb holder/PCB path. Previous status and required verification retained."
+      },
+      {
+        "id": "P105-D02",
+        "origin_page": 105,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01/O04/C04",
+        "rationale": "Common 15/1 battery distribution, two30 R and F16 X feed, documented cabin fan return to31/10 where relevant. No evidence of other fuse/relay/rail socket geometry, selected lead count, distinct circuit branches, actual shared conductor or loaded impedance; prior alternatives retained."
+      },
+      {
+        "id": "P108-D03",
+        "origin_page": 108,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O04/C04",
+        "rationale": "Documented additional MCC reference and blower return through named31/10, only relevant to shared ground-point context. No other issue-specific actuator/warning path, 31/31 rail continuity, actual shared impedance or induced fault behavior. Preserve prior evidence."
+      },
+      {
+        "id": "P109-D02",
+        "origin_page": 109,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01/O04/C04",
+        "rationale": "Common 15/1 battery distribution, two30 R and F16 X feed, documented cabin fan return to31/10 where relevant. No evidence of other fuse/relay/rail socket geometry, selected lead count, distinct circuit branches, actual shared conductor or loaded impedance; prior alternatives retained."
+      },
+      {
+        "id": "P109-D03",
+        "origin_page": 109,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O04/C04",
+        "rationale": "Documented additional MCC reference and blower return through named31/10, only relevant to shared ground-point context. No other issue-specific actuator/warning path, 31/31 rail continuity, actual shared impedance or induced fault behavior. Preserve prior evidence."
+      },
+      {
+        "id": "P110-D03",
+        "origin_page": 110,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O04/C04",
+        "rationale": "Documented additional MCC reference and blower return through named31/10, only relevant to shared ground-point context. No other issue-specific actuator/warning path, 31/31 rail continuity, actual shared impedance or induced fault behavior. Preserve prior evidence."
+      },
+      {
+        "id": "P111-D02",
+        "origin_page": 111,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01–10",
+        "rationale": "MCC4/40 B:6 is a separate fan-enable terminal, not instrument B:6 or warning circuit."
+      },
+      {
+        "id": "P111-D03",
+        "origin_page": 111,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01/O04/C04",
+        "rationale": "Common 15/1 battery distribution, two30 R and F16 X feed, documented cabin fan return to31/10 where relevant. No evidence of other fuse/relay/rail socket geometry, selected lead count, distinct circuit branches, actual shared conductor or loaded impedance; prior alternatives retained."
+      },
+      {
+        "id": "P111-D05",
+        "origin_page": 111,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01–10",
+        "rationale": "MCC4/40 B:6 is a separate fan-enable terminal, not instrument B:6 or warning circuit."
+      },
+      {
+        "id": "P112-D02",
+        "origin_page": 112,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01–10",
+        "rationale": "MCC4/40 B:6 is a separate fan-enable terminal, not instrument B:6 or warning circuit."
+      },
+      {
+        "id": "P113-D01",
+        "origin_page": 113,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01–10",
+        "rationale": "MCC function diagram depicts blower, servo, pressure/clutch, D+, LH14/LH15 and illumination; no issue-specific new evidence for C1:26 W-SB-adjacent annotation versus p9 W towing, and B:7 BL-GN (GN) variant. Previous status and required verification retained."
+      },
+      {
+        "id": "P113-D02",
+        "origin_page": 113,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01–10",
+        "rationale": "MCC function diagram depicts blower, servo, pressure/clutch, D+, LH14/LH15 and illumination; no issue-specific new evidence for 2/5 six labelled terminals and F9/F10 taps; actual socket, warning timing and electrical state matrix. Previous status and required verification retained."
+      },
+      {
+        "id": "P113-D03",
+        "origin_page": 113,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O04/C04",
+        "rationale": "Documented additional MCC reference and blower return through named31/10, only relevant to shared ground-point context. No other issue-specific actuator/warning path, 31/31 rail continuity, actual shared impedance or induced fault behavior. Preserve prior evidence."
+      },
+      {
+        "id": "P114-D01",
+        "origin_page": 114,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01–10",
+        "rationale": "MCC function diagram depicts blower, servo, pressure/clutch, D+, LH14/LH15 and illumination; no issue-specific new evidence for Cluster connector E 1-pin legend vs E1/E2 drawing and dot; C:12 omission, fitted cluster/cavity orientation and options. Previous status and required verification retained."
+      },
+      {
+        "id": "P114-D02",
+        "origin_page": 114,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O06/O10",
+        "rationale": "External MCC A8 joins D+ and cluster C16; A11/D1:3 and A13/D1:1 join cluster A5/B1 illumination/rheostat network. No internal cluster diode/test bus, warning assertion/suppression, dimming behavior, lamp PCB or permissible observer loading established."
+      },
+      {
+        "id": "P114-D03",
+        "origin_page": 114,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01–10",
+        "rationale": "MCC function diagram depicts blower, servo, pressure/clutch, D+, LH14/LH15 and illumination; no issue-specific new evidence for 7/7 cluster sender, 6/33-1/-2 fuel sender, D:1/2 and E speed signals, A:6 coil tach safe observation. Previous status and required verification retained."
+      },
+      {
+        "id": "P114-D04",
+        "origin_page": 114,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01–10",
+        "rationale": "Only issue-specific connector paths on this sheet are D+ C51:4/C2:22 and LH15 C3:21; no relevant other cavity or original circuit evidence for Washer fluid level alternate C2:32/C3:24 candidate, 31/1/31/2, brake and oil switch actual fitment."
+      },
+      {
+        "id": "P114-D05",
+        "origin_page": 114,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O06/O10",
+        "rationale": "External MCC A8 joins D+ and cluster C16; A11/D1:3 and A13/D1:1 join cluster A5/B1 illumination/rheostat network. No internal cluster diode/test bus, warning assertion/suppression, dimming behavior, lamp PCB or permissible observer loading established."
+      },
+      {
+        "id": "P114-D06",
+        "origin_page": 114,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O06/O10",
+        "rationale": "External MCC A8 joins D+ and cluster C16; A11/D1:3 and A13/D1:1 join cluster A5/B1 illumination/rheostat network. No internal cluster diode/test bus, warning assertion/suppression, dimming behavior, lamp PCB or permissible observer loading established."
+      },
+      {
+        "id": "P114-D07",
+        "origin_page": 114,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01–10",
+        "rationale": "Only issue-specific connector paths on this sheet are D+ C51:4/C2:22 and LH15 C3:21; no relevant other cavity or original circuit evidence for C2:16 SB oil path correction vs C2:18 washer motor; C2:32/C3 washer level variant versus turbo ICM5."
+      },
+      {
+        "id": "P114-D08",
+        "origin_page": 114,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01–10",
+        "rationale": "MCC function diagram depicts blower, servo, pressure/clutch, D+, LH14/LH15 and illumination; no issue-specific new evidence for 11/41 rating, C:1 permanent vs D:4 switched feed, A:2 reference vs D:3 ground, D:2 passive symbol and E discrepancy. Previous status and required verification retained."
+      },
+      {
+        "id": "P115-D01",
+        "origin_page": 115,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01–10",
+        "rationale": "MCC function diagram depicts blower, servo, pressure/clutch, D+, LH14/LH15 and illumination; no issue-specific new evidence for E pin count, D7/5/3 identity and fitted connector orientation. Previous status and required verification retained."
+      },
+      {
+        "id": "P115-D02",
+        "origin_page": 115,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01–10",
+        "rationale": "D1 inline connector on p158 is not cluster connector D terminal1; no speed sender or supply polarity evidence."
+      },
+      {
+        "id": "P115-D03",
+        "origin_page": 115,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01–10",
+        "rationale": "Only issue-specific connector paths on this sheet are D+ C51:4/C2:22 and LH15 C3:21; no relevant other cavity or original circuit evidence for C3:24 R-SB vs p12 BL-W and C2:32 variant distinction."
+      },
+      {
+        "id": "P115-D05",
+        "origin_page": 115,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01–10",
+        "rationale": "MCC function diagram depicts blower, servo, pressure/clutch, D+, LH14/LH15 and illumination; no issue-specific new evidence for Optical warning positions, illumination and native vs observer interference. Previous status and required verification retained."
+      },
+      {
+        "id": "P116-D02",
+        "origin_page": 116,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01–10",
+        "rationale": "MCC function diagram depicts blower, servo, pressure/clutch, D+, LH14/LH15 and illumination; no issue-specific new evidence for D2 series passive and internal S−/A2 junction, observer loading. Previous status and required verification retained."
+      },
+      {
+        "id": "P116-D04",
+        "origin_page": 116,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01–10",
+        "rationale": "MCC function diagram depicts blower, servo, pressure/clutch, D+, LH14/LH15 and illumination; no issue-specific new evidence for D4/11/41 supply, speed/trip and E conditioned output. Previous status and required verification retained."
+      },
+      {
+        "id": "P117-D02",
+        "origin_page": 117,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01/O04/C04",
+        "rationale": "Common 15/1 battery distribution, two30 R and F16 X feed, documented cabin fan return to31/10 where relevant. No evidence of other fuse/relay/rail socket geometry, selected lead count, distinct circuit branches, actual shared conductor or loaded impedance; prior alternatives retained."
+      },
+      {
+        "id": "P119-D02",
+        "origin_page": 119,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01/O04/C04",
+        "rationale": "Common 15/1 battery distribution, two30 R and F16 X feed, documented cabin fan return to31/10 where relevant. No evidence of other fuse/relay/rail socket geometry, selected lead count, distinct circuit branches, actual shared conductor or loaded impedance; prior alternatives retained."
+      },
+      {
+        "id": "P120-D02",
+        "origin_page": 120,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O04/C04",
+        "rationale": "Documented additional MCC reference and blower return through named31/10, only relevant to shared ground-point context. No other issue-specific actuator/warning path, 31/31 rail continuity, actual shared impedance or induced fault behavior. Preserve prior evidence."
+      },
+      {
+        "id": "P121-D02",
+        "origin_page": 121,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01/O04/C04",
+        "rationale": "Common 15/1 battery distribution, two30 R and F16 X feed, documented cabin fan return to31/10 where relevant. No evidence of other fuse/relay/rail socket geometry, selected lead count, distinct circuit branches, actual shared conductor or loaded impedance; prior alternatives retained."
+      },
+      {
+        "id": "P123-D01",
+        "origin_page": 123,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01/O04/C04",
+        "rationale": "Common 15/1 battery distribution, two30 R and F16 X feed, documented cabin fan return to31/10 where relevant. No evidence of other fuse/relay/rail socket geometry, selected lead count, distinct circuit branches, actual shared conductor or loaded impedance; prior alternatives retained."
+      },
+      {
+        "id": "P124-D02",
+        "origin_page": 124,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01/O04/C04",
+        "rationale": "Common 15/1 battery distribution, two30 R and F16 X feed, documented cabin fan return to31/10 where relevant. No evidence of other fuse/relay/rail socket geometry, selected lead count, distinct circuit branches, actual shared conductor or loaded impedance; prior alternatives retained."
+      },
+      {
+        "id": "P124-D03",
+        "origin_page": 124,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O10",
+        "rationale": "Cluster A5 W and B1 BL external MCC branch via D1:3 and D1:1 corroborates rheostat wire identities; no radio-specific dimmer contact/relay branch or color dispute resolved."
+      },
+      {
+        "id": "P124-D04",
+        "origin_page": 124,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01–10",
+        "rationale": "Only issue-specific connector paths on this sheet are D+ C51:4/C2:22 and LH15 C3:21; no relevant other cavity or original circuit evidence for Integrated C144 and shelf speaker color differences and solid branches."
+      },
+      {
+        "id": "P125-D01",
+        "origin_page": 125,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01–10",
+        "rationale": "Only issue-specific connector paths on this sheet are D+ C51:4/C2:22 and LH15 C3:21; no relevant other cavity or original circuit evidence for C3:31/32 audio physical labels conflict with p12 non-audio rows and p124 C3:35/36."
+      },
+      {
+        "id": "P125-D02",
+        "origin_page": 125,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01/C04",
+        "rationale": "MCC X SB→F16 upper1/lower2→C19:1 split to C1 and A12, corroborates p156 standard heater F16 profile. No F14/F15 shared bridge, radio ACC OR, mirror path or resolution of other protected outlet alternatives."
+      },
+      {
+        "id": "P125-D03",
+        "origin_page": 125,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O04/C04",
+        "rationale": "Documented additional MCC reference and blower return through named31/10, only relevant to shared ground-point context. No other issue-specific actuator/warning path, 31/31 rail continuity, actual shared impedance or induced fault behavior. Preserve prior evidence."
+      },
+      {
+        "id": "P126-D01",
+        "origin_page": 126,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01/C04",
+        "rationale": "MCC X SB→F16 upper1/lower2→C19:1 split to C1 and A12, corroborates p156 standard heater F16 profile. No F14/F15 shared bridge, radio ACC OR, mirror path or resolution of other protected outlet alternatives."
+      },
+      {
+        "id": "P126-D03",
+        "origin_page": 126,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01–10",
+        "rationale": "Only issue-specific connector paths on this sheet are D+ C51:4/C2:22 and LH15 C3:21; no relevant other cavity or original circuit evidence for Estate integrated B10 Y-GR/B5 GN-SB/B6 Y-SB, C143:3 color, C3:35/36 vs p12531/32, C1:33/34 no depicted continuation."
+      },
+      {
+        "id": "P126-D04",
+        "origin_page": 126,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O04/C04",
+        "rationale": "Documented additional MCC reference and blower return through named31/10, only relevant to shared ground-point context. No other issue-specific actuator/warning path, 31/31 rail continuity, actual shared impedance or induced fault behavior. Preserve prior evidence."
+      },
+      {
+        "id": "P126-D05",
+        "origin_page": 126,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O10",
+        "rationale": "Cluster A5 W and B1 BL external MCC branch via D1:3 and D1:1 corroborates rheostat wire identities; no radio-specific dimmer contact/relay branch or color dispute resolved."
+      },
+      {
+        "id": "P127-D02",
+        "origin_page": 127,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01–10",
+        "rationale": "Only issue-specific connector paths on this sheet are D+ C51:4/C2:22 and LH15 C3:21; no relevant other cavity or original circuit evidence for Physical C3:31/32 Y-W/W vs p126 functional35/36 and p12 non-audio31/32."
+      },
+      {
+        "id": "P127-D03",
+        "origin_page": 127,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01/C04",
+        "rationale": "MCC X SB→F16 upper1/lower2→C19:1 split to C1 and A12, corroborates p156 standard heater F16 profile. No F14/F15 shared bridge, radio ACC OR, mirror path or resolution of other protected outlet alternatives."
+      },
+      {
+        "id": "P128-D02",
+        "origin_page": 128,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01–10",
+        "rationale": "MCC function diagram depicts blower, servo, pressure/clutch, D+, LH14/LH15 and illumination; no issue-specific new evidence for F12:4 M46 vs p68:3/p102:2, 15R supply and loaded drops. Previous status and required verification retained."
+      },
+      {
+        "id": "P128-D03",
+        "origin_page": 128,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01–10",
+        "rationale": "Only issue-specific connector paths on this sheet are D+ C51:4/C2:22 and LH15 C3:21; no relevant other cavity or original circuit evidence for C2:25/C117:2 dashed Y-GR M46 vs LH A2 diagnostic variants."
+      },
+      {
+        "id": "P128-D05",
+        "origin_page": 128,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O04/C04",
+        "rationale": "Documented additional MCC reference and blower return through named31/10, only relevant to shared ground-point context. No other issue-specific actuator/warning path, 31/31 rail continuity, actual shared impedance or induced fault behavior. Preserve prior evidence."
+      },
+      {
+        "id": "P129-D02",
+        "origin_page": 129,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01/O04/C04",
+        "rationale": "Common 15/1 battery distribution, two30 R and F16 X feed, documented cabin fan return to31/10 where relevant. No evidence of other fuse/relay/rail socket geometry, selected lead count, distinct circuit branches, actual shared conductor or loaded impedance; prior alternatives retained."
+      },
+      {
+        "id": "P129-D04",
+        "origin_page": 129,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01–10",
+        "rationale": "MCC function diagram depicts blower, servo, pressure/clutch, D+, LH14/LH15 and illumination; no issue-specific new evidence for M46 8/1 two leads, 3/42-1 body-ground candidate and manual lamp10/80 physical holder. Previous status and required verification retained."
+      },
+      {
+        "id": "P130-D02",
+        "origin_page": 130,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O04/C04",
+        "rationale": "Documented additional MCC reference and blower return through named31/10, only relevant to shared ground-point context. No other issue-specific actuator/warning path, 31/31 rail continuity, actual shared impedance or induced fault behavior. Preserve prior evidence."
+      },
+      {
+        "id": "P131-D02",
+        "origin_page": 131,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01–10",
+        "rationale": "MCC function diagram depicts blower, servo, pressure/clutch, D+, LH14/LH15 and illumination; no issue-specific new evidence for Cluster E:1 VO-W, L:2/D:4 and 10/79 upward arrow holder, actual PCB and fitment. Previous status and required verification retained."
+      },
+      {
+        "id": "P131-D04",
+        "origin_page": 131,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01–10",
+        "rationale": "MCC function diagram depicts blower, servo, pressure/clutch, D+, LH14/LH15 and illumination; no issue-specific new evidence for AW 3/42-2 BN and 8/1 single lead physical illustration, actual return/fitment. Previous status and required verification retained."
+      },
+      {
+        "id": "P131-D05",
+        "origin_page": 131,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01/O04/C04",
+        "rationale": "Common 15/1 battery distribution, two30 R and F16 X feed, documented cabin fan return to31/10 where relevant. No evidence of other fuse/relay/rail socket geometry, selected lead count, distinct circuit branches, actual shared conductor or loaded impedance; prior alternatives retained."
+      },
+      {
+        "id": "P132-D02",
+        "origin_page": 132,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01",
+        "rationale": "3/1 X SB and two30 R, 15I label with no external lead. Does not resolve 15I BL-R versus BL-Y or other fuse bridges and actual fitted terminals."
+      },
+      {
+        "id": "P132-D03",
+        "origin_page": 132,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O04/C04",
+        "rationale": "Documented additional MCC reference and blower return through named31/10, only relevant to shared ground-point context. No other issue-specific actuator/warning path, 31/31 rail continuity, actual shared impedance or induced fault behavior. Preserve prior evidence."
+      },
+      {
+        "id": "P132-D04",
+        "origin_page": 132,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01–10",
+        "rationale": "MCC function diagram depicts blower, servo, pressure/clutch, D+, LH14/LH15 and illumination; no issue-specific new evidence for C7:1/2/5/6/7/8, C139:2/4 and C155:4 physical and side-specific wiring. Previous status and required verification retained."
+      },
+      {
+        "id": "P133-D03",
+        "origin_page": 133,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01",
+        "rationale": "3/1 X SB and two30 R, 15I label with no external lead. Does not resolve 15I BL-R versus BL-Y or other fuse bridges and actual fitted terminals."
+      },
+      {
+        "id": "P133-D04",
+        "origin_page": 133,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O04/C04",
+        "rationale": "Documented additional MCC reference and blower return through named31/10, only relevant to shared ground-point context. No other issue-specific actuator/warning path, 31/31 rail continuity, actual shared impedance or induced fault behavior. Preserve prior evidence."
+      },
+      {
+        "id": "P134-D03",
+        "origin_page": 134,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01–10",
+        "rationale": "MCC function diagram depicts blower, servo, pressure/clutch, D+, LH14/LH15 and illumination; no issue-specific new evidence for ABS F24 15I, permanent battery hydraulic branch, F4 brake switch and ground allocation. Previous status and required verification retained."
+      },
+      {
+        "id": "P134-D05",
+        "origin_page": 134,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01–10",
+        "rationale": "Only issue-specific connector paths on this sheet are D+ C51:4/C2:22 and LH15 C3:21; no relevant other cavity or original circuit evidence for ABS A3 endpoint and exact installed module protocol."
+      },
+      {
+        "id": "P136-D03",
+        "origin_page": 136,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O04/C04",
+        "rationale": "Documented additional MCC reference and blower return through named31/10, only relevant to shared ground-point context. No other issue-specific actuator/warning path, 31/31 rail continuity, actual shared impedance or induced fault behavior. Preserve prior evidence."
+      },
+      {
+        "id": "P137-D02",
+        "origin_page": 137,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01/O04/C04",
+        "rationale": "Common 15/1 battery distribution, two30 R and F16 X feed, documented cabin fan return to31/10 where relevant. No evidence of other fuse/relay/rail socket geometry, selected lead count, distinct circuit branches, actual shared conductor or loaded impedance; prior alternatives retained."
+      },
+      {
+        "id": "P138-D03",
+        "origin_page": 138,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O04/C04",
+        "rationale": "Documented additional MCC reference and blower return through named31/10, only relevant to shared ground-point context. No other issue-specific actuator/warning path, 31/31 rail continuity, actual shared impedance or induced fault behavior. Preserve prior evidence."
+      },
+      {
+        "id": "P139-D01",
+        "origin_page": 139,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O04/C04",
+        "rationale": "Documented additional MCC reference and blower return through named31/10, only relevant to shared ground-point context. No other issue-specific actuator/warning path, 31/31 rail continuity, actual shared impedance or induced fault behavior. Preserve prior evidence."
+      },
+      {
+        "id": "P140-D01",
+        "origin_page": 140,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O04/C04",
+        "rationale": "Documented additional MCC reference and blower return through named31/10, only relevant to shared ground-point context. No other issue-specific actuator/warning path, 31/31 rail continuity, actual shared impedance or induced fault behavior. Preserve prior evidence."
+      },
+      {
+        "id": "P141-D02",
+        "origin_page": 141,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01/O04/C04",
+        "rationale": "Common 15/1 battery distribution, two30 R and F16 X feed, documented cabin fan return to31/10 where relevant. No evidence of other fuse/relay/rail socket geometry, selected lead count, distinct circuit branches, actual shared conductor or loaded impedance; prior alternatives retained."
+      },
+      {
+        "id": "P142-D01",
+        "origin_page": 142,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O04/C04",
+        "rationale": "Documented additional MCC reference and blower return through named31/10, only relevant to shared ground-point context. No other issue-specific actuator/warning path, 31/31 rail continuity, actual shared impedance or induced fault behavior. Preserve prior evidence."
+      },
+      {
+        "id": "P143-D01",
+        "origin_page": 143,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01/O04/C04",
+        "rationale": "Common 15/1 battery distribution, two30 R and F16 X feed, documented cabin fan return to31/10 where relevant. No evidence of other fuse/relay/rail socket geometry, selected lead count, distinct circuit branches, actual shared conductor or loaded impedance; prior alternatives retained."
+      },
+      {
+        "id": "P144-D01",
+        "origin_page": 144,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01–10",
+        "rationale": "MCC function diagram depicts blower, servo, pressure/clutch, D+, LH14/LH15 and illumination; no issue-specific new evidence for 3/8-2 timed heater outputs and F10/15I electrical limits. Previous status and required verification retained."
+      },
+      {
+        "id": "P144-D02",
+        "origin_page": 144,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O04/C04",
+        "rationale": "Documented additional MCC reference and blower return through named31/10, only relevant to shared ground-point context. No other issue-specific actuator/warning path, 31/31 rail continuity, actual shared impedance or induced fault behavior. Preserve prior evidence."
+      },
+      {
+        "id": "P144-D03",
+        "origin_page": 144,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01–10",
+        "rationale": "MCC function diagram depicts blower, servo, pressure/clutch, D+, LH14/LH15 and illumination; no issue-specific new evidence for Timed rear heater body variants and independent segment audit. Previous status and required verification retained."
+      },
+      {
+        "id": "P145-D01",
+        "origin_page": 145,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01/O04/C04",
+        "rationale": "Common 15/1 battery distribution, two30 R and F16 X feed, documented cabin fan return to31/10 where relevant. No evidence of other fuse/relay/rail socket geometry, selected lead count, distinct circuit branches, actual shared conductor or loaded impedance; prior alternatives retained."
+      },
+      {
+        "id": "P145-D02",
+        "origin_page": 145,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O04/C04",
+        "rationale": "Documented additional MCC reference and blower return through named31/10, only relevant to shared ground-point context. No other issue-specific actuator/warning path, 31/31 rail continuity, actual shared impedance or induced fault behavior. Preserve prior evidence."
+      },
+      {
+        "id": "P146-D01",
+        "origin_page": 146,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01/C04",
+        "rationale": "MCC X SB→F16 upper1/lower2→C19:1 split to C1 and A12, corroborates p156 standard heater F16 profile. No F14/F15 shared bridge, radio ACC OR, mirror path or resolution of other protected outlet alternatives."
+      },
+      {
+        "id": "P146-D02",
+        "origin_page": 146,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01–10",
+        "rationale": "MCC function diagram depicts blower, servo, pressure/clutch, D+, LH14/LH15 and illumination; no issue-specific new evidence for C143/C144 motor wire color order conflict and C65/C66 mating faces. Previous status and required verification retained."
+      },
+      {
+        "id": "P146-D03",
+        "origin_page": 146,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01–10",
+        "rationale": "MCC function diagram depicts blower, servo, pressure/clutch, D+, LH14/LH15 and illumination; no issue-specific new evidence for 3/23 and3/24 contact matrix, Mx/My label versus direction and motor safety. Previous status and required verification retained."
+      },
+      {
+        "id": "P147-D01",
+        "origin_page": 147,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01–10",
+        "rationale": "MCC function diagram depicts blower, servo, pressure/clutch, D+, LH14/LH15 and illumination; no issue-specific new evidence for Physical mirror motor connectors and p18 color order conflict. Previous status and required verification retained."
+      },
+      {
+        "id": "P147-D02",
+        "origin_page": 147,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01/C04",
+        "rationale": "MCC X SB→F16 upper1/lower2→C19:1 split to C1 and A12, corroborates p156 standard heater F16 profile. No F14/F15 shared bridge, radio ACC OR, mirror path or resolution of other protected outlet alternatives."
+      },
+      {
+        "id": "P148-D01",
+        "origin_page": 148,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01–10",
+        "rationale": "MCC function diagram depicts blower, servo, pressure/clutch, D+, LH14/LH15 and illumination; no issue-specific new evidence for 2/6 coil terminal disagreement p136 versus p148; F8/F9/F10/F23 actual socket and relay behavior. Previous status and required verification retained."
+      },
+      {
+        "id": "P148-D02",
+        "origin_page": 148,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01–10",
+        "rationale": "MCC function diagram depicts blower, servo, pressure/clutch, D+, LH14/LH15 and illumination; no issue-specific new evidence for Seat thermostat thresholds, series elements, switch lamp, unnamed connectors and 31/9 return. Previous status and required verification retained."
+      },
+      {
+        "id": "P149-D01",
+        "origin_page": 149,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01/O04/C04",
+        "rationale": "Common 15/1 battery distribution, two30 R and F16 X feed, documented cabin fan return to31/10 where relevant. No evidence of other fuse/relay/rail socket geometry, selected lead count, distinct circuit branches, actual shared conductor or loaded impedance; prior alternatives retained."
+      },
+      {
+        "id": "P149-D02",
+        "origin_page": 149,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01–10",
+        "rationale": "MCC function diagram depicts blower, servo, pressure/clutch, D+, LH14/LH15 and illumination; no issue-specific new evidence for Physical seat switch, C9 and seat element connector/thermostat/31/9 locators. Previous status and required verification retained."
+      },
+      {
+        "id": "P150-D01",
+        "origin_page": 150,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01–10",
+        "rationale": "MCC function diagram depicts blower, servo, pressure/clutch, D+, LH14/LH15 and illumination; no issue-specific new evidence for 2/6 coil terminal conflict p4/p136 versus p148/p149/p150; common supply and actual socket behavior. Previous status and required verification retained."
+      },
+      {
+        "id": "P150-D02",
+        "origin_page": 150,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01–10",
+        "rationale": "MCC function diagram depicts blower, servo, pressure/clutch, D+, LH14/LH15 and illumination; no issue-specific new evidence for High-output seat protectors4/1,4/2 and distinct element parallel-series branches and color profile. Previous status and required verification retained."
+      },
+      {
+        "id": "P151-D01",
+        "origin_page": 151,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01/O04/C04",
+        "rationale": "Common 15/1 battery distribution, two30 R and F16 X feed, documented cabin fan return to31/10 where relevant. No evidence of other fuse/relay/rail socket geometry, selected lead count, distinct circuit branches, actual shared conductor or loaded impedance; prior alternatives retained."
+      },
+      {
+        "id": "P151-D02",
+        "origin_page": 151,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01–10",
+        "rationale": "MCC function diagram depicts blower, servo, pressure/clutch, D+, LH14/LH15 and illumination; no issue-specific new evidence for High-output protector4/1,4/2 external1/3/4 and C33/C34 dual SB leads, distinct equipment connector profile. Previous status and required verification retained."
+      },
+      {
+        "id": "P152-D01",
+        "origin_page": 152,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01–10",
+        "rationale": "MCC function diagram depicts blower, servo, pressure/clutch, D+, LH14/LH15 and illumination; no issue-specific new evidence for Direct power seat F3/F15/X/STOP/relay and actual supply and return. Previous status and required verification retained."
+      },
+      {
+        "id": "P152-D02",
+        "origin_page": 152,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01–10",
+        "rationale": "MCC function diagram depicts blower, servo, pressure/clutch, D+, LH14/LH15 and illumination; no issue-specific new evidence for Power seat direct four motor paths and distinct diagnostic equipment profile. Previous status and required verification retained."
+      },
+      {
+        "id": "P153-D01",
+        "origin_page": 153,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01/O04/C04",
+        "rationale": "Common 15/1 battery distribution, two30 R and F16 X feed, documented cabin fan return to31/10 where relevant. No evidence of other fuse/relay/rail socket geometry, selected lead count, distinct circuit branches, actual shared conductor or loaded impedance; prior alternatives retained."
+      },
+      {
+        "id": "P153-D02",
+        "origin_page": 153,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01–10",
+        "rationale": "MCC function diagram depicts blower, servo, pressure/clutch, D+, LH14/LH15 and illumination; no issue-specific new evidence for Physical direct power seat connector labels, dashed Y and distinct diagnostic profile. Previous status and required verification retained."
+      },
+      {
+        "id": "P154-D01",
+        "origin_page": 154,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01/O04/C04",
+        "rationale": "Common 15/1 battery distribution, two30 R and F16 X feed, documented cabin fan return to31/10 where relevant. No evidence of other fuse/relay/rail socket geometry, selected lead count, distinct circuit branches, actual shared conductor or loaded impedance; prior alternatives retained."
+      },
+      {
+        "id": "P154-D02",
+        "origin_page": 154,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01–10",
+        "rationale": "Only issue-specific connector paths on this sheet are D+ C51:4/C2:22 and LH15 C3:21; no relevant other cavity or original circuit evidence for Memory seat market-specific diagnostic route DG."
+      },
+      {
+        "id": "P154-D03",
+        "origin_page": 154,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01–10",
+        "rationale": "MCC function diagram depicts blower, servo, pressure/clutch, D+, LH14/LH15 and illumination; no issue-specific new evidence for Memory seat switch, motor and position feedback topology. Previous status and required verification retained."
+      },
+      {
+        "id": "P155-D01",
+        "origin_page": 155,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01–10",
+        "rationale": "Only issue-specific connector paths on this sheet are D+ C51:4/C2:22 and LH15 C3:21; no relevant other cavity or original circuit evidence for Physical memory seat regional diagnostic path and C2/C157/C158."
+      },
+      {
+        "id": "P155-D02",
+        "origin_page": 155,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01–10",
+        "rationale": "MCC function diagram depicts blower, servo, pressure/clutch, D+, LH14/LH15 and illumination; no issue-specific new evidence for Memory seat controller connector geometry, switch and motor locations. Previous status and required verification retained."
+      },
+      {
+        "id": "P155-D03",
+        "origin_page": 155,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01/O04/C04",
+        "rationale": "Common 15/1 battery distribution, two30 R and F16 X feed, documented cabin fan return to31/10 where relevant. No evidence of other fuse/relay/rail socket geometry, selected lead count, distinct circuit branches, actual shared conductor or loaded impedance; prior alternatives retained."
+      },
+      {
+        "id": "P156-D01",
+        "origin_page": 156,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01/O04/C04",
+        "rationale": "MCC shares F16/X/C19:1 and return31/10 architecture with standard heater but adds A12 feed and A1 reference; two SB motor-side leads through unnamed connector1/2. No physical socket/mating or actual common conductor, loaded voltage/current, fitted variant."
+      },
+      {
+        "id": "P156-D02",
+        "origin_page": 156,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O02–04/C01/C04",
+        "rationale": "MCC4/40 distinct from standard4/43: B6 external Y-R to A7, B4/B5/B3/B1 taps and C2 bypass similar, G1 to A1; duplicate resistor1/2 groups remain, actual physical pair assignment unresolved. Printed any-speed condition not full verified contact matrix; no resistor/protector values."
+      },
+      {
+        "id": "P157-D01",
+        "origin_page": 157,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O02–04/C01/C04",
+        "rationale": "MCC4/40 distinct from standard4/43: B6 external Y-R to A7, B4/B5/B3/B1 taps and C2 bypass similar, G1 to A1; duplicate resistor1/2 groups remain, actual physical pair assignment unresolved. Printed any-speed condition not full verified contact matrix; no resistor/protector values."
+      },
+      {
+        "id": "P157-D02",
+        "origin_page": 157,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p158 / PDF160, P158-O01/O04/C04",
+        "rationale": "MCC shares F16/X/C19:1 and return31/10 architecture with standard heater but adds A12 feed and A1 reference; two SB motor-side leads through unnamed connector1/2. No physical socket/mating or actual common conductor, loaded voltage/current, fitted variant."
+      }
+    ],
+    "review_counts": {
+      "PARTIAL_EVIDENCE": 90,
+      "NO_NEW_EVIDENCE": 78
+    },
+    "origin_pages": [
+      1,
+      5,
+      6,
+      8,
+      10,
+      11,
+      12,
+      14,
+      16,
+      17,
+      21,
+      22,
+      24,
+      28,
+      40,
+      41,
+      46,
+      76,
+      87,
+      88,
+      90,
+      96,
+      103,
+      104,
+      105,
+      108,
+      109,
+      110,
+      111,
+      113,
+      114,
+      117,
+      119,
+      120,
+      121,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143,
+      144,
+      145,
+      146,
+      147,
+      149,
+      151,
+      153,
+      154,
+      155,
+      156,
+      157
+    ]
   }
 }
