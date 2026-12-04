@@ -1,0 +1,217 @@
+{
+  "schema_version": 2,
+  "record_id": "TP3904202-P144-R0",
+  "document": {
+    "id": "TP3904202",
+    "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
+    "printed_page": 144,
+    "pdf_page_1_based": 146
+  },
+  "runtime_changes": false,
+  "vehicle_connection_approved": false,
+  "next": {
+    "printed_page": 145
+  },
+  "status": {
+    "image": "CONFIRMED",
+    "scope": "HEATED_REAR_WINDOW_AND_DOOR_MIRRORS_WITH_TIMER_RELAY",
+    "page_capture_closed": false,
+    "page_audit_complete": false,
+    "topology_approved": false,
+    "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
+    "audit_limit": "Source capture draft; prior-review gate and remote checkpoint not yet passed."
+  },
+  "topic": "Heated rear window and door mirrors with timer relay",
+  "source_locator": "Original PDF SHA-256 matched, 173 pages; printed144/PDF146/fitz145, 596x842 pt. Full 2.5x and overlapping upper/lower 5x, mirror connector 12x crops inspected.",
+  "components": [
+    "1/1",
+    "15/1",
+    "3/1",
+    "11/10",
+    "3/8-2",
+    "31/31",
+    "31/10",
+    "6/13",
+    "6/14",
+    "C65",
+    "C66",
+    "C144",
+    "C143",
+    "C1",
+    "C22",
+    "C25",
+    "9/2",
+    "31/5",
+    "31/11"
+  ],
+  "nets": [
+    {
+      "id": "P144-N01",
+      "segments": [
+        "1/1 positive R→15/1",
+        "15/1→3/1:30 R, two drawn feeds",
+        "1/1 negative→unnumbered ground symbol",
+        "3/1:15I BL-Y→11/10 upper raw1",
+        "11/10 lower raw2 BL-Y→3/8-2:4/15I"
+      ],
+      "note": "F10 upper feed/lower load drawing is inverted relative to p142 lower1/upper2; same raw port numbers/function. p140 load3 retained. No F9 bridge drawn here, not proof absent. No rating on p144."
+    },
+    {
+      "id": "P144-N02",
+      "segments": [
+        "3/8-2:4/15I→internal timer/contact and two indicator symbols as drawn",
+        "3/8-2:3/31 SB→31/31 strip→separate SB→31/10"
+      ],
+      "note": "No numeric rail outlet printed here. p142 raw6 retained page-locally. Internal clock symbol, two switched contacts, two lamps, left actuator arrow drawn; no calibrated thresholds, logic/driver construction or exact contact timing."
+    },
+    {
+      "id": "P144-N03",
+      "segments": [
+        "3/8-2:2/87 Y→C1:10",
+        "C1:10 diagonal Y→9/2 left terminal",
+        "9/2 right→dashed SB→31/5"
+      ],
+      "note": "Candidate sedan branch from p142/143; p144 no body star legend, do not infer simultaneous paths."
+    },
+    {
+      "id": "P144-N04",
+      "segments": [
+        "C1:10 vertical Y→C22:1→Y→9/2 left terminal",
+        "9/2 right→dashed SB→circled junction→C25:2→C22:6→circled junction→31/11"
+      ],
+      "note": "Candidate estate from p19/p142/143; p144 supply drawn red solid with no star, both alternatives preserved. No simultaneous physical fitment."
+    },
+    {
+      "id": "P144-N05",
+      "segments": [
+        "3/8-2:1/87B→BL-GN branch→C144:7→BL-GN→C65:5→BL→6/13 heater terminal",
+        "6/13 other terminal SB→C65:3→SB→circled junction→C144:21→SB→central circled junction→31/10"
+      ],
+      "note": "12x connector crop reads 3/5 and21/7. p18 identifies C144 driver A-post, not fixed left/right across steering layouts. Mirror element has no pin numbers printed."
+    },
+    {
+      "id": "P144-N06",
+      "segments": [
+        "3/8-2:1/87B→BL-GN branch→C143:7→BL-GN→C66:5→BL→6/14 heater terminal",
+        "6/14 other terminal SB→C66:3→SB→C143:21→SB→same central circled junction→31/10"
+      ],
+      "note": "12x crop reads 3/5 and21/7. C143 passenger A-post per p18. BL-GN wires cross BL-Y supply and Y output in drawing without junction; keep distinct nets. Both mirror elements parallel on one output, not separately timed."
+    }
+  ],
+  "terminal_labels": {
+    "3/1": {
+      "30": [
+        "R",
+        "R"
+      ],
+      "15I": "BL-Y"
+    },
+    "11/10": {
+      "1": "BL-Y upper feed",
+      "2": "BL-Y lower output"
+    },
+    "3/8-2": {
+      "4/15I": "BL-Y",
+      "3/31": "SB",
+      "2/87": "Y",
+      "1/87B": "BL-GN (two branches)"
+    },
+    "C144": {
+      "7": "BL-GN",
+      "21": "SB"
+    },
+    "C143": {
+      "7": "BL-GN",
+      "21": "SB"
+    },
+    "C65": {
+      "3": "SB",
+      "5": "BL-GN/BL"
+    },
+    "C66": {
+      "3": "SB",
+      "5": "BL-GN/BL"
+    },
+    "6/13": [
+      "BL",
+      "SB"
+    ],
+    "6/14": [
+      "BL",
+      "SB"
+    ],
+    "C1": {
+      "10": "Y"
+    },
+    "C22": {
+      "1": "Y",
+      "6": "SB"
+    },
+    "C25": {
+      "2": "SB"
+    },
+    "9/2": [
+      "Y",
+      "SB"
+    ],
+    "31/31": "SB in/out; no printed numeric tap"
+  },
+  "state_illustrations": [
+    {
+      "id": "P144-S01",
+      "locator": "single captioned energized drawing",
+      "finding": "Rear window and door mirror heating ON. Timer relay turns off mirror heating after approximately 6 min and rear window after approximately 12 min. Both indicator rays red and both outputs highlighted; ground paths not red. No initial delay, tolerance, repeat trigger, interruption/reset, ambient-temperature dependency or exact state at nominal boundary stated."
+    }
+  ],
+  "source_conflicts": [
+    {
+      "id": "P144-C01",
+      "finding": "p142 F10 raw1 lower/raw2 upper vs p144 raw1 upper/raw2 lower drawing; same direction from supply1 to load2, not physical pin orientation. p140 raw3 other function. p103 15I BL-R physical conflict remains."
+    },
+    {
+      "id": "P144-C02",
+      "finding": "p142 explicit starred estate vs p144 both Y supply routes drawn solid, no star label. Ground alternatives dashed. Use p19/p142/p143 for body mapping, never merge both."
+    },
+    {
+      "id": "P144-C03",
+      "finding": "3/8-2 is a distinct timer profile with outputs2/87 and1/87B; p142 3/8-1 output2/87 only. p96 dual SB common return and p97 alternative switch graphics not proof of double crimp or identical contact matrix."
+    }
+  ],
+  "cross_references": [
+    {
+      "page": 18,
+      "finding": "C143/C144 7 BL-GN heating,21 SB ground match exactly; C144:21 also window motor listed, no measured shared impedance."
+    },
+    {
+      "page": 19,
+      "finding": "C22:1 Y/6 SB estate heater and common return match."
+    },
+    {
+      "page": 96,
+      "finding": "3/8-2 terminal3/31 SB agrees common lighter ground reference; no series switch action in lighter return."
+    },
+    {
+      "page": 97,
+      "finding": "Combined heating pictogram and distinct alternative 3/8-2 now supported by timed schematic, exact installed part and physical cavity still unknown."
+    },
+    {
+      "page": 142,
+      "finding": "Shared rear heater output2/87 C1:10, F10 and body return branches; p144 adds output1/87B and timing."
+    },
+    {
+      "page": 143,
+      "finding": "Rear heater physical locators are corroborating, not proof of 3/8-2 fitment."
+    }
+  ],
+  "diagnostic_implications": [
+    "Compare rear and mirror output states independently; normal mirror output ends around6 min while rear output persists around12 min. Approximate times are not rigid fault thresholds.",
+    "Voltage/indicator alone does not establish load current or heater temperature. One mirror branch open may leave other energized; both off can reflect common timer feed/output or return, not confirmed failure.",
+    "31/10 common document reference for mirror and switch return; C144:21 window/mirror common listing and C22:6 estate shared rear return are potential loaded-drop correlation contexts, not proof of pump stall causality.",
+    "No runtime changes, forced outputs, probing or physical connection approval; installed profile, safe loading, electrical limits and thermal/load measurements unverified."
+  ],
+  "unresolved_items": [
+    "P144-D01 Actual 3/8-2 timer part, output contact/indicator state matrix, timing tolerances, reset/retrigger and ratings; F10 tap/15I physical verification.",
+    "P144-D02 C65/C66 3/5, C143/C144 7/21, BL-GN→BL transition, mirror element terminal/fitment, branch and shared ground impedance; safe observation requirements.",
+    "P144-D03 Actual body-specific C1/C22/C25 and rear ground configuration, independent segment audit and no simultaneous variant merge."
+  ]
+}
