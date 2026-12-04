@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "record_id": "TP3904202-P132-R2",
+  "record_id": "TP3904202-P132-R3",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49aa34f6",
@@ -460,6 +460,22 @@
       "outcome": "PARTIAL_EVIDENCE",
       "finding": "P134-N02 shows solid 4/16:25 via C155:4 on dedicated ABS diagram, confirming document branch from 3/9 and 7/75:9. P132 dashed profile preserved; no inference all cars fit ABS, or cruise/C2:43/44 behavior.",
       "evidence_locator": "printed p134 / PDF136, P134-N02 shows solid 4/16"
+    },
+    {
+      "id": "P132-D02",
+      "source_page": 134,
+      "source_revision": "TP3904202-P134-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "P134-N02 shows F2/F4 common permanent feed and F1/F24 common 15I BL-Y feed; 15R BL-R separately feeds warning lamps. Corroborates source distinction, not p132 F9/F10 physical taps or key-state transients.",
+      "evidence_locator": "printed p134 P134-N02 shows F2/F4 common permanent feed and F1/F24 common 15I BL-Y feed; 15R BL-R separately feeds warning lamps. Corroborates source distinction, not p132 F9/F10 physical taps or key-state transients."
+    },
+    {
+      "id": "P132-D06",
+      "source_page": 134,
+      "source_revision": "TP3904202-P134-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "P134-N02 confirms dedicated ABS25 branch as independent brake-switch output consumer alongside 7/75:9. Separate ABS15 D+ sense and F24 feed. Does not demonstrate inhibitor-start circuit, stall or direct RUN interruption; brake-signal loading remains a separate diagnostic safety issue.",
+      "evidence_locator": "printed p134 P134-N02 confirms dedicated ABS25 branch as independent brake-switch output consumer alongside 7/75"
     }
   ]
 }
