@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "record_id": "TP3904202-P133-R0",
+  "record_id": "TP3904202-P133-R1",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49aa34f6",
@@ -347,5 +347,31 @@
       132
     ],
     "review_audit_commit": "67174467a85e9995847fc1ca54dd09dbb2e79e63"
-  }
+  },
+  "deferred_reaudit": [
+    {
+      "id": "P133-D02",
+      "source_page": 134,
+      "source_revision": "TP3904202-P134-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "P134-N02 corroborates C7:1 Y-BN and :2 GN-Y electrical paths and actual source C155:4→ABS25. No C139, relay2/45, C7 3–8 physical population or mating face evidence.",
+      "evidence_locator": "printed p134 P134-N02 corroborates C7"
+    },
+    {
+      "id": "P133-D03",
+      "source_page": 134,
+      "source_revision": "TP3904202-P134-R0",
+      "outcome": "CONFLICT",
+      "finding": "P134-N02/N03 confirms separately printed 15I BL-Y and15R BL-R, strengthening p133 versus p103 physical 15I BL-R conflict. Three R conductors drawn from15/1 in p134 are source-local functional branches, not total fitted terminal count.",
+      "evidence_locator": "printed p134 P134-N02/N03 confirms separately printed 15I BL-Y and15R BL-R, strengthening p133 versus p103 physical 15I BL-R conflict. Three R conductors drawn from15/1 in p134 are source-local functional branches, not total fitted terminal count."
+    },
+    {
+      "id": "P133-D04",
+      "source_page": 134,
+      "source_revision": "TP3904202-P134-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "P134-N02 shows F4 supply, C7/3/9 and distinct ABS25/7/75:9 consumers; F9, central31/31/31/10 and8/36 not drawn. No physical ratings or adjustment/actuation evidence.",
+      "evidence_locator": "printed p134 P134-N02 shows F4 supply, C7/3/9 and distinct ABS25/7/75"
+    }
+  ]
 }
