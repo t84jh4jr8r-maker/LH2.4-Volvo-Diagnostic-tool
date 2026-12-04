@@ -1744,6 +1744,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p133 P133-01,02,07",
           "rationale": "Central ground and body lug pictured without individual shield termination or shield conductor. No new circuit-specific shield topology."
+        },
+        {
+          "source_page": 134,
+          "source_revision": "TP3904202-P134-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "P134-N05/N06: front sensor diagrams show separate shield-like symbols linked to R and Y-R conductors respectively at ECU-side routes; no extra cavity or chassis ground inferred. Rear pair twist marking differs. Actual shield termination and bonding remain unverified.",
+          "evidence_locator": "printed p134 P134-N05/N06",
+          "origin_review_commit": "106ec55662c13e3d0aac0aee0d3e93cbbe00d735"
         }
       ]
     },
@@ -5813,6 +5821,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p133 P133-08",
           "rationale": "Physical 15I label supports already recorded color comparator; no contact resistance, thresholds or crank transient."
+        },
+        {
+          "source_page": 134,
+          "source_revision": "TP3904202-P134-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "P134-N02/N03 separates 15I BL-Y feeding F1/F24 from 15R BL-R feeding warning lamps; distinct load groups, not complete switch truth table, contact resistance, overlap or crank transient evidence.",
+          "evidence_locator": "printed p134 P134-N02/N03 separates 15I BL-Y feeding F1/F24 from 15R BL-R feeding warning lamps; distinct load groups, not complete switch truth table, contact resistance, overlap or crank transient evidence.",
+          "origin_review_commit": "c2d56c2c0b77d6e20f913ec77401497752a0f331"
         }
       ]
     },
@@ -16764,6 +16780,14 @@
           "evidence_locator": "printed p132 S132-02",
           "rationale": "C166:6/5→C2:1→C51:5→6/25:50, unnumbered starter ground; upstream branch also feeds relay coil2. No 17/1 or LH30 drawn here, no starter30 cable/31/4 proof, windings/current/timing/rotation not quantified. Separate key50, selector state and actual RPM.",
           "origin_review_commit": "1e4cd7b8f8086b34cd074f08486938137276db29"
+        },
+        {
+          "source_page": 134,
+          "source_revision": "TP3904202-P134-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "P134-N08 independently identifies C2:22 R D+ through C51:4, with new C155:3 R→P→ABS15 branch. Starter and amplifier routes unchanged.",
+          "evidence_locator": "printed p134 P134-N08 independently identifies C2",
+          "origin_review_commit": "18cdf1b921b08f58ddacb4c3c2f4c3a610dfbe9c"
         }
       ],
       "thematic_cross_audits": [
@@ -17298,6 +17322,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p132 S132-02,03",
           "rationale": "Only C2:1/43/44 and C51:5 drawn; no original disputed ECU/ECT/OBD/tach/D+/oil/washer/diagnostic/alternator terminals or profile-specific electrical measurements; no pin equivalence inferred."
+        },
+        {
+          "source_page": 134,
+          "source_revision": "TP3904202-P134-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "P134-N10 corroborates C2:12 BL-P to ABS4/16:31 through C155:7 and OBD A3, not EZK/ICM or protocol proof.",
+          "evidence_locator": "printed p134 P134-N10 corroborates C2",
+          "origin_review_commit": "18cdf1b921b08f58ddacb4c3c2f4c3a610dfbe9c"
         }
       ],
       "thematic_cross_audits": [
@@ -27800,6 +27832,14 @@
           "evidence_locator": "printed p133 P133-03,06,10",
           "rationale": "C7 1 Y-BN,2 GN-Y,5 P,7 W,8 BL-GN and brake switch physical GN-Y/Y-BN reinforce p132 AW side-specific evidence; no 4/3 terminals or dual-input switching matrix shown.",
           "origin_review_commit": "16cfc6d6f443071e155c4e6ab04a5aa98c60b999"
+        },
+        {
+          "source_page": 134,
+          "source_revision": "TP3904202-P134-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "P134-N02 confirms F4→C7:2→3/9→C7:1→7/75:9 plus solid ABS25 branch. Cruise 4/3:3/7 not drawn, no switching timing or option equivalence.",
+          "evidence_locator": "printed p134 P134-N02 confirms F4→C7",
+          "origin_review_commit": "365dcd7516a8342443a9cc63f3bb61fe8b1caa84"
         }
       ],
       "thematic_cross_audits": [
@@ -28277,6 +28317,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p132 S132-02,04",
           "rationale": "No shield termination, C1:24/31/6, raw sensor or E output, EZK20/C51 ground, C132/amplifier/knock; central/start case ground not equivalent."
+        },
+        {
+          "source_page": 134,
+          "source_revision": "TP3904202-P134-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "P134-N04/N07 adds raw rear sensor parallel ABS7/9 and ABS20/34 to31/6. C1:24 and conditioned E not drawn; maintain separate raw and conditioned channels.",
+          "evidence_locator": "printed p134 P134-N04/N07 adds raw rear sensor parallel ABS7/9 and ABS20/34 to31/6. C1",
+          "origin_review_commit": "365dcd7516a8342443a9cc63f3bb61fe8b1caa84"
         }
       ],
       "thematic_cross_audits": [
@@ -28839,6 +28887,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p133 P133-06",
           "rationale": "3/9 plunger and two leads only; no dual-input timing or brake/clutch sequence."
+        },
+        {
+          "source_page": 134,
+          "source_revision": "TP3904202-P134-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "P134-N02 shows another consumer of brake switch output via C155:4 to ABS25; no independent cruise brake input, timing, failure discrimination or actuation data.",
+          "evidence_locator": "printed p134 P134-N02 shows another consumer of brake switch output via C155",
+          "origin_review_commit": "084727f3d9dbd4d6de97eeed67a313f0b4751c76"
         }
       ]
     },
@@ -54529,6 +54585,14 @@
           "evidence_locator": "printed p133 P133-01,03,05,08",
           "rationale": "F9 physical locator, 15I BL-Y and C7:8 BL-GN vs relay2/45:4 BN-W corroborate p132 branch. F2/F6, F9/F10 bridges and exact numbered sockets not shown; no electrical limits.",
           "origin_review_commit": "12ef42372ad2836a5bfdb8831da2c968f7f212e4"
+        },
+        {
+          "source_page": 134,
+          "source_revision": "TP3904202-P134-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "rationale": "P134-N02 shows F2/F4 common drawn permanent supply and F1/F24 common 15I supply; distinct from p86 F2/F6 and F9/F10 circuits. No F9/F10 socket change or identical-color merge.",
+          "evidence_locator": "printed p134 P134-N02 shows F2/F4 common drawn permanent supply and F1/F24 common 15I supply; distinct from p86 F2/F6 and F9/F10 circuits. No F9/F10 socket change or identical-color merge.",
+          "origin_review_commit": "8ac454cbb3978ecffe714d435ec52992df121bbe"
         }
       ]
     },
