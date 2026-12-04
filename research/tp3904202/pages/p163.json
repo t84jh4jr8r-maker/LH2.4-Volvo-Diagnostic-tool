@@ -1,0 +1,188 @@
+{
+  "schema_version": 2,
+  "record_id": "TP3904202-P163-R0",
+  "document": {
+    "id": "TP3904202",
+    "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
+    "printed_page": 163,
+    "pdf_page_1_based": 165
+  },
+  "runtime_changes": false,
+  "vehicle_connection_approved": false,
+  "next": {
+    "printed_page": 164
+  },
+  "status": {
+    "image": "CONFIRMED",
+    "scope": "JAPAN_EXHAUST_WARNING_PHYSICAL_ILLUSTRATIONS_COMPARISON_ONLY",
+    "page_capture_closed": true,
+    "page_audit_complete": false,
+    "topology_approved": false,
+    "target": "JAPAN_MARKET_COMPARISON_ONLY_KR_FITMENT_UNVERIFIED",
+    "audit_limit": "Original Python gate and origin audit pending; no physical approval."
+  },
+  "topic": "Exhaust temperature sensor (Japan) — physical illustrations",
+  "source_locator": "Original PDF SHA256 verified, 173 pages; printed163/PDF165/fitz164, 596x842pt; full 3x and overlapping upper/middle/lower 6x rendered; full, upper and lower details inspected.",
+  "components": [
+    "2/15",
+    "11/12",
+    "15/9",
+    "31/31",
+    "5/1",
+    "11/41",
+    "10/74",
+    "31/10",
+    "15/1",
+    "7/34",
+    "3/1"
+  ],
+  "panels": [
+    {
+      "id": "P163-01",
+      "locator": "upper left central electrical unit",
+      "finding": "Selected red relay 2/15 and F12 position 11/12. Printed relay alias/color list 1/2 R, 2/4 BL-R, 3/8 W, 4/6 SB, 5/5 GN. The explicit 3/8 legend disambiguates the 8-like/S-like internal glyph at outer3 in p162. All five external lead colors corroborate p162. Preserve raw numeric pairs; no DIN semantics, coil/contact pin equivalence beyond p162 symbol, actual mating orientation, relay part number or installed fuse rating inferred. F12 physical locator does not repeat terminal1/3 or resolve alternative 2/4 port notation."
+    },
+    {
+      "id": "P163-02",
+      "locator": "upper left lower central unit",
+      "finding": "Distinct short red 15/9 distribution strip and elongated dark 31/31 strip illustrated adjacent to relay sockets. Selected locations corroborate p162 separate supply and ground rails, not actual resistance, common conductor, socket taps or physical continuity."
+    },
+    {
+      "id": "P163-03",
+      "locator": "upper right cluster rear",
+      "finding": "5/1 rear illustration with D:4 BL-R, C:11 W, 11/41 fuse location and selected red 10/74 lamp holder. 10/74 pictogram rectangular exhaust/catalyst-like symbol with four rising wavy strokes; no installed bulb power, actual color or PCB continuity. C:11 physical label directly corroborates p162 Japan warning path and p114 legend; distinct from C:15 bulb monitor, C:16 D+ and C:9 LH/EZK. p114/p115 10/74/10/91 alternative location remains profile-dependent; no inference of Korean 10/74 fitment or shared diode-test network."
+    },
+    {
+      "id": "P163-04",
+      "locator": "central vehicle overview",
+      "finding": "Perspective sedan illustration with red leaders to central distribution unit, instrument panel, front compartment/body and ignition switch; dashed 15/1 locator at front side region. Leaders denote illustration locations, not exact electrical routes, actual Japanese or Korean fitment, steering configuration, body specification or sensor installation geometry."
+    },
+    {
+      "id": "P163-05",
+      "locator": "lower left upper",
+      "finding": "31/10 multiple-lead body attachment illustration with ground pictogram. Corroborates p162 and p21 Japan relay grounding location family; no individual lead label, fastening torque, loaded impedance, common physical conductor or causal relation to other loads."
+    },
+    {
+      "id": "P163-06",
+      "locator": "lower left lower",
+      "finding": "15/1 covered rectangular distribution block with two mounting ears and three selected R leads. Does not establish total installed lead count, terminal assignments, gauge, routing or branch impedance."
+    },
+    {
+      "id": "P163-07",
+      "locator": "lower center",
+      "finding": "7/34 probe with long cylindrical tip, hex-like body, paired GN and R cable and unnumbered two-way inline connector. Selected connector pin2 GN and pin1 R; sensor-side colors GN/R both shown. Corroborates p162 pair and excludes assumption that a single lead is chassis ground by color. Drawing alone cannot identify sensing technology, material, reference, actual location in exhaust, temperature range, transfer curve, threshold or polarity."
+    },
+    {
+      "id": "P163-08",
+      "locator": "lower right",
+      "finding": "3/1 rear electrical switch and separate mechanical lock. Two distinct terminal30 R leads and selected15R BL-R. Corroborates p162 feed and prior p6/p105/p109/p129 documentary labels. No 15I, X, 50 labels, complete contact truth table, actual cavity orientation, resistance or key-state measurement."
+    }
+  ],
+  "terminal_labels": {
+    "2/15": {
+      "1/2": "R",
+      "2/4": "BL-R",
+      "3/8": "W",
+      "4/6": "SB",
+      "5/5": "GN"
+    },
+    "11/12": "highlighted position only",
+    "15/9": "short red strip",
+    "31/31": "elongated dark strip",
+    "5/1": {
+      "D:4": "BL-R",
+      "C:11": "W",
+      "11/41": "selected fuse position",
+      "10/74": "selected holder and pictogram"
+    },
+    "31/10": "body attachment",
+    "15/1": [
+      "R",
+      "R",
+      "R"
+    ],
+    "7/34": {
+      "unnumbered_inline_connector": {
+        "1": "R",
+        "2": "GN"
+      },
+      "sensor_side": [
+        "GN",
+        "R"
+      ]
+    },
+    "3/1": {
+      "30": [
+        "R",
+        "R"
+      ],
+      "15R": "BL-R"
+    }
+  },
+  "market_exclusions": [
+    {
+      "endpoint": "Japan 2/15,7/34,10/74 and dedicated wiring",
+      "status": "JAPAN_COMPARISON_ONLY",
+      "note": "Physical counterpart to p162 explicitly Japan market; Korean target equipment not inferred. Shared references require independently corroborated target profile."
+    }
+  ],
+  "source_conflicts": [
+    {
+      "id": "P163-C01",
+      "finding": "p162 outer3 internal 8-like/S-like glyph now document-disambiguated by p163 explicit 3/8 W. Preserve original p162 transcription and append clarification; no physical mating or DIN inference."
+    },
+    {
+      "id": "P163-C02",
+      "finding": "p163 10/74 holder and C:11 W confirm Japan-specific warning assignment but do not resolve actual fitted 10/91 alternative or warning-test PCB topology."
+    },
+    {
+      "id": "P163-C03",
+      "finding": "F12 locator without numbered ports and 15/9/31/31 separate illustrated strips; no resolution of p102/p128/p130 port2/3/4 distinctions. Three R selected on 15/1 not proof total number."
+    }
+  ],
+  "cross_references": [
+    {
+      "page": 162,
+      "finding": "Direct physical counterpart; five relay numeric aliases including3/8, both sensor pin colors, D:4/C:11, fuse locations and separate rails corroborated."
+    },
+    {
+      "page": 4,
+      "finding": "F12 nominal rating and port1/3,15/9 rail and ignition switch; p163 no socket numbering."
+    },
+    {
+      "page": 6,
+      "finding": "Two30 R and15R BL-R, no additional switch state information."
+    },
+    {
+      "page": 21,
+      "finding": "Japan exhaust warning relay 31/10 list; no installed conductor measurement."
+    },
+    {
+      "page": 109,
+      "finding": "Separate 15/9 and31/31 strip illustrations, F12 and 31/10 location family; different loads."
+    },
+    {
+      "page": 114,
+      "finding": "C:11 W and10/74 vs10/91 variants, D:4 and11/41; no PCB evidence."
+    },
+    {
+      "page": 115,
+      "finding": "10/74 selected physical rear holder and pictogram complement front alternative label."
+    }
+  ],
+  "diagnostic_implications": [
+    "Japan comparison only; retain relay alias clarification, do not add 850°C limit or Japan warning branch to default Korean 940. Maintain Korean MCC scope.",
+    "No observer drive or warning injection; no actual voltage, transient, impedance, leakage, capacitance, bandwidth, accuracy, unpowered/fault behavior, ground/shield, USB isolation or FMEA approval."
+  ],
+  "unresolved_items": [
+    "P163-D01 Actual Japan 2/15 part/socket and sensor technology/transfer/installed routing; document 3/8 alias clarified, physical verification remains.",
+    "P163-D02 Physical F12 ports/15/9/31/31/31/10 and cluster C11/D4/11/41/10/74 vs 10/91 fitted variant and topology; Korean applicability not established."
+  ],
+  "sequential_review_disposition": {
+    "base_commit": "f2cb73ed9327875d2748289430ae4bc3cb2736eb",
+    "status": "SOURCE_CAPTURE_REVIEW_PENDING",
+    "canonical_ledger_changed": false,
+    "origin_pages_changed": false,
+    "review_decisions": []
+  }
+}
