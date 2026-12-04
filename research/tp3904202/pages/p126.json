@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "record_id": "TP3904202-P126-R0",
+  "record_id": "TP3904202-P126-R1",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -565,5 +565,47 @@
       125
     ],
     "review_audit_commit": "bcb9aea4d2960d1eaa4eb8f7676c5e0671685c48"
-  }
+  },
+  "deferred_reaudit": [
+    {
+      "id": "P126-D01",
+      "source_page": 127,
+      "source_revision": "TP3904202-P127-R0",
+      "outcome": "CONFLICT",
+      "finding": "X OR and same physical fuse highlights as p125 conflict p126 X SB and functional2/5/14/16/26; A13 OR only confirms radio side, no F16/F14 protected outlet proof.",
+      "evidence_locator": "printed p127 panels A/F/M/I"
+    },
+    {
+      "id": "P126-D02",
+      "source_page": 127,
+      "source_revision": "TP3904202-P127-R0",
+      "outcome": "CONFLICT",
+      "finding": "C1:22 R-SB vs functional GN-GR, :23 GN-R agrees, :26/:31/:32 extra conflicting rows; C98:1 W-SB confirms branch presence not D5 destination/market or F5/F3. No fuse bridge or pin alias.",
+      "evidence_locator": "printed p127 panels J/D"
+    },
+    {
+      "id": "P126-D03",
+      "source_page": 127,
+      "source_revision": "TP3904202-P127-R0",
+      "outcome": "CONFLICT",
+      "finding": "All21 radio color labels including B10 Y-GR/B5 GN-SB/B6 Y-SB match p126; C3 physical31/32 vs functional35/36, C1:31/32 extra Y-W/W. Door-side labels agree; no polarity/impedance or actual fitment.",
+      "evidence_locator": "printed p127 panels I/G/J/C/E/K"
+    },
+    {
+      "id": "P126-D04",
+      "source_page": 127,
+      "source_revision": "TP3904202-P127-R0",
+      "outcome": "CONFLICT",
+      "finding": "CD feed GN-SB dashed vs GN-BN functional, optional3/52 vs direct command; only31/18 ground, 16/16 R/SB and separate two-line fitting illustrated. No RF pin identity, shield, load or fitted switch proof.",
+      "evidence_locator": "printed p127 panels B/D/N/O"
+    },
+    {
+      "id": "P126-D05",
+      "source_page": 127,
+      "source_revision": "TP3904202-P127-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "A5 Y-W, A10 W and A11 BL corroborated; no literal relay2/37:12 or 2/3:6, cluster-side transitions or electrical transfer proof.",
+      "evidence_locator": "printed p127 panel I"
+    }
+  ]
 }
