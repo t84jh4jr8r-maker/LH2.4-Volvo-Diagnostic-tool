@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "record_id": "TP3904202-P156-R0",
+  "record_id": "TP3904202-P156-R1",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -1431,5 +1431,23 @@
     "ledger_reviews": 10243,
     "new_items": 2,
     "pending_candidates": []
-  }
+  },
+  "deferred_reaudit": [
+    {
+      "id": "P156-D01",
+      "source_page": 157,
+      "source_revision": "TP3904202-P157-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "X SB and two30 R, F16 position, C19 upper1 SB/lower unnumbered SB, 15/1 three selected R and31/10 attachment corroborate p156 protected feed and return profile. 6/28 location only; actual socket and lower C19 cavity, loaded current/impedance unverified.",
+      "evidence_locator": "printed p157 / PDF159, P157-01/04–08/C03"
+    },
+    {
+      "id": "P156-D02",
+      "source_page": 157,
+      "source_revision": "TP3904202-P157-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "4/43 B1 Y-W/B3 W-SB/B4 Y-R/B5 W-BN and C1 SB/C2 R-W agree p156, B6 external lead not shown. 20/18 top four-way label set agrees T; two identical two-way groups cannot assign M versus G/bypass from labels alone. No resistance, thermal device, contact matrix or actual mating orientation.",
+      "evidence_locator": "printed p157 / PDF159, P157-02/03/C01/C02"
+    }
+  ]
 }
