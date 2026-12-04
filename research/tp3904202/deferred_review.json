@@ -762,6 +762,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p124 S124-01/02/03",
           "rationale": "No measured voltage or transient limits, supply current, input loading or safe connection specification."
+        },
+        {
+          "source_page": 128,
+          "source_revision": "TP3904202-P128-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p128 S128-01–06; M128-1–3",
+          "rationale": "Red state highlights qualitative; no numeric voltage, current, impedance or transient limits."
         }
       ]
     },
@@ -1651,6 +1658,13 @@
           "rationale": "16/16 separate two-line lead and unnumbered two-hole fitting are physically illustrated, in addition to R and SB. No RF center/shield termination identity, actual bonding or sensor-ground equivalence.",
           "evidence_locator": "printed p127 panel D",
           "origin_review_commit": "69d807ee32c86663060eb72461a117e2c0af8516"
+        },
+        {
+          "source_page": 128,
+          "source_revision": "TP3904202-P128-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p128 S128-05–06",
+          "rationale": "Ground symbols and internal relay branch shown; no shield or EZK20/C51/C132 shield termination evidence."
         }
       ]
     },
@@ -3988,6 +4002,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Seven highlighted fuse positions, no ampere ratings or actual installed fuse values.",
           "evidence_locator": "printed p127 panel M"
+        },
+        {
+          "source_page": 128,
+          "source_revision": "TP3904202-P128-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p128 S128-01",
+          "rationale": "F12:1/4 route shown without ampere marking or fitted equipment verification."
         }
       ]
     },
@@ -4699,6 +4720,14 @@
           "rationale": "Highlights18/19/24/28/29/32/33 do not match functional F2/5/14/16/26, identical to p125. No protected ACC F14/F16 or fitted fuse allocation resolution.",
           "evidence_locator": "printed p127 panel M; p126/p5",
           "origin_review_commit": "6e37b8e83f469eea2dcd6778ed7ba026060e5e9f"
+        },
+        {
+          "source_page": 128,
+          "source_revision": "TP3904202-P128-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p128 S128-01",
+          "rationale": "F12 inlet1 BL-R from15R and outlet4 BL-R to M46 2/8:1/15 explicit; p68 outlet3, p102 outlet2 remain separate. No F13/F11/15/9 tap equivalence, current, shared loaded drop or actual socket proof.",
+          "origin_review_commit": "3fccc6cea6f7abae0b9fb433e9a0ce8d3853ac9a"
         }
       ]
     },
@@ -5545,6 +5574,14 @@
           "rationale": "X OR physical vs functional X SB repeated; two30 R leads shown. No contact resistance, thresholds or crank waveform.",
           "evidence_locator": "printed p127 panel A; p126 S126-01",
           "origin_review_commit": "e55f8bb26abb6abdcb685a47c5b5fe1b3cb87fbb"
+        },
+        {
+          "source_page": 128,
+          "source_revision": "TP3904202-P128-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p128 S128-01",
+          "rationale": "3/1 two 30 R and15R BL-R corroborate p6/p102 ignition feed. No 15I or X conductor, contact resistance or transient measurement.",
+          "origin_review_commit": "3fccc6cea6f7abae0b9fb433e9a0ce8d3853ac9a"
         }
       ]
     },
@@ -6301,6 +6338,13 @@
           "rationale": "Switch rear view and separate lock illustration, X and two30 labels; no fitted part or mating-side confirmation.",
           "evidence_locator": "printed p127 panel A",
           "origin_review_commit": "e55f8bb26abb6abdcb685a47c5b5fe1b3cb87fbb"
+        },
+        {
+          "source_page": 128,
+          "source_revision": "TP3904202-P128-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p128 S128-01–06",
+          "rationale": "Functional schematic, not actual fitted switch/relay equipment or mating orientation. p129 remains sequential lookahead."
         }
       ]
     },
@@ -6933,6 +6977,14 @@
           "evidence_locator": "printed p119 P119-C",
           "rationale": "2/37 physical socket-area locator and all five DIN/number aliases, including 5/87b Y, provide corroboration; actual part and mating continuity not established.",
           "origin_review_commit": "d1aa9e9030cf23e18dca7c53bf17d972e11a17d8"
+        },
+        {
+          "source_page": 128,
+          "source_revision": "TP3904202-P128-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p128 S128-02–06",
+          "rationale": "M46 2/8 selected numeric/DIN terminals 1/15,2/31,3/87,4/86,8/85,9/87b; p129 lookahead corroborates labels, not installed relay part/socket or continuity.",
+          "origin_review_commit": "3fccc6cea6f7abae0b9fb433e9a0ce8d3853ac9a"
         }
       ]
     },
@@ -7332,6 +7384,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "2/37:12 offpage only, no coil/contact/cavity/87b, physical rail/D3 or regional load evidence.",
           "evidence_locator": "printed p126 S126-03"
+        },
+        {
+          "source_page": 128,
+          "source_revision": "TP3904202-P128-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p128 S128-02–06; M128-1–3",
+          "rationale": "M46 electronic K block,85 interlock,86 request, dual output and separate lamp/solenoid; engage/disengage both drawn with closed switches but different outputs. No AW equivalence, internal latch timing, ratings or suppression proven; p130/131 required.",
+          "origin_review_commit": "3fccc6cea6f7abae0b9fb433e9a0ce8d3853ac9a"
         }
       ]
     },
@@ -7576,8 +7636,17 @@
         "2/8"
       ],
       "requirement": "Transmission-specific path",
-      "status": "OPEN",
-      "reviews": []
+      "status": "PARTIAL",
+      "reviews": [
+        {
+          "source_page": 128,
+          "source_revision": "TP3904202-P128-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p128 S128-02–06; M128-1–3",
+          "rationale": "M46 electronic K block,85 interlock,86 request, dual output and separate lamp/solenoid; engage/disengage both drawn with closed switches but different outputs. No AW equivalence, internal latch timing, ratings or suppression proven; p130/131 required.",
+          "origin_review_commit": "3fccc6cea6f7abae0b9fb433e9a0ce8d3853ac9a"
+        }
+      ]
     },
     {
       "id": "P008-D01",
@@ -11862,6 +11931,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Only selected C1:22/23/26/31/32/35/36, not sender/primer pump, speed sensor, pin24, heater/window, 31/6, sealed7/33 or their orientation.",
           "evidence_locator": "printed p127 panels J/O"
+        },
+        {
+          "source_page": 128,
+          "source_revision": "TP3904202-P128-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p128 S128-04–05",
+          "rationale": "No C1:24 or C2:10/C3:7 path; C2:25 M46 is different cavity; no inference."
         }
       ],
       "thematic_cross_audits": [
@@ -13505,7 +13581,7 @@
         "C2"
       ],
       "requirement": "Do not merge REX-I with B230FB/EZK; actual orientation and fitment require corroboration",
-      "status": "PARTIAL",
+      "status": "CONFLICT",
       "reviews": [
         {
           "source_page": 11,
@@ -13993,6 +14069,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p119 P119-A–I; compare origin issue",
           "rationale": "C2:38/39 physical pair only, no other C2 profiles or mating-side determination."
+        },
+        {
+          "source_page": 128,
+          "source_revision": "TP3904202-P128-R0",
+          "outcome": "CONFLICT",
+          "evidence_locator": "printed p128 S128-04",
+          "rationale": "C2:25 dashed Y-GR from M46 relay9/87b to C117:2 differs from LH A2 GN-W/GN-GR/GN-R evidence. Document profile/cavity conflict retained; no electrical merge, fitted pin selection or continuity; C2:9 not shown.",
+          "origin_review_commit": "3fccc6cea6f7abae0b9fb433e9a0ce8d3853ac9a"
         }
       ]
     },
@@ -14556,6 +14640,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C3:31/32 physical audio labels only, no C2:10, C3:7/9, LH/coil/MAF/IAC/HO2S or other engine pins.",
           "evidence_locator": "printed p127 panel G"
+        },
+        {
+          "source_page": 128,
+          "source_revision": "TP3904202-P128-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p128 S128-04–05",
+          "rationale": "No C1:24 or C2:10/C3:7 path; C2:25 M46 is different cavity; no inference."
         }
       ],
       "thematic_cross_audits": [
@@ -15065,6 +15156,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p119 P119-A–I; compare origin issue",
           "rationale": "No C2:9 or25; ambient 38/39 distinct."
+        },
+        {
+          "source_page": 128,
+          "source_revision": "TP3904202-P128-R0",
+          "outcome": "CONFLICT",
+          "evidence_locator": "printed p128 S128-04",
+          "rationale": "C2:25 dashed Y-GR from M46 relay9/87b to C117:2 differs from LH A2 GN-W/GN-GR/GN-R evidence. Document profile/cavity conflict retained; no electrical merge, fitted pin selection or continuity; C2:9 not shown.",
+          "origin_review_commit": "3fccc6cea6f7abae0b9fb433e9a0ce8d3853ac9a"
         }
       ]
     },
@@ -15574,6 +15673,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p119 P119-A–I; compare origin issue",
           "rationale": "No C2:20/21 coolant sender; 7/69 ambient sensor distinct."
+        },
+        {
+          "source_page": 128,
+          "source_revision": "TP3904202-P128-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p128 S128-01,04",
+          "rationale": "Only C2:25 dashed M46 and5/1 L:1/D:3 shown; no referenced temperature/starter/alternator/tach/EZK supply, C2:9/32/33 or amplifier route."
         }
       ],
       "thematic_cross_audits": [
@@ -16094,6 +16200,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p119 P119-A–I; compare origin issue",
           "rationale": "No starter, generator D+ or amplifier paths."
+        },
+        {
+          "source_page": 128,
+          "source_revision": "TP3904202-P128-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p128 S128-01,04",
+          "rationale": "Only C2:25 dashed M46 and5/1 L:1/D:3 shown; no referenced temperature/starter/alternator/tach/EZK supply, C2:9/32/33 or amplifier route."
         }
       ],
       "thematic_cross_audits": [
@@ -16133,7 +16246,7 @@
         "OBD"
       ],
       "requirement": "Verify endpoints; no protocol inferred from table",
-      "status": "RESOLVED_DOCUMENT",
+      "status": "CONFLICT",
       "reviews": [
         {
           "source_page": 20,
@@ -16606,6 +16719,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p119 P119-A–I; compare origin issue",
           "rationale": "No OBD or ICM connections."
+        },
+        {
+          "source_page": 128,
+          "source_revision": "TP3904202-P128-R0",
+          "outcome": "CONFLICT",
+          "evidence_locator": "printed p128 S128-04",
+          "rationale": "C2:25 dashed Y-GR from M46 relay9/87b to C117:2 differs from LH A2 GN-W/GN-GR/GN-R evidence. Document profile/cavity conflict retained; no electrical merge, fitted pin selection or continuity; C2:9 not shown.",
+          "origin_review_commit": "3fccc6cea6f7abae0b9fb433e9a0ce8d3853ac9a"
         }
       ],
       "thematic_cross_audits": [
@@ -17123,6 +17244,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p119 P119-A–I; compare origin issue",
           "rationale": "No C2:32/33 or turbo supply option."
+        },
+        {
+          "source_page": 128,
+          "source_revision": "TP3904202-P128-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p128 S128-01,04",
+          "rationale": "Only C2:25 dashed M46 and5/1 L:1/D:3 shown; no referenced temperature/starter/alternator/tach/EZK supply, C2:9/32/33 or amplifier route."
         }
       ]
     },
@@ -17139,7 +17267,7 @@
         "C2"
       ],
       "requirement": "Physical verification only; dash not proof of vacant cavity",
-      "status": "PARTIAL",
+      "status": "CONFLICT",
       "reviews": [
         {
           "source_page": 22,
@@ -17609,6 +17737,14 @@
           "evidence_locator": "printed p119 P119-F,H,E",
           "rationale": "Physical C2:38 GN-Y and39 GN-R adjacent labelled cavities corroborate p118 paths to D7 and 7/69. Viewing side and actual continuity remain unverified.",
           "origin_review_commit": "c19d5151a9f5101caa5293f47216088ac7cf6017"
+        },
+        {
+          "source_page": 128,
+          "source_revision": "TP3904202-P128-R0",
+          "outcome": "CONFLICT",
+          "evidence_locator": "printed p128 S128-04",
+          "rationale": "C2:25 dashed Y-GR from M46 relay9/87b to C117:2 differs from LH A2 GN-W/GN-GR/GN-R evidence. Document profile/cavity conflict retained; no electrical merge, fitted pin selection or continuity; C2:9 not shown.",
+          "origin_review_commit": "3fccc6cea6f7abae0b9fb433e9a0ce8d3853ac9a"
         }
       ]
     },
@@ -20985,6 +21121,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "31/18 and RF device, not engine shield/grounds. C3 cavity31/32 denotes two separate numbered positions, not ground31/32; no EZK evidence.",
           "evidence_locator": "printed p127 panels B/G/D"
+        },
+        {
+          "source_page": 128,
+          "source_revision": "TP3904202-P128-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p128 S128-05–06",
+          "rationale": "Ground symbols and internal relay branch shown; no shield or EZK20/C51/C132 shield termination evidence."
         }
       ]
     },
@@ -24376,6 +24519,14 @@
           "rationale": "Only31/18 ground physically illustrated vs p126 separate31/9,31/10,31/11; no relabel, rear primer pump, LH main pump or seat/brake physical shared conductor.",
           "evidence_locator": "printed p127 panel B; p126",
           "origin_review_commit": "4b51142c0c631028f0e13e982875dce0279ab0c5"
+        },
+        {
+          "source_page": 128,
+          "source_revision": "TP3904202-P128-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p128 S128-05",
+          "rationale": "M46 relay2/31 SB and clusterD:3 BN return to31/31→31/10 SB; 8/1 separate31/28 and3/42-1 unnumbered ground. Additional drawn central return load; no common conductor impedance or link to other cited circuits measured.",
+          "origin_review_commit": "3fccc6cea6f7abae0b9fb433e9a0ce8d3853ac9a"
         }
       ]
     },
@@ -25296,6 +25447,14 @@
             "retained_current_status": "PARTIAL"
           },
           "origin_review_commit": "fd5e54a8a38ee909194b944ece2c235aa01662ab"
+        },
+        {
+          "source_page": 128,
+          "source_revision": "TP3904202-P128-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p128 S128-01",
+          "rationale": "F12 inlet1 BL-R from15R and outlet4 BL-R to M46 2/8:1/15 explicit; p68 outlet3, p102 outlet2 remain separate. No F13/F11/15/9 tap equivalence, current, shared loaded drop or actual socket proof.",
+          "origin_review_commit": "3fccc6cea6f7abae0b9fb433e9a0ce8d3853ac9a"
         }
       ],
       "thematic_cross_audits": [
@@ -27501,6 +27660,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p124 S124-03",
           "rationale": "Off-page illumination branches only, no stalk live terminal or tach branch A6."
+        },
+        {
+          "source_page": 128,
+          "source_revision": "TP3904202-P128-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p128 S128-02–03",
+          "rationale": "3/4 in C166 numbering is not stalk3/4; 3/43 and3/42-1 belong to M46."
         }
       ]
     },
@@ -27517,7 +27683,7 @@
         "C166"
       ],
       "requirement": "Verify exact diagram or state evidence without assuming installed fitment, numerical limits or live connection safety.",
-      "status": "OPEN",
+      "status": "PARTIAL",
       "reviews": [
         {
           "source_page": 42,
@@ -27588,6 +27754,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C166 reverse pins only; no cruise module/connector.",
           "evidence_locator": "printed p103 C166; P031-D01 comparison"
+        },
+        {
+          "source_page": 128,
+          "source_revision": "TP3904202-P128-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p128 S128-02–03",
+          "rationale": "M46 C166:1/2 BN/BL request and3/4 Y/BL-SB→GN/GR, C15:1/2 actuator/interlock. Distinct from cruise and AW; no actual mating view or fitment.",
+          "origin_review_commit": "3fccc6cea6f7abae0b9fb433e9a0ce8d3853ac9a"
         }
       ],
       "thematic_cross_audits": [
@@ -28546,6 +28720,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p119 P119-A–I; compare origin issue",
           "rationale": "No EZK5/6, F1 or C2:9 supply path."
+        },
+        {
+          "source_page": 128,
+          "source_revision": "TP3904202-P128-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p128 S128-01,04",
+          "rationale": "Only C2:25 dashed M46 and5/1 L:1/D:3 shown; no referenced temperature/starter/alternator/tach/EZK supply, C2:9/32/33 or amplifier route."
         }
       ],
       "thematic_cross_audits": [
@@ -29208,6 +29389,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p119 P119-A–I; compare origin issue",
           "rationale": "No C2:32 BN or NA/turbo profile evidence."
+        },
+        {
+          "source_page": 128,
+          "source_revision": "TP3904202-P128-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p128 S128-01,04",
+          "rationale": "Only C2:25 dashed M46 and5/1 L:1/D:3 shown; no referenced temperature/starter/alternator/tach/EZK supply, C2:9/32/33 or amplifier route."
         }
       ]
     },
@@ -29704,6 +29892,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p119 P119-A–I; compare origin issue",
           "rationale": "No EZK5/F1 or C2:32/:9 supply."
+        },
+        {
+          "source_page": 128,
+          "source_revision": "TP3904202-P128-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p128 S128-01,04",
+          "rationale": "Only C2:25 dashed M46 and5/1 L:1/D:3 shown; no referenced temperature/starter/alternator/tach/EZK supply, C2:9/32/33 or amplifier route."
         }
       ],
       "thematic_cross_audits": [
@@ -30342,6 +30537,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Cluster A5/B1 illumination and C3 audio35/36 only; no tach, fuel/temp/speed, warning diodes, D/E connector, oil/washer or observer safety evidence.",
           "evidence_locator": "printed p126 S126-03/06"
+        },
+        {
+          "source_page": 128,
+          "source_revision": "TP3904202-P128-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p128 S128-01,04",
+          "rationale": "Only C2:25 dashed M46 and5/1 L:1/D:3 shown; no referenced temperature/starter/alternator/tach/EZK supply, C2:9/32/33 or amplifier route."
         }
       ]
     },
@@ -31112,6 +31314,14 @@
           "rationale": "15/1 seven selected unindexed leads four R plus Y-R, VO, P-SB; no branch-to-rail, alternator cable, F2/F9 socket or physical total.",
           "evidence_locator": "printed p127 panel F",
           "origin_review_commit": "a19d1a5088b4a27a00205e1fc521e326c742a6cc"
+        },
+        {
+          "source_page": 128,
+          "source_revision": "TP3904202-P128-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p128 S128-01",
+          "rationale": "15/1 R from battery, two R outputs to3/1:30; p129 selective three R lookahead. No alternator route, rail geometry, other branch continuity or voltage drop proven.",
+          "origin_review_commit": "3fccc6cea6f7abae0b9fb433e9a0ce8d3853ac9a"
         }
       ]
     },
@@ -31683,6 +31893,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p119 P119-A–I; compare origin issue",
           "rationale": "No alternator physical terminals."
+        },
+        {
+          "source_page": 128,
+          "source_revision": "TP3904202-P128-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p128 S128-01,04",
+          "rationale": "Only C2:25 dashed M46 and5/1 L:1/D:3 shown; no referenced temperature/starter/alternator/tach/EZK supply, C2:9/32/33 or amplifier route."
         }
       ]
     },
@@ -31759,6 +31976,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C166:7/8 reverse only, no starter-side3/4 or5/6, terminal50 or3/40 start matrix; no rotation evidence.",
           "evidence_locator": "printed p103 C166,3/10,3/1; P042-D01 comparison"
+        },
+        {
+          "source_page": 128,
+          "source_revision": "TP3904202-P128-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p128 S128-02–03",
+          "rationale": "M46 uses C166:1–4 for request/output/interlock, not AW inhibitor3/40 or starter C166:5/6. No LH30, P/N matrix, stall causal proof or AW part selection.",
+          "origin_review_commit": "3fccc6cea6f7abae0b9fb433e9a0ce8d3853ac9a"
         }
       ],
       "thematic_cross_audits": [
@@ -31838,6 +32063,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C166:7/8 reverse only, no starter-side3/4 or5/6, terminal50 or3/40 start matrix; no rotation evidence.",
           "evidence_locator": "printed p103 C166,3/10,3/1; P042-D02 comparison"
+        },
+        {
+          "source_page": 128,
+          "source_revision": "TP3904202-P128-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p128 S128-02–03",
+          "rationale": "M46 uses C166:1–4 for request/output/interlock, not AW inhibitor3/40 or starter C166:5/6. No LH30, P/N matrix, stall causal proof or AW part selection.",
+          "origin_review_commit": "3fccc6cea6f7abae0b9fb433e9a0ce8d3853ac9a"
         }
       ],
       "thematic_cross_audits": [
@@ -32001,6 +32234,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C166:7/8 reverse only, no starter-side3/4 or5/6, terminal50 or3/40 start matrix; no rotation evidence.",
           "evidence_locator": "printed p103 C166,3/10,3/1; P043-D01 comparison"
+        },
+        {
+          "source_page": 128,
+          "source_revision": "TP3904202-P128-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p128 S128-02–03",
+          "rationale": "M46 uses C166:1–4 for request/output/interlock, not AW inhibitor3/40 or starter C166:5/6. No LH30, P/N matrix, stall causal proof or AW part selection.",
+          "origin_review_commit": "3fccc6cea6f7abae0b9fb433e9a0ce8d3853ac9a"
         }
       ],
       "thematic_cross_audits": [
@@ -33838,6 +34079,14 @@
           "rationale": "31/18 only vs functional31/10 etc; cannot merge front grounds or infer lighting/fan/pump correlated drop.",
           "evidence_locator": "printed p127 panel B",
           "origin_review_commit": "4169ef35822f07adb3462b40c770ad8a1639e687"
+        },
+        {
+          "source_page": 128,
+          "source_revision": "TP3904202-P128-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p128 S128-05",
+          "rationale": "M46 relay2/31 SB and clusterD:3 BN return to31/31→31/10 SB; 8/1 separate31/28 and3/42-1 unnumbered ground. Additional drawn central return load; no common conductor impedance or link to other cited circuits measured.",
+          "origin_review_commit": "5e2968f206e2b195d19721ace4d6b2935cdd08b4"
         }
       ]
     },
@@ -34690,6 +34939,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Audio C3 and radio A/B housing only, no regional lighting relays/lamp terminals, external radio6 interconnect, actual switch/stalk, market proof or independent lighting coverage.",
           "evidence_locator": "printed p127 panels G/I/B"
+        },
+        {
+          "source_page": 128,
+          "source_revision": "TP3904202-P128-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p128 S128-04–05",
+          "rationale": "M46 C2:25/central return only; no market headlamp/foglamp relay, connectors, parts or topology."
         }
       ],
       "owner_annotations": [
@@ -39503,6 +39759,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Audio C3 and radio A/B housing only, no regional lighting relays/lamp terminals, external radio6 interconnect, actual switch/stalk, market proof or independent lighting coverage.",
           "evidence_locator": "printed p127 panels G/I/B"
+        },
+        {
+          "source_page": 128,
+          "source_revision": "TP3904202-P128-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p128 S128-04–05",
+          "rationale": "M46 C2:25/central return only; no market headlamp/foglamp relay, connectors, parts or topology."
         }
       ],
       "owner_annotations": [
@@ -40877,6 +41140,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Audio C3 and radio A/B housing only, no regional lighting relays/lamp terminals, external radio6 interconnect, actual switch/stalk, market proof or independent lighting coverage.",
           "evidence_locator": "printed p127 panels G/I/B"
+        },
+        {
+          "source_page": 128,
+          "source_revision": "TP3904202-P128-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p128 S128-04–05",
+          "rationale": "M46 C2:25/central return only; no market headlamp/foglamp relay, connectors, parts or topology."
         }
       ]
     },
@@ -41309,6 +41579,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Audio C3 and radio A/B housing only, no regional lighting relays/lamp terminals, external radio6 interconnect, actual switch/stalk, market proof or independent lighting coverage.",
           "evidence_locator": "printed p127 panels G/I/B"
+        },
+        {
+          "source_page": 128,
+          "source_revision": "TP3904202-P128-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p128 S128-04–05",
+          "rationale": "M46 C2:25/central return only; no market headlamp/foglamp relay, connectors, parts or topology."
         }
       ],
       "owner_annotations": [
@@ -46663,6 +46940,14 @@
           "rationale": "C166:8 BL-R (GR),7 SB (W) explicitly; C15 and3/10 locations including alternate selector view; no C15 pin numerals, actual gearbox fitment or contact matrix.",
           "evidence_locator": "printed p103 original physical panels; P068-D01 comparison",
           "origin_review_commit": "fe05c039f899b80035882554fd66542e7ec8dcd9"
+        },
+        {
+          "source_page": 128,
+          "source_revision": "TP3904202-P128-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p128 S128-02–03",
+          "rationale": "M46 C15:1 GN→Y and2 GR→BL-SB, C166:3/4 Y/BL-SB→GN/GR; p68 reverse C15:3/4 and C166:7/8 distinct. No reversing switch3/10 or AW fitted continuity.",
+          "origin_review_commit": "5e2968f206e2b195d19721ace4d6b2935cdd08b4"
         }
       ],
       "thematic_cross_audits": [
@@ -47068,6 +47353,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C1/C98 audio/antenna illustration only; no rear lamp carrier/monitor/turn/reverse/fog wiring, D5 pins2/5/6/7/8 or rear fog lead multiplicity. Cannot infer lamp fitment.",
           "evidence_locator": "printed p127 panels D/J/O"
+        },
+        {
+          "source_page": 128,
+          "source_revision": "TP3904202-P128-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p128 S128-01",
+          "rationale": "F12 inlet1 BL-R from15R and outlet4 BL-R to M46 2/8:1/15 explicit; p68 outlet3, p102 outlet2 remain separate. No F13/F11/15/9 tap equivalence, current, shared loaded drop or actual socket proof.",
+          "origin_review_commit": "5e2968f206e2b195d19721ace4d6b2935cdd08b4"
         }
       ],
       "thematic_cross_audits": [
@@ -47130,6 +47423,14 @@
           "rationale": "C166 reverse7/8 labels and C15/3/10 locations corroborated, no actual mating side, continuity or gearbox configuration.",
           "evidence_locator": "printed p103 original physical panels; P069-D01 comparison",
           "origin_review_commit": "2e6f91022ebe968ac8c4b96cb9e73c72ef4b1fcf"
+        },
+        {
+          "source_page": 128,
+          "source_revision": "TP3904202-P128-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p128 S128-02–03",
+          "rationale": "M46 C15:1 GN→Y and2 GR→BL-SB, C166:3/4 Y/BL-SB→GN/GR; p68 reverse C15:3/4 and C166:7/8 distinct. No reversing switch3/10 or AW fitted continuity.",
+          "origin_review_commit": "5e2968f206e2b195d19721ace4d6b2935cdd08b4"
         }
       ],
       "thematic_cross_audits": [
@@ -47238,6 +47539,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C166:7/8 reverse only, no starter-side3/4 or5/6, terminal50 or3/40 start matrix; no rotation evidence.",
           "evidence_locator": "printed p103 C166,3/10,3/1; P068-D04 comparison"
+        },
+        {
+          "source_page": 128,
+          "source_revision": "TP3904202-P128-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p128 S128-02–03",
+          "rationale": "M46 C166:3/4 explicitly actuator/interlock, differs from p133 AW lookahead start/shift-lock physical3/4 alias and p132 5/6. Transmission-specific comparison; original AW conflict remains.",
+          "origin_review_commit": "5e2968f206e2b195d19721ace4d6b2935cdd08b4"
         }
       ],
       "thematic_cross_audits": [
@@ -47444,6 +47753,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p117 physical panels and central route; p116 comparison",
           "rationale": "15R BL-R shown without shift-lock, start-node loading or causal measurements."
+        },
+        {
+          "source_page": 128,
+          "source_revision": "TP3904202-P128-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p128 S128-01–03; M128-1–3",
+          "rationale": "M46 load separately fed from15R/F12:4. Shared 15R ancestry is not proof of AW shift-lock, LH30 or stall effects; no loaded drop or backfeed.",
+          "origin_review_commit": "5e2968f206e2b195d19721ace4d6b2935cdd08b4"
         }
       ],
       "thematic_cross_audits": [
@@ -49133,6 +49450,14 @@
           "rationale": "Sequential original p99 confirms exact GN-R (GN-W) at C2:25; same-page C3:6 and4/23:12 GN-GR corroborate p98 other fragments. Color discrepancy remains localized, no fitted wire selection.",
           "evidence_locator": "p99 original 6x physical panels; P075-C-D01 comparison",
           "origin_review_commit": "ae3a5adbf96a8d14ea98a7cd41cb4537bf731a15"
+        },
+        {
+          "source_page": 128,
+          "source_revision": "TP3904202-P128-R0",
+          "outcome": "CONFLICT",
+          "evidence_locator": "printed p128 S128-04",
+          "rationale": "C2:25 dashed Y-GR from M46 relay9/87b to C117:2 differs from LH A2 GN-W/GN-GR/GN-R evidence. Document profile/cavity conflict retained; no electrical merge, fitted pin selection or continuity; C2:9 not shown.",
+          "origin_review_commit": "3fccc6cea6f7abae0b9fb433e9a0ce8d3853ac9a"
         }
       ]
     },
@@ -50587,6 +50912,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Audio C3 and radio A/B housing only, no regional lighting relays/lamp terminals, external radio6 interconnect, actual switch/stalk, market proof or independent lighting coverage.",
           "evidence_locator": "printed p127 panels G/I/B"
+        },
+        {
+          "source_page": 128,
+          "source_revision": "TP3904202-P128-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p128 S128-04–05",
+          "rationale": "M46 C2:25/central return only; no market headlamp/foglamp relay, connectors, parts or topology."
         }
       ]
     },
@@ -52496,6 +52828,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "F2/F5 upper drawn, not F2/F6/F9/F10 flasher rails or switch15/R.",
           "evidence_locator": "printed p126 S126-01"
+        },
+        {
+          "source_page": 128,
+          "source_revision": "TP3904202-P128-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p128 S128-01",
+          "rationale": "Scheduled cross-reference checked: only F12/15R; no F2/F6/F9/F10/F15/F16, switch15/R/X bridge or lower tap evidence."
         }
       ]
     },
@@ -53184,6 +53523,14 @@
           "rationale": "15/1 seven selected unindexed leads four R plus Y-R, VO, P-SB; no branch-to-rail, alternator cable, F2/F9 socket or physical total.",
           "evidence_locator": "printed p127 panel F",
           "origin_review_commit": "e5f8c2e43af0020ad59ccf9ba555680448978ad6"
+        },
+        {
+          "source_page": 128,
+          "source_revision": "TP3904202-P128-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p128 S128-01",
+          "rationale": "15/1 R from battery, two R outputs to3/1:30; p129 selective three R lookahead. No alternator route, rail geometry, other branch continuity or voltage drop proven.",
+          "origin_review_commit": "5e2968f206e2b195d19721ace4d6b2935cdd08b4"
         }
       ]
     },
@@ -54092,6 +54439,13 @@
           "rationale": "X SB shared F16/F14 upper, OR ACC exits F16 unlike p124 F14. No F15 horn/wash-wipe tap or bridge between protected outputs.",
           "evidence_locator": "printed p126 S126-01",
           "origin_review_commit": "d2245e0b8a38936a86744a94a58225850ac419cc"
+        },
+        {
+          "source_page": 128,
+          "source_revision": "TP3904202-P128-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p128 S128-01",
+          "rationale": "Scheduled cross-reference checked: only F12/15R; no F2/F6/F9/F10/F15/F16, switch15/R/X bridge or lower tap evidence."
         }
       ]
     },
@@ -55754,6 +56108,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "31/18 only, no rear wiper/3/8 lighter return or 31/31/31/10/31/11 conductor proof.",
           "evidence_locator": "printed p127 panels B/D"
+        },
+        {
+          "source_page": 128,
+          "source_revision": "TP3904202-P128-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p128 S128-05",
+          "rationale": "M46 relay2/31 SB and clusterD:3 BN return to31/31→31/10 SB; 8/1 separate31/28 and3/42-1 unnumbered ground. Additional drawn central return load; no common conductor impedance or link to other cited circuits measured.",
+          "origin_review_commit": "5e2968f206e2b195d19721ace4d6b2935cdd08b4"
         }
       ]
     },
@@ -55983,6 +56345,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "No OBD socket or F12/13. Claim: OBD A4 15R supply from F12/F13 upper1 bridge vs p4 F13 lower BL; A8 ground31/2 and physical input safety. Retain existing status and external evidence requirements.",
           "evidence_locator": "printed p115 physical panels A–S and comparison p114"
+        },
+        {
+          "source_page": 128,
+          "source_revision": "TP3904202-P128-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p128 S128-01",
+          "rationale": "F12 inlet1 BL-R from15R and outlet4 BL-R to M46 2/8:1/15 explicit; p68 outlet3, p102 outlet2 remain separate. No F13/F11/15/9 tap equivalence, current, shared loaded drop or actual socket proof.",
+          "origin_review_commit": "5e2968f206e2b195d19721ace4d6b2935cdd08b4"
         }
       ]
     },
@@ -56427,6 +56797,14 @@
           "rationale": "F2/F5 shared upper and F5 lower CD/D5 candidate, no D3 or F12/15/9.",
           "evidence_locator": "printed p126 S126-01/08",
           "origin_review_commit": "146416612fb2c462f86d678d218f9bbc8e0d224f"
+        },
+        {
+          "source_page": 128,
+          "source_revision": "TP3904202-P128-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p128 S128-01",
+          "rationale": "F12 inlet1 BL-R from15R and outlet4 BL-R to M46 2/8:1/15 explicit; p68 outlet3, p102 outlet2 remain separate. No F13/F11/15/9 tap equivalence, current, shared loaded drop or actual socket proof.",
+          "origin_review_commit": "5e2968f206e2b195d19721ace4d6b2935cdd08b4"
         }
       ]
     },
@@ -56904,6 +57282,14 @@
             "retained_current_status": "PARTIAL"
           },
           "origin_review_commit": "fd5e54a8a38ee909194b944ece2c235aa01662ab"
+        },
+        {
+          "source_page": 128,
+          "source_revision": "TP3904202-P128-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p128 S128-01",
+          "rationale": "F12 inlet1 BL-R from15R and outlet4 BL-R to M46 2/8:1/15 explicit; p68 outlet3, p102 outlet2 remain separate. No F13/F11/15/9 tap equivalence, current, shared loaded drop or actual socket proof.",
+          "origin_review_commit": "5e2968f206e2b195d19721ace4d6b2935cdd08b4"
         }
       ]
     },
@@ -57348,6 +57734,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "X OR and30 R twice; no 15I/15R BL-R or BL-Y leads.",
           "evidence_locator": "printed p127 panel A"
+        },
+        {
+          "source_page": 128,
+          "source_revision": "TP3904202-P128-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p128 S128-01",
+          "rationale": "3/1 two 30 R and15R BL-R corroborate p6/p102 ignition feed. No 15I or X conductor, contact resistance or transient measurement.",
+          "origin_review_commit": "5e2968f206e2b195d19721ace4d6b2935cdd08b4"
         }
       ]
     },
@@ -57518,6 +57912,14 @@
           "rationale": "C98:1 GN-R plus W-SB and C1:23 GN-R repeated; no D5 label or F5/F3 protected feed or C1:25 route, fuse highlight conflict persists. No actual towing terminal/load or bridging.",
           "evidence_locator": "printed p127 panels D/J/M",
           "origin_review_commit": "f0073625bd2bba2baaca2dedda364f7f74a06215"
+        },
+        {
+          "source_page": 128,
+          "source_revision": "TP3904202-P128-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p128 S128-01",
+          "rationale": "F12 inlet1 BL-R from15R and outlet4 BL-R to M46 2/8:1/15 explicit; p68 outlet3, p102 outlet2 remain separate. No F13/F11/15/9 tap equivalence, current, shared loaded drop or actual socket proof.",
+          "origin_review_commit": "5e2968f206e2b195d19721ace4d6b2935cdd08b4"
         }
       ]
     },
@@ -58139,6 +58541,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Only radio C9:10/A/B, C3:31/32 and31/18. No warning K/8/D4, belt C9:1/C29, flasher, washer, cluster D/E, F9 or observer fault evidence.",
           "evidence_locator": "printed p127 panels B/G/H/I"
+        },
+        {
+          "source_page": 128,
+          "source_revision": "TP3904202-P128-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p128 S128-05",
+          "rationale": "M46 relay2/31 SB and clusterD:3 BN return to31/31→31/10 SB; 8/1 separate31/28 and3/42-1 unnumbered ground. Additional drawn central return load; no common conductor impedance or link to other cited circuits measured.",
+          "origin_review_commit": "5e2968f206e2b195d19721ace4d6b2935cdd08b4"
         }
       ]
     },
@@ -58692,6 +59102,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "C9:10 radio, C144 speaker and D5:9 W-SB only; no bulb K/8,belt C9:1/C29, D4, flasher, door switch/warning or observer fault evidence.",
           "evidence_locator": "printed p126 S126-02/03/06/08"
+        },
+        {
+          "source_page": 128,
+          "source_revision": "TP3904202-P128-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p128 S128-04–05; M128-1–3",
+          "rationale": "Manual10/80/D:3/L:1 and central ground only; no7/75,10/88, belt, door switch, C29, C:15 or their fault state evidence."
         }
       ]
     },
@@ -59001,6 +59418,14 @@
           "rationale": "15/1 seven selected leads and31/18 bracket; not31/10/31/9/31/31 physical proof; no F4/F9/F10/F12/11/41 tap, D3 or relay pin5 evidence.",
           "evidence_locator": "printed p127 panels B/F/M",
           "origin_review_commit": "4513d7a73b6728d553c74c41d1f617c80d579d4c"
+        },
+        {
+          "source_page": 128,
+          "source_revision": "TP3904202-P128-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p128 S128-05",
+          "rationale": "M46 relay2/31 SB and clusterD:3 BN return to31/31→31/10 SB; 8/1 separate31/28 and3/42-1 unnumbered ground. Additional drawn central return load; no common conductor impedance or link to other cited circuits measured.",
+          "origin_review_commit": "af9315420e03680c72bf3955d696d80663675fe6"
         }
       ]
     },
@@ -60065,6 +60490,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Only radio C9:10/A/B, C3:31/32 and31/18. No warning K/8/D4, belt C9:1/C29, flasher, washer, cluster D/E, F9 or observer fault evidence.",
           "evidence_locator": "printed p127 panels B/G/H/I"
+        },
+        {
+          "source_page": 128,
+          "source_revision": "TP3904202-P128-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p128 S128-01",
+          "rationale": "F12 inlet1 BL-R from15R and outlet4 BL-R to M46 2/8:1/15 explicit; p68 outlet3, p102 outlet2 remain separate. No F13/F11/15/9 tap equivalence, current, shared loaded drop or actual socket proof.",
+          "origin_review_commit": "af9315420e03680c72bf3955d696d80663675fe6"
         }
       ]
     },
@@ -60352,6 +60785,14 @@
           "rationale": "15/1 seven selected leads and31/18 bracket; not31/10/31/9/31/31 physical proof; no F4/F9/F10/F12/11/41 tap, D3 or relay pin5 evidence.",
           "evidence_locator": "printed p127 panels B/F/M",
           "origin_review_commit": "8228e10be04fb99ed7a31b4144b61bcfb0cdd06c"
+        },
+        {
+          "source_page": 128,
+          "source_revision": "TP3904202-P128-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p128 S128-01",
+          "rationale": "F12 inlet1 BL-R from15R and outlet4 BL-R to M46 2/8:1/15 explicit; p68 outlet3, p102 outlet2 remain separate. No F13/F11/15/9 tap equivalence, current, shared loaded drop or actual socket proof.",
+          "origin_review_commit": "af9315420e03680c72bf3955d696d80663675fe6"
         }
       ]
     },
@@ -60567,6 +61008,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Only radio C9:10/A/B, C3:31/32 and31/18. No warning K/8/D4, belt C9:1/C29, flasher, washer, cluster D/E, F9 or observer fault evidence.",
           "evidence_locator": "printed p127 panels B/G/H/I"
+        },
+        {
+          "source_page": 128,
+          "source_revision": "TP3904202-P128-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p128 S128-04–05; M128-1–3",
+          "rationale": "Manual10/80/D:3/L:1 and central ground only; no7/75,10/88, belt, door switch, C29, C:15 or their fault state evidence."
         }
       ]
     },
@@ -60973,6 +61421,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Only radio C9:10/A/B, C3:31/32 and31/18. No warning K/8/D4, belt C9:1/C29, flasher, washer, cluster D/E, F9 or observer fault evidence.",
           "evidence_locator": "printed p127 panels B/G/H/I"
+        },
+        {
+          "source_page": 128,
+          "source_revision": "TP3904202-P128-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p128 S128-04–05; M128-1–3",
+          "rationale": "Manual10/80/D:3/L:1 and central ground only; no7/75,10/88, belt, door switch, C29, C:15 or their fault state evidence."
         }
       ]
     },
@@ -61340,6 +61795,14 @@
           "rationale": "15/1 seven selected leads and31/18 bracket; not31/10/31/9/31/31 physical proof; no F4/F9/F10/F12/11/41 tap, D3 or relay pin5 evidence.",
           "evidence_locator": "printed p127 panels B/F/M",
           "origin_review_commit": "c0daea0d9f29b3ecd0954900e93ac1060c8ddb91"
+        },
+        {
+          "source_page": 128,
+          "source_revision": "TP3904202-P128-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p128 S128-05",
+          "rationale": "M46 relay2/31 SB and clusterD:3 BN return to31/31→31/10 SB; 8/1 separate31/28 and3/42-1 unnumbered ground. Additional drawn central return load; no common conductor impedance or link to other cited circuits measured.",
+          "origin_review_commit": "af9315420e03680c72bf3955d696d80663675fe6"
         }
       ]
     },
@@ -61573,7 +62036,7 @@
       "id": "P112-D03",
       "origin_page": 112,
       "issue": "F9 lower branches 3/4, F10 upper bridge, C1:13 C144:2 C2:35 and ground path construction",
-      "status": "OPEN",
+      "status": "PARTIAL",
       "trigger_pages": [
         113,
         136,
@@ -61664,6 +62127,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Only radio C9:10/A/B, C3:31/32 and31/18. No warning K/8/D4, belt C9:1/C29, flasher, washer, cluster D/E, F9 or observer fault evidence.",
           "evidence_locator": "printed p127 panels B/G/H/I"
+        },
+        {
+          "source_page": 128,
+          "source_revision": "TP3904202-P128-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p128 S128-05",
+          "rationale": "M46 relay2/31 SB and clusterD:3 BN return to31/31→31/10 SB; 8/1 separate31/28 and3/42-1 unnumbered ground. Additional drawn central return load; no common conductor impedance or link to other cited circuits measured.",
+          "origin_review_commit": "af9315420e03680c72bf3955d696d80663675fe6"
         }
       ]
     },
@@ -62015,6 +62486,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Door speaker cavities3/4 and8/9 only; no window/mirror/door-switch/door warning/C29 circuits. C1 extra labels do not establish functions.",
           "evidence_locator": "printed p127 panels C/E/K/J"
+        },
+        {
+          "source_page": 128,
+          "source_revision": "TP3904202-P128-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p128 S128-04–05; M128-1–3",
+          "rationale": "Manual10/80/D:3/L:1 and central ground only; no7/75,10/88, belt, door switch, C29, C:15 or their fault state evidence."
         }
       ]
     },
@@ -62111,6 +62589,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Cluster A5/B1 illumination and C3 audio35/36 only; no tach, fuel/temp/speed, warning diodes, D/E connector, oil/washer or observer safety evidence.",
           "evidence_locator": "printed p126 S126-03/06"
+        },
+        {
+          "source_page": 128,
+          "source_revision": "TP3904202-P128-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p128 S128-04–05",
+          "rationale": "Only D:3/L:1 manual lamp and C2:25 dashed; no E, C:12,7/7, fuel sender, speed, tach, oil, washer C2:16/32/C3:24, D2 passive element or D4 feed."
         }
       ]
     },
@@ -62211,6 +62696,14 @@
           "rationale": "Radio W→Y-W to cluster A5 and BL→BN-SB to B1 distinct illumination nodes; no internal warning rail/HIC/11/41 evidence.",
           "evidence_locator": "printed p126 S126-03",
           "origin_review_commit": "39d456dd44b774fb35336c093f33b2e9b86d6089"
+        },
+        {
+          "source_page": 128,
+          "source_revision": "TP3904202-P128-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p128 S128-04–05; M128-1–3",
+          "rationale": "Manual 10/80 L:1 Y-GR supply, D:3 BN return, lamp highlighted only with M46 output in three cases. Separate from10/79 and unrelated warning/test paths; no internal cluster rail/diode topology or observer loading.",
+          "origin_review_commit": "af9315420e03680c72bf3955d696d80663675fe6"
         }
       ]
     },
@@ -62311,6 +62804,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Cluster A5/B1 illumination and C3 audio35/36 only; no tach, fuel/temp/speed, warning diodes, D/E connector, oil/washer or observer safety evidence.",
           "evidence_locator": "printed p126 S126-03/06"
+        },
+        {
+          "source_page": 128,
+          "source_revision": "TP3904202-P128-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p128 S128-04–05",
+          "rationale": "Only D:3/L:1 manual lamp and C2:25 dashed; no E, C:12,7/7, fuel sender, speed, tach, oil, washer C2:16/32/C3:24, D2 passive element or D4 feed."
         }
       ]
     },
@@ -62423,6 +62923,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Only radio C9:10/A/B, C3:31/32 and31/18. No warning K/8/D4, belt C9:1/C29, flasher, washer, cluster D/E, F9 or observer fault evidence.",
           "evidence_locator": "printed p127 panels B/G/H/I"
+        },
+        {
+          "source_page": 128,
+          "source_revision": "TP3904202-P128-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p128 S128-04–05",
+          "rationale": "Only D:3/L:1 manual lamp and C2:25 dashed; no E, C:12,7/7, fuel sender, speed, tach, oil, washer C2:16/32/C3:24, D2 passive element or D4 feed."
         }
       ]
     },
@@ -62430,7 +62937,7 @@
       "id": "P114-D05",
       "origin_page": 114,
       "issue": "False assertion/suppression of bulb, brake, charging, oil, MIL and belt warnings under native faults or diagnostic observer",
-      "status": "OPEN",
+      "status": "PARTIAL",
       "trigger_pages": [
         115,
         116,
@@ -62524,6 +63031,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Cluster A5/B1 illumination and C3 audio35/36 only; no tach, fuel/temp/speed, warning diodes, D/E connector, oil/washer or observer safety evidence.",
           "evidence_locator": "printed p126 S126-03/06"
+        },
+        {
+          "source_page": 128,
+          "source_revision": "TP3904202-P128-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p128 S128-04–05; M128-1–3",
+          "rationale": "Manual 10/80 L:1 Y-GR supply, D:3 BN return, lamp highlighted only with M46 output in three cases. Separate from10/79 and unrelated warning/test paths; no internal cluster rail/diode topology or observer loading.",
+          "origin_review_commit": "af9315420e03680c72bf3955d696d80663675fe6"
         }
       ]
     },
@@ -62622,6 +63137,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Cluster A5/B1 illumination and C3 audio35/36 only; no tach, fuel/temp/speed, warning diodes, D/E connector, oil/washer or observer safety evidence.",
           "evidence_locator": "printed p126 S126-03/06"
+        },
+        {
+          "source_page": 128,
+          "source_revision": "TP3904202-P128-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p128 S128-04–05; M128-1–3",
+          "rationale": "Manual 10/80 L:1 Y-GR supply, D:3 BN return, lamp highlighted only with M46 output in three cases. Separate from10/79 and unrelated warning/test paths; no internal cluster rail/diode topology or observer loading.",
+          "origin_review_commit": "af9315420e03680c72bf3955d696d80663675fe6"
         }
       ]
     },
@@ -62732,6 +63255,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Only radio C9:10/A/B, C3:31/32 and31/18. No warning K/8/D4, belt C9:1/C29, flasher, washer, cluster D/E, F9 or observer fault evidence.",
           "evidence_locator": "printed p127 panels B/G/H/I"
+        },
+        {
+          "source_page": 128,
+          "source_revision": "TP3904202-P128-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p128 S128-04–05",
+          "rationale": "Only D:3/L:1 manual lamp and C2:25 dashed; no E, C:12,7/7, fuel sender, speed, tach, oil, washer C2:16/32/C3:24, D2 passive element or D4 feed."
         }
       ]
     },
@@ -62861,6 +63391,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Only radio C9:10/A/B, C3:31/32 and31/18. No warning K/8/D4, belt C9:1/C29, flasher, washer, cluster D/E, F9 or observer fault evidence.",
           "evidence_locator": "printed p127 panels B/G/H/I"
+        },
+        {
+          "source_page": 128,
+          "source_revision": "TP3904202-P128-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p128 S128-05",
+          "rationale": "M46 relay2/31 SB and clusterD:3 BN return to31/31→31/10 SB; 8/1 separate31/28 and3/42-1 unnumbered ground. Additional drawn central return load; no common conductor impedance or link to other cited circuits measured.",
+          "origin_review_commit": "af9315420e03680c72bf3955d696d80663675fe6"
         }
       ]
     },
@@ -62951,6 +63489,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Cluster A5/B1 illumination and C3 audio35/36 only; no tach, fuel/temp/speed, warning diodes, D/E connector, oil/washer or observer safety evidence.",
           "evidence_locator": "printed p126 S126-03/06"
+        },
+        {
+          "source_page": 128,
+          "source_revision": "TP3904202-P128-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p128 S128-04–05",
+          "rationale": "D:3 BN explicitly returns to31/31; L:1 Y-GR manual lamp. Does not establish D1/D2/D4/E, speed output, sender reference or actual cluster PCB impedance.",
+          "origin_review_commit": "af9315420e03680c72bf3955d696d80663675fe6"
         }
       ]
     },
@@ -63040,6 +63586,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Cluster A5/B1 illumination and C3 audio35/36 only; no tach, fuel/temp/speed, warning diodes, D/E connector, oil/washer or observer safety evidence.",
           "evidence_locator": "printed p126 S126-03/06"
+        },
+        {
+          "source_page": 128,
+          "source_revision": "TP3904202-P128-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p128 S128-04–05",
+          "rationale": "D:3 BN explicitly returns to31/31; L:1 Y-GR manual lamp. Does not establish D1/D2/D4/E, speed output, sender reference or actual cluster PCB impedance.",
+          "origin_review_commit": "af9315420e03680c72bf3955d696d80663675fe6"
         }
       ]
     },
@@ -63157,6 +63711,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Only radio C9:10/A/B, C3:31/32 and31/18. No warning K/8/D4, belt C9:1/C29, flasher, washer, cluster D/E, F9 or observer fault evidence.",
           "evidence_locator": "printed p127 panels B/G/H/I"
+        },
+        {
+          "source_page": 128,
+          "source_revision": "TP3904202-P128-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p128 S128-04–05",
+          "rationale": "Only D:3/L:1 manual lamp and C2:25 dashed; no E, C:12,7/7, fuel sender, speed, tach, oil, washer C2:16/32/C3:24, D2 passive element or D4 feed."
         }
       ]
     },
@@ -63297,6 +63858,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Cluster A5/B1 illumination and C3 audio35/36 only; no tach, fuel/temp/speed, warning diodes, D/E connector, oil/washer or observer safety evidence.",
           "evidence_locator": "printed p126 S126-03/06"
+        },
+        {
+          "source_page": 128,
+          "source_revision": "TP3904202-P128-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p128 S128-04–05; M128-1–3",
+          "rationale": "Manual 10/80 L:1 Y-GR supply, D:3 BN return, lamp highlighted only with M46 output in three cases. Separate from10/79 and unrelated warning/test paths; no internal cluster rail/diode topology or observer loading.",
+          "origin_review_commit": "af9315420e03680c72bf3955d696d80663675fe6"
         }
       ]
     },
@@ -63414,6 +63983,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Cluster A5/B1 illumination and C3 audio35/36 only; no tach, fuel/temp/speed, warning diodes, D/E connector, oil/washer or observer safety evidence.",
           "evidence_locator": "printed p126 S126-03/06"
+        },
+        {
+          "source_page": 128,
+          "source_revision": "TP3904202-P128-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p128 S128-04–05",
+          "rationale": "Only D:3/L:1 manual lamp and C2:25 dashed; no E, C:12,7/7, fuel sender, speed, tach, oil, washer C2:16/32/C3:24, D2 passive element or D4 feed."
         }
       ]
     },
@@ -63588,6 +64164,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Cluster A5/B1 illumination and C3 audio35/36 only; no tach, fuel/temp/speed, warning diodes, D/E connector, oil/washer or observer safety evidence.",
           "evidence_locator": "printed p126 S126-03/06"
+        },
+        {
+          "source_page": 128,
+          "source_revision": "TP3904202-P128-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p128 S128-04–05",
+          "rationale": "Only D:3/L:1 manual lamp and C2:25 dashed; no E, C:12,7/7, fuel sender, speed, tach, oil, washer C2:16/32/C3:24, D2 passive element or D4 feed."
         }
       ]
     },
@@ -63781,6 +64364,14 @@
           "rationale": "15/1 seven selected leads and31/18 bracket; not31/10/31/9/31/31 physical proof; no F4/F9/F10/F12/11/41 tap, D3 or relay pin5 evidence.",
           "evidence_locator": "printed p127 panels B/F/M",
           "origin_review_commit": "9ca3c3f7614b491adc37f43665540b0cbf68e239"
+        },
+        {
+          "source_page": 128,
+          "source_revision": "TP3904202-P128-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p128 S128-01,04–05",
+          "rationale": "Cluster D:3 BN/L:1 Y-GR and 15/1 two R switch leads; no physical cluster mating side,31/6 or11/41 value.",
+          "origin_review_commit": "af9315420e03680c72bf3955d696d80663675fe6"
         }
       ]
     },
@@ -64126,6 +64717,14 @@
           "rationale": "15/1 seven selected leads and31/18 bracket; not31/10/31/9/31/31 physical proof; no F4/F9/F10/F12/11/41 tap, D3 or relay pin5 evidence.",
           "evidence_locator": "printed p127 panels B/F/M",
           "origin_review_commit": "4d05e023a405390cbf17007cf62d9ee5a69cef41"
+        },
+        {
+          "source_page": 128,
+          "source_revision": "TP3904202-P128-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p128 S128-05",
+          "rationale": "M46 relay2/31 SB and clusterD:3 BN return to31/31→31/10 SB; 8/1 separate31/28 and3/42-1 unnumbered ground. Additional drawn central return load; no common conductor impedance or link to other cited circuits measured.",
+          "origin_review_commit": "af9315420e03680c72bf3955d696d80663675fe6"
         }
       ]
     },
@@ -64305,6 +64904,13 @@
           "rationale": "X OR,31/18 and fuse highlights vs functional X SB and F26/F14/F5 etc; A6/A14 SB, A4/A12 P-SB and A13 OR agree integrated radio colors. No rail or ground merge.",
           "evidence_locator": "printed p127 panels A/B/F/I/M",
           "origin_review_commit": "5d24fe195d2ada279933ba8266cf8a170232f53a"
+        },
+        {
+          "source_page": 128,
+          "source_revision": "TP3904202-P128-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p128 S128-01,04–05",
+          "rationale": "15/1 two R ignition and31/31→31/10 M46 returns; no radio A/B, X/ACC, F14/16/26, antenna, rheostat,31/18 or radio-specific path."
         }
       ]
     },
@@ -64650,6 +65256,14 @@
           "rationale": "15/1 selected four R plus Y-R/VO/P-SB; C98/junction and optional3/52, CD GN-SB dashed; no C21 or fitted routing.",
           "evidence_locator": "printed p127 panels D/F/N",
           "origin_review_commit": "9331bb24712c0194a5e3590aac052c3163c6330f"
+        },
+        {
+          "source_page": 128,
+          "source_revision": "TP3904202-P128-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "printed p128 S128-01",
+          "rationale": "15/1 R from battery, two R outputs to3/1:30; p129 selective three R lookahead. No alternator route, rail geometry, other branch continuity or voltage drop proven.",
+          "origin_review_commit": "af9315420e03680c72bf3955d696d80663675fe6"
         }
       ]
     },
@@ -64933,6 +65547,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Integrated A9 dash and A4/A12 P-SB, external radio9 color conflict not resolved.",
           "evidence_locator": "printed p127 panel I"
+        },
+        {
+          "source_page": 128,
+          "source_revision": "TP3904202-P128-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p128 S128-01,04–05",
+          "rationale": "15/1 two R ignition and31/31→31/10 M46 returns; no radio A/B, X/ACC, F14/16/26, antenna, rheostat,31/18 or radio-specific path."
         }
       ]
     },
@@ -65179,6 +65800,13 @@
           "rationale": "A6/A14 SB and C9:10 agree; only31/18 physical vs distinct functional grounds. 15/1 selected leads and nonmatching fuse highlights do not identify F26 feed or rail.",
           "evidence_locator": "printed p127 panels B/H/I/F/M",
           "origin_review_commit": "47d521408b49b141e14910324d97d61cd22ef841"
+        },
+        {
+          "source_page": 128,
+          "source_revision": "TP3904202-P128-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p128 S128-01,04–05",
+          "rationale": "15/1 two R ignition and31/31→31/10 M46 returns; no radio A/B, X/ACC, F14/16/26, antenna, rheostat,31/18 or radio-specific path."
         }
       ]
     },
@@ -65237,6 +65865,13 @@
           "rationale": "A5 Y-W, A10 W, A11 BL match radio-side colors, no2/37:12/2 alias or actual cluster path.",
           "evidence_locator": "printed p127 panel I",
           "origin_review_commit": "47d521408b49b141e14910324d97d61cd22ef841"
+        },
+        {
+          "source_page": 128,
+          "source_revision": "TP3904202-P128-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p128 S128-01,04–05",
+          "rationale": "15/1 two R ignition and31/31→31/10 M46 returns; no radio A/B, X/ACC, F14/16/26, antenna, rheostat,31/18 or radio-specific path."
         }
       ]
     },
@@ -65465,6 +66100,13 @@
           "rationale": "Identical X OR/two30 R, seven 15/1 lead colors and highlighted fuse list to p125; conflicts with p126 X SB and functional F16/F14 remain.",
           "evidence_locator": "printed p127 panels A/F/M",
           "origin_review_commit": "4b2fe9e6d56a922d5a2121804885ab4a9e5fcb0c"
+        },
+        {
+          "source_page": 128,
+          "source_revision": "TP3904202-P128-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p128 S128-01,04–05",
+          "rationale": "15/1 two R ignition and31/31→31/10 M46 returns; no radio A/B, X/ACC, F14/16/26, antenna, rheostat,31/18 or radio-specific path."
         }
       ]
     },
@@ -65516,6 +66158,13 @@
           "rationale": "31/18 and C9:10 SB repeated; A6/A14 SB, A12 P-SB; no ground point merge or C9 A12 continuity.",
           "evidence_locator": "printed p127 panels B/H/I",
           "origin_review_commit": "4b2fe9e6d56a922d5a2121804885ab4a9e5fcb0c"
+        },
+        {
+          "source_page": 128,
+          "source_revision": "TP3904202-P128-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p128 S128-01,04–05",
+          "rationale": "15/1 two R ignition and31/31→31/10 M46 returns; no radio A/B, X/ACC, F14/16/26, antenna, rheostat,31/18 or radio-specific path."
         }
       ]
     },
@@ -65665,6 +66314,13 @@
           "rationale": "X OR and same physical fuse highlights as p125 conflict p126 X SB and functional2/5/14/16/26; A13 OR only confirms radio side, no F16/F14 protected outlet proof.",
           "evidence_locator": "printed p127 panels A/F/M/I",
           "origin_review_commit": "4fd48c96903ded68ca19817188a83db32f86667b"
+        },
+        {
+          "source_page": 128,
+          "source_revision": "TP3904202-P128-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p128 S128-01,04–05",
+          "rationale": "15/1 two R ignition and31/31→31/10 M46 returns; no radio A/B, X/ACC, F14/16/26, antenna, rheostat,31/18 or radio-specific path."
         }
       ]
     },
@@ -65799,6 +66455,13 @@
           "rationale": "CD feed GN-SB dashed vs GN-BN functional, optional3/52 vs direct command; only31/18 ground, 16/16 R/SB and separate two-line fitting illustrated. No RF pin identity, shield, load or fitted switch proof.",
           "evidence_locator": "printed p127 panels B/D/N/O",
           "origin_review_commit": "4fd48c96903ded68ca19817188a83db32f86667b"
+        },
+        {
+          "source_page": 128,
+          "source_revision": "TP3904202-P128-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p128 S128-01,04–05",
+          "rationale": "15/1 two R ignition and31/31→31/10 M46 returns; no radio A/B, X/ACC, F14/16/26, antenna, rheostat,31/18 or radio-specific path."
         }
       ]
     },
@@ -65841,6 +66504,13 @@
           "rationale": "A5 Y-W, A10 W and A11 BL corroborated; no literal relay2/37:12 or 2/3:6, cluster-side transitions or electrical transfer proof.",
           "evidence_locator": "printed p127 panel I",
           "origin_review_commit": "4fd48c96903ded68ca19817188a83db32f86667b"
+        },
+        {
+          "source_page": 128,
+          "source_revision": "TP3904202-P128-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p128 S128-01,04–05",
+          "rationale": "15/1 two R ignition and31/31→31/10 M46 returns; no radio A/B, X/ACC, F14/16/26, antenna, rheostat,31/18 or radio-specific path."
         }
       ]
     },
@@ -65945,7 +66615,15 @@
         "FINAL_TOPOLOGY"
       ],
       "requirement": "Verify actual ignition feed, protected fuse output and rail layout, independent ground identity and radio part-specific A6/A12 function. No fuse bridge, grounding A12 or ground alias.",
-      "reviews": []
+      "reviews": [
+        {
+          "source_page": 128,
+          "source_revision": "TP3904202-P128-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "printed p128 S128-01,04–05",
+          "rationale": "15/1 two R ignition and31/31→31/10 M46 returns; no radio A/B, X/ACC, F14/16/26, antenna, rheostat,31/18 or radio-specific path."
+        }
+      ]
     },
     {
       "id": "P127-D04",
@@ -66013,6 +66691,163 @@
         "FINAL_TOPOLOGY"
       ],
       "requirement": "Verify exact part, actual pin occupancy and mating orientation, polarity, speaker impedance and interface safety. Keep radio, CD/AMP and speaker return profiles separate; no grounding of speaker returns.",
+      "reviews": []
+    },
+    {
+      "id": "P128-D01",
+      "origin_page": 128,
+      "issue": "M46 2/8 relay electronic latch, AW separation and installed hardware",
+      "status": "PARTIAL",
+      "trigger_pages": [
+        129,
+        130,
+        131,
+        136,
+        137
+      ],
+      "watch_terms": [
+        "2/8",
+        "3/42-1",
+        "3/43",
+        "M46",
+        "M 46"
+      ],
+      "external_triggers": [
+        "OEM_SPEC",
+        "PART_NUMBER",
+        "BENCH",
+        "VEHICLE",
+        "FINAL_TOPOLOGY"
+      ],
+      "requirement": "Verify exact M46/AW relay part, socket aliases, internal output branch, request history, interlock and timing; no interchange or rating inferred.",
+      "reviews": []
+    },
+    {
+      "id": "P128-D02",
+      "origin_page": 128,
+      "issue": "F12:4 M46 vs p68:3/p102:2, 15R supply and loaded drops",
+      "status": "CONFLICT",
+      "trigger_pages": [
+        129,
+        130,
+        131,
+        132,
+        133,
+        136,
+        137
+      ],
+      "watch_terms": [
+        "11/12",
+        "F12",
+        "15R",
+        "15/1"
+      ],
+      "external_triggers": [
+        "OEM_SPEC",
+        "PART_NUMBER",
+        "BENCH",
+        "VEHICLE",
+        "FINAL_TOPOLOGY"
+      ],
+      "requirement": "Retain all printed taps; verify physical rail/socket, ratings, loaded drop and circuit separation.",
+      "reviews": []
+    },
+    {
+      "id": "P128-D03",
+      "origin_page": 128,
+      "issue": "C2:25/C117:2 dashed Y-GR M46 vs LH A2 diagnostic variants",
+      "status": "CONFLICT",
+      "trigger_pages": [
+        129,
+        130,
+        131,
+        136,
+        137,
+        168,
+        169,
+        170,
+        171
+      ],
+      "watch_terms": [
+        "C2",
+        "C2:25",
+        "C117",
+        "C117:2",
+        "Y-GR"
+      ],
+      "external_triggers": [
+        "OEM_SPEC",
+        "PART_NUMBER",
+        "BENCH",
+        "VEHICLE",
+        "FINAL_TOPOLOGY"
+      ],
+      "requirement": "Verify market/option, cavity, destination and fitted harness; no merge with LH diagnostic or apply to AW.",
+      "reviews": []
+    },
+    {
+      "id": "P128-D04",
+      "origin_page": 128,
+      "issue": "C166/C15/C113 side colors and M46 interlock/request contacts",
+      "status": "PARTIAL",
+      "trigger_pages": [
+        129,
+        130,
+        131,
+        132,
+        133,
+        136,
+        137
+      ],
+      "watch_terms": [
+        "C166",
+        "C15",
+        "C113",
+        "3/42-1",
+        "3/43"
+      ],
+      "external_triggers": [
+        "OEM_SPEC",
+        "PART_NUMBER",
+        "BENCH",
+        "VEHICLE",
+        "FINAL_TOPOLOGY"
+      ],
+      "requirement": "Verify physical mating side, part, actual gearbox switch contact matrix/adjustment and continuity; no cross-profile substitution.",
+      "reviews": []
+    },
+    {
+      "id": "P128-D05",
+      "origin_page": 128,
+      "issue": "M46 10/80 output indicator and 8/1 command versus mechanical engagement",
+      "status": "PARTIAL",
+      "trigger_pages": [
+        129,
+        130,
+        131,
+        136,
+        137,
+        168,
+        169,
+        170,
+        171
+      ],
+      "watch_terms": [
+        "10/80",
+        "8/1",
+        "31/28",
+        "31/31",
+        "31/10",
+        "5/1"
+      ],
+      "external_triggers": [
+        "OEM_SPEC",
+        "PART_NUMBER",
+        "BENCH",
+        "VEHICLE",
+        "FINAL_TOPOLOGY"
+      ],
+      "requirement": "Verify actual actuation, hydraulic/mechanical engagement, separate ground paths and complete safe observer design; no vehicle approval.",
       "reviews": []
     }
   ],
