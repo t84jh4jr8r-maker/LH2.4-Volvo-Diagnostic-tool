@@ -28,5 +28,43 @@
     "limits": "Owner-confirmed research baseline, not independently verified OEM homologation or vehicle wiring/part number evidence. Exact European subvariant (general, Nordic, UK or other market option), installed lamp connector pinout, relay, switch, fuses and continuity remain unverified. Do not generalize headlamp classification to other market-dependent vehicle systems or privately imported vehicles.",
     "runtime_changes": false,
     "vehicle_connection_approved": false
+  },
+  "market_climate_baseline": {
+    "id": "OWNER-KR-HANJIN-CLIMATE-20261204",
+    "date": "2026-12-04",
+    "evidence_type": "OWNER_STATEMENT",
+    "statement_ko": "한진그룹을 통해 한국에 정식 수입·판매된 볼보 940은 터보, 논터보, 저압터보 구분 없이 모두 MCC 타입 공조장치만 장착했다. 한국 정식 수입·판매 차량 중 960만 ECC였다.",
+    "statement_en": "Owner states that all Volvo 940s officially imported and sold in Korea through Hanjin Group, irrespective of naturally aspirated, turbo or low-pressure turbo engine, were equipped exclusively with MCC air conditioning; among the 940/960 official Korean imports, only the 960 used ECC.",
+    "target_policy": "Use MCC as the official Korean Hanjin-import 940 climate baseline, including the primary 1994 B230FB LH2.4 EZ116K AW target. P158–159 MCC is target-priority documentary evidence; p160–161 ECC and p156–157 standard-heater-only profiles are comparison-only, not default target configurations. Preserve shared ECU/charging/illumination/connector evidence only where independently corroborated in the MCC or shared target source; do not import ECC-specific pinout, F6 blower supply, 2/10 module, 31/14 ground or ECC sensor/control paths into the Korean 940 target graph. Distinguish ECC A23 from MCC A9 for LH15. Retain all historical page records, review history and conflicts, including P161-D01, but do not treat ECC-only unresolved items as blockers for Korean MCC architecture. Continue sequential extraction and audits under existing scope; do not infer fitment from 960 or non-Korean/private-import vehicles.",
+    "applies_to_printed_pages": [
+      156,
+      157,
+      158,
+      159,
+      160,
+      161
+    ],
+    "related_ledger_items": [
+      "P156-D01",
+      "P156-D02",
+      "P157-D01",
+      "P157-D02",
+      "P158-D01",
+      "P158-D02",
+      "P158-D03",
+      "P158-D04",
+      "P159-D01",
+      "P159-D02",
+      "P159-D03",
+      "P160-D01",
+      "P160-D02",
+      "P160-D03",
+      "P161-D01",
+      "P161-D02",
+      "P161-D03"
+    ],
+    "limits": "Owner-provided market baseline, not independently verified against OEM homologation, Hanjin import records, VIN/build sheet or physical vehicle measurement. Does not classify privately imported, retrofitted, non-Korean or other market vehicles; does not authorize physical hookup, establish exact installed part number, connector orientation or measured MCC behavior. Preserve global ECC documentation and source conflicts for comparison.",
+    "runtime_changes": false,
+    "vehicle_connection_approved": false
   }
 }
