@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "record_id": "TP3904202-P124-R0",
+  "record_id": "TP3904202-P124-R1",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -511,5 +511,47 @@
       123
     ],
     "review_audit_commit": "cf21923908add7247484bc2f34d21343db2d9798"
-  }
+  },
+  "deferred_reaudit": [
+    {
+      "id": "P124-D01",
+      "source_page": 125,
+      "source_revision": "TP3904202-P125-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "All 24 A/B positions and 21 color-labelled positions match p124; A9/B7/B8 printed dashes, distinct connector key shapes and CD/AMP round interfaces. No polarity signs on physical list, no A7/A8 sign or BTL/load resolution.",
+      "evidence_locator": "printed p125 panels I"
+    },
+    {
+      "id": "P124-D02",
+      "source_page": 125,
+      "source_revision": "TP3904202-P125-R0",
+      "outcome": "CONFLICT",
+      "finding": "A6/A14 SB and C9:10 SB corroborated, but only31/18 ground panel vs p124 31/9,31/10,31/13,31/35. 15/1 selective four R plus Y-R/VO/P-SB and contradictory fuse highlights cannot identify F26 upstream or ground taps.",
+      "evidence_locator": "printed p125 panels B/H/I/F/M"
+    },
+    {
+      "id": "P124-D03",
+      "source_page": 125,
+      "source_revision": "TP3904202-P125-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "A5 Y-W, A10 W, A11 BL and A13 OR confirm p124 radio-side color labels only. X OR physical conflicts with p124 X SB; no off-page2/37:12 alias or actual rheostat continuity proof.",
+      "evidence_locator": "printed p125 panels I/A"
+    },
+    {
+      "id": "P124-D04",
+      "source_page": 125,
+      "source_revision": "TP3904202-P125-R0",
+      "outcome": "CONFLICT",
+      "finding": "C3 physical31 Y-W/32 W vs p12435/36 and p12 non-audio31/32. C1:23 GN-R extra vs p9 dash; :33/34 Y-SB/GN-SB and :35/36 Y-BN/BN shelf-side corroborated. Door-side colors agree p124. No net merge.",
+      "evidence_locator": "printed p125 panels G/J/E/K/C"
+    },
+    {
+      "id": "P124-D05",
+      "source_page": 125,
+      "source_revision": "TP3904202-P125-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "C98:1 GN-R/W-SB, junction1/3/4, CD GN-BN/SB dashed and3/52 alternative confirmed; no D5 label, market footnote or F3/F5 continuity; p125 fuse highlights conflict and do not resolve actual supply.",
+      "evidence_locator": "printed p125 panels D/N/J/M"
+    }
+  ]
 }
