@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "record_id": "TP3904202-P103-R23",
+  "record_id": "TP3904202-P103-R24",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -436,6 +436,22 @@
       "outcome": "CONFLICT",
       "finding": "Integrated radio p124 explicitly repeats F5/C1:29/C98:1 D5:9 branch and non-USA/CDN footnote, unlike p102 F3/C1:25. No actual physical tap or source isolation established.",
       "evidence_locator": "printed p124 S124-07"
+    },
+    {
+      "id": "P103-D01",
+      "source_page": 125,
+      "source_revision": "TP3904202-P125-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "p125 C1:23 GN-R (p9 dash) and29 GN-R, C98:1 W-SB/GN-R. No C1:25 lead shown; preserve C1:23,25,29 separately, no destination or supply merge.",
+      "evidence_locator": "printed p125 panels J/D"
+    },
+    {
+      "id": "P103-D03",
+      "source_page": 125,
+      "source_revision": "TP3904202-P125-R0",
+      "outcome": "CONFLICT",
+      "finding": "Seven highlighted positions18/19/24/28/29/32/33 in p125 despite p124 F2/5/14/16/26. Physical drawing is not reliable proof of F3/F5 outlet or installation; retain p103 F5 callout discrepancy.",
+      "evidence_locator": "printed p125 panels M"
     }
   ],
   "deferred_reaudit_prior_summary": {
