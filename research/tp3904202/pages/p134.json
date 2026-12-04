@@ -19,7 +19,7 @@
     "page_audit_complete": false,
     "topology_approved": false,
     "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
-    "audit_limit": "Source transcription draft. Full ledger dispositions, linked origin revisions, independent exhaustive topology verification and original Python gate pending. Actual fitment, electrical and vehicle validation not approved."
+    "audit_limit": "Source transcription and targeted 23 linked findings across 11 origin pages verified; original Python p134 --check exit 1 with 149 pending candidates. Prior history and actual origin links passed. Full audit and actual fitment, electrical and vehicle verification remain unapproved."
   },
   "topic": "ABS Brake system",
   "source_locator": "Hash and 173 PDF pages verified, printed 134 / PDF136 / fitz135, whole 3x and four 5x regional renders examined; diagram-only observation.",
@@ -500,6 +500,18 @@
       "P133-D03",
       "P133-D04"
     ],
-    "original_python_134_check": "NOT YET EXECUTED; JS candidate enumeration is not a substitute"
+    "original_python_134_check": "EXECUTED, EXIT 1, 149 pending reviews; not complete",
+    "checkpoint_validation": {
+      "checkout_commit": "2454d581213c392c0e279df73ccb1ff618164c89",
+      "gate_blob": "bd6662a6b9981314161321bb96382b3c562e2af2",
+      "ledger_blob": "f1331c444e4232dd73113f8541299a292e35398b",
+      "self_test": "6 assertions passed",
+      "prior_page_133_check": "PASS",
+      "p134_gate_exit": 1,
+      "p134_pending": 149,
+      "history_and_origin_links": "PASS",
+      "workflow_run_id": 47285091754,
+      "job_id": 144879728859
+    }
   }
 }
