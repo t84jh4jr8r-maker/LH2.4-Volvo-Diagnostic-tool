@@ -3,6 +3,9 @@ on:
   push:
     branches:
       - research/tp3904202-page-audit
+    paths:
+      - research/tp3904202/pages/p128.json
+      - .github/workflows/tp3904202-p128-audit.yml
 permissions:
   contents: read
 jobs:
@@ -57,14 +60,16 @@ jobs:
                       brows=linked.get("deferred_reaudit",[])
                       if isinstance(brows,list):
                           assert brows[:len(arows)]==arows
-                          assert any(x.get("id")==e["id"] and x.get("source_page")==128 and x.get("finding")==review["rationale"] for x in brows)
+                          assert any(x.get("id")==e["id"] and x.get("source_page")==128 and x.get("finding")==review["rationale"] for x in brows),(e["id"],str(path))
                       else:
                           assert brows==arows
                           assert any(x.get("page")==128 and e["id"] in x.get("finding","") and review["rationale"] in x.get("finding","") for x in linked["cross_references"])
           counts=collections.Counter(x["outcome"] for x in revs)
           assert counts=={"NO_NEW_EVIDENCE":44,"PARTIAL_EVIDENCE":41,"CONFLICT":5}
-          assert len(origin_paths)==32
-          for path in origin_paths | {root/"deferred_review.json",root/"pages/p128.json"}:
+          assert len(origin_paths)==31
+          supplemental=root/"pages/p075.json"
+          assert any(x.get("page")==128 and "P075-C-D01" in x.get("finding","") for x in json.loads(supplemental.read_text())["cross_references"])
+          for path in origin_paths | {supplemental,root/"deferred_review.json",root/"pages/p128.json"}:
               raw=path.read_text()
               assert raw==json.dumps(json.loads(raw),ensure_ascii=False,indent=2)+"\n",path
           assert current["runtime_changes"] is False and current["vehicle_connection_approved"] is False and current["status"]["topology_approved"] is False
