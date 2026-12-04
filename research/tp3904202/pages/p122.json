@@ -1,0 +1,333 @@
+{
+  "schema_version": 2,
+  "record_id": "TP3904202-P122-R0",
+  "document": {
+    "id": "TP3904202",
+    "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
+    "printed_page": 122,
+    "pdf_page_1_based": 124
+  },
+  "runtime_changes": false,
+  "vehicle_connection_approved": false,
+  "next": {
+    "printed_page": 123
+  },
+  "status": {
+    "image": "CONFIRMED",
+    "scope": "RADIO_CONNECTIONS_5_DOOR_SHARED_B230_BODY_VARIANT",
+    "page_capture_closed": true,
+    "page_audit_complete": false,
+    "topology_approved": false,
+    "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
+    "audit_limit": "Whole original and six overlapping 5x crops inspected. Ledger/origin review and original gate pending. Estate profile distinct from sedan; no vehicle approval."
+  },
+  "topic": "Radio connections, 5-door",
+  "source_locator": "Original PDF SHA256 verified; 173 pages, printed122/PDF124/fitz123, 596x842pt; whole 2.5x and six overlapping 5x crops inspected.",
+  "source_footnotes": {
+    "*": "Connector in radio compartment, 1-pin",
+    "**": "Connector at power antenna, 4-pin (junction)"
+  },
+  "components": [
+    "1/1",
+    "15/1",
+    "3/1",
+    "11/26",
+    "11/2",
+    "11/5",
+    "11/16",
+    "11/14",
+    "16/1",
+    "16/2",
+    "16/15",
+    "16/16",
+    "16/9",
+    "16/3",
+    "16/4",
+    "16/5",
+    "16/6",
+    "16/7",
+    "16/8",
+    "16/17",
+    "16/18",
+    "31/10",
+    "31/11",
+    "C1",
+    "C3",
+    "C144",
+    "C143",
+    "C150",
+    "C149",
+    "C98",
+    "C21",
+    "5/1",
+    "3/2:4",
+    "2/37:2",
+    "UNNUMBERED_RADIO_1PIN",
+    "UNNUMBERED_ANTENNA_4PIN"
+  ],
+  "terminal_labels": {
+    "3/1": {
+      "30": [
+        "R",
+        "R"
+      ],
+      "X": "SB"
+    },
+    "16/1": {
+      "1": "+DL BN-W",
+      "2": "+DR GR-R",
+      "3": "-DL BN",
+      "4": "-DR GR",
+      "6": "Dimmer Y-W twice",
+      "7": "Rheostat+ W",
+      "8": "Rheostat- BL",
+      "9": "+Batt P-SB",
+      "10": "ground SB",
+      "11": "ACC+ OR",
+      "12": "Pow. ant GN-GR solid",
+      "DIN": "solid cable to16/2",
+      "antenna": "center and separate outer depiction to16/16"
+    },
+    "16/2": {
+      "1": "ground SB",
+      "2": "LF+ BL-Y",
+      "3": "RF+ GR-W",
+      "4": "+Batt P-SB",
+      "6": "LF- W",
+      "7": "RF- GR",
+      "8": "LR+ Y-BN",
+      "9": "RR+ GN-BN",
+      "11": "+Batt P-SB",
+      "12": "LR- Y-GR",
+      "13": "RR- GN",
+      "14": "ground SB",
+      "DIN_upper": "dashed to16/15",
+      "DIN_lower": "solid to16/1"
+    },
+    "16/15": {
+      "30": "GN-BN solid",
+      "31": "SB dashed",
+      "DIN": "dashed thick"
+    },
+    "16/16": {
+      "unnumbered": [
+        "R from junction3",
+        "SB from junction4",
+        "coax-like line from16/1",
+        "line to16/9"
+      ],
+      "internal": "transistor-like symbol and unlabelled block; function of individual internal nodes not proven"
+    },
+    "C1": {
+      "21": "GN-GR",
+      "29": "GN-R",
+      "33": "Y-SB short upstream / GN-BN dashed downstream",
+      "34": "GN-SB short upstream / GN dashed downstream",
+      "35": "Y-BN upstream / Y-W downstream",
+      "36": "Y-GR upstream / W downstream"
+    },
+    "C3": {
+      "35": "GN-BN and Y-SB branch upstream / Y-W downstream",
+      "36": "GN and GN-SB branch upstream / W downstream"
+    },
+    "C144": {
+      "3": "BL-Y / BL-Y (BL-W)",
+      "4": "W"
+    },
+    "C143": {
+      "3": "GR-W / Y-W (GR-W)",
+      "4": "GR / W (GR)"
+    },
+    "C150": {
+      "8": "Y-W",
+      "9": "W"
+    },
+    "C149": {
+      "8": "Y-W",
+      "9": "W"
+    },
+    "C98": {
+      "1": "GN-R",
+      "3": "GN-GR",
+      "4": "SB"
+    },
+    "C21": {
+      "2": "GN-R side junction"
+    },
+    "UNNUMBERED_ANTENNA_4PIN": {
+      "1": "GN-R harness, GN-BN branch to16/15:30; no upward lead to16/16 drawn",
+      "2": "not shown; no vacancy inference",
+      "3": "GN-GR harness / R to16/16",
+      "4": "SB harness / SB to16/16; dashed SB to16/15:31"
+    }
+  },
+  "fuse_ports": {
+    "11/26": {
+      "upper": "1 P-SB from15/1",
+      "lower": "2 candidate; two P-SB branch leads, exact socket geometry unverified"
+    },
+    "11/2": {
+      "upper": "1 R shared upper11/5",
+      "lower": "no external conductor depicted"
+    },
+    "11/5": {
+      "upper": "bridge from11/2",
+      "lower": "3 candidate GN-R"
+    },
+    "11/16": {
+      "upper": "1 SB X; bridge to11/14",
+      "lower": "no external conductor depicted"
+    },
+    "11/14": {
+      "upper": "bridge from11/16",
+      "lower": "2 OR to16/1:11"
+    }
+  },
+  "source_segments": [
+    {
+      "id": "S122-01",
+      "locator": "upper right permanent/switched supplies",
+      "paths": [
+        "1/1+ R→15/1; negative unnumbered ground",
+        "15/1 R→3/1:30 twice",
+        "15/1 P-SB→11/26 upper",
+        "15/1 R→11/2 upper→11/5 upper",
+        "3/1:X SB→11/16 upper→11/14 upper",
+        "11/14 lower OR→16/1:11"
+      ],
+      "limit": "X SB switched feed, not ground. No complete switch matrix, actual rating, lower unused cavity or exact tap proof."
+    },
+    {
+      "id": "S122-02",
+      "locator": "F26, amplifier, ground",
+      "paths": [
+        "11/26 lower P-SB→16/1:9",
+        "11/26 separate long P-SB→circled junction→16/2:11 and4",
+        "16/2:14 and1 SB→circled junction→16/1:10 SB and31/10"
+      ],
+      "limit": "Drawn common return only; exact shared resistance, current and physical splice unverified."
+    },
+    {
+      "id": "S122-03",
+      "locator": "radio and dashboard",
+      "paths": [
+        "16/1:1 +DL BN-W→16/8 +; :3 -DL BN→16/8 -",
+        "16/1:2 +DR GR-R→16/7 +; :4 -DR GR→16/7 -",
+        "16/1:6 Dimmer→two Y-W branches to3/2:4 and2/37:2",
+        "16/1:7 Rheostat+ W→circled junction→5/1A:5",
+        "16/1:8 Rheostat- BL→circled junction→5/1B:1",
+        "16/1 DIN solid→16/2 lower DIN; 16/15 DIN dashed→16/2 upper DIN"
+      ],
+      "limit": "16/7 plus sign is explicit in p122, not retrospective correction of uncertain p120 scan or actual speaker polarity. B1 not assumed chassis ground."
+    },
+    {
+      "id": "S122-04",
+      "locator": "front door speakers",
+      "paths": [
+        "16/2:2 LF+ BL-Y→C144:3→BL-Y (BL-W)→16/4 upper lead",
+        "16/2:6 LF- W→C144:4→W→16/4 lower lead",
+        "16/2:3 RF+ GR-W→C143:3→Y-W (GR-W)→16/3 +",
+        "16/2:7 RF- GR→C143:4→W (GR)→16/3 -"
+      ],
+      "limit": "16/4 both signs appear dash-like in scan despite LF+ and LF- source labels; retain ambiguity. No common speaker ground or actual load inferred."
+    },
+    {
+      "id": "S122-05",
+      "locator": "rear speakers and optional dashed leads",
+      "paths": [
+        "16/2:8 LR+ Y-BN→C1:35→Y-W→C150:8→16/6 +; dashed Y-W→16/17 +",
+        "16/2:12 LR- Y-GR→C1:36→W→C150:9→16/6 -; dashed W→16/17 -",
+        "16/2:9 RR+ GN-BN→C3:35→Y-W→C149:8→16/5 upper lead",
+        "16/2:13 RR- GN→C3:36→W→C149:9→16/5 lower lead",
+        "C3:35 upper Y-SB branch→C1:33 candidate→dashed GN-BN→16/18 +",
+        "C3:36 upper GN-SB branch→C1:34 candidate→dashed GN→16/18 -"
+      ],
+      "limit": "16/5 both signs dash-like despite RR+/- labels; preserve raw signs and verify fitted polarity. Dashed paths not proof of simultaneous loads or physical placement."
+    },
+    {
+      "id": "S122-06",
+      "locator": "estate antenna command and RF path",
+      "paths": [
+        "16/1:12 Pow. ant through depicted open contact to11 ACC internally",
+        "16/1:12 solid GN-GR→unnumbered radio 1-pin→C1:21→C98:3→junction**:3→R→16/16",
+        "16/1 coax-like center/outer line→16/16; 16/16→16/9 antenna",
+        "16/16 SB→junction**:4→C98:4 SB→circled junction→31/11"
+      ],
+      "limit": "16/16 has transistor-like symbol and unnumbered block, not a 6/34 motor drawing; no 3/52 alternative drawn. RF impedance, control voltage/current and internal wiring unknown."
+    },
+    {
+      "id": "S122-07",
+      "locator": "estate CD supply and return",
+      "paths": [
+        "11/5 lower GN-R→C1:29→C21:2 side junction→C98:1→junction**:1→GN-BN→16/15:30",
+        "16/15:31 dashed SB→junction**:4→C98:4→31/11"
+      ],
+      "limit": "Junction1 no conductor upwards to16/16; no D5:9 W-SB branch on p122. Do not infer unused cavities, absence of fitted D5, or F3/F5 equivalence. C21:2 side branch geometry not series proof."
+    }
+  ],
+  "source_conflicts": [
+    {
+      "id": "P122-C01",
+      "finding": "p120 sedan 6/34 power antenna, 3/52 dashed alternative and rear31/13 vs p122 estate16/16 transistor-like block, single solid command and rear31/11. Preserve body-specific profiles."
+    },
+    {
+      "id": "P122-C02",
+      "finding": "16/7 + sign clearly visible at GR-R in p122; p120 uncertain sign remains raw. p122 16/4 and16/5 upper signs dash-like despite amplifier + labels; no physical polarity inferred."
+    },
+    {
+      "id": "P122-C03",
+      "finding": "p122 C1:33/34 upper Y-SB/GN-SB versus downstream GN-BN/GN; consistent with p120 source-specific color transitions, not permission to merge by color."
+    },
+    {
+      "id": "P122-C04",
+      "finding": "p122 F5/C1:29/C98:1 feeds CD, D5 branch not shown; p120 D5:9 F5 vs p102 F3/C1:25 conflict not resolved."
+    }
+  ],
+  "cross_references": [
+    {
+      "page": 120,
+      "finding": "Common F26/F14/F5, radio/amplifier pins, door colors and DIN; estate antenna16/16 and31/11 differ."
+    },
+    {
+      "page": 121,
+      "finding": "Physical 4-door radio/amplifier connector colors match p122 common labels; not estate physical routing proof."
+    },
+    {
+      "page": 9,
+      "finding": "C1:21/29/33–36 downstream matches prior table; no C1:25 merge."
+    },
+    {
+      "page": 12,
+      "finding": "C3:35/36 downstream Y-W/W; preserve upper color boundaries."
+    },
+    {
+      "page": 21,
+      "finding": "31/10 front audio return; 31/11 estate rear return distinct from sedan31/13."
+    },
+    {
+      "page": 76,
+      "finding": "A5 W and B1 BL distinct illumination references."
+    },
+    {
+      "page": 102,
+      "finding": "D5:9 F3 source not resolved by estate omission."
+    }
+  ],
+  "diagnostic_implications": [
+    "Maintain independent body variant for rear returns and antenna circuit. 16/16 command is not approved for external drive. Shared ground/fuse associations may motivate passive measurements only after range, impedance, leakage, capacitance, bandwidth, isolation and fault/unpowered behavior verification.",
+    "Never short B1, speaker negatives or GN-GR to chassis or join F3/F5. No actual fitment, DIN protocol, RF impedance, antenna current or engine-stall causal claim."
+  ],
+  "unresolved_items": [
+    "P122-D01: estate16/16/16/9 antenna interface, GN-GR solid command, internal block, junction1 CD-only path and 31/11 actual ground; part, current, RF and safe observation.",
+    "P122-D02: shared radio/amp and estate speaker polarity ambiguity, dashed loads, color variants, actual fitted equipment and C1/C3 connector continuity.",
+    "P122-D03: F5/C1:29/C98:1 CD feed and D5 omission vs p120/p102; verify body/market profiles, fuse tap and isolation, no bridge."
+  ],
+  "sequential_review_disposition": {
+    "base_commit": "766b759d4e12f8725bc38e27218a24c2cc5d6b5f",
+    "canonical_ledger_changed": false,
+    "origin_pages_changed": false,
+    "source_revision": "TP3904202-P122-R0",
+    "original_python_122_check": "PENDING",
+    "pending_candidates": "NOT_YET_DISPOSITIONED"
+  }
+}
