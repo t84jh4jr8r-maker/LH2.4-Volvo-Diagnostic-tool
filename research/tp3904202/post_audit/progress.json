@@ -82,7 +82,8 @@
     "exact ZIP preflight.py and collect_queue.py executed, both source script SHA-256 checks passed",
     "all 69 legacy/explicit incomplete status records inventoried with exact ledger IDs and pending counts",
     "p4 and p15 original source rechecked",
-    "S00-B03: p22/p23/p34/p35 source reread, 11 documented findings, p22 RSR state inference correction; original gate and historical integrity assertions passed."
+    "S00-B03: p22/p23/p34/p35 source reread, 11 documented findings, p22 RSR state inference correction; original gate and historical integrity assertions passed.",
+    "S00-B04: turbo p24/p25/p36/p37 targeted source reread; 11 findings, profile segregation reaffirmed; exact diff proves no source page, gate or ledger changes."
   ],
   "remaining_batches": [
     "Audit explicitly open capture pages against source and existing record; distinguish documented deferred verification from genuinely missing source capture",
@@ -456,7 +457,7 @@
     "all_pdf_locators_match": true,
     "locator_exceptions": []
   },
-  "next_action": "Continue S00 status audit of p24/p36 turbo comparison and remaining explicit capture-open records; preserve original incomplete flags until criteria met. Preserve complete current queue and manifest durably; do not conflate S00 status inventory with S30/S50/S60 full verification.",
+  "next_action": "Review remaining S00 explicit capture-open p46–69 (headlamp, parking, brake and reverse circuits); distinguish actual missing source capture from S50/S60 deferred independent segment work. Do not repeatedly reread unchanged evidence or falsely close flags. Reconcile status and persist durable exact queue/manifest.",
   "safety": {
     "topology_approved": false,
     "vehicle_connection_approved": false,
@@ -757,5 +758,24 @@
     "queue_total": 12979,
     "queue_delta": 1,
     "scope": "Targeted source reread, not independent exhaustive segment proof"
+  },
+  "turbo_capture_batch": {
+    "stage_id": "S00",
+    "batch_id": "S00-B04",
+    "record_path": "research/tp3904202/post_audit/s00_turbo_capture_review.json",
+    "source_commit": "e01b0eb3c13dc373615b17a568a7b52e0d244694",
+    "evidence_commit": "bc1f312116700751aeac98469e7ac419b2216fd3",
+    "evidence_blob": "b71dd0510b36ff8fbfaf41b0dfd8a187b2ce6beb",
+    "findings": 11,
+    "source_pages": [
+      24,
+      25,
+      36,
+      37
+    ],
+    "scope": "Targeted source reread, no source record or ledger modification",
+    "gate_reexecution": false,
+    "gate_limit": "Queue inputs untouched in this batch; previous exact count 12979 carried forward as unchanged-input reference, not newly executed gate on this commit.",
+    "capture_status": "OPEN_RETAINED"
   }
 }
