@@ -19,7 +19,7 @@
     "page_audit_complete": false,
     "topology_approved": false,
     "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
-    "audit_limit": "Whole source 3x, overlapping 5x and 9x details inspected. Original Python gate and origin audit pending; no physical approval."
+    "audit_limit": "Source capture and review dispositions recorded; original Python queue/origin/ledger verification pending."
   },
   "topic": "Electronic Climate Control (ECC) — physical illustrations",
   "source_locator": "Original PDF SHA256 verified, 173 pages; printed161/PDF163/fitz162, 596x842pt; 3x full and overlapping 5x upper/middle/lower, 9x ECC A/B connector detail inspected. p160 middle source and p21 ground list checked.",
@@ -393,9 +393,1352 @@
   ],
   "sequential_review_disposition": {
     "base_commit": "c270fd7c15317ba5a7d587c6f9c817ee0ad42a1f",
-    "status": "SOURCE_CAPTURE_REVIEW_PENDING",
+    "status": "REVIEW_DECISIONS_RECORDED_PYTHON_PENDING",
     "canonical_ledger_changed": false,
     "origin_pages_changed": false,
-    "review_decisions": []
+    "review_decisions": [
+      {
+        "id": "P001-D02",
+        "origin_page": 1,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-05/18/21",
+        "rationale": "ECC physical control and connector geometry and separate LH2.4/Regina housings clarify documented equipment profiles only; no installed market/variant or mating-side proof."
+      },
+      {
+        "id": "P002-D03",
+        "origin_page": 2,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-16/24",
+        "rationale": "Ground attachment and ECC document-ID conflict only; no engine shield termination, C1:24, C51:7 or C132/EZK ground evidence."
+      },
+      {
+        "id": "P003-D03",
+        "origin_page": 3,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-05/18/21",
+        "rationale": "ECC physical control and connector geometry and separate LH2.4/Regina housings clarify documented equipment profiles only; no installed market/variant or mating-side proof."
+      },
+      {
+        "id": "P005-D01",
+        "origin_page": 5,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-04/14/21",
+        "rationale": "X SB, two30 R, three fuse positions F6/F16/F21 and C19:1 SB corroborate ECC p160; no physical tap numbers, installed fuse rating, current, ignition matrix, 15I color or common supply bus inferred."
+      },
+      {
+        "id": "P005-D02",
+        "origin_page": 5,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-04/14/21",
+        "rationale": "X SB, two30 R, three fuse positions F6/F16/F21 and C19:1 SB corroborate ECC p160; no physical tap numbers, installed fuse rating, current, ignition matrix, 15I color or common supply bus inferred."
+      },
+      {
+        "id": "P006-D01",
+        "origin_page": 6,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-04/14/21",
+        "rationale": "X SB, two30 R, three fuse positions F6/F16/F21 and C19:1 SB corroborate ECC p160; no physical tap numbers, installed fuse rating, current, ignition matrix, 15I color or common supply bus inferred."
+      },
+      {
+        "id": "P006-D03",
+        "origin_page": 6,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-05/18/21",
+        "rationale": "ECC physical control and connector geometry and separate LH2.4/Regina housings clarify documented equipment profiles only; no installed market/variant or mating-side proof."
+      },
+      {
+        "id": "P008-D01",
+        "origin_page": 8,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-05/18/21",
+        "rationale": "ECC physical control and connector geometry and separate LH2.4/Regina housings clarify documented equipment profiles only; no installed market/variant or mating-side proof."
+      },
+      {
+        "id": "P008-D02",
+        "origin_page": 8,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-05/18/21",
+        "rationale": "ECC physical control and connector geometry and separate LH2.4/Regina housings clarify documented equipment profiles only; no installed market/variant or mating-side proof."
+      },
+      {
+        "id": "P009-D04",
+        "origin_page": 9,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-06/24",
+        "rationale": "External selected A:5/B:1/C:16/E cluster labels and ground illustration only; no raw speed sensor, C1:11/12, 7/33, internal warning rail, diode bus, bulb holder, cluster D input pins, S− junction or 11/41 evidence."
+      },
+      {
+        "id": "P009-D05",
+        "origin_page": 9,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-16/24",
+        "rationale": "Ground attachment and ECC document-ID conflict only; no engine shield termination, C1:24, C51:7 or C132/EZK ground evidence."
+      },
+      {
+        "id": "P010-D01",
+        "origin_page": 10,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-10/13/15/16",
+        "rationale": "Selected C2:22 R, C51:4 R and C3:21 GN-Y physical cavity labels corroborate p160; no other terminals, orientation, actual fitted continuity or D+ color at alternator itself established."
+      },
+      {
+        "id": "P004-D06",
+        "origin_page": 4,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-10/13/15",
+        "rationale": "Only C51:4/C2:22/C3:21 selected; no new evidence for other specified engine, body, audio, ABS, OBD, RSR, ECT or accessory terminals."
+      },
+      {
+        "id": "P011-D01",
+        "origin_page": 11,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-10/13/15",
+        "rationale": "Only C51:4/C2:22/C3:21 selected; no new evidence for other specified engine, body, audio, ABS, OBD, RSR, ECT or accessory terminals."
+      },
+      {
+        "id": "P011-D02",
+        "origin_page": 11,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-10/13/15",
+        "rationale": "Only C51:4/C2:22/C3:21 selected; no new evidence for other specified engine, body, audio, ABS, OBD, RSR, ECT or accessory terminals."
+      },
+      {
+        "id": "P011-D03",
+        "origin_page": 11,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-10/13/15/16",
+        "rationale": "Selected C2:22 R, C51:4 R and C3:21 GN-Y physical cavity labels corroborate p160; no other terminals, orientation, actual fitted continuity or D+ color at alternator itself established."
+      },
+      {
+        "id": "P011-D04",
+        "origin_page": 11,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-10/13/15",
+        "rationale": "Only C51:4/C2:22/C3:21 selected; no new evidence for other specified engine, body, audio, ABS, OBD, RSR, ECT or accessory terminals."
+      },
+      {
+        "id": "P011-D05",
+        "origin_page": 11,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-10/13/15",
+        "rationale": "Only C51:4/C2:22/C3:21 selected; no new evidence for other specified engine, body, audio, ABS, OBD, RSR, ECT or accessory terminals."
+      },
+      {
+        "id": "P011-D06",
+        "origin_page": 11,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-10/13/15/16",
+        "rationale": "Selected C2:22 R, C51:4 R and C3:21 GN-Y physical cavity labels corroborate p160; no other terminals, orientation, actual fitted continuity or D+ color at alternator itself established."
+      },
+      {
+        "id": "P012-D01",
+        "origin_page": 12,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-10/13/15",
+        "rationale": "Only C51:4/C2:22/C3:21 selected; no new evidence for other specified engine, body, audio, ABS, OBD, RSR, ECT or accessory terminals."
+      },
+      {
+        "id": "P012-D02",
+        "origin_page": 12,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-10/13/15",
+        "rationale": "Only C51:4/C2:22/C3:21 selected; no new evidence for other specified engine, body, audio, ABS, OBD, RSR, ECT or accessory terminals."
+      },
+      {
+        "id": "P012-D03",
+        "origin_page": 12,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-10/13/15",
+        "rationale": "Only C51:4/C2:22/C3:21 selected; no new evidence for other specified engine, body, audio, ABS, OBD, RSR, ECT or accessory terminals."
+      },
+      {
+        "id": "P012-D04",
+        "origin_page": 12,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-10/13/15/16",
+        "rationale": "Selected C2:22 R, C51:4 R and C3:21 GN-Y physical cavity labels corroborate p160; no other terminals, orientation, actual fitted continuity or D+ color at alternator itself established."
+      },
+      {
+        "id": "P012-D05",
+        "origin_page": 12,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-10/13/15/16",
+        "rationale": "Selected C2:22 R, C51:4 R and C3:21 GN-Y physical cavity labels corroborate p160; no other terminals, orientation, actual fitted continuity or D+ color at alternator itself established."
+      },
+      {
+        "id": "P014-D01",
+        "origin_page": 14,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-10/13/15",
+        "rationale": "Only C51:4/C2:22/C3:21 selected; no new evidence for other specified engine, body, audio, ABS, OBD, RSR, ECT or accessory terminals."
+      },
+      {
+        "id": "P014-D02",
+        "origin_page": 14,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-16/24",
+        "rationale": "Ground attachment and ECC document-ID conflict only; no engine shield termination, C1:24, C51:7 or C132/EZK ground evidence."
+      },
+      {
+        "id": "P014-D06",
+        "origin_page": 14,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-10/13/15/16",
+        "rationale": "Selected C2:22 R, C51:4 R and C3:21 GN-Y physical cavity labels corroborate p160; no other terminals, orientation, actual fitted continuity or D+ color at alternator itself established."
+      },
+      {
+        "id": "P016-D01",
+        "origin_page": 16,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-01/02/03/05/11/22",
+        "rationale": "C54:2 GN-R(GN-SB), explicit LH C154:3 GN-R vs separate Regina inline housing, 7/41:1 GN-R(GN-SB)/:2 GN-R and VO marking, C161 two GN-R and 7/53 two GN-R reinforce A/C pressure path. No C163 selection, pressure threshold, fan1/2 or actual continuity."
+      },
+      {
+        "id": "P016-D02",
+        "origin_page": 16,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-01/02/03/05/11/22",
+        "rationale": "C54:2 GN-R(GN-SB), explicit LH C154:3 GN-R vs separate Regina inline housing, 7/41:1 GN-R(GN-SB)/:2 GN-R and VO marking, C161 two GN-R and 7/53 two GN-R reinforce A/C pressure path. No C163 selection, pressure threshold, fan1/2 or actual continuity."
+      },
+      {
+        "id": "P017-D01",
+        "origin_page": 17,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-01/02/03/05/11/22",
+        "rationale": "C54:2 GN-R(GN-SB), explicit LH C154:3 GN-R vs separate Regina inline housing, 7/41:1 GN-R(GN-SB)/:2 GN-R and VO marking, C161 two GN-R and 7/53 two GN-R reinforce A/C pressure path. No C163 selection, pressure threshold, fan1/2 or actual continuity."
+      },
+      {
+        "id": "P017-D02",
+        "origin_page": 17,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-01/02/03/05/11/22",
+        "rationale": "C54:2 GN-R(GN-SB), explicit LH C154:3 GN-R vs separate Regina inline housing, 7/41:1 GN-R(GN-SB)/:2 GN-R and VO marking, C161 two GN-R and 7/53 two GN-R reinforce A/C pressure path. No C163 selection, pressure threshold, fan1/2 or actual continuity."
+      },
+      {
+        "id": "P017-D03",
+        "origin_page": 17,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-01/02/03/05/11/22",
+        "rationale": "C54:2 GN-R(GN-SB), explicit LH C154:3 GN-R vs separate Regina inline housing, 7/41:1 GN-R(GN-SB)/:2 GN-R and VO marking, C161 two GN-R and 7/53 two GN-R reinforce A/C pressure path. No C163 selection, pressure threshold, fan1/2 or actual continuity."
+      },
+      {
+        "id": "P021-D01",
+        "origin_page": 21,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-24 / p160-05 / p21",
+        "rationale": "Physical ground attachment explicitly31/10, p21 ECC/cabin fan listed31/10, but p160 ECC W-SB return explicitly31/14. New document-ID conflict, not proof of shared conductor or causality with pump, cluster or any other load. Retain distinct identifiers; verify fitted topology and loaded impedance before connection."
+      },
+      {
+        "id": "P022-D05",
+        "origin_page": 22,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-13/18/21",
+        "rationale": "C3:21 GN-Y and D1:2 GN-Y physical labels plus ECC 4/6 A/B housing corroborate p160 LH15 upstream; downstream A23 GN schematic only, MCC distinct. No signal semantics or actual fitment."
+      },
+      {
+        "id": "P022-D07",
+        "origin_page": 22,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-01/02/03/05/11/22",
+        "rationale": "C54:2 GN-R(GN-SB), explicit LH C154:3 GN-R vs separate Regina inline housing, 7/41:1 GN-R(GN-SB)/:2 GN-R and VO marking, C161 two GN-R and 7/53 two GN-R reinforce A/C pressure path. No C163 selection, pressure threshold, fan1/2 or actual continuity."
+      },
+      {
+        "id": "P023-D01",
+        "origin_page": 23,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-05/22",
+        "rationale": "C154 LH3 physical evidence, not p23 heading correction, 7/38 fan switch pin identity or actual pressure thresholds."
+      },
+      {
+        "id": "P024-D06",
+        "origin_page": 24,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-10/13/15",
+        "rationale": "Only C51:4/C2:22/C3:21 selected; no new evidence for other specified engine, body, audio, ABS, OBD, RSR, ECT or accessory terminals."
+      },
+      {
+        "id": "P028-D01",
+        "origin_page": 28,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-05/22",
+        "rationale": "C154 LH3 physical evidence, not p23 heading correction, 7/38 fan switch pin identity or actual pressure thresholds."
+      },
+      {
+        "id": "P028-D05",
+        "origin_page": 28,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-05/22",
+        "rationale": "C154 LH3 physical evidence, not p23 heading correction, 7/38 fan switch pin identity or actual pressure thresholds."
+      },
+      {
+        "id": "P028-D07",
+        "origin_page": 28,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-01/02/03/05/11/22",
+        "rationale": "C54:2 GN-R(GN-SB), explicit LH C154:3 GN-R vs separate Regina inline housing, 7/41:1 GN-R(GN-SB)/:2 GN-R and VO marking, C161 two GN-R and 7/53 two GN-R reinforce A/C pressure path. No C163 selection, pressure threshold, fan1/2 or actual continuity."
+      },
+      {
+        "id": "P034-D06",
+        "origin_page": 34,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-10/13/15",
+        "rationale": "Only C51:4/C2:22/C3:21 selected; no new evidence for other specified engine, body, audio, ABS, OBD, RSR, ECT or accessory terminals."
+      },
+      {
+        "id": "P035-D02",
+        "origin_page": 35,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-10/13/15",
+        "rationale": "Only C51:4/C2:22/C3:21 selected; no new evidence for other specified engine, body, audio, ABS, OBD, RSR, ECT or accessory terminals."
+      },
+      {
+        "id": "P036-D03",
+        "origin_page": 36,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-10/13/15",
+        "rationale": "Only C51:4/C2:22/C3:21 selected; no new evidence for other specified engine, body, audio, ABS, OBD, RSR, ECT or accessory terminals."
+      },
+      {
+        "id": "P036-D04",
+        "origin_page": 36,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-10/13/15",
+        "rationale": "Only C51:4/C2:22/C3:21 selected; no new evidence for other specified engine, body, audio, ABS, OBD, RSR, ECT or accessory terminals."
+      },
+      {
+        "id": "P040-D01",
+        "origin_page": 40,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-10/15/16",
+        "rationale": "Selected D+ connector and alternator labels only; no B+ cable section/lug, alternator rating, ripple, measurement or exhaustive charge topology."
+      },
+      {
+        "id": "P040-D02",
+        "origin_page": 40,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-10/13/15/16",
+        "rationale": "Selected C2:22 R, C51:4 R and C3:21 GN-Y physical cavity labels corroborate p160; no other terminals, orientation, actual fitted continuity or D+ color at alternator itself established."
+      },
+      {
+        "id": "P040-D04",
+        "origin_page": 40,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-10/15/16",
+        "rationale": "Selected D+ connector and alternator labels only; no B+ cable section/lug, alternator rating, ripple, measurement or exhaustive charge topology."
+      },
+      {
+        "id": "P040-D05",
+        "origin_page": 40,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-10/15/16",
+        "rationale": "Selected D+ connector and alternator labels only; no B+ cable section/lug, alternator rating, ripple, measurement or exhaustive charge topology."
+      },
+      {
+        "id": "P040-D06",
+        "origin_page": 40,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-10/15/16",
+        "rationale": "Selected D+ connector and alternator labels only; no B+ cable section/lug, alternator rating, ripple, measurement or exhaustive charge topology."
+      },
+      {
+        "id": "P041-D01",
+        "origin_page": 41,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-10/13/15/16",
+        "rationale": "Selected C2:22 R, C51:4 R and C3:21 GN-Y physical cavity labels corroborate p160; no other terminals, orientation, actual fitted continuity or D+ color at alternator itself established."
+      },
+      {
+        "id": "P046-D05",
+        "origin_page": 46,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-24 / p160-05 / p21",
+        "rationale": "Physical ground attachment explicitly31/10, p21 ECC/cabin fan listed31/10, but p160 ECC W-SB return explicitly31/14. New document-ID conflict, not proof of shared conductor or causality with pump, cluster or any other load. Retain distinct identifiers; verify fitted topology and loaded impedance before connection."
+      },
+      {
+        "id": "P047-D01",
+        "origin_page": 47,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-04/13/14/15/24",
+        "rationale": "ECC-specific physical panel only; no specific market headlamp/fog lamp fitted hardware or complete Canadian circuit; 31/10 illustration not a lighting-harness continuity measurement."
+      },
+      {
+        "id": "P055-D01",
+        "origin_page": 55,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-04/13/14/15/24",
+        "rationale": "ECC-specific physical panel only; no specific market headlamp/fog lamp fitted hardware or complete Canadian circuit; 31/10 illustration not a lighting-harness continuity measurement."
+      },
+      {
+        "id": "P056-D03",
+        "origin_page": 56,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-04/13/14/15/24",
+        "rationale": "ECC-specific physical panel only; no specific market headlamp/fog lamp fitted hardware or complete Canadian circuit; 31/10 illustration not a lighting-harness continuity measurement."
+      },
+      {
+        "id": "P057-D01",
+        "origin_page": 57,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-04/13/14/15/24",
+        "rationale": "ECC-specific physical panel only; no specific market headlamp/fog lamp fitted hardware or complete Canadian circuit; 31/10 illustration not a lighting-harness continuity measurement."
+      },
+      {
+        "id": "P058-D03",
+        "origin_page": 58,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-06/14/21",
+        "rationale": "Physical F21 locator, cluster A:5 W/B:1 BL and D1:3 W/1 BL corroborate p160 ECC lighting. No tail relay, F22 tap, internal dimmer transfer or other equipment wiring established."
+      },
+      {
+        "id": "P060-D02",
+        "origin_page": 60,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-06/14/21",
+        "rationale": "Selected ECC lighting labels, no separate parking/tail relay pin, lamp monitor windings, regional carrier, door contact or door ECC alternative switch wiring."
+      },
+      {
+        "id": "P060-D03",
+        "origin_page": 60,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-06/14/21",
+        "rationale": "Physical F21 locator, cluster A:5 W/B:1 BL and D1:3 W/1 BL corroborate p160 ECC lighting. No tail relay, F22 tap, internal dimmer transfer or other equipment wiring established."
+      },
+      {
+        "id": "P062-D03",
+        "origin_page": 62,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-06/14/21",
+        "rationale": "Selected ECC lighting labels, no separate parking/tail relay pin, lamp monitor windings, regional carrier, door contact or door ECC alternative switch wiring."
+      },
+      {
+        "id": "P072-D02",
+        "origin_page": 72,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-06/14/21",
+        "rationale": "Selected ECC lighting labels, no separate parking/tail relay pin, lamp monitor windings, regional carrier, door contact or door ECC alternative switch wiring."
+      },
+      {
+        "id": "P075-C-D03",
+        "origin_page": 14,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-10/13/15",
+        "rationale": "Only C51:4/C2:22/C3:21 selected; no new evidence for other specified engine, body, audio, ABS, OBD, RSR, ECT or accessory terminals."
+      },
+      {
+        "id": "P076-D02",
+        "origin_page": 76,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-06/14/21",
+        "rationale": "Physical F21 locator, cluster A:5 W/B:1 BL and D1:3 W/1 BL corroborate p160 ECC lighting. No tail relay, F22 tap, internal dimmer transfer or other equipment wiring established."
+      },
+      {
+        "id": "P080-D01",
+        "origin_page": 80,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-04/13/14/15/24",
+        "rationale": "ECC-specific physical panel only; no specific market headlamp/fog lamp fitted hardware or complete Canadian circuit; 31/10 illustration not a lighting-harness continuity measurement."
+      },
+      {
+        "id": "P086-D02",
+        "origin_page": 86,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-04/14/21",
+        "rationale": "X SB, two30 R, three fuse positions F6/F16/F21 and C19:1 SB corroborate ECC p160; no physical tap numbers, installed fuse rating, current, ignition matrix, 15I color or common supply bus inferred."
+      },
+      {
+        "id": "P088-D01",
+        "origin_page": 88,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-04/14/17/24",
+        "rationale": "No horn/wiper 2/4 relay or 3/12 switch panel, washer motor, heater timer/9/1 return; F16 locator alone does not establish their circuits."
+      },
+      {
+        "id": "P089-D01",
+        "origin_page": 89,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-04/14/17/24",
+        "rationale": "No horn/wiper 2/4 relay or 3/12 switch panel, washer motor, heater timer/9/1 return; F16 locator alone does not establish their circuits."
+      },
+      {
+        "id": "P090-D01",
+        "origin_page": 90,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-04/14/21",
+        "rationale": "X SB, two30 R, three fuse positions F6/F16/F21 and C19:1 SB corroborate ECC p160; no physical tap numbers, installed fuse rating, current, ignition matrix, 15I color or common supply bus inferred."
+      },
+      {
+        "id": "P090-D02",
+        "origin_page": 90,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-04/14/17/24",
+        "rationale": "No horn/wiper 2/4 relay or 3/12 switch panel, washer motor, heater timer/9/1 return; F16 locator alone does not establish their circuits."
+      },
+      {
+        "id": "P091-D01",
+        "origin_page": 91,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-04/14/17/24",
+        "rationale": "No horn/wiper 2/4 relay or 3/12 switch panel, washer motor, heater timer/9/1 return; F16 locator alone does not establish their circuits."
+      },
+      {
+        "id": "P093-D01",
+        "origin_page": 93,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-04/14/17/24",
+        "rationale": "No horn/wiper 2/4 relay or 3/12 switch panel, washer motor, heater timer/9/1 return; F16 locator alone does not establish their circuits."
+      },
+      {
+        "id": "P096-D02",
+        "origin_page": 96,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-04/14/17/24",
+        "rationale": "No horn/wiper 2/4 relay or 3/12 switch panel, washer motor, heater timer/9/1 return; F16 locator alone does not establish their circuits."
+      },
+      {
+        "id": "P103-D02",
+        "origin_page": 103,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-04/14/21",
+        "rationale": "X SB, two30 R, three fuse positions F6/F16/F21 and C19:1 SB corroborate ECC p160; no physical tap numbers, installed fuse rating, current, ignition matrix, 15I color or common supply bus inferred."
+      },
+      {
+        "id": "P104-D03",
+        "origin_page": 104,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-24 / p160-05 / p21",
+        "rationale": "Physical ground attachment explicitly31/10, p21 ECC/cabin fan listed31/10, but p160 ECC W-SB return explicitly31/14. New document-ID conflict, not proof of shared conductor or causality with pump, cluster or any other load. Retain distinct identifiers; verify fitted topology and loaded impedance before connection."
+      },
+      {
+        "id": "P105-D01",
+        "origin_page": 105,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-06/24",
+        "rationale": "External selected A:5/B:1/C:16/E cluster labels and ground illustration only; no raw speed sensor, C1:11/12, 7/33, internal warning rail, diode bus, bulb holder, cluster D input pins, S− junction or 11/41 evidence."
+      },
+      {
+        "id": "P105-D02",
+        "origin_page": 105,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-24 / p160-05 / p21",
+        "rationale": "Physical ground attachment explicitly31/10, p21 ECC/cabin fan listed31/10, but p160 ECC W-SB return explicitly31/14. New document-ID conflict, not proof of shared conductor or causality with pump, cluster or any other load. Retain distinct identifiers; verify fitted topology and loaded impedance before connection."
+      },
+      {
+        "id": "P108-D03",
+        "origin_page": 108,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-24 / p160-05 / p21",
+        "rationale": "Physical ground attachment explicitly31/10, p21 ECC/cabin fan listed31/10, but p160 ECC W-SB return explicitly31/14. New document-ID conflict, not proof of shared conductor or causality with pump, cluster or any other load. Retain distinct identifiers; verify fitted topology and loaded impedance before connection."
+      },
+      {
+        "id": "P109-D02",
+        "origin_page": 109,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-24 / p160-05 / p21",
+        "rationale": "Physical ground attachment explicitly31/10, p21 ECC/cabin fan listed31/10, but p160 ECC W-SB return explicitly31/14. New document-ID conflict, not proof of shared conductor or causality with pump, cluster or any other load. Retain distinct identifiers; verify fitted topology and loaded impedance before connection."
+      },
+      {
+        "id": "P109-D03",
+        "origin_page": 109,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-24 / p160-05 / p21",
+        "rationale": "Physical ground attachment explicitly31/10, p21 ECC/cabin fan listed31/10, but p160 ECC W-SB return explicitly31/14. New document-ID conflict, not proof of shared conductor or causality with pump, cluster or any other load. Retain distinct identifiers; verify fitted topology and loaded impedance before connection."
+      },
+      {
+        "id": "P110-D03",
+        "origin_page": 110,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-24 / p160-05 / p21",
+        "rationale": "Physical ground attachment explicitly31/10, p21 ECC/cabin fan listed31/10, but p160 ECC W-SB return explicitly31/14. New document-ID conflict, not proof of shared conductor or causality with pump, cluster or any other load. Retain distinct identifiers; verify fitted topology and loaded impedance before connection."
+      },
+      {
+        "id": "P111-D03",
+        "origin_page": 111,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-24 / p160-05 / p21",
+        "rationale": "Physical ground attachment explicitly31/10, p21 ECC/cabin fan listed31/10, but p160 ECC W-SB return explicitly31/14. New document-ID conflict, not proof of shared conductor or causality with pump, cluster or any other load. Retain distinct identifiers; verify fitted topology and loaded impedance before connection."
+      },
+      {
+        "id": "P113-D01",
+        "origin_page": 113,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-06/17/21/24",
+        "rationale": "No towing, belt/latch, radio DIN, M46/AW specific relay/indicator, solenoid, shift-lock cavity or F12 tap; similar lead colors not equivalent."
+      },
+      {
+        "id": "P113-D03",
+        "origin_page": 113,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-24 / p160-05 / p21",
+        "rationale": "Physical ground attachment explicitly31/10, p21 ECC/cabin fan listed31/10, but p160 ECC W-SB return explicitly31/14. New document-ID conflict, not proof of shared conductor or causality with pump, cluster or any other load. Retain distinct identifiers; verify fitted topology and loaded impedance before connection."
+      },
+      {
+        "id": "P114-D01",
+        "origin_page": 114,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-06",
+        "rationale": "Cluster E Y with enlarged speedometer callout, no terminal numeral. Supports p160 ECC E branch identity, not raw D1/2 sensor signals or E cavity-count resolution; no waveform, calibration, or safe load."
+      },
+      {
+        "id": "P114-D02",
+        "origin_page": 114,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-06/24",
+        "rationale": "External selected A:5/B:1/C:16/E cluster labels and ground illustration only; no raw speed sensor, C1:11/12, 7/33, internal warning rail, diode bus, bulb holder, cluster D input pins, S− junction or 11/41 evidence."
+      },
+      {
+        "id": "P114-D03",
+        "origin_page": 114,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-06",
+        "rationale": "Cluster E Y with enlarged speedometer callout, no terminal numeral. Supports p160 ECC E branch identity, not raw D1/2 sensor signals or E cavity-count resolution; no waveform, calibration, or safe load."
+      },
+      {
+        "id": "P114-D04",
+        "origin_page": 114,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-10/13/15",
+        "rationale": "Only C51:4/C2:22/C3:21 selected; no new evidence for other specified engine, body, audio, ABS, OBD, RSR, ECT or accessory terminals."
+      },
+      {
+        "id": "P114-D05",
+        "origin_page": 114,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-06/24",
+        "rationale": "External selected A:5/B:1/C:16/E cluster labels and ground illustration only; no raw speed sensor, C1:11/12, 7/33, internal warning rail, diode bus, bulb holder, cluster D input pins, S− junction or 11/41 evidence."
+      },
+      {
+        "id": "P114-D06",
+        "origin_page": 114,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-06/24",
+        "rationale": "External selected A:5/B:1/C:16/E cluster labels and ground illustration only; no raw speed sensor, C1:11/12, 7/33, internal warning rail, diode bus, bulb holder, cluster D input pins, S− junction or 11/41 evidence."
+      },
+      {
+        "id": "P114-D07",
+        "origin_page": 114,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-10/13/15",
+        "rationale": "Only C51:4/C2:22/C3:21 selected; no new evidence for other specified engine, body, audio, ABS, OBD, RSR, ECT or accessory terminals."
+      },
+      {
+        "id": "P114-D08",
+        "origin_page": 114,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-06",
+        "rationale": "Cluster E Y with enlarged speedometer callout, no terminal numeral. Supports p160 ECC E branch identity, not raw D1/2 sensor signals or E cavity-count resolution; no waveform, calibration, or safe load."
+      },
+      {
+        "id": "P115-D01",
+        "origin_page": 115,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-06",
+        "rationale": "Cluster E Y with enlarged speedometer callout, no terminal numeral. Supports p160 ECC E branch identity, not raw D1/2 sensor signals or E cavity-count resolution; no waveform, calibration, or safe load."
+      },
+      {
+        "id": "P115-D02",
+        "origin_page": 115,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-06/24",
+        "rationale": "External selected A:5/B:1/C:16/E cluster labels and ground illustration only; no raw speed sensor, C1:11/12, 7/33, internal warning rail, diode bus, bulb holder, cluster D input pins, S− junction or 11/41 evidence."
+      },
+      {
+        "id": "P115-D03",
+        "origin_page": 115,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-10/13/15",
+        "rationale": "Only C51:4/C2:22/C3:21 selected; no new evidence for other specified engine, body, audio, ABS, OBD, RSR, ECT or accessory terminals."
+      },
+      {
+        "id": "P115-D05",
+        "origin_page": 115,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-06/24",
+        "rationale": "External selected A:5/B:1/C:16/E cluster labels and ground illustration only; no raw speed sensor, C1:11/12, 7/33, internal warning rail, diode bus, bulb holder, cluster D input pins, S− junction or 11/41 evidence."
+      },
+      {
+        "id": "P116-D01",
+        "origin_page": 116,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-06/24",
+        "rationale": "External selected A:5/B:1/C:16/E cluster labels and ground illustration only; no raw speed sensor, C1:11/12, 7/33, internal warning rail, diode bus, bulb holder, cluster D input pins, S− junction or 11/41 evidence."
+      },
+      {
+        "id": "P116-D02",
+        "origin_page": 116,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-06/24",
+        "rationale": "External selected A:5/B:1/C:16/E cluster labels and ground illustration only; no raw speed sensor, C1:11/12, 7/33, internal warning rail, diode bus, bulb holder, cluster D input pins, S− junction or 11/41 evidence."
+      },
+      {
+        "id": "P116-D04",
+        "origin_page": 116,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-06",
+        "rationale": "Cluster E Y with enlarged speedometer callout, no terminal numeral. Supports p160 ECC E branch identity, not raw D1/2 sensor signals or E cavity-count resolution; no waveform, calibration, or safe load."
+      },
+      {
+        "id": "P117-D01",
+        "origin_page": 117,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-06/24",
+        "rationale": "External selected A:5/B:1/C:16/E cluster labels and ground illustration only; no raw speed sensor, C1:11/12, 7/33, internal warning rail, diode bus, bulb holder, cluster D input pins, S− junction or 11/41 evidence."
+      },
+      {
+        "id": "P117-D02",
+        "origin_page": 117,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-06/24",
+        "rationale": "External selected A:5/B:1/C:16/E cluster labels and ground illustration only; no raw speed sensor, C1:11/12, 7/33, internal warning rail, diode bus, bulb holder, cluster D input pins, S− junction or 11/41 evidence."
+      },
+      {
+        "id": "P118-D02",
+        "origin_page": 118,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-06/14/21",
+        "rationale": "Physical F21 locator, cluster A:5 W/B:1 BL and D1:3 W/1 BL corroborate p160 ECC lighting. No tail relay, F22 tap, internal dimmer transfer or other equipment wiring established."
+      },
+      {
+        "id": "P119-D02",
+        "origin_page": 119,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-24 / p160-05 / p21",
+        "rationale": "Physical ground attachment explicitly31/10, p21 ECC/cabin fan listed31/10, but p160 ECC W-SB return explicitly31/14. New document-ID conflict, not proof of shared conductor or causality with pump, cluster or any other load. Retain distinct identifiers; verify fitted topology and loaded impedance before connection."
+      },
+      {
+        "id": "P120-D01",
+        "origin_page": 120,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-06/17/21/24",
+        "rationale": "No towing, belt/latch, radio DIN, M46/AW specific relay/indicator, solenoid, shift-lock cavity or F12 tap; similar lead colors not equivalent."
+      },
+      {
+        "id": "P120-D02",
+        "origin_page": 120,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-24 / p160-05 / p21",
+        "rationale": "Physical ground attachment explicitly31/10, p21 ECC/cabin fan listed31/10, but p160 ECC W-SB return explicitly31/14. New document-ID conflict, not proof of shared conductor or causality with pump, cluster or any other load. Retain distinct identifiers; verify fitted topology and loaded impedance before connection."
+      },
+      {
+        "id": "P121-D01",
+        "origin_page": 121,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-06/17/21/24",
+        "rationale": "No towing, belt/latch, radio DIN, M46/AW specific relay/indicator, solenoid, shift-lock cavity or F12 tap; similar lead colors not equivalent."
+      },
+      {
+        "id": "P124-D01",
+        "origin_page": 124,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-06/17/21/24",
+        "rationale": "No towing, belt/latch, radio DIN, M46/AW specific relay/indicator, solenoid, shift-lock cavity or F12 tap; similar lead colors not equivalent."
+      },
+      {
+        "id": "P124-D02",
+        "origin_page": 124,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-24 / p160-05 / p21",
+        "rationale": "Physical ground attachment explicitly31/10, p21 ECC/cabin fan listed31/10, but p160 ECC W-SB return explicitly31/14. New document-ID conflict, not proof of shared conductor or causality with pump, cluster or any other load. Retain distinct identifiers; verify fitted topology and loaded impedance before connection."
+      },
+      {
+        "id": "P124-D03",
+        "origin_page": 124,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-06/14/21",
+        "rationale": "Physical F21 locator, cluster A:5 W/B:1 BL and D1:3 W/1 BL corroborate p160 ECC lighting. No tail relay, F22 tap, internal dimmer transfer or other equipment wiring established."
+      },
+      {
+        "id": "P124-D04",
+        "origin_page": 124,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-10/13/15",
+        "rationale": "Only C51:4/C2:22/C3:21 selected; no new evidence for other specified engine, body, audio, ABS, OBD, RSR, ECT or accessory terminals."
+      },
+      {
+        "id": "P125-D01",
+        "origin_page": 125,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-10/13/15",
+        "rationale": "Only C51:4/C2:22/C3:21 selected; no new evidence for other specified engine, body, audio, ABS, OBD, RSR, ECT or accessory terminals."
+      },
+      {
+        "id": "P125-D02",
+        "origin_page": 125,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-04/14/21",
+        "rationale": "X SB, two30 R, three fuse positions F6/F16/F21 and C19:1 SB corroborate ECC p160; no physical tap numbers, installed fuse rating, current, ignition matrix, 15I color or common supply bus inferred."
+      },
+      {
+        "id": "P125-D03",
+        "origin_page": 125,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-24 / p160-05 / p21",
+        "rationale": "Physical ground attachment explicitly31/10, p21 ECC/cabin fan listed31/10, but p160 ECC W-SB return explicitly31/14. New document-ID conflict, not proof of shared conductor or causality with pump, cluster or any other load. Retain distinct identifiers; verify fitted topology and loaded impedance before connection."
+      },
+      {
+        "id": "P126-D01",
+        "origin_page": 126,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-04/14/21",
+        "rationale": "X SB, two30 R, three fuse positions F6/F16/F21 and C19:1 SB corroborate ECC p160; no physical tap numbers, installed fuse rating, current, ignition matrix, 15I color or common supply bus inferred."
+      },
+      {
+        "id": "P126-D03",
+        "origin_page": 126,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-10/13/15",
+        "rationale": "Only C51:4/C2:22/C3:21 selected; no new evidence for other specified engine, body, audio, ABS, OBD, RSR, ECT or accessory terminals."
+      },
+      {
+        "id": "P126-D04",
+        "origin_page": 126,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-24 / p160-05 / p21",
+        "rationale": "Physical ground attachment explicitly31/10, p21 ECC/cabin fan listed31/10, but p160 ECC W-SB return explicitly31/14. New document-ID conflict, not proof of shared conductor or causality with pump, cluster or any other load. Retain distinct identifiers; verify fitted topology and loaded impedance before connection."
+      },
+      {
+        "id": "P126-D05",
+        "origin_page": 126,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-06/14/21",
+        "rationale": "Physical F21 locator, cluster A:5 W/B:1 BL and D1:3 W/1 BL corroborate p160 ECC lighting. No tail relay, F22 tap, internal dimmer transfer or other equipment wiring established."
+      },
+      {
+        "id": "P127-D02",
+        "origin_page": 127,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-10/13/15",
+        "rationale": "Only C51:4/C2:22/C3:21 selected; no new evidence for other specified engine, body, audio, ABS, OBD, RSR, ECT or accessory terminals."
+      },
+      {
+        "id": "P127-D03",
+        "origin_page": 127,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-04/14/21",
+        "rationale": "X SB, two30 R, three fuse positions F6/F16/F21 and C19:1 SB corroborate ECC p160; no physical tap numbers, installed fuse rating, current, ignition matrix, 15I color or common supply bus inferred."
+      },
+      {
+        "id": "P128-D03",
+        "origin_page": 128,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-10/13/15",
+        "rationale": "Only C51:4/C2:22/C3:21 selected; no new evidence for other specified engine, body, audio, ABS, OBD, RSR, ECT or accessory terminals."
+      },
+      {
+        "id": "P128-D05",
+        "origin_page": 128,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-06/17/21/24",
+        "rationale": "No towing, belt/latch, radio DIN, M46/AW specific relay/indicator, solenoid, shift-lock cavity or F12 tap; similar lead colors not equivalent."
+      },
+      {
+        "id": "P129-D02",
+        "origin_page": 129,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-24 / p160-05 / p21",
+        "rationale": "Physical ground attachment explicitly31/10, p21 ECC/cabin fan listed31/10, but p160 ECC W-SB return explicitly31/14. New document-ID conflict, not proof of shared conductor or causality with pump, cluster or any other load. Retain distinct identifiers; verify fitted topology and loaded impedance before connection."
+      },
+      {
+        "id": "P129-D04",
+        "origin_page": 129,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-06/17/21/24",
+        "rationale": "No towing, belt/latch, radio DIN, M46/AW specific relay/indicator, solenoid, shift-lock cavity or F12 tap; similar lead colors not equivalent."
+      },
+      {
+        "id": "P130-D02",
+        "origin_page": 130,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-24 / p160-05 / p21",
+        "rationale": "Physical ground attachment explicitly31/10, p21 ECC/cabin fan listed31/10, but p160 ECC W-SB return explicitly31/14. New document-ID conflict, not proof of shared conductor or causality with pump, cluster or any other load. Retain distinct identifiers; verify fitted topology and loaded impedance before connection."
+      },
+      {
+        "id": "P131-D01",
+        "origin_page": 131,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-06/17/21/24",
+        "rationale": "No towing, belt/latch, radio DIN, M46/AW specific relay/indicator, solenoid, shift-lock cavity or F12 tap; similar lead colors not equivalent."
+      },
+      {
+        "id": "P131-D02",
+        "origin_page": 131,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-06",
+        "rationale": "Cluster E Y with enlarged speedometer callout, no terminal numeral. Supports p160 ECC E branch identity, not raw D1/2 sensor signals or E cavity-count resolution; no waveform, calibration, or safe load."
+      },
+      {
+        "id": "P131-D04",
+        "origin_page": 131,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-06/17/21/24",
+        "rationale": "No towing, belt/latch, radio DIN, M46/AW specific relay/indicator, solenoid, shift-lock cavity or F12 tap; similar lead colors not equivalent."
+      },
+      {
+        "id": "P131-D05",
+        "origin_page": 131,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-24 / p160-05 / p21",
+        "rationale": "Physical ground attachment explicitly31/10, p21 ECC/cabin fan listed31/10, but p160 ECC W-SB return explicitly31/14. New document-ID conflict, not proof of shared conductor or causality with pump, cluster or any other load. Retain distinct identifiers; verify fitted topology and loaded impedance before connection."
+      },
+      {
+        "id": "P132-D02",
+        "origin_page": 132,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-04/14/21",
+        "rationale": "X SB, two30 R, three fuse positions F6/F16/F21 and C19:1 SB corroborate ECC p160; no physical tap numbers, installed fuse rating, current, ignition matrix, 15I color or common supply bus inferred."
+      },
+      {
+        "id": "P132-D03",
+        "origin_page": 132,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-24 / p160-05 / p21",
+        "rationale": "Physical ground attachment explicitly31/10, p21 ECC/cabin fan listed31/10, but p160 ECC W-SB return explicitly31/14. New document-ID conflict, not proof of shared conductor or causality with pump, cluster or any other load. Retain distinct identifiers; verify fitted topology and loaded impedance before connection."
+      },
+      {
+        "id": "P132-D04",
+        "origin_page": 132,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-06/17/21/24",
+        "rationale": "No towing, belt/latch, radio DIN, M46/AW specific relay/indicator, solenoid, shift-lock cavity or F12 tap; similar lead colors not equivalent."
+      },
+      {
+        "id": "P133-D03",
+        "origin_page": 133,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-04/14/21",
+        "rationale": "X SB, two30 R, three fuse positions F6/F16/F21 and C19:1 SB corroborate ECC p160; no physical tap numbers, installed fuse rating, current, ignition matrix, 15I color or common supply bus inferred."
+      },
+      {
+        "id": "P133-D04",
+        "origin_page": 133,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-24 / p160-05 / p21",
+        "rationale": "Physical ground attachment explicitly31/10, p21 ECC/cabin fan listed31/10, but p160 ECC W-SB return explicitly31/14. New document-ID conflict, not proof of shared conductor or causality with pump, cluster or any other load. Retain distinct identifiers; verify fitted topology and loaded impedance before connection."
+      },
+      {
+        "id": "P134-D05",
+        "origin_page": 134,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-10/13/15",
+        "rationale": "Only C51:4/C2:22/C3:21 selected; no new evidence for other specified engine, body, audio, ABS, OBD, RSR, ECT or accessory terminals."
+      },
+      {
+        "id": "P136-D03",
+        "origin_page": 136,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-24 / p160-05 / p21",
+        "rationale": "Physical ground attachment explicitly31/10, p21 ECC/cabin fan listed31/10, but p160 ECC W-SB return explicitly31/14. New document-ID conflict, not proof of shared conductor or causality with pump, cluster or any other load. Retain distinct identifiers; verify fitted topology and loaded impedance before connection."
+      },
+      {
+        "id": "P137-D02",
+        "origin_page": 137,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-24 / p160-05 / p21",
+        "rationale": "Physical ground attachment explicitly31/10, p21 ECC/cabin fan listed31/10, but p160 ECC W-SB return explicitly31/14. New document-ID conflict, not proof of shared conductor or causality with pump, cluster or any other load. Retain distinct identifiers; verify fitted topology and loaded impedance before connection."
+      },
+      {
+        "id": "P138-D03",
+        "origin_page": 138,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-24 / p160-05 / p21",
+        "rationale": "Physical ground attachment explicitly31/10, p21 ECC/cabin fan listed31/10, but p160 ECC W-SB return explicitly31/14. New document-ID conflict, not proof of shared conductor or causality with pump, cluster or any other load. Retain distinct identifiers; verify fitted topology and loaded impedance before connection."
+      },
+      {
+        "id": "P139-D01",
+        "origin_page": 139,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-24 / p160-05 / p21",
+        "rationale": "Physical ground attachment explicitly31/10, p21 ECC/cabin fan listed31/10, but p160 ECC W-SB return explicitly31/14. New document-ID conflict, not proof of shared conductor or causality with pump, cluster or any other load. Retain distinct identifiers; verify fitted topology and loaded impedance before connection."
+      },
+      {
+        "id": "P140-D01",
+        "origin_page": 140,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-24 / p160-05 / p21",
+        "rationale": "Physical ground attachment explicitly31/10, p21 ECC/cabin fan listed31/10, but p160 ECC W-SB return explicitly31/14. New document-ID conflict, not proof of shared conductor or causality with pump, cluster or any other load. Retain distinct identifiers; verify fitted topology and loaded impedance before connection."
+      },
+      {
+        "id": "P141-D02",
+        "origin_page": 141,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-04/14/21",
+        "rationale": "X SB, two30 R, three fuse positions F6/F16/F21 and C19:1 SB corroborate ECC p160; no physical tap numbers, installed fuse rating, current, ignition matrix, 15I color or common supply bus inferred."
+      },
+      {
+        "id": "P142-D01",
+        "origin_page": 142,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-24 / p160-05 / p21",
+        "rationale": "Physical ground attachment explicitly31/10, p21 ECC/cabin fan listed31/10, but p160 ECC W-SB return explicitly31/14. New document-ID conflict, not proof of shared conductor or causality with pump, cluster or any other load. Retain distinct identifiers; verify fitted topology and loaded impedance before connection."
+      },
+      {
+        "id": "P143-D01",
+        "origin_page": 143,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-24 / p160-05 / p21",
+        "rationale": "Physical ground attachment explicitly31/10, p21 ECC/cabin fan listed31/10, but p160 ECC W-SB return explicitly31/14. New document-ID conflict, not proof of shared conductor or causality with pump, cluster or any other load. Retain distinct identifiers; verify fitted topology and loaded impedance before connection."
+      },
+      {
+        "id": "P144-D01",
+        "origin_page": 144,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-04/14/17/19/20/24",
+        "rationale": "ECC-specific physical panel; no heated-window switch/timer, mirror motor/cavity, seat thermostat/heater/protector, power-seat switch or motor or memory module evidence. Scheduled comparator only."
+      },
+      {
+        "id": "P144-D02",
+        "origin_page": 144,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-24 / p160-05 / p21",
+        "rationale": "Physical ground attachment explicitly31/10, p21 ECC/cabin fan listed31/10, but p160 ECC W-SB return explicitly31/14. New document-ID conflict, not proof of shared conductor or causality with pump, cluster or any other load. Retain distinct identifiers; verify fitted topology and loaded impedance before connection."
+      },
+      {
+        "id": "P144-D03",
+        "origin_page": 144,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-04/14/17/19/20/24",
+        "rationale": "ECC-specific physical panel; no heated-window switch/timer, mirror motor/cavity, seat thermostat/heater/protector, power-seat switch or motor or memory module evidence. Scheduled comparator only."
+      },
+      {
+        "id": "P145-D01",
+        "origin_page": 145,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-04/14/17/19/20/24",
+        "rationale": "ECC-specific physical panel; no heated-window switch/timer, mirror motor/cavity, seat thermostat/heater/protector, power-seat switch or motor or memory module evidence. Scheduled comparator only."
+      },
+      {
+        "id": "P145-D02",
+        "origin_page": 145,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-24 / p160-05 / p21",
+        "rationale": "Physical ground attachment explicitly31/10, p21 ECC/cabin fan listed31/10, but p160 ECC W-SB return explicitly31/14. New document-ID conflict, not proof of shared conductor or causality with pump, cluster or any other load. Retain distinct identifiers; verify fitted topology and loaded impedance before connection."
+      },
+      {
+        "id": "P146-D01",
+        "origin_page": 146,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-04/14/21",
+        "rationale": "X SB, two30 R, three fuse positions F6/F16/F21 and C19:1 SB corroborate ECC p160; no physical tap numbers, installed fuse rating, current, ignition matrix, 15I color or common supply bus inferred."
+      },
+      {
+        "id": "P146-D02",
+        "origin_page": 146,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-04/14/17/19/20/24",
+        "rationale": "ECC-specific physical panel; no heated-window switch/timer, mirror motor/cavity, seat thermostat/heater/protector, power-seat switch or motor or memory module evidence. Scheduled comparator only."
+      },
+      {
+        "id": "P146-D03",
+        "origin_page": 146,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-04/14/17/19/20/24",
+        "rationale": "ECC-specific physical panel; no heated-window switch/timer, mirror motor/cavity, seat thermostat/heater/protector, power-seat switch or motor or memory module evidence. Scheduled comparator only."
+      },
+      {
+        "id": "P147-D01",
+        "origin_page": 147,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-04/14/17/19/20/24",
+        "rationale": "ECC-specific physical panel; no heated-window switch/timer, mirror motor/cavity, seat thermostat/heater/protector, power-seat switch or motor or memory module evidence. Scheduled comparator only."
+      },
+      {
+        "id": "P147-D02",
+        "origin_page": 147,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-04/14/21",
+        "rationale": "X SB, two30 R, three fuse positions F6/F16/F21 and C19:1 SB corroborate ECC p160; no physical tap numbers, installed fuse rating, current, ignition matrix, 15I color or common supply bus inferred."
+      },
+      {
+        "id": "P148-D01",
+        "origin_page": 148,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-04/14/17/19/20/24",
+        "rationale": "ECC-specific physical panel; no heated-window switch/timer, mirror motor/cavity, seat thermostat/heater/protector, power-seat switch or motor or memory module evidence. Scheduled comparator only."
+      },
+      {
+        "id": "P148-D02",
+        "origin_page": 148,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-04/14/17/19/20/24",
+        "rationale": "ECC-specific physical panel; no heated-window switch/timer, mirror motor/cavity, seat thermostat/heater/protector, power-seat switch or motor or memory module evidence. Scheduled comparator only."
+      },
+      {
+        "id": "P149-D01",
+        "origin_page": 149,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-04/14/17/19/20/24",
+        "rationale": "ECC-specific physical panel; no heated-window switch/timer, mirror motor/cavity, seat thermostat/heater/protector, power-seat switch or motor or memory module evidence. Scheduled comparator only."
+      },
+      {
+        "id": "P149-D02",
+        "origin_page": 149,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-04/14/17/19/20/24",
+        "rationale": "ECC-specific physical panel; no heated-window switch/timer, mirror motor/cavity, seat thermostat/heater/protector, power-seat switch or motor or memory module evidence. Scheduled comparator only."
+      },
+      {
+        "id": "P150-D01",
+        "origin_page": 150,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-04/14/17/19/20/24",
+        "rationale": "ECC-specific physical panel; no heated-window switch/timer, mirror motor/cavity, seat thermostat/heater/protector, power-seat switch or motor or memory module evidence. Scheduled comparator only."
+      },
+      {
+        "id": "P150-D02",
+        "origin_page": 150,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-04/14/17/19/20/24",
+        "rationale": "ECC-specific physical panel; no heated-window switch/timer, mirror motor/cavity, seat thermostat/heater/protector, power-seat switch or motor or memory module evidence. Scheduled comparator only."
+      },
+      {
+        "id": "P151-D01",
+        "origin_page": 151,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-04/14/17/19/20/24",
+        "rationale": "ECC-specific physical panel; no heated-window switch/timer, mirror motor/cavity, seat thermostat/heater/protector, power-seat switch or motor or memory module evidence. Scheduled comparator only."
+      },
+      {
+        "id": "P151-D02",
+        "origin_page": 151,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-04/14/17/19/20/24",
+        "rationale": "ECC-specific physical panel; no heated-window switch/timer, mirror motor/cavity, seat thermostat/heater/protector, power-seat switch or motor or memory module evidence. Scheduled comparator only."
+      },
+      {
+        "id": "P152-D01",
+        "origin_page": 152,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-04/14/17/19/20/24",
+        "rationale": "ECC-specific physical panel; no heated-window switch/timer, mirror motor/cavity, seat thermostat/heater/protector, power-seat switch or motor or memory module evidence. Scheduled comparator only."
+      },
+      {
+        "id": "P152-D02",
+        "origin_page": 152,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-04/14/17/19/20/24",
+        "rationale": "ECC-specific physical panel; no heated-window switch/timer, mirror motor/cavity, seat thermostat/heater/protector, power-seat switch or motor or memory module evidence. Scheduled comparator only."
+      },
+      {
+        "id": "P153-D01",
+        "origin_page": 153,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-04/14/17/19/20/24",
+        "rationale": "ECC-specific physical panel; no heated-window switch/timer, mirror motor/cavity, seat thermostat/heater/protector, power-seat switch or motor or memory module evidence. Scheduled comparator only."
+      },
+      {
+        "id": "P153-D02",
+        "origin_page": 153,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-04/14/17/19/20/24",
+        "rationale": "ECC-specific physical panel; no heated-window switch/timer, mirror motor/cavity, seat thermostat/heater/protector, power-seat switch or motor or memory module evidence. Scheduled comparator only."
+      },
+      {
+        "id": "P154-D01",
+        "origin_page": 154,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-04/14/17/19/20/24",
+        "rationale": "ECC-specific physical panel; no heated-window switch/timer, mirror motor/cavity, seat thermostat/heater/protector, power-seat switch or motor or memory module evidence. Scheduled comparator only."
+      },
+      {
+        "id": "P154-D02",
+        "origin_page": 154,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-10/13/15",
+        "rationale": "Only C51:4/C2:22/C3:21 selected; no new evidence for other specified engine, body, audio, ABS, OBD, RSR, ECT or accessory terminals."
+      },
+      {
+        "id": "P154-D03",
+        "origin_page": 154,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-04/14/17/19/20/24",
+        "rationale": "ECC-specific physical panel; no heated-window switch/timer, mirror motor/cavity, seat thermostat/heater/protector, power-seat switch or motor or memory module evidence. Scheduled comparator only."
+      },
+      {
+        "id": "P155-D01",
+        "origin_page": 155,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-10/13/15",
+        "rationale": "Only C51:4/C2:22/C3:21 selected; no new evidence for other specified engine, body, audio, ABS, OBD, RSR, ECT or accessory terminals."
+      },
+      {
+        "id": "P155-D02",
+        "origin_page": 155,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-04/14/17/19/20/24",
+        "rationale": "ECC-specific physical panel; no heated-window switch/timer, mirror motor/cavity, seat thermostat/heater/protector, power-seat switch or motor or memory module evidence. Scheduled comparator only."
+      },
+      {
+        "id": "P155-D03",
+        "origin_page": 155,
+        "outcome": "NO_NEW_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-04/14/17/19/20/24",
+        "rationale": "ECC-specific physical panel; no heated-window switch/timer, mirror motor/cavity, seat thermostat/heater/protector, power-seat switch or motor or memory module evidence. Scheduled comparator only."
+      },
+      {
+        "id": "P156-D01",
+        "origin_page": 156,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-12/14/17/21/24",
+        "rationale": "ECC F6 blower separate from F16 control, BL-SB/R-SB blower leads, 2/10 terminal labels, C19:1 SB protected feed; physical31/10 vs schematic31/14 unresolved. Not evidence of standard or MCC resistor equivalence, current or actual shared ground."
+      },
+      {
+        "id": "P156-D02",
+        "origin_page": 156,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-12/14/17/21/24",
+        "rationale": "ECC F6 blower separate from F16 control, BL-SB/R-SB blower leads, 2/10 terminal labels, C19:1 SB protected feed; physical31/10 vs schematic31/14 unresolved. Not evidence of standard or MCC resistor equivalence, current or actual shared ground."
+      },
+      {
+        "id": "P157-D01",
+        "origin_page": 157,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-12/14/17/21/24",
+        "rationale": "ECC F6 blower separate from F16 control, BL-SB/R-SB blower leads, 2/10 terminal labels, C19:1 SB protected feed; physical31/10 vs schematic31/14 unresolved. Not evidence of standard or MCC resistor equivalence, current or actual shared ground."
+      },
+      {
+        "id": "P157-D02",
+        "origin_page": 157,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-12/14/17/21/24",
+        "rationale": "ECC F6 blower separate from F16 control, BL-SB/R-SB blower leads, 2/10 terminal labels, C19:1 SB protected feed; physical31/10 vs schematic31/14 unresolved. Not evidence of standard or MCC resistor equivalence, current or actual shared ground."
+      },
+      {
+        "id": "P158-D01",
+        "origin_page": 158,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-12/14/17/21/24",
+        "rationale": "ECC F6 blower separate from F16 control, BL-SB/R-SB blower leads, 2/10 terminal labels, C19:1 SB protected feed; physical31/10 vs schematic31/14 unresolved. Not evidence of standard or MCC resistor equivalence, current or actual shared ground."
+      },
+      {
+        "id": "P158-D02",
+        "origin_page": 158,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-01/02/03/05/11/22",
+        "rationale": "C54:2 GN-R(GN-SB), explicit LH C154:3 GN-R vs separate Regina inline housing, 7/41:1 GN-R(GN-SB)/:2 GN-R and VO marking, C161 two GN-R and 7/53 two GN-R reinforce A/C pressure path. No C163 selection, pressure threshold, fan1/2 or actual continuity."
+      },
+      {
+        "id": "P158-D03",
+        "origin_page": 158,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-06/13/15/16/20/21/24",
+        "rationale": "ECC 6/27 five wires differ from MCC; D+ C2:22/C51:4 and cluster C:16, D1 selected four terminals corroborate p160; 31/10 physical locator vs 31/14 schematic conflict. No fitted pin equivalence, transfer, orientation or physical continuity."
+      },
+      {
+        "id": "P158-D04",
+        "origin_page": 158,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-06/13/15/16/20/21/24",
+        "rationale": "ECC 6/27 five wires differ from MCC; D+ C2:22/C51:4 and cluster C:16, D1 selected four terminals corroborate p160; 31/10 physical locator vs 31/14 schematic conflict. No fitted pin equivalence, transfer, orientation or physical continuity."
+      },
+      {
+        "id": "P159-D01",
+        "origin_page": 159,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-01/02/03/05/11/22",
+        "rationale": "C54:2 GN-R(GN-SB), explicit LH C154:3 GN-R vs separate Regina inline housing, 7/41:1 GN-R(GN-SB)/:2 GN-R and VO marking, C161 two GN-R and 7/53 two GN-R reinforce A/C pressure path. No C163 selection, pressure threshold, fan1/2 or actual continuity."
+      },
+      {
+        "id": "P159-D02",
+        "origin_page": 159,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-12/14/17/21/24",
+        "rationale": "ECC F6 blower separate from F16 control, BL-SB/R-SB blower leads, 2/10 terminal labels, C19:1 SB protected feed; physical31/10 vs schematic31/14 unresolved. Not evidence of standard or MCC resistor equivalence, current or actual shared ground."
+      },
+      {
+        "id": "P159-D03",
+        "origin_page": 159,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-06/13/15/16/20/21/24",
+        "rationale": "ECC 6/27 five wires differ from MCC; D+ C2:22/C51:4 and cluster C:16, D1 selected four terminals corroborate p160; 31/10 physical locator vs 31/14 schematic conflict. No fitted pin equivalence, transfer, orientation or physical continuity."
+      },
+      {
+        "id": "P160-D01",
+        "origin_page": 160,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-14/17/21/24",
+        "rationale": "All six C160 pin colors and selected F6/F16/F21 fuse positions, C19/D1 and 2/10 labels corroborated. Explicit new conflict 31/14 (p160) versus31/10 (p161 and p21); preserve both, no alias or safe ground approval."
+      },
+      {
+        "id": "P160-D02",
+        "origin_page": 160,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-01/02/03/05/11/12/17/22",
+        "rationale": "All eight 2/10 selected terminals agree p160, blower leads R-SB/BL-SB, C154 LH3 separate Regina, 7/41 pin1/2 and VO printed. C163 not illustrated, no switch thresholds/transfer or fitted circuit behavior."
+      },
+      {
+        "id": "P160-D03",
+        "origin_page": 160,
+        "outcome": "PARTIAL_EVIDENCE",
+        "evidence_locator": "printed p161 / PDF163, P161-06/07/08/09/12/18/19/20/21/23",
+        "rationale": "ECC A/B housing raw leaders15,1,30,14,1,10; do not silently substitute16. 8/2 ten listed positions and six outputs, 6/27 five colors, sensors and C162/C160 labels corroborate selected p160 paths. E Y unnumbered; full orientation and all electrical characteristics remain unverified."
+      }
+    ],
+    "review_counts": {
+      "PARTIAL_EVIDENCE": 90,
+      "NO_NEW_EVIDENCE": 92
+    },
+    "origin_pages": [
+      1,
+      3,
+      5,
+      6,
+      8,
+      10,
+      11,
+      12,
+      14,
+      16,
+      17,
+      21,
+      22,
+      28,
+      40,
+      41,
+      46,
+      58,
+      60,
+      76,
+      86,
+      90,
+      103,
+      104,
+      105,
+      108,
+      109,
+      110,
+      111,
+      113,
+      114,
+      115,
+      116,
+      118,
+      119,
+      120,
+      124,
+      125,
+      126,
+      127,
+      129,
+      130,
+      131,
+      132,
+      133,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143,
+      144,
+      145,
+      146,
+      147,
+      156,
+      157,
+      158,
+      159,
+      160
+    ]
   }
 }
