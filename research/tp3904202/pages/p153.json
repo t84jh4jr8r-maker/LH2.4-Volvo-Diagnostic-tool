@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "record_id": "TP3904202-P153-R0",
+  "record_id": "TP3904202-P153-R1",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -1024,5 +1024,23 @@
     "ledger_reviews": 9881,
     "new_items": 2,
     "pending_candidates": []
-  }
+  },
+  "deferred_reaudit": [
+    {
+      "id": "P153-D01",
+      "source_page": 154,
+      "source_revision": "TP3904202-P154-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "Memory F3/F15/X/31 allocation repeats direct profile but C40 three solid leads and module4/29 A supply/relay replace direct switch power routing. No actual STOP behavior, physical socket taps, branch fitment or loaded impedance.",
+      "evidence_locator": "printed p154 / PDF156, P154-O01/O02/O06/C02/C03"
+    },
+    {
+      "id": "P153-D02",
+      "source_page": 154,
+      "source_revision": "TP3904202-P154-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "Memory 3/26 D commands and B/C motor/feedback outputs differ from direct C41/C42, 6/16 GN/SB versus GN/Y, C40 solid versus selected dashed. Separate market diagnostic routes to DG confirmed document only; no connector equivalence, actual fitment, protocol or electrical approval.",
+      "evidence_locator": "printed p154 / PDF156, P154-O03–O10/C01/C02"
+    }
+  ]
 }
