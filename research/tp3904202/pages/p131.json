@@ -1,0 +1,277 @@
+{
+  "schema_version": 2,
+  "record_id": "TP3904202-P131-R0",
+  "document": {
+    "id": "TP3904202",
+    "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
+    "printed_page": 131,
+    "pdf_page_1_based": 133
+  },
+  "runtime_changes": false,
+  "vehicle_connection_approved": false,
+  "next": {
+    "printed_page": 132
+  },
+  "status": {
+    "image": "CONFIRMED",
+    "scope": "AW70_AW71_AW72_OVERDRIVE_PHYSICAL_ILLUSTRATIONS",
+    "page_capture_closed": false,
+    "page_audit_complete": false,
+    "topology_approved": false,
+    "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
+    "audit_limit": "Original hash, whole page and four enlarged crops inspected. Source capture pending cumulative origin/ledger audit and unchanged Python gate."
+  },
+  "topic": "AW overdrive physical illustrations",
+  "source_locator": "Printed131/PDF133/fitz132; original SHA verified; whole 3x and four 5x quadrants.",
+  "components": [
+    "5/1",
+    "10/79",
+    "2/8",
+    "11/12",
+    "31/31",
+    "3/1",
+    "3/43",
+    "3/42-2",
+    "C12",
+    "C14",
+    "8/1",
+    "15/1",
+    "31/10"
+  ],
+  "panels": [
+    {
+      "id": "P131-A",
+      "region": "upper left",
+      "component": "5/1 and 10/79",
+      "raw": [
+        "L:2 Y-R",
+        "D:4 BL-R",
+        "E:1 VO-W",
+        "10/79",
+        "upward arrow symbol"
+      ],
+      "finding": "Selected rear bulb holder highlighted, upward arrow pictogram printed separately. E:1 explicit in physical view, adds cavity label to p130 unnumbered E; does not resolve p114 E1/E2 drawing discrepancy or actual fitment, PCB or observer behavior."
+    },
+    {
+      "id": "P131-B",
+      "region": "upper right",
+      "component": "2/8,11/12,31/31",
+      "raw": [
+        "15/1 BL, BL-R",
+        "31/2 SB",
+        "87/3 Y",
+        "86/4 BN",
+        "87a/5 Y-R",
+        "6 VO-W",
+        "8 BL-SB",
+        "11/12",
+        "31/31"
+      ],
+      "finding": "DIN/numeric order reversed relative to p130. 87a lowercase as printed vs p130 5/87A. No G alias on physical pin6. Seven selected numbered terminals; no fuse socket tap numbers here. Relay and fuse highlighted; black central return strip shown on separate underside drawing. Color highlight is a locator, not actual housing color."
+    },
+    {
+      "id": "P131-C",
+      "region": "middle left",
+      "component": "3/1",
+      "raw": [
+        "30 R",
+        "30 R",
+        "15-R BL-R"
+      ],
+      "finding": "Round rear ignition switch and separate lock mechanism; raw 15-R hyphen not p129 15/R slash. Two R leads at distinct selected 30 positions. No contact matrix, rating or physical mating-side proof."
+    },
+    {
+      "id": "P131-D",
+      "region": "middle right",
+      "component": "3/43",
+      "raw": [
+        "BL",
+        "BN"
+      ],
+      "finding": "Gear selector knob with red highlighted side button and two unnumbered leads, BL left and BN right as drawn. Physical corroboration of p130 request switch, not M46 button geometry or proof of measured contact timing."
+    },
+    {
+      "id": "P131-E",
+      "region": "left middle lower",
+      "component": "3/42-2",
+      "raw": [
+        "BN"
+      ],
+      "finding": "Single BN lead to highlighted point on transmission casing illustration. Optional AW71/72 certain markets condition from p130 remains; no exact part, ground continuity, switching threshold, mechanical adjustment or installed equipment proof."
+    },
+    {
+      "id": "P131-F",
+      "region": "lower left",
+      "component": "C12,C14",
+      "raw": [
+        "C12:2 BL→BL",
+        "C12:1 BN→BN",
+        "C14:2 BL-SB→BN",
+        "C14:1 Y→Y (BL)"
+      ],
+      "finding": "Separate two-position connector illustrations; numerical labels on left, matching colors on right, latch/key housing shown. Arrow toward central fascia location not conductor. C20 not drawn; no independent C20 mapping, actual connector face or occupancy beyond depicted labels."
+    },
+    {
+      "id": "P131-G",
+      "region": "bottom center left",
+      "component": "8/1",
+      "raw": [
+        "Y (BL)"
+      ],
+      "finding": "Cylindrical solenoid with flange and two drawn mounting holes, one lead. Ground symbol absent in physical panel; p130 unnumbered ground remains a schematic path, not measured body continuity. No coil resistance, suppression, hydraulic or fitted part proof."
+    },
+    {
+      "id": "P131-H",
+      "region": "bottom center",
+      "component": "15/1",
+      "raw": [
+        "R",
+        "R",
+        "R",
+        "15/1"
+      ],
+      "finding": "Distribution housing and three selected unnumbered red leads with dashed physical location lines. No actual branch count, rail layout, conductor gauge or fuse tap inferred."
+    },
+    {
+      "id": "P131-I",
+      "region": "bottom right",
+      "component": "31/10",
+      "raw": [
+        "31/10",
+        "ground symbol"
+      ],
+      "finding": "Multi-lead attachment near body/door region, no individual cavity/lead colors or loaded impedance."
+    },
+    {
+      "id": "P131-J",
+      "region": "center vehicle",
+      "component": "location leaders",
+      "raw": [
+        "solid and dashed red leaders"
+      ],
+      "finding": "Physical location guides only; not electric netlist wires, exact routing or vehicle fitment."
+    }
+  ],
+  "terminal_labels": {
+    "5/1": {
+      "L:2": "Y-R",
+      "D:4": "BL-R",
+      "E:1": "VO-W"
+    },
+    "2/8": {
+      "6": "VO-W",
+      "8": "BL-SB",
+      "15/1": [
+        "BL",
+        "BL-R"
+      ],
+      "31/2": "SB",
+      "87/3": "Y",
+      "86/4": "BN",
+      "87a/5": "Y-R"
+    },
+    "3/1": {
+      "30": [
+        "R",
+        "R"
+      ],
+      "15-R": "BL-R"
+    },
+    "3/43": {
+      "unnumbered": [
+        "BL",
+        "BN"
+      ]
+    },
+    "3/42-2": {
+      "unnumbered": "BN"
+    },
+    "C12": {
+      "1": [
+        "BN",
+        "BN"
+      ],
+      "2": [
+        "BL",
+        "BL"
+      ]
+    },
+    "C14": {
+      "1": [
+        "Y",
+        "Y (BL)"
+      ],
+      "2": [
+        "BL-SB",
+        "BN"
+      ]
+    },
+    "8/1": {
+      "unnumbered": "Y (BL)"
+    },
+    "15/1": {
+      "unindexed": [
+        "R",
+        "R",
+        "R"
+      ]
+    }
+  },
+  "source_conflicts": [
+    {
+      "id": "P131-C01",
+      "finding": "p130 1/15 etc numeric/DIN vs p131 15/1 etc DIN/numeric; 5/87A vs 87a/5; p131 6 without G. Preserve raw labels and normalize only explicitly documented aliases in profile, no M46 interchange."
+    },
+    {
+      "id": "P131-C02",
+      "finding": "p131 E:1 VO-W strengthens specific AW conditioned output candidate vs p130 E unnumbered; p114 one-pin legend versus drawing E1/E2 not globally resolved."
+    },
+    {
+      "id": "P131-C03",
+      "finding": "F12 highlighted without 1/4 labels; p130:4 vs p68:3/p102:2 unresolved."
+    },
+    {
+      "id": "P131-C04",
+      "finding": "p131 C12/C14 both-sided colors but C20 absent; p130 optional 3/42-2 BN and8/1 Y(BL) depicted as single leads, no physical ground proof; distinct from M46 3/42-1 and two-lead8/1."
+    }
+  ],
+  "cross_references": [
+    {
+      "page": 130,
+      "finding": "Physical AW seven relay labels, 10/79 arrow holder, D:4/L:2/E:1, 3/43 knob button, C12/C14 color paths and solenoid corroboration. C20, fuse tap numbers, internal output contact topology and optional logic not shown."
+    },
+    {
+      "page": 114,
+      "finding": "E:1 physical label adds candidate evidence, not universal E pin count or PCB resolution."
+    },
+    {
+      "page": 129,
+      "finding": "M46 10/80 L:1, D:3 and 9/87b,8/85, C166/C113/C15 distinct."
+    }
+  ],
+  "diagnostic_implications": [
+    "10/79 upward arrow is OD disengaged indication per p130, not evidence of actual gear engagement. Distinguish driver request, relay output, warning lamp and transmission response.",
+    "Optional E/6 and8/3/42-2 not assumed fitted; no forced signals or vehicle hookup. Preserve non-invasive observer protection requirements."
+  ],
+  "owner_observation": {
+    "evidence_type": "OWNER_REPORTED_UNVERIFIED",
+    "statement_ko": "기어봉 OD 버튼을 눌러야 계기판에 화살표가 들어온다.",
+    "limit": "Owner-reported behavior consistent with p130 disengaged/indicator ON and p131 knob/arrow illustrations; no independent measurement, fitted relay part number, startup state or actual gear engagement inferred."
+  },
+  "unresolved_items": [
+    "Candidate P131-D01: AW relay/socket actual fitment, alias order and optional pin6/G/8, no M46 interchange.",
+    "Candidate P131-D02: E:1, L:2,D:4 mating face, warning bulb and PCB; actual option/indicator behavior.",
+    "Candidate P131-D03: C12/C14 two-sided physical labels, absent C20 and actual contact/continuity.",
+    "Candidate P131-D04: 3/42-2 and8/1 actual return, fitment, switch/solenoid/hydraulic behavior.",
+    "Candidate P131-D05: F12 tap,15/1,31/31,31/10 physical distribution and loaded ground."
+  ],
+  "sequential_review_disposition": {
+    "base_commit": "90e945943a7f27febf8aa95e9bb896162dbac30a",
+    "ledger_blob": "25e0ee61d53c08a748b8551526f42c2095478867",
+    "canonical_ledger_changed": false,
+    "origin_pages_changed": false,
+    "original_python_131_check": "NOT_RUN",
+    "source_revision": "TP3904202-P131-R0",
+    "status": "PENDING_FULL_REAUDIT"
+  }
+}
