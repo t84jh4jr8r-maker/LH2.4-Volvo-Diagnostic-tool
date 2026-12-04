@@ -1,0 +1,318 @@
+{
+  "schema_version": 2,
+  "record_id": "TP3904202-P134-R0",
+  "document": {
+    "id": "TP3904202",
+    "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
+    "printed_page": 134,
+    "pdf_page_1_based": 136
+  },
+  "runtime_changes": false,
+  "vehicle_connection_approved": false,
+  "next": {
+    "printed_page": 135
+  },
+  "status": {
+    "image": "CONFIRMED",
+    "scope": "ABS_BRAKE_SYSTEM_SHARED_CHASSIS",
+    "page_capture_closed": false,
+    "page_audit_complete": false,
+    "topology_approved": false,
+    "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED",
+    "audit_limit": "Source transcription draft. Full ledger dispositions, linked origin revisions, independent exhaustive topology verification and original Python gate pending. Actual fitment, electrical and vehicle validation not approved."
+  },
+  "topic": "ABS Brake system",
+  "source_locator": "Hash and 173 PDF pages verified, printed 134 / PDF136 / fitz135, whole 3x and four 5x regional renders examined; diagram-only observation.",
+  "components": [
+    "1/1",
+    "15/1",
+    "3/1",
+    "11/24",
+    "11/1",
+    "11/4",
+    "11/2",
+    "4/16",
+    "8/15",
+    "7/31",
+    "7/32",
+    "7/33",
+    "7/4",
+    "5/1",
+    "10/84",
+    "10/82",
+    "10/87",
+    "6/26",
+    "3/9",
+    "7/75",
+    "17/11",
+    "31/1",
+    "31/2",
+    "31/6",
+    "C1",
+    "C2",
+    "C51",
+    "C7",
+    "C155"
+  ],
+  "terminal_labels": {
+    "4/16": {
+      "1": "BL-GN",
+      "2": "OR",
+      "4": "R",
+      "6": "BL",
+      "7": "GN-W",
+      "9": "BN-W",
+      "11": "BL-Y",
+      "14": "GN-R",
+      "15": "P",
+      "17": "Y-GR",
+      "18": "Y-SB",
+      "20": "SB",
+      "21": "Y-R",
+      "25": "Y-BN",
+      "27": "GR-R",
+      "28": "R-W",
+      "29": "GN",
+      "31": "BL-P",
+      "32": "BL-W",
+      "34": "SB",
+      "35": "GN-Y"
+    },
+    "8/15": {
+      "1": "OR",
+      "2": "GR-R",
+      "3": "GN-Y",
+      "4": "BL-W",
+      "5": "Y-SB",
+      "6": "R",
+      "8": "Y-GR",
+      "9": "GN-R",
+      "10": "R",
+      "11": "GN",
+      "12": "R-W",
+      "13": "SB"
+    },
+    "C155": {
+      "2": "GN",
+      "3": [
+        "R",
+        "P"
+      ],
+      "4": "Y-BN",
+      "5": "BN-W",
+      "6": "GN-W",
+      "7": "BL-P"
+    },
+    "C1": {
+      "11": "BN-W",
+      "12": "GN-W"
+    },
+    "C2": {
+      "12": "BL-P",
+      "19": "VO",
+      "22": "R"
+    },
+    "C51": {
+      "4": "R"
+    },
+    "C7": {
+      "1": "Y-BN",
+      "2": "GN-Y"
+    },
+    "5/1": {
+      "B:2": "VO",
+      "B:4": "GN",
+      "D:4": "BL-R",
+      "D:1": "GN-W",
+      "D:2": "BN-W",
+      "C:16": "R"
+    },
+    "3/1": {
+      "30": [
+        "R",
+        "R"
+      ],
+      "15R": "BL-R",
+      "15I": "BL-Y"
+    },
+    "7/33": {
+      "unnamed connector 1": [
+        "BN-W",
+        "BN"
+      ],
+      "unnamed connector 2": [
+        "GN-W",
+        "GN-W"
+      ]
+    },
+    "7/31": {
+      "unnamed connector 1": [
+        "SB",
+        "BL"
+      ],
+      "unnamed connector 2": [
+        "BN",
+        "R"
+      ]
+    },
+    "7/32": {
+      "unnamed connector 1": [
+        "SB",
+        "BL-Y"
+      ],
+      "unnamed connector 2": [
+        "BN",
+        "Y-R"
+      ]
+    }
+  },
+  "nets": [
+    {
+      "id": "P134-N01",
+      "segments": [
+        "1/1 battery positive R branches separately to 15/1 and to 8/15:6 and :10 at common drawn junction",
+        "1/1 negative ground symbol unnumbered"
+      ],
+      "note": "Direct B+ branch shown without numbered fuse in this local path; no claim of absence of actual protection or fuse link."
+    },
+    {
+      "id": "P134-N02",
+      "segments": [
+        "15/1 R→3/1:30 twice",
+        "3/1:15I BL-Y→11/1 supply-side drawn bridge→11/24→BL-GN→4/16:1",
+        "15/1 separate R→11/2 supply-side drawn bridge→11/4→GN-Y→C7:2→3/9→Y-BN→C7:1→C155:4→4/16:25",
+        "C7:1 Y-BN branch→7/75:9"
+      ],
+      "note": "Fuse symbol orientation source-local; exact fuse rating and key-state matrix unverified."
+    },
+    {
+      "id": "P134-N03",
+      "segments": [
+        "3/1:15R BL-R→junction symbol→5/1:D:4 common drawn feed to 10/84 and 10/82",
+        "7/4 float switch unnumbered SB→junction→31/2",
+        "7/4 VO→C2:19→5/1:B:2→10/84",
+        "5/1:B:4 GN→C155:2 junction→4/16:29 and 8/15:11"
+      ],
+      "note": "Brake fluid switch and ABS warning branch separate; no complete warning lamp truth table or fitted cluster diode logic."
+    },
+    {
+      "id": "P134-N04",
+      "segments": [
+        "7/33 GN-W→unnamed connector2→GN-W→C1:12→C155:6→4/16:7",
+        "C1:12 GN-W branch→5/1D:1",
+        "7/33 BN→unnamed connector1→BN-W→C1:11→C155:5→4/16:9",
+        "C1:11 BN-W branch→5/1D:2"
+      ],
+      "note": "Twist marking shown before sensor connector; differential pair shared by instrument and ABS. No chassis ground assignment to either lead."
+    },
+    {
+      "id": "P134-N05",
+      "segments": [
+        "7/31 SB→unnamed connector1→BL→4/16:6",
+        "7/31 BN→unnamed connector2→R→4/16:4",
+        "Curved shield-like marking and separate line toward 4/16:4 conductor shown; preserve symbol, no independent shield pin inferred."
+      ],
+      "note": "Sensor position name pending p135 or component list; exact shield termination and input parameters unverified."
+    },
+    {
+      "id": "P134-N06",
+      "segments": [
+        "7/32 SB→unnamed connector1→BL-Y→4/16:11",
+        "7/32 BN→unnamed connector2→Y-R→4/16:21",
+        "Curved shield-like marking and separate line toward 4/16:21 conductor shown"
+      ],
+      "note": "Do not merge sensor side SB with chassis return."
+    },
+    {
+      "id": "P134-N07",
+      "segments": [
+        "4/16:34 SB and :20 SB meet at drawn junction→31/6",
+        "8/15:13 SB→ground label 31/1,31/2"
+      ],
+      "note": "Exact hydraulic ground selection and shared loaded impedance not shown."
+    },
+    {
+      "id": "P134-N08",
+      "segments": [
+        "6/26 D+ R→C51:4→C2:22→junction→5/1:C:16→10/87→D:4 BL-R→3/1:15R",
+        "D+ R junction→C155:3 R on left, P on right→4/16:15"
+      ],
+      "note": "D+ sense is not B+ or diesel W; cluster charge-lamp internal circuit and transient behavior not inferred from simplified symbol."
+    },
+    {
+      "id": "P134-N09",
+      "segments": [
+        "4/16:27 GR-R→8/15:2",
+        "4/16:32 BL-W→8/15:4",
+        "4/16:18 Y-SB→8/15:5",
+        "4/16:2 OR→8/15:1",
+        "4/16:35 GN-Y→8/15:3",
+        "4/16:17 Y-GR→8/15:8",
+        "4/16:28 R-W→8/15:12",
+        "4/16:14 GN-R→8/15:9"
+      ],
+      "note": "Preserve arrows as drawn: 27/18/2/35/28 outward, 32/14 inward; 17 no visible arrow. No current direction or command truth table assigned."
+    },
+    {
+      "id": "P134-N10",
+      "segments": [
+        "4/16:31 BL-P→C155:7→C2:12→17/11 A3"
+      ],
+      "note": "Matches p98; no active interrogation or protocol authorization."
+    }
+  ],
+  "hydraulic_internal_observations": [
+    "Upper relay-like symbol: 8/15:6 feeds open fixed contact; alternate fixed contact joins perimeter conductor returning to :13. Moving contact connects common node :4 and three valve-like coil returns; :11 diode points toward that node. Upper coil and parallel rectangular element between :2 and common coil node :8. No exact relay mode, resistor value, diode rating or current limit inferred.",
+    "Three actuator-like coils shown between :5, :1, :3 respectively and common :4 node. No wheel-to-valve assignments or hydraulic state matrix shown.",
+    "Lower relay-like symbol: :10 feeds open fixed contact, :8 and :12 form coil circuit, moving contact joins :9 and motor positive-side drawn terminal; alternate fixed contact shown without external connection. Motor other side :13, also perimeter return. Unloaded contact position is a drawing observation, not measured energization behavior.",
+    "Arrowheads inside 4/16: paired sensor symbols at 7/9,6/4,11/21; incoming arrows at 1,25,15,32,14; outgoing at 29,27,18,2,35,28. 20/34/17/31 without same arrow symbol. 35 is highest labeled cavity, not confirmation all 35 installed."
+  ],
+  "cross_references": [
+    {
+      "page": 9,
+      "finding": "C1:11 BN-W and :12 GN-W confirmed shared rear sensor path."
+    },
+    {
+      "page": 98,
+      "finding": "A3 BL-P via C2:12 and C155:7 to 4/16:31 corroborated."
+    },
+    {
+      "page": 114,
+      "finding": "B:2 VO brake warning, B:4 GN ABS, D:1/2 raw sensor pair and D:4 feed corroborated; internal diode/test bus remains distinct."
+    },
+    {
+      "page": 40,
+      "finding": "D+ R via C51:4 and C2:22 to C:16 corroborated, new C155:3 color transition R→P and ABS:15 branch."
+    },
+    {
+      "page": 20,
+      "finding": "ABS ECU 31/6 and hydraulic 31/1,31/2 ground labels corroborated."
+    },
+    {
+      "page": 19,
+      "finding": "C7:1/2 brake switch feed and branch to 7/75:9 corroborated; C155:4 ABS link solid here."
+    },
+    {
+      "page": 132,
+      "finding": "Brake switch ABS input corroborated independently; no change to C166 or shift lock behavior."
+    }
+  ],
+  "diagnostic_implications": [
+    "Raw rear sensor pair is electrically shared between ABS ECU and cluster; logger loading, leakage, capacitance, unpowered state and fault behavior require joint safety qualification. Prefer independent validated conditioned speed signal if suitable; no connection approved.",
+    "Treat ABS actuator, warning line, raw sensor, B+ and D+ as separate electrical classes. No injection, bridging, forced pump or valve actuation, or live ABS probing; no DTC mapping or waveform claimed.",
+    "Possible correlations (not diagnosis): loss of brake switch signal, raw wheel sensor continuity, D+ sense, ECU feed/ground and shared warning path. Independent fault isolation and OEM/bench evidence required."
+  ],
+  "unresolved_items": [
+    "P134-D01 shared 7/33 sensor polarity, source impedance, waveform, shield/return and safe passive observer loading; 7/31 and 7/32 side assignment and exact connectors.",
+    "P134-D02 8/15 relay/diode/resistor/motor/valve functions and rating, fitted connector orientation, wheel-to-valve mapping and contact truth table; no actuator intervention.",
+    "P134-D03 31/1 or31/2 hydraulic ground, 31/6 ECU returns, direct battery branch protection, 11/24 and11/4 fuse ratings and voltage/transient limits.",
+    "P134-D04 D+ branch C155:3 R/P, brake switch C155:4 and warning C155:2 shared node; exact cluster test behavior and actual pinout/continuity.",
+    "P134-D05 ABS A3 protocol, installed part identifiers and safety criteria; no active communication."
+  ],
+  "sequential_review_disposition": {
+    "base_commit": "fb7bc8584dfeb814c05fa59efdf8bcba2f3d241e",
+    "status": "PENDING_ORIGINAL_GATE_AND_LEDGER_REVIEW",
+    "canonical_ledger_changed": false,
+    "origin_pages_changed": false
+  }
+}
