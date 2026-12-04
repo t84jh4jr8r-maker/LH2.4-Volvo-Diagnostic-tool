@@ -81,7 +81,8 @@
     "all 171 source locator and hash records passed after correction",
     "exact ZIP preflight.py and collect_queue.py executed, both source script SHA-256 checks passed",
     "all 69 legacy/explicit incomplete status records inventoried with exact ledger IDs and pending counts",
-    "p4 and p15 original source rechecked"
+    "p4 and p15 original source rechecked",
+    "S00-B03: p22/p23/p34/p35 source reread, 11 documented findings, p22 RSR state inference correction; original gate and historical integrity assertions passed."
   ],
   "remaining_batches": [
     "Audit explicitly open capture pages against source and existing record; distinguish documented deferred verification from genuinely missing source capture",
@@ -196,7 +197,7 @@
       "RESOLVED_DOCUMENT": 10,
       "CONFLICT": 100
     },
-    "pending_total": 12978,
+    "pending_total": 12979,
     "pages_with_pending": 148,
     "incomplete": [
       4,
@@ -301,7 +302,7 @@
       "19": 21,
       "20": 33,
       "21": 32,
-      "22": 59,
+      "22": 60,
       "23": 56,
       "24": 63,
       "25": 5,
@@ -455,7 +456,7 @@
     "all_pdf_locators_match": true,
     "locator_exceptions": []
   },
-  "next_action": "Audit p22 first (primary B230FB LH2.4 source capture explicitly open), then p34 primary EZ116K. Compare exact original page and record fields; do not close flags or redo full S30 queue indiscriminately. Preserve S00 status BLOCKED until remaining capture and manifest requirements are reconciled.",
+  "next_action": "Continue S00 status audit of p24/p36 turbo comparison and remaining explicit capture-open records; preserve original incomplete flags until criteria met. Preserve complete current queue and manifest durably; do not conflate S00 status inventory with S30/S50/S60 full verification.",
   "safety": {
     "topology_approved": false,
     "vehicle_connection_approved": false,
@@ -727,5 +728,34 @@
     "scope_blob": "7b86a1b2f84d9bf50b9533a45c8e001d2d01c355",
     "last_record": "TP3904202-P171-R0"
   },
-  "status_inventory": "research/tp3904202/post_audit/s00_status_inventory.json"
+  "status_inventory": "research/tp3904202/post_audit/s00_status_inventory.json",
+  "core_capture_batch": {
+    "stage_id": "S00",
+    "batch_id": "S00-B03",
+    "record_path": "research/tp3904202/post_audit/s00_core_capture_review.json",
+    "source_commit": "c1be29fa26026d30c7133e8cf1e617e0034e1b3b",
+    "workflow_run_id": 47364801510,
+    "job_id": 145151571480,
+    "findings": 11,
+    "checks": {
+      "22": {
+        "exit_code": 1,
+        "pending": 60,
+        "revision": "TP3904202-P022-R26"
+      },
+      "34": {
+        "exit_code": 1,
+        "pending": 48,
+        "revision": "TP3904202-P034-R6"
+      },
+      "171": {
+        "exit_code": 0,
+        "pending": 0,
+        "revision": "TP3904202-P171-R0"
+      }
+    },
+    "queue_total": 12979,
+    "queue_delta": 1,
+    "scope": "Targeted source reread, not independent exhaustive segment proof"
+  }
 }
