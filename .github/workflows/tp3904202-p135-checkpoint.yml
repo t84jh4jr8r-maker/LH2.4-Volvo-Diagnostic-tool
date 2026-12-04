@@ -11,12 +11,12 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: dd69cb2467131bd7dfa9a7f36606ae050347f24a
+          ref: 1843d1af0de26c0025ab2d9695ce8e51e1a71879
           fetch-depth: 0
       - name: Original gate and immutable history
         run: |
           set -e
-          test "$(git rev-parse HEAD)" = "dd69cb2467131bd7dfa9a7f36606ae050347f24a"
+          test "$(git rev-parse HEAD)" = "1843d1af0de26c0025ab2d9695ce8e51e1a71879"
           git merge-base --is-ancestor ce12230c79e46d7c984af801c97dca3846813db0 HEAD
           test "$(git hash-object research/tp3904202/review_gate.py)" = "bd6662a6b9981314161321bb96382b3c562e2af2"
           test "$(git hash-object research/tp3904202/deferred_review.json)" = "a768e3678caa827bae3329d124018861268bbc8d"
@@ -76,4 +76,7 @@ jobs:
           print('historical revision candidates',sum(c for n,c in debt),'pages',sum(c>0 for n,c in debt))
           print('historical open capture pages',[x['document']['printed_page'] for x in data[:-1] if not x.get('status',{}).get('page_capture_closed',False)])
           assert not data[-1]['runtime_changes'] and not data[-1]['vehicle_connection_approved']
+          assert data[-1]['status']['page_audit_complete'] and data[-1]['status']['page_capture_closed'] and not data[-1]['status']['topology_approved']
+          assert data[-1]['status']['final_source_gate']['pending_reviews']==0 and data[-1]['status']['final_source_gate']['ledger_blob']=='a768e3678caa827bae3329d124018861268bbc8d'
+          print('final p135 status and safety flags PASS')
           PY
