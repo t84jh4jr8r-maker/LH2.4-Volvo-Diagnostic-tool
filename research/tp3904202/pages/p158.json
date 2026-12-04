@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "record_id": "TP3904202-P158-R0",
+  "record_id": "TP3904202-P158-R1",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -1888,5 +1888,39 @@
     "review_audit_commit": "84d34d4e6d3cf3c1fde36dd45e0879b2495251ad",
     "ledger_blob": "60ce38eb9985917bdbd0f0552a6efdf34172b7c4",
     "pending_candidates": []
-  }
+  },
+  "deferred_reaudit": [
+    {
+      "id": "P158-D01",
+      "source_page": 159,
+      "source_revision": "TP3904202-P159-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "MCC main table and small switch groups corroborate A1 W-SB/A12 SB/A7 Y-R and distinct B6 Y-R, C1 SB/C2 R-W, F16/C19 and blower connector 1/2 colors. No all-speed static enable truth table, B2/A6 population, exact resistor pair assignment, measured electrical behavior.",
+      "evidence_locator": "printed p159 / PDF161, P159-02/11/13–15/17/19/C03/C04"
+    },
+    {
+      "id": "P158-D02",
+      "source_page": 159,
+      "source_revision": "TP3904202-P159-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "Correction/refinement to p158-C02: C154 explicitly separates LH2.4 three-cavity housing with pin3 GN-R from Regina inline GN-R (no numeral here). Do not treat raw diagonal3/1 as LH pin3-to-pin1 electrical pass-through; profile-dependent notation candidate, preserve source and unverified Regina numeral. 7/41 physical1 GN-R(GN-SB),2 GN-R, separate VO marking; 7/53 two GN-R; C161 inline GN-R both sides unnumbered; C54:2 GN-R and clutch GN-R(GN-SB) to SB. C3:21/D1:2/MCC9 GN-Y support separate LH15 link. No C163 drawing, fitted pressure/contact/clutch state or thresholds; LH14/15 direction and actual variant unresolved.",
+      "evidence_locator": "printed p159 / PDF161, P159-01–04/07/08/10/12/18/C01/C02"
+    },
+    {
+      "id": "P158-D03",
+      "source_page": 159,
+      "source_revision": "TP3904202-P159-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "6/26 B+/D+ labels, body ground pictogram, C2:22 R, D1:4 R and MCC8 R; D1:3 W/1 BL and MCC11 W/13 BL support p158 charging/illumination edges. No D+ alternator lead color, electrical values, actual excitation or rheostat behavior or observer safety.",
+      "evidence_locator": "printed p159 / PDF161, P159-02/05/06/10"
+    },
+    {
+      "id": "P158-D04",
+      "source_page": 159,
+      "source_revision": "TP3904202-P159-R0",
+      "outcome": "PARTIAL_EVIDENCE",
+      "finding": "6/27 actuator five terminals with lever, 1 GN-R/2 Y-GN/3 GR-W/4 GR-R/5 BL-R physical list exactly corroborates p158 and MCC main table. No movement function/travel, drive polarity, feedback range, transfer function or safe load.",
+      "evidence_locator": "printed p159 / PDF161, P159-16/02"
+    }
+  ]
 }
