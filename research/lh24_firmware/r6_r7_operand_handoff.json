@@ -1,0 +1,2150 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-05",
+  "scope": "RESEARCH_ONLY",
+  "stage": "R6",
+  "stage_disposition": "CLOSED_WITH_OPEN_ISSUES",
+  "verification_passed": false,
+  "next_stage": "R7",
+  "next_stage_started": false,
+  "source": {
+    "private_archive": "LH24_R6_STAGE19_RESIDUAL_REAUDIT.zip",
+    "sha256": "291dbcbfd9bd10376af1cf0638b67c74ec47c1ac7642798ae9975b1e1730051f",
+    "bin_sha256": {
+      "937": "fc1eae3be14958d6877d10594c87955df4930e4199d938c49f9d385d2e709ba5",
+      "962": "22c5b3f43d541c9ebcdb5dcd38268b41c09d79118e78c4dcbb7c55ce810d630e"
+    },
+    "private_ledger_paths": [
+      "r6_stage19/937.json",
+      "r6_stage19/962.json"
+    ],
+    "source_field": "operand_ledger[].id",
+    "note": "ID-only handoff; previous domains, conditions and witnesses remain in private archive. No proprietary ROM bytes or calibration tables included."
+  },
+  "counts": {
+    "total": 352,
+    "by_ecu": {
+      "937": 173,
+      "962": 179
+    },
+    "globally_resolved": 0,
+    "unresolved": 352
+  },
+  "evidence_status": "UNVERIFIED",
+  "target_935_applicability": "UNVERIFIED",
+  "vehicle_connection_approved": false,
+  "operands": [
+    {
+      "id": "937:01f5:XDATA_LOW8:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:020d:XDATA_LOW8:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:02de:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:02e2:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:0416:MOVC:A",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:0547:MOVC:A",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:0564:MOVC:A",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:056f:IRAM:R1",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:057e:MOVC:A",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:05ee:MOVC:A",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:0668:IRAM:R1",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:066c:XDATA_LOW8:R1",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:06d2:MOVC:A",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:0757:MOVC:A",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:076e:MOVC:A",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:0785:MOVC:A",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:079c:MOVC:A",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:0a1f:MOVC:A",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:0a9f:MOVC:A",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:0b44:IRAM:R1",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:0b4a:IRAM:R1",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:0c45:MOVC:A",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:0c48:MOVC:A",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:0c9b:MOVC:A",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:0f6c:IRAM:R1",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:0f77:IRAM:R1",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:0f78:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:1035:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:1044:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:1046:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:1048:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:104a:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:1050:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:1057:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:105a:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:105e:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:1060:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:1062:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:1064:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:1069:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:1070:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:1073:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:1090:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:10c6:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:11bc:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:1300:MOVC:A",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:1317:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:170f:MOVC:A",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:1863:MOVC:A",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:18f3:MOVC:A",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:1b38:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:1b39:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:1b43:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:1b58:IRAM:R1",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:1b5b:IRAM:R1",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:1df7:INDIRECT_JUMP:DPTR",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:20d3:MOVC:A",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:22f4:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:22fa:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:230c:MOVC:A",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:2319:MOVC:A",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:231a:IRAM:R1",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:2327:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:232d:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:232e:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:232f:IRAM:R1",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:238f:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:2656:MOVC:DPTR",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:2658:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:265b:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:265f:MOVC:DPTR",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:2664:MOVC:A",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:2664:MOVC:DPTR",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:2668:MOVC:A",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:2668:MOVC:DPTR",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:2670:MOVC:A",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:2670:MOVC:DPTR",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:2680:MOVC:A",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:2680:MOVC:DPTR",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:282e:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:2835:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:2839:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:283c:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:2875:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:2876:IRAM:R1",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:287c:IRAM:R1",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:287d:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:28a0:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:28a3:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:2937:MOVC:A",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:293c:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:2943:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:2950:MOVC:A",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:29b9:MOVC:A",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:29b9:MOVC:DPTR",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:29be:MOVC:A",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:29be:MOVC:DPTR",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:2a93:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:2aa8:IRAM:R1",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:2aab:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:2aad:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:2ab1:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:2ab6:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:2ac3:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:2ad5:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:2add:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:2ae1:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:2ae5:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:2aec:IRAM:R1",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:2af5:IRAM:R1",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:2afe:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:2b01:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:2b0a:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:2b16:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:2b19:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:2b30:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:2b3f:IRAM:R1",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:2b43:IRAM:R1",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:2b53:IRAM:R1",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:2b54:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:2b5a:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:2b90:IRAM:R1",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:2b94:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:2b98:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:2ba0:IRAM:R1",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:2ba3:IRAM:R1",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:2bab:IRAM:R1",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:2bae:IRAM:R1",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:2bcc:IRAM:R1",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:2bcd:XDATA_LOW8:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:2bd6:XDATA_LOW8:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:2bd7:IRAM:R1",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:2bdf:XDATA_LOW8:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:2be4:XDATA_LOW8:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:2be6:XDATA_LOW8:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:2be8:XDATA_LOW8:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:2bed:XDATA_LOW8:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:2bfc:MOVC:DPTR",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:2d53:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:2d5b:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:2e32:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:2e67:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:2fb8:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:2fce:MOVC:A",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:3005:MOVC:A",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:3226:MOVC:A",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:3234:MOVC:A",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:323e:MOVC:A",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:3314:XDATA_LOW8:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:333a:XDATA_LOW8:R1",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:333e:XDATA_LOW8:R1",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:3392:XDATA_LOW8:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:3396:XDATA_LOW8:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:33a4:XDATA_LOW8:R1",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:33af:XDATA_LOW8:R1",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:340e:XDATA_LOW8:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:34d8:XDATA_LOW8:R1",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:3558:XDATA_LOW8:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:3584:XDATA_LOW8:R1",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:35cd:XDATA_LOW8:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:35da:XDATA_LOW8:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:35e2:XDATA_LOW8:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:35e3:XDATA:DPTR",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:3616:XDATA_LOW8:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:3629:XDATA_LOW8:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:3635:XDATA_LOW8:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:3651:XDATA_LOW8:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:3661:XDATA:DPTR",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:3666:IRAM:R1",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:36b8:XDATA_LOW8:R1",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:36bc:XDATA_LOW8:R1",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:36c1:XDATA_LOW8:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "937:36c5:XDATA_LOW8:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:0168:XDATA_LOW8:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:018a:XDATA_LOW8:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:02f3:XDATA_LOW8:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:02f5:XDATA_LOW8:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:02f9:XDATA_LOW8:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:042d:MOVC:A",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:055e:MOVC:A",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:057b:MOVC:A",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:0586:IRAM:R1",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:0595:MOVC:A",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:0605:MOVC:A",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:067f:IRAM:R1",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:0683:XDATA_LOW8:R1",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:06f5:MOVC:A",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:077a:MOVC:A",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:0791:MOVC:A",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:07a8:MOVC:A",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:07bf:MOVC:A",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:0a4c:MOVC:A",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:0acc:MOVC:A",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:0b71:IRAM:R1",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:0b77:IRAM:R1",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:0c72:MOVC:A",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:0c75:MOVC:A",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:0d04:MOVC:A",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:0fd5:IRAM:R1",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:0fe0:IRAM:R1",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:0fe1:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:109e:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:10ad:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:10af:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:10b1:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:10b3:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:10b9:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:10c0:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:10c3:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:10c7:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:10c9:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:10cb:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:10cd:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:10d2:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:10d9:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:10dc:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:10f9:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:112f:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:1225:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:136c:MOVC:A",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:1383:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:178a:MOVC:A",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:18de:MOVC:A",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:1971:MOVC:A",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:1bb9:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:1bba:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:1bc4:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:1bd9:IRAM:R1",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:1bdc:IRAM:R1",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:1c41:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:1c4c:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:1ea2:INDIRECT_JUMP:DPTR",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:2181:MOVC:A",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:23a2:XDATA_LOW8:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:23a9:XDATA_LOW8:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:23bb:MOVC:A",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:23c5:XDATA_LOW8:R1",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:23cd:MOVC:A",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:23d7:XDATA_LOW8:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:23dd:XDATA_LOW8:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:23de:XDATA_LOW8:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:23e1:XDATA_LOW8:R1",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:2442:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:271d:MOVC:DPTR",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:271f:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:2722:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:2726:MOVC:DPTR",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:272b:MOVC:A",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:272b:MOVC:DPTR",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:272f:MOVC:A",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:272f:MOVC:DPTR",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:2737:MOVC:A",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:2737:MOVC:DPTR",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:2747:MOVC:A",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:2747:MOVC:DPTR",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:28ff:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:2906:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:290a:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:290d:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:2952:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:2953:IRAM:R1",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:2959:IRAM:R1",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:295a:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:297d:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:2980:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:2a15:MOVC:A",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:2a1a:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:2a21:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:2a2e:MOVC:A",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:2a97:MOVC:A",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:2a97:MOVC:DPTR",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:2a9c:MOVC:A",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:2a9c:MOVC:DPTR",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:2b4c:XDATA_LOW8:R1",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:2b4f:XDATA_LOW8:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:2b51:XDATA_LOW8:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:2b55:XDATA_LOW8:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:2b5a:XDATA_LOW8:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:2b6a:XDATA_LOW8:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:2b7c:XDATA_LOW8:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:2b86:XDATA_LOW8:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:2b88:XDATA_LOW8:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:2b8e:XDATA_LOW8:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:2b92:XDATA_LOW8:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:2b96:XDATA_LOW8:R1",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:2b99:XDATA_LOW8:R1",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:2b9f:XDATA_LOW8:R1",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:2ba2:XDATA_LOW8:R1",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:2bab:XDATA_LOW8:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:2bae:XDATA_LOW8:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:2bb7:XDATA_LOW8:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:2bc3:XDATA_LOW8:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:2bc6:XDATA_LOW8:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:2bdd:XDATA_LOW8:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:2bec:XDATA_LOW8:R1",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:2bf0:XDATA_LOW8:R1",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:2c00:XDATA_LOW8:R1",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:2c01:XDATA_LOW8:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:2c07:XDATA_LOW8:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:2c3f:XDATA_LOW8:R1",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:2c43:XDATA_LOW8:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:2c47:XDATA_LOW8:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:2c4f:XDATA_LOW8:R1",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:2c52:XDATA_LOW8:R1",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:2c5a:XDATA_LOW8:R1",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:2c5d:XDATA_LOW8:R1",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:2c7b:IRAM:R1",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:2c7c:XDATA_LOW8:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:2c85:XDATA_LOW8:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:2c86:IRAM:R1",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:2c8e:XDATA_LOW8:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:2c93:XDATA_LOW8:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:2c95:XDATA_LOW8:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:2c97:XDATA_LOW8:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:2c9c:XDATA_LOW8:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:2cab:MOVC:DPTR",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:2cd7:XDATA_LOW8:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:2e07:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:2e0f:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:2ef1:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:2f27:IRAM:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:307b:XDATA_LOW8:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:3091:MOVC:A",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:30c8:MOVC:A",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:3329:MOVC:A",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:3337:MOVC:A",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:3341:MOVC:A",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:3417:XDATA_LOW8:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:343e:XDATA_LOW8:R1",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:3442:XDATA_LOW8:R1",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:349a:XDATA_LOW8:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:349e:XDATA_LOW8:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:34ac:XDATA_LOW8:R1",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:34b7:XDATA_LOW8:R1",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:3520:XDATA_LOW8:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:35ea:XDATA_LOW8:R1",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:366a:XDATA_LOW8:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:3699:XDATA_LOW8:R1",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:36e7:XDATA_LOW8:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:36f5:XDATA_LOW8:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:36fd:XDATA_LOW8:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:36fe:XDATA:DPTR",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:3750:XDATA_LOW8:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:3763:XDATA_LOW8:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:376f:XDATA_LOW8:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:378d:XDATA_LOW8:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:379d:XDATA:DPTR",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:37a2:IRAM:R1",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:37f7:XDATA_LOW8:R1",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:37fb:XDATA_LOW8:R1",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:3800:XDATA_LOW8:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    },
+    {
+      "id": "962:3804:XDATA_LOW8:R0",
+      "status": "OPEN",
+      "evidence_status": "UNVERIFIED",
+      "global_confirmed": false
+    }
+  ]
+}
