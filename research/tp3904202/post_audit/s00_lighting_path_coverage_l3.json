@@ -1,0 +1,437 @@
+{
+  "schema_version": 1,
+  "stage_id": "S00",
+  "batch_id": "S00-B13-L3",
+  "source_commit": "f9baa47c8cf2fbbdc83a171d1f65f3cbc5727654",
+  "baseline_sha": "11934af2abbd63ffc20d5e09abbecf22b30ee35e",
+  "source_pdf": {
+    "sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
+    "bytes": 33042916,
+    "physical_pages": 173,
+    "verification": "Recomputed original local PDF SHA-256 and page count; full pages 3x and selected central detail crops 7x inspected."
+  },
+  "summary": {
+    "pages": 4,
+    "groups": 23,
+    "group_level_observations": 23,
+    "canonical_changes": 0,
+    "candidate_dispositions": 0,
+    "pending_in_checked_pages": 239
+  },
+  "pages": [
+    {
+      "printed_page": 62,
+      "pdf_page": 64,
+      "record_id": "TP3904202-P062-R6",
+      "blob": "020ac7f45507911b99e841f5901c2934f920055b",
+      "source_status": {
+        "image": "CONFIRMED",
+        "scope": "USA_CANADA_COMPARISON_ONLY",
+        "page_capture_closed": false,
+        "page_audit_complete": false,
+        "topology_approved": false,
+        "target": "KOREAN_OFFICIAL_IMPORT_MARKET_ELECTRICAL_FITMENT_UNVERIFIED"
+      },
+      "gate": {
+        "page": 62,
+        "record_id": "TP3904202-P062-R6",
+        "pending": 80,
+        "exit_code": 1
+      },
+      "groups": [
+        {
+          "pointer": "/circuits/0",
+          "group_id": "NA62-01",
+          "locator": "Upper battery/ignition/15/1",
+          "visual_observation": "Twin R wires to ignition terminal 30, third R to relay1 and fourth R to 15/2; BL-Y from 15I to switch1, no F25 drawn.",
+          "comparison": "CORROBORATED_AT_GROUP_LEVEL_WITH_LIMITS",
+          "source_trace_count": 6
+        },
+        {
+          "pointer": "/circuits/1",
+          "group_id": "NA62-02",
+          "locator": "Switch 3/2 and 2/37",
+          "visual_observation": "Switch 7 W, 4 Y-W via 16/1:6, relay numeric 2 Y-W, 4 SB, 1 R, 3 W with second W branch; lower 5 has no exterior wire. Canadian inset separate; relay coil alias disagreement preserved.",
+          "comparison": "CORROBORATED_AT_GROUP_LEVEL_WITH_LIMITS",
+          "source_trace_count": 6
+        },
+        {
+          "pointer": "/circuits/2",
+          "group_id": "NA62-03",
+          "locator": "F21/F22",
+          "visual_observation": "Two upper fuse contacts linked by W feed. Lower W and GR each show two external routes; printed tap labels 2/3 near each lower conductor; D5 absent from this drawing. C9 and C139 are side stubs, not proof of serial mating.",
+          "comparison": "CORROBORATED_AT_GROUP_LEVEL_WITH_LIMITS",
+          "source_trace_count": 5
+        },
+        {
+          "pointer": "/circuits/3",
+          "group_id": "NA62-04",
+          "locator": "Front lamps",
+          "visual_observation": "C2:14 W→10/11:1; C3:4 GR→10/12:1; ground label left 3 (2), right (2) 3. Printed **) () B230FT applies to parenthetic 2; both SB returns have eyelet symbols.",
+          "comparison": "CORROBORATED_AT_GROUP_LEVEL_WITH_LIMITS",
+          "source_trace_count": 4
+        },
+        {
+          "pointer": "/circuits/4",
+          "group_id": "NA62-05",
+          "locator": "7/75",
+          "visual_observation": "57L/15 W→58L/13 R and 57R/14 GR→58R/12 BN-W; separate winding symbols, output C1:2/1.",
+          "comparison": "CORROBORATED_AT_GROUP_LEVEL_WITH_LIMITS",
+          "source_trace_count": 2
+        },
+        {
+          "pointer": "/circuits/5",
+          "group_id": "NA62-06",
+          "locator": "Sedan rear",
+          "visual_observation": "C1:2 R to left outer 10/51:1 and right inner 10/45:1; C1:1 BN-W to left inner 10/52:1 and right outer 10/44:1; distinct upper and lower SB junctions both to 31/13.",
+          "comparison": "CORROBORATED_AT_GROUP_LEVEL_WITH_LIMITS",
+          "source_trace_count": 6
+        },
+        {
+          "pointer": "/circuits/6",
+          "group_id": "NA62-07",
+          "locator": "Plate lamps",
+          "visual_observation": "C1:6 W via unnamed connector1 to 10/20 and 10/21, connector2 SB return joins upper sedan return junction.",
+          "comparison": "CORROBORATED_AT_GROUP_LEVEL_WITH_LIMITS",
+          "source_trace_count": 2
+        },
+        {
+          "pointer": "/circuits/7",
+          "group_id": "NA62-08",
+          "locator": "Estate inset",
+          "visual_observation": "Three dashed top continuations, R and BN-W separate tail bulbs; W through C22:2/C25:1; return C25:2/C22:6 left ground31/11, right31/12. No simultaneous sedan interpretation.",
+          "comparison": "CORROBORATED_AT_GROUP_LEVEL_WITH_LIMITS",
+          "source_trace_count": 4
+        }
+      ],
+      "unresolved_items": [
+        "Actual lamp variant, body market fitment, front B230FT grounding hardware, fuse tap physical mapping and rated loads.",
+        "Sedan individual carrier R-W discrepancy and exact cross-body endpoints.",
+        "Independent complete segment audit; no runtime/vehicle approval."
+      ],
+      "source_conflicts": [
+        {
+          "id": "P058-D01",
+          "observation": "2/86 Y-W,4/85 SB corroborates p47/61; p59 reversed labels remain unresolved."
+        },
+        {
+          "id": "P060-D01",
+          "observation": "p63 sedan carrier R-W labels vs p62 schematic R and BN-W; estate and C1 labels agree."
+        },
+        {
+          "id": "P060-D02",
+          "observation": "Reopened p60 enlarged crop and p62 5x crop show two W leads at pin3, lower pin5 no external lead. Earlier p60 pin5 transcription error, not an actual source disagreement; installed socket and continuity still unverified."
+        }
+      ]
+    },
+    {
+      "printed_page": 64,
+      "pdf_page": 66,
+      "record_id": "TP3904202-P064-R17",
+      "blob": "b16ee0b1b17f03e0a557b60da5bd0afaf024fafe",
+      "source_status": {
+        "image": "CONFIRMED",
+        "scope": "GENERAL_BRAKE_LIGHTS_BODY_VARIANTS",
+        "page_capture_closed": false,
+        "page_audit_complete": false,
+        "topology_approved": false,
+        "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED"
+      },
+      "gate": {
+        "page": 64,
+        "record_id": "TP3904202-P064-R17",
+        "pending": 43,
+        "exit_code": 1
+      },
+      "groups": [
+        {
+          "pointer": "/circuits/0",
+          "group_id": "BL64-01",
+          "locator": "F2/F4 and 3/9",
+          "visual_observation": "Common lower R conductor to F2 and F4; F4 upper printed2 GN-Y via C7:2 to switch1; switch2 Y-BN via C7:1. Main open, pressed inset closed; F2 upper not externally wired in this drawing.",
+          "comparison": "CORROBORATED_AT_GROUP_LEVEL_WITH_LIMITS",
+          "source_trace_count": 4
+        },
+        {
+          "pointer": "/circuits/1",
+          "group_id": "BL64-02",
+          "locator": "7/75 and D5",
+          "visual_observation": "54S/9 Y-BN common to two winding symbols; 54L/10 Y-R and 54R/11 Y outputs to C1:3/4. Input-side Y-BN also goes C1:28 dashed D5:6; not a third winding.",
+          "comparison": "CORROBORATED_AT_GROUP_LEVEL_WITH_LIMITS",
+          "source_trace_count": 4
+        },
+        {
+          "pointer": "/circuits/2",
+          "group_id": "BL64-03",
+          "locator": "Sedan brake lamps",
+          "visual_observation": "C1:3 Y-R to 10/50:6; C1:4 Y to 10/43:6, SB pin5 returns join at 31/13.",
+          "comparison": "CORROBORATED_AT_GROUP_LEVEL_WITH_LIMITS",
+          "source_trace_count": 4
+        },
+        {
+          "pointer": "/circuits/3",
+          "group_id": "BL64-04",
+          "locator": "Extra lamp",
+          "visual_observation": "Y-R from upper side C1:3 to C1:18; lower Y-SB through C24:1 to dashed 10/19; C24:2 SB to common sedan junction. Left output feeds additional lamp in this diagram; crossings do not imply joins.",
+          "comparison": "CORROBORATED_AT_GROUP_LEVEL_WITH_LIMITS",
+          "source_trace_count": 3
+        },
+        {
+          "pointer": "/circuits/4",
+          "group_id": "BL64-05",
+          "locator": "Estate",
+          "visual_observation": "C1 dashed alternative to 10/50:1 and 10/43:1; C22:5 then C27:1 and Y-SB (Y) to C24:1; dashed lamp return via C24:2, C25:2 and C22:6 to left31/11. Right31/12 separate.",
+          "comparison": "CORROBORATED_AT_GROUP_LEVEL_WITH_LIMITS",
+          "source_trace_count": 4
+        }
+      ],
+      "unresolved_items": [
+        "Actual fitted brake monitor variant and additional lamp configuration; pin10 designation p64/p65, exact rated load and monitor threshold.",
+        "Actual brake switch contact timing, resistance, fuse rating, pedal travel, wiring current, safe non-invasive observation; no inference of P-shift or cruise activation from lamp state alone.",
+        "C27/C25 physical connector identity, (Y) condition, D5 installed wiring, independent segment coverage and physical continuity."
+      ],
+      "source_conflicts": []
+    },
+    {
+      "printed_page": 66,
+      "pdf_page": 68,
+      "record_id": "TP3904202-P066-R12",
+      "blob": "dc265fcaacc0a3034da2845f58df1046a074d157",
+      "source_status": {
+        "image": "CONFIRMED",
+        "scope": "USA_CANADA_BRAKE_COMPARISON_ONLY",
+        "page_capture_closed": false,
+        "page_audit_complete": false,
+        "topology_approved": false,
+        "target": "ACTUAL_KOREAN_BRAKE_MONITOR_VARIANT_UNVERIFIED"
+      },
+      "gate": {
+        "page": 66,
+        "record_id": "TP3904202-P066-R12",
+        "pending": 44,
+        "exit_code": 1
+      },
+      "groups": [
+        {
+          "pointer": "/circuits/0",
+          "group_id": "NA66-01",
+          "locator": "F2/F4 and 3/9",
+          "visual_observation": "Battery permanent R to common lower F2/F4; F4 upper2 GN-Y via C7:2 to 3/9:1; switch2 Y-BN via C7:1. Main open, pressed inset closed.",
+          "comparison": "CORROBORATED_AT_GROUP_LEVEL_WITH_LIMITS",
+          "source_trace_count": 4
+        },
+        {
+          "pointer": "/circuits/1",
+          "group_id": "NA66-02",
+          "locator": "Three-winding 7/75",
+          "visual_observation": "Three separate winding symbols from 54S/9 Y-BN. 54L/10 Y-R→C1:3, 54R/11 Y→C1:4, S/5 Y-SB→C1:18; no D5 branch shown. Raw 54L label retained.",
+          "comparison": "CORROBORATED_AT_GROUP_LEVEL_WITH_LIMITS",
+          "source_trace_count": 4
+        },
+        {
+          "pointer": "/circuits/2",
+          "group_id": "NA66-03",
+          "locator": "Sedan main lamps",
+          "visual_observation": "10/50 and 10/43 pin6 fed Y-R and Y respectively; pin5 SB joins common 31/13 return.",
+          "comparison": "CORROBORATED_AT_GROUP_LEVEL_WITH_LIMITS",
+          "source_trace_count": 4
+        },
+        {
+          "pointer": "/circuits/3",
+          "group_id": "NA66-04",
+          "locator": "Additional lamp",
+          "visual_observation": "C1:18 independent Y-SB feed to C24:1 and solid 10/19; SB via C24:2 to common junction. Unlike p64, no upper-side C1:3→18 jumper drawn.",
+          "comparison": "CORROBORATED_AT_GROUP_LEVEL_WITH_LIMITS",
+          "source_trace_count": 2
+        },
+        {
+          "pointer": "/circuits/4",
+          "group_id": "NA66-05",
+          "locator": "Estate",
+          "visual_observation": "Separate dashed body continuations to main lamp pins1; additional lamp via C22:5→C27:1→C24:1 with (Y) raw label; C24:2→C25:2→C22:6→left31/11, right31/12.",
+          "comparison": "CORROBORATED_AT_GROUP_LEVEL_WITH_LIMITS",
+          "source_trace_count": 4
+        }
+      ],
+      "unresolved_items": [
+        "Exact fitted brake monitor part number and variant; p104–109 cross-reference, raw 10/54L vs 10/54 label and p30 component-ID conflict.",
+        "Brake switch current/contact behavior, independent winding electrical limits and detection logic, actual towing equipment; independent exhaustive segment audit.",
+        "Physical body/connector orientation, ground impedance and actual P-shift/cruise correlation."
+      ],
+      "source_conflicts": []
+    },
+    {
+      "printed_page": 68,
+      "pdf_page": 70,
+      "record_id": "TP3904202-P068-R28",
+      "blob": "296c86b40be9307d8948ff9f6396bfeca24dde85",
+      "source_status": {
+        "image": "CONFIRMED",
+        "scope": "GENERAL_REVERSE_LIGHTS_BODY_AND_MARKET_VARIANTS",
+        "page_capture_closed": false,
+        "page_audit_complete": false,
+        "topology_approved": false,
+        "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED"
+      },
+      "gate": {
+        "page": 68,
+        "record_id": "TP3904202-P068-R28",
+        "pending": 72,
+        "exit_code": 1
+      },
+      "groups": [
+        {
+          "pointer": "/circuits/0",
+          "group_id": "RV01",
+          "locator": "Supply and F12",
+          "visual_observation": "Twin R ignition30 wires; 15R BL-R through drawn junction to F12 bottom printed1; F12 top3 BL-R to C166:8; no numeric fuse rating.",
+          "comparison": "CORROBORATED_AT_GROUP_LEVEL_WITH_LIMITS",
+          "source_trace_count": 4
+        },
+        {
+          "pointer": "/circuits/1",
+          "group_id": "RV02",
+          "locator": "C166, C15, 3/10",
+          "visual_observation": "C166 left7 and right8; BL-R (GR) right through dashed C15 right4, (W) SB left through indistinct left numeral. Enlarged original still insufficient to accept left numeral. C166 left SB to C1:5. Ignition-on and reverse insets show switch open/closed, not full AW state matrix.",
+          "comparison": "CORROBORATED_AT_GROUP_LEVEL_WITH_LIMITS",
+          "source_trace_count": 4
+        },
+        {
+          "pointer": "/circuits/2",
+          "group_id": "RV03",
+          "locator": "USA/CDN estate",
+          "visual_observation": "C1:5 SB to both rear carriers pin5 supplies; separate SB returns to 31/11 and 31/12.",
+          "comparison": "CORROBORATED_AT_GROUP_LEVEL_WITH_LIMITS",
+          "source_trace_count": 4
+        },
+        {
+          "pointer": "/circuits/3",
+          "group_id": "RV04",
+          "locator": "EU/OS estate",
+          "visual_observation": "C1:5 SB junction to both lamps and dashed GR-SB to D5:8; no individual lamp pin numbers printed in this inset, separate grounds.",
+          "comparison": "CORROBORATED_AT_GROUP_LEVEL_WITH_LIMITS",
+          "source_trace_count": 5
+        },
+        {
+          "pointer": "/circuits/4",
+          "group_id": "RV05",
+          "locator": "Sedan",
+          "visual_observation": "Both 10/55 and 10/48 supply pin3 SB and return pin5 SB, common drawn ground31/13; D5:8 dashed GR-SB from C1:5 branch. Supply SB not a ground merely because of color.",
+          "comparison": "CORROBORATED_AT_GROUP_LEVEL_WITH_LIMITS",
+          "source_trace_count": 4
+        }
+      ],
+      "unresolved_items": [
+        "C15 left/right exact cavity labels, parenthetical wire variants and fitted AW/manual switch part/adjustment; complete selector state matrix and actual continuity.",
+        "Fuse12 rating, 15R behavior during cranking, switch loading, physical ground and D5 fitment, independent atomic visual coverage."
+      ],
+      "source_conflicts": []
+    }
+  ],
+  "gate_execution": {
+    "run_id": 47480747951,
+    "job_id": 145550825921,
+    "artifact_id": 15916456024,
+    "conclusion": "success",
+    "actual_result": {
+      "mode": "PINNED_GITHUB_ACTIONS_CHECKOUT",
+      "head": "f9baa47c8cf2fbbdc83a171d1f65f3cbc5727654",
+      "stage": "S00",
+      "status": "BLOCKED",
+      "gate_self_test": "6 synthetic assertions passed",
+      "checked_pages": [
+        62,
+        64,
+        66,
+        68
+      ],
+      "results": [
+        {
+          "page": 62,
+          "record_id": "TP3904202-P062-R6",
+          "pending": 80,
+          "exit_code": 1
+        },
+        {
+          "page": 64,
+          "record_id": "TP3904202-P064-R17",
+          "pending": 43,
+          "exit_code": 1
+        },
+        {
+          "page": 66,
+          "record_id": "TP3904202-P066-R12",
+          "pending": 44,
+          "exit_code": 1
+        },
+        {
+          "page": 68,
+          "record_id": "TP3904202-P068-R28",
+          "pending": 72,
+          "exit_code": 1
+        }
+      ],
+      "pending_in_checked_pages": 239,
+      "manifest": {
+        "research/tp3904202/review_gate.py": {
+          "git_blob_sha": "bd6662a6b9981314161321bb96382b3c562e2af2",
+          "sha256": "a6e9e497ba5fae5ccd1154788376836872317f71385fccff608a52a7efa89c46",
+          "bytes": 5347
+        },
+        "research/tp3904202/deferred_review.json": {
+          "git_blob_sha": "ea6b8487891a526a6add8861b7fe81ff995f5c6a",
+          "sha256": "0005893da183ee39bc1f67eb12f57272a9bbb57763e926496b6fb3254888243e",
+          "bytes": 6241894
+        },
+        "research/tp3904202/scope.json": {
+          "git_blob_sha": "7b86a1b2f84d9bf50b9533a45c8e001d2d01c355",
+          "sha256": "488612b9f7b16dc047c3afba3d77ea33d799bf33f93e816fe2d32a4f429b964c",
+          "bytes": 4907
+        },
+        "research/tp3904202/post_audit/progress.json": {
+          "git_blob_sha": "25604a73cfc2fb28d6d3211681d280f467bb1cf4",
+          "sha256": "48ff9fc5097d0e9059960a04352b8195927bc380da7b7d7a9e17fda9f380fe09",
+          "bytes": 35690
+        },
+        "research/tp3904202/pages/p062.json": {
+          "git_blob_sha": "020ac7f45507911b99e841f5901c2934f920055b",
+          "sha256": "0a9c78571d79d3d26a4084e6c7c1d8b4cf8c3d97b81c0dc9fede78aa50ff59a6",
+          "bytes": 10298
+        },
+        "research/tp3904202/pages/p064.json": {
+          "git_blob_sha": "b16ee0b1b17f03e0a557b60da5bd0afaf024fafe",
+          "sha256": "99ec33d34f5bd27a2b11a80270f4bdeb818487b751b56fd7f25065d624a2ddbc",
+          "bytes": 20740
+        },
+        "research/tp3904202/pages/p066.json": {
+          "git_blob_sha": "dc265fcaacc0a3034da2845f58df1046a074d157",
+          "sha256": "f479e27330a2779fbf2e8bdd6e516d8cb9a87df73a89f0929397a7dca61c2abd",
+          "bytes": 13744
+        },
+        "research/tp3904202/pages/p068.json": {
+          "git_blob_sha": "296c86b40be9307d8948ff9f6396bfeca24dde85",
+          "sha256": "821cb4f2d015a551806b4c1d7a285c1bb7b18d50d645bc8fa11953ac59dc1654",
+          "bytes": 26610
+        }
+      },
+      "all_171_gate_checks_executed": false,
+      "s00_pass": false,
+      "s10_transition": false,
+      "topology_approved": false,
+      "vehicle_connection_approved": false,
+      "runtime_changes": false
+    }
+  },
+  "limits": [
+    "Workflow success means original gate executed correctly; all four original --check exits are 1 and no S00 PASS.",
+    "Only selected four pages and gate inputs byte-verified on current Actions checkout; full frozen 222-file and all 171 gate checks not newly rerun.",
+    "Group-level source reread, not independent exhaustive atomic conductor proof.",
+    "p62 and p66 comparison only; no Korean fitment inference. p58 relay, p60 rear color, p64/65 alias, and p68 left C15 uncertainty retained.",
+    "No candidate resolution or source flag changes."
+  ],
+  "safety": {
+    "topology_approved": false,
+    "vehicle_connection_approved": false,
+    "runtime_changes": false
+  }
+}
