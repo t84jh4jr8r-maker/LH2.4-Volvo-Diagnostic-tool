@@ -1,0 +1,61 @@
+name: Integration I04 research lookup
+on:
+  push:
+    branches:
+      - integration/research-consolidation-20261205
+    paths:
+      - 'integration/tools/query_research.py'
+      - 'integration/manifests/I01_I02_remote_snapshot.json'
+      - '.github/workflows/integration-research-lookup.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  lookup:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+          lfs: false
+          submodules: false
+      - name: Verify complete lookup and provenance
+        run: |
+          set -eu
+          mkdir -p lookup-output
+          python3 integration/tools/query_research.py find '' > lookup-output/all.json
+          python3 integration/tools/query_research.py page 34 > lookup-output/p034.json
+          python3 integration/tools/query_research.py page 110 > lookup-output/p110.json
+          python3 integration/tools/query_research.py find 'specifications/ect' > lookup-output/ect.json
+          python3 integration/tools/query_research.py find '928' > lookup-output/928.json
+          python3 integration/tools/query_research.py show research/tp3904202/pages/p034.json --commit 3bac074785750604dc9e50ddafc0346f004f1d38 > lookup-output/p034-r7.json
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          load=lambda n:json.loads(Path("lookup-output",n+".json").read_text())
+          a=load("all")
+          assert len(a)==431
+          assert sum(len(s["sources"]) for p in a for s in p["variants"])==2849
+          assert all(not p["runtime_import_approved"] for p in a)
+          assert len(load("p034")["variants"])==2
+          assert len(load("p110")["variants"])==3
+          assert len(load("ect"))==1 and len(load("ect")[0]["variants"])==2
+          assert any("928_pcb" in p["path"] for p in load("928"))
+          r=load("p034-r7")
+          assert r["provenance"]["oid"]=="d7708770e7fc42c4360267e6858176ba19c42395"
+          assert json.loads(r["content"])["record_id"]=="TP3904202-P034-R7"
+          assert not r["provenance"]["runtime_import_approved"]
+          print("LOOKUP_VERIFIED",len(a),"paths, 2849 source occurrences, p034/p110/ECT/928 exact references")
+          PY
+          if python3 integration/tools/query_research.py show research/tp3904202/pages/p034.json --commit 878b62c6917529a04513040441d6cdc2c0308338; then
+            echo 'Incorrect acceptance of missing path at pinned commit'; exit 1
+          fi
+          echo 'NEGATIVE_LOOKUP_VERIFIED'
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: i04-research-lookup
+          path: lookup-output/
+          retention-days: 30
+          if-no-files-found: error
