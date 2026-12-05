@@ -1,0 +1,82 @@
+name: Integration I05 I06 typed lookup
+on:
+  push:
+    branches:
+      - integration/research-consolidation-20261205
+    paths:
+      - 'integration/tools/typed_document_lookup.py'
+      - 'integration/tests/test_typed_document_lookup.py'
+      - '.github/workflows/integration-typed-lookup.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  baseline:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+          lfs: false
+          submodules: false
+      - name: Reproduce previous evidence
+        run: |
+          python3 integration/tools/scan_pinned_objects.py --repo . --manifest integration/manifests/I01_I02_remote_snapshot.json --output inventory-output/pinned_objects.json
+          echo '6f02556e29a4d986cd244df488f56d1611099b8b85da659d404f2618dd09ca2d  inventory-output/pinned_objects.json' | sha256sum -c
+          python3 integration/tools/reconcile_candidate.py --repo . --inventory inventory-output/pinned_objects.json --checkpoint integration/manifests/checkpoint.json --resolution integration/candidates/rsr_test_research.py --output coverage-output/coverage.json
+          echo '6ab0a076d21a1a579bbe7e1d74b61584f1ce3de790ea4ef123bd1be7bbdb6d39  coverage-output/coverage.json' | sha256sum -c
+      - name: Build reference baseline
+        run: |
+          python3 integration/tools/build_reference_baseline.py --repo . --inventory inventory-output/pinned_objects.json --coverage coverage-output/coverage.json --checkpoint integration/manifests/checkpoint.json --manual integration/manifests/I03_targeted_document_review.json --core integration/manifests/I03_wiring_core_review.json --output baseline-output/reference.json
+          sha256sum baseline-output/reference.json
+      - name: Verify baseline and typed index
+        run: |
+          echo 'f982b96fab409a7df1a60c391ada27245eb57c7ab696374216526c5377e5683d  baseline-output/reference.json' | sha256sum -c
+          python3 integration/tools/typed_document_lookup.py build --repo . --baseline baseline-output/reference.json --output typed-output/index.json
+          sha256sum typed-output/index.json
+          python3 integration/tools/typed_document_lookup.py build --repo . --baseline baseline-output/reference.json --output "$RUNNER_TEMP/index-repeat.json"
+          cmp typed-output/index.json "$RUNNER_TEMP/index-repeat.json"
+      - name: Verify source-scoped lookups and ambiguity guards
+        run: |
+          python3 -m unittest discover -s integration/tests -p 'test_typed_document_lookup.py' -v
+          python3 - <<'PY'
+          import json
+          from collections import Counter
+          b=json.load(open("baseline-output/reference.json"))
+          r=json.load(open("typed-output/index.json"))
+          records={x["id"]:x for x in b["records"]}
+          assert len(r["record_lookup"])==len(records)==12715
+          assert not any(r["safety"].values())
+          for p in r["component_records"]:
+              assert p["source_id"]==records[p["record_id"]]["source_id"]
+          for key,terms in r["terminal_index"].items():
+              assert len({x["scope_key"] for x in terms})==len(terms)
+              for t in terms:
+                  assert t["endpoint"]["raw"]==key and t["source_id"]==records[t["record_id"]]["source_id"]
+                  assert not t["electrical_edge_approved"]
+          for x in r["drawn_edges"]:
+              assert not x["conductivity_inferred"] and not x["electrical_edge_approved"]
+          for key in ("4/23:1","4/10:1","C1:1","C55:8"):
+              a=r["terminal_index"].get(key,[])
+              print("TERMINAL",key,[(x["page"],x["context"]) for x in a])
+              assert a
+          for key,expected in (("4/23:1",{22,24}),("4/10:1",{34,36})):
+              a=[x for x in r["terminal_index"][key] if x["relation"]=="PRINTED_PIN_RECORD"]
+              assert {x["page"] for x in a}==expected
+              assert len({x["context"]["profile"] for x in a})==2
+          assert "11/1" in r["identifier_index"] and r["identifier_index"]["11/1"]["identity"]
+          assert len(r["firmware_references"])==4
+          assert all(not x["address_to_pin_approved"] and x["target_status"]=="UNVERIFIED" for x in r["firmware_references"])
+          assert next(x for x in r["firmware_references"] if x["scope"]=="LH928_COMPARATIVE_ONLY")["payload"]["scope"]["resolved_operands"]==0
+          print("TYPED_LOOKUP_VERIFIED",r["summary"])
+          PY
+          python3 integration/tools/typed_document_lookup.py lookup --index typed-output/index.json terminal '4/23:1' > typed-output/lh-pin1.json
+          python3 integration/tools/typed_document_lookup.py lookup --index typed-output/index.json component '11/1' > typed-output/fuse1.json
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: i05-i06-typed-lookup
+          path: typed-output/
+          if-no-files-found: error
+          retention-days: 30
