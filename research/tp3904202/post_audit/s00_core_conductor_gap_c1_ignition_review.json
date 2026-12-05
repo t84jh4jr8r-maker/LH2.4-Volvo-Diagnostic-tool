@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "batch_id": "S00-B13-C1",
+  "source_commit": "2612c3ec88d7e5eee16b74c36adadabf0f9c0221",
+  "source_pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
+  "method": "Visual comparison of original printed pages 34 and 36 against current canonical circuit records; targeted shield and offpage boundary review, not exhaustive.",
+  "pages": [
+    {
+      "page": 34,
+      "blob": "d7708770e7fc42c4360267e6858176ba19c42395",
+      "revision": "TP3904202-P034-R7"
+    },
+    {
+      "page": 36,
+      "blob": "08e9fbf2c7fcd6d44ade6874b296316ff2c671fa",
+      "revision": "TP3904202-P036-R3"
+    }
+  ],
+  "findings": [
+    {
+      "id": "C1-IGN-01",
+      "circuits": [
+        "EZ04",
+        "Z05"
+      ],
+      "locator": "4/15 pins 2,3,5 and EZK16",
+      "result": "GR command and separate GR screen lead to pin3; SB pin2 goes through C132:2 to 31/32. Optional dashed EZK14 joins pin2 branch, not pin3. Existing traces corroborated."
+    },
+    {
+      "id": "C1-IGN-02",
+      "circuits": [
+        "EZ05",
+        "Z06"
+      ],
+      "locator": "7/25 C156 and EZK10/23/11",
+      "result": "Two signal leads R/BL and separate SB lead; screen symbols on both sides of C156. EZK11 internal return symbol is not an external chassis connection. Existing traces corroborated."
+    },
+    {
+      "id": "C1-IGN-03",
+      "circuits": [
+        "EZ06",
+        "Z07"
+      ],
+      "locator": "7/24 C132:6/7 and EZK13/12",
+      "result": "GN signal and SB return, separate screen depictions on both sides of C132. No external chassis connection shown at EZK12. Existing traces corroborated."
+    },
+    {
+      "id": "C1-IGN-04",
+      "circuits": [
+        "EZ03",
+        "Z03"
+      ],
+      "locator": "C2:27 R-W offpage",
+      "result": "p34 explicitly 5/1A:6; p36 only 5/1:A. Retain p36 terminal unresolved, no silent copy."
+    },
+    {
+      "id": "C1-IGN-05",
+      "circuits": [
+        "EZ09",
+        "Z09"
+      ],
+      "locator": "C2:26/37/29 and C3:11/19/18",
+      "result": "Three intermodule paths and separate cluster 5/1C:9 branch visible; C55:2/C50:7 Y path separate. Existing traces corroborated."
+    },
+    {
+      "id": "C1-IGN-06",
+      "circuits": [
+        "Z02",
+        "Z03"
+      ],
+      "locator": "2/13 pins2/5 and 20/15:2",
+      "result": "No external conductor from 2/13:2 or :5 in p36; 20/15:2 offpage boundary shown. Do not infer destination beyond drawing without separate page evidence."
+    }
+  ],
+  "canonical_changes": 0,
+  "candidate_dispositions": 0,
+  "baseline_refresh_required": false,
+  "remaining": [
+    "p22/p24 independent conductor coverage beyond previously targeted paths",
+    "p34/p36 remaining power/ground and optional equipment segment coverage",
+    "physical shield continuity, fuse socket assignments, PTC terminal number and fitted jumper states"
+  ],
+  "s00_pass": false,
+  "topology_approved": false,
+  "vehicle_connection_approved": false
+}
