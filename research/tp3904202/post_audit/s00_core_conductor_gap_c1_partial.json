@@ -1,0 +1,109 @@
+{
+  "batch_id": "S00-B13-C1",
+  "source_commit": "6614cdabb197c7b504b81fd44cbde2ce0d7f03d1",
+  "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
+  "physical_pages": 173,
+  "method": "Manual full-page 2x rendering and comparison with current JSON circuit chains; targeted gap assessment only, no exhaustive segment closure.",
+  "ci": {
+    "run_id": 47481115746,
+    "job_id": 145552039837,
+    "execution": "SUCCESS",
+    "original_self_test": 6,
+    "structured_negative_tests": 8,
+    "pending": 229,
+    "per_page": {
+      "22": 60,
+      "24": 63,
+      "34": 48,
+      "36": 58
+    }
+  },
+  "pages": [
+    {
+      "page": 22,
+      "blob": "55491c7e18fe7fdc18a78fb0e84970ed886dd25a",
+      "observations": [
+        {
+          "group": "N03",
+          "finding": "Pump feed P branch and main pump ground via C102/31/31 visible; retain separate fuse11 path."
+        },
+        {
+          "group": "N04",
+          "finding": "F11 heater branch and rear pump branch visible; terminal numbering needs enlarged independent check."
+        },
+        {
+          "group": "N05",
+          "finding": "Four GN injector feed branches and four GR return branches visible; C55 drawn adjacent cavities must remain separately identified."
+        },
+        {
+          "group": "N15",
+          "finding": "F12/F13 upper bridge region and BL branch visible; exact individual fuse contacts not resolved."
+        }
+      ]
+    },
+    {
+      "page": 24,
+      "blob": "0da0e0703b0d2cd74b607e488b4fdd844ad6a229",
+      "observations": [
+        {
+          "group": "T03",
+          "finding": "20/15 four separate GN output wires and common GR feed visible; no resistance values inferred."
+        },
+        {
+          "group": "T05",
+          "finding": "P pump and heater routes separate in drawing; C300 dashed sensor variant remains unresolved."
+        },
+        {
+          "group": "T01",
+          "finding": "F1/F2 upper region and F12/F13 region require distinct terminal-level verification; do not merge by color."
+        }
+      ]
+    },
+    {
+      "page": 34,
+      "blob": "d7708770e7fc42c4360267e6858176ba19c42395",
+      "observations": [
+        {
+          "group": "EZ02",
+          "finding": "Coil15 supply branches at ignition 15R before fuse region; R then BL across C3:6 visible."
+        },
+        {
+          "group": "EZ03",
+          "finding": "Coil1 R-W path and separate instrument branch junction visible; no primary transient specification."
+        },
+        {
+          "group": "EZ04",
+          "finding": "Shield symbol and amplifier ground distinct documentary features; physical termination not established."
+        }
+      ]
+    },
+    {
+      "page": 36,
+      "blob": "08e9fbf2c7fcd6d44ade6874b296316ff2c671fa",
+      "observations": [
+        {
+          "group": "Z02",
+          "finding": "2/13 external BL-Y link and C2:33 to 2/12 coil visible; p36 does not depict external pump output path."
+        },
+        {
+          "group": "Z03",
+          "finding": "2/12 output GR junction branches to 20/15:2 and BL via C132:5 to coil15; differs from p34 direct ignition feed."
+        },
+        {
+          "group": "Z04",
+          "finding": "Separate ignition BL bus to amplifier, EZK, diagnostic and EGR option visible; do not conflate with coil15 supply."
+        }
+      ]
+    }
+  ],
+  "status": "PARTIAL_GAP_ASSESSMENT",
+  "next_task_unchanged": true,
+  "canonical_changes": 0,
+  "candidate_dispositions": 0,
+  "visual_automated": false,
+  "exhaustive": false,
+  "s00_pass": false,
+  "vehicle_connection_approved": false,
+  "runtime_changes": false,
+  "topology_approved": false
+}
