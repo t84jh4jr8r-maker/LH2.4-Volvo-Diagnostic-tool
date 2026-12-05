@@ -1,0 +1,191 @@
+{
+  "schema_version": 1,
+  "stage_id": "S00",
+  "batch_id": "S00-B13-C1",
+  "source_commit": "7baff049d25f2b6d9cdbd7a98d409e7426264165",
+  "canonical_change_head": "caab20b8500ffadf695305e94a405bef5194fa86",
+  "source_pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
+  "physical_pages": 173,
+  "method": "Manual 3x original PDF renders and enlarged region crops for p22/24/34/36; continuation of partial evidence; not independent exhaustive segment closure. Offline original gate run against byte-matching changed files; remote blob contents re-read and exact match verified.",
+  "prior_evidence": "post_audit/s00_core_conductor_gap_c1_partial.json",
+  "findings": [
+    {
+      "id": "S00-C1-22-01",
+      "page": 22,
+      "locator": {
+        "pdf_page": 24,
+        "bbox_pt": [
+          26,
+          629,
+          187,
+          807
+        ],
+        "reference": "C55:8 / C105 / C123 / 31/33"
+      },
+      "prior_json_pointer": "/circuits/13/traces",
+      "finding": "Ground-side BN at C55:8 joins the same 31/33 junction as C55:5. The C105 lower BN path was recorded but its C55:8 to J_31_33 segment was missing. Earlier B03 evidence already described this path; now captured in canonical chains.",
+      "correction": "C55:8 BN J_31_33",
+      "disposition": "CANONICAL_SEGMENT_ADDED",
+      "limit": "No installed jumper or shield state inferred."
+    },
+    {
+      "id": "S00-C1-22-02",
+      "page": 22,
+      "locator": {
+        "pdf_page": 24,
+        "bbox_pt": [
+          395,
+          250,
+          543,
+          495
+        ],
+        "reference": "F11, F12/F13, C1:17, C93"
+      },
+      "prior_json_pointer": "/circuits/14/traces",
+      "finding": "F12/F13 upper bridge drawn with BL output from F13 upper and separate lower BL-BN branch; F11 numbered outlet 2 leads C1:17 / C93:1, outlet 3 leads C3:8 to heater. Main pump C102:2 attaches at upper feed. C93:4 return shown to alternate 31/11,31/13.",
+      "correction": "Explicit upper-region bridge in N15, preserve numbered physical contact uncertainty; N03/N04 unchanged.",
+      "disposition": "CANONICAL_SEGMENT_ADDED"
+    },
+    {
+      "id": "S00-C1-24-01",
+      "page": 24,
+      "locator": {
+        "pdf_page": 26,
+        "bbox_pt": [
+          23,
+          623,
+          192,
+          804
+        ],
+        "reference": "C105/C123/C55:8/LH5 BN junction"
+      },
+      "prior_json_pointer": "/circuits/8/traces/7",
+      "finding": "LH5 and C105 lower join on ECU side of C55:8; p22 instead has separate C55:5 and :8 joining on ground side. Split previously aggregated T09 ground/bridge chain into six explicit traces.",
+      "disposition": "CANONICAL_BRANCH_REFINED",
+      "limit": "C300 screened/dashed relationship and fitted jumper state not resolved."
+    },
+    {
+      "id": "S00-C1-24-02",
+      "page": 24,
+      "locator": {
+        "pdf_page": 26,
+        "bbox_pt": [
+          285,
+          145,
+          542,
+          508
+        ],
+        "reference": "F1:2/:3, 2/13:5, F11, C93"
+      },
+      "finding": "F1:2 to 2/13:3, F1:3 to C2:32. Two P wires leave 2/13:5: one to F11/main pump feed and one to C3:8/C300:1. F11:2 primer feed through C1:17/C93:1, return C93:4. Confirms T01/T05 and distinct p22 heater branch.",
+      "disposition": "EXISTING_TRACE_CORROBORATED"
+    },
+    {
+      "id": "S00-C1-34-01",
+      "page": 34,
+      "locator": {
+        "pdf_page": 36,
+        "bbox_pt": [
+          224,
+          256,
+          347,
+          350
+        ],
+        "reference": "11/13–11/12 and 11/1–11/2 bridges"
+      },
+      "finding": "Two distinct upper bridge groups; BL output F13 region and BN output F1:3 cross without junction. Permanent and switched feeds are not merged. Physical fuse terminal assignments still open.",
+      "disposition": "EXISTING_TRACE_CORROBORATED"
+    },
+    {
+      "id": "S00-C1-36-01",
+      "page": 36,
+      "locator": {
+        "pdf_page": 38,
+        "bbox_pt": [
+          227,
+          250,
+          361,
+          373
+        ],
+        "reference": "F12/F13 and F1/F2 regions"
+      },
+      "finding": "F1:2 BN relay feed and F1:3 BN EZK5 path separately drawn. F12/F13 BL branch crosses BN wiring without junction. Confirms Z01/Z04; no physical terminal inference.",
+      "disposition": "EXISTING_TRACE_CORROBORATED"
+    },
+    {
+      "id": "S00-C1-24-03",
+      "page": 24,
+      "locator": {
+        "pdf_page": 26,
+        "bbox_pt": [
+          174,
+          52,
+          321,
+          105
+        ],
+        "reference": "7/47 ground-side terminal"
+      },
+      "finding": "7/47 ground-side numeral remains insufficiently legible to independently approve :2; retain current candidate status.",
+      "disposition": "OPEN_RETAINED"
+    },
+    {
+      "id": "S00-C1-22-03",
+      "page": 22,
+      "locator": {
+        "pdf_page": 24,
+        "bbox_pt": [
+          26,
+          629,
+          187,
+          807
+        ],
+        "reference": "C300 shield-like dashed depiction"
+      },
+      "finding": "BN branch toward C300 screen depiction not an established GN net connection; no physical shield termination inferred.",
+      "disposition": "OPEN_RETAINED"
+    }
+  ],
+  "canonical_changes": [
+    {
+      "page": 22,
+      "previous_revision": "TP3904202-P022-R26",
+      "revision": "TP3904202-P022-R27",
+      "previous_blob": "55491c7e18fe7fdc18a78fb0e84970ed886dd25a",
+      "blob": "4a48cd813c685308291942df51c96b7ce09f9415",
+      "commit": "2eeab183d8b99c2902e0846051806f215917e238"
+    },
+    {
+      "page": 24,
+      "previous_revision": "TP3904202-P024-R8",
+      "revision": "TP3904202-P024-R9",
+      "previous_blob": "0da0e0703b0d2cd74b607e488b4fdd844ad6a229",
+      "blob": "906647dd3525f461fc66faeae0714c7311a4deb0",
+      "commit": "caab20b8500ffadf695305e94a405bef5194fa86"
+    }
+  ],
+  "gate": {
+    "execution_mode": "LOCAL_ORIGINAL_GATE_ON_BYTE_MATCHING_WORKING_COPY",
+    "original_self_test": "6 synthetic assertions passed on base",
+    "per_page": {
+      "22": 60,
+      "24": 63,
+      "34": 48,
+      "36": 58
+    },
+    "exit_per_page": 1,
+    "pending": 229,
+    "unchanged_candidate_id_sets": true,
+    "rekeyed_current_revision_candidates": 123,
+    "removed_candidate_ids": 0,
+    "added_candidate_ids": 0,
+    "remote_ci_new_run_verified": false
+  },
+  "candidate_dispositions": 0,
+  "source_flags_unchanged": true,
+  "baseline_refresh_required": true,
+  "exhaustive": false,
+  "s00_pass": false,
+  "vehicle_connection_approved": false,
+  "topology_approved": false,
+  "runtime_changes": false
+}
