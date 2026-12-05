@@ -1,0 +1,61 @@
+{
+  "batch_id": "S00-B13-C1",
+  "source_commit": "2612c3ec88d7e5eee16b74c36adadabf0f9c0221",
+  "source_pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
+  "method": "Reopened original p34/p36 rendered diagrams and compared current GitHub circuit records",
+  "findings": [
+    {
+      "circuits": [
+        "EZ01",
+        "Z01"
+      ],
+      "result": "F1:3 BN to EZK5 via C2:9 NA / C2:32 turbo. Separate F1:2 turbo relay feed. Existing records corroborated."
+    },
+    {
+      "circuits": [
+        "EZ02",
+        "Z03",
+        "Z04"
+      ],
+      "result": "NA coil15 via ignition 15R junction C3:6; turbo via 2/12:3 C132:5. BL switched bus to EZK6, amplifier4, A4 and optional EGR valve2. Existing records corroborated."
+    },
+    {
+      "circuits": [
+        "EZ10",
+        "Z10"
+      ],
+      "result": "EZK20 BN via C51:3 to 31/33; EZK1 Y-R to A6; A8 SB to 31/2. Existing records corroborated."
+    },
+    {
+      "circuits": [
+        "EZ11",
+        "Z11"
+      ],
+      "result": "EZK15 GN-R to 8/17:1, EZK22 Y-SB via C132:3 to intermediate connector1 and 7/37; connector2 BN to 31/33. FD qualifier p34; p36 no market qualifier. Existing records corroborated."
+    },
+    {
+      "circuits": [
+        "EZ08",
+        "Z08"
+      ],
+      "result": "TPS OR idle branch to LH2 and EZK7; SB return to 31/32; NA third R-W to LH3, absent on p36. Existing records corroborated."
+    },
+    {
+      "circuits": [
+        "EZ07",
+        "Z07"
+      ],
+      "result": "ECT GR-W to LH13 via C54:4 and R-SB to EZK2 via C51:7. Existing records corroborated."
+    }
+  ],
+  "canonical_changes": 0,
+  "candidate_dispositions": 0,
+  "baseline_refresh_required": false,
+  "s00_pass": false,
+  "vehicle_connection_approved": false,
+  "remaining": [
+    "p22/p24 remaining non-power sensor and offpage conductor coverage; reconcile stale N04 note with N16",
+    "physical shield continuity, fuse socket assignments, PTC terminal number and fitted jumper states",
+    "independent exhaustive conductor closure and candidate dispositions remain open"
+  ]
+}
