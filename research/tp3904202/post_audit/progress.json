@@ -94,7 +94,8 @@
     "S00-B12: four LH/EZK terminal columns independently read from original and compared to 120 records; 98 drawn and 22 unshown, no presence or printed wire-code mismatch at ECU pins. 48 existing circuit groups indexed, nine targeted findings, confirmed p34 amplifier pin3 GR not SB; correction required before use. Frozen inputs and outputs validated; no PASS.",
     "S00-B13: p34 R6→R7 exact GR correction; full packaged scripts re-run on pinned 11934af, 222 inputs, 48 superseded p34 candidate keys replaced by 48 current keys, 13083 unchanged. B09 historical files preserved, B13 current full queue/manifest + reference/status deltas stored. B13-L1: p46/48/50/52 28 groups and 72 source observations indexed, two printed F17 alias refinements, actual pointer and hash validation PASS. No S00 PASS.",
     "S00-B13-L2: p54/56/58/60 original PDF recovered and verified; 28 source-local groups and their JSON pointers compared, two supplemental raw-label observations, no canonical page change or candidate disposition. Selected four page blobs, original gate and scope matched B13; baseline connector diff shows no gate/ledger/page change. New Python gate not executed; S00 remains BLOCKED.",
-    "S00-B13-L3: p62/64/66/68 source-local visual reread of 23 groups; actual original gate remote execution succeeded on f9baa47c, 239 pending candidates (80/43/44/72), original --check exit 1 for each. All 12 lighting schematic pages now have group-level reread evidence L1–L3; no canonical source edits or candidate disposition."
+    "S00-B13-L3: p62/64/66/68 source-local visual reread of 23 groups; actual original gate remote execution succeeded on f9baa47c, 239 pending candidates (80/43/44/72), original --check exit 1 for each. All 12 lighting schematic pages now have group-level reread evidence L1–L3; no canonical source edits or candidate disposition.",
+    "S00-B13-C1 continuation: p22 R27 and p24 R9 canonical conductor refinements; p22/p24/p34/p36 original visual comparison; 229 pending, 123 current-revision candidate keys replaced, zero candidate-ID changes. Remote blobs re-read and matched; original gate run locally. B13 frozen baseline remains historical until refresh."
   ],
   "remaining_batches": [
     "B13 current frozen baseline supersedes B09 as active candidate/source reference; p34 historical R6 and B03 SB label are superseded. Preserve all historical reviews and evaluate stale interpretations in S30.",
@@ -467,7 +468,7 @@
     "all_pdf_locators_match": true,
     "locator_exceptions": []
   },
-  "next_action": "S00 stays BLOCKED. Next p22/24/34/36 source-local atomic conductor and non-ECU branch gap assessment against B12 and B13; identify missing or ambiguous documentary segments without redoing completed terminal counts. Use current frozen B13 and actual remote gate result. No PASS, no S10 transition.",
+  "next_action": "S00 stays BLOCKED. Refresh existing frozen baseline for p22 R27/p24 R9 using unchanged original gate; then continue C1 remaining source-local conductor gap assessment, especially C300 and 7/47, using p23/p25/p2 corroboration. Do not repeat recorded ground/fuse refinements or approve physical topology. No automatic stage transition.",
   "safety": {
     "topology_approved": false,
     "vehicle_connection_approved": false,
@@ -1272,12 +1273,17 @@
       36
     ],
     "task_kind": "SOURCE_LOCAL_CONDUCTOR_GAP_ASSESSMENT",
-    "baseline_sha": "11934af2abbd63ffc20d5e09abbecf22b30ee35e",
+    "baseline_sha": "caab20b8500ffadf695305e94a405bef5194fa86",
     "visual_comparison_required": true,
-    "visual_comparison_status": "PENDING",
+    "visual_comparison_status": "PARTIAL_TARGETED_COMPARISON_RECORDED",
     "source_capture_status": "OPEN_RETAINED",
     "audit_status": "BLOCKED",
-    "automatic_stage_transition": false
+    "automatic_stage_transition": false,
+    "remaining_scope": [
+      "Refresh existing frozen baseline and candidate delta for p22 R27 and p24 R9 using original gate; retain B13 historical artifacts.",
+      "Remaining independent conductor completeness: compare p22/p24 C300 sensor-side variants against p23/p25 and p2 legend; clarify 7/47 ground terminal if legible; preserve physical jumper and fuse socket limitations. Do not repeat completed terminal counts or committed ground/fuse paths."
+    ],
+    "baseline_refresh_required": true
   },
   "lighting_path_coverage_l3": {
     "stage_id": "S00",
@@ -1308,6 +1314,24 @@
       "automated": false,
       "exhaustive": false
     },
+    "source_flags_unchanged": true
+  },
+  "core_conductor_gap_c1_continuation": {
+    "batch_id": "S00-B13-C1",
+    "report_path": "research/tp3904202/post_audit/s00_core_conductor_gap_c1_continuation.json",
+    "report_blob": "8ea52c751313efe33efa9d92833cc9fd64c500e9",
+    "evidence_commit": "74afc2a634f67120e653729f943ae92e91e27cf8",
+    "canonical_change_head": "caab20b8500ffadf695305e94a405bef5194fa86",
+    "summary": {
+      "pages": 4,
+      "findings": 8,
+      "canonical_pages_changed": 2,
+      "canonical_segments_or_branch_refinements": 3,
+      "pending": 229,
+      "rekeyed_current_revision_candidates": 123,
+      "candidate_dispositions": 0
+    },
+    "baseline_refresh_required": true,
     "source_flags_unchanged": true
   }
 }
