@@ -1,0 +1,77 @@
+name: TP3904202 read-only original gate
+on:
+  push:
+    branches: ["research/tp3904202-page-audit"]
+    paths:
+      - ".github/workflows/tp3904202-original-gate.yml"
+      - "research/tp3904202/post_audit/progress.json"
+      - "research/tp3904202/pages/**"
+      - "research/tp3904202/deferred_review.json"
+      - "research/tp3904202/review_gate.py"
+      - "research/tp3904202/scope.json"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  original-gate:
+    if: github.ref == 'refs/heads/research/tp3904202-page-audit'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+          fetch-depth: 1
+      - name: Run original gate on pinned source inputs
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          test "$(git hash-object research/tp3904202/review_gate.py)" = "bd6662a6b9981314161321bb96382b3c562e2af2"
+          test -z "$(git status --porcelain)"
+          python research/tp3904202/review_gate.py --self-test
+          python - <<'PY'
+          import hashlib, json, os, pathlib, re, subprocess, sys
+          root = pathlib.Path("research/tp3904202")
+          progress = json.loads((root/"post_audit/progress.json").read_text())
+          assert progress["source_pdf_sha256"] == "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6"
+          assert all(progress["safety"].get(k) is False for k in ("topology_approved","vehicle_connection_approved","runtime_changes"))
+          assert progress["stage_id"] == "S00" and progress["status"] != "PASS"
+          pages = sorted({int(n) for m in re.findall(r"(?i)\\bp(\\d+(?:/\\d+)*)",progress["next_action"]) for n in m.split("/")})
+          if not pages:
+              raise RuntimeError("No explicit page cursor; provide a reviewed page selection before execution.")
+          assert all(1 <= n <= 171 for n in pages)
+          files = [root/"review_gate.py",root/"deferred_review.json",root/"scope.json",root/"post_audit/progress.json"]+[root/"pages"/f"p{n:03d}.json" for n in pages]
+          manifest = {}
+          for p in files:
+              raw = p.read_bytes()
+              blob = hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()
+              expected = subprocess.check_output(["git","rev-parse","HEAD:"+str(p)],text=True).strip()
+              assert blob == expected, str(p)
+              manifest[str(p)] = {"git_blob_sha":blob,"sha256":hashlib.sha256(raw).hexdigest(),"bytes":len(raw)}
+          results = []
+          for n in pages:
+              p = json.loads((root/"pages"/f"p{n:03d}.json").read_text())
+              assert p["document"]["printed_page"] == n
+              assert p["document"]["pdf_page_1_based"] == n+2
+              assert p["document"]["pdf_sha256"] == progress["source_pdf_sha256"]
+              assert p["vehicle_connection_approved"] is False and p["runtime_changes"] is False
+              run = subprocess.run([sys.executable,str(root/"review_gate.py"),str(n),"--check"],capture_output=True,text=True)
+              if run.returncode not in (0,1): raise RuntimeError(run.stderr)
+              q=json.loads(run.stdout)
+              assert q["page"] == n and isinstance(q["pending_reviews"],list)
+              count=len(q["pending_reviews"])
+              assert run.returncode == int(bool(count))
+              results.append({"page":n,"record_id":p["record_id"],"pending":count,"exit_code":run.returncode})
+              print(f"p{n}: pending={count}, original_exit={run.returncode}")
+          out={"mode":"PINNED_GITHUB_ACTIONS_CHECKOUT","head":os.environ["GITHUB_SHA"],"stage":"S00","status":"BLOCKED","gate_self_test":"6 synthetic assertions passed","checked_pages":pages,"results":results,"pending_in_checked_pages":sum(x["pending"] for x in results),"manifest":manifest,"all_171_gate_checks_executed":len(pages)==171,"s00_pass":False,"s10_transition":False,"topology_approved":False,"vehicle_connection_approved":False,"runtime_changes":False}
+          pathlib.Path("/tmp/tp3904202-gate-result.json").write_text(json.dumps(out,indent=2)+"\n")
+          print(json.dumps(out,indent=2))
+          PY
+          test -z "$(git status --porcelain)"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tp3904202-original-gate-${{ github.sha }}
+          path: /tmp/tp3904202-gate-result.json
+          if-no-files-found: error
