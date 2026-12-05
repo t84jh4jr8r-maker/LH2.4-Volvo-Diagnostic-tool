@@ -92,11 +92,12 @@
     "S00-B10: 19 legacy records source heading/numbered-row coverage checked; 43/43 structural checks matched, 477 connector rows enumerated. 25 explicit-open records classified 16 schematics/9 physical illustrations with residual capture requirements. All frozen source inputs except expected progress and all four frozen outputs hash-verified; original self-test and last-page gate passed. No PASS.",
     "S00-B11: original p53,55,57,59,61,63,65,67,69 physical labels inventoried against 121 existing groups; 16 groups supplemented/qualified. All source pointers and frozen hashes validated; no canonical source revision change, no candidate disposition, no PASS.",
     "S00-B12: four LH/EZK terminal columns independently read from original and compared to 120 records; 98 drawn and 22 unshown, no presence or printed wire-code mismatch at ECU pins. 48 existing circuit groups indexed, nine targeted findings, confirmed p34 amplifier pin3 GR not SB; correction required before use. Frozen inputs and outputs validated; no PASS.",
-    "S00-B13: p34 R6→R7 exact GR correction; full packaged scripts re-run on pinned 11934af, 222 inputs, 48 superseded p34 candidate keys replaced by 48 current keys, 13083 unchanged. B09 historical files preserved, B13 current full queue/manifest + reference/status deltas stored. B13-L1: p46/48/50/52 28 groups and 72 source observations indexed, two printed F17 alias refinements, actual pointer and hash validation PASS. No S00 PASS."
+    "S00-B13: p34 R6→R7 exact GR correction; full packaged scripts re-run on pinned 11934af, 222 inputs, 48 superseded p34 candidate keys replaced by 48 current keys, 13083 unchanged. B09 historical files preserved, B13 current full queue/manifest + reference/status deltas stored. B13-L1: p46/48/50/52 28 groups and 72 source observations indexed, two printed F17 alias refinements, actual pointer and hash validation PASS. No S00 PASS.",
+    "S00-B13-L2: p54/56/58/60 original PDF recovered and verified; 28 source-local groups and their JSON pointers compared, two supplemental raw-label observations, no canonical page change or candidate disposition. Selected four page blobs, original gate and scope matched B13; baseline connector diff shows no gate/ledger/page change. New Python gate not executed; S00 remains BLOCKED."
   ],
   "remaining_batches": [
     "B13 current frozen baseline supersedes B09 as active candidate/source reference; p34 historical R6 and B03 SB label are superseded. Preserve all historical reviews and evaluate stale interpretations in S30.",
-    "Remaining 8 explicit capture-open lighting schematic pages p54,56,58,60,62,64,66,68 require source-local path coverage; p46/48/50/52 now have B13-L1 evidence, p22/24/34/36 B12 terminal evidence. No independent full conductor completeness claim.",
+    "Remaining 4 explicit capture-open lighting schematic pages p62,64,66,68 require source-local path coverage; p46/48/50/52 have B13-L1 evidence, p54/56/58/60 B13-L2, p22/24/34/36 B12 terminal evidence. No independent full conductor completeness claim.",
     "Physical group evidence B11, legacy structural B10, and all existing false/missing status flags remain. S10–S60 unperformed; user prohibits S00 PASS."
   ],
   "blockers": [
@@ -465,7 +466,7 @@
     "all_pdf_locators_match": true,
     "locator_exceptions": []
   },
-  "next_action": "S00 stays BLOCKED. Next p54/56/58/60 source-local conductor/terminal/branch group coverage, followed by p62/64/66/68. Use current_frozen_baseline_batch B13 rather than treating historical B09 as current; verify exact hashes except progress. Record raw source labels separately from physical inference. No PASS or S10 transition.",
+  "next_action": "S00 stays BLOCKED. Next p62/64/66/68 source-local conductor/terminal/branch group coverage. Use current frozen B13 rather than historical B09; verify exact hashes where possible and distinguish carried historical results from new execution. Preserve all capture-open flags, no PASS or S10 transition.",
   "safety": {
     "topology_approved": false,
     "vehicle_connection_approved": false,
@@ -1238,5 +1239,25 @@
     "current_queue": 13131,
     "source_flags_unchanged": true,
     "scope": "p46/48/50/52 source-local group/path evidence, not independent complete conductor count. F17 raw alias2 indicator and3 left lamp on p46/p48 supplemental; actual fuse socket unresolved."
+  },
+  "lighting_path_coverage_l2": {
+    "stage_id": "S00",
+    "batch_id": "S00-B13-L2",
+    "source_commit": "53a96a191d69a6d4ded4c41c3217272a409fdb21",
+    "evidence_commit": "4b0e35b7ab749f9e5887d67b255acb10717c7f60",
+    "report_path": "research/tp3904202/post_audit/s00_lighting_path_coverage_l2.json",
+    "report_blob": "f9da28520fc27cb41b08b5f226235583923ca6d8",
+    "summary": {
+      "pages": 4,
+      "groups": 28,
+      "group_level_observations": 28,
+      "canonical_changes": 0,
+      "candidate_dispositions": 0
+    },
+    "execution_mode": "CONNECTOR_READ_ONLY_SOURCE_AUDIT",
+    "new_gate_executed": false,
+    "current_queue_reference": 13131,
+    "source_flags_unchanged": true,
+    "scope": "Original source-local group-level visual comparison, not independent exhaustive conductor audit; historical gate result only."
   }
 }
