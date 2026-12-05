@@ -1,3 +1,4 @@
+from itertools import permutations
 import json
 from pathlib import Path
 import subprocess
@@ -339,3 +340,46 @@ def test_expected_fuel_cut_does_not_lead_or_count_as_an_injection_fault():
     assert circuits(result) == ["ecu_ground"]
     assert result["chronology"]["context"]["injection_expected"] is False
     assert result["candidates"][0]["following_events"] == ["ezk17_ok"]
+
+
+@pytest.mark.parametrize(("field", "issue"), [
+    ("history_complete", "CAPTURE_HISTORY_UNVERIFIED"), ("common_timebase", "TIMEBASE_UNVERIFIED"),
+])
+def test_key_off_requires_verified_capture_history_and_clock(field, issue):
+    record = timed({"key_in_run": loss(1000, 1100), "ezk6_ok": loss(1200, 1250)},
+                   {"key_in_run": False}, independent_rotation_through_us=None)
+    if field == "history_complete":
+        del record["capture"][field]
+    else:
+        record["capture"][field] = False
+    result = analyze_stall(record)
+    assert result["status"] == "NOT_TESTED"
+    assert issue in result["issues"]
+    assert circuits(result) == []
+
+
+def test_ambiguous_lead_is_independent_of_event_order():
+    events = {"cps_at_ezk_ok": loss(1000, 1100), "ecu_ground_ok": loss(1100, 1150),
+              "ezk17_ok": loss(1400, 1450)}
+    observations = {"ezk_power_ok": True, "cps_at_ezk_ok": False}
+    for order in permutations(events.items()):
+        result = analyze_stall(timed(dict(order), observations))
+        assert result["chronology"]["lead_events"] == ["cps_at_ezk_ok", "ecu_ground_ok"]
+        assert result["chronology"]["issues"] == ["OVERLAPPING_LEAD_EVENTS"]
+        assert circuits(result) == []
+    events["ecu_ground_ok"] = loss(1101, 1150)
+    assert circuits(analyze_stall(timed(events, observations))) == ["crank_input"]
+
+
+@pytest.mark.parametrize("signal", ["ezk_power_ok", "ecu_ground_ok", "cps_at_ezk_ok"])
+@pytest.mark.parametrize("omit", [True, False])
+def test_crank_static_rule_requires_explicit_observations(signal, omit):
+    observations = {"ezk_power_ok": True, "ecu_ground_ok": True, "cps_at_ezk_ok": False}
+    assert circuits(analyze_stall(capture(observations))) == ["crank_input"]
+    if omit:
+        del observations[signal]
+    else:
+        observations[signal] = None
+    result = analyze_stall(capture(observations))
+    assert circuits(result) == []
+    assert result["status"] == "INCONCLUSIVE"

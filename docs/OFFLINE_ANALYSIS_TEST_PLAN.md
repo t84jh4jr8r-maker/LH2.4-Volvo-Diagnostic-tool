@@ -42,3 +42,18 @@ python -m pytest -q tests
 ```
 
 Record the tested commit and pass/fail counts when the cases are implemented. These are host-only checks using synthetic data.
+
+## Implementation and host test record
+
+All eleven test functions above were implemented against base commit `ac29571`.
+Python 3.12 and pytest 9.2.0: 97 focused cases passed; 108 passed under
+`tests/`. From the repository root, reproduce the full discovery run with:
+
+```sh
+python -m pip install -r requirements-dev.txt
+PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 python -m pytest -q -rs
+```
+
+Full discovery: 279 passed, 66 subtests passed, 1 skipped.
+The existing offline SPICE research suite reported an import-time skip
+(attempted relative import with no known parent package).

@@ -124,3 +124,65 @@ def test_cli_is_deterministic_and_does_not_rewrite_capture(tmp_path):
     assert first == subprocess.check_output(command)
     assert json.loads(first)["window_us"] == {"start": 90, "trigger": 100, "end": 110}
     assert path.read_bytes() == original
+
+
+@pytest.mark.parametrize("kind", ["truncated", "array", "bad_outside_window"])
+def test_cli_rejects_invalid_record_without_partial_output(tmp_path, kind):
+    capture = recording()
+    capture["raw"]["samples"][0]["seq"] = None  # At 80 us, before the requested window.
+    original = {"truncated": b'{"raw":', "array": b"[]",
+                "bad_outside_window": json.dumps(capture).encode()}[kind]
+    path = tmp_path / "capture.json"
+    path.write_bytes(original)
+    endpoint = Path(__file__).resolve().parents[1] / "capture_replay.py"
+    result = subprocess.run([sys.executable, str(endpoint), str(path), "--trigger-us", "100",
+                             "--pre-us", "10", "--post-us", "10"], capture_output=True)
+    assert result.returncode == 1
+    assert result.stderr.startswith(b"capture replay:")
+    assert result.stdout == b""
+    assert path.read_bytes() == original
+
+
+@pytest.mark.parametrize(("section", "field", "value"), [
+    ("sample", "seq", True), ("sample", "timestamp_us", True), ("args", "trigger_us", True),
+    ("derived", "processing_delay_us", True), ("sample", "valid", 1),
+    ("raw", "max_gap_us", 0), ("raw", "expected_channels", ["d1", "d1"]),
+    ("derived", "processing_version", " "),
+])
+def test_replay_rejects_coerced_metadata(section, field, value):
+    capture = recording()
+    derived = dict(processing_version="v1", processing_delay_us=0, samples=[])
+    capture["derived"] = {"filtered": derived}
+    raw = capture["raw"]
+    args = dict(trigger_us=100, pre_us=10, post_us=10)
+    assert replay(capture, **args)["raw"]["samples"][0]["values"]["d1"] is True
+    targets = dict(sample=raw["samples"][0], args=args, derived=derived, raw=raw)
+    targets[section][field] = value
+    with pytest.raises(ValueError):
+        replay(capture, **args)
+
+
+def test_zero_width_window_and_gap_threshold():
+    capture = recording()
+    capture["raw"]["max_gap_us"] = 10
+    middle = replay(capture, trigger_us=100, pre_us=0, post_us=0)
+    assert middle["raw"]["samples"] == capture["raw"]["samples"][2:3]
+    args = dict(trigger_us=100, pre_us=10, post_us=10)
+    assert replay(capture, **args)["raw"]["issues"] == []
+    capture["raw"]["max_gap_us"] = 9
+    result = replay(capture, **args)
+    assert result["raw"]["issues"] == ["TIMESTAMP_GAP"]
+    assert result["status"] == "INDETERMINATE"
+
+
+def test_derived_loss_is_visible_with_clean_raw():
+    capture = recording()
+    derived = deepcopy(capture["raw"])
+    derived.update(processing_version="v1", processing_delay_us=0)
+    derived["samples"][2]["clipped"] = True
+    capture["derived"] = {"filtered": derived}
+    result = replay(capture, trigger_us=100, pre_us=10, post_us=10)
+    assert result["derived"]["filtered"]["issues"] == ["CLIPPED"]
+    assert result["derived"]["filtered"]["status"] == "INDETERMINATE"
+    assert result["status"] == result["raw"]["status"] == "WINDOW_SELECTED"
+    assert result["vehicle_connection_approved"] is False
