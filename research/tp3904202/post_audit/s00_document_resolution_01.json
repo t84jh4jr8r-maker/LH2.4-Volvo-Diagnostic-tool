@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "stage_id": "S00",
+  "batch_id": "S00-DOCUMENT-RESOLUTION-01",
+  "base_commit": "d2ecc5623284d510fccc269f10ff157632a2f6ce",
+  "base_ledger_blob": "ea6b8487891a526a6add8861b7fe81ff995f5c6a",
+  "source_pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
+  "source_pdf_pages": 173,
+  "source_pages": [
+    {
+      "page": 128,
+      "revision": "TP3904202-P128-R14",
+      "blob": "c03a080de5dfa3a243e1b7ede9814d8a2c0bb501"
+    },
+    {
+      "page": 129,
+      "revision": "TP3904202-P129-R32",
+      "blob": "20a6fe2110d22ad6f2fd2a17de01a55a97ce8eb7"
+    },
+    {
+      "page": 130,
+      "revision": "TP3904202-P130-R16",
+      "blob": "a2ed04d381f450df5816bc86dc0933d8cb5f125a"
+    },
+    {
+      "page": 131,
+      "revision": "TP3904202-P131-R31",
+      "blob": "cb8fe42a2cd0f29f4149b396d2dfc57280cfec28"
+    },
+    {
+      "page": 168,
+      "revision": "TP3904202-P168-R3",
+      "blob": "8650c0ec7b2a14468abe170580b944c303b72914"
+    },
+    {
+      "page": 169,
+      "revision": "TP3904202-P169-R2",
+      "blob": "5065c0bfd449f80a368f0f5152df9b471390a3ed"
+    },
+    {
+      "page": 170,
+      "revision": "TP3904202-P170-R1",
+      "blob": "e0227b0d3aaefbd0a7c9b6b8c9ed8fe17e9def6a"
+    },
+    {
+      "page": 171,
+      "revision": "TP3904202-P171-R0",
+      "blob": "a00ad0c6deb12d40a7eae78e08a194ea1667122d"
+    }
+  ],
+  "component_index_blob": "983132a11efacbced1a2c4176fb1b4b210dc9d44",
+  "decisions": [
+    {
+      "id": "P001-D01",
+      "previous_status": "OPEN",
+      "new_status": "RESOLVED_DOCUMENT",
+      "evidence_locator": "Printed p168–170 / PDF170–172 component list, p169 continuation arrow, p170 final list, p171 / PDF173 alphabetical index and end-of-book foldout entry",
+      "rationale": "All three component-list sheets and separate final alphabetical index present in the exact 173-page source; p170 masked identifiers recoverable from embedded image. Resolves end-matter capture completeness for this PDF edition only, not global circuit completeness."
+    },
+    {
+      "id": "P003-D02",
+      "previous_status": "OPEN",
+      "new_status": "RESOLVED_DOCUMENT",
+      "evidence_locator": "Printed p168–170 and p171; component_index.json 136+129+126=391 source rows, 54 topic rows; raw embedded p170 image",
+      "rationale": "Complete official printed component dictionary captured, including previously masked p170 IDs. Official entries only; unlisted schematic IDs, physical fitment, enrichment and topology remain separate."
+    },
+    {
+      "id": "P007-D06",
+      "previous_status": "PARTIAL",
+      "new_status": "RESOLVED_DOCUMENT",
+      "evidence_locator": "Printed p128 M46 schematic and p129 relay/location panel; p130 AW 70/71/72 schematic and p131 relay/location panel",
+      "rationale": "Documentary transmission-specific routes distinguish M46 2/8 8/85 interlock and 9/87b Y-GR lamp output from AW 5/87a Y-R lamp circuit and 3/87 Y solenoid output, with optional AW 71/72 certain-market 6/G and 8 paths. M46 engagement lights its indicator; AW disengagement lights its indicator. Different printed terminal profiles and circuit behavior satisfy this document-only requirement; no interchange, actual fitted hardware, ratings, internal implementation or physical approval."
+    }
+  ],
+  "retained": [
+    {
+      "id": "P014-D03",
+      "status": "CONFLICT",
+      "reason": "p14 C55 four-pin reference conflicts with dedicated C55 eight-pin profile in p17/p170; not a document-only closure of the actual connector profile."
+    }
+  ],
+  "limits": [
+    "Ledger closure is restricted to exact stated document requirements; no new electrical topology, pinout or vehicle permission.",
+    "Historical origin-page unresolved text and reviews retained; any stale annotation maintenance tracked separately.",
+    "No claim that all matched candidate reviews are complete."
+  ],
+  "vehicle_connection_approved": false,
+  "topology_approved": false,
+  "runtime_changes": false,
+  "s00_pass": false
+}
