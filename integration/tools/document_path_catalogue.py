@@ -7,7 +7,7 @@ from collections import Counter, defaultdict
 import json
 from pathlib import Path
 import re
-from build_reference_baseline import digest
+from build_reference_baseline import digest, ptr
 from triage_variants import canonical, parse_json
 from typed_document_lookup import endpoint, strict_id, mentions
 
@@ -67,7 +67,7 @@ def build(baseline,typed):
             for block in ("A","B"):
                 for n,val in sorted(v[block].items()):
                     if not re.fullmatch(r"[1-8]",n):raise ValueError("unexpected socket")
-                    obd.append(dict(entry(r,"OBD_SOCKET_OBSERVATION",val,"/"+block+"/"+n),
+                    obd.append(dict(entry(r,"OBD_SOCKET_OBSERVATION",val,ptr(block,n)),
                               label="17/11:"+block+n,physical_orientation_verified=False,
                               physical_vacancy_inferred=False,active_command_approved=False))
         # Cluster legend and nested printed pin rows. Keep the original panel key
@@ -75,13 +75,12 @@ def build(baseline,typed):
         if page==114 and p=="/connector_legend":
             for name,group in sorted(v.items()):
                 for n,val in sorted(group.get("pins",{}).items()):
-                    panels.append(dict(entry(r,"PANEL_PIN_OBSERVATION",val,"/"+name+"/pins/"+n),
+                    panels.append(dict(entry(r,"PANEL_PIN_OBSERVATION",val,ptr(name,"pins",n)),
                                   panel_raw=name,pin_raw=n,physical_alias_approved=False))
         # Preserve all terminal-label maps, including nonnumeric/ambiguous labels.
         if p=="/terminal_labels" and isinstance(v,dict):
             for name,val in sorted(v.items()):
-                escaped=name.replace("~","~0").replace("/","~1")
-                panels.append(dict(entry(r,"TERMINAL_LABEL_GROUP",val,"/"+escaped),
+                panels.append(dict(entry(r,"TERMINAL_LABEL_GROUP",val,ptr(name)),
                               panel_raw=name,pin_raw=None,physical_alias_approved=False))
     assert len(paths)==90
     assert len({p["record_id"] for p in paths})==90
