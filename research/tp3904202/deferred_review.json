@@ -30,7 +30,7 @@
         "alphabetical index"
       ],
       "requirement": "Document completeness",
-      "status": "OPEN",
+      "status": "RESOLVED_DOCUMENT",
       "reviews": [
         {
           "source_page": 79,
@@ -83,6 +83,14 @@
           "rationale": "Official topic index points component list to end of book; all 173 PDF pages now traversed. No blanket topology closure.",
           "evidence_locator": "printed p171 / PDF173, Component list (foldout), final PDF page",
           "origin_review_commit": "f6aeecbc4ad4e3a7f5ffc3f5b151de1cd55c2a20"
+        },
+        {
+          "source_page": 171,
+          "source_revision": "TP3904202-P171-R0",
+          "outcome": "RESOLVED_DOCUMENT",
+          "evidence_locator": "p168–170 component list and p171 final alphabetical index",
+          "rationale": "Exact 173-page edition includes all three component-list sheets and final alphabetical index; scope is end-matter completeness of this source edition, not electrical/topology completeness.",
+          "origin_review_commit": "3bac074785750604dc9e50ddafc0346f004f1d38"
         }
       ]
     },
@@ -706,6 +714,27 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed issue: Installed market/equipment variants. No issue-specific new identification. This index does not provide the outstanding specific wiring, pin assignment, electrical parameters, equipment fitment, physical continuity or independent verification. Prior status retained.",
           "evidence_locator": "printed p171 / PDF173, alphabetical topic index"
+        },
+        {
+          "source_page": 36,
+          "source_revision": "TP3904202-P036-R3",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "Printed p36 / PDF38, Turbo FT/GT heading and dashed EGR region",
+          "rationale": "Printed profile and option do not establish actual installed market equipment."
+        },
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R29",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "Printed p22 / PDF24, heading and dashed options",
+          "rationale": "Engine applicability and optional equipment drawn, but actual market/equipment fitment is not established."
+        },
+        {
+          "source_page": 24,
+          "source_revision": "TP3904202-P024-R10",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "Printed p24 / PDF26, heading and dashed options",
+          "rationale": "Engine applicability and optional equipment drawn, but actual market/equipment fitment is not established."
         }
       ],
       "owner_annotations": [
@@ -1117,6 +1146,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed exact outstanding issue: Legend does not establish numeric voltage limits. The USA/Canada SRS sheet repeats selected shared supply, cluster, ground and charging identifiers but provides no new evidence for this unresolved specific circuit, physical configuration, electrical parameter, protocol or independent validation. Prior status and scope remain unchanged; dedicated restraint electrical access excluded.",
           "evidence_locator": "printed p166 / PDF168, P166-01 through P166-06"
+        },
+        {
+          "source_page": 34,
+          "source_revision": "TP3904202-P034-R7",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "Printed p34 / PDF36, EZK plus signs and supply wiring",
+          "rationale": "No numerical voltage or transient limit printed."
+        },
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R29",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "Printed p22 / PDF24, 4/23 terminal column and supply symbols",
+          "rationale": "No numeric voltage, transient, or threshold specifications printed."
         }
       ]
     },
@@ -2330,6 +2373,38 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed issue: Shield terminations and grounding. No issue-specific new identification. This index does not provide the outstanding specific wiring, pin assignment, electrical parameters, equipment fitment, physical continuity or independent verification. Prior status retained.",
           "evidence_locator": "printed p171 / PDF173, alphabetical topic index"
+        },
+        {
+          "source_page": 34,
+          "source_revision": "TP3904202-P034-R7",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p34 / PDF36, 4/15, 7/25, 7/24 and 31/32,31/33",
+          "rationale": "Screen symbols and their associated returns are drawn separately from power grounds; no installed shield termination or continuity measurement.",
+          "origin_review_commit": "2612c3ec88d7e5eee16b74c36adadabf0f9c0221"
+        },
+        {
+          "source_page": 36,
+          "source_revision": "TP3904202-P036-R3",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p36 / PDF38, 4/15, 7/25, 7/24 and 31/32,31/33",
+          "rationale": "Screen symbols and their associated returns are drawn separately from power grounds; no installed shield termination or continuity measurement.",
+          "origin_review_commit": "2612c3ec88d7e5eee16b74c36adadabf0f9c0221"
+        },
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R29",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p22 / PDF24, 7/15, C300, LH5 and 31/1/33",
+          "rationale": "GN signal and BN screen depiction toward LH5 distinct; sensor heater return goes to 31/1. Installed shield continuity and termination not established.",
+          "origin_review_commit": "6c57c55105a922b623c44d9ef8bcf05d3c2637bc"
+        },
+        {
+          "source_page": 24,
+          "source_revision": "TP3904202-P024-R10",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p24 / PDF26, 7/15, C300, LH5 and 31/1/33",
+          "rationale": "GN signal and BN screen depiction toward LH5 distinct; sensor heater return goes to 31/1. Installed shield continuity and termination not established.",
+          "origin_review_commit": "6c57c55105a922b623c44d9ef8bcf05d3c2637bc"
         }
       ]
     },
@@ -2419,7 +2494,7 @@
         "foldout"
       ],
       "requirement": "Component list",
-      "status": "OPEN",
+      "status": "RESOLVED_DOCUMENT",
       "reviews": [
         {
           "source_page": 79,
@@ -2474,6 +2549,14 @@
           "rationale": "Official final index confirms foldout reference; exact component rows captured separately.",
           "evidence_locator": "printed p171 / PDF173, Component list (foldout)",
           "origin_review_commit": "f6aeecbc4ad4e3a7f5ffc3f5b151de1cd55c2a20"
+        },
+        {
+          "source_page": 170,
+          "source_revision": "TP3904202-P170-R1",
+          "outcome": "RESOLVED_DOCUMENT",
+          "evidence_locator": "p168–170 official index and component_index.json, 391 printed entries",
+          "rationale": "Full visible official component-list dictionary recorded; unlisted schematic identifiers, physical parts and fitment remain outside this resolution.",
+          "origin_review_commit": "3bac074785750604dc9e50ddafc0346f004f1d38"
         }
       ]
     },
@@ -2998,6 +3081,27 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed issue: Target harness routing and equipment. No issue-specific new identification. This index does not provide the outstanding specific wiring, pin assignment, electrical parameters, equipment fitment, physical continuity or independent verification. Prior status retained.",
           "evidence_locator": "printed p170 / PDF172, both component-index columns"
+        },
+        {
+          "source_page": 34,
+          "source_revision": "TP3904202-P034-R7",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "Printed p34 / PDF36, B200 F/G and B230 F/FB/FD/G heading, FD dashed option",
+          "rationale": "Engine applicability and option depiction do not establish actual target harness routing."
+        },
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R29",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "Printed p22 / PDF24, connector callouts and engine heading",
+          "rationale": "Schematic paths not evidence of installed physical harness routing, trim, or equipment."
+        },
+        {
+          "source_page": 24,
+          "source_revision": "TP3904202-P024-R10",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "Printed p24 / PDF26, connector callouts and engine heading",
+          "rationale": "Schematic paths not evidence of installed physical harness routing, trim, or equipment."
         }
       ]
     },
@@ -3987,6 +4091,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed issue: Japan fuse 25 route. No issue-specific new identification. This index does not provide the outstanding specific wiring, pin assignment, electrical parameters, equipment fitment, physical continuity or independent verification. Prior status retained.",
           "evidence_locator": "printed p171 / PDF173, alphabetical topic index"
+        },
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R29",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "Printed p22 / PDF24, fuse block and engine heading",
+          "rationale": "No Japan-specific fuse 25 route drawn."
         }
       ],
       "thematic_cross_audits": [
@@ -4566,6 +4677,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed issue: 2/6 actual continuity and transients. Relevant official name(s): 2/6 = Bypass relay 15I. Index supplies nomenclature only, not new evidence for outstanding circuit, terminal, electrical, fitted hardware, safety or validation requirement. Previous status retained.",
           "evidence_locator": "printed p168 / PDF170, index 2/6"
+        },
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R29",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "Printed p22 / PDF24, 3/1 and relay area",
+          "rationale": "No 2/6 contact continuity or transient measurement."
         }
       ]
     },
@@ -4670,6 +4788,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Shared documentary references only; no numeric electrical limits, shield termination, installed harness construction or target body specification, F25 Japan path, or independent complete netlist verification.",
           "evidence_locator": "printed p164 / PDF166, P164-01/02/03/04"
+        },
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R29",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p22 / PDF24, entire page, connector and junction symbols",
+          "rationale": "Functional chains and targeted documentary refinements are available; independent segment-to-image exhaustiveness and executable graph not established.",
+          "origin_review_commit": "6c57c55105a922b623c44d9ef8bcf05d3c2637bc"
         }
       ]
     },
@@ -5502,6 +5628,34 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed issue: Installed fuse values and equipment. No issue-specific new identification. This index does not provide the outstanding specific wiring, pin assignment, electrical parameters, equipment fitment, physical continuity or independent verification. Prior status retained.",
           "evidence_locator": "printed p169 / PDF171, both component-index columns"
+        },
+        {
+          "source_page": 34,
+          "source_revision": "TP3904202-P034-R7",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "Printed p34 / PDF36, 11/1,11/2,11/12,11/13 panel",
+          "rationale": "Feed and bridge symbols are visible; no verified installed fuse value or option fitment."
+        },
+        {
+          "source_page": 36,
+          "source_revision": "TP3904202-P036-R3",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "Printed p36 / PDF38, 11/1,11/2,11/12,11/13 panel",
+          "rationale": "Feed and bridge symbols are visible; no verified installed fuse value or option fitment."
+        },
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R29",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "Printed p22 / PDF24, 11/1,11/11,11/12,11/13",
+          "rationale": "No installed fuse rating or actual equipment verification."
+        },
+        {
+          "source_page": 24,
+          "source_revision": "TP3904202-P024-R10",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "Printed p24 / PDF26, 11/1,11/11,11/12,11/13",
+          "rationale": "No installed fuse rating or actual equipment verification."
         }
       ]
     },
@@ -6531,6 +6685,38 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed issue: Fuse-load association vs paths and current. No issue-specific new identification. This index does not provide the outstanding specific wiring, pin assignment, electrical parameters, equipment fitment, physical continuity or independent verification. Prior status retained.",
           "evidence_locator": "printed p170 / PDF172, both component-index columns"
+        },
+        {
+          "source_page": 34,
+          "source_revision": "TP3904202-P034-R7",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p34 / PDF36, 11/1 lower port3 and 11/12–13 upper bridge",
+          "rationale": "Separate permanent EZK5 feed and switched bus are drawn; no inference of physical fuse socket continuity or load current.",
+          "origin_review_commit": "2612c3ec88d7e5eee16b74c36adadabf0f9c0221"
+        },
+        {
+          "source_page": 36,
+          "source_revision": "TP3904202-P036-R3",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p36 / PDF38, 11/1 lower port3 and 11/12–13 upper bridge",
+          "rationale": "Separate permanent EZK5 feed and switched bus are drawn; no inference of physical fuse socket continuity or load current.",
+          "origin_review_commit": "2612c3ec88d7e5eee16b74c36adadabf0f9c0221"
+        },
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R29",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p22 / PDF24, 11/1,11/11,11/12/13 and pump branches",
+          "rationale": "Power distribution and fuse-load branches drawn; installed ratings, fuse socket internals, current and fault behavior unresolved.",
+          "origin_review_commit": "6c57c55105a922b623c44d9ef8bcf05d3c2637bc"
+        },
+        {
+          "source_page": 24,
+          "source_revision": "TP3904202-P024-R10",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p24 / PDF26, F1:2/3, F11, F12/13, 2/13:5",
+          "rationale": "F1 distinct feeds, pump branch and heater before F11 drawn; fuse socket internals/current remain unverified.",
+          "origin_review_commit": "6c57c55105a922b623c44d9ef8bcf05d3c2637bc"
         }
       ]
     },
@@ -6587,6 +6773,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed issue: Engine cooling fan protection and branch. Relevant official name(s): 2/11 = Relay, engine cooling fan; 6/29 = Engine cooling fan. Index supplies nomenclature only, not new evidence for outstanding circuit, terminal, electrical, fitted hardware, safety or validation requirement. Previous status retained.",
           "evidence_locator": "printed p168 / PDF170, index 2/11, 6/29"
+        },
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R29",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p22 / PDF24, LH10/11, C154:1/2, 2/11B:1/2",
+          "rationale": "Low and high fan control branches visible; dedicated fan protection/load current not shown.",
+          "origin_review_commit": "6c57c55105a922b623c44d9ef8bcf05d3c2637bc"
         }
       ],
       "thematic_cross_audits": [
@@ -7698,6 +7892,38 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed issue: Switch contact resistance, thresholds and crank transients. No issue-specific new identification. This index does not provide the outstanding specific wiring, pin assignment, electrical parameters, equipment fitment, physical continuity or independent verification. Prior status retained.",
           "evidence_locator": "printed p171 / PDF173, alphabetical topic index"
+        },
+        {
+          "source_page": 34,
+          "source_revision": "TP3904202-P034-R7",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p34 / PDF36, 3/1 terminal30 and 15R, fused distribution",
+          "rationale": "15R and permanent feeds have distinct drawn paths; contact resistance, crank voltage and transients not measured.",
+          "origin_review_commit": "2612c3ec88d7e5eee16b74c36adadabf0f9c0221"
+        },
+        {
+          "source_page": 36,
+          "source_revision": "TP3904202-P036-R3",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p36 / PDF38, 3/1 terminal30 and 15R, fused distribution",
+          "rationale": "15R and permanent feeds have distinct drawn paths; contact resistance, crank voltage and transients not measured.",
+          "origin_review_commit": "2612c3ec88d7e5eee16b74c36adadabf0f9c0221"
+        },
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R29",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p22 / PDF24, 3/1:30,15R,50",
+          "rationale": "Switch terminal and start/ignition paths visible; contact resistance, thresholds and crank transients not specified.",
+          "origin_review_commit": "6c57c55105a922b623c44d9ef8bcf05d3c2637bc"
+        },
+        {
+          "source_page": 24,
+          "source_revision": "TP3904202-P024-R10",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p24 / PDF26, 3/1:30,15R,50",
+          "rationale": "Switch terminal and start/ignition paths visible; contact resistance, thresholds and crank transients not specified.",
+          "origin_review_commit": "6c57c55105a922b623c44d9ef8bcf05d3c2637bc"
         }
       ]
     },
@@ -7825,6 +8051,37 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed issue: Engine bay relay pinout, part number and electrical behavior. Relevant official name(s): 2/11 = Relay, engine cooling fan; 2/12 = Relay, radio interference suppression; 2/14 = Relay, glowplug mechanism; 2/38 = Timer relay, exhaust gas recirculation (EGR). Index supplies nomenclature only, not new evidence for outstanding circuit, terminal, electrical, fitted hardware, safety or validation requirement. Previous status retained.",
           "evidence_locator": "printed p168 / PDF170, index 2/11, 2/12, 2/14, 2/38"
+        },
+        {
+          "source_page": 34,
+          "source_revision": "TP3904202-P034-R7",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "Printed p34 / PDF36, 4/15 ignition amplifier, 3/1 switch and fuse block",
+          "rationale": "No engine bay fuel relay pinout, part number or electrical behavior evidence."
+        },
+        {
+          "source_page": 36,
+          "source_revision": "TP3904202-P036-R3",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p36 / PDF38, 2/12 pins1/2/3/4 and 2/13 relay",
+          "rationale": "Turbo relay coil and contact leads depicted, not fitted part number, resistance or operating thresholds.",
+          "origin_review_commit": "2612c3ec88d7e5eee16b74c36adadabf0f9c0221"
+        },
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R29",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p22 / PDF24, 2/12 and fuel relay; C154 to 2/11B",
+          "rationale": "Engine relay terminal/coil/contact paths drawn; fan relay offpage and ratings/part number remain unknown.",
+          "origin_review_commit": "6c57c55105a922b623c44d9ef8bcf05d3c2637bc"
+        },
+        {
+          "source_page": 24,
+          "source_revision": "TP3904202-P024-R10",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p24 / PDF26, 2/12 and fuel relay; C154 to 2/11B",
+          "rationale": "Engine relay terminal/coil/contact paths drawn; fan relay offpage and ratings/part number remain unknown.",
+          "origin_review_commit": "6c57c55105a922b623c44d9ef8bcf05d3c2637bc"
         }
       ]
     },
@@ -8720,6 +8977,34 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed issue: Installed equipment and orientation. No issue-specific new identification. This index does not provide the outstanding specific wiring, pin assignment, electrical parameters, equipment fitment, physical continuity or independent verification. Prior status retained.",
           "evidence_locator": "printed p171 / PDF173, alphabetical topic index"
+        },
+        {
+          "source_page": 34,
+          "source_revision": "TP3904202-P034-R7",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "Printed p34 / PDF36, 3/1 and component symbols",
+          "rationale": "Schematic is not a verified installed equipment inventory or housing view."
+        },
+        {
+          "source_page": 36,
+          "source_revision": "TP3904202-P036-R3",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "Printed p36 / PDF38, 3/1 and component symbols",
+          "rationale": "Schematic is not a verified installed equipment inventory or housing view."
+        },
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R29",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "Printed p22 / PDF24, relay symbols and connector callouts",
+          "rationale": "No physical installed equipment, mounting orientation or mating view confirmed."
+        },
+        {
+          "source_page": 24,
+          "source_revision": "TP3904202-P024-R10",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "Printed p24 / PDF26, relay symbols and connector callouts",
+          "rationale": "No physical installed equipment, mounting orientation or mating view confirmed."
         }
       ]
     },
@@ -9570,6 +9855,29 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed issue: Installed relay part numbers and socket pins. No issue-specific new identification. This index does not provide the outstanding specific wiring, pin assignment, electrical parameters, equipment fitment, physical continuity or independent verification. Prior status retained.",
           "evidence_locator": "printed p171 / PDF173, alphabetical topic index"
+        },
+        {
+          "source_page": 36,
+          "source_revision": "TP3904202-P036-R3",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "Printed p36 / PDF38, 2/12 and 2/13 circuit symbols",
+          "rationale": "Numbers identify drawn relay leads, not installed part number or physical socket proof."
+        },
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R29",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p22 / PDF24, 2/12 and fuel relay terminal numerals",
+          "rationale": "Printed circuit terminals corroborated, not fitted part numbers or physical socket orientation.",
+          "origin_review_commit": "6c57c55105a922b623c44d9ef8bcf05d3c2637bc"
+        },
+        {
+          "source_page": 24,
+          "source_revision": "TP3904202-P024-R10",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p24 / PDF26, 2/12 and fuel relay terminal numerals",
+          "rationale": "Printed circuit terminals corroborated, not fitted part numbers or physical socket orientation.",
+          "origin_review_commit": "6c57c55105a922b623c44d9ef8bcf05d3c2637bc"
         }
       ]
     },
@@ -10055,6 +10363,30 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed issue: Relay coil/contact topology and rating. Relevant official name(s): 2/6 = Bypass relay 15I; 2/8 = Overdrive relay; 2/13 = Relay, fuel injection (MFI); 2/23 = Relay, fuel injection; 2/37 = Headlight relay. Index supplies nomenclature only, not new evidence for outstanding circuit, terminal, electrical, fitted hardware, safety or validation requirement. Previous status retained.",
           "evidence_locator": "printed p168 / PDF170, index 2/6, 2/8, 2/13, 2/23, 2/37"
+        },
+        {
+          "source_page": 36,
+          "source_revision": "TP3904202-P036-R3",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p36 / PDF38, 2/13 internal graphic and 2/12 coil/contact",
+          "rationale": "Printed coil/contact arrangement supports document profile; no current rating, actual states or reconciliation of all relay conflicts.",
+          "origin_review_commit": "2612c3ec88d7e5eee16b74c36adadabf0f9c0221"
+        },
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R29",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p22 / PDF24, fuel relay and 2/12 coil/contact symbols",
+          "rationale": "Coil and contact relationships drawn; no measured electrical behavior or actual relay ratings.",
+          "origin_review_commit": "6c57c55105a922b623c44d9ef8bcf05d3c2637bc"
+        },
+        {
+          "source_page": 24,
+          "source_revision": "TP3904202-P024-R10",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p24 / PDF26, fuel relay and 2/12 coil/contact symbols",
+          "rationale": "Coil and contact relationships drawn; no measured electrical behavior or actual relay ratings.",
+          "origin_review_commit": "6c57c55105a922b623c44d9ef8bcf05d3c2637bc"
         }
       ]
     },
@@ -10280,6 +10612,30 @@
           "rationale": "Both relay IDs independently listed as fuel injection relays; MFI qualifier on 2/13 only. No part-number equivalence or topology.",
           "evidence_locator": "printed p168 / PDF170, 2/13, 2/23",
           "origin_review_commit": "a5264c04be1bbcba5b1f196bf6ff8d3c9ae32cd9"
+        },
+        {
+          "source_page": 36,
+          "source_revision": "TP3904202-P036-R3",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p36 / PDF38, 2/13 terminals3/4/1/6/2/5, 2/12 feed",
+          "rationale": "Turbo fuel relay arrangement corroborated; 2/23 absent on this drawing, NA alternative separately retained.",
+          "origin_review_commit": "2612c3ec88d7e5eee16b74c36adadabf0f9c0221"
+        },
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R29",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p22 / PDF24, fuel relay and pump path",
+          "rationale": "Engine-specific fuel relay arrangement corroborated; other engine variant remains separate.",
+          "origin_review_commit": "6c57c55105a922b623c44d9ef8bcf05d3c2637bc"
+        },
+        {
+          "source_page": 24,
+          "source_revision": "TP3904202-P024-R10",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p24 / PDF26, 2/13, 2/12, 2/13:5",
+          "rationale": "Turbo combined fuel relay arrangement corroborated; NA 2/23 not substituted.",
+          "origin_review_commit": "6c57c55105a922b623c44d9ef8bcf05d3c2637bc"
         }
       ],
       "thematic_cross_audits": [
@@ -10314,7 +10670,7 @@
         "2/8"
       ],
       "requirement": "Transmission-specific path",
-      "status": "PARTIAL",
+      "status": "RESOLVED_DOCUMENT",
       "reviews": [
         {
           "source_page": 128,
@@ -10354,6 +10710,21 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed issue: AW vs M46 overdrive relay. Relevant official name(s): 2/8 = Overdrive relay. Index supplies nomenclature only, not new evidence for outstanding circuit, terminal, electrical, fitted hardware, safety or validation requirement. Previous status retained.",
           "evidence_locator": "printed p168 / PDF170, index 2/8"
+        },
+        {
+          "source_page": 131,
+          "source_revision": "TP3904202-P131-R31",
+          "outcome": "RESOLVED_DOCUMENT",
+          "evidence_locator": "p128/129 M46 and p130/131 AW 70/71/72 overdrive diagrams and component panels",
+          "rationale": "Transmission-specific drawn routes differ: M46 8/85 interlock and 9/87b lamp branch versus AW 5/87a lamp and 3/87 solenoid, optional market paths retained. Document requirement satisfied; no physical interchange or electrical rating asserted.",
+          "origin_review_commit": "3bac074785750604dc9e50ddafc0346f004f1d38"
+        },
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R29",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "Printed p22 / PDF24, fuel relay, starter and AUTO jumper region",
+          "rationale": "No AW or M46 overdrive relay circuit shown; existing documentary resolution unaffected."
         }
       ]
     },
@@ -11115,6 +11486,27 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed issue: Target body and market harness. No issue-specific new identification. This index does not provide the outstanding specific wiring, pin assignment, electrical parameters, equipment fitment, physical continuity or independent verification. Prior status retained.",
           "evidence_locator": "printed p170 / PDF172, both component-index columns"
+        },
+        {
+          "source_page": 34,
+          "source_revision": "TP3904202-P034-R7",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "Printed p34 / PDF36, Heading and dashed B230FD EGR region",
+          "rationale": "No target body or installed market harness confirmation."
+        },
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R29",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "Printed p22 / PDF24, connector callouts and heading",
+          "rationale": "No vehicle-specific body/market harness fitment evidence."
+        },
+        {
+          "source_page": 24,
+          "source_revision": "TP3904202-P024-R10",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "Printed p24 / PDF26, connector callouts and heading",
+          "rationale": "No vehicle-specific body/market harness fitment evidence."
         }
       ]
     },
@@ -12179,6 +12571,38 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed issue: Cable bundle, connectors, wire gauge and shielding. No issue-specific new identification. This index does not provide the outstanding specific wiring, pin assignment, electrical parameters, equipment fitment, physical continuity or independent verification. Prior status retained.",
           "evidence_locator": "printed p170 / PDF172, both component-index columns"
+        },
+        {
+          "source_page": 34,
+          "source_revision": "TP3904202-P034-R7",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p34 / PDF36, C156, C132, 4/15",
+          "rationale": "Screened signal and return lines are depicted; no wire gauge, actual bundle construction or shield continuity.",
+          "origin_review_commit": "2612c3ec88d7e5eee16b74c36adadabf0f9c0221"
+        },
+        {
+          "source_page": 36,
+          "source_revision": "TP3904202-P036-R3",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p36 / PDF38, C156, C132, 4/15",
+          "rationale": "Screened signal and return lines are depicted; no wire gauge, actual bundle construction or shield continuity.",
+          "origin_review_commit": "2612c3ec88d7e5eee16b74c36adadabf0f9c0221"
+        },
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R29",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p22 / PDF24, C300 screen, harness connectors",
+          "rationale": "Connector and shield depiction corroborated; actual routing, gauge, and shielding continuity unverified.",
+          "origin_review_commit": "6c57c55105a922b623c44d9ef8bcf05d3c2637bc"
+        },
+        {
+          "source_page": 24,
+          "source_revision": "TP3904202-P024-R10",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p24 / PDF26, C300 screen, harness connectors",
+          "rationale": "Connector and shield depiction corroborated; actual routing, gauge, and shielding continuity unverified.",
+          "origin_review_commit": "6c57c55105a922b623c44d9ef8bcf05d3c2637bc"
         }
       ]
     },
@@ -12892,6 +13316,22 @@
           "rationale": "Official 53-pin instrument-panel-to-door-sill harness identity; no mating view/continuity.",
           "evidence_locator": "printed p170 / PDF172, C1",
           "origin_review_commit": "574611f318f390aa11534b9b456efb8b6f696c2e"
+        },
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R29",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p22 / PDF24, C1:17 primer pump supply",
+          "rationale": "C1:17 is printed on primer supply route; no mating view, physical fitment or continuity.",
+          "origin_review_commit": "6c57c55105a922b623c44d9ef8bcf05d3c2637bc"
+        },
+        {
+          "source_page": 24,
+          "source_revision": "TP3904202-P024-R10",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p24 / PDF26, C1:17 primer pump supply",
+          "rationale": "C1:17 is printed on primer supply route; no mating view, physical fitment or continuity.",
+          "origin_review_commit": "6c57c55105a922b623c44d9ef8bcf05d3c2637bc"
         }
       ]
     },
@@ -13455,6 +13895,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed issue: C1 dash rows not proof of vacant cavities. Printed identification: C1 = Connector, 53-pin Instrument panel harness - Door sill harness. This index does not provide the outstanding specific wiring, pin assignment, electrical parameters, equipment fitment, physical continuity or independent verification. Prior status retained.",
           "evidence_locator": "printed p170 / PDF172, index C1"
+        },
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R29",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "Printed p22 / PDF24, C1:17 callout",
+          "rationale": "Single C1 terminal shown; no evidence of vacant cavities elsewhere."
+        },
+        {
+          "source_page": 24,
+          "source_revision": "TP3904202-P024-R10",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "Printed p24 / PDF26, C1:17 callout",
+          "rationale": "Single C1 terminal shown; no evidence of vacant cavities elsewhere."
         }
       ]
     },
@@ -14065,6 +14519,22 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed issue: C1 fuel sender/primer pump pins 9,16,17. Printed identification: C1 = Connector, 53-pin Instrument panel harness - Door sill harness. This index does not provide the outstanding specific wiring, pin assignment, electrical parameters, equipment fitment, physical continuity or independent verification. Prior status retained.",
           "evidence_locator": "printed p170 / PDF172, index C1"
+        },
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R29",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p22 / PDF24, F11 lower output, C1:17, C93:1, 6/33",
+          "rationale": "Primer pump supply via C1:17 drawn. C1:9/16 sender paths not drawn here.",
+          "origin_review_commit": "6c57c55105a922b623c44d9ef8bcf05d3c2637bc"
+        },
+        {
+          "source_page": 24,
+          "source_revision": "TP3904202-P024-R10",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p24 / PDF26, F11 lower output, C1:17, C93:1, 6/33",
+          "rationale": "Primer pump supply via C1:17 drawn. C1:9/16 sender paths not drawn here.",
+          "origin_review_commit": "6c57c55105a922b623c44d9ef8bcf05d3c2637bc"
         }
       ],
       "thematic_cross_audits": [
@@ -14686,6 +15156,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed issue: C1 speedometer sensor pins 11,12. No issue-specific new identification. This index does not provide the outstanding specific wiring, pin assignment, electrical parameters, equipment fitment, physical continuity or independent verification. Prior status retained.",
           "evidence_locator": "printed p171 / PDF173, alphabetical topic index"
+        },
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R29",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "Printed p22 / PDF24, C1:17 and 5/1E offpage",
+          "rationale": "No C1:11/12 speedometer sensor pair or waveform shown."
+        },
+        {
+          "source_page": 24,
+          "source_revision": "TP3904202-P024-R10",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "Printed p24 / PDF26, C1:17 and 5/1E offpage",
+          "rationale": "No C1:11/12 speedometer sensor pair or waveform shown."
         }
       ],
       "thematic_cross_audits": [
@@ -15838,6 +16322,34 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed issue: C1 pin 24 ground. No issue-specific new identification. This index does not provide the outstanding specific wiring, pin assignment, electrical parameters, equipment fitment, physical continuity or independent verification. Prior status retained.",
           "evidence_locator": "printed p171 / PDF173, alphabetical topic index"
+        },
+        {
+          "source_page": 34,
+          "source_revision": "TP3904202-P034-R7",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "Printed p34 / PDF36, 31/2,31/32,31/33 labels",
+          "rationale": "These grounds do not establish the C1:24 ground route; C1:24 absent from this diagram."
+        },
+        {
+          "source_page": 36,
+          "source_revision": "TP3904202-P036-R3",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "Printed p36 / PDF38, 31/2,31/32,31/33 labels",
+          "rationale": "These grounds do not establish the C1:24 ground route; C1:24 absent from this diagram."
+        },
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R29",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "Printed p22 / PDF24, C1:17 and rear return ground",
+          "rationale": "Rear return via C93:4, not evidence of C1:24 ground."
+        },
+        {
+          "source_page": 24,
+          "source_revision": "TP3904202-P024-R10",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "Printed p24 / PDF26, C1:17 and rear return ground",
+          "rationale": "Rear return via C93:4, not evidence of C1:24 ground."
         }
       ],
       "thematic_cross_audits": [
@@ -16566,6 +17078,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed issue: C1 rear heater/window load pins 10,50,51,53. No issue-specific new identification. This index does not provide the outstanding specific wiring, pin assignment, electrical parameters, equipment fitment, physical continuity or independent verification. Prior status retained.",
           "evidence_locator": "printed p171 / PDF173, alphabetical topic index"
+        },
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R29",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "Printed p22 / PDF24, C1:17 pump route",
+          "rationale": "No C1:10/50/51/53 rear heater load path."
+        },
+        {
+          "source_page": 24,
+          "source_revision": "TP3904202-P024-R10",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "Printed p24 / PDF26, C1:17 pump route",
+          "rationale": "No C1:10/50/51/53 rear heater load path."
         }
       ]
     },
@@ -17194,6 +17720,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed issue: C1 multiple functions pins 29,35,36,38,41. No issue-specific new identification. This index does not provide the outstanding specific wiring, pin assignment, electrical parameters, equipment fitment, physical continuity or independent verification. Prior status retained.",
           "evidence_locator": "printed p171 / PDF173, alphabetical topic index"
+        },
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R29",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "Printed p22 / PDF24, C1:17 pump route",
+          "rationale": "No C1:29/35/36/38/41 body/market functions."
+        },
+        {
+          "source_page": 24,
+          "source_revision": "TP3904202-P024-R10",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "Printed p24 / PDF26, C1:17 pump route",
+          "rationale": "No C1:29/35/36/38/41 body/market functions."
         }
       ]
     },
@@ -17815,6 +18355,22 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed issue: Remaining C1 endpoints, voltage and loading. Printed identification: C1 = Connector, 53-pin Instrument panel harness - Door sill harness. This index does not provide the outstanding specific wiring, pin assignment, electrical parameters, equipment fitment, physical continuity or independent verification. Prior status retained.",
           "evidence_locator": "printed p170 / PDF172, index C1"
+        },
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R29",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p22 / PDF24, C1:17 pump route",
+          "rationale": "C1:17 documentary endpoint corroborated; no voltage/loading/other pin verification.",
+          "origin_review_commit": "6c57c55105a922b623c44d9ef8bcf05d3c2637bc"
+        },
+        {
+          "source_page": 24,
+          "source_revision": "TP3904202-P024-R10",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p24 / PDF26, C1:17 pump route",
+          "rationale": "C1:17 documentary endpoint corroborated; no voltage/loading/other pin verification.",
+          "origin_review_commit": "6c57c55105a922b623c44d9ef8bcf05d3c2637bc"
         }
       ]
     },
@@ -18458,6 +19014,38 @@
           "rationale": "Official 53-pin instrument-panel-to-left-wheel-housing harness identity, not a profile map.",
           "evidence_locator": "printed p170 / PDF172, C2",
           "origin_review_commit": "574611f318f390aa11534b9b456efb8b6f696c2e"
+        },
+        {
+          "source_page": 34,
+          "source_revision": "TP3904202-P034-R7",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p34 / PDF36, C2 callouts at supply, cluster and ECU links",
+          "rationale": "Printed C2 cavity labels identify page-local connections, not mating-face view or installed connector profile.",
+          "origin_review_commit": "2612c3ec88d7e5eee16b74c36adadabf0f9c0221"
+        },
+        {
+          "source_page": 36,
+          "source_revision": "TP3904202-P036-R3",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p36 / PDF38, C2 callouts at supply, cluster and ECU links",
+          "rationale": "Printed C2 cavity labels identify page-local connections, not mating-face view or installed connector profile.",
+          "origin_review_commit": "2612c3ec88d7e5eee16b74c36adadabf0f9c0221"
+        },
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R29",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p22 / PDF24, C2 connector and EZK 4/10 paths",
+          "rationale": "LH/EZK profile endpoints drawn; no REX-I merge, actual viewing orientation or fitment established.",
+          "origin_review_commit": "6c57c55105a922b623c44d9ef8bcf05d3c2637bc"
+        },
+        {
+          "source_page": 24,
+          "source_revision": "TP3904202-P024-R10",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p24 / PDF26, C2 connector and EZK 4/10 paths",
+          "rationale": "LH/EZK profile endpoints drawn; no REX-I merge, actual viewing orientation or fitment established.",
+          "origin_review_commit": "6c57c55105a922b623c44d9ef8bcf05d3c2637bc"
         }
       ]
     },
@@ -19182,6 +19770,37 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed issue: C2:10 and C3:7 branch selection. Printed identification: C2 = Connector, 53-pin Instrument panel harness - Left wheel housing harness; C3 = Connector, 53-pin Instrument panel harness - Right wheel housing harness. This index does not provide the outstanding specific wiring, pin assignment, electrical parameters, equipment fitment, physical continuity or independent verification. Prior status retained.",
           "evidence_locator": "printed p170 / PDF172, index C2, C3"
+        },
+        {
+          "source_page": 34,
+          "source_revision": "TP3904202-P034-R7",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "Printed p34 / PDF36, C2:9/27/28 and C3:6",
+          "rationale": "Neither C2:10 nor C3:7 branch selection resolved by this sheet."
+        },
+        {
+          "source_page": 36,
+          "source_revision": "TP3904202-P036-R3",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p36 / PDF38, B+ BN via C2:10 to F1, C2:33 to 2/12:2",
+          "rationale": "Turbo C2:10 branch shown; no C3:7 start branch proof or physical selection.",
+          "origin_review_commit": "2612c3ec88d7e5eee16b74c36adadabf0f9c0221"
+        },
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R29",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p22 / PDF24, C3 and C2 battery/start branches",
+          "rationale": "Engine-variant distinction corroborated; p22 C3:7 is BN supply and p24 C3:7 is P-W start; turbo C2:10 not carried into NA.",
+          "origin_review_commit": "6c57c55105a922b623c44d9ef8bcf05d3c2637bc"
+        },
+        {
+          "source_page": 24,
+          "source_revision": "TP3904202-P024-R10",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p24 / PDF26, C3 and C2 battery/start branches",
+          "rationale": "Engine-variant distinction corroborated; p22 C3:7 is BN supply and p24 C3:7 is P-W start; turbo C2:10 not carried into NA.",
+          "origin_review_commit": "6c57c55105a922b623c44d9ef8bcf05d3c2637bc"
         }
       ],
       "thematic_cross_audits": [
@@ -19818,6 +20437,37 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed issue: EZK C2 pin 9 second BN marking and pin 25 color variants. Printed identification: C2 = Connector, 53-pin Instrument panel harness - Left wheel housing harness. This index does not provide the outstanding specific wiring, pin assignment, electrical parameters, equipment fitment, physical continuity or independent verification. Prior status retained.",
           "evidence_locator": "printed p170 / PDF172, index C2"
+        },
+        {
+          "source_page": 34,
+          "source_revision": "TP3904202-P034-R7",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p34 / PDF36, F1:3 BN via C2:9 to EZK5",
+          "rationale": "NA page shows C2:9 BN, not turbo C2:32; no second BN marking or C2:25 color reconciliation.",
+          "origin_review_commit": "2612c3ec88d7e5eee16b74c36adadabf0f9c0221"
+        },
+        {
+          "source_page": 36,
+          "source_revision": "TP3904202-P036-R3",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "Printed p36 / PDF38, C2:32 BN(BN-W) permanent feed",
+          "rationale": "Turbo path does not settle NA C2:9 second BN marking or diagnostic C2:25 variant."
+        },
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R29",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p22 / PDF24, LH12 diagnostic, C2:25",
+          "rationale": "Diagnostic wire color shown for this variant; EZK C2:9 second BN marking not resolved on this LH sheet.",
+          "origin_review_commit": "6c57c55105a922b623c44d9ef8bcf05d3c2637bc"
+        },
+        {
+          "source_page": 24,
+          "source_revision": "TP3904202-P024-R10",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p24 / PDF26, LH12 C2:25 GN-GR and EZK5 C2:32",
+          "rationale": "Turbo color and B+ path distinct; no NA C2:9 second BN resolution.",
+          "origin_review_commit": "6c57c55105a922b623c44d9ef8bcf05d3c2637bc"
         }
       ]
     },
@@ -20468,6 +21118,36 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed issue: C2 pins 20/21 temperature sensor identity. Printed identification: C2 = Connector, 53-pin Instrument panel harness - Left wheel housing harness. This index does not provide the outstanding specific wiring, pin assignment, electrical parameters, equipment fitment, physical continuity or independent verification. Prior status retained.",
           "evidence_locator": "printed p170 / PDF172, index C2"
+        },
+        {
+          "source_page": 34,
+          "source_revision": "TP3904202-P034-R7",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "Printed p34 / PDF36, 7/16 and C51:7/C54:4",
+          "rationale": "Engine thermistor routes are shown through C51 and C54, not C2:20 or :21; no new evidence for those two C2 cavities."
+        },
+        {
+          "source_page": 36,
+          "source_revision": "TP3904202-P036-R3",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "Printed p36 / PDF38, 7/16 and C51:7/C54:4",
+          "rationale": "Engine thermistor routes are shown through C51 and C54, not C2:20 or :21; no new evidence for those two C2 cavities."
+        },
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R29",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p22 / PDF24, 7/16, C51:7 and C54:4",
+          "rationale": "Dual-element ECT endpoints to EZK2 and LH13 corroborated; C2:20/21 cluster sender not shown.",
+          "origin_review_commit": "6c57c55105a922b623c44d9ef8bcf05d3c2637bc"
+        },
+        {
+          "source_page": 24,
+          "source_revision": "TP3904202-P024-R10",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p24 / PDF26, 7/16, C51:7 and C54:4",
+          "rationale": "Dual-element ECT endpoints to EZK2 and LH13 corroborated; C2:20/21 cluster sender not shown.",
+          "origin_review_commit": "6c57c55105a922b623c44d9ef8bcf05d3c2637bc"
         }
       ],
       "thematic_cross_audits": [
@@ -21139,6 +21819,38 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed issue: C2 starter, generator D+ and power amplifier routes. No issue-specific new identification. This index does not provide the outstanding specific wiring, pin assignment, electrical parameters, equipment fitment, physical continuity or independent verification. Prior status retained.",
           "evidence_locator": "printed p171 / PDF173, alphabetical topic index"
+        },
+        {
+          "source_page": 34,
+          "source_revision": "TP3904202-P034-R7",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p34 / PDF36, C2:27 and 4/15:1",
+          "rationale": "Coil primary negative and cluster branch through C2:27 corroborate the amplifier-related route; no starter or generator D+ terminal conclusion from this panel.",
+          "origin_review_commit": "2612c3ec88d7e5eee16b74c36adadabf0f9c0221"
+        },
+        {
+          "source_page": 36,
+          "source_revision": "TP3904202-P036-R3",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p36 / PDF38, C2:27 and 4/15:1",
+          "rationale": "Coil primary negative and cluster branch through C2:27 corroborate the amplifier-related route; no starter or generator D+ terminal conclusion from this panel.",
+          "origin_review_commit": "2612c3ec88d7e5eee16b74c36adadabf0f9c0221"
+        },
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R29",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p22 / PDF24, C2:24 starter branch, C2:28 ignition branch",
+          "rationale": "Start and ignition endpoints visible; generator D+ and quantitative electrical properties not established.",
+          "origin_review_commit": "6c57c55105a922b623c44d9ef8bcf05d3c2637bc"
+        },
+        {
+          "source_page": 24,
+          "source_revision": "TP3904202-P024-R10",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p24 / PDF26, C2:24 starter branch, C2:28 ignition branch",
+          "rationale": "Start and ignition endpoints visible; generator D+ and quantitative electrical properties not established.",
+          "origin_review_commit": "6c57c55105a922b623c44d9ef8bcf05d3c2637bc"
         }
       ],
       "thematic_cross_audits": [
@@ -21789,6 +22501,38 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed issue: C2 OBD A/B and ICM links. No issue-specific new identification. This index does not provide the outstanding specific wiring, pin assignment, electrical parameters, equipment fitment, physical continuity or independent verification. Prior status retained.",
           "evidence_locator": "printed p171 / PDF173, alphabetical topic index"
+        },
+        {
+          "source_page": 34,
+          "source_revision": "TP3904202-P034-R7",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p34 / PDF36, 17/11:A6 and C2:26,37,29",
+          "rationale": "A6 Y-R reaches EZK1; C2:26/37/29 are intermodule/cluster connections. Not a socket B assignment or measured serial protocol.",
+          "origin_review_commit": "2612c3ec88d7e5eee16b74c36adadabf0f9c0221"
+        },
+        {
+          "source_page": 36,
+          "source_revision": "TP3904202-P036-R3",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p36 / PDF38, 17/11:A6 and C2:26,37,29",
+          "rationale": "A6 Y-R reaches EZK1; C2:26/37/29 are intermodule/cluster connections. Not a socket B assignment or measured serial protocol.",
+          "origin_review_commit": "2612c3ec88d7e5eee16b74c36adadabf0f9c0221"
+        },
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R29",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p22 / PDF24, C2:25,17/11:A2 and C2:26/29/37",
+          "rationale": "LH diagnostic A2 and intermodule links visible; no B socket protocol, installed continuity or physical waveform.",
+          "origin_review_commit": "6c57c55105a922b623c44d9ef8bcf05d3c2637bc"
+        },
+        {
+          "source_page": 24,
+          "source_revision": "TP3904202-P024-R10",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p24 / PDF26, C2:25,17/11:A2 and C2:26/29/37",
+          "rationale": "LH diagnostic A2 and intermodule links visible; no B socket protocol, installed continuity or physical waveform.",
+          "origin_review_commit": "6c57c55105a922b623c44d9ef8bcf05d3c2637bc"
         }
       ],
       "thematic_cross_audits": [
@@ -22432,6 +23176,36 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed issue: C2 pins 32/33 turbo/other branch and fitted options. Printed identification: C2 = Connector, 53-pin Instrument panel harness - Left wheel housing harness. This index does not provide the outstanding specific wiring, pin assignment, electrical parameters, equipment fitment, physical continuity or independent verification. Prior status retained.",
           "evidence_locator": "printed p170 / PDF172, index C2"
+        },
+        {
+          "source_page": 34,
+          "source_revision": "TP3904202-P034-R7",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "Printed p34 / PDF36, F1:3 C2:9, coil15 C3:6",
+          "rationale": "NA power path does not show turbo C2:32/33 or prove installed option selection."
+        },
+        {
+          "source_page": 36,
+          "source_revision": "TP3904202-P036-R3",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p36 / PDF38, F1:3 C2:32 to EZK5; 2/13:6 C2:33 to 2/12:2",
+          "rationale": "Two distinct turbo branches visible; actual fitted market option remains unverified.",
+          "origin_review_commit": "2612c3ec88d7e5eee16b74c36adadabf0f9c0221"
+        },
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R29",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "Printed p22 / PDF24, C2 connector callouts",
+          "rationale": "No turbo-specific C2:32/33 path on this NA sheet."
+        },
+        {
+          "source_page": 24,
+          "source_revision": "TP3904202-P024-R10",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p24 / PDF26, C2:32 BN(BN-W) EZK5, C2:33 BL-Y 2/12:2",
+          "rationale": "Turbo-specific paths visible; alternate color and fitted hardware unresolved.",
+          "origin_review_commit": "6c57c55105a922b623c44d9ef8bcf05d3c2637bc"
         }
       ]
     },
@@ -23053,6 +23827,34 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed issue: C2 viewing side and installed continuity. Printed identification: C2 = Connector, 53-pin Instrument panel harness - Left wheel housing harness. This index does not provide the outstanding specific wiring, pin assignment, electrical parameters, equipment fitment, physical continuity or independent verification. Prior status retained.",
           "evidence_locator": "printed p170 / PDF172, index C2"
+        },
+        {
+          "source_page": 34,
+          "source_revision": "TP3904202-P034-R7",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "Printed p34 / PDF36, C2 cavity callouts",
+          "rationale": "Circuit symbols supply no connector viewing-side or installed continuity evidence."
+        },
+        {
+          "source_page": 36,
+          "source_revision": "TP3904202-P036-R3",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "Printed p36 / PDF38, C2 cavity callouts",
+          "rationale": "Circuit symbols supply no connector viewing-side or installed continuity evidence."
+        },
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R29",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "Printed p22 / PDF24, C2 connector callouts",
+          "rationale": "No actual viewing side, cavity population or continuity proof."
+        },
+        {
+          "source_page": 24,
+          "source_revision": "TP3904202-P024-R10",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "Printed p24 / PDF26, C2 connector callouts",
+          "rationale": "No actual viewing side, cavity population or continuity proof."
         }
       ]
     },
@@ -23585,6 +24387,37 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed issue: C3:7 and C3:9 apparent RSR terminal 2 overlap; identify target topology. Printed identification: C3 = Connector, 53-pin Instrument panel harness - Right wheel housing harness. This index does not provide the outstanding specific wiring, pin assignment, electrical parameters, equipment fitment, physical continuity or independent verification. Prior status retained.",
           "evidence_locator": "printed p170 / PDF172, index C3"
+        },
+        {
+          "source_page": 34,
+          "source_revision": "TP3904202-P034-R7",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "Printed p34 / PDF36, C3:6 coil15, C3:18/19/11 intermodule",
+          "rationale": "No C3:7/C3:9 RSR terminal overlap route in this ignition sheet."
+        },
+        {
+          "source_page": 36,
+          "source_revision": "TP3904202-P036-R3",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p36 / PDF38, C2:33 BL-Y to 2/12:2 from 2/13:6",
+          "rationale": "Turbo-specific RSR coil feed is shown, not C3:7 or C3:9 target overlap resolution.",
+          "origin_review_commit": "2612c3ec88d7e5eee16b74c36adadabf0f9c0221"
+        },
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R29",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p22 / PDF24, C3:7, C3:9, 2/12, LH9",
+          "rationale": "NA C3:7 BN battery/F1 branch separate from C3:9 BL-Y switched fuel relay and LH9. No short or physical continuity inferred.",
+          "origin_review_commit": "6c57c55105a922b623c44d9ef8bcf05d3c2637bc"
+        },
+        {
+          "source_page": 24,
+          "source_revision": "TP3904202-P024-R10",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p24 / PDF26, C3:7 start, C3:9 LH9, C2:10 B+",
+          "rationale": "Turbo C3:7 P-W start and C3:9 BL-Y relay output are different from NA C3:7 BN feed. No physical continuity proof.",
+          "origin_review_commit": "6c57c55105a922b623c44d9ef8bcf05d3c2637bc"
         }
       ],
       "thematic_cross_audits": [
@@ -24124,6 +24957,37 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed issue: C3:6 and C3:24 LH12 diagnostic path vs coil15; C3:5/7 LH30 engine variant. No issue-specific new identification. This index does not provide the outstanding specific wiring, pin assignment, electrical parameters, equipment fitment, physical continuity or independent verification. Prior status retained.",
           "evidence_locator": "printed p171 / PDF173, alphabetical topic index"
+        },
+        {
+          "source_page": 34,
+          "source_revision": "TP3904202-P034-R7",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p34 / PDF36, 15R R via C3:6 then BL to coil15",
+          "rationale": "NA C3:6 is coil feed here, not an LH diagnostic pin; no new LH12 or LH30 connection printed.",
+          "origin_review_commit": "2612c3ec88d7e5eee16b74c36adadabf0f9c0221"
+        },
+        {
+          "source_page": 36,
+          "source_revision": "TP3904202-P036-R3",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "Printed p36 / PDF38, C3:22 LH21 and C3:18/19/11",
+          "rationale": "No LH12 or LH30 route or NA C3:6 coil route in turbo ignition sheet."
+        },
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R29",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p22 / PDF24, C3:24 LH12, C3:5 LH30, C2:25 A2",
+          "rationale": "NA diagnostic and start routes corroborated; turbo variant kept separate.",
+          "origin_review_commit": "6c57c55105a922b623c44d9ef8bcf05d3c2637bc"
+        },
+        {
+          "source_page": 24,
+          "source_revision": "TP3904202-P024-R10",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p24 / PDF26, C3:6 LH12, C3:7 LH30",
+          "rationale": "Turbo diagnostic via C2:25 and start via C2:24 / switch50 distinct from NA C3:24/5. No physical inference.",
+          "origin_review_commit": "6c57c55105a922b623c44d9ef8bcf05d3c2637bc"
         }
       ],
       "thematic_cross_audits": [
@@ -24673,6 +25537,36 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed issue: C3 pins 12 and 30 multiple wire color labels; national/engine conditions at 15/17. Printed identification: C3 = Connector, 53-pin Instrument panel harness - Right wheel housing harness. This index does not provide the outstanding specific wiring, pin assignment, electrical parameters, equipment fitment, physical continuity or independent verification. Prior status retained.",
           "evidence_locator": "printed p170 / PDF172, index C3"
+        },
+        {
+          "source_page": 34,
+          "source_revision": "TP3904202-P034-R7",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "Printed p34 / PDF36, C3 intermodule and power callouts",
+          "rationale": "No C3:12/:30 color or C3:15/:17 national-condition resolution in this ignition panel."
+        },
+        {
+          "source_page": 36,
+          "source_revision": "TP3904202-P036-R3",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "Printed p36 / PDF38, C3 intermodule and power callouts",
+          "rationale": "No C3:12/:30 color or C3:15/:17 national-condition resolution in this ignition panel."
+        },
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R29",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p22 / PDF24, C3:12 W LH4 and C3:5 P-W LH30",
+          "rationale": "These printed segments corroborated; other color/market alternatives and C3:30 not resolved.",
+          "origin_review_commit": "6c57c55105a922b623c44d9ef8bcf05d3c2637bc"
+        },
+        {
+          "source_page": 24,
+          "source_revision": "TP3904202-P024-R10",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p24 / PDF26, C3:12 W LH4 and C3:7 P-W LH30",
+          "rationale": "Printed segments corroborated; no C3:30 or other market condition resolution.",
+          "origin_review_commit": "6c57c55105a922b623c44d9ef8bcf05d3c2637bc"
         }
       ]
     },
@@ -25188,6 +26082,34 @@
           "rationale": "Official 53-pin instrument-panel-to-right-wheel-housing harness identity; no orientation or safe electrical limits.",
           "evidence_locator": "printed p170 / PDF172, C3",
           "origin_review_commit": "574611f318f390aa11534b9b456efb8b6f696c2e"
+        },
+        {
+          "source_page": 34,
+          "source_revision": "TP3904202-P034-R7",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "Printed p34 / PDF36, C3 callouts",
+          "rationale": "No mating face, actual continuity or safe electrical limits from this diagram."
+        },
+        {
+          "source_page": 36,
+          "source_revision": "TP3904202-P036-R3",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "Printed p36 / PDF38, C3 callouts",
+          "rationale": "No mating face, actual continuity or safe electrical limits from this diagram."
+        },
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R29",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "Printed p22 / PDF24, C3 connectors",
+          "rationale": "No physical orientation, fitted continuity or safe electrical limit provided."
+        },
+        {
+          "source_page": 24,
+          "source_revision": "TP3904202-P024-R10",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "Printed p24 / PDF26, C3 connectors",
+          "rationale": "No physical orientation, fitted continuity or safe electrical limit provided."
         }
       ]
     },
@@ -25757,6 +26679,36 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed issue: C3 LH endpoints, IAC, MAF and HO2S heater shared context. Printed identification: C3 = Connector, 53-pin Instrument panel harness - Right wheel housing harness. This index does not provide the outstanding specific wiring, pin assignment, electrical parameters, equipment fitment, physical continuity or independent verification. Prior status retained.",
           "evidence_locator": "printed p170 / PDF172, index C3"
+        },
+        {
+          "source_page": 34,
+          "source_revision": "TP3904202-P034-R7",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "Printed p34 / PDF36, C3:18/19/11 and C3:6",
+          "rationale": "Ignition paths do not add IAC, MAF or oxygen-heater endpoint evidence."
+        },
+        {
+          "source_page": 36,
+          "source_revision": "TP3904202-P036-R3",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "Printed p36 / PDF38, C3:22 relay coil and C3:18/19/11",
+          "rationale": "No IAC/MAF/HO2S heater endpoints drawn on ignition sheet."
+        },
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R29",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p22 / PDF24, C3:8, C300:1, 7/17, 8/5",
+          "rationale": "Heater power path plus MAF/IAC context drawn; no electrical limits or measured behavior.",
+          "origin_review_commit": "6c57c55105a922b623c44d9ef8bcf05d3c2637bc"
+        },
+        {
+          "source_page": 24,
+          "source_revision": "TP3904202-P024-R10",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p24 / PDF26, 2/13:5, C3:8, C300:1, 7/17, C54:3",
+          "rationale": "Heater branch before F11; IAC supply C54:3 and MAF5 via LH9 bus. No measured behavior.",
+          "origin_review_commit": "6c57c55105a922b623c44d9ef8bcf05d3c2637bc"
         }
       ]
     },
@@ -26018,6 +26970,38 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed issue: C51 ECT :1/:8 versus fuel/ignition :7; sensor identity and endpoints. Printed identification: C51 = Connector, 8-pin Left wheel housing harness - Engine harness. This index does not provide the outstanding specific wiring, pin assignment, electrical parameters, equipment fitment, physical continuity or independent verification. Prior status retained.",
           "evidence_locator": "printed p170 / PDF172, index C51"
+        },
+        {
+          "source_page": 34,
+          "source_revision": "TP3904202-P034-R7",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p34 / PDF36, 7/16 upper GR-W to C54:4 and lower R-SB to C51:7",
+          "rationale": "Dual engine-management element paths are distinct from the ordinary cluster sender reference; no characteristic curve.",
+          "origin_review_commit": "2612c3ec88d7e5eee16b74c36adadabf0f9c0221"
+        },
+        {
+          "source_page": 36,
+          "source_revision": "TP3904202-P036-R3",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p36 / PDF38, 7/16 upper GR-W to C54:4 and lower R-SB to C51:7",
+          "rationale": "Dual engine-management element paths are distinct from the ordinary cluster sender reference; no characteristic curve.",
+          "origin_review_commit": "2612c3ec88d7e5eee16b74c36adadabf0f9c0221"
+        },
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R29",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p22 / PDF24, 7/16:1/2, C51:7, C54:4",
+          "rationale": "Engine-management dual-element sensor separate endpoints LH13/EZK2; ordinary cluster sender not represented.",
+          "origin_review_commit": "6c57c55105a922b623c44d9ef8bcf05d3c2637bc"
+        },
+        {
+          "source_page": 24,
+          "source_revision": "TP3904202-P024-R10",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p24 / PDF26, 7/16:1/2, C51:7, C54:4",
+          "rationale": "Engine-management dual-element sensor separate endpoints LH13/EZK2; ordinary cluster sender not represented.",
+          "origin_review_commit": "6c57c55105a922b623c44d9ef8bcf05d3c2637bc"
         }
       ],
       "thematic_cross_audits": [
@@ -27177,6 +28161,38 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed issue: C51 EZK20 ground and C132 amplifier/knock sensor ground/shield distinctions. No issue-specific new identification. This index does not provide the outstanding specific wiring, pin assignment, electrical parameters, equipment fitment, physical continuity or independent verification. Prior status retained.",
           "evidence_locator": "printed p171 / PDF173, alphabetical topic index"
+        },
+        {
+          "source_page": 34,
+          "source_revision": "TP3904202-P034-R7",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p34 / PDF36, EZK20, C51:3, 31/33; 4/15:2 C132:2 31/32; 7/24 C132:6/7",
+          "rationale": "Ground, sensor return and screen depictions must not be collapsed into a single physical node.",
+          "origin_review_commit": "2612c3ec88d7e5eee16b74c36adadabf0f9c0221"
+        },
+        {
+          "source_page": 36,
+          "source_revision": "TP3904202-P036-R3",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p36 / PDF38, EZK20, C51:3, 31/33; 4/15:2 C132:2 31/32; 7/24 C132:6/7",
+          "rationale": "Ground, sensor return and screen depictions must not be collapsed into a single physical node.",
+          "origin_review_commit": "2612c3ec88d7e5eee16b74c36adadabf0f9c0221"
+        },
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R29",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p22 / PDF24, C132:4, C55 grounds, C300 screen",
+          "rationale": "NA MAF ground and O2 screen paths visible; EZK20, amplifier and knock paths require ignition sheets, no ground aliases inferred.",
+          "origin_review_commit": "6c57c55105a922b623c44d9ef8bcf05d3c2637bc"
+        },
+        {
+          "source_page": 24,
+          "source_revision": "TP3904202-P024-R10",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p24 / PDF26, C55:5 MAF ground; C300 screen; C132:5 coil supply",
+          "rationale": "Turbo MAF ground C55:5, not NA C132:4; C132:5 coil supply distinct from ground. EZK20/knock details not shown.",
+          "origin_review_commit": "6c57c55105a922b623c44d9ef8bcf05d3c2637bc"
         }
       ]
     },
@@ -27280,6 +28296,36 @@
           "rationale": "Both listed 8-pin nominal in index; p14 selected 6/4 labels retained as conflict or population distinction, not resolved.",
           "evidence_locator": "printed p170 / PDF172, C50,C55",
           "origin_review_commit": "574611f318f390aa11534b9b456efb8b6f696c2e"
+        },
+        {
+          "source_page": 34,
+          "source_revision": "TP3904202-P034-R7",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "Printed p34 / PDF36, C55:2 and C50:7 yellow intermodule path",
+          "rationale": "This route does not identify the C55 housing cavity count or settle p14 versus p17 discrepancy."
+        },
+        {
+          "source_page": 36,
+          "source_revision": "TP3904202-P036-R3",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "Printed p36 / PDF38, C55:2 and C50:7 yellow intermodule path",
+          "rationale": "This route does not identify the C55 housing cavity count or settle p14 versus p17 discrepancy."
+        },
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R29",
+          "outcome": "CONFLICT",
+          "evidence_locator": "Printed p22 / PDF24, C50:6, C55:3/5/6/7/8",
+          "rationale": "Connector numbering evidence does not reconcile p14 four-pin C55 annotation with other C55 cavities; retain conflict.",
+          "origin_review_commit": "6c57c55105a922b623c44d9ef8bcf05d3c2637bc"
+        },
+        {
+          "source_page": 24,
+          "source_revision": "TP3904202-P024-R10",
+          "outcome": "CONFLICT",
+          "evidence_locator": "Printed p24 / PDF26, C50:1–4/7, C55:2/3/5/7/8",
+          "rationale": "Multiple numbered C55 cavities visible; p14 four-pin profile conflict remains unresolved.",
+          "origin_review_commit": "6c57c55105a922b623c44d9ef8bcf05d3c2637bc"
         }
       ],
       "thematic_cross_audits": [
@@ -27437,6 +28483,37 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed issue: C132 EGR row 3/4 condition ambiguity and FD/California fitment. No issue-specific new identification. This index does not provide the outstanding specific wiring, pin assignment, electrical parameters, equipment fitment, physical continuity or independent verification. Prior status retained.",
           "evidence_locator": "printed p171 / PDF173, alphabetical topic index"
+        },
+        {
+          "source_page": 34,
+          "source_revision": "TP3904202-P034-R7",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p34 / PDF36, B230FD dashed 8/17, C132:3 and 7/37 region",
+          "rationale": "C132:3 is EGR sensor branch in explicitly FD-labeled option; not proof of California/other market fitment.",
+          "origin_review_commit": "2612c3ec88d7e5eee16b74c36adadabf0f9c0221"
+        },
+        {
+          "source_page": 36,
+          "source_revision": "TP3904202-P036-R3",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p36 / PDF38, Dashed EGR 8/17 and 7/37 via C132:3",
+          "rationale": "C132:3 EGR sensor path depicted with no market qualifier on this panel; exact fitted option unresolved.",
+          "origin_review_commit": "2612c3ec88d7e5eee16b74c36adadabf0f9c0221"
+        },
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R29",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p22 / PDF24, C132:4 MAF and C132:8 FD dashed branch",
+          "rationale": "Printed NA MAF and FD-only branch; no physical EGR row selection or market fitment established.",
+          "origin_review_commit": "6c57c55105a922b623c44d9ef8bcf05d3c2637bc"
+        },
+        {
+          "source_page": 24,
+          "source_revision": "TP3904202-P024-R10",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "Printed p24 / PDF26, C132:5 coil supply",
+          "rationale": "No C132 EGR row3/4 assignment or FD/California fitment on this sheet."
         }
       ]
     },
@@ -27550,6 +28627,37 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed issue: C50 NA C137 mapping vs turbo injector routes, C132 NA MAF vs turbo coil15. Printed identification: C50 = Connector, 8-pin Left wheel housing harness - Engine harness; C132 = Connector, 8-pin Left wheel housing harness - Engine harness; C137 = Connector, 4-pin Right wheel housing harness - Engine harness. This index does not provide the outstanding specific wiring, pin assignment, electrical parameters, equipment fitment, physical continuity or independent verification. Prior status retained.",
           "evidence_locator": "printed p170 / PDF172, index C50, C132, C137"
+        },
+        {
+          "source_page": 34,
+          "source_revision": "TP3904202-P034-R7",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "Printed p34 / PDF36, C132:1 coil negative, C132:2 ground, C50:7 intermodule",
+          "rationale": "No C137 MAF or turbo injector branch; cannot resolve NA MAF C132:4/:5 conflict here."
+        },
+        {
+          "source_page": 36,
+          "source_revision": "TP3904202-P036-R3",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p36 / PDF38, 2/12 output BL via C132:5 to 20/1:15",
+          "rationale": "Turbo C132:5 coil supply corroborated, not NA MAF1 route or actual connector fitment.",
+          "origin_review_commit": "2612c3ec88d7e5eee16b74c36adadabf0f9c0221"
+        },
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R29",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p22 / PDF24, 7/17 C50/C137, C132:4",
+          "rationale": "NA MAF2–5 via C50/C137; MAF1 C132:4, turbo supply paths not merged. Actual connector fitment unresolved.",
+          "origin_review_commit": "6c57c55105a922b623c44d9ef8bcf05d3c2637bc"
+        },
+        {
+          "source_page": 24,
+          "source_revision": "TP3904202-P024-R10",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p24 / PDF26, 20/15 outputs via C50:1–4, C132:5 coil supply",
+          "rationale": "Turbo C50 injector routes and C132 coil supply distinct from NA MAF; physical pin map remains open.",
+          "origin_review_commit": "6c57c55105a922b623c44d9ef8bcf05d3c2637bc"
         }
       ]
     },
@@ -27786,6 +28894,34 @@
           "rationale": "Nominal connector sizes and harness boundaries only, no physical orientation/continuity.",
           "evidence_locator": "printed p170 / PDF172, C50,C51,C54,C55,C132,C137",
           "origin_review_commit": "574611f318f390aa11534b9b456efb8b6f696c2e"
+        },
+        {
+          "source_page": 34,
+          "source_revision": "TP3904202-P034-R7",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "Printed p34 / PDF36, C50, C51, C132 callouts",
+          "rationale": "No housing view, installed continuity or measured levels."
+        },
+        {
+          "source_page": 36,
+          "source_revision": "TP3904202-P036-R3",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "Printed p36 / PDF38, C50, C51, C132 callouts",
+          "rationale": "No housing view, installed continuity or measured levels."
+        },
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R29",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "Printed p22 / PDF24, C50/C51/C132 connectors",
+          "rationale": "No mating orientation, electrical limits or physical continuity."
+        },
+        {
+          "source_page": 24,
+          "source_revision": "TP3904202-P024-R10",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "Printed p24 / PDF26, C50/C51/C132 connectors",
+          "rationale": "No mating orientation, electrical limits or physical continuity."
         }
       ]
     },
@@ -27922,6 +29058,36 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed issue: Turbo C54/55 IAC, TPS and high-power accessory paths. Printed identification: C54 = Connector, 8-pin Right wheel housing harness - Engine harness; C55 = Connector, 8-pin Right wheel housing harness - Engine harness. This index does not provide the outstanding specific wiring, pin assignment, electrical parameters, equipment fitment, physical continuity or independent verification. Prior status retained.",
           "evidence_locator": "printed p170 / PDF172, index C54, C55"
+        },
+        {
+          "source_page": 34,
+          "source_revision": "TP3904202-P034-R7",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "Printed p34 / PDF36, NA 3/50 three wires and C54/C55 intermodule/ECT",
+          "rationale": "Not the turbo high-output accessory sheet; no additional turbo-specific C54/55 evidence."
+        },
+        {
+          "source_page": 36,
+          "source_revision": "TP3904202-P036-R3",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p36 / PDF38, C54:8 TPS idle OR; C54:4 ECT; C55:2 yellow link",
+          "rationale": "Turbo TPS idle path shown; no IAC or high-output accessory implementation on this ignition panel.",
+          "origin_review_commit": "2612c3ec88d7e5eee16b74c36adadabf0f9c0221"
+        },
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R29",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "Printed p22 / PDF24, NA heading and C54/C55",
+          "rationale": "No turbo-specific IAC/TPS/high-output route proof on NA sheet."
+        },
+        {
+          "source_page": 24,
+          "source_revision": "TP3904202-P024-R10",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p24 / PDF26, C54:1/3/4/6/7/8; C55:2/3/5/7/8",
+          "rationale": "Turbo IAC/TPS routes and dashed high-output accessory C55:3/C54:7 visible; fitted option and current unverified.",
+          "origin_review_commit": "6c57c55105a922b623c44d9ef8bcf05d3c2637bc"
         }
       ]
     },
@@ -28060,6 +29226,21 @@
           "rationale": "Official 3-pin or 1-pin connector; supports distinct profile candidates, no pin route or fan control state.",
           "evidence_locator": "printed p170 / PDF172, C154",
           "origin_review_commit": "574611f318f390aa11534b9b456efb8b6f696c2e"
+        },
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R29",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "Printed p22 / PDF24, NA C154 branch",
+          "rationale": "NA depiction does not establish turbo-specific equipment fitment or path."
+        },
+        {
+          "source_page": 24,
+          "source_revision": "TP3904202-P024-R10",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p24 / PDF26, C154:1/2/3, 2/11B and pressure switches",
+          "rationale": "Turbo low/high and A/C pressure branches corroborated; actual switch states, fitment and loading unverified.",
+          "origin_review_commit": "6c57c55105a922b623c44d9ef8bcf05d3c2637bc"
         }
       ],
       "thematic_cross_audits": [
@@ -28199,6 +29380,36 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed issue: NA C54/C55/C137 endpoint paths and C55:3/4 optional configurations. Printed identification: C54 = Connector, 8-pin Right wheel housing harness - Engine harness; C55 = Connector, 8-pin Right wheel housing harness - Engine harness; C137 = Connector, 4-pin Right wheel housing harness - Engine harness. This index does not provide the outstanding specific wiring, pin assignment, electrical parameters, equipment fitment, physical continuity or independent verification. Prior status retained.",
           "evidence_locator": "printed p170 / PDF172, index C54, C55, C137"
+        },
+        {
+          "source_page": 34,
+          "source_revision": "TP3904202-P034-R7",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p34 / PDF36, C54:4 ECT, C54:8 TPS, C55:2/C50:7 yellow path",
+          "rationale": "NA diagram corroborates these document endpoints only; C55:3/4 option and C137 mapping not established here.",
+          "origin_review_commit": "2612c3ec88d7e5eee16b74c36adadabf0f9c0221"
+        },
+        {
+          "source_page": 36,
+          "source_revision": "TP3904202-P036-R3",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "Printed p36 / PDF38, Turbo C54:4/8 and C55:2",
+          "rationale": "Turbo sheet not evidence of NA C137 mapping or optional C55:3/4 fitment."
+        },
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R29",
+          "outcome": "CONFLICT",
+          "evidence_locator": "Printed p22 / PDF24, C54, C55, C137; IAC supply and FD option",
+          "rationale": "NA C54:1/4/6/7/8 and C55:2/3/4, C137 corroborated. IAC supply shared with injector supply without C54:3 in path; existing conflict retained.",
+          "origin_review_commit": "6c57c55105a922b623c44d9ef8bcf05d3c2637bc"
+        },
+        {
+          "source_page": 24,
+          "source_revision": "TP3904202-P024-R10",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "Printed p24 / PDF26, turbo heading and C54/C55",
+          "rationale": "Turbo profile not new evidence resolving NA C54/C55/C137 conflicts."
         }
       ]
     },
@@ -28340,6 +29551,21 @@
           "rationale": "Official 3-pin or 1-pin connector; no pin allocation or actual fan states.",
           "evidence_locator": "printed p170 / PDF172, C154",
           "origin_review_commit": "574611f318f390aa11534b9b456efb8b6f696c2e"
+        },
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R29",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p22 / PDF24, C154:1/2/3 and 7/38,7/40,7/41",
+          "rationale": "NA low/high fan and A/C branches corroborated; no actual switch state or command polarity.",
+          "origin_review_commit": "6c57c55105a922b623c44d9ef8bcf05d3c2637bc"
+        },
+        {
+          "source_page": 24,
+          "source_revision": "TP3904202-P024-R10",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "Printed p24 / PDF26, turbo C154 paths",
+          "rationale": "Turbo comparison alone does not establish NA actual operating states or fitment."
         }
       ],
       "thematic_cross_audits": [
@@ -28487,6 +29713,34 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed issue: Connector orientation, fitted options and physical continuity. Printed identification: C54 = Connector, 8-pin Right wheel housing harness - Engine harness; C55 = Connector, 8-pin Right wheel housing harness - Engine harness; C137 = Connector, 4-pin Right wheel housing harness - Engine harness; C154 = Connector, 3-pin or 1-pin Right wheel housing harness - engine cooling fan harness. This index does not provide the outstanding specific wiring, pin assignment, electrical parameters, equipment fitment, physical continuity or independent verification. Prior status retained.",
           "evidence_locator": "printed p170 / PDF172, index C54, C55, C137, C154"
+        },
+        {
+          "source_page": 34,
+          "source_revision": "TP3904202-P034-R7",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "Printed p34 / PDF36, C54/C55 diagram callouts",
+          "rationale": "No installed connector orientation, option or continuity verification."
+        },
+        {
+          "source_page": 36,
+          "source_revision": "TP3904202-P036-R3",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "Printed p36 / PDF38, C54/C55 diagram callouts",
+          "rationale": "No installed connector orientation, option or continuity verification."
+        },
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R29",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "Printed p22 / PDF24, C54/55/C137/C154 callouts",
+          "rationale": "No physical orientation, fitted options or continuity."
+        },
+        {
+          "source_page": 24,
+          "source_revision": "TP3904202-P024-R10",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "Printed p24 / PDF26, C54/55/C137/C154 callouts",
+          "rationale": "No physical orientation, fitted options or continuity."
         }
       ]
     },
@@ -29528,6 +30782,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed issue: C22 estate pin6 ground and four tailgate loads. Printed identification: C22 = Connector, at tailgate, 6-pin (5-door). This index does not provide the outstanding specific wiring, pin assignment, electrical parameters, equipment fitment, physical continuity or independent verification. Prior status retained.",
           "evidence_locator": "printed p170 / PDF172, index C22"
+        },
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R29",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "Printed p22 / PDF24, body/ground callouts",
+          "rationale": "No C22:6 estate tailgate loads shown."
         }
       ]
     },
@@ -30001,6 +31262,38 @@
           "rationale": "Official right and left front wing ground identity, no RSR/fan/ABS variant resolved.",
           "evidence_locator": "printed p170 / PDF172, 31/1,31/2",
           "origin_review_commit": "574611f318f390aa11534b9b456efb8b6f696c2e"
+        },
+        {
+          "source_page": 34,
+          "source_revision": "TP3904202-P034-R7",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p34 / PDF36, 17/11:A8 SB to 31/2",
+          "rationale": "Diagnostic socket ground is explicitly drawn; no physical grounding impedance or other option-ground equivalence established.",
+          "origin_review_commit": "2612c3ec88d7e5eee16b74c36adadabf0f9c0221"
+        },
+        {
+          "source_page": 36,
+          "source_revision": "TP3904202-P036-R3",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p36 / PDF38, 17/11:A8 SB to 31/2",
+          "rationale": "Diagnostic socket ground is explicitly drawn; no physical grounding impedance or other option-ground equivalence established.",
+          "origin_review_commit": "2612c3ec88d7e5eee16b74c36adadabf0f9c0221"
+        },
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R29",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p22 / PDF24, 31/1 oxygen heater and 31/2 diagnostic ground",
+          "rationale": "Page-specific ground allocation visible; no blanket RSR/fan/ABS ground alias or physical measurement.",
+          "origin_review_commit": "6c57c55105a922b623c44d9ef8bcf05d3c2637bc"
+        },
+        {
+          "source_page": 24,
+          "source_revision": "TP3904202-P024-R10",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p24 / PDF26, 31/1 heater/PTC,31/2 relay and diagnostic returns",
+          "rationale": "Turbo-specific ground paths drawn; no common physical conductor or measured behavior inferred.",
+          "origin_review_commit": "6c57c55105a922b623c44d9ef8bcf05d3c2637bc"
         }
       ]
     },
@@ -30617,6 +31910,22 @@
           "rationale": "Left/right tail light and load-area grounds distinguished; no body-fitment path.",
           "evidence_locator": "printed p170 / PDF172, 31/11,31/12,31/13",
           "origin_review_commit": "574611f318f390aa11534b9b456efb8b6f696c2e"
+        },
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R29",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p22 / PDF24, 6/33 return, C93:4, 31/11 or 31/13",
+          "rationale": "Rear ground alternatives printed; installed body variant and physical current unverified.",
+          "origin_review_commit": "6c57c55105a922b623c44d9ef8bcf05d3c2637bc"
+        },
+        {
+          "source_page": 24,
+          "source_revision": "TP3904202-P024-R10",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p24 / PDF26, 6/33 return, C93:4, 31/11 or 31/13",
+          "rationale": "Rear ground alternatives printed; installed body variant and physical current unverified.",
+          "origin_review_commit": "6c57c55105a922b623c44d9ef8bcf05d3c2637bc"
         }
       ]
     },
@@ -31620,6 +32929,22 @@
           "rationale": "Official right A-post ground; no common conductor assumption.",
           "evidence_locator": "printed p170 / PDF172, 31/10",
           "origin_review_commit": "574611f318f390aa11534b9b456efb8b6f696c2e"
+        },
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R29",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p22 / PDF24, 6/31 return C102:1,31/31,31/10",
+          "rationale": "Main pump return via labeled ground paths; no assumption of shared physical conductor for other loads.",
+          "origin_review_commit": "6c57c55105a922b623c44d9ef8bcf05d3c2637bc"
+        },
+        {
+          "source_page": 24,
+          "source_revision": "TP3904202-P024-R10",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p24 / PDF26, 6/31 return C102:1,31/31,31/10",
+          "rationale": "Main pump return via labeled ground paths; no assumption of shared physical conductor for other loads.",
+          "origin_review_commit": "6c57c55105a922b623c44d9ef8bcf05d3c2637bc"
         }
       ]
     },
@@ -32222,6 +33547,22 @@
           "rationale": "Load-area ground named; no primer pump fitment.",
           "evidence_locator": "printed p170 / PDF172, 31/13",
           "origin_review_commit": "574611f318f390aa11534b9b456efb8b6f696c2e"
+        },
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R29",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p22 / PDF24, 6/33 return C93:4,31/11 or 31/13",
+          "rationale": "Rear pump ground body alternative shown; fitted body mapping not confirmed.",
+          "origin_review_commit": "6c57c55105a922b623c44d9ef8bcf05d3c2637bc"
+        },
+        {
+          "source_page": 24,
+          "source_revision": "TP3904202-P024-R10",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p24 / PDF26, 6/33 return C93:4,31/11 or 31/13",
+          "rationale": "Rear pump ground body alternative shown; fitted body mapping not confirmed.",
+          "origin_review_commit": "6c57c55105a922b623c44d9ef8bcf05d3c2637bc"
         }
       ]
     },
@@ -32397,6 +33738,21 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed issue: Independent exhaustive visual segment inventory and canonical executable edge model; p22 R0 is functional chains only. Relevant official name(s): 4/23 = Control module LH-jetronic 2.4 (MFI) system. Index supplies nomenclature only, not new evidence for outstanding circuit, terminal, electrical, fitted hardware, safety or validation requirement. Previous status retained.",
           "evidence_locator": "printed p168 / PDF170, index 4/23"
+        },
+        {
+          "source_page": 34,
+          "source_revision": "TP3904202-P034-R7",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "Printed p34 / PDF36, Whole p34 ignition drawing",
+          "rationale": "Related ignition endpoints do not establish independent exhaustive p22 segment coverage or executable topology."
+        },
+        {
+          "source_page": 24,
+          "source_revision": "TP3904202-P024-R10",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p24 / PDF26, entire page; T01–T09",
+          "rationale": "Functional chains and targeted corrections recorded. No independent exhaustive edge inventory or runtime netlist closure.",
+          "origin_review_commit": "6c57c55105a922b623c44d9ef8bcf05d3c2637bc"
         }
       ]
     },
@@ -32456,6 +33812,14 @@
           "rationale": "Official 4-pin firewall HO2S connector; no individual signal/heater mapping.",
           "evidence_locator": "printed p170 / PDF172, C300",
           "origin_review_commit": "574611f318f390aa11534b9b456efb8b6f696c2e"
+        },
+        {
+          "source_page": 24,
+          "source_revision": "TP3904202-P024-R10",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p24 / PDF26, 7/15 C300:1/2/4 and BN screen toward LH5",
+          "rationale": "P/W, SB/W, GN/SB mapping, separate screen and pre-F11 supply corroborated for turbo comparison. Installed termination/continuity and NA physical variation open.",
+          "origin_review_commit": "6c57c55105a922b623c44d9ef8bcf05d3c2637bc"
         }
       ],
       "thematic_cross_audits": [
@@ -32525,6 +33889,14 @@
           "rationale": "Bridge 1/2 and two-pin attached connectors explicitly distinguished; no bridge state.",
           "evidence_locator": "printed p170 / PDF172, 18/1,18/2,C105,C123",
           "origin_review_commit": "574611f318f390aa11534b9b456efb8b6f696c2e"
+        },
+        {
+          "source_page": 24,
+          "source_revision": "TP3904202-P024-R10",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p24 / PDF26, C105 18/1, C123 18/2 and LH19/29/5",
+          "rationale": "Turbo documentary bridge leads visible; different LH5/C55:8 branch from NA, actual closure and configuration states unresolved.",
+          "origin_review_commit": "6c57c55105a922b623c44d9ef8bcf05d3c2637bc"
         }
       ]
     },
@@ -32764,6 +34136,30 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed issue: F12/F13 ignition supply and F11 numbered terminals; main and primer pump separation. Relevant official name(s): 2/23 = Relay, fuel injection. Index supplies nomenclature only, not new evidence for outstanding circuit, terminal, electrical, fitted hardware, safety or validation requirement. Previous status retained.",
           "evidence_locator": "printed p168 / PDF170, index 2/23"
+        },
+        {
+          "source_page": 34,
+          "source_revision": "TP3904202-P034-R7",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p34 / PDF36, 15R BL-R to upper 11/12–13 bridge; BL exit",
+          "rationale": "Upper bridge drawn and distinct from permanent feed; no F11 pump terminal or fitted socket verification from ignition panel.",
+          "origin_review_commit": "2612c3ec88d7e5eee16b74c36adadabf0f9c0221"
+        },
+        {
+          "source_page": 36,
+          "source_revision": "TP3904202-P036-R3",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p36 / PDF38, 15R BL-R to upper 11/12–13 bridge; BL exit",
+          "rationale": "Upper bridge drawn and distinct from permanent feed; no F11 pump terminal or fitted socket verification from ignition panel.",
+          "origin_review_commit": "2612c3ec88d7e5eee16b74c36adadabf0f9c0221"
+        },
+        {
+          "source_page": 24,
+          "source_revision": "TP3904202-P024-R10",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p24 / PDF26, F12/13, F11 and 2/13:5",
+          "rationale": "Turbo upper bridge and pump/primer branch compared to NA 2/23. Heater pre-F11, socket assignments unresolved.",
+          "origin_review_commit": "6c57c55105a922b623c44d9ef8bcf05d3c2637bc"
         }
       ],
       "thematic_cross_audits": [
@@ -32924,6 +34320,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed issue: D1 variant and LH15 offpage 4/6:23 or 4/40:9. Printed identification: D1 = Connector, at instrument panel, 4-pin. This index does not provide the outstanding specific wiring, pin assignment, electrical parameters, equipment fitment, physical continuity or independent verification. Prior status retained.",
           "evidence_locator": "printed p170 / PDF172, index D1"
+        },
+        {
+          "source_page": 24,
+          "source_revision": "TP3904202-P024-R10",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p24 / PDF26, D1:2 and LH15, 4/6:23 or 4/40:9",
+          "rationale": "Alternative offpage endpoints corroborated; no actual equipment selection or physical pin mapping.",
+          "origin_review_commit": "6c57c55105a922b623c44d9ef8bcf05d3c2637bc"
         }
       ]
     },
@@ -33015,6 +34419,29 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed issue: RSR/FPR coil driver polarity, suppression, current, contact resistance, dynamic timing and fitted part numbers. Relevant official name(s): 2/12 = Relay, radio interference suppression; 2/23 = Relay, fuel injection. Index supplies nomenclature only, not new evidence for outstanding circuit, terminal, electrical, fitted hardware, safety or validation requirement. Previous status retained.",
           "evidence_locator": "printed p168 / PDF170, index 2/12, 2/23"
+        },
+        {
+          "source_page": 34,
+          "source_revision": "TP3904202-P034-R7",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "Printed p34 / PDF36, Ignition amplifier and switched bus",
+          "rationale": "No fuel/RSR relay coils, suppression, timing or fitted part number on p34."
+        },
+        {
+          "source_page": 36,
+          "source_revision": "TP3904202-P036-R3",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p36 / PDF38, 2/13 terminals and 2/12 coil feed",
+          "rationale": "Turbo circuit structure only; NA coil polarity, timing, suppression and fitted part number not resolved.",
+          "origin_review_commit": "2612c3ec88d7e5eee16b74c36adadabf0f9c0221"
+        },
+        {
+          "source_page": 24,
+          "source_revision": "TP3904202-P024-R10",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p24 / PDF26, 2/13 and 2/12 coil/contact depiction",
+          "rationale": "Turbo topology compared; timing, polarity, resistance, current and actual relay parts not measured.",
+          "origin_review_commit": "6c57c55105a922b623c44d9ef8bcf05d3c2637bc"
         }
       ],
       "thematic_cross_audits": [
@@ -33133,6 +34560,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed issue: Fan pressure/ECU shared command path, actual state, protection and current. Printed identification: C154 = Connector, 3-pin or 1-pin Right wheel housing harness - engine cooling fan harness. This index does not provide the outstanding specific wiring, pin assignment, electrical parameters, equipment fitment, physical continuity or independent verification. Prior status retained.",
           "evidence_locator": "printed p170 / PDF172, index C154"
+        },
+        {
+          "source_page": 24,
+          "source_revision": "TP3904202-P024-R10",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p24 / PDF26, LH10/11 C154:1/2, 2/11B and pressure switches",
+          "rationale": "Turbo control branches comparable, no state, protection or current approval.",
+          "origin_review_commit": "6c57c55105a922b623c44d9ef8bcf05d3c2637bc"
         }
       ],
       "thematic_cross_audits": [
@@ -33377,6 +34812,30 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed issue: LH/EZK signal semantics and instrument/offpage endpoints; no protocol inferred. Printed identification: 17/11 = OBD data link connector. This index does not provide the outstanding specific wiring, pin assignment, electrical parameters, equipment fitment, physical continuity or independent verification. Prior status retained.",
           "evidence_locator": "printed p170 / PDF172, index 17/11"
+        },
+        {
+          "source_page": 34,
+          "source_revision": "TP3904202-P034-R7",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p34 / PDF36, EZK3/4/8/17 and LH22/28/25/1, 5/1C:9",
+          "rationale": "Four diagram endpoints and cluster branch are shown; no electrical levels, protocol or waveform semantics established.",
+          "origin_review_commit": "2612c3ec88d7e5eee16b74c36adadabf0f9c0221"
+        },
+        {
+          "source_page": 36,
+          "source_revision": "TP3904202-P036-R3",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p36 / PDF38, EZK3/4/8/17 and LH22/28/25/1, 5/1C:9",
+          "rationale": "Four diagram endpoints and cluster branch are shown; no electrical levels, protocol or waveform semantics established.",
+          "origin_review_commit": "2612c3ec88d7e5eee16b74c36adadabf0f9c0221"
+        },
+        {
+          "source_page": 24,
+          "source_revision": "TP3904202-P024-R10",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p24 / PDF26, LH1/22/25/28, EZK, A2, 5/1E",
+          "rationale": "Intermodule and offpage endpoints corroborated; protocol and signal semantics remain unverified.",
+          "origin_review_commit": "6c57c55105a922b623c44d9ef8bcf05d3c2637bc"
         }
       ],
       "thematic_cross_audits": [
@@ -33534,6 +34993,20 @@
           "rationale": "Topic index assigns LH2.4 p22,24 and Regina p26; supports p23 mismatch but does not alter printed heading.",
           "evidence_locator": "printed p171 / PDF173, LH-jetronic 2.4 (MFI), Regina (MFI)",
           "origin_review_commit": "f6aeecbc4ad4e3a7f5ffc3f5b151de1cd55c2a20"
+        },
+        {
+          "source_page": 34,
+          "source_revision": "TP3904202-P034-R7",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "Printed p34 / PDF36, EZ116K heading and LH 4/23 block",
+          "rationale": "Distinct ignition diagram does not resolve p23 Regina/LH heading mismatch or identify alternate edition."
+        },
+        {
+          "source_page": 24,
+          "source_revision": "TP3904202-P024-R10",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "Printed p24 / PDF26, turbo heading and schematic",
+          "rationale": "No alternate edition or correction to p23 Regina heading supplied."
         }
       ]
     },
@@ -33601,6 +35074,28 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed issue: Physical illustration does not establish mating-side orientation or installed connector pin map. Printed identification: C132 = Connector, 8-pin Left wheel housing harness - Engine harness; C300 = Connector, at firewall, 4-pin (for heated oxygen sensor (HO2S)). This index does not provide the outstanding specific wiring, pin assignment, electrical parameters, equipment fitment, physical continuity or independent verification. Prior status retained.",
           "evidence_locator": "printed p170 / PDF172, index C132, C300"
+        },
+        {
+          "source_page": 34,
+          "source_revision": "TP3904202-P034-R7",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "Printed p34 / PDF36, C132 and amplifier schematic symbols",
+          "rationale": "No physical mating-face illustration or installed connector verification in this circuit sheet."
+        },
+        {
+          "source_page": 36,
+          "source_revision": "TP3904202-P036-R3",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "Printed p36 / PDF38, C132 and amplifier schematic symbols",
+          "rationale": "No physical mating-face illustration or installed connector verification in this circuit sheet."
+        },
+        {
+          "source_page": 24,
+          "source_revision": "TP3904202-P024-R10",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p24 / PDF26, C300 and C132 schematic callouts",
+          "rationale": "Schematic cavity labels corroborated, not actual mating-side orientation or installed pin map.",
+          "origin_review_commit": "6c57c55105a922b623c44d9ef8bcf05d3c2637bc"
         }
       ]
     },
@@ -33764,6 +35259,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed issue: Independent full segment inventory and canonical turbo executable edge model. Relevant official name(s): 4/23 = Control module LH-jetronic 2.4 (MFI) system. Index supplies nomenclature only, not new evidence for outstanding circuit, terminal, electrical, fitted hardware, safety or validation requirement. Previous status retained.",
           "evidence_locator": "printed p168 / PDF170, index 4/23"
+        },
+        {
+          "source_page": 34,
+          "source_revision": "TP3904202-P034-R7",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "Printed p34 / PDF36, Whole p34 NA ignition sheet",
+          "rationale": "Cannot prove exhaustive turbo fuel diagram segment coverage or executable topology."
         }
       ]
     },
@@ -33823,6 +35325,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed issue: 2/13 six terminal labels, internal contact states, coil suppression and timing. Relevant official name(s): 2/13 = Relay, fuel injection (MFI). Index supplies nomenclature only, not new evidence for outstanding circuit, terminal, electrical, fitted hardware, safety or validation requirement. Previous status retained.",
           "evidence_locator": "printed p168 / PDF170, index 2/13"
+        },
+        {
+          "source_page": 36,
+          "source_revision": "TP3904202-P036-R3",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p36 / PDF38, 2/13 terminal graphic 3/4/1/6/2/5",
+          "rationale": "Six numbered terminals and internal graphic visible; external terminal2/5 routes absent on p36; physical states, timing and suppression unresolved.",
+          "origin_review_commit": "2612c3ec88d7e5eee16b74c36adadabf0f9c0221"
         }
       ],
       "thematic_cross_audits": [
@@ -33898,6 +35408,14 @@
           "rationale": "Official series resistance identity; no resistor pins, values or current.",
           "evidence_locator": "printed p170 / PDF172, 20/15",
           "origin_review_commit": "574611f318f390aa11534b9b456efb8b6f696c2e"
+        },
+        {
+          "source_page": 36,
+          "source_revision": "TP3904202-P036-R3",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p36 / PDF38, C2:33 to 2/12:2; 2/12:3 to 20/15:2 and C132:5",
+          "rationale": "Coil and resistor-pack feed branches corroborated; individual pack outputs/values/current not established here.",
+          "origin_review_commit": "2612c3ec88d7e5eee16b74c36adadabf0f9c0221"
         }
       ]
     },
@@ -33948,6 +35466,13 @@
           "rationale": "Official PTC-resistor, air pre-heating name; no pin or resistance specification.",
           "evidence_locator": "printed p169 / PDF171, 7/47",
           "origin_review_commit": "4c3d47ee107b54845097072a4771cbb61fcae62f"
+        },
+        {
+          "source_page": 36,
+          "source_revision": "TP3904202-P036-R3",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "Printed p36 / PDF38, Whole p36 ignition panel",
+          "rationale": "7/47 heater/PTC is not shown; no additional terminal number or resistance evidence."
         }
       ]
     },
@@ -34024,6 +35549,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed issue: Turbo C300 dashed BN/GN branch, C105/C123 closure state and fuse11 physical terminals. Printed identification: C105 = Connector on bridge connector 1, 2-pin; C123 = Connector to bridge connector 2, 2-pin; C300 = Connector, at firewall, 4-pin (for heated oxygen sensor (HO2S)). This index does not provide the outstanding specific wiring, pin assignment, electrical parameters, equipment fitment, physical continuity or independent verification. Prior status retained.",
           "evidence_locator": "printed p170 / PDF172, index C105, C123, C300"
+        },
+        {
+          "source_page": 36,
+          "source_revision": "TP3904202-P036-R3",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "Printed p36 / PDF38, Whole p36 ignition panel",
+          "rationale": "No C300, C105/C123 or F11 socket detail here; their physical states unresolved."
         }
       ]
     },
@@ -34120,6 +35652,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed issue: B230GT MAF6 and high-output accessory TPS/C55:3 variant fitment. Printed identification: C54 = Connector, 8-pin Right wheel housing harness - Engine harness; C55 = Connector, 8-pin Right wheel housing harness - Engine harness. This index does not provide the outstanding specific wiring, pin assignment, electrical parameters, equipment fitment, physical continuity or independent verification. Prior status retained.",
           "evidence_locator": "printed p170 / PDF172, index C54, C55"
+        },
+        {
+          "source_page": 34,
+          "source_revision": "TP3904202-P034-R7",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "Printed p34 / PDF36, NA TPS harness3 to LH3",
+          "rationale": "NA connection does not resolve B230GT-only MAF6/high-output accessory fitment."
+        },
+        {
+          "source_page": 36,
+          "source_revision": "TP3904202-P036-R3",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "Printed p36 / PDF38, 3/50 two used wires and C54/C55 links",
+          "rationale": "No MAF6 or high-output accessory circuit in this ignition sheet; no fitment resolution."
         }
       ]
     },
@@ -34174,6 +35720,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed issue: Turbo connector physical orientation, fuse label and actual fitment. Printed identification: C50 = Connector, 8-pin Left wheel housing harness - Engine harness; C132 = Connector, 8-pin Left wheel housing harness - Engine harness; C300 = Connector, at firewall, 4-pin (for heated oxygen sensor (HO2S)). This index does not provide the outstanding specific wiring, pin assignment, electrical parameters, equipment fitment, physical continuity or independent verification. Prior status retained.",
           "evidence_locator": "printed p170 / PDF172, index C50, C132, C300"
+        },
+        {
+          "source_page": 34,
+          "source_revision": "TP3904202-P034-R7",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "Printed p34 / PDF36, C2 and C132 schematic connectors, fuse block",
+          "rationale": "No fitted connector orientation, fuse rating or actual vehicle fitment proof."
+        },
+        {
+          "source_page": 36,
+          "source_revision": "TP3904202-P036-R3",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "Printed p36 / PDF38, C2 and C132 schematic connectors, fuse block",
+          "rationale": "No fitted connector orientation, fuse rating or actual vehicle fitment proof."
         }
       ]
     },
@@ -35669,6 +37229,20 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed issue: Cruise 4/3:14 diagnostic socket B2 Y and protocol. Printed identification: 17/11 = OBD data link connector. This index does not provide the outstanding specific wiring, pin assignment, electrical parameters, equipment fitment, physical continuity or independent verification. Prior status retained.",
           "evidence_locator": "printed p170 / PDF172, index 17/11"
+        },
+        {
+          "source_page": 34,
+          "source_revision": "TP3904202-P034-R7",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "Printed p34 / PDF36, 17/11 socket A only",
+          "rationale": "A4/A6/A8 do not identify cruise control socket B2 or protocol."
+        },
+        {
+          "source_page": 36,
+          "source_revision": "TP3904202-P036-R3",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "Printed p36 / PDF38, 17/11 socket A only",
+          "rationale": "A4/A6/A8 do not identify cruise control socket B2 or protocol."
         }
       ]
     },
@@ -35842,6 +37416,13 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed issue: Stalk switch live terminals, exact connector identity, actuator and circuit completeness. Relevant official name(s): 3/4 = Cruise control operation; 6/24 = Vacuum pump, cruise control. Index supplies nomenclature only, not new evidence for outstanding circuit, terminal, electrical, fitted hardware, safety or validation requirement. Previous status retained.",
           "evidence_locator": "printed p168 / PDF170, index 3/4, 6/24"
+        },
+        {
+          "source_page": 34,
+          "source_revision": "TP3904202-P034-R7",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "Printed p34 / PDF36, Whole p34 ignition sheet",
+          "rationale": "No cruise stalk circuit, actuator or stalk connector identification; unrelated trigger."
         }
       ]
     },
@@ -36252,6 +37833,14 @@
           "rationale": "Official 3-pin firewall connector identity; no CPS pins or waveform.",
           "evidence_locator": "printed p170 / PDF172, C156",
           "origin_review_commit": "574611f318f390aa11534b9b456efb8b6f696c2e"
+        },
+        {
+          "source_page": 36,
+          "source_revision": "TP3904202-P036-R3",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p36 / PDF38, 7/25 C156:1 R/:2 BL/:3 SB to EZK10/23/11",
+          "rationale": "Same three drawn paths and paired screen symbols as NA; no waveform, polarity, load or installed shield proof.",
+          "origin_review_commit": "2612c3ec88d7e5eee16b74c36adadabf0f9c0221"
         }
       ],
       "thematic_cross_audits": [
@@ -36356,6 +37945,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed issue: 4/15 amplifier terminals 1/2/3/4/5, shield vs power ground, physical cavity count, pin6/7 if present and electrical thresholds. Relevant official name(s): 4/15 = Power amplifier, EZ-K (DI) system. Index supplies nomenclature only, not new evidence for outstanding circuit, terminal, electrical, fitted hardware, safety or validation requirement. Previous status retained.",
           "evidence_locator": "printed p168 / PDF170, index 4/15"
+        },
+        {
+          "source_page": 36,
+          "source_revision": "TP3904202-P036-R3",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p36 / PDF38, 4/15:1 R-W, :2 SB, :3 GR screen, :4 BL, :5 GR command",
+          "rationale": "Five used terminal labels and separated screen/power ground corroborated; not total cavity count or electrical thresholds.",
+          "origin_review_commit": "2612c3ec88d7e5eee16b74c36adadabf0f9c0221"
         }
       ],
       "thematic_cross_audits": [
@@ -36442,6 +38039,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed issue: Coil 20/1 terminals15 and1, primary transient, tach 5/1A:6 and safe measurement front end. Printed identification: 20/1 = Ignition coil; C132 = Connector, 8-pin Left wheel housing harness - Engine harness. This index does not provide the outstanding specific wiring, pin assignment, electrical parameters, equipment fitment, physical continuity or independent verification. Prior status retained.",
           "evidence_locator": "printed p170 / PDF172, index 20/1, C132"
+        },
+        {
+          "source_page": 36,
+          "source_revision": "TP3904202-P036-R3",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p36 / PDF38, 20/1:15 via C132:5; primary negative C132:1 and C2:27 to 5/1:A",
+          "rationale": "Turbo primary and tach branch visible, cluster terminal numeral absent; no safe transient front end or A:6 transfer.",
+          "origin_review_commit": "2612c3ec88d7e5eee16b74c36adadabf0f9c0221"
         }
       ]
     },
@@ -36501,6 +38106,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed issue: Knock sensor 7/24 and EZK12/13 internal return, shield termination and actual sensitivity. Printed identification: C132 = Connector, 8-pin Left wheel housing harness - Engine harness. This index does not provide the outstanding specific wiring, pin assignment, electrical parameters, equipment fitment, physical continuity or independent verification. Prior status retained.",
           "evidence_locator": "printed p170 / PDF172, index C132"
+        },
+        {
+          "source_page": 36,
+          "source_revision": "TP3904202-P036-R3",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p36 / PDF38, 7/24:1 GN to C132:6 EZK13; :2 SB C132:7 EZK12",
+          "rationale": "Screen depictions and internal return corroborated; no sensitivity or actual shield termination.",
+          "origin_review_commit": "2612c3ec88d7e5eee16b74c36adadabf0f9c0221"
         }
       ]
     },
@@ -36589,6 +38202,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed issue: EZK3/4/8/17 and LH22/28/25/1 signal semantics, direction, timing and amplitude. Relevant official name(s): 4/10 = Control module EZ-K (DI) system; 4/23 = Control module LH-jetronic 2.4 (MFI) system. Index supplies nomenclature only, not new evidence for outstanding circuit, terminal, electrical, fitted hardware, safety or validation requirement. Previous status retained.",
           "evidence_locator": "printed p168 / PDF170, index 4/10, 4/23"
+        },
+        {
+          "source_page": 36,
+          "source_revision": "TP3904202-P036-R3",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p36 / PDF38, EZK3/4/8/17 intermodule endpoints",
+          "rationale": "Turbo document links agree with NA paths; timing, amplitude and signal semantics not confirmed.",
+          "origin_review_commit": "2612c3ec88d7e5eee16b74c36adadabf0f9c0221"
         }
       ],
       "thematic_cross_audits": [
@@ -37175,6 +38796,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed issue: EZK5 permanent and EZK6 switched supply fuse ports, C2:9 alternatives, physical continuity and thresholds. Printed identification: C2 = Connector, 53-pin Instrument panel harness - Left wheel housing harness. This index does not provide the outstanding specific wiring, pin assignment, electrical parameters, equipment fitment, physical continuity or independent verification. Prior status retained.",
           "evidence_locator": "printed p170 / PDF172, index C2"
+        },
+        {
+          "source_page": 36,
+          "source_revision": "TP3904202-P036-R3",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p36 / PDF38, F1:3 C2:32 to EZK5; 15R bridge C2:28 to EZK6",
+          "rationale": "Turbo permanent and switched supplies separate; no NA C2:9 physical continuity or voltage thresholds.",
+          "origin_review_commit": "2612c3ec88d7e5eee16b74c36adadabf0f9c0221"
         }
       ],
       "thematic_cross_audits": [
@@ -37301,6 +38930,14 @@
           "rationale": "Official power ground versus signal ground distinction; no impedance or shared conductor inferred.",
           "evidence_locator": "printed p170 / PDF172, 31/32,31/33",
           "origin_review_commit": "574611f318f390aa11534b9b456efb8b6f696c2e"
+        },
+        {
+          "source_page": 36,
+          "source_revision": "TP3904202-P036-R3",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p36 / PDF38, 31/32,31/33, C156/C132 screens, EZK11/12 internal returns",
+          "rationale": "Distinct drawn returns and grounds; no impedance, unpowered behavior or physical commoning proven.",
+          "origin_review_commit": "2612c3ec88d7e5eee16b74c36adadabf0f9c0221"
         }
       ]
     },
@@ -37423,6 +39060,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed issue: Amplifier pin3 physical color and shield depiction discrepancy; actual connector viewing orientation and cavity count. Relevant official name(s): 4/15 = Power amplifier, EZ-K (DI) system. Index supplies nomenclature only, not new evidence for outstanding circuit, terminal, electrical, fitted hardware, safety or validation requirement. Previous status retained.",
           "evidence_locator": "printed p168 / PDF170, index 4/15"
+        },
+        {
+          "source_page": 36,
+          "source_revision": "TP3904202-P036-R3",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p36 / PDF38, 4/15 pin3 GR screen lead and pin2 SB ground",
+          "rationale": "GR drawing label corroborates corrected p34 interpretation; no physical connector orientation or total cavity count.",
+          "origin_review_commit": "2612c3ec88d7e5eee16b74c36adadabf0f9c0221"
         }
       ],
       "thematic_cross_audits": [
@@ -37992,6 +39637,14 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed issue: C2:32 BN illustrated without corresponding NA p34 route; exact profile and fitment. Printed identification: C2 = Connector, 53-pin Instrument panel harness - Left wheel housing harness. This index does not provide the outstanding specific wiring, pin assignment, electrical parameters, equipment fitment, physical continuity or independent verification. Prior status retained.",
           "evidence_locator": "printed p170 / PDF172, index C2"
+        },
+        {
+          "source_page": 36,
+          "source_revision": "TP3904202-P036-R3",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p36 / PDF38, C2:32 BN(BN-W) to turbo EZK5",
+          "rationale": "C2:32 belongs to turbo page path; does not replace p34 C2:9 or prove fitted profile.",
+          "origin_review_commit": "2612c3ec88d7e5eee16b74c36adadabf0f9c0221"
         }
       ]
     },
@@ -62638,6 +64291,21 @@
           "outcome": "NO_NEW_EVIDENCE",
           "evidence_locator": "printed p133 P133-10",
           "rationale": "No turbo C3:7, LH ECU pin30 or NA/turbo color evidence; separate shift-lock conflict."
+        },
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R29",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "Printed p22 / PDF24, C3:5 P-W LH30 and C3:7 BN feed",
+          "rationale": "NA endpoints kept distinct; does not resolve turbo C3:7 color conflict."
+        },
+        {
+          "source_page": 24,
+          "source_revision": "TP3904202-P024-R10",
+          "outcome": "CONFLICT",
+          "evidence_locator": "Printed p24 / PDF26, C3:7 P-W LH30",
+          "rationale": "Turbo schematic explicitly P-W; p12 row7 BN remains a color conflict, not physical resolution.",
+          "origin_review_commit": "6c57c55105a922b623c44d9ef8bcf05d3c2637bc"
         }
       ]
     },
@@ -62746,6 +64414,36 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed issue: OBD C2:25 turbo wire color p98 GN-GR vs p99 GN-R; NA GN-W remains separately shown. Printed identification: 17/11 = OBD data link connector. This index does not provide the outstanding specific wiring, pin assignment, electrical parameters, equipment fitment, physical continuity or independent verification. Prior status retained.",
           "evidence_locator": "printed p170 / PDF172, index 17/11"
+        },
+        {
+          "source_page": 34,
+          "source_revision": "TP3904202-P034-R7",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "Printed p34 / PDF36, 17/11:A6 Y-R and A4/A8",
+          "rationale": "Ignition A6 route does not show disputed turbo LH A2 C2:25 wire color."
+        },
+        {
+          "source_page": 36,
+          "source_revision": "TP3904202-P036-R3",
+          "outcome": "NO_NEW_EVIDENCE",
+          "evidence_locator": "Printed p36 / PDF38, 17/11:A6 Y-R and A4/A8",
+          "rationale": "Ignition A6 route does not show disputed turbo LH A2 C2:25 wire color."
+        },
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R29",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p22 / PDF24, LH12, C2:25 GN-W",
+          "rationale": "NA GN-W corroborated; does not resolve turbo GN-GR/GN-R conflict.",
+          "origin_review_commit": "6c57c55105a922b623c44d9ef8bcf05d3c2637bc"
+        },
+        {
+          "source_page": 24,
+          "source_revision": "TP3904202-P024-R10",
+          "outcome": "CONFLICT",
+          "evidence_locator": "Printed p24 / PDF26, LH12 C3:6 and C2:25 GN-GR",
+          "rationale": "GN-GR printed here; p99 GN-R conflict not physically resolved.",
+          "origin_review_commit": "6c57c55105a922b623c44d9ef8bcf05d3c2637bc"
         }
       ]
     },
@@ -62858,6 +64556,38 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed issue: OBD A/B actual fitted sockets, line voltage, waveform, loading and diagnostic protocol. No issue-specific new identification. This index does not provide the outstanding specific wiring, pin assignment, electrical parameters, equipment fitment, physical continuity or independent verification. Prior status retained.",
           "evidence_locator": "printed p171 / PDF173, alphabetical topic index"
+        },
+        {
+          "source_page": 34,
+          "source_revision": "TP3904202-P034-R7",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p34 / PDF36, 17/11:A4 BL, A6 Y-R, A8 SB",
+          "rationale": "Drawn ignition diagnostic supply, line and return distinguished; actual sockets, waveform, loading, protocol and voltage remain open.",
+          "origin_review_commit": "2612c3ec88d7e5eee16b74c36adadabf0f9c0221"
+        },
+        {
+          "source_page": 36,
+          "source_revision": "TP3904202-P036-R3",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p36 / PDF38, 17/11:A4 BL, A6 Y-R, A8 SB",
+          "rationale": "Drawn ignition diagnostic supply, line and return distinguished; actual sockets, waveform, loading, protocol and voltage remain open.",
+          "origin_review_commit": "2612c3ec88d7e5eee16b74c36adadabf0f9c0221"
+        },
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R29",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p22 / PDF24, 17/11 A2/A4/A8",
+          "rationale": "Documentary terminals corroborated; no protocol, voltage, loading, waveform or fitment evidence.",
+          "origin_review_commit": "6c57c55105a922b623c44d9ef8bcf05d3c2637bc"
+        },
+        {
+          "source_page": 24,
+          "source_revision": "TP3904202-P024-R10",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p24 / PDF26, 17/11 A2/A4/A8",
+          "rationale": "Documentary terminals corroborated; no protocol, voltage, loading, waveform or fitment evidence.",
+          "origin_review_commit": "6c57c55105a922b623c44d9ef8bcf05d3c2637bc"
         }
       ]
     },
@@ -62925,6 +64655,38 @@
           "outcome": "NO_NEW_EVIDENCE",
           "rationale": "Reviewed issue: Engine-management ECT 7/16 dual element characteristics and distinct cluster ECT7/7 electrical validation. No issue-specific new identification. This index does not provide the outstanding specific wiring, pin assignment, electrical parameters, equipment fitment, physical continuity or independent verification. Prior status retained.",
           "evidence_locator": "printed p170 / PDF172, both component-index columns"
+        },
+        {
+          "source_page": 34,
+          "source_revision": "TP3904202-P034-R7",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p34 / PDF36, 7/16 dual element C54:4 and C51:7",
+          "rationale": "Two document paths to LH13 and EZK2; no curve, measured loading or cluster sender electrical data.",
+          "origin_review_commit": "2612c3ec88d7e5eee16b74c36adadabf0f9c0221"
+        },
+        {
+          "source_page": 36,
+          "source_revision": "TP3904202-P036-R3",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p36 / PDF38, 7/16 dual element C54:4 and C51:7",
+          "rationale": "Two document paths to LH13 and EZK2; no curve, measured loading or cluster sender electrical data.",
+          "origin_review_commit": "2612c3ec88d7e5eee16b74c36adadabf0f9c0221"
+        },
+        {
+          "source_page": 22,
+          "source_revision": "TP3904202-P022-R29",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p22 / PDF24, 7/16 C54:4/C51:7",
+          "rationale": "Dual element routing corroborated; no R-T curve, bias, safe loading or fault behavior.",
+          "origin_review_commit": "6c57c55105a922b623c44d9ef8bcf05d3c2637bc"
+        },
+        {
+          "source_page": 24,
+          "source_revision": "TP3904202-P024-R10",
+          "outcome": "PARTIAL_EVIDENCE",
+          "evidence_locator": "Printed p24 / PDF26, 7/16 C54:4/C51:7",
+          "rationale": "Dual element routing corroborated; no R-T curve, bias, safe loading or fault behavior.",
+          "origin_review_commit": "6c57c55105a922b623c44d9ef8bcf05d3c2637bc"
         }
       ]
     },
