@@ -1,0 +1,96 @@
+name: Integration I07 document paths
+on:
+  push:
+    branches:
+      - integration/research-consolidation-20261205
+    paths:
+      - 'integration/tools/document_path_catalogue.py'
+      - 'integration/tests/test_document_path_catalogue.py'
+      - '.github/workflows/integration-document-paths.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  baseline:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+          lfs: false
+          submodules: false
+      - name: Reproduce previous evidence
+        run: |
+          python3 integration/tools/scan_pinned_objects.py --repo . --manifest integration/manifests/I01_I02_remote_snapshot.json --output inventory-output/pinned_objects.json
+          echo '6f02556e29a4d986cd244df488f56d1611099b8b85da659d404f2618dd09ca2d  inventory-output/pinned_objects.json' | sha256sum -c
+          python3 integration/tools/reconcile_candidate.py --repo . --inventory inventory-output/pinned_objects.json --checkpoint integration/manifests/checkpoint.json --resolution integration/candidates/rsr_test_research.py --output coverage-output/coverage.json
+          echo '6ab0a076d21a1a579bbe7e1d74b61584f1ce3de790ea4ef123bd1be7bbdb6d39  coverage-output/coverage.json' | sha256sum -c
+      - name: Build reference baseline
+        run: |
+          python3 integration/tools/build_reference_baseline.py --repo . --inventory inventory-output/pinned_objects.json --coverage coverage-output/coverage.json --checkpoint integration/manifests/checkpoint.json --manual integration/manifests/I03_targeted_document_review.json --core integration/manifests/I03_wiring_core_review.json --output baseline-output/reference.json
+          sha256sum baseline-output/reference.json
+      - name: Verify baseline and typed index
+        run: |
+          echo 'f982b96fab409a7df1a60c391ada27245eb57c7ab696374216526c5377e5683d  baseline-output/reference.json' | sha256sum -c
+          python3 integration/tools/typed_document_lookup.py build --repo . --baseline baseline-output/reference.json --output typed-output/index.json
+          sha256sum typed-output/index.json
+          python3 integration/tools/typed_document_lookup.py build --repo . --baseline baseline-output/reference.json --output "$RUNNER_TEMP/index-repeat.json"
+          cmp typed-output/index.json "$RUNNER_TEMP/index-repeat.json"
+      - name: Build and verify path catalogue
+        run: |
+          echo '53aafc20c481247c3151be34ec5aafbfa655488b20103ca550c8b32f44098196  typed-output/index.json' | sha256sum -c
+          python3 -m unittest discover -s integration/tests -p 'test_*.py' -v
+          python3 integration/tools/document_path_catalogue.py build --baseline baseline-output/reference.json --typed typed-output/index.json --output path-output/catalogue.json
+          sha256sum path-output/catalogue.json
+          python3 integration/tools/document_path_catalogue.py build --baseline baseline-output/reference.json --typed typed-output/index.json --output "$RUNNER_TEMP/catalogue-repeat.json"
+          cmp path-output/catalogue.json "$RUNNER_TEMP/catalogue-repeat.json"
+          python3 - <<'PY'
+          import json,sys
+          sys.path.insert(0,"integration/tools")
+          from build_reference_baseline import resolve
+          from triage_variants import parse_json,canonical
+          from pathlib import Path
+          import subprocess,hashlib
+          b=parse_json(Path("baseline-output/reference.json").read_bytes())
+          c=parse_json(Path("path-output/catalogue.json").read_bytes())
+          docs={}
+          rows=c["path_records"]+c["trace_records"]+c["obd_sockets"]+c["panel_records"]
+          for x in rows:
+              sid=x["source_id"]
+              if sid not in docs:
+                  src=b["sources"][sid]
+                  raw=subprocess.check_output(["git","cat-file","blob",src["blob"]])
+                  assert hashlib.sha256(raw).hexdigest()==src["sha256"]
+                  docs[sid]=parse_json(raw)
+              assert canonical(resolve(docs[sid],x["pointer"]))==canonical(x["payload"]),x["pointer"]
+              assert not x["conductivity_inferred"] and not x["runtime_import_approved"]
+          assert len(c["path_records"])==90 and len(c["obd_sockets"])==16
+          assert not any(c["safety"].values())
+          print("ALL_SOURCE_POINTERS_VERIFIED",len(rows))
+          for x in c["path_records"]:
+              if x["kind"]!="ENDPOINT_PAIR":
+                  print("NON_PAIR",x["page"],x["kind"],canonical(x["payload"])[:240])
+          PY
+      - name: Query fuse, ECU and connector references
+        run: |
+          for item in '11/1' '4/23' 'C55' '17/11'; do
+            name="$(printf '%s' "$item" | tr / _)"
+            python3 integration/tools/document_path_catalogue.py query --baseline baseline-output/reference.json --typed typed-output/index.json --catalogue path-output/catalogue.json --output "path-output/query-$name.json" "$item"
+          done
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          for f in Path("path-output").glob("query-*.json"):
+              q=json.loads(f.read_text())
+              assert q["official_names"] and q["observations"]
+              assert not q["conductive_graph_available"] and not q["vehicle_connection_approved"]
+          print("RELATED_RECORD_QUERIES_PASS")
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: i07-document-paths
+          path: path-output/
+          retention-days: 30
+          if-no-files-found: error
