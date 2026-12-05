@@ -95,7 +95,8 @@
     "S00-B13: p34 R6→R7 exact GR correction; full packaged scripts re-run on pinned 11934af, 222 inputs, 48 superseded p34 candidate keys replaced by 48 current keys, 13083 unchanged. B09 historical files preserved, B13 current full queue/manifest + reference/status deltas stored. B13-L1: p46/48/50/52 28 groups and 72 source observations indexed, two printed F17 alias refinements, actual pointer and hash validation PASS. No S00 PASS.",
     "S00-B13-L2: p54/56/58/60 original PDF recovered and verified; 28 source-local groups and their JSON pointers compared, two supplemental raw-label observations, no canonical page change or candidate disposition. Selected four page blobs, original gate and scope matched B13; baseline connector diff shows no gate/ledger/page change. New Python gate not executed; S00 remains BLOCKED.",
     "S00-B13-L3: p62/64/66/68 source-local visual reread of 23 groups; actual original gate remote execution succeeded on f9baa47c, 239 pending candidates (80/43/44/72), original --check exit 1 for each. All 12 lighting schematic pages now have group-level reread evidence L1–L3; no canonical source edits or candidate disposition.",
-    "S00-B13-C1 continuation: p22 R27 and p24 R9 canonical conductor refinements; p22/p24/p34/p36 original visual comparison; 229 pending, 123 current-revision candidate keys replaced, zero candidate-ID changes. Remote blobs re-read and matched; original gate run locally. B13 frozen baseline remains historical until refresh."
+    "S00-B13-C1 continuation: p22 R27 and p24 R9 canonical conductor refinements; p22/p24/p34/p36 original visual comparison; 229 pending, 123 current-revision candidate keys replaced, zero candidate-ID changes. Remote blobs re-read and matched; original gate run locally. B13 frozen baseline remains historical until refresh.",
+    "S00-B13-C1: p22 R28 and p24 R10 C300 screened-wire interpretation, sensor-side connector labels and unverified PTC terminal correction; baseline refreshed by exact 123-key replacement delta, four reason changes, 13,131 pending retained."
   ],
   "remaining_batches": [
     "B13 current frozen baseline supersedes B09 as active candidate/source reference; p34 historical R6 and B03 SB label are superseded. Preserve all historical reviews and evaluate stale interpretations in S30.",
@@ -468,7 +469,7 @@
     "all_pdf_locators_match": true,
     "locator_exceptions": []
   },
-  "next_action": "S00 stays BLOCKED. Refresh existing frozen baseline for p22 R27/p24 R9 using unchanged original gate; then continue C1 remaining source-local conductor gap assessment, especially C300 and 7/47, using p23/p25/p2 corroboration. Do not repeat recorded ground/fuse refinements or approve physical topology. No automatic stage transition.",
+  "next_action": "Continue S00-B13-C1 with remaining independent conductor-level gap assessment on p22/p24/p34/p36. C300 documentary screen/cavity mapping already recorded; do not repeat it or force resolution of illegible 7/47. Use latest B13+C1 effective queue. S00 remains BLOCKED.",
   "safety": {
     "topology_approved": false,
     "vehicle_connection_approved": false,
@@ -1177,20 +1178,18 @@
   },
   "current_frozen_baseline_batch": {
     "stage_id": "S00",
-    "batch_id": "S00-B13",
-    "source_commit": "11934af2abbd63ffc20d5e09abbecf22b30ee35e",
-    "evidence_commit": "3bd82d12b86f094fbd8a7ea1eaedd2953a43ff18",
-    "previous_historical_baseline": "bd5535ac7ec01f04fad08d1dfb529760e85cedae",
-    "workflow_run_id": 47476102161,
-    "job_id": 145535822391,
-    "source_files": 222,
+    "batch_id": "S00-B13-C1",
+    "source_commit": "2612c3ec88d7e5eee16b74c36adadabf0f9c0221",
+    "evidence_commit": "71c965ef9003d5e38e8d5b6e61a18c288843f94d",
+    "previous_historical_baseline": "11934af2abbd63ffc20d5e09abbecf22b30ee35e",
+    "representation": "IMMUTABLE_B13_FULL_QUEUE_PLUS_EXPLICIT_REPLACEMENT_DELTA",
     "queue_total": 13131,
     "pages_with_pending": 151,
     "ledger_entries": 471,
     "reviews_preserved": 13072,
-    "removed_superseded_revision_keys": 48,
-    "added_current_revision_keys": 48,
-    "unchanged_candidate_count": 13083,
+    "removed_superseded_revision_keys": 123,
+    "added_current_revision_keys": 123,
+    "unchanged_candidate_count": 13008,
     "p34_pending": 48,
     "output_files": [
       {
@@ -1200,27 +1199,12 @@
         "sha256": "3a6f300eea224c774be984fb7d0f0d8ec01c5cd62517da1fc8e0362dd97cc84b"
       },
       {
-        "path": "research/tp3904202/post_audit/s00_frozen_b13/regression_candidate_delta.json",
-        "blob": "04bd81eaee0f37d985a176e15a8bf3a41f912869",
-        "bytes": 68960,
-        "sha256": "51ba7e6e58451396478701149be18034e5f18fe47fcfa3fe2ae8d6a669500ee2"
-      },
-      {
-        "path": "research/tp3904202/post_audit/s00_frozen_b13/s00_baseline_manifest.json",
-        "blob": "e5211146bca37e6789b5e6c032b2563599d0c06f",
-        "bytes": 70551,
-        "sha256": "005d3344d494c390057857d6fbb5eb014921c730eb669c081ea8dd24682d53a9"
-      },
-      {
-        "path": "research/tp3904202/post_audit/s00_frozen_b13/s00_status_delta.json",
-        "blob": "8262dec0964fca5237eececf129ecd36e67b39ba",
-        "bytes": 4417,
-        "sha256": "9123b1fad34abf483baf173c0a501067040bf111b38afc31c4ec3fcb9ff9b31e"
+        "path": "research/tp3904202/post_audit/s00_frozen_b13_c1/regression_candidate_delta.json",
+        "blob": "d586c3728c54e2cf8ad2c27b6b37b73a8a4c4720"
       }
     ],
     "gate_self_test": "6 synthetic assertions passed",
-    "last_gate_exit": 0,
-    "scope": "B09 frozen_baseline_batch is historical. Use B13 full collect_queue and p34 reference/status deltas together with B09 historical reference/status artifacts. No candidate disposition or historical deletion."
+    "scope": "B09 and B13 retained; latest effective queue is immutable B13 full queue plus C1 explicit replacement delta, not a standalone full collector output."
   },
   "headlamp_path_coverage_l1": {
     "stage_id": "S00",
@@ -1273,17 +1257,17 @@
       36
     ],
     "task_kind": "SOURCE_LOCAL_CONDUCTOR_GAP_ASSESSMENT",
-    "baseline_sha": "caab20b8500ffadf695305e94a405bef5194fa86",
+    "baseline_sha": "2612c3ec88d7e5eee16b74c36adadabf0f9c0221",
     "visual_comparison_required": true,
-    "visual_comparison_status": "PARTIAL_TARGETED_COMPARISON_RECORDED",
+    "visual_comparison_status": "PENDING",
     "source_capture_status": "OPEN_RETAINED",
     "audit_status": "BLOCKED",
     "automatic_stage_transition": false,
     "remaining_scope": [
-      "Refresh existing frozen baseline and candidate delta for p22 R27 and p24 R9 using original gate; retain B13 historical artifacts.",
-      "Remaining independent conductor completeness: compare p22/p24 C300 sensor-side variants against p23/p25 and p2 legend; clarify 7/47 ground terminal if legible; preserve physical jumper and fuse socket limitations. Do not repeat completed terminal counts or committed ground/fuse paths."
+      "Independent conductor-by-conductor coverage still open; verify remaining p22/p24/p34/p36 local paths, especially p34/p36 screen vs signal symbols and offpage boundaries.",
+      "Physical 7/47 terminal number, C300 installed screen termination, jumper states and fuse socket assignments remain unresolved; require separate evidence."
     ],
-    "baseline_refresh_required": true
+    "baseline_refresh_required": false
   },
   "lighting_path_coverage_l3": {
     "stage_id": "S00",
@@ -1333,5 +1317,17 @@
     },
     "baseline_refresh_required": true,
     "source_flags_unchanged": true
+  },
+  "core_conductor_gap_c1_followup": {
+    "batch_id": "S00-B13-C1",
+    "report_path": "research/tp3904202/post_audit/s00_frozen_b13_c1/regression_candidate_delta.json",
+    "report_blob": "d586c3728c54e2cf8ad2c27b6b37b73a8a4c4720",
+    "evidence_commit": "71c965ef9003d5e38e8d5b6e61a18c288843f94d",
+    "source_commit": "2612c3ec88d7e5eee16b74c36adadabf0f9c0221",
+    "baseline_refresh_required": false,
+    "remaining": [
+      "Independent conductor-by-conductor coverage still open; verify remaining p22/p24/p34/p36 local paths, especially p34/p36 screen vs signal symbols and offpage boundaries.",
+      "Physical 7/47 terminal number, C300 installed screen termination, jumper states and fuse socket assignments remain unresolved; require separate evidence."
+    ]
   }
 }
