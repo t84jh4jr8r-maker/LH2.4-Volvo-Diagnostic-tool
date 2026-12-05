@@ -1,0 +1,379 @@
+{
+  "schema_version": 1,
+  "stage_id": "S00",
+  "batch_id": "S00-B13-L2",
+  "source_commit": "53a96a191d69a6d4ded4c41c3217272a409fdb21",
+  "baseline_sha": "11934af2abbd63ffc20d5e09abbecf22b30ee35e",
+  "source_pdf": {
+    "sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
+    "bytes": 33042916,
+    "physical_pages": 173,
+    "verification": "Actual recovered full PDF SHA256 and page count computed; full page images at 3x and fuse/relay detail crops at 7x visually examined."
+  },
+  "execution_mode": "CONNECTOR_READ_ONLY_SOURCE_AUDIT",
+  "summary": {
+    "pages": 4,
+    "groups": 28,
+    "group_level_observations": 28,
+    "canonical_changes": 0,
+    "candidate_dispositions": 0
+  },
+  "pages": [
+    {
+      "printed_page": 54,
+      "pdf_page": 56,
+      "record_id": "TP3904202-P054-R4",
+      "blob": "c2683f6622e5f716eea09d73e2b68a76a0641ba5",
+      "scope": "USA_COMPARISON_ONLY",
+      "status": {
+        "image": "CONFIRMED",
+        "scope": "USA_COMPARISON_ONLY",
+        "page_capture_closed": false,
+        "page_audit_complete": false,
+        "topology_approved": false,
+        "target": "UNVERIFIED_MARKET_FITMENT"
+      },
+      "groups": [
+        {
+          "pointer": "/circuits/0",
+          "group_id": "US01",
+          "locator": "Upper supply/ignition and central panel",
+          "visual_observation": "Battery R to 15/1, twin R leads at ignition 30; distinct 15/2 rail and unnumbered battery negative.",
+          "comparison": "CORROBORATED_AT_GROUP_LEVEL_WITH_LIMITS",
+          "source_trace_count": 8
+        },
+        {
+          "pointer": "/circuits/1",
+          "group_id": "US02",
+          "locator": "Switch/16/1:6",
+          "visual_observation": "BL-Y at 1, R at 3, W at 7, Y-W at 4; separate 3/2:5 box in lower center. No F25 symbol.",
+          "comparison": "CORROBORATED_AT_GROUP_LEVEL_WITH_LIMITS",
+          "source_trace_count": 4
+        },
+        {
+          "pointer": "/circuits/2",
+          "group_id": "US03",
+          "locator": "Relay 2/37",
+          "visual_observation": "30 R, 87 W, 87b Y, 86 Y-W, 85 SB; two drawn contacts.",
+          "comparison": "CORROBORATED_AT_GROUP_LEVEL_WITH_LIMITS",
+          "source_trace_count": 5
+        },
+        {
+          "pointer": "/circuits/3",
+          "group_id": "US04",
+          "locator": "Stalk 3/5",
+          "visual_observation": "30 R, 56 Y, 56a BL-W, 56b Y-W; direct BL-W fuse feed; no separate 2/50 shown.",
+          "comparison": "CORROBORATED_AT_GROUP_LEVEL_WITH_LIMITS",
+          "source_trace_count": 4
+        },
+        {
+          "pointer": "/circuits/4",
+          "group_id": "US05",
+          "locator": "F17/F18, instrument",
+          "visual_observation": "F17 lower printed 2 on BL-W indicator branch and 3 on BL-W left lamp branch; F18 R-W right. 5/1:C18 and D:3 printed.",
+          "comparison": "CORROBORATED_AT_GROUP_LEVEL_WITH_LIMITS",
+          "source_trace_count": 6
+        },
+        {
+          "pointer": "/circuits/5",
+          "group_id": "US06",
+          "locator": "7/75 and low-beam fuses",
+          "visual_observation": "56B/6 Y-W, 56BL/2 GN, 56BR/7 GN-W; F19 to C2:3, F20 to C3:2.",
+          "comparison": "CORROBORATED_AT_GROUP_LEVEL_WITH_LIMITS",
+          "source_trace_count": 3
+        },
+        {
+          "pointer": "/circuits/6",
+          "group_id": "US07",
+          "locator": "Grounds and lamp terminals",
+          "visual_observation": "Left lamp1 BL-W, 2 GN, 3 SB via 31/2; right 1 R-W, 2 GN-W, 3 SB via 31/1; separate drawn 31/31 bars each leading to 31/10; no physical merge claim.",
+          "comparison": "CORROBORATED_AT_GROUP_LEVEL_WITH_LIMITS",
+          "source_trace_count": 5
+        }
+      ]
+    },
+    {
+      "printed_page": 56,
+      "pdf_page": 58,
+      "record_id": "TP3904202-P056-R7",
+      "blob": "dc2ff83e94735680b910bc8c2151b7c9e8c5c026",
+      "scope": "CANADA_COMPARISON_ONLY",
+      "status": {
+        "image": "CONFIRMED",
+        "scope": "CANADA_COMPARISON_ONLY",
+        "page_capture_closed": false,
+        "page_audit_complete": false,
+        "topology_approved": false,
+        "target": "UNVERIFIED_MARKET_FITMENT"
+      },
+      "groups": [
+        {
+          "pointer": "/circuits/0",
+          "group_id": "CA01",
+          "locator": "Upper supply/ignition",
+          "visual_observation": "Twin R ignition 30 leads, 15/1, 15/2, battery negative; main illustration red highlights selected paths.",
+          "comparison": "CORROBORATED_AT_GROUP_LEVEL_WITH_LIMITS",
+          "source_trace_count": 8
+        },
+        {
+          "pointer": "/circuits/1",
+          "group_id": "CA02",
+          "locator": "3/2 switch and 16/1:6",
+          "visual_observation": "Caption automatic low beam with ignition lock (3/1) in pos. II; two Y-W external leads at printed 5; 4 to 16/1:6, no F25 shown.",
+          "comparison": "CORROBORATED_AT_GROUP_LEVEL_WITH_LIMITS",
+          "source_trace_count": 6
+        },
+        {
+          "pointer": "/circuits/2",
+          "group_id": "CA03",
+          "locator": "Relay",
+          "visual_observation": "30 R, 87 W, 87b Y, 86 Y-W, 85 SB; coil feed not highlighted in automatic main view, not proof of physical coil state.",
+          "comparison": "CORROBORATED_AT_GROUP_LEVEL_WITH_LIMITS",
+          "source_trace_count": 5
+        },
+        {
+          "pointer": "/circuits/3",
+          "group_id": "CA04",
+          "locator": "Stalk",
+          "visual_observation": "30 R, 56 Y, 56a BL-W, 56b Y-W; direct high beam branch; no 2/50 drawn.",
+          "comparison": "CORROBORATED_AT_GROUP_LEVEL_WITH_LIMITS",
+          "source_trace_count": 4
+        },
+        {
+          "pointer": "/circuits/4",
+          "group_id": "CA05",
+          "locator": "F17/F18",
+          "visual_observation": "F17 lower printed 2 indicator, 3 left lamp; F18 R-W right; separate 5/1:C18 and D:3.",
+          "comparison": "CORROBORATED_AT_GROUP_LEVEL_WITH_LIMITS",
+          "source_trace_count": 6
+        },
+        {
+          "pointer": "/circuits/5",
+          "group_id": "CA06",
+          "locator": "Monitor",
+          "visual_observation": "56B/6, 56BL/2 GN, 56BR/7 GN-W; F19/C2:3, F20/C3:2 highlighted in automatic low beam.",
+          "comparison": "CORROBORATED_AT_GROUP_LEVEL_WITH_LIMITS",
+          "source_trace_count": 3
+        },
+        {
+          "pointer": "/circuits/6",
+          "group_id": "CA07",
+          "locator": "Lamp/ground",
+          "visual_observation": "Both assemblies ground pin3, left 31/2 right 31/1; separate 31/31 depictions with SB to 31/10.",
+          "comparison": "CORROBORATED_AT_GROUP_LEVEL_WITH_LIMITS",
+          "source_trace_count": 5
+        }
+      ]
+    },
+    {
+      "printed_page": 58,
+      "pdf_page": 60,
+      "record_id": "TP3904202-P058-R19",
+      "blob": "0de41253ef92ff558cb96eeacb4d47a4effe63df",
+      "scope": "EUROPEAN_OPTION_GERMANY_DOCUMENT_ASSOCIATION",
+      "status": {
+        "image": "CONFIRMED",
+        "scope": "EUROPEAN_OPTION_GERMANY_DOCUMENT_ASSOCIATION",
+        "page_capture_closed": false,
+        "page_audit_complete": false,
+        "topology_approved": false,
+        "target": "OWNER_EUROPEAN_GLASS_HEADLAMP_BASELINE_OPTION_UNVERIFIED"
+      },
+      "groups": [
+        {
+          "pointer": "/circuits/0",
+          "group_id": "BW01",
+          "locator": "Left upper motor/lamp",
+          "visual_observation": "6/38 pins 1 GN-BN, 2 GR, 3 BN; C2:3 two wheel-side leads GN and GN-BN; C2:15 GR; motor BN and lamp SB join at 31/2.",
+          "comparison": "CORROBORATED_AT_GROUP_LEVEL_WITH_LIMITS",
+          "source_trace_count": 5
+        },
+        {
+          "pointer": "/circuits/1",
+          "group_id": "BW02",
+          "locator": "Right upper motor/lamp",
+          "visual_observation": "6/39 pins 1 GN-BN, 2 GR, 3 BN (BN-SB); C3:2 two wheel-side leads GN-W and GN-BN; C3:16 GR; return junction 31/1.",
+          "comparison": "CORROBORATED_AT_GROUP_LEVEL_WITH_LIMITS",
+          "source_trace_count": 5
+        },
+        {
+          "pointer": "/circuits/2",
+          "group_id": "BW03",
+          "locator": "3/59 and external references",
+          "visual_observation": "Two GR leads at pin1, BL pin2 to 5/1B:1 through drawn inline symbol; W pin4 forks at explicit junction to 11/21:2 and 5/1A:5; SB pin3 to 31/31.",
+          "comparison": "CORROBORATED_AT_GROUP_LEVEL_WITH_LIMITS",
+          "source_trace_count": 6
+        },
+        {
+          "pointer": "/circuits/3",
+          "group_id": "BW04",
+          "locator": "Permanent R",
+          "visual_observation": "15/1 to relay30 through explicitly drawn unnumbered circular junction; two R to ignition 30; 15/2 rail and R to switch3.",
+          "comparison": "CORROBORATED_AT_GROUP_LEVEL_WITH_LIMITS",
+          "source_trace_count": 6
+        },
+        {
+          "pointer": "/circuits/4",
+          "group_id": "BW05",
+          "locator": "F25 and 2/37",
+          "visual_observation": "Both BL-Y leads attach to same upper F25 drawn contact; lower contact no external wire. Coil labels 85 Y-W, 86 SB confirmed as printed, conflicts with p54/56. 87 W, 87b Y.",
+          "comparison": "CORROBORATED_AT_GROUP_LEVEL_WITH_LIMITS",
+          "source_trace_count": 7
+        },
+        {
+          "pointer": "/circuits/5",
+          "group_id": "BW06",
+          "locator": "7/75 and operational inset",
+          "visual_observation": "56b Y-W through 3/2:5 reference to 56B/6; GN and GN-W via F19/20 to front connector branches; lower inset red highlight does not establish voltage or movement.",
+          "comparison": "CORROBORATED_AT_GROUP_LEVEL_WITH_LIMITS",
+          "source_trace_count": 4
+        }
+      ]
+    },
+    {
+      "printed_page": 60,
+      "pdf_page": 62,
+      "record_id": "TP3904202-P060-R16",
+      "blob": "7c06a88cefc2fcacbd6ccd6b66469294bd6e0a4c",
+      "scope": "EUROPEAN_GENERAL_WITH_REGIONAL_AND_BODY_VARIANTS",
+      "status": {
+        "image": "CONFIRMED",
+        "scope": "EUROPEAN_GENERAL_WITH_REGIONAL_AND_BODY_VARIANTS",
+        "page_capture_closed": false,
+        "page_audit_complete": false,
+        "topology_approved": false,
+        "target": "OWNER_EUROPEAN_GLASS_HEADLAMP_BASELINE_EXACT_OPTION_UNVERIFIED"
+      },
+      "groups": [
+        {
+          "pointer": "/circuits/0",
+          "group_id": "PL01",
+          "locator": "Upper permanent/ignition",
+          "visual_observation": "Twin R 30 leads; F25 upper same-side BL-Y tap; lower drawn contact lacks external lead; 15/2 R switch3.",
+          "comparison": "CORROBORATED_AT_GROUP_LEVEL_WITH_LIMITS",
+          "source_trace_count": 8
+        },
+        {
+          "pointer": "/circuits/1",
+          "group_id": "PL02",
+          "locator": "2/37",
+          "visual_observation": "Printed numeric 1 R, 2 Y-W, 3 two W leads, 4 SB, 5 unconnected external; W feed to common F21/F22 upper. No relay socket fitment inference.",
+          "comparison": "CORROBORATED_AT_GROUP_LEVEL_WITH_LIMITS",
+          "source_trace_count": 6
+        },
+        {
+          "pointer": "/circuits/2",
+          "group_id": "PL03",
+          "locator": "F21/F22 and D5",
+          "visual_observation": "F21 lower W three drawn branches and visible 3/2 labels; F22 lower GR three branches and visible 3/2 labels; exact branch alias beyond visible placement unresolved; C1:26→D5:7 W, C1:27→D5:5 GR dashed.",
+          "comparison": "CORROBORATED_AT_GROUP_LEVEL_WITH_LIMITS",
+          "source_trace_count": 7
+        },
+        {
+          "pointer": "/circuits/3",
+          "group_id": "PL04",
+          "locator": "Front position lights",
+          "visual_observation": "C2:14 W to 10/11:1; C3:4 GR to 10/12:1; C9:3 and C139:1 side stubs on GR route, not proven series contacts; both lamp3 SB to respective grounds.",
+          "comparison": "CORROBORATED_AT_GROUP_LEVEL_WITH_LIMITS",
+          "source_trace_count": 4
+        },
+        {
+          "pointer": "/circuits/4",
+          "group_id": "PL05",
+          "locator": "Monitor",
+          "visual_observation": "57L/15 W→58L/13 R→C1:2; 57R/14 GR→58R/12 BN-W→C1:1; no threshold.",
+          "comparison": "CORROBORATED_AT_GROUP_LEVEL_WITH_LIMITS",
+          "source_trace_count": 4
+        },
+        {
+          "pointer": "/circuits/5",
+          "group_id": "PL06",
+          "locator": "Sedan rear",
+          "visual_observation": "Four carrier feeds cross body: R to 10/51 and 10/45 pin1; BN-W to 10/52 and 10/44 pin1; pin5 returns form two distinct drawn junctions leading to 31/13.",
+          "comparison": "CORROBORATED_AT_GROUP_LEVEL_WITH_LIMITS",
+          "source_trace_count": 6
+        },
+        {
+          "pointer": "/circuits/6",
+          "group_id": "PL07",
+          "locator": "Sedan plate lamps",
+          "visual_observation": "C1:6 W to unnumbered two-pin connector1 and parallel 10/20,10/21; SB return connector2 joins upper sedan return junction.",
+          "comparison": "CORROBORATED_AT_GROUP_LEVEL_WITH_LIMITS",
+          "source_trace_count": 2
+        },
+        {
+          "pointer": "/circuits/7",
+          "group_id": "PL08",
+          "locator": "Estate inset",
+          "visual_observation": "Dashed top continuations separately to 10/51 R, 10/44 BN-W, C22:2 W→C25:1; plate return C25:2→C22:6 to left junction and 31/11; right ground 31/12.",
+          "comparison": "CORROBORATED_AT_GROUP_LEVEL_WITH_LIMITS",
+          "source_trace_count": 4
+        }
+      ]
+    }
+  ],
+  "supplements": [
+    {
+      "page": 58,
+      "pointer": "/circuits/3",
+      "observation": "Explicit unnumbered circular junction on R lead between 15/1 and relay30; existing trace says via junction; retain symbol as documentary only."
+    },
+    {
+      "page": 60,
+      "pointer": "/circuits/2",
+      "observation": "F21 and F22 lower contact each show three external branches; labels 2/3 visible. Do not assign unlabeled branch to pin1 without further evidence."
+    }
+  ],
+  "integrity": {
+    "manifest_blob": "e5211146bca37e6789b5e6c032b2563599d0c06f",
+    "frozen_count": 222,
+    "selected_page_blobs_match": true,
+    "gate_blob": "bd6662a6b9981314161321bb96382b3c562e2af2",
+    "scope_blob": "7b86a1b2f84d9bf50b9533a45c8e001d2d01c355",
+    "baseline_diff": [
+      {
+        "path": "research/tp3904202/post_audit/progress.json",
+        "status": "modified"
+      },
+      {
+        "path": "research/tp3904202/post_audit/s00_frozen_b13/collect_queue.json",
+        "status": "added"
+      },
+      {
+        "path": "research/tp3904202/post_audit/s00_frozen_b13/regression_candidate_delta.json",
+        "status": "added"
+      },
+      {
+        "path": "research/tp3904202/post_audit/s00_frozen_b13/s00_baseline_manifest.json",
+        "status": "added"
+      },
+      {
+        "path": "research/tp3904202/post_audit/s00_frozen_b13/s00_status_delta.json",
+        "status": "added"
+      },
+      {
+        "path": "research/tp3904202/post_audit/s00_headlamp_path_coverage_l1.json",
+        "status": "added"
+      }
+    ],
+    "method": "Connector returned blob identifiers compared for selected four pages, gate and scope, plus baseline commit comparison; no local exact-byte full tree verification or output hash recomputation.",
+    "historical_gate": {
+      "batch": "S00-B13",
+      "queue": 13131,
+      "scope": "Historical actual run only; no gate/ledger/page changes in reported compare; not a new gate execution."
+    },
+    "new_gate_executed": false
+  },
+  "limits": [
+    "Group-level source-local reread only; not independent exhaustive conductor proof or S60.",
+    "No candidate disposition, canonical page changes, physical socket mapping, topology or vehicle/runtime approval.",
+    "USA/Canada comparison only; European option and body variants remain conditional.",
+    "Existing p58 coil alias conflict and p60 rear color conflict retained.",
+    "Original Python execution blocked by unavailable local Git HTTPS/DNS and lack of complete exact-byte connector transfer."
+  ],
+  "safety": {
+    "topology_approved": false,
+    "vehicle_connection_approved": false,
+    "runtime_changes": false
+  }
+}
