@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "record_id": "TP3904202-P058-R18",
+  "record_id": "TP3904202-P058-R19",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -124,15 +124,15 @@
       "id": "BW05",
       "topic": "Light switch and relay",
       "traces": [
-        "3/1:15I BL-Y → 3/2:1",
-        "11/25 upper/lower connection region referenced on BL-Y route; compact tap orientation not independently verified",
+        "3/1:15I BL-Y → J_15I_25_UPPER → 3/2:1",
+        "J_15I_25_UPPER → 11/25 upper drawn contact (same-side tap; no lower external lead in p58)",
         "3/2:3 R → 15/2",
         "3/2:7 W → 2/37:87",
         "3/2:4 Y-W → 16/1:6 → 2/37:85 as printed",
         "2/37:86 as printed SB → 31/31",
         "2/37:87b Y → 3/5:56"
       ],
-      "note": "p58 and p59 reverse the printed 85/86 coil labels vs p46/47/54/55/56/57. Preserve as source conflict; do not choose canonical DIN/cavity polarity or assume interchangeability. F25 compact geometry not resolved by this page.",
+      "note": "p58/p59 reverse printed coil aliases versus p46/p47 and other beam diagrams; preserve conflict. Enlarged p58 original shows both BL-Y leads joining the upper drawn contact of F25; no external lower lead. Not a series fuse between 15I and switch1. No exact physical socket alias, fitment or continuity inferred.",
       "source": {
         "printed_page": 58,
         "region": "Light switch and relay"
