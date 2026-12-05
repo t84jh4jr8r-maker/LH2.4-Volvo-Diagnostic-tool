@@ -1,0 +1,26 @@
+name: TP3904202 pinned snapshot export
+on:
+  push:
+    branches: [research/tp3904202-page-audit]
+    paths: [.github/workflows/tp3904202-snapshot-export-once.yml]
+permissions:
+  contents: read
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: bb0eaaa1434a8a298ae1cb6004f2d539a2dec619
+          persist-credentials: false
+      - name: Export exact pinned research tree
+        run: |
+          mkdir -p /tmp/export
+          git rev-parse HEAD > /tmp/export/source_commit.txt
+          git ls-tree -r HEAD research/tp3904202 .github/workflows/tp3904202-original-gate.yml > /tmp/export/tree.txt
+          git archive --format=zip -o /tmp/export/research.zip HEAD research/tp3904202 .github/workflows/tp3904202-original-gate.yml
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tp3904202-pinned-research
+          path: /tmp/export/
+          retention-days: 7
