@@ -1,0 +1,2243 @@
+{
+  "schema_version": 1,
+  "stage_id": "S00",
+  "batch_id": "S00-B12",
+  "status": "BLOCKED",
+  "baseline_sha": "2bc1dc6709afb2ec1ce40e6984ccae2279f8b05f",
+  "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
+  "pdf_physical_pages": 173,
+  "method": "Actual exact local PDF SHA verified; full p22/24/34/36 2.5x renders and selected 4x crop images inspected. Source pin maps independently transcribed from page terminal columns; compare presence and printed wire code to pinned current records. First endpoint/branch recorded for drawn pins, not exhaustive every conductor. Targeted enlarged branch findings, no S60 completeness claim.",
+  "records": [
+    {
+      "page": 22,
+      "pdf_page": 24,
+      "revision": "TP3904202-P022-R26",
+      "blob": "55491c7e18fe7fdc18a78fb0e84970ed886dd25a",
+      "source_status": {
+        "image": "CONFIRMED",
+        "page_capture_closed": false,
+        "page_audit_complete": false,
+        "topology_approved": false,
+        "target": "UNVERIFIED",
+        "scope": "All visible functional regions and 35 ECU cavity records inventoried; traces are document observations, not release netlist."
+      },
+      "source_pin_observations": [
+        {
+          "pointer": "/pin_records/0",
+          "pin": 1,
+          "drawn": true,
+          "original_wire": "Y-GR",
+          "original_first_endpoint_or_branch": "C3:18",
+          "record_wire": "Y-GR",
+          "record_trace": [
+            "4/23:1",
+            "4/10:17",
+            "C2:29",
+            "C3:18"
+          ],
+          "record_status": "DOCUMENT_TRACE",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p22 4/23 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/1",
+          "pin": 2,
+          "drawn": true,
+          "original_wire": "OR",
+          "original_first_endpoint_or_branch": "C54:8",
+          "record_wire": "OR",
+          "record_trace": [
+            "4/23:2",
+            "C54:8",
+            "J_TPS_IDLE",
+            "3/50:connector_1"
+          ],
+          "record_status": "DOCUMENT_TRACE",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p22 4/23 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/2",
+          "pin": 3,
+          "drawn": true,
+          "original_wire": "R-W",
+          "original_first_endpoint_or_branch": "C54:7",
+          "record_wire": "R-W",
+          "record_trace": [
+            "4/23:3",
+            "C54:7",
+            "3/50:connector_3"
+          ],
+          "record_status": "DOCUMENT_TRACE",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p22 4/23 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/3",
+          "pin": 4,
+          "drawn": true,
+          "original_wire": "W",
+          "original_first_endpoint_or_branch": "C3:12",
+          "record_wire": "W",
+          "record_trace": [
+            "4/23:4",
+            "C3:12",
+            "11/1:2"
+          ],
+          "record_status": "DOCUMENT_TRACE",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p22 4/23 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/4",
+          "pin": 5,
+          "drawn": true,
+          "original_wire": "BN",
+          "original_first_endpoint_or_branch": "C55:5 and local BN shield branch",
+          "record_wire": "BN",
+          "record_trace": [
+            "4/23:5",
+            "C55:5",
+            "J_31_33",
+            "31/33"
+          ],
+          "record_status": "PARTIAL_DOCUMENT_TRACE",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p22 4/23 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/5",
+          "pin": 6,
+          "drawn": true,
+          "original_wire": "BL-GN",
+          "original_first_endpoint_or_branch": "C137:1",
+          "record_wire": "BL-GN",
+          "record_trace": [
+            "4/23:6",
+            "C137:1",
+            "C50:2",
+            "7/17:2"
+          ],
+          "record_status": "DOCUMENT_TRACE",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p22 4/23 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/6",
+          "pin": 7,
+          "drawn": true,
+          "original_wire": "BL-R",
+          "original_first_endpoint_or_branch": "C137:2",
+          "record_wire": "BL-R",
+          "record_trace": [
+            "4/23:7",
+            "C137:2",
+            "C50:3",
+            "7/17:3"
+          ],
+          "record_status": "DOCUMENT_TRACE",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p22 4/23 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/7",
+          "pin": 8,
+          "drawn": true,
+          "original_wire": "BL-W",
+          "original_first_endpoint_or_branch": "C137:3",
+          "record_wire": "BL-W",
+          "record_trace": [
+            "4/23:8",
+            "C137:3",
+            "C50:4",
+            "7/17:4"
+          ],
+          "record_status": "DOCUMENT_TRACE",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p22 4/23 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/8",
+          "pin": 9,
+          "drawn": true,
+          "original_wire": "BL-Y",
+          "original_first_endpoint_or_branch": "upper right common junction",
+          "record_wire": "BL-Y",
+          "record_trace": [
+            "4/23:9",
+            "J_LH9_SWITCHED",
+            "C3:9",
+            "2/23:2"
+          ],
+          "record_status": "DOCUMENT_TRACE",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p22 4/23 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/9",
+          "pin": 10,
+          "drawn": true,
+          "original_wire": "BL-SB",
+          "original_first_endpoint_or_branch": "C154:1",
+          "record_wire": "BL-SB",
+          "record_trace": [
+            "4/23:10",
+            "C154:1",
+            "J_FAN_LOW",
+            "2/11B:1"
+          ],
+          "record_status": "DOCUMENT_TRACE",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p22 4/23 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/10",
+          "pin": 11,
+          "drawn": true,
+          "original_wire": "W-SB",
+          "original_first_endpoint_or_branch": "C154:2",
+          "record_wire": "W-SB",
+          "record_trace": [
+            "4/23:11",
+            "C154:2",
+            "J_FAN_HIGH",
+            "2/11B:2"
+          ],
+          "record_status": "DOCUMENT_TRACE",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p22 4/23 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/11",
+          "pin": 12,
+          "drawn": true,
+          "original_wire": "GN-W",
+          "original_first_endpoint_or_branch": "C3:24",
+          "record_wire": "GN-W",
+          "record_trace": [
+            "4/23:12",
+            "C3:24",
+            "C2:25",
+            "17/11:A2"
+          ],
+          "record_status": "DOCUMENT_TRACE",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p22 4/23 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/12",
+          "pin": 13,
+          "drawn": true,
+          "original_wire": "GR-W",
+          "original_first_endpoint_or_branch": "C54:4",
+          "record_wire": "GR-W",
+          "record_trace": [
+            "4/23:13",
+            "C54:4",
+            "7/16:1"
+          ],
+          "record_status": "DOCUMENT_TRACE",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p22 4/23 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/13",
+          "pin": 14,
+          "drawn": true,
+          "original_wire": "GN-R",
+          "original_first_endpoint_or_branch": "A/C junction",
+          "record_wire": "GN-R",
+          "record_trace": [
+            "4/23:14",
+            "J_AC",
+            "C154:3",
+            "7/41:2"
+          ],
+          "record_status": "DOCUMENT_TRACE",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p22 4/23 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/14",
+          "pin": 15,
+          "drawn": true,
+          "original_wire": "GN-Y",
+          "original_first_endpoint_or_branch": "C3:21",
+          "record_wire": "GN-Y",
+          "record_trace": [
+            "4/23:15",
+            "C3:21",
+            "D1:2",
+            "OFFPAGE_4/6:23_OR_4/40:9"
+          ],
+          "record_status": "PARTIAL_DOCUMENT_TRACE",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p22 4/23 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/15",
+          "pin": 16,
+          "drawn": false,
+          "original_wire": null,
+          "original_first_endpoint_or_branch": null,
+          "record_wire": null,
+          "record_trace": [],
+          "record_status": "NOT_DRAWN_IN_P22",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p22 4/23 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/16",
+          "pin": 17,
+          "drawn": true,
+          "original_wire": "SB",
+          "original_first_endpoint_or_branch": "C54:6",
+          "record_wire": "SB",
+          "record_trace": [
+            "4/23:17",
+            "C54:6",
+            "31/32"
+          ],
+          "record_status": "DOCUMENT_TRACE",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p22 4/23 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/17",
+          "pin": 18,
+          "drawn": true,
+          "original_wire": "GR",
+          "original_first_endpoint_or_branch": "C55:7",
+          "record_wire": "GR",
+          "record_trace": [
+            "4/23:18",
+            "C55:7",
+            "J_INJ_RETURN"
+          ],
+          "record_status": "DOCUMENT_TRACE",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p22 4/23 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/18",
+          "pin": 19,
+          "drawn": true,
+          "original_wire": "SB",
+          "original_first_endpoint_or_branch": "C105 upper lead",
+          "record_wire": "SB",
+          "record_trace": [
+            "4/23:19",
+            "C105:upper",
+            "18/1"
+          ],
+          "record_status": "PARTIAL_DOCUMENT_TRACE",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p22 4/23 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/19",
+          "pin": 20,
+          "drawn": true,
+          "original_wire": "Y-SB",
+          "original_first_endpoint_or_branch": "C3:14",
+          "record_wire": "Y-SB",
+          "record_trace": [
+            "4/23:20",
+            "C3:14",
+            "2/23:4"
+          ],
+          "record_status": "DOCUMENT_TRACE",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p22 4/23 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/20",
+          "pin": 21,
+          "drawn": true,
+          "original_wire": "R-SB",
+          "original_first_endpoint_or_branch": "2/12:1",
+          "record_wire": "R-SB",
+          "record_trace": [
+            "4/23:21",
+            "2/12:1"
+          ],
+          "record_status": "DOCUMENT_TRACE",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p22 4/23 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/21",
+          "pin": 22,
+          "drawn": true,
+          "original_wire": "BN-W",
+          "original_first_endpoint_or_branch": "C3:11",
+          "record_wire": "BN-W",
+          "record_trace": [
+            "4/23:22",
+            "C3:11",
+            "C2:26",
+            "4/10:3"
+          ],
+          "record_status": "DOCUMENT_TRACE",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p22 4/23 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/22",
+          "pin": 23,
+          "drawn": true,
+          "original_wire": "Y-W",
+          "original_first_endpoint_or_branch": "C55:3 dashed B200/230G",
+          "record_wire": "Y-W",
+          "record_trace": [
+            "4/23:23",
+            "C55:3",
+            "C50:6",
+            "7/17:6"
+          ],
+          "record_status": "DOCUMENT_TRACE",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p22 4/23 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/23",
+          "pin": 24,
+          "drawn": true,
+          "original_wire": "GN",
+          "original_first_endpoint_or_branch": "C300:4 with dashed BN shield depiction",
+          "record_wire": "GN",
+          "record_trace": [
+            "4/23:24",
+            "C300:4"
+          ],
+          "record_status": "PARTIAL_DOCUMENT_TRACE",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p22 4/23 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/24",
+          "pin": 25,
+          "drawn": true,
+          "original_wire": "Y",
+          "original_first_endpoint_or_branch": "C55:2",
+          "record_wire": "Y",
+          "record_trace": [
+            "4/23:25",
+            "C55:2",
+            "C50:7",
+            "4/10:8"
+          ],
+          "record_status": "DOCUMENT_TRACE",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p22 4/23 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/25",
+          "pin": 26,
+          "drawn": false,
+          "original_wire": null,
+          "original_first_endpoint_or_branch": null,
+          "record_wire": null,
+          "record_trace": [],
+          "record_status": "NOT_DRAWN_IN_P22",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p22 4/23 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/26",
+          "pin": 27,
+          "drawn": false,
+          "original_wire": null,
+          "original_first_endpoint_or_branch": null,
+          "record_wire": null,
+          "record_trace": [],
+          "record_status": "NOT_DRAWN_IN_P22",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p22 4/23 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/27",
+          "pin": 28,
+          "drawn": true,
+          "original_wire": "GR-R",
+          "original_first_endpoint_or_branch": "C3:19",
+          "record_wire": "GR-R",
+          "record_trace": [
+            "4/23:28",
+            "C3:19",
+            "C2:37",
+            "4/10:4"
+          ],
+          "record_status": "DOCUMENT_TRACE",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p22 4/23 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/28",
+          "pin": 29,
+          "drawn": true,
+          "original_wire": "BN-SB",
+          "original_first_endpoint_or_branch": "C123 lower lead",
+          "record_wire": "BN-SB",
+          "record_trace": [
+            "4/23:29",
+            "C123:lower",
+            "18/2"
+          ],
+          "record_status": "PARTIAL_DOCUMENT_TRACE",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p22 4/23 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/29",
+          "pin": 30,
+          "drawn": true,
+          "original_wire": "P-W",
+          "original_first_endpoint_or_branch": "C3:5",
+          "record_wire": "P-W",
+          "record_trace": [
+            "4/23:30",
+            "C3:5",
+            "J_START"
+          ],
+          "record_status": "DOCUMENT_TRACE",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p22 4/23 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/30",
+          "pin": 31,
+          "drawn": true,
+          "original_wire": "Y-R",
+          "original_first_endpoint_or_branch": "C55:4 dashed B230FD",
+          "record_wire": "Y-R",
+          "record_trace": [
+            "4/23:31",
+            "C55:4",
+            "C132:8",
+            "8/42:2"
+          ],
+          "record_status": "DOCUMENT_TRACE",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p22 4/23 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/31",
+          "pin": 32,
+          "drawn": false,
+          "original_wire": null,
+          "original_first_endpoint_or_branch": null,
+          "record_wire": null,
+          "record_trace": [],
+          "record_status": "NOT_DRAWN_IN_P22",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p22 4/23 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/32",
+          "pin": 33,
+          "drawn": true,
+          "original_wire": "R-SB",
+          "original_first_endpoint_or_branch": "C54:1",
+          "record_wire": "R-SB",
+          "record_trace": [
+            "4/23:33",
+            "C54:1",
+            "8/5:2"
+          ],
+          "record_status": "DOCUMENT_TRACE",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p22 4/23 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/33",
+          "pin": 34,
+          "drawn": true,
+          "original_wire": "VO-W",
+          "original_first_endpoint_or_branch": "C3:25",
+          "record_wire": "VO-W",
+          "record_trace": [
+            "4/23:34",
+            "C3:25",
+            "5/1E"
+          ],
+          "record_status": "DOCUMENT_TRACE",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p22 4/23 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/34",
+          "pin": 35,
+          "drawn": true,
+          "original_wire": "BL",
+          "original_first_endpoint_or_branch": "C3:10",
+          "record_wire": "BL",
+          "record_trace": [
+            "4/23:35",
+            "C3:10",
+            "J_IGN_BL"
+          ],
+          "record_status": "PARTIAL_DOCUMENT_TRACE",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p22 4/23 terminal column; original full page 2.5x"
+        }
+      ],
+      "existing_circuit_groups": [
+        {
+          "pointer": "/circuits/0",
+          "id": "N01",
+          "trace_count": 8
+        },
+        {
+          "pointer": "/circuits/1",
+          "id": "N02",
+          "trace_count": 8
+        },
+        {
+          "pointer": "/circuits/2",
+          "id": "N03",
+          "trace_count": 7
+        },
+        {
+          "pointer": "/circuits/3",
+          "id": "N04",
+          "trace_count": 3
+        },
+        {
+          "pointer": "/circuits/4",
+          "id": "N05",
+          "trace_count": 11
+        },
+        {
+          "pointer": "/circuits/5",
+          "id": "N06",
+          "trace_count": 2
+        },
+        {
+          "pointer": "/circuits/6",
+          "id": "N07",
+          "trace_count": 4
+        },
+        {
+          "pointer": "/circuits/7",
+          "id": "N08",
+          "trace_count": 6
+        },
+        {
+          "pointer": "/circuits/8",
+          "id": "N09",
+          "trace_count": 3
+        },
+        {
+          "pointer": "/circuits/9",
+          "id": "N10",
+          "trace_count": 4
+        },
+        {
+          "pointer": "/circuits/10",
+          "id": "N11",
+          "trace_count": 7
+        },
+        {
+          "pointer": "/circuits/11",
+          "id": "N12",
+          "trace_count": 7
+        },
+        {
+          "pointer": "/circuits/12",
+          "id": "N13",
+          "trace_count": 2
+        },
+        {
+          "pointer": "/circuits/13",
+          "id": "N14",
+          "trace_count": 8
+        },
+        {
+          "pointer": "/circuits/14",
+          "id": "N15",
+          "trace_count": 4
+        },
+        {
+          "pointer": "/circuits/15",
+          "id": "N16",
+          "trace_count": 5
+        },
+        {
+          "pointer": "/circuits/16",
+          "id": "N17",
+          "trace_count": 4
+        }
+      ],
+      "unresolved": [
+        "Independent segment-by-segment proof not performed; paths represented as chains, not executable edge list.",
+        "C300 sensor-side variants and BN/GN connection, C105/C123 AUTO bridge state, 11/12–13 physical terminals, D1 exact pin and equipment variant.",
+        "Exact relay/fuse pin numbering, polarity, timing, dynamic behavior and safe probing remain unverified.",
+        "23-page title conflict; corroboration only."
+      ]
+    },
+    {
+      "page": 24,
+      "pdf_page": 26,
+      "revision": "TP3904202-P024-R8",
+      "blob": "0da0e0703b0d2cd74b607e488b4fdd844ad6a229",
+      "source_status": {
+        "image": "CONFIRMED",
+        "page_audit_complete": false,
+        "page_capture_closed": false,
+        "topology_approved": false,
+        "target": "TURBO_COMPARISON_ONLY",
+        "scope": "Manual functional chains and ECU cavity inventory; not independent exhaustive edge proof"
+      },
+      "source_pin_observations": [
+        {
+          "pointer": "/pin_records/0",
+          "pin": 1,
+          "drawn": true,
+          "original_wire": "Y-GR",
+          "original_first_endpoint_or_branch": "C3:18",
+          "record_wire": "Y-GR",
+          "record_trace": "C3:18 C2:29 4/10:17",
+          "record_status": "DOCUMENT_OBSERVATION",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p24 4/23 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/1",
+          "pin": 2,
+          "drawn": true,
+          "original_wire": "OR",
+          "original_first_endpoint_or_branch": "C54:8",
+          "record_wire": "OR",
+          "record_trace": "C54:8 TPS harness1; C51:6 EZK7 branch",
+          "record_status": "DOCUMENT_OBSERVATION",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p24 4/23 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/2",
+          "pin": 3,
+          "drawn": false,
+          "original_wire": null,
+          "original_first_endpoint_or_branch": null,
+          "record_wire": null,
+          "record_trace": null,
+          "record_status": "NOT_DRAWN_IN_P24",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p24 4/23 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/3",
+          "pin": 4,
+          "drawn": true,
+          "original_wire": "W",
+          "original_first_endpoint_or_branch": "C3:12",
+          "record_wire": "W",
+          "record_trace": "C3:12 C2:32 junction; F1:3 / EZK5 BN(BN-W)",
+          "record_status": "DOCUMENT_OBSERVATION",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p24 4/23 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/4",
+          "pin": 5,
+          "drawn": true,
+          "original_wire": "BN",
+          "original_first_endpoint_or_branch": "C55:8 via local junction, and BN shield branch",
+          "record_wire": "BN",
+          "record_trace": "C55:8 31/33; C105/C123 and C300 alternate branch",
+          "record_status": "DOCUMENT_OBSERVATION",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p24 4/23 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/5",
+          "pin": 6,
+          "drawn": true,
+          "original_wire": "BL-GN",
+          "original_first_endpoint_or_branch": "7/17:2",
+          "record_wire": "BL-GN",
+          "record_trace": "7/17:2",
+          "record_status": "DOCUMENT_OBSERVATION",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p24 4/23 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/6",
+          "pin": 7,
+          "drawn": true,
+          "original_wire": "BL-R",
+          "original_first_endpoint_or_branch": "7/17:3",
+          "record_wire": "BL-R",
+          "record_trace": "7/17:3",
+          "record_status": "DOCUMENT_OBSERVATION",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p24 4/23 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/7",
+          "pin": 8,
+          "drawn": true,
+          "original_wire": "BL-W",
+          "original_first_endpoint_or_branch": "7/17:4",
+          "record_wire": "BL-W",
+          "record_trace": "7/17:4",
+          "record_status": "DOCUMENT_OBSERVATION",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p24 4/23 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/8",
+          "pin": 9,
+          "drawn": true,
+          "original_wire": "BL-Y",
+          "original_first_endpoint_or_branch": "upper switched common junction",
+          "record_wire": "BL-Y",
+          "record_trace": "C3:9 2/13:1 switched bus; MAF5, 7/47:1, IAC1",
+          "record_status": "DOCUMENT_OBSERVATION",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p24 4/23 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/9",
+          "pin": 10,
+          "drawn": true,
+          "original_wire": "BL-SB",
+          "original_first_endpoint_or_branch": "C154:1",
+          "record_wire": "BL-SB",
+          "record_trace": "C154:1 7/38:1 2/11B:1",
+          "record_status": "DOCUMENT_OBSERVATION",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p24 4/23 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/10",
+          "pin": 11,
+          "drawn": true,
+          "original_wire": "W-SB",
+          "original_first_endpoint_or_branch": "C154:2",
+          "record_wire": "W-SB",
+          "record_trace": "C154:2 2/11B:2 7/40:2",
+          "record_status": "DOCUMENT_OBSERVATION",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p24 4/23 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/11",
+          "pin": 12,
+          "drawn": true,
+          "original_wire": "GN-GR",
+          "original_first_endpoint_or_branch": "C3:6",
+          "record_wire": "GN-GR",
+          "record_trace": "C3:6 C2:25 17/11:A2",
+          "record_status": "DOCUMENT_OBSERVATION",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p24 4/23 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/12",
+          "pin": 13,
+          "drawn": true,
+          "original_wire": "GR-W",
+          "original_first_endpoint_or_branch": "C54:4",
+          "record_wire": "GR-W",
+          "record_trace": "C54:4 7/16:1",
+          "record_status": "DOCUMENT_OBSERVATION",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p24 4/23 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/13",
+          "pin": 14,
+          "drawn": true,
+          "original_wire": "GN-R",
+          "original_first_endpoint_or_branch": "A/C junction",
+          "record_wire": "GN-R",
+          "record_trace": "C154:3 7/41:2; C54:2 A/C clutch",
+          "record_status": "DOCUMENT_OBSERVATION",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p24 4/23 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/14",
+          "pin": 15,
+          "drawn": true,
+          "original_wire": "GN-Y",
+          "original_first_endpoint_or_branch": "C3:21",
+          "record_wire": "GN-Y",
+          "record_trace": "C3:21 D1:2 4/6:23 or 4/40:9",
+          "record_status": "DOCUMENT_OBSERVATION",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p24 4/23 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/15",
+          "pin": 16,
+          "drawn": false,
+          "original_wire": null,
+          "original_first_endpoint_or_branch": null,
+          "record_wire": null,
+          "record_trace": null,
+          "record_status": "NOT_DRAWN_IN_P24",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p24 4/23 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/16",
+          "pin": 17,
+          "drawn": true,
+          "original_wire": "SB",
+          "original_first_endpoint_or_branch": "C54:6 and TPS ground branch",
+          "record_wire": "SB",
+          "record_trace": "C54:6 31/32 TPS harness2",
+          "record_status": "DOCUMENT_OBSERVATION",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p24 4/23 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/17",
+          "pin": 18,
+          "drawn": true,
+          "original_wire": "GR",
+          "original_first_endpoint_or_branch": "C55:7",
+          "record_wire": "GR",
+          "record_trace": "C55:7 injector common return",
+          "record_status": "DOCUMENT_OBSERVATION",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p24 4/23 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/18",
+          "pin": 19,
+          "drawn": true,
+          "original_wire": "SB",
+          "original_first_endpoint_or_branch": "C105 upper lead",
+          "record_wire": "SB",
+          "record_trace": "C105 upper / 18/1",
+          "record_status": "DOCUMENT_OBSERVATION",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p24 4/23 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/19",
+          "pin": 20,
+          "drawn": true,
+          "original_wire": "Y-SB",
+          "original_first_endpoint_or_branch": "C3:14",
+          "record_wire": "Y-SB",
+          "record_trace": "C3:14 2/13:2",
+          "record_status": "DOCUMENT_OBSERVATION",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p24 4/23 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/20",
+          "pin": 21,
+          "drawn": true,
+          "original_wire": "R",
+          "original_first_endpoint_or_branch": "C3:22",
+          "record_wire": "R",
+          "record_trace": "C3:22 2/13:4",
+          "record_status": "DOCUMENT_OBSERVATION",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p24 4/23 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/21",
+          "pin": 22,
+          "drawn": true,
+          "original_wire": "BN-W",
+          "original_first_endpoint_or_branch": "C3:11",
+          "record_wire": "BN-W",
+          "record_trace": "C3:11 C2:26 4/10:3; 5/1C:9 branch",
+          "record_status": "DOCUMENT_OBSERVATION",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p24 4/23 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/22",
+          "pin": 23,
+          "drawn": true,
+          "original_wire": "Y-W",
+          "original_first_endpoint_or_branch": "7/17:6 dashed B230GT",
+          "record_wire": "Y-W",
+          "record_trace": "7/17:6 B230GT only (printed dashed)",
+          "record_status": "DOCUMENT_OBSERVATION",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p24 4/23 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/23",
+          "pin": 24,
+          "drawn": true,
+          "original_wire": "GN",
+          "original_first_endpoint_or_branch": "C300:4 with dashed BN shield depiction",
+          "record_wire": "GN",
+          "record_trace": "C300:4; dashed BN variant to ground branch",
+          "record_status": "DOCUMENT_OBSERVATION",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p24 4/23 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/24",
+          "pin": 25,
+          "drawn": true,
+          "original_wire": "Y",
+          "original_first_endpoint_or_branch": "C55:2",
+          "record_wire": "Y",
+          "record_trace": "C55:2 C50:7 4/10:8",
+          "record_status": "DOCUMENT_OBSERVATION",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p24 4/23 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/25",
+          "pin": 26,
+          "drawn": false,
+          "original_wire": null,
+          "original_first_endpoint_or_branch": null,
+          "record_wire": null,
+          "record_trace": null,
+          "record_status": "NOT_DRAWN_IN_P24",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p24 4/23 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/26",
+          "pin": 27,
+          "drawn": false,
+          "original_wire": null,
+          "original_first_endpoint_or_branch": null,
+          "record_wire": null,
+          "record_trace": null,
+          "record_status": "NOT_DRAWN_IN_P24",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p24 4/23 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/27",
+          "pin": 28,
+          "drawn": true,
+          "original_wire": "GR-R",
+          "original_first_endpoint_or_branch": "C3:19",
+          "record_wire": "GR-R",
+          "record_trace": "C3:19 C2:37 4/10:4; C55:3 accessory branch",
+          "record_status": "DOCUMENT_OBSERVATION",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p24 4/23 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/28",
+          "pin": 29,
+          "drawn": true,
+          "original_wire": "BN-SB",
+          "original_first_endpoint_or_branch": "C123 lower lead",
+          "record_wire": "BN-SB",
+          "record_trace": "C123 lower / 18/2",
+          "record_status": "DOCUMENT_OBSERVATION",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p24 4/23 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/29",
+          "pin": 30,
+          "drawn": true,
+          "original_wire": "P-W",
+          "original_first_endpoint_or_branch": "C3:7",
+          "record_wire": "P-W",
+          "record_trace": "C3:7 start request junction",
+          "record_status": "DOCUMENT_OBSERVATION",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p24 4/23 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/30",
+          "pin": 31,
+          "drawn": false,
+          "original_wire": null,
+          "original_first_endpoint_or_branch": null,
+          "record_wire": null,
+          "record_trace": null,
+          "record_status": "NOT_DRAWN_IN_P24",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p24 4/23 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/31",
+          "pin": 32,
+          "drawn": false,
+          "original_wire": null,
+          "original_first_endpoint_or_branch": null,
+          "record_wire": null,
+          "record_trace": null,
+          "record_status": "NOT_DRAWN_IN_P24",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p24 4/23 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/32",
+          "pin": 33,
+          "drawn": true,
+          "original_wire": "R-SB",
+          "original_first_endpoint_or_branch": "C54:1",
+          "record_wire": "R-SB",
+          "record_trace": "C54:1 IAC2",
+          "record_status": "DOCUMENT_OBSERVATION",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p24 4/23 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/33",
+          "pin": 34,
+          "drawn": true,
+          "original_wire": "VO-W",
+          "original_first_endpoint_or_branch": "C3:25",
+          "record_wire": "VO-W",
+          "record_trace": "C3:25 5/1E",
+          "record_status": "DOCUMENT_OBSERVATION",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p24 4/23 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/34",
+          "pin": 35,
+          "drawn": true,
+          "original_wire": "BL",
+          "original_first_endpoint_or_branch": "C3:10",
+          "record_wire": "BL",
+          "record_trace": "C3:10 F13 upper/15R common drawn junction",
+          "record_status": "DOCUMENT_OBSERVATION",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p24 4/23 terminal column; original full page 2.5x"
+        }
+      ],
+      "existing_circuit_groups": [
+        {
+          "pointer": "/circuits/0",
+          "id": "T01",
+          "trace_count": 6
+        },
+        {
+          "pointer": "/circuits/1",
+          "id": "T02",
+          "trace_count": 7
+        },
+        {
+          "pointer": "/circuits/2",
+          "id": "T03",
+          "trace_count": 11
+        },
+        {
+          "pointer": "/circuits/3",
+          "id": "T04",
+          "trace_count": 9
+        },
+        {
+          "pointer": "/circuits/4",
+          "id": "T05",
+          "trace_count": 8
+        },
+        {
+          "pointer": "/circuits/5",
+          "id": "T06",
+          "trace_count": 5
+        },
+        {
+          "pointer": "/circuits/6",
+          "id": "T07",
+          "trace_count": 4
+        },
+        {
+          "pointer": "/circuits/7",
+          "id": "T08",
+          "trace_count": 6
+        },
+        {
+          "pointer": "/circuits/8",
+          "id": "T09",
+          "trace_count": 8
+        }
+      ],
+      "unresolved": [
+        "Exact 2/13 DIN labels and physical timing/coil suppression",
+        "7/47 ground terminal number; 20/15 internal resistor values/terminal geometry",
+        "C300 dashed BN vs GN branch, sensor-side variant; C105/C123 closure states",
+        "Independent segment-to-pixel coverage and canonical netlist not complete",
+        "Installed equipment, safe measurement and all runtime use unapproved"
+      ]
+    },
+    {
+      "page": 34,
+      "pdf_page": 36,
+      "revision": "TP3904202-P034-R6",
+      "blob": "44576cbace87ba3a7fbfafd723e1f78146917074",
+      "source_status": {
+        "image": "CONFIRMED",
+        "page_capture_closed": false,
+        "page_audit_complete": false,
+        "topology_approved": false,
+        "target": "DOCUMENT_PROFILE_CANDIDATE",
+        "scope": "Manual functional trace of p34 with p35 physical corroboration, not independent exhaustive segment proof"
+      },
+      "source_pin_observations": [
+        {
+          "pointer": "/pin_records/0",
+          "pin": 1,
+          "drawn": true,
+          "original_wire": "Y-R",
+          "original_first_endpoint_or_branch": "17/11:A6",
+          "record_wire": "Y-R",
+          "record_trace": "17/11:A6",
+          "record_status": "DOCUMENT_OBSERVATION",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p34 4/10 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/1",
+          "pin": 2,
+          "drawn": true,
+          "original_wire": "R-SB",
+          "original_first_endpoint_or_branch": "C51:7",
+          "record_wire": "R-SB",
+          "record_trace": "C51:7 → 7/16:2",
+          "record_status": "DOCUMENT_OBSERVATION",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p34 4/10 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/2",
+          "pin": 3,
+          "drawn": true,
+          "original_wire": "BN-W",
+          "original_first_endpoint_or_branch": "C2:26",
+          "record_wire": "BN-W",
+          "record_trace": "C2:26 → C3:11 → LH22; C2:26 → 5/1C:9",
+          "record_status": "DOCUMENT_OBSERVATION",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p34 4/10 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/3",
+          "pin": 4,
+          "drawn": true,
+          "original_wire": "GR-R",
+          "original_first_endpoint_or_branch": "C2:37",
+          "record_wire": "GR-R",
+          "record_trace": "C2:37 → C3:19 → LH28",
+          "record_status": "DOCUMENT_OBSERVATION",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p34 4/10 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/4",
+          "pin": 5,
+          "drawn": true,
+          "original_wire": "BN",
+          "original_first_endpoint_or_branch": "C2:9",
+          "record_wire": "BN",
+          "record_trace": "C2:9 → 11/1:3 / 11/2 bridge region",
+          "record_status": "DOCUMENT_OBSERVATION",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p34 4/10 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/5",
+          "pin": 6,
+          "drawn": true,
+          "original_wire": "BL",
+          "original_first_endpoint_or_branch": "ignition junction",
+          "record_wire": "BL",
+          "record_trace": "J_IGN → C2:28 → F12/F13 region; A4 and 4/15:4 branch",
+          "record_status": "DOCUMENT_OBSERVATION",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p34 4/10 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/6",
+          "pin": 7,
+          "drawn": true,
+          "original_wire": "OR",
+          "original_first_endpoint_or_branch": "C51:6",
+          "record_wire": "OR",
+          "record_trace": "C51:6 → TPS harness1; junction to C54:8 → LH2",
+          "record_status": "DOCUMENT_OBSERVATION",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p34 4/10 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/7",
+          "pin": 8,
+          "drawn": true,
+          "original_wire": "Y",
+          "original_first_endpoint_or_branch": "C50:7",
+          "record_wire": "Y",
+          "record_trace": "C50:7 → C55:2 → LH25",
+          "record_status": "DOCUMENT_OBSERVATION",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p34 4/10 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/8",
+          "pin": 9,
+          "drawn": false,
+          "original_wire": null,
+          "original_first_endpoint_or_branch": null,
+          "record_wire": null,
+          "record_trace": null,
+          "record_status": "NOT_DRAWN_IN_P34",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p34 4/10 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/9",
+          "pin": 10,
+          "drawn": true,
+          "original_wire": "R",
+          "original_first_endpoint_or_branch": "C156:1",
+          "record_wire": "R",
+          "record_trace": "C156:1 → 7/25 connector top lead",
+          "record_status": "DOCUMENT_OBSERVATION",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p34 4/10 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/10",
+          "pin": 11,
+          "drawn": true,
+          "original_wire": "SB",
+          "original_first_endpoint_or_branch": "C156:3",
+          "record_wire": "SB",
+          "record_trace": "C156:3 → 7/25 connector lower lead; shield depiction",
+          "record_status": "DOCUMENT_OBSERVATION",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p34 4/10 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/11",
+          "pin": 12,
+          "drawn": true,
+          "original_wire": "SB",
+          "original_first_endpoint_or_branch": "C132:7",
+          "record_wire": "SB",
+          "record_trace": "C132:7 → 7/24:2",
+          "record_status": "DOCUMENT_OBSERVATION",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p34 4/10 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/12",
+          "pin": 13,
+          "drawn": true,
+          "original_wire": "GN",
+          "original_first_endpoint_or_branch": "C132:6",
+          "record_wire": "GN",
+          "record_trace": "C132:6 → 7/24:1",
+          "record_status": "DOCUMENT_OBSERVATION",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p34 4/10 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/13",
+          "pin": 14,
+          "drawn": true,
+          "original_wire": "SB",
+          "original_first_endpoint_or_branch": "dashed FD link to amplifier ground branch",
+          "record_wire": "SB",
+          "record_trace": "dashed B230FD → 4/15:2 ground branch",
+          "record_status": "FD_ONLY_DOCUMENT",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p34 4/10 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/14",
+          "pin": 15,
+          "drawn": true,
+          "original_wire": "GN-R",
+          "original_first_endpoint_or_branch": "8/17:1 FD",
+          "record_wire": "GN-R",
+          "record_trace": "8/17:1 B230FD",
+          "record_status": "FD_ONLY_DOCUMENT",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p34 4/10 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/15",
+          "pin": 16,
+          "drawn": true,
+          "original_wire": "GR",
+          "original_first_endpoint_or_branch": "4/15:5",
+          "record_wire": "GR",
+          "record_trace": "4/15:5",
+          "record_status": "DOCUMENT_OBSERVATION",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p34 4/10 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/16",
+          "pin": 17,
+          "drawn": true,
+          "original_wire": "Y-GR",
+          "original_first_endpoint_or_branch": "C2:29",
+          "record_wire": "Y-GR",
+          "record_trace": "C2:29 → C3:18 → LH1",
+          "record_status": "DOCUMENT_OBSERVATION",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p34 4/10 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/17",
+          "pin": 18,
+          "drawn": false,
+          "original_wire": null,
+          "original_first_endpoint_or_branch": null,
+          "record_wire": null,
+          "record_trace": null,
+          "record_status": "NOT_DRAWN_IN_P34",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p34 4/10 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/18",
+          "pin": 19,
+          "drawn": false,
+          "original_wire": null,
+          "original_first_endpoint_or_branch": null,
+          "record_wire": null,
+          "record_trace": null,
+          "record_status": "NOT_DRAWN_IN_P34",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p34 4/10 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/19",
+          "pin": 20,
+          "drawn": true,
+          "original_wire": "BN (BN-SB)",
+          "original_first_endpoint_or_branch": "C51:3",
+          "record_wire": "BN (BN-SB)",
+          "record_trace": "C51:3 → 31/33",
+          "record_status": "DOCUMENT_OBSERVATION",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p34 4/10 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/20",
+          "pin": 21,
+          "drawn": false,
+          "original_wire": null,
+          "original_first_endpoint_or_branch": null,
+          "record_wire": null,
+          "record_trace": null,
+          "record_status": "NOT_DRAWN_IN_P34",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p34 4/10 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/21",
+          "pin": 22,
+          "drawn": true,
+          "original_wire": "Y-SB",
+          "original_first_endpoint_or_branch": "C132:3 dashed FD",
+          "record_wire": "Y-SB",
+          "record_trace": "C132:3 → unnumbered 2-pin connector:1 → 7/37",
+          "record_status": "FD_ONLY_DOCUMENT",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p34 4/10 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/22",
+          "pin": 23,
+          "drawn": true,
+          "original_wire": "BL",
+          "original_first_endpoint_or_branch": "C156:2",
+          "record_wire": "BL",
+          "record_trace": "C156:2 → 7/25 connector middle lead",
+          "record_status": "DOCUMENT_OBSERVATION",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p34 4/10 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/23",
+          "pin": 24,
+          "drawn": false,
+          "original_wire": null,
+          "original_first_endpoint_or_branch": null,
+          "record_wire": null,
+          "record_trace": null,
+          "record_status": "NOT_DRAWN_IN_P34",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p34 4/10 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/24",
+          "pin": 25,
+          "drawn": false,
+          "original_wire": null,
+          "original_first_endpoint_or_branch": null,
+          "record_wire": null,
+          "record_trace": null,
+          "record_status": "NOT_DRAWN_IN_P34",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p34 4/10 terminal column; original full page 2.5x"
+        }
+      ],
+      "existing_circuit_groups": [
+        {
+          "pointer": "/circuits/0",
+          "id": "EZ01",
+          "trace_count": 4
+        },
+        {
+          "pointer": "/circuits/1",
+          "id": "EZ02",
+          "trace_count": 8
+        },
+        {
+          "pointer": "/circuits/2",
+          "id": "EZ03",
+          "trace_count": 4
+        },
+        {
+          "pointer": "/circuits/3",
+          "id": "EZ04",
+          "trace_count": 4
+        },
+        {
+          "pointer": "/circuits/4",
+          "id": "EZ05",
+          "trace_count": 4
+        },
+        {
+          "pointer": "/circuits/5",
+          "id": "EZ06",
+          "trace_count": 3
+        },
+        {
+          "pointer": "/circuits/6",
+          "id": "EZ07",
+          "trace_count": 3
+        },
+        {
+          "pointer": "/circuits/7",
+          "id": "EZ08",
+          "trace_count": 4
+        },
+        {
+          "pointer": "/circuits/8",
+          "id": "EZ09",
+          "trace_count": 4
+        },
+        {
+          "pointer": "/circuits/9",
+          "id": "EZ10",
+          "trace_count": 4
+        },
+        {
+          "pointer": "/circuits/10",
+          "id": "EZ11",
+          "trace_count": 3
+        }
+      ],
+      "unresolved": [
+        "Independent segment-by-segment completeness; fuse socket port/bridge exact mapping.",
+        "Actual CPS sensor type and detailed electrical specification, polarity, shielding termination and unpowered loading.",
+        "Amplifier physical housing cavity count, pin6/7 function if present, shielding/ground impedance, coil primary transient magnitude and safe acquisition.",
+        "Signal semantics of EZK3/4/8/17 and LH counterpart, frequency/direction under conditions, protocol.",
+        "Actual fitted hardware and all bench/vehicle validation."
+      ]
+    },
+    {
+      "page": 36,
+      "pdf_page": 38,
+      "revision": "TP3904202-P036-R3",
+      "blob": "08e9fbf2c7fcd6d44ade6874b296316ff2c671fa",
+      "source_status": {
+        "image": "CONFIRMED",
+        "page_capture_closed": false,
+        "page_audit_complete": false,
+        "topology_approved": false,
+        "target": "TURBO_COMPARISON_ONLY"
+      },
+      "source_pin_observations": [
+        {
+          "pointer": "/pin_records/0",
+          "pin": 1,
+          "drawn": true,
+          "original_wire": "Y-R",
+          "original_first_endpoint_or_branch": "17/11:A6",
+          "record_wire": "Y-R",
+          "record_trace": "17/11:A6",
+          "record_status": "DOCUMENT_OBSERVATION",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p36 4/10 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/1",
+          "pin": 2,
+          "drawn": true,
+          "original_wire": "R-SB",
+          "original_first_endpoint_or_branch": "C51:7",
+          "record_wire": "R-SB",
+          "record_trace": "C51:7 → 7/16 lower element",
+          "record_status": "DOCUMENT_OBSERVATION",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p36 4/10 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/2",
+          "pin": 3,
+          "drawn": true,
+          "original_wire": "BN-W",
+          "original_first_endpoint_or_branch": "C2:26",
+          "record_wire": "BN-W",
+          "record_trace": "C2:26 → C3:11 → LH22; branch 5/1C:9",
+          "record_status": "DOCUMENT_OBSERVATION",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p36 4/10 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/3",
+          "pin": 4,
+          "drawn": true,
+          "original_wire": "GR-R",
+          "original_first_endpoint_or_branch": "C2:37",
+          "record_wire": "GR-R",
+          "record_trace": "C2:37 → C3:19 → LH28",
+          "record_status": "DOCUMENT_OBSERVATION",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p36 4/10 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/4",
+          "pin": 5,
+          "drawn": true,
+          "original_wire": "BN (BN-W)",
+          "original_first_endpoint_or_branch": "C2:32",
+          "record_wire": "BN (BN-W)",
+          "record_trace": "C2:32 → 11/1:3",
+          "record_status": "DOCUMENT_OBSERVATION",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p36 4/10 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/5",
+          "pin": 6,
+          "drawn": true,
+          "original_wire": "BL",
+          "original_first_endpoint_or_branch": "ignition junction",
+          "record_wire": "BL",
+          "record_trace": "J_IGN → C2:28 → 11/13 region",
+          "record_status": "DOCUMENT_OBSERVATION",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p36 4/10 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/6",
+          "pin": 7,
+          "drawn": true,
+          "original_wire": "OR",
+          "original_first_endpoint_or_branch": "C51:6",
+          "record_wire": "OR",
+          "record_trace": "C51:6 → TPS:1; branch C54:8 → LH2",
+          "record_status": "DOCUMENT_OBSERVATION",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p36 4/10 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/7",
+          "pin": 8,
+          "drawn": true,
+          "original_wire": "Y",
+          "original_first_endpoint_or_branch": "C50:7",
+          "record_wire": "Y",
+          "record_trace": "C50:7 → C55:2 → LH25",
+          "record_status": "DOCUMENT_OBSERVATION",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p36 4/10 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/8",
+          "pin": 9,
+          "drawn": false,
+          "original_wire": null,
+          "original_first_endpoint_or_branch": null,
+          "record_wire": null,
+          "record_trace": null,
+          "record_status": "NOT_DRAWN_IN_P36",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p36 4/10 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/9",
+          "pin": 10,
+          "drawn": true,
+          "original_wire": "R",
+          "original_first_endpoint_or_branch": "C156:1",
+          "record_wire": "R",
+          "record_trace": "C156:1 → CPS upper conductor",
+          "record_status": "DOCUMENT_OBSERVATION",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p36 4/10 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/10",
+          "pin": 11,
+          "drawn": true,
+          "original_wire": "SB",
+          "original_first_endpoint_or_branch": "C156:3",
+          "record_wire": "SB",
+          "record_trace": "C156:3 → CPS lower conductor and shield depiction",
+          "record_status": "DOCUMENT_OBSERVATION",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p36 4/10 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/11",
+          "pin": 12,
+          "drawn": true,
+          "original_wire": "SB",
+          "original_first_endpoint_or_branch": "C132:7",
+          "record_wire": "SB",
+          "record_trace": "C132:7 → knock sensor 7/24:2",
+          "record_status": "DOCUMENT_OBSERVATION",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p36 4/10 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/12",
+          "pin": 13,
+          "drawn": true,
+          "original_wire": "GN",
+          "original_first_endpoint_or_branch": "C132:6",
+          "record_wire": "GN",
+          "record_trace": "C132:6 → knock sensor 7/24:1",
+          "record_status": "DOCUMENT_OBSERVATION",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p36 4/10 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/13",
+          "pin": 14,
+          "drawn": true,
+          "original_wire": "SB",
+          "original_first_endpoint_or_branch": "dashed EGR link to amplifier ground branch",
+          "record_wire": "SB",
+          "record_trace": "dashed EGR → 4/15:2 return branch",
+          "record_status": "EGR_OPTION_DOCUMENT",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p36 4/10 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/14",
+          "pin": 15,
+          "drawn": true,
+          "original_wire": "GN-R",
+          "original_first_endpoint_or_branch": "8/17:1 optional EGR",
+          "record_wire": "GN-R",
+          "record_trace": "8/17:1 dashed EGR panel",
+          "record_status": "EGR_OPTION_DOCUMENT",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p36 4/10 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/15",
+          "pin": 16,
+          "drawn": true,
+          "original_wire": "GR",
+          "original_first_endpoint_or_branch": "4/15:5",
+          "record_wire": "GR",
+          "record_trace": "4/15:5",
+          "record_status": "DOCUMENT_OBSERVATION",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p36 4/10 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/16",
+          "pin": 17,
+          "drawn": true,
+          "original_wire": "Y-GR",
+          "original_first_endpoint_or_branch": "C2:29",
+          "record_wire": "Y-GR",
+          "record_trace": "C2:29 → C3:18 → LH1",
+          "record_status": "DOCUMENT_OBSERVATION",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p36 4/10 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/17",
+          "pin": 18,
+          "drawn": false,
+          "original_wire": null,
+          "original_first_endpoint_or_branch": null,
+          "record_wire": null,
+          "record_trace": null,
+          "record_status": "NOT_DRAWN_IN_P36",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p36 4/10 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/18",
+          "pin": 19,
+          "drawn": false,
+          "original_wire": null,
+          "original_first_endpoint_or_branch": null,
+          "record_wire": null,
+          "record_trace": null,
+          "record_status": "NOT_DRAWN_IN_P36",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p36 4/10 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/19",
+          "pin": 20,
+          "drawn": true,
+          "original_wire": "BN (BN-SB)",
+          "original_first_endpoint_or_branch": "C51:3",
+          "record_wire": "BN (BN-SB)",
+          "record_trace": "C51:3 → 31/33",
+          "record_status": "DOCUMENT_OBSERVATION",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p36 4/10 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/20",
+          "pin": 21,
+          "drawn": false,
+          "original_wire": null,
+          "original_first_endpoint_or_branch": null,
+          "record_wire": null,
+          "record_trace": null,
+          "record_status": "NOT_DRAWN_IN_P36",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p36 4/10 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/21",
+          "pin": 22,
+          "drawn": true,
+          "original_wire": "Y-SB",
+          "original_first_endpoint_or_branch": "C132:3 dashed EGR",
+          "record_wire": "Y-SB",
+          "record_trace": "C132:3 → 7/37 intermediate connector:1 dashed EGR",
+          "record_status": "EGR_OPTION_DOCUMENT",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p36 4/10 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/22",
+          "pin": 23,
+          "drawn": true,
+          "original_wire": "BL",
+          "original_first_endpoint_or_branch": "C156:2",
+          "record_wire": "BL",
+          "record_trace": "C156:2 → CPS middle conductor",
+          "record_status": "DOCUMENT_OBSERVATION",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p36 4/10 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/23",
+          "pin": 24,
+          "drawn": false,
+          "original_wire": null,
+          "original_first_endpoint_or_branch": null,
+          "record_wire": null,
+          "record_trace": null,
+          "record_status": "NOT_DRAWN_IN_P36",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p36 4/10 terminal column; original full page 2.5x"
+        },
+        {
+          "pointer": "/pin_records/24",
+          "pin": 25,
+          "drawn": false,
+          "original_wire": null,
+          "original_first_endpoint_or_branch": null,
+          "record_wire": null,
+          "record_trace": null,
+          "record_status": "NOT_DRAWN_IN_P36",
+          "presence_match": true,
+          "wire_match": true,
+          "source_locator": "p36 4/10 terminal column; original full page 2.5x"
+        }
+      ],
+      "existing_circuit_groups": [
+        {
+          "pointer": "/circuits/0",
+          "id": "Z01",
+          "trace_count": 7
+        },
+        {
+          "pointer": "/circuits/1",
+          "id": "Z02",
+          "trace_count": 8
+        },
+        {
+          "pointer": "/circuits/2",
+          "id": "Z03",
+          "trace_count": 7
+        },
+        {
+          "pointer": "/circuits/3",
+          "id": "Z04",
+          "trace_count": 6
+        },
+        {
+          "pointer": "/circuits/4",
+          "id": "Z05",
+          "trace_count": 4
+        },
+        {
+          "pointer": "/circuits/5",
+          "id": "Z06",
+          "trace_count": 4
+        },
+        {
+          "pointer": "/circuits/6",
+          "id": "Z07",
+          "trace_count": 4
+        },
+        {
+          "pointer": "/circuits/7",
+          "id": "Z08",
+          "trace_count": 3
+        },
+        {
+          "pointer": "/circuits/8",
+          "id": "Z09",
+          "trace_count": 4
+        },
+        {
+          "pointer": "/circuits/9",
+          "id": "Z10",
+          "trace_count": 4
+        },
+        {
+          "pointer": "/circuits/10",
+          "id": "Z11",
+          "trace_count": 4
+        }
+      ],
+      "unresolved": [
+        "Independent exhaustive segment-to-image audit; actual fitted connector orientation.",
+        "Fuse contact numbering and physical relay ratings, timing and pin verification.",
+        "CPS and knock waveform, shield and loading specifications; coil primary transient and amplifier command limits.",
+        "EGR fitment, 5/1:A exact terminal, 2/13 external circuits p24 cross-reference not duplicated in p36."
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "page": 22,
+      "id": "B12-22-01",
+      "region": "lower-left C105/C123/C55/C300",
+      "bbox_pt": [
+        20,
+        570,
+        265,
+        815
+      ],
+      "scale": 4,
+      "groups": [
+        "N14",
+        "N16"
+      ],
+      "observation": "C105 upper SB from LH19, lower BN has branch to C55:8 and C123 upper. C55:8 and C55:5 each meet drawn BN junction above 31/33. C123 lower BN-SB to LH29; solid C105 bridge and dashed C123 bridge shown. C300:4 center GN to LH24, BN line to LH5 meets shield depiction, not a demonstrated short to GN. Heater W to C300:1 and dashed W to C300:2, return SB to 31/1. C300 cavity3 not marked. Actual installed bridge state and shield termination unverified.",
+      "disposition": "SUPPLEMENT_BRANCH_AND_SHIELD_SEPARATION"
+    },
+    {
+      "page": 22,
+      "id": "B12-22-02",
+      "region": "upper-right fuse and relay",
+      "bbox_pt": [
+        245,
+        55,
+        560,
+        430
+      ],
+      "scale": 4,
+      "groups": [
+        "N01",
+        "N03",
+        "N04",
+        "N15"
+      ],
+      "observation": "11/1 lower common drawn contact label2 with W lead to C3:12 and BN to 2/23:1. 2/23 coil between2 BL-Y and4 Y-SB; diode across coil. Pin3 P branches to F11 top and main pump feed. F12/F13 upper contacts joined by drawn top conductor, F13 lower BL-BN feeds FD-only PAIR. F11 lower conductor splits to port2 primer and port3 oxygen heater. Distinguish diagram-side labels from installed socket geometry; do not declare F12 lower absent hardware.",
+      "disposition": "DOCUMENT_BRANCH_REFINEMENT"
+    },
+    {
+      "page": 22,
+      "id": "B12-22-03",
+      "region": "MAF, ECT, A/C, ECU links",
+      "bbox_pt": [
+        20,
+        55,
+        260,
+        510
+      ],
+      "scale": 4,
+      "groups": [
+        "N06",
+        "N08",
+        "N09",
+        "N17"
+      ],
+      "observation": "MAF1 BN via C132:4 to 31/33; MAF2–5 use C50:2–5 and C137:1–4; MAF6 via C50:6 and C55:3 only dashed B200/230G. ECT two elements with separate exits C54:4 and C51:7. A/C branch from LH14 joins 7/41:2 and C54:2, separate unnumbered connector with SB on 8/3 side. No direct identification of current or polarity.",
+      "disposition": "CORROBORATED_PARTIAL"
+    },
+    {
+      "page": 24,
+      "id": "B12-24-01",
+      "region": "C55 and C300 lower-left",
+      "bbox_pt": [
+        15,
+        560,
+        275,
+        820
+      ],
+      "scale": 4,
+      "groups": [
+        "T05",
+        "T09"
+      ],
+      "observation": "C55:8 only shown on this lower ground route; LH5 BN runs to local junction with C105 lower lead, then C55:8 to separate 31/33 junction. C105 lower also branches to C123 upper; C123 lower BN-SB to LH29. Both bridge curves shown solid in this drawing, unlike p22 dashed C123. C300:4 GN to LH24 and dashed shield BN to LH5 depiction, W heater branches to C300:1 and dashed C300:2. Do not transfer p22 separate C55:5 ground into this lower route.",
+      "disposition": "SUPPLEMENT_BRANCH_AND_BRIDGE_VARIANT"
+    },
+    {
+      "page": 24,
+      "id": "B12-24-02",
+      "region": "2/13 and F1/F2/F12/F13",
+      "bbox_pt": [
+        245,
+        55,
+        560,
+        420
+      ],
+      "scale": 4,
+      "groups": [
+        "T01",
+        "T02",
+        "T05"
+      ],
+      "observation": "F1 and F2 upper drawn bridge plus separate C2:10 BN and 15/1 R feeds. F1 lower ports2 to 2/13:3 and3 to C2:32 junction with LH4 W/EZK5 BN(BN-W). 2/13 lower coil3–4 and upper6–2; common3 contacts to1/5, external BL-Y between1/6. Pin5 P two drawn branches toward pump and heater; C300:1 heater supplied before F11, not p22 F11 lower3. No actual relay energization or socket equivalence inferred.",
+      "disposition": "CORROBORATED_PARTIAL"
+    },
+    {
+      "page": 34,
+      "id": "B12-34-01",
+      "region": "4/15 amplifier",
+      "bbox_pt": [
+        325,
+        175,
+        550,
+        800
+      ],
+      "scale": 4,
+      "groups": [
+        "EZ04"
+      ],
+      "observation": "The thick dark conductor at 4/15:3 is explicitly labeled GR, not SB. Thin control conductor from EZK16 is GR to 4/15:5; shield loop surrounds that conductor and reaches pin3. Separate 4/15:2 is explicitly SB through C132:2 to 31/32. p36 also prints GR at pin3. Drawing stroke color is not the conductor color code. Existing p34 EZ04 trace '4/15:3 thick SB shield lead' is a transcription error; earlier B03 wording that p34 differs from p36 on this label is superseded. Do not infer shield-to-chassis connection.",
+      "disposition": "CANONICAL_CORRECTION_REQUIRED",
+      "existing_pointer": "/circuits/3/traces/1",
+      "old_text": "4/15:3 thick SB shield lead → shield depiction around GR",
+      "proposed_text": "4/15:3 thick shield-related conductor labeled GR → shield depiction around GR"
+    },
+    {
+      "page": 34,
+      "id": "B12-34-02",
+      "region": "coil and EGR branch",
+      "bbox_pt": [
+        325,
+        175,
+        550,
+        800
+      ],
+      "scale": 4,
+      "groups": [
+        "EZ02",
+        "EZ03",
+        "EZ10",
+        "EZ11"
+      ],
+      "observation": "Coil15 BL after C3:6, coil1 R-W through C132:1 to junction with 4/15:1 and C2:27 to 5/1A:6. Ignition BL junction feeds 4/15:4, EZK6, socket A4, FD 8/17:2. FD dashed EZK14 ground link, EZK15 to EGR1 and EZK22 via C132:3 and unnumbered connector. Not an electrical threshold or fitted option assertion.",
+      "disposition": "CORROBORATED_PARTIAL"
+    },
+    {
+      "page": 36,
+      "id": "B12-36-01",
+      "region": "2/13, RSR, coil and amplifier",
+      "bbox_pt": [
+        325,
+        55,
+        555,
+        800
+      ],
+      "scale": 4,
+      "groups": [
+        "Z02",
+        "Z03",
+        "Z05"
+      ],
+      "observation": "2/13:3 common30, :4 86/1, :1 87/1, :6 85, :2 86/2, :5 87/2 printed. External 1–6 BL-Y and C2:33 to 2/12:2; pins2/5 no external leads on p36. 2/12:1 SB to 31/2, :3 GR branches to 20/15:2 and BL via C132:5 to coil15. Coil1 R-W via C132:1 to amplifier1 and C2:27; raw 5/1:A without numeral. 4/15:3 GR explicitly and 2 SB separately. p34 agrees on printed pin3 GR, despite darker stroke.",
+      "disposition": "CORROBORATED_PARTIAL"
+    },
+    {
+      "page": 36,
+      "id": "B12-36-02",
+      "region": "OBD, ground, EGR",
+      "bbox_pt": [
+        325,
+        55,
+        555,
+        800
+      ],
+      "scale": 4,
+      "groups": [
+        "Z04",
+        "Z10",
+        "Z11"
+      ],
+      "observation": "BL ignition junction connects C2:28, amplifier4, EZK6, 17/11:A4 and optional EGR2. A6 Y-R to EZK1, A8 SB to 31/2. EZK20 BN(BN-SB) via C51:3 to 31/33; distinct amplifier2 SB/C132:2/31/32. Dashed EGR control and sensor groups preserved separately. Actual grounds and shield impedance not established.",
+      "disposition": "CORROBORATED_PARTIAL"
+    }
+  ],
+  "summary": {
+    "pages": 4,
+    "cavities": 120,
+    "drawn": 98,
+    "presence_mismatches": [],
+    "wire_mismatches": [],
+    "circuit_groups": 48,
+    "findings": 9,
+    "canonical_corrections_required": 1
+  },
+  "limits": [
+    "Original source JSON and frozen inputs unchanged in this supplemental batch. Explicit canonical correction required on p34 EZ04; do not use old SB interpretation. Correction must be followed by new revision and queue recomputation; old frozen baseline preserved as historical evidence.",
+    "No complete independent conductor-by-conductor audit or source arrow/protocol/threshold claim. Printed terminal labels do not establish installed ECU pin orientation.",
+    "No S00 PASS; runtime and vehicle connection prohibited."
+  ],
+  "safety": {
+    "topology_approved": false,
+    "vehicle_connection_approved": false,
+    "runtime_changes": false
+  }
+}
