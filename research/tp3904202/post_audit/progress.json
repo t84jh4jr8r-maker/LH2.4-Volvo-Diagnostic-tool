@@ -645,7 +645,7 @@
     "all_pdf_locators_match": true,
     "locator_exceptions": []
   },
-  "next_action": "Continue independent core conductor completeness and remaining S00 capture blockers. Do not duplicate 229 applied reviews; no automatic stage transition.",
+  "next_action": "Inventory p22/p24 source-local external segments, then reconcile all four inventories with canonical records and apply only supported corrections. Do not repeat completed candidate dispositions; retain capture and safety blockers.",
   "safety": {
     "topology_approved": false,
     "vehicle_connection_approved": false,
@@ -1418,13 +1418,11 @@
   },
   "next_task": {
     "schema_version": 1,
-    "batch_id": "S00-B13-C1",
+    "batch_id": "S00-B13-C1-LH-SEGMENTS",
     "stage_id": "S00",
     "printed_pages": [
       22,
-      24,
-      34,
-      36
+      24
     ],
     "task_kind": "SOURCE_LOCAL_CONDUCTOR_GAP_ASSESSMENT",
     "baseline_sha": "a335184923b6c677daf92f94f7de54f3f568d8c3",
@@ -1434,8 +1432,9 @@
     "audit_status": "BLOCKED",
     "automatic_stage_transition": false,
     "remaining_scope": [
-      "Complete independent exhaustive conductor coverage on p22/p24/p34/p36; zero queue is not capture closure.",
-      "Continue remaining S00 capture blockers; retain physical evidence limitations."
+      "p22/p24 source-local segment inventory",
+      "Resolve notation/segment coverage discrepancies against all four canonical records, including explicit negative terminal symbol; independent exhaustive closure still open.",
+      "Physical terminal/socket/continuity limitations and final graph remain open."
     ],
     "baseline_refresh_required": false
   },
@@ -1644,5 +1643,16 @@
     "manifest_blob": "3df67f0186ec0bb9fe3cc177c22c796af97acf9c",
     "remote_counts_unchanged": false,
     "applied_source_commit": "a335184923b6c677daf92f94f7de54f3f568d8c3"
+  },
+  "s00_core_ezk_segment_inventory": {
+    "path": "research/tp3904202/post_audit/s00_core_conductor_gap_c1_ezk_segment_inventory.json",
+    "blob": "0767449e76e4a1335034f212653d00d9351dde7f",
+    "evidence_commit": "eb75ee5cc04c07fd59c67f4297693f520db346c8",
+    "segments_by_page": {
+      "34": 81,
+      "36": 91
+    },
+    "capture_closed": false,
+    "canonical_refinement_pending": true
   }
 }
