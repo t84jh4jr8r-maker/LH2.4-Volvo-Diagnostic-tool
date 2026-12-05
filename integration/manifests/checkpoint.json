@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "stage": "I01_I02",
+  "source_manifest_commit": "ae6912443da6df8fcc4983dfd25df4ea60226198",
+  "verified_workflow_commit": "63b9c09b11635568a3d10e1a14418c12043e17d5",
+  "workflow_run_id": 47497498206,
+  "workflow_job_id": 145603790608,
+  "workflow_job_conclusion": "success",
+  "synthetic_regression": {
+    "tests": 1,
+    "passed": 1
+  },
+  "report": {
+    "artifact_id": 15922744878,
+    "artifact_name": "pinned-objects-inventory",
+    "artifact_expires_at": "2027-01-04T08:07:52Z",
+    "artifact_zip_sha256": "299f48ef8c4ff7616e5bdc33d1f6f08f58a9dbb84eb51a5119aa4e69ccfb93ed",
+    "json_sha256": "6f02556e29a4d986cd244df488f56d1611099b8b85da659d404f2618dd09ca2d",
+    "counts": {
+      "cross_path_blob_groups": 1,
+      "file_occurrences": 2849,
+      "path_variations": 367,
+      "repeated_blob_groups": 281,
+      "source_branches": 16,
+      "unique_blobs": 664,
+      "unique_commits": 1856,
+      "unique_paths": 431
+    }
+  },
+  "status": {
+    "I01": "PINNED_TIP_AND_REACHABLE_COMMIT_ID_INVENTORY_COMPLETE",
+    "I02": "PINNED_TIP_EXACT_GIT_BLOB_GROUPS_COMPLETE",
+    "historical_blob_inventory": "NOT_RUN",
+    "semantic_duplicates": "NOT_REVIEWED",
+    "private_repository": "OUT_OF_SCOPE",
+    "full_regression": "NOT_RUN",
+    "I03": "NOT_STARTED"
+  },
+  "next": {
+    "id": "I03",
+    "action": "Use pinned report to classify exact duplicates, path absences and differing blob/mode variants; identify research IDs and distinguish valid historical revisions from semantic conflicts. Recover artifact before expiry or regenerate with pinned manifest. Never treat all path variations as conflicts."
+  },
+  "safety": {
+    "vehicle_connection_approved": false,
+    "topology_approved": false,
+    "s00_pass": false,
+    "runtime_changes": false,
+    "merge_approved": false
+  }
+}
