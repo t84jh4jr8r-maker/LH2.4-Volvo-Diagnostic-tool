@@ -472,7 +472,7 @@
     "all_pdf_locators_match": true,
     "locator_exceptions": []
   },
-  "next_action": "Review p22/p24 remaining sensor and offpage conductor paths and reconcile stale N04 note; preserve physical evidence blockers and independent exhaustive closure requirement.",
+  "next_action": "Run original gate and refresh baseline for p22 R29 before further closure. N04 stale note corrected; no electrical trace change.",
   "safety": {
     "topology_approved": false,
     "vehicle_connection_approved": false,
@@ -1267,11 +1267,10 @@
     "audit_status": "BLOCKED",
     "automatic_stage_transition": false,
     "remaining_scope": [
-      "p22/p24 remaining non-power sensor and offpage conductor coverage; reconcile stale N04 note with N16",
-      "physical shield continuity, fuse socket assignments, PTC terminal number and fitted jumper states",
-      "independent exhaustive conductor closure and candidate dispositions remain open"
+      "Refresh original gate candidate baseline for p22 R29; note-only revision, candidate changes not yet measured.",
+      "Complete independent conductor coverage and candidate dispositions; retain physical evidence blockers."
     ],
-    "baseline_refresh_required": false
+    "baseline_refresh_required": true
   },
   "lighting_path_coverage_l3": {
     "stage_id": "S00",
@@ -1349,5 +1348,12 @@
     "report_path": "research/tp3904202/post_audit/s00_core_conductor_gap_c1_ignition_power_review.json",
     "report_blob": "48be1b47c7b8815df82307a3d7ce6ac8d2eeaf8e",
     "evidence_commit": "e61edd1b125ea8bfce29f32107e083b5f862b58a"
+  },
+  "core_conductor_gap_c1_note_correction": {
+    "commit": "6c57c55105a922b623c44d9ef8bcf05d3c2637bc",
+    "blob": "56dec6fccf36f1a1fa6dc16947a72849519b59d8",
+    "previous_blob": "4a6075c239047dd89a8601cec92cde76382be5ce",
+    "change": "N04 note only; N16 documentary mapping acknowledged; physical limitations retained",
+    "gate_status": "NOT_RUN"
   }
 }
