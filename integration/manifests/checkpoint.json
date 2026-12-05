@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "stage": "I03_CORE_AND_OFFLINE_CANDIDATE_VERIFIED",
+  "stage": "I04_REFERENCE_BASELINE_PREPARATION",
   "source_manifest_commit": "ae6912443da6df8fcc4983dfd25df4ea60226198",
   "verified_workflow_commit": "63b9c09b11635568a3d10e1a14418c12043e17d5",
   "workflow_run_id": 47497498206,
@@ -34,11 +34,12 @@
     "semantic_duplicates": "STRUCTURAL_SCAN_ONLY_ENGINEERING_REVIEW_OPEN",
     "private_repository": "OUT_OF_SCOPE",
     "full_regression": "NOT_RUN",
-    "I03": "CORE_REFERENCE_PROOF_AND_TWO_BRANCH_OFFLINE_CANDIDATE_TESTED_REMAINING_ADJUDICATION_OPEN"
+    "I03": "PINNED_TIP_RECONCILIATION_COMPLETE_ENGINEERING_AND_CROSS_PATH_SEMANTIC_REVIEW_OPEN",
+    "I04": "REFERENCE_LOOKUP_VERIFIED_BASELINE_SELECTION_PARTIAL"
   },
   "next": {
-    "id": "I03_RECONCILE_REMAINING",
-    "action": "Compare verified combined candidate against all pinned variants and register exact included/excluded variants. Preserve p001 and p108/110/111/112/113 audit history separately. Review AW applicability and remaining documentation, wiring ledger/scope and divergent code. Original PDF/electrical verification remains separate. Do not claim all 42 closed or alter any safety gate."
+    "id": "I04_REFERENCE_BASELINE",
+    "action": "Build explicit reference-only baseline manifest for wiring source pages and tested offline candidate, with unresolved audit and scope variants retained. Then define I05 common component/circuit/signal/evidence schemas and I06 provenance. Do not silently resolve remaining semantic variants (29 candidate path variations and independent source materials); no runtime approval. Historical-only blobs, private repository and new commits outside pinned snapshot excluded."
   },
   "safety": {
     "vehicle_connection_approved": false,
@@ -236,5 +237,40 @@
         "corrected_by": "126ecdbae2e7e19befc4c2bdfea3099aea6c776f"
       }
     ]
+  },
+  "i03_reconciliation": {
+    "workflow_commit": "e87df3626d0ec04bd5db3a45817dcc93a728576e",
+    "run_id": 47500766039,
+    "job_id": 145614031912,
+    "conclusion": "success",
+    "report_sha256": "6ab0a076d21a1a579bbe7e1d74b61584f1ce3de790ea4ef123bd1be7bbdb6d39",
+    "artifact_id": 15924671708,
+    "source_paths": 431,
+    "source_occurrences": 2849,
+    "candidate_paths": 128,
+    "source_paths_absent_from_candidate": 303,
+    "source_paths_with_different_variant": 29,
+    "counts": {
+      "EXACT_CANDIDATE_ENTRY": 1420,
+      "EXPLICITLY_RECONCILED_TEST_SOURCE": 16,
+      "SEPARATE_RESEARCH_REFERENCE": 1053,
+      "SOURCE_VARIANT_RETAINED": 360
+    },
+    "candidate_entry_fingerprint_sha256": "e6398acb0ed5f6258b526eea06663956ed9e5234a874965cf977a6b88712081d",
+    "virtual_tree_matches_recorded": true,
+    "aw_review_commit": "973d499c753dcd43ea1ef73fdcf2dde405e65dea",
+    "aw_target_status": "UNVERIFIED"
+  },
+  "i04_lookup": {
+    "code_commit": "1f2cf90e60bfb2f18004865e1d09cd7772823289",
+    "workflow_commit": "89215201e8d3685840519c8d6f6f861ebaad108b",
+    "run_id": 47500911068,
+    "job_id": 145614489942,
+    "conclusion": "success",
+    "paths": 431,
+    "source_occurrences": 2849,
+    "exact_page_and_spec_lookup_verified": true,
+    "negative_lookup_verified": true,
+    "scope": "Path search and pinned blob retrieval, not semantic search or canonical electrical graph"
   }
 }
