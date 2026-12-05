@@ -96,7 +96,8 @@
     "S00-B13-L2: p54/56/58/60 original PDF recovered and verified; 28 source-local groups and their JSON pointers compared, two supplemental raw-label observations, no canonical page change or candidate disposition. Selected four page blobs, original gate and scope matched B13; baseline connector diff shows no gate/ledger/page change. New Python gate not executed; S00 remains BLOCKED.",
     "S00-B13-L3: p62/64/66/68 source-local visual reread of 23 groups; actual original gate remote execution succeeded on f9baa47c, 239 pending candidates (80/43/44/72), original --check exit 1 for each. All 12 lighting schematic pages now have group-level reread evidence L1–L3; no canonical source edits or candidate disposition.",
     "S00-B13-C1 continuation: p22 R27 and p24 R9 canonical conductor refinements; p22/p24/p34/p36 original visual comparison; 229 pending, 123 current-revision candidate keys replaced, zero candidate-ID changes. Remote blobs re-read and matched; original gate run locally. B13 frozen baseline remains historical until refresh.",
-    "S00-B13-C1: p22 R28 and p24 R10 C300 screened-wire interpretation, sensor-side connector labels and unverified PTC terminal correction; baseline refreshed by exact 123-key replacement delta, four reason changes, 13,131 pending retained."
+    "S00-B13-C1: p22 R28 and p24 R10 C300 screened-wire interpretation, sensor-side connector labels and unverified PTC terminal correction; baseline refreshed by exact 123-key replacement delta, four reason changes, 13,131 pending retained.",
+    "S00-B13-C1 ignition targeted review: six findings on p34/p36; existing canonical traces retained; no candidate dispositions."
   ],
   "remaining_batches": [
     "B13 current frozen baseline supersedes B09 as active candidate/source reference; p34 historical R6 and B03 SB label are superseded. Preserve all historical reviews and evaluate stale interpretations in S30.",
@@ -469,7 +470,7 @@
     "all_pdf_locators_match": true,
     "locator_exceptions": []
   },
-  "next_action": "Continue S00-B13-C1 with remaining independent conductor-level gap assessment on p22/p24/p34/p36. C300 documentary screen/cavity mapping already recorded; do not repeat it or force resolution of illegible 7/47. Use latest B13+C1 effective queue. S00 remains BLOCKED.",
+  "next_action": "Continue remaining independent conductor coverage, starting p22/p24 power and injection paths not already reviewed; retain physical evidence blockers and unchanged baseline.",
   "safety": {
     "topology_approved": false,
     "vehicle_connection_approved": false,
@@ -1259,13 +1260,14 @@
     "task_kind": "SOURCE_LOCAL_CONDUCTOR_GAP_ASSESSMENT",
     "baseline_sha": "2612c3ec88d7e5eee16b74c36adadabf0f9c0221",
     "visual_comparison_required": true,
-    "visual_comparison_status": "PENDING",
+    "visual_comparison_status": "PARTIAL_TARGETED_COMPARISON_RECORDED",
     "source_capture_status": "OPEN_RETAINED",
     "audit_status": "BLOCKED",
     "automatic_stage_transition": false,
     "remaining_scope": [
-      "Independent conductor-by-conductor coverage still open; verify remaining p22/p24/p34/p36 local paths, especially p34/p36 screen vs signal symbols and offpage boundaries.",
-      "Physical 7/47 terminal number, C300 installed screen termination, jumper states and fuse socket assignments remain unresolved; require separate evidence."
+      "p22/p24 independent conductor coverage beyond previously targeted paths",
+      "p34/p36 remaining power/ground and optional equipment segment coverage",
+      "physical shield continuity, fuse socket assignments, PTC terminal number and fitted jumper states"
     ],
     "baseline_refresh_required": false
   },
@@ -1329,5 +1331,11 @@
       "Independent conductor-by-conductor coverage still open; verify remaining p22/p24/p34/p36 local paths, especially p34/p36 screen vs signal symbols and offpage boundaries.",
       "Physical 7/47 terminal number, C300 installed screen termination, jumper states and fuse socket assignments remain unresolved; require separate evidence."
     ]
+  },
+  "core_conductor_gap_c1_ignition_review": {
+    "report_path": "research/tp3904202/post_audit/s00_core_conductor_gap_c1_ignition_review.json",
+    "report_blob": "43e6526f22d2c75501fe6ad6904140acad338736",
+    "evidence_commit": "ae58c436de1f300c7d227ac3fe9c184860d73c9b",
+    "findings": 6
   }
 }
