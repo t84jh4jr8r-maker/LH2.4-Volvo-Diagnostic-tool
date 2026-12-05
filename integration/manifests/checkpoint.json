@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "stage": "I03_STRUCTURAL_TRIAGE",
+  "stage": "I03_DISPOSITION_CATALOGUE",
   "source_manifest_commit": "ae6912443da6df8fcc4983dfd25df4ea60226198",
   "verified_workflow_commit": "63b9c09b11635568a3d10e1a14418c12043e17d5",
   "workflow_run_id": 47497498206,
@@ -34,11 +34,11 @@
     "semantic_duplicates": "STRUCTURAL_SCAN_ONLY_ENGINEERING_REVIEW_OPEN",
     "private_repository": "OUT_OF_SCOPE",
     "full_regression": "NOT_RUN",
-    "I03": "STRUCTURAL_TRIAGE_COMPLETE_MANUAL_ADJUDICATION_PARTIAL"
+    "I03": "ALL_PINNED_PATHS_DISPOSITIONED_ENGINEERING_ADJUDICATION_OPEN"
   },
   "next": {
-    "id": "I03_REVIEW",
-    "action": "Review remaining 114 multi-variant paths (4 of 118 sampled); assess 249 absence-only paths for unique asset disposition and cross-path identities outside explicit schemas. Prioritize technical/status changes; field counts are heuristic and pairwise, not verified conflict counts. Preserve all variants and unresolved conditions, then propose I04 baseline candidates. No automatic approval."
+    "id": "I03_TARGETED_ADJUDICATION",
+    "action": "Prioritize 47 multi-variant paths with content/schema/code changes and 5 audit-only paths with safety-field differences. 34 and 110 already have scoped manual reviews; retain all source variants. Review 3 additive specifications for record applicability; no automatic canonical selection. Keep baseline and non-baseline assets as research references; historical-only blobs and cross-path semantic identity review remain open."
   },
   "safety": {
     "vehicle_connection_approved": false,
@@ -77,5 +77,37 @@
     "manual_case_review_commit": "a1fe5b88d043421f500121befe24d2e901ed4806",
     "manual_cases_reviewed": 4,
     "manual_candidates_not_approved": true
+  },
+  "i03_disposition": {
+    "workflow_commit": "249c51baf6b2f6a605024716ee751fce207d6c1e",
+    "run_id": 47499321719,
+    "job_id": 145609542008,
+    "verified_steps": "synthetic regressions, earlier hashes, classification and artifact upload passed",
+    "synthetic_tests_passed": 15,
+    "prior_reports_sha256_match": true,
+    "artifact_id": 15924405140,
+    "artifact_expires_at": "2027-01-04T08:29:18Z",
+    "artifact_zip_sha256": "8ac0c4c9e570546cbadb20f5b32cadf4fde6eb61f2a98302bcb600616a87aef1",
+    "json_sha256": "3205c974fde8e6add9370d2df70aa31b0ce5fbee751fd67f6d80f88d10ab5e51",
+    "counts": {
+      "BASELINE_ASSET_RETAIN": 24,
+      "COMMON_EXACT": 64,
+      "MULTIPLE_VARIANTS_RETAIN_REVIEW": 47,
+      "NON_BASELINE_ASSET_RETAIN": 225,
+      "PAGE_AUDIT_VARIANTS_RETAIN": 68,
+      "SPEC_SUPERSET_CANDIDATE_RETAIN": 3
+    },
+    "audit_only_safety_fields_differ_paths": 5,
+    "review_domains": {
+      "other": 4,
+      "documentation": 5,
+      "prototype": 6,
+      "tests": 5,
+      "research/rsr": 5,
+      "wiring": 20,
+      "specifications": 2
+    },
+    "all_pinned_path_occurrences_referenced": 2849,
+    "selected_runtime_paths": 0
   }
 }
