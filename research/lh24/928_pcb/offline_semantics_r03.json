@@ -1,0 +1,175 @@
+{
+  "research_id": "LH24_928_PCB_OFFLINE_SEMANTICS_R03",
+  "date": "2026-12-05",
+  "integration_status": "RESEARCH_ONLY",
+  "scope": {
+    "purpose": "offline diagnostic data provenance and analyzer regression fixtures",
+    "photo_ecu": "0280000928 (owner identification)",
+    "photo_firmware_label": "2287357572",
+    "target_ecu": "0280000935",
+    "target_mcu": "UNVERIFIED",
+    "candidate_mcu": "SAB 80C535 / MCS-51 derivative; exact identity UNVERIFIED",
+    "applicability": "UNVERIFIED",
+    "vehicle_connection_approved": false,
+    "runtime_integration": false,
+    "resolved_operands": 0
+  },
+  "sources": {
+    "S1": {
+      "title": "Siemens SAB 80515 / 80C515 family User's Manual",
+      "revision": "08.95",
+      "url": "https://www.keil.com/dd/docs/datashts/infineon/80x515_um.pdf",
+      "pages": "printed pp. 19–23, 27–29, 45–46, 74–79"
+    },
+    "S2": {
+      "title": "Siemens SAB 80C515 / 80C535 preliminary datasheet",
+      "revision": "02.96",
+      "url": "https://www.infineon.com/assets/row/public/documents/10/57/infineon-d80515-ds-v02-96-en.pdf",
+      "pages": "printed pp. 3–4"
+    },
+    "S3": {
+      "title": "Harris CA3272, May 1992, Intelligent Power ICs",
+      "revision": "1992",
+      "url": "https://bitsavers.trailing-edge.com/components/harris/_dataBooks/1992_DB304_Harris_Intelligent_Power_ICs.pdf",
+      "pages": "printed pp. 2-12 onward; textual extraction only"
+    }
+  },
+  "rules": [
+    {
+      "id": "R01",
+      "status": "CONFIRMED",
+      "scope": "reference MCU only",
+      "source": "S1 pp.19–23",
+      "rule": "Separate direct SFR, indirect IRAM, CODE and XDATA. BIT accesses alias underlying storage, not independent bytes. Register bank selection follows PSW RS1/RS0; unknown banks produce candidate sets."
+    },
+    {
+      "id": "R02",
+      "status": "CONFIRMED",
+      "scope": "reference MCU only",
+      "source": "S1 pp.74–75",
+      "rule": "ADCON byte D8h selects channel in bits 2:0 and mode in bit 3. BSY is read-only bit 4 (bit address DCh); IADC is IRCON.0. DAPR byte DAh write triggers conversion; ADDAT byte D9h is writable and retains its value until overwritten. Track completion and software writes; uncertain ordering remains unresolved."
+    },
+    {
+      "id": "R03",
+      "status": "CONFIRMED",
+      "scope": "reference MCU only",
+      "source": "S1 pp.76–78",
+      "rule": "DAPR low nibble selects lower reference and high nibble upper reference; zero nibble selects respective external reference. Nonzero allowed lower codes 1..12, upper codes 4..15, each scales external span by code/16. Require at least 1 V internal span. Without actual references and frontend transfer function, do not assign sensor engineering units."
+    },
+    {
+      "id": "R04",
+      "status": "CONFIRMED",
+      "scope": "reference MCU only",
+      "source": "S1 pp.45–46",
+      "rule": "Port reads distinguish pin and latch; read-modify-write destination operations ANL/ORL/XRL/JBC/CPL/INC/DEC/DJNZ/MOV bit,C/CLR/SETB use latch. JB/JNB or MOV A,Pn read pins subject to multiplexed functions. P6 is input-only."
+    },
+    {
+      "id": "R05",
+      "status": "CONFIRMED",
+      "scope": "reference MCU only",
+      "source": "S1 pp.27–29",
+      "rule": "MOVX @Ri drives low byte Ri and high byte P2 latch; MOVX @DPTR drives full DPTR. Report bus address separately from decoded device address. External fetches invalidate P0 latch (FFh); P2 latch survives 16-bit access. P0/P2 not GPIO on ROM-less 80C535 with external program memory."
+    },
+    {
+      "id": "R06",
+      "status": "CONFIRMED",
+      "scope": "reference PLCC68 candidate only",
+      "source": "S2 p.4",
+      "rule": "Analog input channel n corresponds to P6.n and package pin 20-n. This is not a vehicle sensor mapping."
+    },
+    {
+      "id": "R07",
+      "status": "CONFIRMED",
+      "scope": "CA3272 component literature only",
+      "source": "S3 pp.2-12 onward",
+      "rule": "Common fault output at pin 1 can sink current when an output faults; no unique channel identity from flag alone. Do not assume CA3292-specific clamp capability. Board routing and firmware observation not established."
+    },
+    {
+      "id": "R08",
+      "status": "UNVERIFIED",
+      "scope": "928 photo only",
+      "source": "owner photograph; no rear view or continuity",
+      "rule": "External ROM logical address mapping, A15 handling, clock frequency, exact CPU identity, connector mapping and 935 applicability unresolved. Do not infer ROM mirroring from capacity alone."
+    }
+  ],
+  "synthetic_regression_cases": [
+    {
+      "id": "T01",
+      "rule": "R01",
+      "input": "MOV A,D9h vs MOV R0,#D9h; MOV A,@R0",
+      "expected": "SFR:D9 and IRAM_HIGH:D9 distinct"
+    },
+    {
+      "id": "T02",
+      "rule": "R01",
+      "input": "bit address D9h versus byte address D9h",
+      "expected": "ADCON.1 versus ADDAT; distinct addressing modes"
+    },
+    {
+      "id": "T03",
+      "rule": "R02",
+      "input": "ADCON=02h; write DAPR; conversion completes; read ADDAT",
+      "expected": "conditional ADC channel 2 provenance, no sensor label"
+    },
+    {
+      "id": "T04",
+      "rule": "R02",
+      "input": "conversion completes; software writes ADDAT; read ADDAT",
+      "expected": "software write provenance, not automatic sensor value"
+    },
+    {
+      "id": "T05",
+      "rule": "R02",
+      "input": "channel or completion order unknown",
+      "expected": "UNRESOLVED"
+    },
+    {
+      "id": "T06",
+      "rule": "R03",
+      "input": "synthetic VAGND=0,VAREF=5,DAPR=00h",
+      "expected": "lower 0 V, upper 5 V"
+    },
+    {
+      "id": "T07",
+      "rule": "R03",
+      "input": "synthetic VAGND=0,VAREF=5,DAPR=84h",
+      "expected": "lower 1.25 V, upper 2.5 V"
+    },
+    {
+      "id": "T08",
+      "rule": "R03",
+      "input": "synthetic VAGND=0,VAREF=5,DAPR=44h",
+      "expected": "invalid span; no voltage conversion"
+    },
+    {
+      "id": "T09",
+      "rule": "R04",
+      "input": "MOV A,P4 vs ANL P4,#0FEh",
+      "expected": "pin read versus latch read/write"
+    },
+    {
+      "id": "T10",
+      "rule": "R05",
+      "input": "P2 latch=12h,R0=34h; MOVX A,@R0",
+      "expected": "bus address 1234h; device address unresolved"
+    },
+    {
+      "id": "T11",
+      "rule": "R05",
+      "input": "P2 latch=12h, DPTR=ABCDh; MOVX A,@DPTR",
+      "expected": "bus address ABCDh; P2 latch unchanged"
+    },
+    {
+      "id": "T12",
+      "rule": "R07",
+      "input": "shared fault asserted; multiple candidate channels",
+      "expected": "channel identity unresolved"
+    }
+  ],
+  "limitations": [
+    "Fixtures are proposed, not executed. No analyzer implementation modified.",
+    "Default-branch code search for ADCON and 80C535 returned no matches; indexing completeness unknown.",
+    "No 935 BIN or private archive extraction performed; zero operand resolutions claimed.",
+    "No original photo, ROM, manual, proprietary table or vehicle connection change committed."
+  ]
+}
