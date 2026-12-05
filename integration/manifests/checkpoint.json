@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "stage": "I04_REFERENCE_BASELINE_PREPARATION",
+  "stage": "I04_I05_REFERENCE_BASELINE_VERIFIED",
   "source_manifest_commit": "ae6912443da6df8fcc4983dfd25df4ea60226198",
   "verified_workflow_commit": "63b9c09b11635568a3d10e1a14418c12043e17d5",
   "workflow_run_id": 47497498206,
@@ -35,11 +35,13 @@
     "private_repository": "OUT_OF_SCOPE",
     "full_regression": "NOT_RUN",
     "I03": "PINNED_TIP_RECONCILIATION_COMPLETE_ENGINEERING_AND_CROSS_PATH_SEMANTIC_REVIEW_OPEN",
-    "I04": "REFERENCE_LOOKUP_VERIFIED_BASELINE_SELECTION_PARTIAL"
+    "I04": "PINNED_REFERENCE_BASELINE_VERIFIED",
+    "I05": "DOCUMENTARY_OBSERVATION_ENVELOPE_V1_VERIFIED_TYPED_ELECTRICAL_SCHEMA_OPEN",
+    "I06": "SOURCE_COMMIT_BLOB_SHA256_POINTER_VERIFIED_FOR_12715_OBSERVATIONS"
   },
   "next": {
-    "id": "I04_REFERENCE_BASELINE",
-    "action": "Build explicit reference-only baseline manifest for wiring source pages and tested offline candidate, with unresolved audit and scope variants retained. Then define I05 common component/circuit/signal/evidence schemas and I06 provenance. Do not silently resolve remaining semantic variants (29 candidate path variations and independent source materials); no runtime approval. Historical-only blobs, private repository and new commits outside pinned snapshot excluded."
+    "id": "I05_TYPED_AND_I06_QUERY",
+    "action": "Build typed component/connector/circuit/signal records and explicit source-scoped endpoints with ambiguity guards; preserve document observations as raw payload. Add normalized identifier lookup and cross-reference query, validate against original pointers and negative profile-merging cases. Integrate firmware and other research adapters without assigning unverified address/pin semantics. Keep graph traversal approval, S00 and vehicle gates false. Semantic variants, historical-only blobs and new commits remain separate."
   },
   "safety": {
     "vehicle_connection_approved": false,
@@ -272,5 +274,63 @@
     "exact_page_and_spec_lookup_verified": true,
     "negative_lookup_verified": true,
     "scope": "Path search and pinned blob retrieval, not semantic search or canonical electrical graph"
+  },
+  "i04_i05_baseline": {
+    "builder_commit": "3c04c6823a76bc7a6387d4eb371864e3d0a87d8a",
+    "schema_commit": "17a13ac61eb5b9b7264758f4fc61f7c73719cbfe",
+    "workflow_commit": "77fb441e0900e63a8fed71dc65b5464be3f8cc8b",
+    "run_id": 47502180984,
+    "job_id": 145618443350,
+    "conclusion": "success",
+    "artifact_id": 15924299669,
+    "artifact_expires_at": "2027-01-04T09:03:01Z",
+    "artifact_zip_sha256": "222d674ff3a58fd60f82f63619fc91fcdf11a410795b629f51e5af65ab6f9a54",
+    "json_sha256": "f982b96fab409a7df1a60c391ada27245eb57c7ab696374216526c5377e5683d",
+    "pages": 171,
+    "page_selections": {
+      "COMMON_CORE_REFERENCE": 68,
+      "COMMON_TOC_REFERENCE": 1,
+      "REVIEWED_CORE_REFERENCE_CANDIDATE": 7,
+      "REVIEWED_DOCUMENT_REFERENCE_CANDIDATE": 10,
+      "SINGLE_PINNED_PAGE_SOURCE": 85
+    },
+    "specification_domains": 16,
+    "source_documents": 187,
+    "asset_paths": 431,
+    "source_occurrences": 2849,
+    "observations": 12715,
+    "kind_counts": {
+      "audit_history": 3779,
+      "circuit_observation": 311,
+      "component_identity": 391,
+      "component_observation": 1617,
+      "connection_observation": 40,
+      "connector_illustration": 2,
+      "connector_or_table_observation": 20,
+      "cross_reference": 743,
+      "diagnostic_observation": 312,
+      "document_observation": 124,
+      "drawn_edge_observation": 90,
+      "excluded_endpoint": 8,
+      "fuse_observation": 52,
+      "ground_observation": 11,
+      "operating_illustration": 4,
+      "signal_observation": 8,
+      "source_conflict": 273,
+      "source_field": 3425,
+      "specification_record": 253,
+      "terminal_observation": 614,
+      "topic_index": 136,
+      "unresolved_item": 500,
+      "variant_observation": 2
+    },
+    "prior_report_hashes_matched": 2,
+    "payload_source_pointer_checks": "ALL_12715_PASSED",
+    "json_schema_validation": "PASS",
+    "negative_approval_mutation_checks": "PASS",
+    "deterministic_rebuild": "BYTE_IDENTICAL",
+    "approved_electrical_edges": 0,
+    "approved_runtime_records": 0,
+    "scope": "Reference-only snapshot; selected 171 pages from pinned page-audit branch, 16 spec domains from tested offline tree. All source variants referenced. No audit transfer or physical topology approval; firmware and other independent materials indexed by asset only."
   }
 }
