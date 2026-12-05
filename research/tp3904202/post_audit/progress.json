@@ -98,7 +98,8 @@
     "S00-B13-C1 continuation: p22 R27 and p24 R9 canonical conductor refinements; p22/p24/p34/p36 original visual comparison; 229 pending, 123 current-revision candidate keys replaced, zero candidate-ID changes. Remote blobs re-read and matched; original gate run locally. B13 frozen baseline remains historical until refresh.",
     "S00-B13-C1: p22 R28 and p24 R10 C300 screened-wire interpretation, sensor-side connector labels and unverified PTC terminal correction; baseline refreshed by exact 123-key replacement delta, four reason changes, 13,131 pending retained.",
     "S00-B13-C1 ignition targeted review: six findings on p34/p36; existing canonical traces retained; no candidate dispositions.",
-    "S00-B13-C1 injection power targeted review: four corroborated groups and one stale note flagged; no candidate dispositions."
+    "S00-B13-C1 injection power targeted review: four corroborated groups and one stale note flagged; no candidate dispositions.",
+    "S00-B13-C1 ignition power/ground/options targeted review: six groups corroborated; no canonical changes or candidate dispositions."
   ],
   "remaining_batches": [
     "B13 current frozen baseline supersedes B09 as active candidate/source reference; p34 historical R6 and B03 SB label are superseded. Preserve all historical reviews and evaluate stale interpretations in S30.",
@@ -471,7 +472,7 @@
     "all_pdf_locators_match": true,
     "locator_exceptions": []
   },
-  "next_action": "Review remaining p34/p36 power, ground and optional equipment paths; then remaining p22/p24 sensor/offpage paths and stale N04 note. Retain physical evidence blockers.",
+  "next_action": "Review p22/p24 remaining sensor and offpage conductor paths and reconcile stale N04 note; preserve physical evidence blockers and independent exhaustive closure requirement.",
   "safety": {
     "topology_approved": false,
     "vehicle_connection_approved": false,
@@ -1266,9 +1267,9 @@
     "audit_status": "BLOCKED",
     "automatic_stage_transition": false,
     "remaining_scope": [
-      "p34/p36 remaining power/ground and optional equipment segment coverage",
       "p22/p24 remaining non-power sensor and offpage conductor coverage; reconcile stale N04 note with N16",
-      "physical shield continuity, fuse socket assignments, PTC terminal number and fitted jumper states"
+      "physical shield continuity, fuse socket assignments, PTC terminal number and fitted jumper states",
+      "independent exhaustive conductor closure and candidate dispositions remain open"
     ],
     "baseline_refresh_required": false
   },
@@ -1343,5 +1344,10 @@
     "report_path": "research/tp3904202/post_audit/s00_core_conductor_gap_c1_injection_review.json",
     "report_blob": "f67d4f9f7e32dd4a9536bd55dcfac769be88f8c1",
     "evidence_commit": "e6f941bb0b9591cddb331df0350653d01f71ddbe"
+  },
+  "core_conductor_gap_c1_ignition_power_review": {
+    "report_path": "research/tp3904202/post_audit/s00_core_conductor_gap_c1_ignition_power_review.json",
+    "report_blob": "48be1b47c7b8815df82307a3d7ce6ac8d2eeaf8e",
+    "evidence_commit": "e61edd1b125ea8bfce29f32107e083b5f862b58a"
   }
 }
