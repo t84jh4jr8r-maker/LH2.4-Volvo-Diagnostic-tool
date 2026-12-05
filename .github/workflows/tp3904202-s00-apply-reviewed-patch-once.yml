@@ -1,0 +1,138 @@
+name: S00 apply reviewed ledger patch once
+on:
+  push:
+    branches: [research/tp3904202-page-audit]
+    paths: [.github/workflows/tp3904202-s00-apply-reviewed-patch-once.yml]
+permissions:
+  contents: read
+jobs:
+  apply-exact-reviewed-patch:
+    if: github.ref == 'refs/heads/research/tp3904202-page-audit'
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 2
+      - name: Verify inputs, replay reviewed patch, run original gate, publish exact commit
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          test "$(git rev-parse HEAD^)" = "5873670dc2b3b8b95fbd03b71e77dbf32122240a"
+          test "$(git diff --name-only HEAD^ HEAD)" = ".github/workflows/tp3904202-s00-apply-reviewed-patch-once.yml"
+          test -z "$(git status --porcelain)"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python - <<'PY'
+          import base64, collections, gzip, hashlib, json, pathlib, subprocess, sys
+          root = pathlib.Path("research/tp3904202")
+          post = root/"post_audit"
+          def blob(raw):
+              return hashlib.sha1(f"blob {len(raw)}\0".encode()+raw).hexdigest()
+          def digest(raw):
+              return hashlib.sha256(raw).hexdigest()
+          def check(p, expected):
+              raw=p.read_bytes()
+              assert blob(raw)==expected, f"base mismatch: {p}"
+              return raw
+          def enc(x):
+              return (json.dumps(x,ensure_ascii=False,indent=2)+"\n").encode()
+          def git(*args):
+              return subprocess.check_output(["git",*args],text=True).strip()
+          pr=post/"progress.json"
+          progress=json.loads(check(pr,"ac317ea4272fe612e4e3bfa4817e0d2f01df6b81"))
+          assert progress["stage_id"]=="S00" and progress["status"]=="BLOCKED"
+          assert all(progress["safety"].get(k) is False for k in ("topology_approved","vehicle_connection_approved","runtime_changes"))
+          raw=gzip.decompress(base64.b64decode(check(post/"s00_combined_ledger_patch.json.gz.b64","03933ed33633b81cd2e68a740aaa87ce7dd3396e")))
+          assert digest(raw)=="989820425f2028a738495ed90b1fcd2a7df919fd9a3de3e723774803795133e6"
+          patch=json.loads(raw)
+          assert patch["stage_id"]=="S00" and patch["s00_pass"] is False
+          assert patch["application_order"]==["candidate_reviews[0:106]","status_resolutions","candidate_reviews[106:229]"]
+          check(root/"review_gate.py","bd6662a6b9981314161321bb96382b3c562e2af2")
+          check(root/"scope.json","7b86a1b2f84d9bf50b9533a45c8e001d2d01c355")
+          ledger_path=root/"deferred_review.json"
+          base=check(ledger_path,"ea6b8487891a526a6add8861b7fe81ff995f5c6a")
+          for n, expected in patch["page_blobs"].items():
+              check(root/"pages"/f"p{int(n):03}.json",expected)
+          sys.path.insert(0,str(root))
+          import review_gate as gate
+          gate.self_test()
+          old=json.loads(base)
+          ledger=json.loads(base)
+          entries={e["id"]:e for e in ledger["entries"]}
+          def apply(ops):
+              for op in ops:
+                  e=entries[op["id"]]
+                  assert e["status"]==op["expected_status"]
+                  r=op["review"]
+                  assert "new_status" in op or not gate.reviewed(e,r["source_page"],r["source_revision"])
+                  e["reviews"].append(r)
+                  if "new_status" in op:
+                      e["status"]=op["new_status"]
+          assert len(patch["candidate_reviews"])==229 and len(patch["status_resolutions"])==3
+          apply(patch["candidate_reviews"][:106])
+          apply(patch["status_resolutions"])
+          assert blob(enc(ledger))=="f05acdeb9dc7ff7cf112e9b5e36f42371688997d"
+          apply(patch["candidate_reviews"][106:])
+          raw=enc(ledger)
+          assert blob(raw)=="f6e832f172ce050a89c6950fdacfa1c4919d9e94"
+          assert digest(raw)=="b6f830d852fb702fde9f90395e7dca823dcf08510a867ff0068abd958f96d312"
+          assert len(old["entries"])==len(ledger["entries"])==471
+          for a,b in zip(old["entries"],ledger["entries"]):
+              assert a["id"]==b["id"] and a["reviews"]==b["reviews"][:len(a["reviews"])]
+          states=dict(collections.Counter(e["status"] for e in ledger["entries"]))
+          reviews=sum(len(e["reviews"]) for e in ledger["entries"])
+          assert states=={"OPEN":64,"PARTIAL":294,"RESOLVED_DOCUMENT":13,"CONFLICT":100} and reviews==13304
+          pages=[]; candidates=[]
+          for n in range(1,172):
+              f=root/"pages"/f"p{n:03}.json"
+              b=f.read_bytes(); p=json.loads(b); s=blob(b)
+              assert s==git("rev-parse","HEAD:"+str(f))
+              assert p["document"]["printed_page"]==n and p["document"]["pdf_page_1_based"]==n+2
+              assert p["document"]["pdf_sha256"]==progress["source_pdf_sha256"]
+              assert p["vehicle_connection_approved"] is False and p["runtime_changes"] is False
+              q=gate.queue(ledger,p,n)
+              pages.append({"page":n,"revision":p["record_id"],"blob":s,"status":p.get("status",{}),"pending":len(q)})
+              candidates.extend(dict(c,source_blob=s) for c in q)
+          assert len(candidates)==12900 and sum(x["pending"]>0 for x in pages)==147
+          assert all(pages[n-1]["pending"]==0 for n in (22,24,34,36))
+          ledger_path.write_bytes(raw)
+          for n in (22,24,34,36):
+              subprocess.run([sys.executable,str(root/"review_gate.py"),str(n),"--check"],check=True)
+          assert git("diff","--name-only")==str(ledger_path)
+          git("add",str(ledger_path))
+          git("commit","-m","S00: apply 229 reviewed candidates and three document resolutions")
+          source_commit=git("rev-parse","HEAD")
+          out=post/"s00_frozen_b13_c1_applied"
+          out.mkdir(exist_ok=False)
+          queue={"head":source_commit,"gate_blob":patch["original_gate_blob"],"ledger_blob":blob(raw),"scope_blob":patch["scope_blob"],"self_test":"6 synthetic assertions passed","range":[1,171],"missing_pages":[],"entries":471,"reviews":reviews,"status_counts":states,"pending_total":len(candidates),"pages_with_pending":147,"pages":pages,"candidates":candidates,"check_each_requested":False,"warning":"Candidate collection only. No independent source verification, backward review, topology or vehicle approval."}
+          qf=out/"collect_queue.json"; qraw=(json.dumps(queue,ensure_ascii=False,separators=(",",":"))+"\n").encode(); qf.write_bytes(qraw)
+          result={"stage_id":"S00","status":"BLOCKED","source_commit":source_commit,"source_pdf_sha256":progress["source_pdf_sha256"],"ledger_blob":blob(raw),"queue_blob":blob(qraw),"queue_sha256":digest(qraw),"pending_total":12900,"pages_with_pending":147,"states":states,"reviews":reviews,"all_171_pages_recomputed":True,"s00_pass":False,"topology_approved":False,"vehicle_connection_approved":False,"runtime_changes":False}
+          rf=out/"application_result.json"; rf.write_bytes(enc(result))
+          progress["previous_baseline_sha"]=progress.get("baseline_sha")
+          progress["baseline_sha"]=source_commit
+          progress["input_blob_manifest"]={"gate_blob":patch["original_gate_blob"],"ledger_blob":blob(raw),"scope_blob":patch["scope_blob"],"source_commit":source_commit,"page_blobs":{str(p["page"]):p["blob"] for p in pages}}
+          progress["summary"].update({"head":source_commit,"pages":171,"entries":471,"reviews":reviews,"states":states,"pending_total":12900,"pages_with_pending":147,"pending_by_page":{str(p["page"]):p["pending"] for p in pages}})
+          progress["current_frozen_baseline_batch"]={"stage_id":"S00","batch_id":"S00-B13-C1-APPLIED","source_commit":source_commit,"queue_total":12900,"pages_with_pending":147,"ledger_entries":471,"reviews_preserved":13304,"representation":"FULL_ORIGINAL_GATE_QUEUE","output_files":[{"path":str(qf),"blob":blob(qraw),"sha256":digest(qraw),"bytes":len(qraw)},{"path":str(rf),"blob":blob(rf.read_bytes())}],"gate_self_test":"6 synthetic assertions passed","full_171_page_queue_recomputed":True}
+          for k in ("s00_pending_ledger_patch","s00_combined_pending_ledger_patch"):
+              if k in progress:
+                  progress[k]["status"]="APPLIED_IN_VERIFIED_SOURCE_COMMIT"
+                  progress[k]["remote_counts_unchanged"]=False
+                  progress[k]["remote_ledger_applied"]=True
+                  progress[k]["applied_source_commit"]=source_commit
+          progress["completed_batches"].append("S00-B13-C1: exact reviewed ledger patch applied; 229 candidate dispositions, 3 document resolutions; all 171 pages recomputed; capture remains open.")
+          progress["next_task"].update({"baseline_sha":source_commit,"baseline_refresh_required":False,"visual_comparison_status":"PENDING","remaining_scope":["Complete independent exhaustive conductor coverage on p22/p24/p34/p36; zero queue is not capture closure.","Continue remaining S00 capture blockers; retain physical evidence limitations."]})
+          progress["next_action"]="Continue independent core conductor completeness and remaining S00 capture blockers. Do not duplicate 229 applied reviews; no automatic stage transition."
+          pr.write_bytes(enc(progress))
+          git("add",str(qf),str(rf),str(pr))
+          git("commit","-m","S00: freeze applied original-gate queue and resume capture audit")
+          assert not git("status","--porcelain")
+          print(json.dumps(result,indent=2))
+          PY
+          test "$(git ls-remote origin refs/heads/research/tp3904202-page-audit | cut -f1)" = "$GITHUB_SHA"
+          git push origin HEAD:refs/heads/research/tp3904202-page-audit
+          test "$(git ls-remote origin refs/heads/research/tp3904202-page-audit | cut -f1)" = "$(git rev-parse HEAD)"
