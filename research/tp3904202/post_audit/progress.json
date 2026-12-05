@@ -88,13 +88,15 @@
     "S00-B06: p50–57 source reread, 8 findings; p51/p54/p55/p56/p57 56a alias corrected 5 to 2, two historical review alerts; original gate and non-destructive diff assertions passed.",
     "S00-B07: p58–63 source reread, 7 findings; p58/p60 same-side F25 tap and p60/p62 four sedan carrier endpoints plus separate return junctions refined. Original gate and immutable ledger checks passed; true source conflicts retained.",
     "S00-B08: p64–69 source reread, 7 findings; p64 54L/10 and p68 C15 right4 refined. Original gate and immutable ledger checks passed. True source conflicts and physical uncertainties retained.",
-    "S00-B09: exact current packaged scripts executed on pinned bd5535ac; 215 input blobs and SHA-256 values, 171 printed/173 physical page inventory, 13,131 original candidates and 12,069 prior-review references preserved in permanent Git files. Seven excluded pages visually scope-checked; explicit false/missing flags retained. No candidate disposition performed."
+    "S00-B09: exact current packaged scripts executed on pinned bd5535ac; 215 input blobs and SHA-256 values, 171 printed/173 physical page inventory, 13,131 original candidates and 12,069 prior-review references preserved in permanent Git files. Seven excluded pages visually scope-checked; explicit false/missing flags retained. No candidate disposition performed.",
+    "S00-B10: 19 legacy records source heading/numbered-row coverage checked; 43/43 structural checks matched, 477 connector rows enumerated. 25 explicit-open records classified 16 schematics/9 physical illustrations with residual capture requirements. All frozen source inputs except expected progress and all four frozen outputs hash-verified; original self-test and last-page gate passed. No PASS."
   ],
   "remaining_batches": [
-    "S00 capture status closure evidence still insufficient for 25 explicit capture-open and 19 legacy missing-capture records; preserve existing flags, distinguish targeted reread from complete capture proof. User explicitly prohibits S00 PASS.",
-    "18 capture-closed audit-open records require subsequent evidence-based audit; 102 flag-closed records are not independent S60 verified.",
-    "p4 next points to p9 by existing explicit registration of p5–8; retained historical next, not a missing-page error.",
-    "S10/S20 index and backward references, S30 full current candidate dispositions, S40 unresolved ledger, S50 graph and S60 independent source audit remain unperformed in this batch. Do not skip stage order."
+    "19 legacy records have source-count structural corroboration; absent capture flags retained, not treated as full row-by-row semantic verification.",
+    "25 explicit capture-open records have specific functional-group/panel inventory and targeted original review evidence. Independent completeness of segment/lead-label capture is not proven; retain false flags.",
+    "18 capture-closed audit-open and 102 historically flag-closed records require the later evidence/audit procedures; not independent S60 verified.",
+    "No unregistered printed-page record; p4 historical next skips already registered p5–8. S00 PASS and S10 transition remain prohibited by user.",
+    "S10/S20/S30/S40/S50/S60 remain unperformed; do not conflate with S00 structural counts."
   ],
   "blockers": [
     {
@@ -462,7 +464,7 @@
     "all_pdf_locators_match": true,
     "locator_exceptions": []
   },
-  "next_action": "S00 remains BLOCKED by explicit owner instruction. Use frozen manifest/queue/status inventory to assess remaining capture evidence gaps; no repeated identical source reads, no premature PASS or S10 transition. If exact source/record changes, invalidate and regenerate affected frozen inputs before candidate review.",
+  "next_action": "S00 stays BLOCKED. No duplicate source-count or targeted reread batches without changed evidence. Next substantive work: explicit capture-open 9 physical illustration pages (53,55,57,59,61,63,65,67,69) panel-by-panel source-local label coverage inventory, then 16 schematic pages (22,24,34,36,46,48,50,52,54,56,58,60,62,64,66,68) source-local conductor/terminal/branch completeness gaps, distinct from later integrated graph and independent S60. Retain original flags and all candidates unless exact evidence justifies revision. Do not pass S00.",
   "safety": {
     "topology_approved": false,
     "vehicle_connection_approved": false,
@@ -1060,5 +1062,39 @@
     "gate_self_test": "6 synthetic assertions passed",
     "last_gate_exit": 0,
     "scope": "Exact packaged preflight and collect_queue executed; durable frozen original candidates, historical review pointers, complete per-page status and hash manifest. All original source flags and ledger retained. No S00 PASS or stage advance."
+  },
+  "capture_evidence_batch": {
+    "stage_id": "S00",
+    "batch_id": "S00-B10",
+    "source_commit": "a9032a9f48c7e2a2a28c76e353efefb5b5b0658d",
+    "evidence_commit": "581ce649c1f8c66c533b45aeada65b024482d55c",
+    "report_path": "research/tp3904202/post_audit/s00_capture_evidence_review.json",
+    "report_blob": "7e2ca2e9f18bd8b2d4cb073dbf317e762234dbbe",
+    "workflow_run_id": 47471170235,
+    "job_id": 145519815484,
+    "summary": {
+      "legacy_pages": 19,
+      "checks": 43,
+      "matched_checks": 43,
+      "mismatches": [],
+      "numbered_connector_rows": 477,
+      "explicit_open": 25,
+      "explicit_by_kind": {
+        "schematic": 16,
+        "physical_illustration": 9
+      }
+    },
+    "frozen_input_integrity": {
+      "input_files": 215,
+      "expected_progress_only_change": [
+        "post_audit/progress.json"
+      ],
+      "frozen_output_files": 4,
+      "unchanged_queue": 13131,
+      "ledger_entries": 471,
+      "reviews": 13072,
+      "queue_reason": "Exact gate, ledger and page inputs unchanged from actual B09 collector; no new full queue execution necessary for unchanged inputs."
+    },
+    "scope": "Original source numbered structure check for all 19 legacy flag-absent records; exact 477 connector rows checked for sequence, all 43 structural checks matched. Classified 25 explicit-open records and preserved exact unit inventories, existing evidence and remaining gaps. No historical flag, ledger or gate changes."
   }
 }
