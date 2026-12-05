@@ -93,11 +93,12 @@
     "S00-B11: original p53,55,57,59,61,63,65,67,69 physical labels inventoried against 121 existing groups; 16 groups supplemented/qualified. All source pointers and frozen hashes validated; no canonical source revision change, no candidate disposition, no PASS.",
     "S00-B12: four LH/EZK terminal columns independently read from original and compared to 120 records; 98 drawn and 22 unshown, no presence or printed wire-code mismatch at ECU pins. 48 existing circuit groups indexed, nine targeted findings, confirmed p34 amplifier pin3 GR not SB; correction required before use. Frozen inputs and outputs validated; no PASS.",
     "S00-B13: p34 R6→R7 exact GR correction; full packaged scripts re-run on pinned 11934af, 222 inputs, 48 superseded p34 candidate keys replaced by 48 current keys, 13083 unchanged. B09 historical files preserved, B13 current full queue/manifest + reference/status deltas stored. B13-L1: p46/48/50/52 28 groups and 72 source observations indexed, two printed F17 alias refinements, actual pointer and hash validation PASS. No S00 PASS.",
-    "S00-B13-L2: p54/56/58/60 original PDF recovered and verified; 28 source-local groups and their JSON pointers compared, two supplemental raw-label observations, no canonical page change or candidate disposition. Selected four page blobs, original gate and scope matched B13; baseline connector diff shows no gate/ledger/page change. New Python gate not executed; S00 remains BLOCKED."
+    "S00-B13-L2: p54/56/58/60 original PDF recovered and verified; 28 source-local groups and their JSON pointers compared, two supplemental raw-label observations, no canonical page change or candidate disposition. Selected four page blobs, original gate and scope matched B13; baseline connector diff shows no gate/ledger/page change. New Python gate not executed; S00 remains BLOCKED.",
+    "S00-B13-L3: p62/64/66/68 source-local visual reread of 23 groups; actual original gate remote execution succeeded on f9baa47c, 239 pending candidates (80/43/44/72), original --check exit 1 for each. All 12 lighting schematic pages now have group-level reread evidence L1–L3; no canonical source edits or candidate disposition."
   ],
   "remaining_batches": [
     "B13 current frozen baseline supersedes B09 as active candidate/source reference; p34 historical R6 and B03 SB label are superseded. Preserve all historical reviews and evaluate stale interpretations in S30.",
-    "Remaining 4 explicit capture-open lighting schematic pages p62,64,66,68 require source-local path coverage; p46/48/50/52 have B13-L1 evidence, p54/56/58/60 B13-L2, p22/24/34/36 B12 terminal evidence. No independent full conductor completeness claim.",
+    "All 12 lighting schematic pages now have L1–L3 source-local group-level evidence; all four LH/EZK schematic pages have B12 terminal evidence. Independent conductor completeness still unestablished, capture flags remain open. Prioritize actual source-local non-ECU conductor/branch completeness gaps in p22/24/34/36 next; do not repeat terminal enumeration without reason.",
     "Physical group evidence B11, legacy structural B10, and all existing false/missing status flags remain. S10–S60 unperformed; user prohibits S00 PASS."
   ],
   "blockers": [
@@ -466,7 +467,7 @@
     "all_pdf_locators_match": true,
     "locator_exceptions": []
   },
-  "next_action": "S00 stays BLOCKED. Next p62/64/66/68 source-local conductor/terminal/branch group coverage. Use current frozen B13 rather than historical B09; verify exact hashes where possible and distinguish carried historical results from new execution. Preserve all capture-open flags, no PASS or S10 transition.",
+  "next_action": "S00 stays BLOCKED. Next p22/24/34/36 source-local atomic conductor and non-ECU branch gap assessment against B12 and B13; identify missing or ambiguous documentary segments without redoing completed terminal counts. Use current frozen B13 and actual remote gate result. No PASS, no S10 transition.",
   "safety": {
     "topology_approved": false,
     "vehicle_connection_approved": false,
@@ -1259,5 +1260,54 @@
     "current_queue_reference": 13131,
     "source_flags_unchanged": true,
     "scope": "Original source-local group-level visual comparison, not independent exhaustive conductor audit; historical gate result only."
+  },
+  "next_task": {
+    "schema_version": 1,
+    "batch_id": "S00-B13-C1",
+    "stage_id": "S00",
+    "printed_pages": [
+      22,
+      24,
+      34,
+      36
+    ],
+    "task_kind": "SOURCE_LOCAL_CONDUCTOR_GAP_ASSESSMENT",
+    "baseline_sha": "11934af2abbd63ffc20d5e09abbecf22b30ee35e",
+    "visual_comparison_required": true,
+    "visual_comparison_status": "PENDING",
+    "source_capture_status": "OPEN_RETAINED",
+    "audit_status": "BLOCKED",
+    "automatic_stage_transition": false
+  },
+  "lighting_path_coverage_l3": {
+    "stage_id": "S00",
+    "batch_id": "S00-B13-L3",
+    "source_commit": "f9baa47c8cf2fbbdc83a171d1f65f3cbc5727654",
+    "evidence_commit": "edfa76f5816e78d2e3241d253e5d05adf2e4a0f6",
+    "report_path": "research/tp3904202/post_audit/s00_lighting_path_coverage_l3.json",
+    "report_blob": "b1e90c0b08814086147278500441d8fe6ca0dfa3",
+    "summary": {
+      "pages": 4,
+      "groups": 23,
+      "group_level_observations": 23,
+      "canonical_changes": 0,
+      "candidate_dispositions": 0,
+      "pending_in_checked_pages": 239
+    },
+    "gate_execution": {
+      "run_id": 47480747951,
+      "job_id": 145550825921,
+      "artifact_id": 15916456024,
+      "ci_execution_status": "SUCCESS",
+      "original_gate_outcome": "PENDING_REVIEWS",
+      "pending_in_checked_pages": 239
+    },
+    "visual_comparison": {
+      "method": "MANUAL_SOURCE_LOCAL_GROUP_LEVEL",
+      "status": "RECORDED_IN_L3_REPORT",
+      "automated": false,
+      "exhaustive": false
+    },
+    "source_flags_unchanged": true
   }
 }
