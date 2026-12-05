@@ -1,0 +1,66 @@
+name: TP3904202 S00 core terminal coverage
+on:
+  push:
+    branches: ["research/tp3904202-page-audit"]
+    paths: [".github/workflows/tp3904202-s00-core-terminal.yml"]
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 75338bd06d15f162dc74726c3f619b661007c52f
+          fetch-depth: 0
+      - name: Verify pin source references and unchanged frozen inputs
+        run: |
+          set -euo pipefail
+          export PYTHONDONTWRITEBYTECODE=1
+          python research/tp3904202/review_gate.py --self-test
+          python research/tp3904202/review_gate.py 171 --check
+          python - <<'PY'
+          import json,pathlib,hashlib,subprocess,collections
+          r=pathlib.Path('research/tp3904202')
+          def read(p):return json.loads(p.read_text())
+          def git(*a):return subprocess.check_output(['git',*a],text=True).strip()
+          def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
+          report=r/'post_audit/s00_core_terminal_coverage.json'
+          b=read(report); p=read(r/'post_audit/progress.json'); m=read(r/'post_audit/s00_frozen/s00_baseline_manifest.json')
+          assert git('rev-parse','HEAD')=='75338bd06d15f162dc74726c3f619b661007c52f'
+          assert git('diff','--name-only','2bc1dc6709afb2ec1ce40e6984ccae2279f8b05f','HEAD')==str(report)
+          assert b['status']==p['status']==m['status']=='BLOCKED'
+          changed=[f['path'] for f in m['original_preflight']['files'] if sha(r/f['path'])!=f['sha256'] or git('hash-object',str(r/f['path']))!=f['git_blob_sha']]
+          assert changed==['post_audit/progress.json'],changed
+          for f in p['frozen_baseline_batch']['output_files']:
+              assert sha(pathlib.Path(f['path']))==f['sha256'] and git('hash-object',f['path'])==f['blob']
+          assert git('hash-object',str(r/'review_gate.py'))=='bd6662a6b9981314161321bb96382b3c562e2af2'
+          assert git('hash-object',str(r/'deferred_review.json'))=='ea6b8487891a526a6add8861b7fe81ff995f5c6a'
+          assert [x['page'] for x in b['records']]==[22,24,34,36]
+          rows=[]; groups=[]; counts={}
+          for row in b['records']:
+              n=row['page']; f=r/'pages'/f'p{n:03d}.json'; a=read(f)
+              assert row['pdf_page']==n+2 and row['revision']==a['record_id'] and git('hash-object',str(f))==row['blob']
+              assert row['source_status']==a['status'] and not a['status']['page_capture_closed'] and not a['status']['page_audit_complete']
+              assert len(row['source_pin_observations'])==len(a['pin_records'])==(35 if n<30 else 25)
+              for i,x in enumerate(row['source_pin_observations']):
+                  q=a['pin_records'][i]
+                  assert x['pointer']==f'/pin_records/{i}' and x['pin']==q['pin']==i+1 and x['record_wire']==q['wire'] and x['record_trace']==q['trace'] and x['record_status']==q['status']
+                  assert x['presence_match']==(x['drawn']==(q['wire'] is not None)) and x['wire_match']==(x['original_wire']==q['wire'])
+                  assert x['drawn']==bool(x['original_first_endpoint_or_branch'])
+                  rows.append(x)
+              assert len(row['existing_circuit_groups'])==len(a['circuits'])
+              for i,g in enumerate(row['existing_circuit_groups']):
+                  assert g['pointer']==f'/circuits/{i}' and g['id']==a['circuits'][i]['id'] and g['trace_count']==len(a['circuits'][i]['traces'])
+                  groups.append(g)
+              counts[str(n)]={'cavities':len(a['pin_records']),'drawn':sum(x['drawn'] for x in row['source_pin_observations'])}
+          assert len(rows)==120 and sum(x['drawn'] for x in rows)==98 and all(x['presence_match'] and x['wire_match'] for x in rows)
+          assert len(groups)==48 and len(b['findings'])==9
+          cor=[x for x in b['findings'] if x['disposition']=='CANONICAL_CORRECTION_REQUIRED']
+          assert len(cor)==1 and cor[0]['page']==34
+          a=read(r/'pages/p034.json')
+          assert cor[0]['existing_pointer']=='/circuits/3/traces/1' and a['circuits'][3]['traces'][1]==cor[0]['old_text']
+          assert 'GR' in cor[0]['proposed_text']
+          print('S00_B12_RESULT '+json.dumps(dict(summary=b['summary'],counts=counts,frozen_inputs=len(m['original_preflight']['files']),frozen_outputs=4,queue=p['summary']['pending_total'],report_blob=git('hash-object',str(report)),source_flags_unchanged=True)))
+          assert not git('status','--porcelain')
+          PY
