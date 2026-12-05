@@ -87,13 +87,14 @@
     "S00-B05: p46–49 source reread, 7 findings; p46/p47/p49 56a physical alias corrected 5 to 2; original gate and immutable history checks passed.",
     "S00-B06: p50–57 source reread, 8 findings; p51/p54/p55/p56/p57 56a alias corrected 5 to 2, two historical review alerts; original gate and non-destructive diff assertions passed.",
     "S00-B07: p58–63 source reread, 7 findings; p58/p60 same-side F25 tap and p60/p62 four sedan carrier endpoints plus separate return junctions refined. Original gate and immutable ledger checks passed; true source conflicts retained.",
-    "S00-B08: p64–69 source reread, 7 findings; p64 54L/10 and p68 C15 right4 refined. Original gate and immutable ledger checks passed. True source conflicts and physical uncertainties retained."
+    "S00-B08: p64–69 source reread, 7 findings; p64 54L/10 and p68 C15 right4 refined. Original gate and immutable ledger checks passed. True source conflicts and physical uncertainties retained.",
+    "S00-B09: exact current packaged scripts executed on pinned bd5535ac; 215 input blobs and SHA-256 values, 171 printed/173 physical page inventory, 13,131 original candidates and 12,069 prior-review references preserved in permanent Git files. Seven excluded pages visually scope-checked; explicit false/missing flags retained. No candidate disposition performed."
   ],
   "remaining_batches": [
-    "Audit explicitly open capture pages against source and existing record; distinguish documented deferred verification from genuinely missing source capture",
-    "Reconcile legacy missing capture fields without changing schema or silently marking verified",
-    "Preserve full queue/manifest durably beyond Actions artifact retention",
-    "Confirm complete individual physical source/exclusion inventory and S00 exit criteria"
+    "S00 capture status closure evidence still insufficient for 25 explicit capture-open and 19 legacy missing-capture records; preserve existing flags, distinguish targeted reread from complete capture proof. User explicitly prohibits S00 PASS.",
+    "18 capture-closed audit-open records require subsequent evidence-based audit; 102 flag-closed records are not independent S60 verified.",
+    "p4 next points to p9 by existing explicit registration of p5–8; retained historical next, not a missing-page error.",
+    "S10/S20 index and backward references, S30 full current candidate dispositions, S40 unresolved ledger, S50 graph and S60 independent source audit remain unperformed in this batch. Do not skip stage order."
   ],
   "blockers": [
     {
@@ -461,7 +462,7 @@
     "all_pdf_locators_match": true,
     "locator_exceptions": []
   },
-  "next_action": "Reconcile S00 capture-status inventory against B01–B08 evidence and actual sequential collection completion; retain source flags and identify remaining capture gaps separately from S30/S50/S60 work. Persist durable exact latest-revision candidate queue and manifest on pinned SHA; do not reread unchanged pages merely to force closure. S00 exit only if actual collection completeness and remaining item registration are established.",
+  "next_action": "S00 remains BLOCKED by explicit owner instruction. Use frozen manifest/queue/status inventory to assess remaining capture evidence gaps; no repeated identical source reads, no premature PASS or S10 transition. If exact source/record changes, invalidate and regenerate affected frozen inputs before candidate review.",
   "safety": {
     "topology_approved": false,
     "vehicle_connection_approved": false,
@@ -997,5 +998,67 @@
     "queue_total": 13131,
     "queue_delta": 0,
     "scope": "Targeted p64–69 source reread; p64 54L/10 and p68 C15 right cavity4 label refinement only; left cavity unresolved. No independent exhaustive segment proof."
+  },
+  "frozen_baseline_batch": {
+    "stage_id": "S00",
+    "batch_id": "S00-B09",
+    "source_commit": "bd5535ac7ec01f04fad08d1dfb529760e85cedae",
+    "evidence_commit": "9b1728ca215e2b2b89a11a7b6e2af0e1d3d1ab1f",
+    "workflow_run_id": 47470341101,
+    "job_id": 145517113526,
+    "source_files": 215,
+    "printed_pages": 171,
+    "physical_pages": 173,
+    "classification_counts": {
+      "LEGACY_CAPTURE_FLAG_ABSENT": 19,
+      "CAPTURE_CLOSED_AUDIT_OPEN": 18,
+      "INTENTIONAL_EXCLUSION": 7,
+      "EXPLICIT_CAPTURE_OPEN_TARGETED_REREAD": 25,
+      "RECORD_FLAGS_CLOSED_NOT_INDEPENDENTLY_VERIFIED": 102
+    },
+    "next_exceptions": [
+      {
+        "page": 4,
+        "next": {
+          "printed_page": 9,
+          "action": "Audit C1 connector; p5–8 already registered."
+        }
+      }
+    ],
+    "record_id_exceptions": [],
+    "prior_review_references": 12069,
+    "queue_total": 13131,
+    "pages_with_pending": 151,
+    "ledger_entries": 471,
+    "reviews_preserved": 13072,
+    "output_files": [
+      {
+        "path": "research/tp3904202/post_audit/s00_frozen/collect_queue.json",
+        "blob": "3be5086c8b3e926835c1366792d5a6ca39d64077",
+        "bytes": 7433838,
+        "sha256": "2c5a1102b451b0453521820456ecd9817d0257d4657cc5fd30f4ee3b30d97891"
+      },
+      {
+        "path": "research/tp3904202/post_audit/s00_frozen/regression_candidates.json",
+        "blob": "181b25497e451cf533c70006e95d25939545c661",
+        "bytes": 13819246,
+        "sha256": "75212d484a94d59c35079c9149e961dcbb2ca699d6e5857dd5765e87dc118c45"
+      },
+      {
+        "path": "research/tp3904202/post_audit/s00_frozen/s00_baseline_manifest.json",
+        "blob": "f76bc25795cffc300afd54f88b959dd99e46eb42",
+        "bytes": 68637,
+        "sha256": "ab78c1dd8733b224a83e4078c8d053163c738463c542b7f9d0343d9d4e5e4548"
+      },
+      {
+        "path": "research/tp3904202/post_audit/s00_frozen/s00_reconciled_status.json",
+        "blob": "5bac09efb1f980d65f22ae75dd383dadd0df66dd",
+        "bytes": 2119339,
+        "sha256": "68f57e6c2ca544baa71be0b6395a05ecc08d0b25c27cfbea0e7fa9d50faf6f71"
+      }
+    ],
+    "gate_self_test": "6 synthetic assertions passed",
+    "last_gate_exit": 0,
+    "scope": "Exact packaged preflight and collect_queue executed; durable frozen original candidates, historical review pointers, complete per-page status and hash manifest. All original source flags and ledger retained. No S00 PASS or stage advance."
   }
 }
