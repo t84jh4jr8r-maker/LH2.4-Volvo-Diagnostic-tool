@@ -62,3 +62,24 @@ See [R6 substage evidence](R6_STAGE_EVIDENCE.md) for stages 1–19, dependencies
 All original R1–R6 research packages are indexed by exact SHA-256, including earlier ADX/XDF/XDL research and comparison work. Archive index is for private reconstruction; it is not a redistribution of the raw data. Public summaries and generic independently authored methods can be reused only within their stated model scope. Do not merge prior archives or install old experiments into operational code. Historical results, full instruction dumps, detailed proprietary maps, ROM and XDF/ADX/XDL are kept local. No claims of full independent source/CPU verification are made.
 
 Before any promotion, reconcile exact source hash, instruction location, assumptions, counterexamples, solver/CPU evidence and applicability. No modification of verified wiring, diagnostic catalogue, target-935, vehicle-connection or electrical safety gates.
+
+## F. Additional retained source-specific observations
+
+- ADX: preserve source packet order including duplicate 0x55; response width one byte and raw listen timeout 50, parity metadata 4. Their timing/electrical meaning is unverified. The 937 debug serial source is not a read-only stock-ECU interface. FLAGS_20_23 has a missing Y link (0x4CECB15D); never substitute FLAGS_22. DEBUG1 datatype 71 remains unverified, and AFR_AEM raw X is not an established physical AFR conversion. Suppress physical outputs for all three. Formula and mask definitions remain in private source, not a verified sensor catalogue.
+- TQPW references XDF object 0x70F0, ROM offset 0x383D in 937. The source object is classified Untested or unknown; actual runtime effect and 935 applicability are unverified. No calibration modification or transmission is proposed.
+- XDF virtual temperature axis: object 0x6F62, placeholder 0xFFFF, a separate physical scale at 0x3F41, seven reconstructed candidates propagated to 23 linked axes (161 slots). Maximum source-formula comparison difference 1.4331 degrees C; no actual temperature or native TunerPro validation. Do not fill absent raw values with zero. Source: early ADX-XDF R6 reconstruction README and temperature_axis.json.
+- XDL raw times monotonic; time unit unknown. The alternate echo alignment swaps packet indices 32/33; the original alignment remains preserved. Echo evidence is consistent with loopback, not confirmed ECU measurements or a diagnosis of the save crash. Source: early XDL R7 recovery README.
+- The ROM byte-sum routine has read site 937 2BFC / 962 2CAB, uses work RAM 45:46 for the running CODE address and 32:33 for the running sum with carry, checks at 3FF6/7FF6 after upper limit 4000/8000 respectively. The 937 comparison sets/clears a bit in IRAM 74; 962 uses a logical MOVX read/write path. This identifies local code relationships, not a verified boot-time checksum algorithm or physical fault flag. Four direct counter writer candidates per ECU are listed in the private gap audit; indirect writers remain open.
+- Another local CODE-to-logical-XDATA copy has read site 937 33A3 / 962 34AB; DPTR and R1 increment, R4 decrements, zero initial count means 256 iterations under uninterrupted execution. A zero source DPTR is replaced by 3FEA/7FEA. Source and destination are logical addresses only; no actual command protocol, hardware bus mapping or safe invocation inferred.
+- The same original 14,929 candidate decode rows are retained; new arithmetic dispatch destinations are candidate frontiers, never appended as proven instructions. Earlier R6 search caps and local interpretations are superseded only where the later evidence explicitly demonstrates a correction.
+
+## G. Reuse checks
+
+The two independent, small public Python modules deliberately exclude unproven full-CPU and hardware semantics. From this directory, run:
+
+    python research_primitives.py
+    python verify_private_research.py /path/to/private/archives
+
+The first checks 262,144 concrete arithmetic cases (result, carry/borrow, auxiliary carry/borrow, signed overflow) and six focused abstract-domain/bank/stack cases. The second checks all 35 research archives and 2 source archives, then compares the exact 352 open IDs against the private R6-19 ledger. No original firmware, proprietary tables or complete instruction dumps are included on GitHub. Original stage-specific scripts and their full inputs/results are available only in the named private archives, not vendored as active code. Historical scripts with known incorrect assumptions are not promoted.
+
+Local checks on 2026-12-05: all 37 archive hashes and ZIP member counts checked; R6-19 internal manifest and check_results.py passed; 352 canonical sorted operand IDs SHA-256 = 657ce7ad01778be3215877bc9270e6480e9d733335470e8f7f7c1ff5ff8580bd. GitHub readback matched archive index, operand identity fingerprint and both locally tested modules. These are integrity/host checks only, not independent ECU semantics validation.
