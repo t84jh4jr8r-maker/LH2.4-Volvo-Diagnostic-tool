@@ -2,7 +2,7 @@ import unittest
 import sys
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"tools"))
-from document_path_catalogue import classify,locator
+from document_path_catalogue import classify,locator,printed_range_matches
 from build_reference_baseline import resolve,ptr
 
 class DocumentPaths(unittest.TestCase):
@@ -32,4 +32,16 @@ class DocumentPaths(unittest.TestCase):
     def test_no_alias(self):
         self.assertNotEqual(locator("C55:08"),locator("C55:8"))
         self.assertIsNone(locator("5/1A"))
+    def test_printed_range_is_not_alias(self):
+        p={"id":"11/1-26","label":"Fuses"}
+        self.assertTrue(printed_range_matches(p,"11/1"))
+        self.assertTrue(printed_range_matches(p,"11/26"))
+        self.assertFalse(printed_range_matches(p,"11/27"))
+        self.assertFalse(printed_range_matches(p,"11/01"))
+        self.assertFalse(printed_range_matches({"id":"11/1"},"11/1"))
+    def test_named_internal_scope(self):
+        self.assertEqual(locator("K_HIGH:NC",28)["kind"],"PAGE_LOCAL_LABEL")
+        self.assertIsNone(locator("K_HIGH:NC",40))
+        self.assertEqual(locator("D_CHARGE:anode",40)["kind"],"PAGE_LOCAL_LABEL")
+        self.assertIsNone(locator("D_CHARGE:anode",28))
 if __name__=="__main__":unittest.main()
