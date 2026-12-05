@@ -1,0 +1,45 @@
+name: Integration I03 candidate coverage
+on:
+  push:
+    branches:
+      - integration/research-consolidation-20261205
+    paths:
+      - 'integration/tools/reconcile_candidate.py'
+      - '.github/workflows/integration-candidate-coverage.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  reconcile:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+          lfs: false
+          submodules: false
+      - name: Reproduce inventory
+        run: |
+          python3 integration/tools/scan_pinned_objects.py --repo . --manifest integration/manifests/I01_I02_remote_snapshot.json --output inventory-output/pinned_objects.json
+          echo '6f02556e29a4d986cd244df488f56d1611099b8b85da659d404f2618dd09ca2d  inventory-output/pinned_objects.json' | sha256sum -c
+      - name: Reconcile candidate
+        run: |
+          python3 integration/tools/reconcile_candidate.py --repo . --inventory inventory-output/pinned_objects.json --checkpoint integration/manifests/checkpoint.json --resolution integration/candidates/rsr_test_research.py --output coverage-output/coverage.json
+          sha256sum coverage-output/coverage.json
+          python3 - <<'PY'
+          import json
+          r=json.load(open("coverage-output/coverage.json"))
+          assert r["candidate"]["virtual_tree_matches_recorded"]
+          assert r["summary"]["source_occurrences"]==2849
+          assert len(r["branch_dispositions"])==16
+          assert not any(r["safety"].values())
+          assert all(not x["runtime_import_approved"] for x in r["paths"])
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: i03-candidate-coverage
+          path: coverage-output/coverage.json
+          retention-days: 30
+          if-no-files-found: error
