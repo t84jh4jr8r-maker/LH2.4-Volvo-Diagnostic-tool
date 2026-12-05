@@ -6,6 +6,7 @@ on:
     paths:
       - 'integration/tools/verify_wiring_core_review.py'
       - 'integration/manifests/I03_wiring_core_review.json'
+      - 'integration/candidates/rsr_test_research.py'
       - '.github/workflows/integration-combined-candidate.yml'
   workflow_dispatch:
 permissions:
@@ -50,19 +51,32 @@ jobs:
             git cat-file -t "$tree"
             git diff --name-status "$left" "$tree" | tee combined-output/combined-paths.txt
           fi
-      - name: Offline regression for clean candidate only
+      - name: Verify exact conflict and test explicit candidate
         run: |
           set -eu
-          if [ "$(cat combined-output/merge-exit.txt)" != 0 ]; then
-            echo "BLOCKED: exact merge conflicts, no candidate tests"
-            exit 0
-          fi
+          test "$(cat combined-output/merge-exit.txt)" = 1
+          python3 - <<'PY'
+          from pathlib import Path
+          import re
+          rows=Path("combined-output/merge-tree.txt").read_text().splitlines()
+          stage=[x for x in rows if re.match(r"^[0-7]{6} [0-9a-f]{40} [123]\t",x)]
+          expected=[
+              "100644 c7a8496ce6d15bf00ad7b75d7236c5774a47d347 1\tresearch/rsr/test_research.py",
+              "100644 2309bb824fb60368bc9f986b989ca56866c87771 2\tresearch/rsr/test_research.py",
+              "100644 f069944b5c15a096ed368002e02bc076944181ba 3\tresearch/rsr/test_research.py"]
+          assert sorted(stage)==sorted(expected),stage
+          print("EXACT_CONFLICT_SET_VERIFIED")
+          PY
           tree="$(head -n1 combined-output/merge-tree.txt)"
           d="$(mktemp -d)"
           git archive "$tree" | tar -x -C "$d"
+          cp integration/candidates/rsr_test_research.py "$d/research/rsr/test_research.py"
+          sha256sum "$d/research/rsr/test_research.py" | tee combined-output/resolution-sha256.txt
           python3 -m venv "$RUNNER_TEMP/combined-venv"
-          "$RUNNER_TEMP/combined-venv/bin/python" -m pip install 'pytest==8.4.2'
-          (cd "$d" && "$RUNNER_TEMP/combined-venv/bin/python" -m pytest -q tests && "$RUNNER_TEMP/combined-venv/bin/python" -m unittest discover -s prototype -p 'test_*.py')
+          "$RUNNER_TEMP/combined-venv/bin/python" -m pip install 'pytest==8.4.2' 'numpy==2.4.3'
+          sudo apt-get update -qq
+          sudo apt-get install -y libngspice0
+          (cd "$d" && "$RUNNER_TEMP/combined-venv/bin/python" -m pytest -q tests && "$RUNNER_TEMP/combined-venv/bin/python" -m unittest discover -s prototype -p 'test_*.py' && "$RUNNER_TEMP/combined-venv/bin/python" -m unittest -v research.rsr.test_research)
           rm -rf "$d"
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
