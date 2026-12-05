@@ -1,0 +1,2623 @@
+{
+  "schema_version": 1,
+  "stage_id": "S00",
+  "batch_id": "S00-B13-C1-LH-SEGMENTS",
+  "source_commit": "a335184923b6c677daf92f94f7de54f3f568d8c3",
+  "source_pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
+  "method": "Original printed p22 and p24 visual tracing from freshly rendered PDF pages 24 and 26, separated at connectors and local junctions; cross-check against current canonical circuit records. Labels @ identify diagram sides only. Synthetic junction names are source-local; repeated ground symbols are not inferred equal potential. Drawn bridges, screen depiction, optional boundaries and case symbols are not physical continuity edges. No independent second-person exhaustive signoff.",
+  "pages": [
+    {
+      "printed_page": 22,
+      "pdf_page": 24,
+      "canonical_blob": "56dec6fccf36f1a1fa6dc16947a72849519b59d8",
+      "canonical_revision": "TP3904202-P022-R29",
+      "segment_count": 158,
+      "segments": [
+        {
+          "id": "P22-OBS-001",
+          "from": "1/1:-",
+          "to": "UNNUMBERED_BATTERY_GROUND_SYMBOL",
+          "printed_wire_label": null,
+          "kind": "GROUND_SYMBOL",
+          "source_region": "battery and relay feeds"
+        },
+        {
+          "id": "P22-OBS-002",
+          "from": "1/1:+",
+          "to": "J_BAT",
+          "printed_wire_label": "R",
+          "kind": "CONDUCTOR",
+          "source_region": "battery and relay feeds"
+        },
+        {
+          "id": "P22-OBS-003",
+          "from": "J_BAT",
+          "to": "15/1",
+          "printed_wire_label": "R",
+          "kind": "CONDUCTOR",
+          "source_region": "battery and relay feeds"
+        },
+        {
+          "id": "P22-OBS-004",
+          "from": "15/1:lead_A",
+          "to": "3/1:30 [left]",
+          "printed_wire_label": "R",
+          "kind": "CONDUCTOR",
+          "source_region": "battery and relay feeds"
+        },
+        {
+          "id": "P22-OBS-005",
+          "from": "15/1:lead_B",
+          "to": "3/1:30 [right]",
+          "printed_wire_label": "R",
+          "kind": "CONDUCTOR",
+          "source_region": "battery and relay feeds"
+        },
+        {
+          "id": "P22-OBS-006",
+          "from": "J_BAT",
+          "to": "C3:7@battery",
+          "printed_wire_label": "BN",
+          "kind": "CONDUCTOR",
+          "source_region": "battery and relay feeds"
+        },
+        {
+          "id": "P22-OBS-007",
+          "from": "C3:7@fuse",
+          "to": "11/1:upper",
+          "printed_wire_label": "BN",
+          "kind": "CONDUCTOR",
+          "source_region": "battery and relay feeds"
+        },
+        {
+          "id": "P22-OBS-008",
+          "from": "11/1:2",
+          "to": "2/23:1",
+          "printed_wire_label": "BN",
+          "kind": "CONDUCTOR",
+          "source_region": "battery and relay feeds"
+        },
+        {
+          "id": "P22-OBS-009",
+          "from": "11/1:2",
+          "to": "C3:12@fuse",
+          "printed_wire_label": "W",
+          "kind": "CONDUCTOR",
+          "source_region": "battery and relay feeds"
+        },
+        {
+          "id": "P22-OBS-010",
+          "from": "C3:12@LH",
+          "to": "LH4",
+          "printed_wire_label": "W",
+          "kind": "CONDUCTOR",
+          "source_region": "battery and relay feeds"
+        },
+        {
+          "id": "P22-OBS-011",
+          "from": "J_BAT",
+          "to": "J_RSR_BAT",
+          "printed_wire_label": "R",
+          "kind": "CONDUCTOR",
+          "source_region": "battery and relay feeds"
+        },
+        {
+          "id": "P22-OBS-012",
+          "from": "J_RSR_BAT",
+          "to": "2/12:2",
+          "printed_wire_label": "R",
+          "kind": "CONDUCTOR",
+          "source_region": "battery and relay feeds"
+        },
+        {
+          "id": "P22-OBS-013",
+          "from": "J_RSR_BAT",
+          "to": "2/12:4",
+          "printed_wire_label": "R",
+          "kind": "CONDUCTOR",
+          "source_region": "battery and relay feeds"
+        },
+        {
+          "id": "P22-OBS-014",
+          "from": "LH21",
+          "to": "2/12:1",
+          "printed_wire_label": "R-SB",
+          "kind": "CONDUCTOR",
+          "source_region": "battery and relay feeds"
+        },
+        {
+          "id": "P22-OBS-015",
+          "from": "2/12:3",
+          "to": "J_LH9",
+          "printed_wire_label": "GN-R",
+          "kind": "CONDUCTOR",
+          "source_region": "battery and relay feeds"
+        },
+        {
+          "id": "P22-OBS-016",
+          "from": "J_LH9",
+          "to": "LH9",
+          "printed_wire_label": "BL-Y",
+          "kind": "CONDUCTOR",
+          "source_region": "battery and relay feeds"
+        },
+        {
+          "id": "P22-OBS-017",
+          "from": "J_LH9",
+          "to": "C3:9@LH",
+          "printed_wire_label": "BL-Y",
+          "kind": "CONDUCTOR",
+          "source_region": "battery and relay feeds"
+        },
+        {
+          "id": "P22-OBS-018",
+          "from": "C3:9@relay",
+          "to": "2/23:2",
+          "printed_wire_label": "BL-Y",
+          "kind": "CONDUCTOR",
+          "source_region": "battery and relay feeds"
+        },
+        {
+          "id": "P22-OBS-019",
+          "from": "J_LH9",
+          "to": "C137:4@LH",
+          "printed_wire_label": "BL-Y",
+          "kind": "CONDUCTOR",
+          "source_region": "battery and relay feeds"
+        },
+        {
+          "id": "P22-OBS-020",
+          "from": "C137:4@MAF",
+          "to": "C50:5@LH",
+          "printed_wire_label": "BL-Y",
+          "kind": "CONDUCTOR",
+          "source_region": "battery and relay feeds"
+        },
+        {
+          "id": "P22-OBS-021",
+          "from": "C50:5@MAF",
+          "to": "7/17:5",
+          "printed_wire_label": "BL-Y",
+          "kind": "CONDUCTOR",
+          "source_region": "battery and relay feeds"
+        },
+        {
+          "id": "P22-OBS-022",
+          "from": "J_LH9",
+          "to": "C55:6@relay",
+          "printed_wire_label": "GN-R",
+          "kind": "CONDUCTOR",
+          "source_region": "battery and relay feeds"
+        },
+        {
+          "id": "P22-OBS-023",
+          "from": "C55:6@injector",
+          "to": "J_INJ_SUPPLY",
+          "printed_wire_label": "GN-R",
+          "kind": "CONDUCTOR",
+          "source_region": "battery and relay feeds"
+        },
+        {
+          "id": "P22-OBS-024",
+          "from": "LH20",
+          "to": "C3:14@LH",
+          "printed_wire_label": "Y-SB",
+          "kind": "CONDUCTOR",
+          "source_region": "battery and relay feeds"
+        },
+        {
+          "id": "P22-OBS-025",
+          "from": "C3:14@relay",
+          "to": "2/23:4",
+          "printed_wire_label": "Y-SB",
+          "kind": "CONDUCTOR",
+          "source_region": "battery and relay feeds"
+        },
+        {
+          "id": "P22-OBS-026",
+          "from": "2/23:3",
+          "to": "J_PUMP_FEED",
+          "printed_wire_label": "P",
+          "kind": "CONDUCTOR",
+          "source_region": "battery and relay feeds"
+        },
+        {
+          "id": "P22-OBS-027",
+          "from": "J_PUMP_FEED",
+          "to": "11/11:upper",
+          "printed_wire_label": "P",
+          "kind": "CONDUCTOR",
+          "source_region": "battery and relay feeds"
+        },
+        {
+          "id": "P22-OBS-028",
+          "from": "J_PUMP_FEED",
+          "to": "C102:2@relay",
+          "printed_wire_label": "P",
+          "kind": "CONDUCTOR",
+          "source_region": "battery and relay feeds"
+        },
+        {
+          "id": "P22-OBS-029",
+          "from": "C102:2@pump",
+          "to": "6/31:positive",
+          "printed_wire_label": "P",
+          "kind": "CONDUCTOR",
+          "source_region": "battery and relay feeds"
+        },
+        {
+          "id": "P22-OBS-030",
+          "from": "6/31:return",
+          "to": "C102:1@pump",
+          "printed_wire_label": "SB",
+          "kind": "CONDUCTOR",
+          "source_region": "battery and relay feeds"
+        },
+        {
+          "id": "P22-OBS-031",
+          "from": "C102:1@ground",
+          "to": "31/31",
+          "printed_wire_label": "SB",
+          "kind": "CONDUCTOR",
+          "source_region": "battery and relay feeds"
+        },
+        {
+          "id": "P22-OBS-032",
+          "from": "31/31",
+          "to": "31/10",
+          "printed_wire_label": "SB",
+          "kind": "CONDUCTOR",
+          "source_region": "battery and relay feeds"
+        },
+        {
+          "id": "P22-OBS-033",
+          "from": "11/11:2",
+          "to": "C1:17@fuse",
+          "printed_wire_label": "P",
+          "kind": "CONDUCTOR",
+          "source_region": "battery and relay feeds"
+        },
+        {
+          "id": "P22-OBS-034",
+          "from": "C1:17@rear",
+          "to": "C93:1@fuse",
+          "printed_wire_label": "P",
+          "kind": "CONDUCTOR",
+          "source_region": "battery and relay feeds"
+        },
+        {
+          "id": "P22-OBS-035",
+          "from": "C93:1@pump",
+          "to": "6/33-1:positive",
+          "printed_wire_label": "P",
+          "kind": "CONDUCTOR",
+          "source_region": "battery and relay feeds"
+        },
+        {
+          "id": "P22-OBS-036",
+          "from": "6/33-1:return",
+          "to": "C93:4@pump",
+          "printed_wire_label": "SB",
+          "kind": "CONDUCTOR",
+          "source_region": "battery and relay feeds"
+        },
+        {
+          "id": "P22-OBS-037",
+          "from": "C93:4@ground",
+          "to": "31/11_OR_31/13",
+          "printed_wire_label": "SB",
+          "kind": "CONDUCTOR",
+          "source_region": "battery and relay feeds"
+        },
+        {
+          "id": "P22-OBS-038",
+          "from": "11/11:3",
+          "to": "C3:8@fuse",
+          "printed_wire_label": "P",
+          "kind": "CONDUCTOR",
+          "source_region": "battery and relay feeds"
+        },
+        {
+          "id": "P22-OBS-039",
+          "from": "C3:8@HO2S",
+          "to": "C300:1@harness",
+          "printed_wire_label": "P",
+          "kind": "CONDUCTOR",
+          "source_region": "battery and relay feeds"
+        },
+        {
+          "id": "P22-OBS-040",
+          "from": "LH18",
+          "to": "C55:7@LH",
+          "printed_wire_label": "GR",
+          "kind": "CONDUCTOR",
+          "source_region": "injectors and IAC"
+        },
+        {
+          "id": "P22-OBS-041",
+          "from": "C55:7@injectors",
+          "to": "J_INJ_RETURN",
+          "printed_wire_label": "GR",
+          "kind": "CONDUCTOR",
+          "source_region": "injectors and IAC"
+        },
+        {
+          "id": "P22-OBS-042",
+          "from": "J_INJ_RETURN",
+          "to": "8/6:return",
+          "printed_wire_label": "GR",
+          "kind": "CONDUCTOR",
+          "source_region": "injectors and IAC"
+        },
+        {
+          "id": "P22-OBS-043",
+          "from": "J_INJ_RETURN",
+          "to": "8/7:return",
+          "printed_wire_label": "GR",
+          "kind": "CONDUCTOR",
+          "source_region": "injectors and IAC"
+        },
+        {
+          "id": "P22-OBS-044",
+          "from": "J_INJ_RETURN",
+          "to": "8/8:return",
+          "printed_wire_label": "GR",
+          "kind": "CONDUCTOR",
+          "source_region": "injectors and IAC"
+        },
+        {
+          "id": "P22-OBS-045",
+          "from": "J_INJ_RETURN",
+          "to": "8/9:return",
+          "printed_wire_label": "GR",
+          "kind": "CONDUCTOR",
+          "source_region": "injectors and IAC"
+        },
+        {
+          "id": "P22-OBS-046",
+          "from": "J_INJ_SUPPLY",
+          "to": "8/6:supply",
+          "printed_wire_label": "GN",
+          "kind": "CONDUCTOR",
+          "source_region": "injectors and IAC"
+        },
+        {
+          "id": "P22-OBS-047",
+          "from": "J_INJ_SUPPLY",
+          "to": "8/7:supply",
+          "printed_wire_label": "GN",
+          "kind": "CONDUCTOR",
+          "source_region": "injectors and IAC"
+        },
+        {
+          "id": "P22-OBS-048",
+          "from": "J_INJ_SUPPLY",
+          "to": "8/8:supply",
+          "printed_wire_label": "GN",
+          "kind": "CONDUCTOR",
+          "source_region": "injectors and IAC"
+        },
+        {
+          "id": "P22-OBS-049",
+          "from": "J_INJ_SUPPLY",
+          "to": "8/9:supply",
+          "printed_wire_label": "GN",
+          "kind": "CONDUCTOR",
+          "source_region": "injectors and IAC"
+        },
+        {
+          "id": "P22-OBS-050",
+          "from": "J_INJ_SUPPLY",
+          "to": "8/5:1",
+          "printed_wire_label": "GN",
+          "kind": "CONDUCTOR",
+          "source_region": "injectors and IAC"
+        },
+        {
+          "id": "P22-OBS-051",
+          "from": "LH33",
+          "to": "C54:1@LH",
+          "printed_wire_label": "R-SB",
+          "kind": "CONDUCTOR",
+          "source_region": "injectors and IAC"
+        },
+        {
+          "id": "P22-OBS-052",
+          "from": "C54:1@IAC",
+          "to": "8/5:2",
+          "printed_wire_label": "R-SB",
+          "kind": "CONDUCTOR",
+          "source_region": "injectors and IAC"
+        },
+        {
+          "id": "P22-OBS-053",
+          "from": "7/17:1",
+          "to": "C132:4@MAF",
+          "printed_wire_label": "BN",
+          "kind": "CONDUCTOR",
+          "source_region": "MAF and FD optional"
+        },
+        {
+          "id": "P22-OBS-054",
+          "from": "C132:4@ground",
+          "to": "31/33 [MAF]",
+          "printed_wire_label": "BN",
+          "kind": "CONDUCTOR",
+          "source_region": "MAF and FD optional"
+        },
+        {
+          "id": "P22-OBS-055",
+          "from": "7/17:2",
+          "to": "C50:2@MAF",
+          "printed_wire_label": "BL-GN",
+          "kind": "CONDUCTOR",
+          "source_region": "MAF and FD optional"
+        },
+        {
+          "id": "P22-OBS-056",
+          "from": "C50:2@LH",
+          "to": "C137:1@MAF",
+          "printed_wire_label": "BL-GN",
+          "kind": "CONDUCTOR",
+          "source_region": "MAF and FD optional"
+        },
+        {
+          "id": "P22-OBS-057",
+          "from": "C137:1@LH",
+          "to": "LH6",
+          "printed_wire_label": "BL-GN",
+          "kind": "CONDUCTOR",
+          "source_region": "MAF and FD optional"
+        },
+        {
+          "id": "P22-OBS-058",
+          "from": "7/17:3",
+          "to": "C50:3@MAF",
+          "printed_wire_label": "BL-R",
+          "kind": "CONDUCTOR",
+          "source_region": "MAF and FD optional"
+        },
+        {
+          "id": "P22-OBS-059",
+          "from": "C50:3@LH",
+          "to": "C137:2@MAF",
+          "printed_wire_label": "BL-R",
+          "kind": "CONDUCTOR",
+          "source_region": "MAF and FD optional"
+        },
+        {
+          "id": "P22-OBS-060",
+          "from": "C137:2@LH",
+          "to": "LH7",
+          "printed_wire_label": "BL-R",
+          "kind": "CONDUCTOR",
+          "source_region": "MAF and FD optional"
+        },
+        {
+          "id": "P22-OBS-061",
+          "from": "7/17:4",
+          "to": "C50:4@MAF",
+          "printed_wire_label": "BL-W",
+          "kind": "CONDUCTOR",
+          "source_region": "MAF and FD optional"
+        },
+        {
+          "id": "P22-OBS-062",
+          "from": "C50:4@LH",
+          "to": "C137:3@MAF",
+          "printed_wire_label": "BL-W",
+          "kind": "CONDUCTOR",
+          "source_region": "MAF and FD optional"
+        },
+        {
+          "id": "P22-OBS-063",
+          "from": "C137:3@LH",
+          "to": "LH8",
+          "printed_wire_label": "BL-W",
+          "kind": "CONDUCTOR",
+          "source_region": "MAF and FD optional"
+        },
+        {
+          "id": "P22-OBS-064",
+          "from": "7/17:6",
+          "to": "C50:6@MAF",
+          "printed_wire_label": "Y-W",
+          "kind": "OPTIONAL_DASHED",
+          "source_region": "MAF and FD optional"
+        },
+        {
+          "id": "P22-OBS-065",
+          "from": "C50:6@LH",
+          "to": "C55:3@MAF",
+          "printed_wire_label": "Y-W",
+          "kind": "OPTIONAL_DASHED",
+          "source_region": "MAF and FD optional"
+        },
+        {
+          "id": "P22-OBS-066",
+          "from": "C55:3@LH",
+          "to": "LH23",
+          "printed_wire_label": "Y-W",
+          "kind": "OPTIONAL_DASHED",
+          "source_region": "MAF and FD optional"
+        },
+        {
+          "id": "P22-OBS-067",
+          "from": "LH31",
+          "to": "C55:4@LH",
+          "printed_wire_label": "Y-R",
+          "kind": "OPTIONAL_DASHED",
+          "source_region": "MAF and FD optional"
+        },
+        {
+          "id": "P22-OBS-068",
+          "from": "C55:4@FD",
+          "to": "C132:8@LH",
+          "printed_wire_label": "Y-R",
+          "kind": "OPTIONAL_DASHED",
+          "source_region": "MAF and FD optional"
+        },
+        {
+          "id": "P22-OBS-069",
+          "from": "C132:8@FD",
+          "to": "8/42:2",
+          "printed_wire_label": "Y-R",
+          "kind": "OPTIONAL_DASHED",
+          "source_region": "MAF and FD optional"
+        },
+        {
+          "id": "P22-OBS-070",
+          "from": "8/42:1",
+          "to": "C2:50@FD",
+          "printed_wire_label": "BL-BN",
+          "kind": "OPTIONAL_DASHED",
+          "source_region": "MAF and FD optional"
+        },
+        {
+          "id": "P22-OBS-071",
+          "from": "C2:50@fuse",
+          "to": "11/13:lower",
+          "printed_wire_label": "BL-BN",
+          "kind": "OPTIONAL_DASHED",
+          "source_region": "MAF and FD optional"
+        },
+        {
+          "id": "P22-OBS-072",
+          "from": "7/16:1",
+          "to": "C54:4@sensor",
+          "printed_wire_label": "GR-W",
+          "kind": "CONDUCTOR",
+          "source_region": "ECT and TPS"
+        },
+        {
+          "id": "P22-OBS-073",
+          "from": "C54:4@LH",
+          "to": "LH13",
+          "printed_wire_label": "GR-W",
+          "kind": "CONDUCTOR",
+          "source_region": "ECT and TPS"
+        },
+        {
+          "id": "P22-OBS-074",
+          "from": "7/16:2",
+          "to": "C51:7@sensor",
+          "printed_wire_label": "R-SB",
+          "kind": "CONDUCTOR",
+          "source_region": "ECT and TPS"
+        },
+        {
+          "id": "P22-OBS-075",
+          "from": "C51:7@EZK",
+          "to": "EZK2",
+          "printed_wire_label": "R-SB",
+          "kind": "CONDUCTOR",
+          "source_region": "ECT and TPS"
+        },
+        {
+          "id": "P22-OBS-076",
+          "from": "7/16:case",
+          "to": "UNNUMBERED_ECT_GROUND_SYMBOL",
+          "printed_wire_label": null,
+          "kind": "GROUND_SYMBOL",
+          "source_region": "ECT and TPS"
+        },
+        {
+          "id": "P22-OBS-077",
+          "from": "3/50:harness1",
+          "to": "J_TPS_IDLE",
+          "printed_wire_label": "OR",
+          "kind": "CONDUCTOR",
+          "source_region": "ECT and TPS"
+        },
+        {
+          "id": "P22-OBS-078",
+          "from": "J_TPS_IDLE",
+          "to": "C54:8@TPS",
+          "printed_wire_label": "OR",
+          "kind": "CONDUCTOR",
+          "source_region": "ECT and TPS"
+        },
+        {
+          "id": "P22-OBS-079",
+          "from": "C54:8@LH",
+          "to": "LH2",
+          "printed_wire_label": "OR",
+          "kind": "CONDUCTOR",
+          "source_region": "ECT and TPS"
+        },
+        {
+          "id": "P22-OBS-080",
+          "from": "J_TPS_IDLE",
+          "to": "C51:6@TPS",
+          "printed_wire_label": "OR",
+          "kind": "CONDUCTOR",
+          "source_region": "ECT and TPS"
+        },
+        {
+          "id": "P22-OBS-081",
+          "from": "C51:6@EZK",
+          "to": "EZK7",
+          "printed_wire_label": "OR",
+          "kind": "CONDUCTOR",
+          "source_region": "ECT and TPS"
+        },
+        {
+          "id": "P22-OBS-082",
+          "from": "3/50:harness2",
+          "to": "31/32 [TPS]",
+          "printed_wire_label": "SB",
+          "kind": "CONDUCTOR",
+          "source_region": "ECT and TPS"
+        },
+        {
+          "id": "P22-OBS-083",
+          "from": "3/50:harness3",
+          "to": "C54:7@TPS",
+          "printed_wire_label": "R-W",
+          "kind": "CONDUCTOR",
+          "source_region": "ECT and TPS"
+        },
+        {
+          "id": "P22-OBS-084",
+          "from": "C54:7@LH",
+          "to": "LH3",
+          "printed_wire_label": "R-W",
+          "kind": "CONDUCTOR",
+          "source_region": "ECT and TPS"
+        },
+        {
+          "id": "P22-OBS-085",
+          "from": "LH14",
+          "to": "J_AC",
+          "printed_wire_label": "GN-R",
+          "kind": "CONDUCTOR",
+          "source_region": "A/C and cooling fan"
+        },
+        {
+          "id": "P22-OBS-086",
+          "from": "J_AC",
+          "to": "C154:3@LH",
+          "printed_wire_label": "GN-R",
+          "kind": "CONDUCTOR",
+          "source_region": "A/C and cooling fan"
+        },
+        {
+          "id": "P22-OBS-087",
+          "from": "C154:3@pressure",
+          "to": "7/41:2",
+          "printed_wire_label": "GN-R",
+          "kind": "CONDUCTOR",
+          "source_region": "A/C and cooling fan"
+        },
+        {
+          "id": "P22-OBS-088",
+          "from": "J_AC",
+          "to": "C54:2@LH",
+          "printed_wire_label": "GN-R (GN-SB)",
+          "kind": "CONDUCTOR",
+          "source_region": "A/C and cooling fan"
+        },
+        {
+          "id": "P22-OBS-089",
+          "from": "C54:2@clutch",
+          "to": "AC_UNNUMBERED_CONNECTOR@LH",
+          "printed_wire_label": "GN-R",
+          "kind": "CONDUCTOR",
+          "source_region": "A/C and cooling fan"
+        },
+        {
+          "id": "P22-OBS-090",
+          "from": "AC_UNNUMBERED_CONNECTOR@clutch",
+          "to": "8/3",
+          "printed_wire_label": "SB",
+          "kind": "CONDUCTOR",
+          "source_region": "A/C and cooling fan"
+        },
+        {
+          "id": "P22-OBS-091",
+          "from": "8/3:case",
+          "to": "UNNUMBERED_AC_GROUND_SYMBOL",
+          "printed_wire_label": null,
+          "kind": "GROUND_SYMBOL",
+          "source_region": "A/C and cooling fan"
+        },
+        {
+          "id": "P22-OBS-092",
+          "from": "LH10",
+          "to": "C154:1@LH",
+          "printed_wire_label": "BL-SB",
+          "kind": "CONDUCTOR",
+          "source_region": "A/C and cooling fan"
+        },
+        {
+          "id": "P22-OBS-093",
+          "from": "C154:1@fan",
+          "to": "J_FAN_LOW",
+          "printed_wire_label": "BL-SB",
+          "kind": "CONDUCTOR",
+          "source_region": "A/C and cooling fan"
+        },
+        {
+          "id": "P22-OBS-094",
+          "from": "J_FAN_LOW",
+          "to": "2/11B:1",
+          "printed_wire_label": "BL-SB",
+          "kind": "CONDUCTOR",
+          "source_region": "A/C and cooling fan"
+        },
+        {
+          "id": "P22-OBS-095",
+          "from": "J_FAN_LOW",
+          "to": "7/38:1",
+          "printed_wire_label": "BL-SB",
+          "kind": "CONDUCTOR",
+          "source_region": "A/C and cooling fan"
+        },
+        {
+          "id": "P22-OBS-096",
+          "from": "LH11",
+          "to": "C154:2@LH",
+          "printed_wire_label": "W-SB",
+          "kind": "CONDUCTOR",
+          "source_region": "A/C and cooling fan"
+        },
+        {
+          "id": "P22-OBS-097",
+          "from": "C154:2@fan",
+          "to": "J_FAN_HIGH",
+          "printed_wire_label": "W-SB",
+          "kind": "CONDUCTOR",
+          "source_region": "A/C and cooling fan"
+        },
+        {
+          "id": "P22-OBS-098",
+          "from": "J_FAN_HIGH",
+          "to": "2/11B:2",
+          "printed_wire_label": "W-SB",
+          "kind": "CONDUCTOR",
+          "source_region": "A/C and cooling fan"
+        },
+        {
+          "id": "P22-OBS-099",
+          "from": "J_FAN_HIGH",
+          "to": "7/40:2",
+          "printed_wire_label": "W-SB",
+          "kind": "CONDUCTOR",
+          "source_region": "A/C and cooling fan"
+        },
+        {
+          "id": "P22-OBS-100",
+          "from": "LH1",
+          "to": "C3:18@LH",
+          "printed_wire_label": "Y-GR",
+          "kind": "CONDUCTOR",
+          "source_region": "intermodule and offpage"
+        },
+        {
+          "id": "P22-OBS-101",
+          "from": "C3:18@EZK",
+          "to": "C2:29@LH",
+          "printed_wire_label": "Y-GR",
+          "kind": "CONDUCTOR",
+          "source_region": "intermodule and offpage"
+        },
+        {
+          "id": "P22-OBS-102",
+          "from": "C2:29@EZK",
+          "to": "EZK17",
+          "printed_wire_label": "Y-GR",
+          "kind": "CONDUCTOR",
+          "source_region": "intermodule and offpage"
+        },
+        {
+          "id": "P22-OBS-103",
+          "from": "LH28",
+          "to": "C3:19@LH",
+          "printed_wire_label": "GR-R",
+          "kind": "CONDUCTOR",
+          "source_region": "intermodule and offpage"
+        },
+        {
+          "id": "P22-OBS-104",
+          "from": "C3:19@EZK",
+          "to": "C2:37@LH",
+          "printed_wire_label": "GR-R",
+          "kind": "CONDUCTOR",
+          "source_region": "intermodule and offpage"
+        },
+        {
+          "id": "P22-OBS-105",
+          "from": "C2:37@EZK",
+          "to": "EZK4",
+          "printed_wire_label": "GR-R",
+          "kind": "CONDUCTOR",
+          "source_region": "intermodule and offpage"
+        },
+        {
+          "id": "P22-OBS-106",
+          "from": "LH25",
+          "to": "C55:2@LH",
+          "printed_wire_label": "Y",
+          "kind": "CONDUCTOR",
+          "source_region": "intermodule and offpage"
+        },
+        {
+          "id": "P22-OBS-107",
+          "from": "C55:2@EZK",
+          "to": "C50:7@LH",
+          "printed_wire_label": "Y",
+          "kind": "CONDUCTOR",
+          "source_region": "intermodule and offpage"
+        },
+        {
+          "id": "P22-OBS-108",
+          "from": "C50:7@EZK",
+          "to": "EZK8",
+          "printed_wire_label": "Y",
+          "kind": "CONDUCTOR",
+          "source_region": "intermodule and offpage"
+        },
+        {
+          "id": "P22-OBS-109",
+          "from": "LH22",
+          "to": "C3:11@LH",
+          "printed_wire_label": "BN-W",
+          "kind": "CONDUCTOR",
+          "source_region": "intermodule and offpage"
+        },
+        {
+          "id": "P22-OBS-110",
+          "from": "C3:11@EZK",
+          "to": "C2:26@LH",
+          "printed_wire_label": "BN-W",
+          "kind": "CONDUCTOR",
+          "source_region": "intermodule and offpage"
+        },
+        {
+          "id": "P22-OBS-111",
+          "from": "C2:26@EZK",
+          "to": "EZK3",
+          "printed_wire_label": "BN-W",
+          "kind": "CONDUCTOR",
+          "source_region": "intermodule and offpage"
+        },
+        {
+          "id": "P22-OBS-112",
+          "from": "C2:26@LH",
+          "to": "5/1C:9",
+          "printed_wire_label": "BN-W",
+          "kind": "CONDUCTOR",
+          "source_region": "intermodule and offpage"
+        },
+        {
+          "id": "P22-OBS-113",
+          "from": "LH15",
+          "to": "C3:21@LH",
+          "printed_wire_label": "GN-Y",
+          "kind": "CONDUCTOR",
+          "source_region": "intermodule and offpage"
+        },
+        {
+          "id": "P22-OBS-114",
+          "from": "C3:21@D1",
+          "to": "D1:2@LH",
+          "printed_wire_label": "GN-Y",
+          "kind": "CONDUCTOR",
+          "source_region": "intermodule and offpage"
+        },
+        {
+          "id": "P22-OBS-115",
+          "from": "D1:2@option",
+          "to": "4/6:23",
+          "printed_wire_label": "GN",
+          "kind": "OPTIONAL_DASHED",
+          "source_region": "intermodule and offpage"
+        },
+        {
+          "id": "P22-OBS-116",
+          "from": "D1:2@option",
+          "to": "4/40:9",
+          "printed_wire_label": "GN-Y",
+          "kind": "OPTIONAL_DASHED",
+          "source_region": "intermodule and offpage"
+        },
+        {
+          "id": "P22-OBS-117",
+          "from": "LH34",
+          "to": "C3:25@LH",
+          "printed_wire_label": "VO-W",
+          "kind": "CONDUCTOR",
+          "source_region": "intermodule and offpage"
+        },
+        {
+          "id": "P22-OBS-118",
+          "from": "C3:25@cluster",
+          "to": "5/1E",
+          "printed_wire_label": "VO-W",
+          "kind": "CONDUCTOR",
+          "source_region": "intermodule and offpage"
+        },
+        {
+          "id": "P22-OBS-119",
+          "from": "3/1:15R",
+          "to": "11/12:upper region",
+          "printed_wire_label": "BL-R",
+          "kind": "CONDUCTOR",
+          "source_region": "ignition, starter and diagnostic socket"
+        },
+        {
+          "id": "P22-OBS-120",
+          "from": "11/12:upper region",
+          "to": "11/13:upper region",
+          "printed_wire_label": null,
+          "kind": "DRAWN_BRIDGE",
+          "source_region": "ignition, starter and diagnostic socket"
+        },
+        {
+          "id": "P22-OBS-121",
+          "from": "11/13:upper region",
+          "to": "J_IGN_LH",
+          "printed_wire_label": "BL",
+          "kind": "CONDUCTOR",
+          "source_region": "ignition, starter and diagnostic socket"
+        },
+        {
+          "id": "P22-OBS-122",
+          "from": "J_IGN_LH",
+          "to": "C3:10@fuse",
+          "printed_wire_label": "BL",
+          "kind": "CONDUCTOR",
+          "source_region": "ignition, starter and diagnostic socket"
+        },
+        {
+          "id": "P22-OBS-123",
+          "from": "C3:10@LH",
+          "to": "LH35",
+          "printed_wire_label": "BL",
+          "kind": "CONDUCTOR",
+          "source_region": "ignition, starter and diagnostic socket"
+        },
+        {
+          "id": "P22-OBS-124",
+          "from": "J_IGN_LH",
+          "to": "C2:28@fuse",
+          "printed_wire_label": "BL",
+          "kind": "CONDUCTOR",
+          "source_region": "ignition, starter and diagnostic socket"
+        },
+        {
+          "id": "P22-OBS-125",
+          "from": "C2:28@loads",
+          "to": "J_IGN_LOADS",
+          "printed_wire_label": "BL",
+          "kind": "CONDUCTOR",
+          "source_region": "ignition, starter and diagnostic socket"
+        },
+        {
+          "id": "P22-OBS-126",
+          "from": "J_IGN_LOADS",
+          "to": "8/17:2",
+          "printed_wire_label": "BL",
+          "kind": "CONDUCTOR",
+          "source_region": "ignition, starter and diagnostic socket"
+        },
+        {
+          "id": "P22-OBS-127",
+          "from": "J_IGN_LOADS",
+          "to": "4/15:4",
+          "printed_wire_label": "BL",
+          "kind": "CONDUCTOR",
+          "source_region": "ignition, starter and diagnostic socket"
+        },
+        {
+          "id": "P22-OBS-128",
+          "from": "J_IGN_LOADS",
+          "to": "EZK6",
+          "printed_wire_label": "BL",
+          "kind": "CONDUCTOR",
+          "source_region": "ignition, starter and diagnostic socket"
+        },
+        {
+          "id": "P22-OBS-129",
+          "from": "J_IGN_LOADS",
+          "to": "17/11:A4",
+          "printed_wire_label": "BL",
+          "kind": "CONDUCTOR",
+          "source_region": "ignition, starter and diagnostic socket"
+        },
+        {
+          "id": "P22-OBS-130",
+          "from": "LH30",
+          "to": "C3:5@LH",
+          "printed_wire_label": "P-W",
+          "kind": "CONDUCTOR",
+          "source_region": "ignition, starter and diagnostic socket"
+        },
+        {
+          "id": "P22-OBS-131",
+          "from": "C3:5@start",
+          "to": "J_START",
+          "printed_wire_label": "P-W",
+          "kind": "CONDUCTOR",
+          "source_region": "ignition, starter and diagnostic socket"
+        },
+        {
+          "id": "P22-OBS-132",
+          "from": "J_START",
+          "to": "6/25:50",
+          "printed_wire_label": "P(W)",
+          "kind": "CONDUCTOR",
+          "source_region": "ignition, starter and diagnostic socket"
+        },
+        {
+          "id": "P22-OBS-133",
+          "from": "J_START",
+          "to": "3/1:50",
+          "printed_wire_label": "P",
+          "kind": "CONDUCTOR",
+          "source_region": "ignition, starter and diagnostic socket"
+        },
+        {
+          "id": "P22-OBS-134",
+          "from": "J_START",
+          "to": "C2:24@start",
+          "printed_wire_label": "P",
+          "kind": "CONDUCTOR",
+          "source_region": "ignition, starter and diagnostic socket"
+        },
+        {
+          "id": "P22-OBS-135",
+          "from": "C2:24@other",
+          "to": "17/1:1",
+          "printed_wire_label": "P",
+          "kind": "CONDUCTOR",
+          "source_region": "ignition, starter and diagnostic socket"
+        },
+        {
+          "id": "P22-OBS-136",
+          "from": "LH12",
+          "to": "C3:24@LH",
+          "printed_wire_label": "GN-W",
+          "kind": "CONDUCTOR",
+          "source_region": "ignition, starter and diagnostic socket"
+        },
+        {
+          "id": "P22-OBS-137",
+          "from": "C3:24@diagnostic",
+          "to": "C2:25@LH",
+          "printed_wire_label": "GN-W",
+          "kind": "CONDUCTOR",
+          "source_region": "ignition, starter and diagnostic socket"
+        },
+        {
+          "id": "P22-OBS-138",
+          "from": "C2:25@diagnostic",
+          "to": "17/11:A2",
+          "printed_wire_label": "GN-W",
+          "kind": "CONDUCTOR",
+          "source_region": "ignition, starter and diagnostic socket"
+        },
+        {
+          "id": "P22-OBS-139",
+          "from": "17/11:A8",
+          "to": "31/2 [diagnostic]",
+          "printed_wire_label": "SB",
+          "kind": "CONDUCTOR",
+          "source_region": "ignition, starter and diagnostic socket"
+        },
+        {
+          "id": "P22-OBS-140",
+          "from": "7/15:heater_A",
+          "to": "C300:1@sensor",
+          "printed_wire_label": "W",
+          "kind": "CONDUCTOR",
+          "source_region": "HO2S and AUTO links"
+        },
+        {
+          "id": "P22-OBS-141",
+          "from": "7/15:heater_B",
+          "to": "C300:2@sensor",
+          "printed_wire_label": "W",
+          "kind": "CONDUCTOR",
+          "source_region": "HO2S and AUTO links"
+        },
+        {
+          "id": "P22-OBS-142",
+          "from": "7/15:signal",
+          "to": "C300:4@sensor",
+          "printed_wire_label": "SB",
+          "kind": "CONDUCTOR",
+          "source_region": "HO2S and AUTO links"
+        },
+        {
+          "id": "P22-OBS-143",
+          "from": "7/15:case",
+          "to": "UNNUMBERED_HO2S_GROUND_SYMBOL",
+          "printed_wire_label": null,
+          "kind": "GROUND_SYMBOL",
+          "source_region": "HO2S and AUTO links"
+        },
+        {
+          "id": "P22-OBS-144",
+          "from": "C300:4@LH",
+          "to": "LH24",
+          "printed_wire_label": "GN",
+          "kind": "CONDUCTOR",
+          "source_region": "HO2S and AUTO links"
+        },
+        {
+          "id": "P22-OBS-145",
+          "from": "SCREEN_HO2S_SIGNAL",
+          "to": "LH5_BN_BRANCH",
+          "printed_wire_label": "BN",
+          "kind": "SCREEN_DEPICTION",
+          "source_region": "HO2S and AUTO links"
+        },
+        {
+          "id": "P22-OBS-146",
+          "from": "C300:2@ground",
+          "to": "31/1",
+          "printed_wire_label": "SB",
+          "kind": "CONDUCTOR",
+          "source_region": "HO2S and AUTO links"
+        },
+        {
+          "id": "P22-OBS-147",
+          "from": "LH19",
+          "to": "C105:upper",
+          "printed_wire_label": "SB",
+          "kind": "CONDUCTOR",
+          "source_region": "HO2S and AUTO links"
+        },
+        {
+          "id": "P22-OBS-148",
+          "from": "C105:lower",
+          "to": "C123:upper",
+          "printed_wire_label": "BN",
+          "kind": "CONDUCTOR",
+          "source_region": "HO2S and AUTO links"
+        },
+        {
+          "id": "P22-OBS-149",
+          "from": "C123:lower",
+          "to": "LH29",
+          "printed_wire_label": "BN-SB",
+          "kind": "CONDUCTOR",
+          "source_region": "HO2S and AUTO links"
+        },
+        {
+          "id": "P22-OBS-150",
+          "from": "C105:upper",
+          "to": "C105:lower",
+          "printed_wire_label": null,
+          "kind": "DRAWN_BRIDGE",
+          "source_region": "HO2S and AUTO links"
+        },
+        {
+          "id": "P22-OBS-151",
+          "from": "C123:upper",
+          "to": "C123:lower",
+          "printed_wire_label": null,
+          "kind": "DRAWN_BRIDGE",
+          "source_region": "HO2S and AUTO links"
+        },
+        {
+          "id": "P22-OBS-152",
+          "from": "LH5",
+          "to": "C55:5@LH",
+          "printed_wire_label": "BN",
+          "kind": "CONDUCTOR",
+          "source_region": "HO2S and AUTO links"
+        },
+        {
+          "id": "P22-OBS-153",
+          "from": "C55:5@ground",
+          "to": "J_31_33",
+          "printed_wire_label": "BN",
+          "kind": "CONDUCTOR",
+          "source_region": "HO2S and AUTO links"
+        },
+        {
+          "id": "P22-OBS-154",
+          "from": "C105:lower",
+          "to": "C55:8@LH",
+          "printed_wire_label": "BN",
+          "kind": "CONDUCTOR",
+          "source_region": "HO2S and AUTO links"
+        },
+        {
+          "id": "P22-OBS-155",
+          "from": "C55:8@ground",
+          "to": "J_31_33",
+          "printed_wire_label": "BN",
+          "kind": "CONDUCTOR",
+          "source_region": "HO2S and AUTO links"
+        },
+        {
+          "id": "P22-OBS-156",
+          "from": "LH17",
+          "to": "C54:6@LH",
+          "printed_wire_label": "SB",
+          "kind": "CONDUCTOR",
+          "source_region": "HO2S and AUTO links"
+        },
+        {
+          "id": "P22-OBS-157",
+          "from": "C54:6@ground",
+          "to": "31/32 [LH]",
+          "printed_wire_label": "SB",
+          "kind": "CONDUCTOR",
+          "source_region": "HO2S and AUTO links"
+        },
+        {
+          "id": "P22-OBS-158",
+          "from": "J_31_33",
+          "to": "31/33",
+          "printed_wire_label": "BN",
+          "kind": "CONDUCTOR",
+          "source_region": "HO2S and AUTO links"
+        }
+      ],
+      "boundary_notes": [
+        "F11 heater branch after lower port3; pump feed before F11, primer from port2.",
+        "C55:5 LH5 and C55:8 AUTO bridge ground side join on ground side; preserve variant.",
+        "TPS ground and LH17 ground distinct drawn occurrences.",
+        "F12/F13 upper region only; physical sockets unverified.",
+        "C54:3 IAC supply not drawn; p14 MAF1 C132:5 contradiction retained."
+      ]
+    },
+    {
+      "printed_page": 24,
+      "pdf_page": 26,
+      "canonical_blob": "217c9898ab226f149cd577e807c261dc2ed2c2fe",
+      "canonical_revision": "TP3904202-P024-R10",
+      "segment_count": 161,
+      "segments": [
+        {
+          "id": "P24-OBS-001",
+          "from": "1/1:-",
+          "to": "UNNUMBERED_BATTERY_GROUND_SYMBOL",
+          "printed_wire_label": null,
+          "kind": "GROUND_SYMBOL",
+          "source_region": "battery, fuse and dual relay"
+        },
+        {
+          "id": "P24-OBS-002",
+          "from": "1/1:+",
+          "to": "J_BAT",
+          "printed_wire_label": "R",
+          "kind": "CONDUCTOR",
+          "source_region": "battery, fuse and dual relay"
+        },
+        {
+          "id": "P24-OBS-003",
+          "from": "J_BAT",
+          "to": "15/1",
+          "printed_wire_label": "R",
+          "kind": "CONDUCTOR",
+          "source_region": "battery, fuse and dual relay"
+        },
+        {
+          "id": "P24-OBS-004",
+          "from": "15/1:lead_A",
+          "to": "3/1:30 [left]",
+          "printed_wire_label": "R",
+          "kind": "CONDUCTOR",
+          "source_region": "battery, fuse and dual relay"
+        },
+        {
+          "id": "P24-OBS-005",
+          "from": "15/1:lead_B",
+          "to": "3/1:30 [right]",
+          "printed_wire_label": "R",
+          "kind": "CONDUCTOR",
+          "source_region": "battery, fuse and dual relay"
+        },
+        {
+          "id": "P24-OBS-006",
+          "from": "15/1",
+          "to": "11/2:upper region",
+          "printed_wire_label": "R",
+          "kind": "CONDUCTOR",
+          "source_region": "battery, fuse and dual relay"
+        },
+        {
+          "id": "P24-OBS-007",
+          "from": "11/2:upper region",
+          "to": "11/1:upper region",
+          "printed_wire_label": null,
+          "kind": "DRAWN_BRIDGE",
+          "source_region": "battery, fuse and dual relay"
+        },
+        {
+          "id": "P24-OBS-008",
+          "from": "J_BAT",
+          "to": "C2:10@battery",
+          "printed_wire_label": "BN",
+          "kind": "CONDUCTOR",
+          "source_region": "battery, fuse and dual relay"
+        },
+        {
+          "id": "P24-OBS-009",
+          "from": "C2:10@fuse",
+          "to": "11/1:upper",
+          "printed_wire_label": "BN",
+          "kind": "CONDUCTOR",
+          "source_region": "battery, fuse and dual relay"
+        },
+        {
+          "id": "P24-OBS-010",
+          "from": "11/1:2",
+          "to": "2/13:3",
+          "printed_wire_label": "BN",
+          "kind": "CONDUCTOR",
+          "source_region": "battery, fuse and dual relay"
+        },
+        {
+          "id": "P24-OBS-011",
+          "from": "11/1:3",
+          "to": "C2:32@fuse",
+          "printed_wire_label": "BN",
+          "kind": "CONDUCTOR",
+          "source_region": "battery, fuse and dual relay"
+        },
+        {
+          "id": "P24-OBS-012",
+          "from": "C2:32@EZK",
+          "to": "EZK5",
+          "printed_wire_label": "BN (BN-W)",
+          "kind": "CONDUCTOR",
+          "source_region": "battery, fuse and dual relay"
+        },
+        {
+          "id": "P24-OBS-013",
+          "from": "C2:32@fuse [branch]",
+          "to": "C3:12@fuse",
+          "printed_wire_label": "W",
+          "kind": "CONDUCTOR",
+          "source_region": "battery, fuse and dual relay"
+        },
+        {
+          "id": "P24-OBS-014",
+          "from": "C3:12@LH",
+          "to": "LH4",
+          "printed_wire_label": "W",
+          "kind": "CONDUCTOR",
+          "source_region": "battery, fuse and dual relay"
+        },
+        {
+          "id": "P24-OBS-015",
+          "from": "LH21",
+          "to": "C3:22@LH",
+          "printed_wire_label": "R",
+          "kind": "CONDUCTOR",
+          "source_region": "battery, fuse and dual relay"
+        },
+        {
+          "id": "P24-OBS-016",
+          "from": "C3:22@relay",
+          "to": "2/13:4",
+          "printed_wire_label": "R",
+          "kind": "CONDUCTOR",
+          "source_region": "battery, fuse and dual relay"
+        },
+        {
+          "id": "P24-OBS-017",
+          "from": "LH20",
+          "to": "C3:14@LH",
+          "printed_wire_label": "Y-SB",
+          "kind": "CONDUCTOR",
+          "source_region": "battery, fuse and dual relay"
+        },
+        {
+          "id": "P24-OBS-018",
+          "from": "C3:14@relay",
+          "to": "2/13:2",
+          "printed_wire_label": "Y-SB",
+          "kind": "CONDUCTOR",
+          "source_region": "battery, fuse and dual relay"
+        },
+        {
+          "id": "P24-OBS-019",
+          "from": "2/13:1",
+          "to": "J_LH9",
+          "printed_wire_label": "BL-Y",
+          "kind": "CONDUCTOR",
+          "source_region": "battery, fuse and dual relay"
+        },
+        {
+          "id": "P24-OBS-020",
+          "from": "J_LH9",
+          "to": "C3:9@relay",
+          "printed_wire_label": "BL-Y",
+          "kind": "CONDUCTOR",
+          "source_region": "battery, fuse and dual relay"
+        },
+        {
+          "id": "P24-OBS-021",
+          "from": "C3:9@LH",
+          "to": "LH9",
+          "printed_wire_label": "BL-Y",
+          "kind": "CONDUCTOR",
+          "source_region": "battery, fuse and dual relay"
+        },
+        {
+          "id": "P24-OBS-022",
+          "from": "2/13:1",
+          "to": "2/13:6",
+          "printed_wire_label": "BL-Y",
+          "kind": "CONDUCTOR",
+          "source_region": "battery, fuse and dual relay"
+        },
+        {
+          "id": "P24-OBS-023",
+          "from": "2/13:6",
+          "to": "C2:33@relay",
+          "printed_wire_label": "BL-Y",
+          "kind": "CONDUCTOR",
+          "source_region": "battery, fuse and dual relay"
+        },
+        {
+          "id": "P24-OBS-024",
+          "from": "C2:33@RSR",
+          "to": "2/12:2",
+          "printed_wire_label": "BL-Y",
+          "kind": "CONDUCTOR",
+          "source_region": "battery, fuse and dual relay"
+        },
+        {
+          "id": "P24-OBS-025",
+          "from": "J_BAT",
+          "to": "2/12:4",
+          "printed_wire_label": "R",
+          "kind": "CONDUCTOR",
+          "source_region": "battery, fuse and dual relay"
+        },
+        {
+          "id": "P24-OBS-026",
+          "from": "2/12:1",
+          "to": "31/2 [RSR]",
+          "printed_wire_label": "SB",
+          "kind": "CONDUCTOR",
+          "source_region": "battery, fuse and dual relay"
+        },
+        {
+          "id": "P24-OBS-027",
+          "from": "2/12:3",
+          "to": "J_RSR_OUT",
+          "printed_wire_label": "GR",
+          "kind": "CONDUCTOR",
+          "source_region": "battery, fuse and dual relay"
+        },
+        {
+          "id": "P24-OBS-028",
+          "from": "J_RSR_OUT",
+          "to": "20/15:2",
+          "printed_wire_label": "GR",
+          "kind": "CONDUCTOR",
+          "source_region": "battery, fuse and dual relay"
+        },
+        {
+          "id": "P24-OBS-029",
+          "from": "J_RSR_OUT",
+          "to": "C132:5@RSR",
+          "printed_wire_label": "BL",
+          "kind": "CONDUCTOR",
+          "source_region": "battery, fuse and dual relay"
+        },
+        {
+          "id": "P24-OBS-030",
+          "from": "C132:5@coil",
+          "to": "20/1:15",
+          "printed_wire_label": "BL",
+          "kind": "CONDUCTOR",
+          "source_region": "battery, fuse and dual relay"
+        },
+        {
+          "id": "P24-OBS-031",
+          "from": "2/13:5",
+          "to": "J_PUMP_FEED",
+          "printed_wire_label": "P",
+          "kind": "CONDUCTOR",
+          "source_region": "battery, fuse and dual relay"
+        },
+        {
+          "id": "P24-OBS-032",
+          "from": "J_PUMP_FEED",
+          "to": "11/11:upper",
+          "printed_wire_label": "P",
+          "kind": "CONDUCTOR",
+          "source_region": "battery, fuse and dual relay"
+        },
+        {
+          "id": "P24-OBS-033",
+          "from": "J_PUMP_FEED",
+          "to": "C102:2@relay",
+          "printed_wire_label": "P",
+          "kind": "CONDUCTOR",
+          "source_region": "battery, fuse and dual relay"
+        },
+        {
+          "id": "P24-OBS-034",
+          "from": "C102:2@pump",
+          "to": "6/31:positive",
+          "printed_wire_label": "P",
+          "kind": "CONDUCTOR",
+          "source_region": "battery, fuse and dual relay"
+        },
+        {
+          "id": "P24-OBS-035",
+          "from": "6/31:return",
+          "to": "C102:1@pump",
+          "printed_wire_label": "SB",
+          "kind": "CONDUCTOR",
+          "source_region": "battery, fuse and dual relay"
+        },
+        {
+          "id": "P24-OBS-036",
+          "from": "C102:1@ground",
+          "to": "31/31",
+          "printed_wire_label": "SB",
+          "kind": "CONDUCTOR",
+          "source_region": "battery, fuse and dual relay"
+        },
+        {
+          "id": "P24-OBS-037",
+          "from": "31/31",
+          "to": "31/10",
+          "printed_wire_label": "SB",
+          "kind": "CONDUCTOR",
+          "source_region": "battery, fuse and dual relay"
+        },
+        {
+          "id": "P24-OBS-038",
+          "from": "11/11:2",
+          "to": "C1:17@fuse",
+          "printed_wire_label": "P",
+          "kind": "CONDUCTOR",
+          "source_region": "battery, fuse and dual relay"
+        },
+        {
+          "id": "P24-OBS-039",
+          "from": "C1:17@rear",
+          "to": "C93:1@fuse",
+          "printed_wire_label": "P",
+          "kind": "CONDUCTOR",
+          "source_region": "battery, fuse and dual relay"
+        },
+        {
+          "id": "P24-OBS-040",
+          "from": "C93:1@pump",
+          "to": "6/33:positive",
+          "printed_wire_label": "P",
+          "kind": "CONDUCTOR",
+          "source_region": "battery, fuse and dual relay"
+        },
+        {
+          "id": "P24-OBS-041",
+          "from": "6/33:return",
+          "to": "C93:4@pump",
+          "printed_wire_label": "SB",
+          "kind": "CONDUCTOR",
+          "source_region": "battery, fuse and dual relay"
+        },
+        {
+          "id": "P24-OBS-042",
+          "from": "C93:4@ground",
+          "to": "31/13_OR_31/11",
+          "printed_wire_label": "SB",
+          "kind": "CONDUCTOR",
+          "source_region": "battery, fuse and dual relay"
+        },
+        {
+          "id": "P24-OBS-043",
+          "from": "2/13:5",
+          "to": "C3:8@relay",
+          "printed_wire_label": "P",
+          "kind": "CONDUCTOR",
+          "source_region": "battery, fuse and dual relay"
+        },
+        {
+          "id": "P24-OBS-044",
+          "from": "C3:8@HO2S",
+          "to": "C300:1@harness",
+          "printed_wire_label": "P",
+          "kind": "CONDUCTOR",
+          "source_region": "battery, fuse and dual relay"
+        },
+        {
+          "id": "P24-OBS-045",
+          "from": "20/15:6",
+          "to": "C50:1@pack",
+          "printed_wire_label": "GN",
+          "kind": "CONDUCTOR",
+          "source_region": "injectors and IAC"
+        },
+        {
+          "id": "P24-OBS-046",
+          "from": "C50:1@injector",
+          "to": "8/6:supply",
+          "printed_wire_label": "GN",
+          "kind": "CONDUCTOR",
+          "source_region": "injectors and IAC"
+        },
+        {
+          "id": "P24-OBS-047",
+          "from": "20/15:4",
+          "to": "C50:2@pack",
+          "printed_wire_label": "GN",
+          "kind": "CONDUCTOR",
+          "source_region": "injectors and IAC"
+        },
+        {
+          "id": "P24-OBS-048",
+          "from": "C50:2@injector",
+          "to": "8/7:supply",
+          "printed_wire_label": "GN",
+          "kind": "CONDUCTOR",
+          "source_region": "injectors and IAC"
+        },
+        {
+          "id": "P24-OBS-049",
+          "from": "20/15:3",
+          "to": "C50:3@pack",
+          "printed_wire_label": "GN",
+          "kind": "CONDUCTOR",
+          "source_region": "injectors and IAC"
+        },
+        {
+          "id": "P24-OBS-050",
+          "from": "C50:3@injector",
+          "to": "8/8:supply",
+          "printed_wire_label": "GN",
+          "kind": "CONDUCTOR",
+          "source_region": "injectors and IAC"
+        },
+        {
+          "id": "P24-OBS-051",
+          "from": "20/15:1",
+          "to": "C50:4@pack",
+          "printed_wire_label": "GN",
+          "kind": "CONDUCTOR",
+          "source_region": "injectors and IAC"
+        },
+        {
+          "id": "P24-OBS-052",
+          "from": "C50:4@injector",
+          "to": "8/9:supply",
+          "printed_wire_label": "GN",
+          "kind": "CONDUCTOR",
+          "source_region": "injectors and IAC"
+        },
+        {
+          "id": "P24-OBS-053",
+          "from": "LH18",
+          "to": "C55:7@LH",
+          "printed_wire_label": "GR",
+          "kind": "CONDUCTOR",
+          "source_region": "injectors and IAC"
+        },
+        {
+          "id": "P24-OBS-054",
+          "from": "C55:7@injectors",
+          "to": "J_INJ_RETURN",
+          "printed_wire_label": "GR",
+          "kind": "CONDUCTOR",
+          "source_region": "injectors and IAC"
+        },
+        {
+          "id": "P24-OBS-055",
+          "from": "J_INJ_RETURN",
+          "to": "8/6:return",
+          "printed_wire_label": "GR",
+          "kind": "CONDUCTOR",
+          "source_region": "injectors and IAC"
+        },
+        {
+          "id": "P24-OBS-056",
+          "from": "J_INJ_RETURN",
+          "to": "8/7:return",
+          "printed_wire_label": "GR",
+          "kind": "CONDUCTOR",
+          "source_region": "injectors and IAC"
+        },
+        {
+          "id": "P24-OBS-057",
+          "from": "J_INJ_RETURN",
+          "to": "8/8:return",
+          "printed_wire_label": "GR",
+          "kind": "CONDUCTOR",
+          "source_region": "injectors and IAC"
+        },
+        {
+          "id": "P24-OBS-058",
+          "from": "J_INJ_RETURN",
+          "to": "8/9:return",
+          "printed_wire_label": "GR",
+          "kind": "CONDUCTOR",
+          "source_region": "injectors and IAC"
+        },
+        {
+          "id": "P24-OBS-059",
+          "from": "J_LH9",
+          "to": "C54:3@LH",
+          "printed_wire_label": "BL-Y",
+          "kind": "CONDUCTOR",
+          "source_region": "injectors and IAC"
+        },
+        {
+          "id": "P24-OBS-060",
+          "from": "C54:3@IAC",
+          "to": "8/5:1",
+          "printed_wire_label": "BL-Y",
+          "kind": "CONDUCTOR",
+          "source_region": "injectors and IAC"
+        },
+        {
+          "id": "P24-OBS-061",
+          "from": "LH33",
+          "to": "C54:1@LH",
+          "printed_wire_label": "R-SB",
+          "kind": "CONDUCTOR",
+          "source_region": "injectors and IAC"
+        },
+        {
+          "id": "P24-OBS-062",
+          "from": "C54:1@IAC",
+          "to": "8/5:2",
+          "printed_wire_label": "R-SB",
+          "kind": "CONDUCTOR",
+          "source_region": "injectors and IAC"
+        },
+        {
+          "id": "P24-OBS-063",
+          "from": "7/17:1",
+          "to": "C55:5@MAF",
+          "printed_wire_label": "BN",
+          "kind": "CONDUCTOR",
+          "source_region": "MAF and accessory"
+        },
+        {
+          "id": "P24-OBS-064",
+          "from": "C55:5@ground",
+          "to": "31/33 [MAF]",
+          "printed_wire_label": "BN",
+          "kind": "CONDUCTOR",
+          "source_region": "MAF and accessory"
+        },
+        {
+          "id": "P24-OBS-065",
+          "from": "7/17:2",
+          "to": "LH6",
+          "printed_wire_label": "BL-GN",
+          "kind": "CONDUCTOR",
+          "source_region": "MAF and accessory"
+        },
+        {
+          "id": "P24-OBS-066",
+          "from": "7/17:3",
+          "to": "LH7",
+          "printed_wire_label": "BL-R",
+          "kind": "CONDUCTOR",
+          "source_region": "MAF and accessory"
+        },
+        {
+          "id": "P24-OBS-067",
+          "from": "7/17:4",
+          "to": "LH8",
+          "printed_wire_label": "BL-W",
+          "kind": "CONDUCTOR",
+          "source_region": "MAF and accessory"
+        },
+        {
+          "id": "P24-OBS-068",
+          "from": "7/17:5",
+          "to": "J_LH9",
+          "printed_wire_label": "BL-Y",
+          "kind": "CONDUCTOR",
+          "source_region": "MAF and accessory"
+        },
+        {
+          "id": "P24-OBS-069",
+          "from": "7/17:6",
+          "to": "LH23",
+          "printed_wire_label": "Y-W",
+          "kind": "OPTIONAL_DASHED",
+          "source_region": "MAF and accessory"
+        },
+        {
+          "id": "P24-OBS-070",
+          "from": "J_LH9",
+          "to": "7/47:1",
+          "printed_wire_label": "BL-Y",
+          "kind": "CONDUCTOR",
+          "source_region": "MAF and accessory"
+        },
+        {
+          "id": "P24-OBS-071",
+          "from": "7/47:ground-side [numeral unverified]",
+          "to": "31/1",
+          "printed_wire_label": "SB",
+          "kind": "CONDUCTOR",
+          "source_region": "MAF and accessory"
+        },
+        {
+          "id": "P24-OBS-072",
+          "from": "LH28",
+          "to": "C55:3@LH",
+          "printed_wire_label": "GR-R",
+          "kind": "CONDUCTOR",
+          "source_region": "MAF and accessory"
+        },
+        {
+          "id": "P24-OBS-073",
+          "from": "C55:3@accessory",
+          "to": "HIGH_OUTPUT_ACCESSORY_BOUNDARY",
+          "printed_wire_label": null,
+          "kind": "OPTIONAL_DASHED",
+          "source_region": "MAF and accessory"
+        },
+        {
+          "id": "P24-OBS-074",
+          "from": "7/16:1",
+          "to": "C54:4@sensor",
+          "printed_wire_label": "GR-W",
+          "kind": "CONDUCTOR",
+          "source_region": "ECT and TPS"
+        },
+        {
+          "id": "P24-OBS-075",
+          "from": "C54:4@LH",
+          "to": "LH13",
+          "printed_wire_label": "GR-W",
+          "kind": "CONDUCTOR",
+          "source_region": "ECT and TPS"
+        },
+        {
+          "id": "P24-OBS-076",
+          "from": "7/16:2",
+          "to": "C51:7@sensor",
+          "printed_wire_label": "R-SB",
+          "kind": "CONDUCTOR",
+          "source_region": "ECT and TPS"
+        },
+        {
+          "id": "P24-OBS-077",
+          "from": "C51:7@EZK",
+          "to": "EZK2",
+          "printed_wire_label": "R-SB",
+          "kind": "CONDUCTOR",
+          "source_region": "ECT and TPS"
+        },
+        {
+          "id": "P24-OBS-078",
+          "from": "7/16:case",
+          "to": "UNNUMBERED_ECT_GROUND_SYMBOL",
+          "printed_wire_label": null,
+          "kind": "GROUND_SYMBOL",
+          "source_region": "ECT and TPS"
+        },
+        {
+          "id": "P24-OBS-079",
+          "from": "3/50:harness1",
+          "to": "J_TPS_IDLE",
+          "printed_wire_label": "OR",
+          "kind": "CONDUCTOR",
+          "source_region": "ECT and TPS"
+        },
+        {
+          "id": "P24-OBS-080",
+          "from": "J_TPS_IDLE",
+          "to": "C54:8@TPS",
+          "printed_wire_label": "OR",
+          "kind": "CONDUCTOR",
+          "source_region": "ECT and TPS"
+        },
+        {
+          "id": "P24-OBS-081",
+          "from": "C54:8@LH",
+          "to": "LH2",
+          "printed_wire_label": "OR",
+          "kind": "CONDUCTOR",
+          "source_region": "ECT and TPS"
+        },
+        {
+          "id": "P24-OBS-082",
+          "from": "J_TPS_IDLE",
+          "to": "C51:6@TPS",
+          "printed_wire_label": "OR",
+          "kind": "CONDUCTOR",
+          "source_region": "ECT and TPS"
+        },
+        {
+          "id": "P24-OBS-083",
+          "from": "C51:6@EZK",
+          "to": "EZK7",
+          "printed_wire_label": "OR",
+          "kind": "CONDUCTOR",
+          "source_region": "ECT and TPS"
+        },
+        {
+          "id": "P24-OBS-084",
+          "from": "3/50:harness2",
+          "to": "J_TPS_GND",
+          "printed_wire_label": "SB",
+          "kind": "CONDUCTOR",
+          "source_region": "ECT and TPS"
+        },
+        {
+          "id": "P24-OBS-085",
+          "from": "J_TPS_GND",
+          "to": "31/32 [TPS]",
+          "printed_wire_label": "SB",
+          "kind": "CONDUCTOR",
+          "source_region": "ECT and TPS"
+        },
+        {
+          "id": "P24-OBS-086",
+          "from": "J_TPS_GND",
+          "to": "C54:6@TPS",
+          "printed_wire_label": "SB",
+          "kind": "CONDUCTOR",
+          "source_region": "ECT and TPS"
+        },
+        {
+          "id": "P24-OBS-087",
+          "from": "C54:6@LH",
+          "to": "LH17",
+          "printed_wire_label": "SB",
+          "kind": "CONDUCTOR",
+          "source_region": "ECT and TPS"
+        },
+        {
+          "id": "P24-OBS-088",
+          "from": "3/50:harness3",
+          "to": "C54:7@TPS",
+          "printed_wire_label": "R-W",
+          "kind": "CONDUCTOR",
+          "source_region": "ECT and TPS"
+        },
+        {
+          "id": "P24-OBS-089",
+          "from": "C54:7@accessory",
+          "to": "HIGH_OUTPUT_ACCESSORY_BOUNDARY",
+          "printed_wire_label": null,
+          "kind": "OPTIONAL_DASHED",
+          "source_region": "ECT and TPS"
+        },
+        {
+          "id": "P24-OBS-090",
+          "from": "LH14",
+          "to": "J_AC",
+          "printed_wire_label": "GN-R",
+          "kind": "CONDUCTOR",
+          "source_region": "A/C and cooling fan"
+        },
+        {
+          "id": "P24-OBS-091",
+          "from": "J_AC",
+          "to": "C154:3@LH",
+          "printed_wire_label": "GN-R",
+          "kind": "CONDUCTOR",
+          "source_region": "A/C and cooling fan"
+        },
+        {
+          "id": "P24-OBS-092",
+          "from": "C154:3@pressure",
+          "to": "7/41:2",
+          "printed_wire_label": "GN-R",
+          "kind": "CONDUCTOR",
+          "source_region": "A/C and cooling fan"
+        },
+        {
+          "id": "P24-OBS-093",
+          "from": "J_AC",
+          "to": "C54:2@LH",
+          "printed_wire_label": "GN-R",
+          "kind": "CONDUCTOR",
+          "source_region": "A/C and cooling fan"
+        },
+        {
+          "id": "P24-OBS-094",
+          "from": "C54:2@clutch",
+          "to": "AC_UNNUMBERED_CONNECTOR@LH",
+          "printed_wire_label": "GN-R",
+          "kind": "CONDUCTOR",
+          "source_region": "A/C and cooling fan"
+        },
+        {
+          "id": "P24-OBS-095",
+          "from": "AC_UNNUMBERED_CONNECTOR@clutch",
+          "to": "8/3",
+          "printed_wire_label": "SB",
+          "kind": "CONDUCTOR",
+          "source_region": "A/C and cooling fan"
+        },
+        {
+          "id": "P24-OBS-096",
+          "from": "8/3:case",
+          "to": "UNNUMBERED_AC_GROUND_SYMBOL",
+          "printed_wire_label": null,
+          "kind": "GROUND_SYMBOL",
+          "source_region": "A/C and cooling fan"
+        },
+        {
+          "id": "P24-OBS-097",
+          "from": "LH10",
+          "to": "C154:1@LH",
+          "printed_wire_label": "BL-SB",
+          "kind": "CONDUCTOR",
+          "source_region": "A/C and cooling fan"
+        },
+        {
+          "id": "P24-OBS-098",
+          "from": "C154:1@fan",
+          "to": "J_FAN_LOW",
+          "printed_wire_label": "BL-SB",
+          "kind": "CONDUCTOR",
+          "source_region": "A/C and cooling fan"
+        },
+        {
+          "id": "P24-OBS-099",
+          "from": "J_FAN_LOW",
+          "to": "2/11B:1",
+          "printed_wire_label": "BL-SB",
+          "kind": "CONDUCTOR",
+          "source_region": "A/C and cooling fan"
+        },
+        {
+          "id": "P24-OBS-100",
+          "from": "J_FAN_LOW",
+          "to": "7/38:1",
+          "printed_wire_label": "BL-SB",
+          "kind": "CONDUCTOR",
+          "source_region": "A/C and cooling fan"
+        },
+        {
+          "id": "P24-OBS-101",
+          "from": "LH11",
+          "to": "C154:2@LH",
+          "printed_wire_label": "W-SB",
+          "kind": "CONDUCTOR",
+          "source_region": "A/C and cooling fan"
+        },
+        {
+          "id": "P24-OBS-102",
+          "from": "C154:2@fan",
+          "to": "J_FAN_HIGH",
+          "printed_wire_label": "W-SB",
+          "kind": "CONDUCTOR",
+          "source_region": "A/C and cooling fan"
+        },
+        {
+          "id": "P24-OBS-103",
+          "from": "J_FAN_HIGH",
+          "to": "2/11B:2",
+          "printed_wire_label": "W-SB",
+          "kind": "CONDUCTOR",
+          "source_region": "A/C and cooling fan"
+        },
+        {
+          "id": "P24-OBS-104",
+          "from": "J_FAN_HIGH",
+          "to": "7/40:2",
+          "printed_wire_label": "W-SB",
+          "kind": "CONDUCTOR",
+          "source_region": "A/C and cooling fan"
+        },
+        {
+          "id": "P24-OBS-105",
+          "from": "LH1",
+          "to": "C3:18@LH",
+          "printed_wire_label": "Y-GR",
+          "kind": "CONDUCTOR",
+          "source_region": "intermodule and offpage"
+        },
+        {
+          "id": "P24-OBS-106",
+          "from": "C3:18@EZK",
+          "to": "C2:29@LH",
+          "printed_wire_label": "Y-GR",
+          "kind": "CONDUCTOR",
+          "source_region": "intermodule and offpage"
+        },
+        {
+          "id": "P24-OBS-107",
+          "from": "C2:29@EZK",
+          "to": "EZK17",
+          "printed_wire_label": "Y-GR",
+          "kind": "CONDUCTOR",
+          "source_region": "intermodule and offpage"
+        },
+        {
+          "id": "P24-OBS-108",
+          "from": "LH28",
+          "to": "C3:19@LH",
+          "printed_wire_label": "GR-R",
+          "kind": "CONDUCTOR",
+          "source_region": "intermodule and offpage"
+        },
+        {
+          "id": "P24-OBS-109",
+          "from": "C3:19@EZK",
+          "to": "C2:37@LH",
+          "printed_wire_label": "GR-R",
+          "kind": "CONDUCTOR",
+          "source_region": "intermodule and offpage"
+        },
+        {
+          "id": "P24-OBS-110",
+          "from": "C2:37@EZK",
+          "to": "EZK4",
+          "printed_wire_label": "GR-R",
+          "kind": "CONDUCTOR",
+          "source_region": "intermodule and offpage"
+        },
+        {
+          "id": "P24-OBS-111",
+          "from": "LH25",
+          "to": "C55:2@LH",
+          "printed_wire_label": "Y",
+          "kind": "CONDUCTOR",
+          "source_region": "intermodule and offpage"
+        },
+        {
+          "id": "P24-OBS-112",
+          "from": "C55:2@EZK",
+          "to": "C50:7@LH",
+          "printed_wire_label": "Y",
+          "kind": "CONDUCTOR",
+          "source_region": "intermodule and offpage"
+        },
+        {
+          "id": "P24-OBS-113",
+          "from": "C50:7@EZK",
+          "to": "EZK8",
+          "printed_wire_label": "Y",
+          "kind": "CONDUCTOR",
+          "source_region": "intermodule and offpage"
+        },
+        {
+          "id": "P24-OBS-114",
+          "from": "LH22",
+          "to": "C3:11@LH",
+          "printed_wire_label": "BN-W",
+          "kind": "CONDUCTOR",
+          "source_region": "intermodule and offpage"
+        },
+        {
+          "id": "P24-OBS-115",
+          "from": "C3:11@EZK",
+          "to": "C2:26@LH",
+          "printed_wire_label": "BN-W",
+          "kind": "CONDUCTOR",
+          "source_region": "intermodule and offpage"
+        },
+        {
+          "id": "P24-OBS-116",
+          "from": "C2:26@EZK",
+          "to": "EZK3",
+          "printed_wire_label": "BN-W",
+          "kind": "CONDUCTOR",
+          "source_region": "intermodule and offpage"
+        },
+        {
+          "id": "P24-OBS-117",
+          "from": "C2:26@LH",
+          "to": "5/1C:9",
+          "printed_wire_label": "BN-W",
+          "kind": "CONDUCTOR",
+          "source_region": "intermodule and offpage"
+        },
+        {
+          "id": "P24-OBS-118",
+          "from": "LH15",
+          "to": "C3:21@LH",
+          "printed_wire_label": "GN-Y",
+          "kind": "CONDUCTOR",
+          "source_region": "intermodule and offpage"
+        },
+        {
+          "id": "P24-OBS-119",
+          "from": "C3:21@D1",
+          "to": "D1:2@LH",
+          "printed_wire_label": "GN-Y",
+          "kind": "CONDUCTOR",
+          "source_region": "intermodule and offpage"
+        },
+        {
+          "id": "P24-OBS-120",
+          "from": "D1:2@option",
+          "to": "4/6:23",
+          "printed_wire_label": "GN",
+          "kind": "OPTIONAL_DASHED",
+          "source_region": "intermodule and offpage"
+        },
+        {
+          "id": "P24-OBS-121",
+          "from": "D1:2@option",
+          "to": "4/40:9",
+          "printed_wire_label": "GN-Y",
+          "kind": "OPTIONAL_DASHED",
+          "source_region": "intermodule and offpage"
+        },
+        {
+          "id": "P24-OBS-122",
+          "from": "LH34",
+          "to": "C3:25@LH",
+          "printed_wire_label": "VO-W",
+          "kind": "CONDUCTOR",
+          "source_region": "intermodule and offpage"
+        },
+        {
+          "id": "P24-OBS-123",
+          "from": "C3:25@cluster",
+          "to": "5/1E",
+          "printed_wire_label": "VO-W",
+          "kind": "CONDUCTOR",
+          "source_region": "intermodule and offpage"
+        },
+        {
+          "id": "P24-OBS-124",
+          "from": "3/1:15R",
+          "to": "11/12:upper region",
+          "printed_wire_label": "BL-R",
+          "kind": "CONDUCTOR",
+          "source_region": "ignition, starter and diagnostic socket"
+        },
+        {
+          "id": "P24-OBS-125",
+          "from": "11/12:upper region",
+          "to": "11/13:upper region",
+          "printed_wire_label": null,
+          "kind": "DRAWN_BRIDGE",
+          "source_region": "ignition, starter and diagnostic socket"
+        },
+        {
+          "id": "P24-OBS-126",
+          "from": "11/13:upper region",
+          "to": "J_IGN_LH",
+          "printed_wire_label": "BL",
+          "kind": "CONDUCTOR",
+          "source_region": "ignition, starter and diagnostic socket"
+        },
+        {
+          "id": "P24-OBS-127",
+          "from": "J_IGN_LH",
+          "to": "C3:10@fuse",
+          "printed_wire_label": "BL",
+          "kind": "CONDUCTOR",
+          "source_region": "ignition, starter and diagnostic socket"
+        },
+        {
+          "id": "P24-OBS-128",
+          "from": "C3:10@LH",
+          "to": "LH35",
+          "printed_wire_label": "BL",
+          "kind": "CONDUCTOR",
+          "source_region": "ignition, starter and diagnostic socket"
+        },
+        {
+          "id": "P24-OBS-129",
+          "from": "J_IGN_LH",
+          "to": "C2:28@fuse",
+          "printed_wire_label": "BL",
+          "kind": "CONDUCTOR",
+          "source_region": "ignition, starter and diagnostic socket"
+        },
+        {
+          "id": "P24-OBS-130",
+          "from": "C2:28@loads",
+          "to": "J_IGN_LOADS",
+          "printed_wire_label": "BL",
+          "kind": "CONDUCTOR",
+          "source_region": "ignition, starter and diagnostic socket"
+        },
+        {
+          "id": "P24-OBS-131",
+          "from": "J_IGN_LOADS",
+          "to": "8/17:2",
+          "printed_wire_label": "BL",
+          "kind": "CONDUCTOR",
+          "source_region": "ignition, starter and diagnostic socket"
+        },
+        {
+          "id": "P24-OBS-132",
+          "from": "J_IGN_LOADS",
+          "to": "4/15:4",
+          "printed_wire_label": "BL",
+          "kind": "CONDUCTOR",
+          "source_region": "ignition, starter and diagnostic socket"
+        },
+        {
+          "id": "P24-OBS-133",
+          "from": "J_IGN_LOADS",
+          "to": "EZK6",
+          "printed_wire_label": "BL",
+          "kind": "CONDUCTOR",
+          "source_region": "ignition, starter and diagnostic socket"
+        },
+        {
+          "id": "P24-OBS-134",
+          "from": "J_IGN_LOADS",
+          "to": "17/11:A4",
+          "printed_wire_label": "BL",
+          "kind": "CONDUCTOR",
+          "source_region": "ignition, starter and diagnostic socket"
+        },
+        {
+          "id": "P24-OBS-135",
+          "from": "LH30",
+          "to": "C3:7@LH",
+          "printed_wire_label": "P-W",
+          "kind": "CONDUCTOR",
+          "source_region": "ignition, starter and diagnostic socket"
+        },
+        {
+          "id": "P24-OBS-136",
+          "from": "C3:7@start",
+          "to": "J_START",
+          "printed_wire_label": "P-W",
+          "kind": "CONDUCTOR",
+          "source_region": "ignition, starter and diagnostic socket"
+        },
+        {
+          "id": "P24-OBS-137",
+          "from": "J_START",
+          "to": "6/25:50",
+          "printed_wire_label": "P(W)",
+          "kind": "CONDUCTOR",
+          "source_region": "ignition, starter and diagnostic socket"
+        },
+        {
+          "id": "P24-OBS-138",
+          "from": "J_START",
+          "to": "3/1:50",
+          "printed_wire_label": "P",
+          "kind": "CONDUCTOR",
+          "source_region": "ignition, starter and diagnostic socket"
+        },
+        {
+          "id": "P24-OBS-139",
+          "from": "J_START",
+          "to": "C2:24@start",
+          "printed_wire_label": "P",
+          "kind": "CONDUCTOR",
+          "source_region": "ignition, starter and diagnostic socket"
+        },
+        {
+          "id": "P24-OBS-140",
+          "from": "C2:24@other",
+          "to": "17/1:1",
+          "printed_wire_label": "P",
+          "kind": "CONDUCTOR",
+          "source_region": "ignition, starter and diagnostic socket"
+        },
+        {
+          "id": "P24-OBS-141",
+          "from": "LH12",
+          "to": "C3:6@LH",
+          "printed_wire_label": "GN-GR",
+          "kind": "CONDUCTOR",
+          "source_region": "ignition, starter and diagnostic socket"
+        },
+        {
+          "id": "P24-OBS-142",
+          "from": "C3:6@diagnostic",
+          "to": "C2:25@LH",
+          "printed_wire_label": "GN-GR",
+          "kind": "CONDUCTOR",
+          "source_region": "ignition, starter and diagnostic socket"
+        },
+        {
+          "id": "P24-OBS-143",
+          "from": "C2:25@diagnostic",
+          "to": "17/11:A2",
+          "printed_wire_label": "GN-GR",
+          "kind": "CONDUCTOR",
+          "source_region": "ignition, starter and diagnostic socket"
+        },
+        {
+          "id": "P24-OBS-144",
+          "from": "17/11:A8",
+          "to": "31/2 [diagnostic]",
+          "printed_wire_label": "SB",
+          "kind": "CONDUCTOR",
+          "source_region": "ignition, starter and diagnostic socket"
+        },
+        {
+          "id": "P24-OBS-145",
+          "from": "7/15:heater_A",
+          "to": "C300:1@sensor",
+          "printed_wire_label": "W",
+          "kind": "CONDUCTOR",
+          "source_region": "HO2S and AUTO links"
+        },
+        {
+          "id": "P24-OBS-146",
+          "from": "7/15:heater_B",
+          "to": "C300:2@sensor",
+          "printed_wire_label": "W",
+          "kind": "CONDUCTOR",
+          "source_region": "HO2S and AUTO links"
+        },
+        {
+          "id": "P24-OBS-147",
+          "from": "7/15:signal",
+          "to": "C300:4@sensor",
+          "printed_wire_label": "SB",
+          "kind": "CONDUCTOR",
+          "source_region": "HO2S and AUTO links"
+        },
+        {
+          "id": "P24-OBS-148",
+          "from": "7/15:case",
+          "to": "UNNUMBERED_HO2S_GROUND_SYMBOL",
+          "printed_wire_label": null,
+          "kind": "GROUND_SYMBOL",
+          "source_region": "HO2S and AUTO links"
+        },
+        {
+          "id": "P24-OBS-149",
+          "from": "C300:4@LH",
+          "to": "LH24",
+          "printed_wire_label": "GN",
+          "kind": "CONDUCTOR",
+          "source_region": "HO2S and AUTO links"
+        },
+        {
+          "id": "P24-OBS-150",
+          "from": "SCREEN_HO2S_SIGNAL",
+          "to": "LH5_BN_BRANCH",
+          "printed_wire_label": "BN",
+          "kind": "SCREEN_DEPICTION",
+          "source_region": "HO2S and AUTO links"
+        },
+        {
+          "id": "P24-OBS-151",
+          "from": "C300:2@ground",
+          "to": "31/1",
+          "printed_wire_label": "SB",
+          "kind": "CONDUCTOR",
+          "source_region": "HO2S and AUTO links"
+        },
+        {
+          "id": "P24-OBS-152",
+          "from": "LH19",
+          "to": "C105:upper",
+          "printed_wire_label": "SB",
+          "kind": "CONDUCTOR",
+          "source_region": "HO2S and AUTO links"
+        },
+        {
+          "id": "P24-OBS-153",
+          "from": "C105:lower",
+          "to": "C123:upper",
+          "printed_wire_label": "BN",
+          "kind": "CONDUCTOR",
+          "source_region": "HO2S and AUTO links"
+        },
+        {
+          "id": "P24-OBS-154",
+          "from": "C123:lower",
+          "to": "LH29",
+          "printed_wire_label": "BN-SB",
+          "kind": "CONDUCTOR",
+          "source_region": "HO2S and AUTO links"
+        },
+        {
+          "id": "P24-OBS-155",
+          "from": "C105:upper",
+          "to": "C105:lower",
+          "printed_wire_label": null,
+          "kind": "DRAWN_BRIDGE",
+          "source_region": "HO2S and AUTO links"
+        },
+        {
+          "id": "P24-OBS-156",
+          "from": "C123:upper",
+          "to": "C123:lower",
+          "printed_wire_label": null,
+          "kind": "DRAWN_BRIDGE",
+          "source_region": "HO2S and AUTO links"
+        },
+        {
+          "id": "P24-OBS-157",
+          "from": "LH5",
+          "to": "J_LH5_BN",
+          "printed_wire_label": "BN",
+          "kind": "CONDUCTOR",
+          "source_region": "HO2S and AUTO links"
+        },
+        {
+          "id": "P24-OBS-158",
+          "from": "J_LH5_BN",
+          "to": "C55:8@LH",
+          "printed_wire_label": "BN",
+          "kind": "CONDUCTOR",
+          "source_region": "HO2S and AUTO links"
+        },
+        {
+          "id": "P24-OBS-159",
+          "from": "C55:8@ground",
+          "to": "J_31_33",
+          "printed_wire_label": "BN",
+          "kind": "CONDUCTOR",
+          "source_region": "HO2S and AUTO links"
+        },
+        {
+          "id": "P24-OBS-160",
+          "from": "J_LH5_BN",
+          "to": "C105:lower",
+          "printed_wire_label": "BN",
+          "kind": "CONDUCTOR",
+          "source_region": "HO2S and AUTO links"
+        },
+        {
+          "id": "P24-OBS-161",
+          "from": "J_31_33",
+          "to": "31/33",
+          "printed_wire_label": "BN",
+          "kind": "CONDUCTOR",
+          "source_region": "HO2S and AUTO links"
+        }
+      ],
+      "boundary_notes": [
+        "F11 heater branch from 2/13:5 before fuse; no lower port3 inference.",
+        "LH5 AUTO ground branch joins on LH side of C55:8.",
+        "7/47 ground-side number unverified; no MAF connector rows copied from NA.",
+        "High-output accessory boundary and B230GT MAF6 are conditional."
+      ]
+    }
+  ],
+  "comparison": {
+    "previous_EZK_inventory": {
+      "path": "research/tp3904202/post_audit/s00_core_conductor_gap_c1_ezk_segment_inventory.json",
+      "blob": "0767449e76e4a1335034f212653d00d9351dde7f",
+      "evidence_commit": "eb75ee5cc04c07fd59c67f4297693f520db346c8",
+      "segments_by_page": {
+        "34": 81,
+        "36": 91
+      },
+      "capture_closed": false,
+      "canonical_refinement_pending": true
+    },
+    "confirmed_gap": {
+      "pages": [
+        22,
+        24,
+        34,
+        36
+      ],
+      "description": "Battery 1/1 negative terminal connects to an unnumbered ground symbol; no printed wire color, terminal alias, ground point number or verified physical route. Existing circuit chains omit symbol. Correct in all four first power circuits only."
+    },
+    "other_observations": "No further canonical change authorized by this pass; relay internal contacts, connector mating, unnumbered sensor grounds, fuse/socket routes and physical jumper states retain limitations. Some diagram-side junction labels and offpage boundary notation require independent review before exhaustive capture closure."
+  },
+  "canonical_changes": 0,
+  "ledger_changes": 0,
+  "source_capture_closed": false,
+  "s00_pass": false,
+  "topology_approved": false,
+  "vehicle_connection_approved": false,
+  "runtime_changes": false
+}
