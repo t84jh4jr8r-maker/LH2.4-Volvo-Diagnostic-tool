@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "stage": "I05_I06_TYPED_LOOKUP_VERIFIED",
+  "stage": "I07_DOCUMENT_PATH_CATALOGUE_VERIFIED",
   "source_manifest_commit": "ae6912443da6df8fcc4983dfd25df4ea60226198",
   "verified_workflow_commit": "63b9c09b11635568a3d10e1a14418c12043e17d5",
   "workflow_run_id": 47497498206,
@@ -38,11 +38,11 @@
     "I04": "PINNED_REFERENCE_BASELINE_VERIFIED",
     "I05": "DOCUMENTARY_ENVELOPE_AND_TYPED_LOOKUP_VERIFIED_ELECTRICAL_GRAPH_OPEN",
     "I06": "PROVENANCE_BOUND_LOOKUP_VERIFIED",
-    "I07": "FOUR_FIRMWARE_REFERENCE_ADAPTERS_AND_OFFLINE_CANDIDATE_PARTIAL"
+    "I07": "DOCUMENT_PATH_AND_RELATED_RECORD_ADAPTERS_VERIFIED_OTHER_MODULES_PARTIAL"
   },
   "next": {
-    "id": "I07_REMAINING_ADAPTERS",
-    "action": "Extend explicit endpoint adapters for 57 unparsed drawn-edge observations and other heterogeneous page fields, including OBD socket map and panel terminal labels; preserve ambiguity and profile qualifiers. Add typed circuit/signal/evidence schema and source-linked query display, map documented traces without inferring conductivity or collapsing profiles. Expand scoped independent module references; preserve S00 and vehicle gates. Then I08 integrated regression and I09 snapshot."
+    "id": "I07_DOCUMENT_GRAPH_AND_I08",
+    "action": "Produce a source-scoped documentary path visualization with explicit selectable page/region and distinct raw chain/uncertainty annotations. Do not assert electrical reachability, merge endpoint labels across contexts, or promote source observations. Handle remaining p158 12 records through independent source review if possible; preserve blockers rather than fabricate. Complete offline regression and reproducible I09 snapshot with all scopes and exclusions; I10 separate review."
   },
   "safety": {
     "vehicle_connection_approved": false,
@@ -369,5 +369,71 @@
       "id": 47502624112,
       "reason": "Workflow was triggered before the unit test file was committed; zero discovered tests. Corrected by adding test file, subsequent run passed."
     }
+  },
+  "i07_document_paths": {
+    "builder_commits": [
+      "20ce94dfbd75553f7116d50fd3cd1c51cc543482",
+      "89ee41b1e30573cc0eb9e8d13a5489157627234e",
+      "d7b09e4dcd204742985b3114338f3bed75492772"
+    ],
+    "test_commit": "0643183b3f1b2404097a60ee6e079e4f37f4338e",
+    "workflow_commit": "4808b7de25f64c2d252361a789b77ddbcdf6554c",
+    "run_id": 47504032837,
+    "job_id": 145624177852,
+    "conclusion": "success",
+    "artifact_id": 15925532575,
+    "artifact_expires_at": "2027-01-04T09:24:00Z",
+    "artifact_zip_sha256": "acca8893c1f7b89a253249ea345fa1c22a0e496f6037f6e30d23afd954ae773b",
+    "catalogue_sha256": "7e2bec0cfa7a52df97005a38486045b1eaa69fb812b3de262d5ff102f578626c",
+    "counts": {
+      "drawn_edge_source_records": 90,
+      "endpoint_pair": 78,
+      "opaque_endpoint_pair": 2,
+      "ordered_source_tokens": 10,
+      "trace_records": 460,
+      "obd_sockets": 16,
+      "panel_records": 1304,
+      "source_pointer_checks": 1870,
+      "approved_electrical_edges": 0
+    },
+    "integration_unit_tests_passed": 35,
+    "deterministic_rebuild": "BYTE_IDENTICAL",
+    "query_tests": [
+      {
+        "identifier": "11/1",
+        "observations": 43,
+        "pages": 15,
+        "traces": 8
+      },
+      {
+        "identifier": "11/26",
+        "observations": 22,
+        "pages": 9,
+        "traces": 1
+      },
+      {
+        "identifier": "4/23",
+        "observations": 134,
+        "pages": 16,
+        "traces": 19
+      },
+      {
+        "identifier": "C55",
+        "observations": 89,
+        "pages": 13,
+        "traces": 12
+      },
+      {
+        "identifier": "17/11",
+        "observations": 79,
+        "pages": 22,
+        "traces": 17
+      }
+    ],
+    "initial_failed_run": {
+      "id": 47503912225,
+      "reason": "Query assertion incorrectly expected an individually named official component for 11/1; printed index uses 11/1-26. Fixed via explicit range reference."
+    },
+    "scope": "All 90 edge records preserved and classified, 78 document endpoint pairs including opaque page-local labels; 12 p158 records retained without inventing terminal semantics or decomposing chains. 460 document traces and panel/socket observations remain documentary. No graph connectivity approved."
   }
 }
