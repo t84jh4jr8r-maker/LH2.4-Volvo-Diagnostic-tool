@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "stage": "I03_TARGETED_REFERENCE_REVIEW",
+  "stage": "I03_CORE_AND_OFFLINE_CANDIDATE_VERIFIED",
   "source_manifest_commit": "ae6912443da6df8fcc4983dfd25df4ea60226198",
   "verified_workflow_commit": "63b9c09b11635568a3d10e1a14418c12043e17d5",
   "workflow_run_id": 47497498206,
@@ -34,11 +34,11 @@
     "semantic_duplicates": "STRUCTURAL_SCAN_ONLY_ENGINEERING_REVIEW_OPEN",
     "private_repository": "OUT_OF_SCOPE",
     "full_regression": "NOT_RUN",
-    "I03": "TARGETED_PACKETS_COMPLETE_ENGINEERING_ADJUDICATION_OPEN"
+    "I03": "CORE_REFERENCE_PROOF_AND_TWO_BRANCH_OFFLINE_CANDIDATE_TESTED_REMAINING_ADJUDICATION_OPEN"
   },
   "next": {
-    "id": "I03_REVIEW_REMAINING",
-    "action": "55 targeted paths: 13 reference candidates, 42 held (29 distinct, 8 partial/applicability, 5 audit safety). Review additional variants for p022,p046,p056,p060,p062,p064,p068; review AW source applicability; review p108,p110,p111,p112,p113 safety changes. Use code dependency bundle report and exact full diffs for remaining code/docs. No automatic canonical or runtime selection. Original source reinspection and physical verification remain separate."
+    "id": "I03_RECONCILE_REMAINING",
+    "action": "Compare verified combined candidate against all pinned variants and register exact included/excluded variants. Preserve p001 and p108/110/111/112/113 audit history separately. Review AW applicability and remaining documentation, wiring ledger/scope and divergent code. Original PDF/electrical verification remains separate. Do not claim all 42 closed or alter any safety gate."
   },
   "safety": {
     "vehicle_connection_approved": false,
@@ -133,5 +133,108 @@
     "hold_partial_or_applicability": 8,
     "hold_audit_safety": 5,
     "runtime_import_approved": 0
+  },
+  "i03_core_bundle": {
+    "wiring_scan": {
+      "workflow_run": 47500174134,
+      "job": 145612188168,
+      "conclusion": "success",
+      "pages": 86,
+      "variant_records": 272,
+      "pair_records": 353,
+      "common_core_pages": 68,
+      "core_changed_pages": 17,
+      "toc_schema_pages": 1,
+      "report_sha256": "ed6afd9754f5724acd0e230ceab3c10ce104ae717c74a85187700e13b4367121",
+      "artifact_id": 15924187387
+    },
+    "isolated_branch_tests": {
+      "run_id": 47500174134,
+      "job_id": 145612187867,
+      "conclusion": "success",
+      "core_prototype_counts": [
+        [
+          "878b62c6917529a04513040441d6cdc2c0308338",
+          59,
+          168
+        ],
+        [
+          "57938b2efe8dff0149b69db87d9357b5eba9519e",
+          74,
+          197
+        ],
+        [
+          "10d5a68924fc834fdec9600930eb153e219683ab",
+          108,
+          168
+        ],
+        [
+          "4db340c33726b3798509e8f36b4de144df3d8cfd",
+          60,
+          172
+        ]
+      ]
+    },
+    "verified_core_review": {
+      "run_id": 47500493809,
+      "job_id": 145613192964,
+      "conclusion": "success",
+      "additional_core_reference_pages": [
+        22,
+        46,
+        56,
+        60,
+        62,
+        64,
+        68
+      ],
+      "toc_versions_equivalent": 4,
+      "audit_variations_preserved": [
+        108,
+        110,
+        111,
+        112,
+        113
+      ],
+      "manifest_commit": "126ecdbae2e7e19befc4c2bdfea3099aea6c776f",
+      "audit_transfer_approved": false
+    },
+    "combined_candidate": {
+      "run_id": 47500493809,
+      "job_id": 145613193224,
+      "workflow_commit": "2b6cd89b500ae524f146905b3ffac14662fcaeab",
+      "conclusion": "success",
+      "base": "878b62c6917529a04513040441d6cdc2c0308338",
+      "left": "57938b2efe8dff0149b69db87d9357b5eba9519e",
+      "right": "10d5a68924fc834fdec9600930eb153e219683ab",
+      "conflict_tree": "a8501620b13b3ecf25adadd2d48cd8c75b8c33c9",
+      "conflict_paths": [
+        "research/rsr/test_research.py"
+      ],
+      "resolution_commit": "620ce0c34a4d2239087361339cba5ca6f4a3eaf5",
+      "resolution_path": "integration/candidates/rsr_test_research.py",
+      "resolution_sha256": "620ae7f47e0f8830a3a0b220fd10fb193b541b39e01e5e8669b4b3616ed6121a",
+      "tests": {
+        "pytest": 123,
+        "prototype_unittest": 197,
+        "rsr_spice": 14,
+        "total": 334
+      },
+      "artifact_id": 15924895317,
+      "artifact_zip_sha256": "efe0189f96ff74b0f996d10e597d0eb27a1a4c196a02c8f18d8f28120de571a8",
+      "scope": "temporary archived tree with explicit one-file replacement; not merged, no runtime deployment, not comprehensive all-branch regression"
+    },
+    "failures_preserved": [
+      {
+        "run_id": 47500136079,
+        "cause": "pytest not installed and wrong runner",
+        "corrected_by": "5b9b476c35c6789b4f0421c77eb2a2afc0ab1cfb"
+      },
+      {
+        "run_id": 47500377649,
+        "cause": "p068 intermediate blob SHA transcription error; actual RSR test conflict detected",
+        "corrected_by": "126ecdbae2e7e19befc4c2bdfea3099aea6c776f"
+      }
+    ]
   }
 }
