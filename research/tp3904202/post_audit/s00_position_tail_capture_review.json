@@ -1,0 +1,422 @@
+{
+  "schema_version": 1,
+  "stage_id": "S00",
+  "batch_id": "S00-B07",
+  "baseline_sha": "3396c9bfb126c2e29be6b0f891e50d8300e3d10c",
+  "source_pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
+  "source_pdf_bytes": 33042916,
+  "source_pdf_physical_pages": 173,
+  "method": "Full original PDF pages printed58–63/PDF60–65 at 2.2x and targeted 6x crops of F25, fuse/monitor and sedan rear circuits. Actual PDF bytes SHA verified. Compared pinned page JSON and relevant ledger. Same-session targeted source reread, not independent S60.",
+  "inputs": [
+    {
+      "page": 58,
+      "revision": "TP3904202-P058-R18",
+      "blob": "7d21b1ed4e9967f191cf3d94ea889b13956be628"
+    },
+    {
+      "page": 59,
+      "revision": "TP3904202-P059-R0",
+      "blob": "6550f0ee21a2fea8dbb2036174d10cd80b34a938"
+    },
+    {
+      "page": 60,
+      "revision": "TP3904202-P060-R15",
+      "blob": "73c55cfb85431cb2712711ba560fb377357e2415"
+    },
+    {
+      "page": 61,
+      "revision": "TP3904202-P061-R8",
+      "blob": "1412333ff974c1ff5779d1e93812f63ca9e3a55f"
+    },
+    {
+      "page": 62,
+      "revision": "TP3904202-P062-R5",
+      "blob": "9c103041dad9f8422a17183e3ddac8894372cfbd"
+    },
+    {
+      "page": 63,
+      "revision": "TP3904202-P063-R4",
+      "blob": "13cacbfe55d8faa2d4b9d9f462dd555b3f81d40c"
+    }
+  ],
+  "findings": [
+    {
+      "id": "S00-BW58-01",
+      "pages": [
+        58,
+        60
+      ],
+      "locators": [
+        {
+          "printed_page": 58,
+          "pdf_page": 60,
+          "bbox_pt": [
+            18,
+            315,
+            155,
+            470
+          ],
+          "scale": 6
+        },
+        {
+          "printed_page": 60,
+          "pdf_page": 62,
+          "bbox_pt": [
+            72,
+            185,
+            245,
+            355
+          ],
+          "scale": 6
+        }
+      ],
+      "finding": "Both BL-Y leads on the upper drawn F25 contact; one from 3/1:15I and one to 3/2:1. No external lower conductor on these drawings. Refine ambiguous previous chain; do not treat F25 as series element. Unlike p48 regional lower lead, do not import that variant. Physical fuse socket number and actual fitment not proven.",
+      "disposition": "SOURCE_PATH_REFINEMENT",
+      "related_ledger": [
+        "P058-D03",
+        "P046-D01",
+        "P048-D01"
+      ]
+    },
+    {
+      "id": "S00-BW58-02",
+      "pages": [
+        58,
+        59,
+        60,
+        61,
+        62,
+        63
+      ],
+      "locator": "p58 coil symbol; p59 2/37 terminal list; p60/62 relay and p61/63 physical list",
+      "finding": "P58 Y-W goes to printed 85 and SB to 86; p59 85/4 Y-W and 86/2 SB. P60/62 numeric2 Y-W and4 SB, p61/63 2/86 Y-W and4/85 SB. Source conflict genuine, not a transcription error. Preserve raw aliases; no swap, diode/suppression polarity or socket equivalence inferred.",
+      "disposition": "CONFLICT_RETAINED",
+      "related_ledger": [
+        "P058-D01",
+        "P060-D02"
+      ]
+    },
+    {
+      "id": "S00-BW58-03",
+      "pages": [
+        58,
+        59
+      ],
+      "locator": "p58 motor6/38/39 and switch3/59; p59 C2,C3 and motor connector panels",
+      "finding": "Motor1 GN-BN shares low-beam feed with lamp2 at C2:3 left or C3:2 right; physical p59 shows two same-cavity leads on wheel-housing side. Motor2 GR from switch3/59:1 via C2:15/C3:16 (two GR leads), motor3 BN left and BN(BN-SB) right join lamp ground via 31/2 and31/1. Switch2 BL to 5/1B:1; switch4 W to F21:2 and 5/1A:5; switch3 SB to 31/31. Existing p76 cross reference retained. No signal law or fitted motor inferred.",
+      "disposition": "CORROBORATED_PARTIAL",
+      "related_ledger": [
+        "P058-D02",
+        "P058-D03",
+        "P059-D01"
+      ]
+    },
+    {
+      "id": "S00-PL60-01",
+      "pages": [
+        60,
+        62
+      ],
+      "locators": [
+        {
+          "printed_page": 60,
+          "pdf_page": 62,
+          "bbox_pt": [
+            48,
+            425,
+            390,
+            640
+          ],
+          "scale": 6
+        },
+        {
+          "printed_page": 62,
+          "pdf_page": 64,
+          "bbox_pt": [
+            42,
+            395,
+            340,
+            615
+          ],
+          "scale": 6
+        }
+      ],
+      "finding": "Four explicit sedan supply routes: C1:2 R→10/51:1 and10/45:1; C1:1 BN-W→10/52:1 and10/44:1. Upper ground junction includes 10/52:5,10/45:5 and sedan plate connector2 SB; lower junction includes 10/51:5,10/44:5; both reach31/13 as drawn. Separate drawing branches, not measured physical impedance. 58L/13 and 58R/12 are not exclusive body-side pairs. Both original schematics agree; revise previously incomplete per-carrier endpoint descriptions.",
+      "disposition": "DOCUMENT_ENDPOINT_REFINEMENT",
+      "related_ledger": [
+        "P060-D01",
+        "P062-D03",
+        "P061-D01"
+      ]
+    },
+    {
+      "id": "S00-PL60-02",
+      "pages": [
+        60,
+        61,
+        62,
+        63
+      ],
+      "locator": "p60/p62 sedan branches and p61/p63 rear physical carriers, C1 and estate panels",
+      "finding": "Physical carrier supply callouts R-W remain inconsistent with R/BN-W schematic supply paths, while C1:2 R and :1 BN-W and estate labels corroborate schematic. Preserve discrepancy without inventing adapter or color transition. Estate C1:2→10/51→31/11 and C1:1→10/44→31/12; plate feed C1:6 via C22:2/C25:1 and return C25:2/C22:6 to31/11. Not simultaneous with sedan.",
+      "disposition": "CONFLICT_RETAINED",
+      "related_ledger": [
+        "P060-D01",
+        "P061-D01",
+        "P062-D03",
+        "P063-D01"
+      ]
+    },
+    {
+      "id": "S00-PL60-03",
+      "pages": [
+        60,
+        61,
+        62,
+        63
+      ],
+      "locators": [
+        {
+          "printed_page": 60,
+          "pdf_page": 62,
+          "bbox_pt": [
+            182,
+            200,
+            430,
+            400
+          ],
+          "scale": 6
+        },
+        {
+          "printed_page": 62,
+          "pdf_page": 64,
+          "bbox_pt": [
+            173,
+            184,
+            425,
+            370
+          ],
+          "scale": 6
+        }
+      ],
+      "finding": "2/37:3 double W to switch7 and F21/F22 upper common; :5 lower contact no external lead. Confirms previous R1 correction, no second correction. F21 W→7/75:15/57L and F22 GR→14/57R; output13/58L R and12/58R BN-W. Front/plate loads on fused supply before sensing windings. Exact physical fuse tap numbering and C9/C139 geometry not approved.",
+      "disposition": "CORROBORATED_PARTIAL",
+      "related_ledger": [
+        "P060-D02",
+        "P060-D03",
+        "P062-D03"
+      ]
+    },
+    {
+      "id": "S00-PL62-01",
+      "pages": [
+        60,
+        61,
+        62,
+        63
+      ],
+      "locator": "p60 D5/C1 and regional switch insets; p62 legend and p63 front lamp/C1/distribution panels",
+      "finding": "P60 optional dashed C1:26 W→D5:7 and C1:27 GR→D5:5; p62 has no such depicted branches, p63 C1 list1/2/6 only. P62 front lamp ground3(2) with explicit B230FT parentheses, corroborated p63. P60/61 front position lamps ground3. Do not transfer North American comparator or declare unshown cavities vacant. P62 no F25 path; p63 F25 location label only.",
+      "disposition": "CORROBORATED_PROFILE_LIMIT",
+      "related_ledger": [
+        "P060-D03",
+        "P062-D01",
+        "P062-D02",
+        "P063-D01"
+      ]
+    }
+  ],
+  "corrections": [
+    {
+      "page": 58,
+      "oldRevision": "TP3904202-P058-R18",
+      "newRevision": "TP3904202-P058-R19",
+      "oldBlob": "7d21b1ed4e9967f191cf3d94ea889b13956be628",
+      "changes": [
+        {
+          "pointer": "/circuits/4",
+          "before": {
+            "id": "BW05",
+            "topic": "Light switch and relay",
+            "traces": [
+              "3/1:15I BL-Y → 3/2:1",
+              "11/25 upper/lower connection region referenced on BL-Y route; compact tap orientation not independently verified",
+              "3/2:3 R → 15/2",
+              "3/2:7 W → 2/37:87",
+              "3/2:4 Y-W → 16/1:6 → 2/37:85 as printed",
+              "2/37:86 as printed SB → 31/31",
+              "2/37:87b Y → 3/5:56"
+            ],
+            "note": "p58 and p59 reverse the printed 85/86 coil labels vs p46/47/54/55/56/57. Preserve as source conflict; do not choose canonical DIN/cavity polarity or assume interchangeability. F25 compact geometry not resolved by this page.",
+            "source": {
+              "printed_page": 58,
+              "region": "Light switch and relay"
+            },
+            "runtime_enabled": false
+          },
+          "after": {
+            "id": "BW05",
+            "topic": "Light switch and relay",
+            "traces": [
+              "3/1:15I BL-Y → J_15I_25_UPPER → 3/2:1",
+              "J_15I_25_UPPER → 11/25 upper drawn contact (same-side tap; no lower external lead in p58)",
+              "3/2:3 R → 15/2",
+              "3/2:7 W → 2/37:87",
+              "3/2:4 Y-W → 16/1:6 → 2/37:85 as printed",
+              "2/37:86 as printed SB → 31/31",
+              "2/37:87b Y → 3/5:56"
+            ],
+            "note": "p58/p59 reverse printed coil aliases versus p46/p47 and other beam diagrams; preserve conflict. Enlarged p58 original shows both BL-Y leads joining the upper drawn contact of F25; no external lower lead. Not a series fuse between 15I and switch1. No exact physical socket alias, fitment or continuity inferred.",
+            "source": {
+              "printed_page": 58,
+              "region": "Light switch and relay"
+            },
+            "runtime_enabled": false
+          }
+        }
+      ]
+    },
+    {
+      "page": 60,
+      "oldRevision": "TP3904202-P060-R15",
+      "newRevision": "TP3904202-P060-R16",
+      "oldBlob": "73c55cfb85431cb2712711ba560fb377357e2415",
+      "changes": [
+        {
+          "pointer": "/circuits/0",
+          "before": {
+            "id": "PL01",
+            "topic": "Permanent and ignition supply",
+            "traces": [
+              "1/1:+ R → 15/1",
+              "1/1:- → unnumbered ground",
+              "15/1 R → 3/1:30 lead A",
+              "15/1 R → 3/1:30 lead B",
+              "15/1 R → 2/37:1",
+              "15/1 R → 15/2 rail → 3/2:3",
+              "3/1:15I BL-Y → 11/25 region → 3/2:1"
+            ],
+            "note": "F25 compact drawing not sufficient for physical socket mapping or exact continuity; regional switch subfigures separate.",
+            "source": {
+              "printed_page": 60,
+              "region": "Permanent and ignition supply"
+            },
+            "runtime_enabled": false
+          },
+          "after": {
+            "id": "PL01",
+            "topic": "Permanent and ignition supply",
+            "traces": [
+              "1/1:+ R → 15/1",
+              "1/1:- → unnumbered ground",
+              "15/1 R → 3/1:30 lead A",
+              "15/1 R → 3/1:30 lead B",
+              "15/1 R → 2/37:1",
+              "15/1 R → 15/2 rail → 3/2:3",
+              "3/1:15I BL-Y → J_15I_25_UPPER → 3/2:1",
+              "J_15I_25_UPPER → 11/25 upper drawn contact (same-side tap; no lower external lead in p60)"
+            ],
+            "note": "Original enlarged p60 confirms same-side F25 tap, not series connection. Exact physical socket mapping and actual continuity remain unverified; regional switch subfigures separate.",
+            "source": {
+              "printed_page": 60,
+              "region": "Permanent and ignition supply"
+            },
+            "runtime_enabled": false
+          }
+        },
+        {
+          "pointer": "/circuits/5",
+          "before": {
+            "id": "PL06",
+            "topic": "Sedan rear lamp assembly",
+            "traces": [
+              "C1:2 R branches to left rear lamp and right rear lamp assembly as drawn",
+              "C1:1 BN-W branches to left rear lamp and right rear lamp assembly as drawn",
+              "10/51,10/52,10/44,10/45 rear assemblies each show terminal1 supply and terminal5 SB return",
+              "Upper rear return conductor SB → junction → 31/13",
+              "Lower rear return conductor SB → separate junction → 31/13"
+            ],
+            "note": "Raw p60 drawing shows R and BN-W cross-body branches to both assemblies; don't infer exclusive left/right bulb monitoring from alias alone. p61 sedan physical panels label R-W rather than p60 R/BN-W; unresolved source discrepancy, exact individual lamp component endpoint mapping and bulb carrier orientation need crop and physical confirmation.",
+            "source": {
+              "printed_page": 60,
+              "region": "Sedan rear lamp assembly"
+            },
+            "runtime_enabled": false
+          },
+          "after": {
+            "id": "PL06",
+            "topic": "Sedan rear lamp assembly",
+            "traces": [
+              "C1:2 R → 10/51:1 (left outer drawn carrier)",
+              "C1:2 R → 10/45:1 (right inner drawn carrier)",
+              "C1:1 BN-W → 10/52:1 (left inner drawn carrier)",
+              "C1:1 BN-W → 10/44:1 (right outer drawn carrier)",
+              "10/52:5 SB and 10/45:5 SB → upper rear return junction; sedan plate-lamp connector2 SB joins this junction → 31/13",
+              "10/51:5 SB and 10/44:5 SB → separate lower rear return junction → 31/13"
+            ],
+            "note": "Source p60 rear sedan area reread at 6x: four explicitly drawn supply paths cross the body, and two drawn return junctions are distinct until 31/13. Left/right inner/outer descriptions refer to drawing positions. p61 physical carrier supply labels R-W conflict with schematic R/BN-W; no inferred color transition, installed carrier orientation or continuity. Do not model 58L and 58R as exclusive body-side groups.",
+            "source": {
+              "printed_page": 60,
+              "region": "Sedan rear lamp assembly"
+            },
+            "runtime_enabled": false
+          }
+        }
+      ]
+    },
+    {
+      "page": 62,
+      "oldRevision": "TP3904202-P062-R5",
+      "newRevision": "TP3904202-P062-R6",
+      "oldBlob": "9c103041dad9f8422a17183e3ddac8894372cfbd",
+      "changes": [
+        {
+          "pointer": "/circuits/5",
+          "before": {
+            "id": "NA62-06",
+            "topic": "Sedan rear lamps",
+            "traces": [
+              "C1:2 R → branches toward both left and right rear assemblies as drawn",
+              "C1:1 BN-W → branches toward both left and right rear assemblies as drawn",
+              "10/51,10/52,10/44,10/45 supply terminal1 and return5 SB shown",
+              "Two separate SB return junctions → 31/13"
+            ],
+            "note": "Cross-body R/BN-W branches apparent; precise carrier-endpoint association remains unverified. p63 physical carrier callouts R-W conflict with schematic R/BN-W; do not normalize.",
+            "source": {
+              "printed_page": 62,
+              "region": "Sedan rear lamps"
+            },
+            "runtime_enabled": false
+          },
+          "after": {
+            "id": "NA62-06",
+            "topic": "Sedan rear lamps",
+            "traces": [
+              "C1:2 R → 10/51:1 (left outer drawn carrier)",
+              "C1:2 R → 10/45:1 (right inner drawn carrier)",
+              "C1:1 BN-W → 10/52:1 (left inner drawn carrier)",
+              "C1:1 BN-W → 10/44:1 (right outer drawn carrier)",
+              "10/52:5 SB and 10/45:5 SB → upper rear return junction; sedan plate-lamp connector2 SB joins this junction → 31/13",
+              "10/51:5 SB and 10/44:5 SB → separate lower rear return junction → 31/13"
+            ],
+            "note": "Source p62 rear sedan area reread independently at 6x: four depicted supply paths and two return junctions agree with p60 schematic. p63 R-W carrier color discrepancy retained. Position labels refer to drawing, not physical mating orientation. No inferred color transition or fitted continuity; do not merge profiles.",
+            "source": {
+              "printed_page": 62,
+              "region": "Sedan rear lamps"
+            },
+            "runtime_enabled": false
+          }
+        }
+      ]
+    }
+  ],
+  "limits": [
+    "No physical validation or independent full segment inventory. All capture/audit flags retained. Existing unresolved lists and ledger history unchanged, some entries remain broader than the refined documentary subclaim; reconcile S30/S40.",
+    "No inferred values, physical carrier pin orientation, actual Korea equipment option, or safety approval."
+  ],
+  "safety": {
+    "topology_approved": false,
+    "vehicle_connection_approved": false,
+    "runtime_changes": false
+  }
+}
