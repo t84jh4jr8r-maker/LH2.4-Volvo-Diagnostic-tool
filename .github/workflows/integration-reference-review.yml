@@ -1,0 +1,44 @@
+name: Integration I03 reference review
+on:
+  push:
+    branches:
+      - integration/research-consolidation-20261205
+    paths:
+      - 'integration/tools/build_reference_candidates.py'
+      - 'integration/tests/test_reference_candidates.py'
+      - 'integration/manifests/I03_targeted_document_review.json'
+      - '.github/workflows/integration-reference-review.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+          lfs: false
+          submodules: false
+      - name: Regression
+        run: python3 -m unittest discover -s integration/tests -p 'test_*.py' -v
+      - name: Reproduce pinned reports
+        run: |
+          python3 integration/tools/scan_pinned_objects.py --repo . --manifest integration/manifests/I01_I02_remote_snapshot.json --output inventory-output/pinned_objects.json
+          echo '6f02556e29a4d986cd244df488f56d1611099b8b85da659d404f2618dd09ca2d  inventory-output/pinned_objects.json' | sha256sum -c
+          python3 integration/tools/triage_variants.py --repo . --inventory inventory-output/pinned_objects.json --output triage-output/variants.json
+          echo 'df17513adc76d0f0301625f83942d89167e742a6a65ead39c8eb73c665821597  triage-output/variants.json' | sha256sum -c
+          python3 integration/tools/dispose_pinned_variants.py --repo . --inventory inventory-output/pinned_objects.json --triage triage-output/variants.json --output disposition-output/catalogue.json
+          echo '3205c974fde8e6add9370d2df70aa31b0ce5fbee751fd67f6d80f88d10ab5e51  disposition-output/catalogue.json' | sha256sum -c
+      - name: Reference-only candidates
+        run: |
+          python3 integration/tools/build_reference_candidates.py --repo . --inventory inventory-output/pinned_objects.json --triage triage-output/variants.json --catalogue disposition-output/catalogue.json --manual integration/manifests/I03_targeted_document_review.json --output reference-output/review.json
+          sha256sum reference-output/review.json
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: i03-reference-review
+          path: reference-output/review.json
+          retention-days: 30
+          if-no-files-found: error
