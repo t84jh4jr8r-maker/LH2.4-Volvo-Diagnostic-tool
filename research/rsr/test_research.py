@@ -1,19 +1,24 @@
 """Isolated, optional research suite. Run with python -m unittest research.rsr.test_research."""
 from copy import deepcopy
+from ctypes.util import find_library
 import unittest
 from unittest import SkipTest
 
 try:
-    from .experiment import digitize
-    from .spice import Fixture, Simulator, netlist
-except ImportError as exc:
-    raise SkipTest(f"offline SPICE research dependencies: {exc}")
-from .waveform import CHANNELS, analyze, checksum, event_order
+    from research.rsr.experiment import digitize
+    from research.rsr.spice import Fixture, Simulator, netlist
+except ModuleNotFoundError as exc:
+    if exc.name != "numpy":
+        raise
+    raise SkipTest("offline SPICE research requires NumPy") from exc
+from research.rsr.waveform import CHANNELS, analyze, checksum, event_order
 
 
 class ResearchTest(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
+        if find_library("ngspice") is None:
+            raise SkipTest("offline SPICE research requires libngspice")
         cls.sim = Simulator()
         cls.base = cls.capture()
 

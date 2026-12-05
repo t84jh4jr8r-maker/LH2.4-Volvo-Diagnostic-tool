@@ -57,3 +57,9 @@ PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 python -m pytest -q -rs
 Full discovery: 279 passed, 66 subtests passed, 1 skipped.
 The existing offline SPICE research suite reported an import-time skip
 (attempted relative import with no known parent package).
+
+Follow-up: pytest initially imported the optional RSR suite outside its package.
+With package-qualified test imports, NumPy 2.3.5 and the ngspice shared library
+(libngspice.so.0), the same full discovery command passed 291 tests and 79
+subtests with zero skips. The standalone command
+`python -m unittest -q research.rsr.test_research` also passed all 12 tests.
