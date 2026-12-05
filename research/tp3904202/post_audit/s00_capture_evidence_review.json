@@ -1,0 +1,4650 @@
+{
+  "schema_version": 1,
+  "stage_id": "S00",
+  "batch_id": "S00-B10",
+  "status": "BLOCKED",
+  "baseline_sha": "a9032a9f48c7e2a2a28c76e353efefb5b5b0658d",
+  "frozen_source_commit": "bd5535ac7ec01f04fad08d1dfb529760e85cedae",
+  "source_pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
+  "source_pdf_pages": 173,
+  "source_visual_evidence": "Current session local original PDF SHA-256 verified; p1,2,3,5–14,16–21 rendered 2x and inspected grouped images. Counts from visual numbered headings and ranges; no OCR. Not independent S60.",
+  "frozen_input_integrity": {
+    "input_files": 215,
+    "expected_progress_only_change": [
+      "post_audit/progress.json"
+    ],
+    "frozen_output_files": 4,
+    "unchanged_queue": 13131,
+    "ledger_entries": 471,
+    "reviews": 13072,
+    "queue_reason": "Exact gate, ledger and page inputs unchanged from actual B09 collector; no new full queue execution necessary for unchanged inputs."
+  },
+  "legacy_checks": [
+    {
+      "printed_page": 1,
+      "pdf_page": 3,
+      "source_revision": "TP3904202-P001-R26",
+      "source_blob": "c7d62d99c5510a5645bd326e81da7dac45e0ae77",
+      "unit": "numbered TOC start-page list",
+      "original_expected": [
+        2,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        20,
+        22,
+        24,
+        26,
+        28,
+        30,
+        32,
+        34,
+        36,
+        38,
+        40,
+        42,
+        44,
+        46,
+        48,
+        50,
+        52,
+        54,
+        56,
+        58,
+        60,
+        62,
+        64,
+        66,
+        68,
+        70,
+        72,
+        74,
+        76,
+        78,
+        80,
+        82,
+        84,
+        86,
+        88,
+        90,
+        92,
+        94,
+        96,
+        98,
+        100,
+        102,
+        104,
+        106,
+        108,
+        110,
+        112,
+        114,
+        116,
+        118,
+        120,
+        122,
+        124,
+        126,
+        128,
+        130,
+        132,
+        134,
+        136,
+        138,
+        140,
+        142,
+        144,
+        146,
+        148,
+        150,
+        152,
+        154,
+        156,
+        158,
+        160,
+        162,
+        164,
+        166,
+        168
+      ],
+      "record_actual": [
+        2,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        20,
+        22,
+        24,
+        26,
+        28,
+        30,
+        32,
+        34,
+        36,
+        38,
+        40,
+        42,
+        44,
+        46,
+        48,
+        50,
+        52,
+        54,
+        56,
+        58,
+        60,
+        62,
+        64,
+        66,
+        68,
+        70,
+        72,
+        74,
+        76,
+        78,
+        80,
+        82,
+        84,
+        86,
+        88,
+        90,
+        92,
+        94,
+        96,
+        98,
+        100,
+        102,
+        104,
+        106,
+        108,
+        110,
+        112,
+        114,
+        116,
+        118,
+        120,
+        122,
+        124,
+        126,
+        128,
+        130,
+        132,
+        134,
+        136,
+        138,
+        140,
+        142,
+        144,
+        146,
+        148,
+        150,
+        152,
+        154,
+        156,
+        158,
+        160,
+        162,
+        164,
+        166,
+        168
+      ],
+      "match": true,
+      "source_locator": "p1 two-column TOC; all numbered dot-leader rows",
+      "method": "Original PDF 2x full page render, visual heading/numbered row range comparison; p1 embedded text dot-leader extraction in addition",
+      "limit": "Compare start numbers only, not all titles or feedback/foldout content."
+    },
+    {
+      "printed_page": 1,
+      "pdf_page": 3,
+      "source_revision": "TP3904202-P001-R26",
+      "source_blob": "c7d62d99c5510a5645bd326e81da7dac45e0ae77",
+      "unit": "end matter entries",
+      "original_expected": 2,
+      "record_actual": 2,
+      "match": true,
+      "source_locator": "p1 bottom right two unnumbered entries",
+      "method": "Original PDF 2x full page render, visual heading/numbered row range comparison; p1 embedded text dot-leader extraction in addition",
+      "limit": "Index row verification belongs S10."
+    },
+    {
+      "printed_page": 2,
+      "pdf_page": 4,
+      "source_revision": "TP3904202-P002-R19",
+      "source_blob": "c0eb5b47a36e671166bbf016b45dc0a7da6787b4",
+      "unit": "wire color code sequence",
+      "original_expected": [
+        "SB",
+        "GR",
+        "W",
+        "R",
+        "BN",
+        "Y",
+        "P",
+        "BL",
+        "GN",
+        "OR",
+        "VO"
+      ],
+      "record_actual": [
+        "SB",
+        "GR",
+        "W",
+        "R",
+        "BN",
+        "Y",
+        "P",
+        "BL",
+        "GN",
+        "OR",
+        "VO"
+      ],
+      "match": true,
+      "source_locator": "p2 wire color legend",
+      "method": "Original PDF 2x full page render, visual heading/numbered row range comparison; p1 embedded text dot-leader extraction in addition",
+      "limit": "Number and raw code order only."
+    },
+    {
+      "printed_page": 2,
+      "pdf_page": 4,
+      "source_revision": "TP3904202-P002-R19",
+      "source_blob": "c0eb5b47a36e671166bbf016b45dc0a7da6787b4",
+      "unit": "schematic symbol legend count",
+      "original_expected": 7,
+      "record_actual": 7,
+      "match": true,
+      "source_locator": "p2 bottom-left seven symbol legend lines",
+      "method": "Original PDF 2x full page render, visual heading/numbered row range comparison; p1 embedded text dot-leader extraction in addition",
+      "limit": "Not a full electrical interpretation audit."
+    },
+    {
+      "printed_page": 3,
+      "pdf_page": 5,
+      "source_revision": "TP3904202-P003-R28",
+      "source_blob": "bdd5fd80fcc8c046690d021203b88ee587cd0b6a",
+      "unit": "component type codes",
+      "original_expected": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        31
+      ],
+      "record_actual": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        31
+      ],
+      "match": true,
+      "source_locator": "p3 lower-right type number list",
+      "method": "Original PDF 2x full page render, visual heading/numbered row range comparison; p1 embedded text dot-leader extraction in addition",
+      "limit": "Numbered identifiers only; name mapping separately S10."
+    },
+    {
+      "printed_page": 5,
+      "pdf_page": 7,
+      "source_revision": "TP3904202-P005-R101",
+      "source_blob": "9bb4c1a1574370830c96cac73b199ad578bd1b29",
+      "unit": "fuse identifiers",
+      "original_expected": [
+        "11/1",
+        "11/2",
+        "11/3",
+        "11/4",
+        "11/5",
+        "11/6",
+        "11/7",
+        "11/8",
+        "11/9",
+        "11/10",
+        "11/11",
+        "11/12",
+        "11/13",
+        "11/14",
+        "11/15",
+        "11/16",
+        "11/17",
+        "11/18",
+        "11/19",
+        "11/20",
+        "11/21",
+        "11/22",
+        "11/23",
+        "11/24",
+        "11/25",
+        "11/26"
+      ],
+      "record_actual": [
+        "11/1",
+        "11/2",
+        "11/3",
+        "11/4",
+        "11/5",
+        "11/6",
+        "11/7",
+        "11/8",
+        "11/9",
+        "11/10",
+        "11/11",
+        "11/12",
+        "11/13",
+        "11/14",
+        "11/15",
+        "11/16",
+        "11/17",
+        "11/18",
+        "11/19",
+        "11/20",
+        "11/21",
+        "11/22",
+        "11/23",
+        "11/24",
+        "11/25",
+        "11/26"
+      ],
+      "match": true,
+      "source_locator": "p5 two-column fuse table 1–26",
+      "method": "Original PDF 2x full page render, visual heading/numbered row range comparison; p1 embedded text dot-leader extraction in addition",
+      "limit": "Not all functions or ratings independently compared."
+    },
+    {
+      "printed_page": 6,
+      "pdf_page": 8,
+      "source_revision": "TP3904202-P006-R72",
+      "source_blob": "9d94bed383f3325b9f6503dc79a03eca5933aba9",
+      "unit": "ignition static table rows",
+      "original_expected": [
+        "withdrawn",
+        "0",
+        "I",
+        "II",
+        "III"
+      ],
+      "record_actual": [
+        "withdrawn",
+        "0",
+        "I",
+        "II",
+        "III"
+      ],
+      "match": true,
+      "source_locator": "p6 key-position table",
+      "method": "Original PDF 2x full page render, visual heading/numbered row range comparison; p1 embedded text dot-leader extraction in addition",
+      "limit": "Static row count/order only, not voltage or contact timing."
+    },
+    {
+      "printed_page": 6,
+      "pdf_page": 8,
+      "source_revision": "TP3904202-P006-R72",
+      "source_blob": "9d94bed383f3325b9f6503dc79a03eca5933aba9",
+      "unit": "engine-bay location callouts",
+      "original_expected": 6,
+      "record_actual": 6,
+      "match": true,
+      "source_locator": "p6 lower diagram 2/11*,2/11**,2/12*,2/12**,2/14,2/38",
+      "method": "Original PDF 2x full page render, visual heading/numbered row range comparison; p1 embedded text dot-leader extraction in addition",
+      "limit": "Preserve scope and actual fitment limits."
+    },
+    {
+      "printed_page": 7,
+      "pdf_page": 9,
+      "source_revision": "TP3904202-P007-R57",
+      "source_blob": "db6e125a057ec8ca48826ada813b00aa965a562b",
+      "unit": "relay slots",
+      "original_expected": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "I",
+        "J",
+        "K",
+        "L",
+        "M",
+        "N",
+        "O",
+        "P",
+        "R",
+        "S"
+      ],
+      "record_actual": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "I",
+        "J",
+        "K",
+        "L",
+        "M",
+        "N",
+        "O",
+        "P",
+        "R",
+        "S"
+      ],
+      "match": true,
+      "source_locator": "p7 slot list A–P,R,S; Q absent",
+      "method": "Original PDF 2x full page render, visual heading/numbered row range comparison; p1 embedded text dot-leader extraction in addition",
+      "limit": "Slot labels, not installed hardware."
+    },
+    {
+      "printed_page": 8,
+      "pdf_page": 10,
+      "source_revision": "TP3904202-P008-R59",
+      "source_blob": "0b6a2250e1422b5eed1c40dabe1d048a66e6ee7a",
+      "unit": "main harness callouts",
+      "original_expected": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "record_actual": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "match": true,
+      "source_locator": "p8 numbered routing list 1–25",
+      "method": "Original PDF 2x full page render, visual heading/numbered row range comparison; p1 embedded text dot-leader extraction in addition",
+      "limit": "No electrical connectivity inferred from routing."
+    },
+    {
+      "printed_page": 9,
+      "pdf_page": 11,
+      "source_revision": "TP3904202-P009-R59",
+      "source_blob": "ab5d438fb88537082bd935d7ad76360cf021fd9e",
+      "unit": "numbered connector rows",
+      "original_expected": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53
+      ],
+      "record_actual": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53
+      ],
+      "match": true,
+      "source_locator": "p9 numbered table 1–53",
+      "method": "Original PDF 2x full page render, visual heading/numbered row range comparison; p1 embedded text dot-leader extraction in addition",
+      "limit": "p10 REX-I comparison-only; row numbering only, not full text or target fitment."
+    },
+    {
+      "printed_page": 10,
+      "pdf_page": 12,
+      "source_revision": "TP3904202-P010-R17",
+      "source_blob": "07c17bbafc49b9b7fdd2cd40c9a04f10fffe2797",
+      "unit": "numbered connector rows",
+      "original_expected": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53
+      ],
+      "record_actual": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53
+      ],
+      "match": true,
+      "source_locator": "p10 numbered table 1–53",
+      "method": "Original PDF 2x full page render, visual heading/numbered row range comparison; p1 embedded text dot-leader extraction in addition",
+      "limit": "p10 REX-I comparison-only; row numbering only, not full text or target fitment."
+    },
+    {
+      "printed_page": 12,
+      "pdf_page": 14,
+      "source_revision": "TP3904202-P012-R39",
+      "source_blob": "889cd704e77dc998d7437f48ff5acc12f92aa61c",
+      "unit": "numbered connector rows",
+      "original_expected": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53
+      ],
+      "record_actual": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53
+      ],
+      "match": true,
+      "source_locator": "p12 numbered table 1–53",
+      "method": "Original PDF 2x full page render, visual heading/numbered row range comparison; p1 embedded text dot-leader extraction in addition",
+      "limit": "p10 REX-I comparison-only; row numbering only, not full text or target fitment."
+    },
+    {
+      "printed_page": 11,
+      "pdf_page": 13,
+      "source_revision": "TP3904202-P011-R44",
+      "source_blob": "39d5bfb5c434e4da5cbf95e31ad89677e2233ee4",
+      "unit": "numbered connector rows",
+      "original_expected": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53
+      ],
+      "record_actual": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53
+      ],
+      "match": true,
+      "source_locator": "p11 two column C2 table EZK_DI",
+      "method": "Original PDF 2x full page render, visual heading/numbered row range comparison; p1 embedded text dot-leader extraction in addition",
+      "limit": "Diesel column comparison-only; no target merge."
+    },
+    {
+      "printed_page": 11,
+      "pdf_page": 13,
+      "source_revision": "TP3904202-P011-R44",
+      "source_blob": "39d5bfb5c434e4da5cbf95e31ad89677e2233ee4",
+      "unit": "numbered connector rows",
+      "original_expected": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53
+      ],
+      "record_actual": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53
+      ],
+      "match": true,
+      "source_locator": "p11 two column C2 table D24_D24TIC",
+      "method": "Original PDF 2x full page render, visual heading/numbered row range comparison; p1 embedded text dot-leader extraction in addition",
+      "limit": "Diesel column comparison-only; no target merge."
+    },
+    {
+      "printed_page": 13,
+      "pdf_page": 15,
+      "source_revision": "TP3904202-P013-R0",
+      "source_blob": "f78c703cdc9be15a54097a46c4c9fe20b32fa4a0",
+      "unit": "numbered connector rows",
+      "original_expected": [
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53
+      ],
+      "record_actual": [
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53
+      ],
+      "match": true,
+      "source_locator": "p13 lower shared sill-harness table 26–53",
+      "method": "Original PDF 2x full page render, visual heading/numbered row range comparison; p1 embedded text dot-leader extraction in addition",
+      "limit": "Upper diesel rows 1–25 excluded; lower comparison retained."
+    },
+    {
+      "printed_page": 14,
+      "pdf_page": 16,
+      "source_revision": "TP3904202-P014-R15",
+      "source_blob": "4866272d4e8a97e0e4d126317dd391cbe4e4328c",
+      "unit": "connector table identities and row counts",
+      "original_expected": [
+        [
+          "C50",
+          8
+        ],
+        [
+          "C50",
+          8
+        ],
+        [
+          "C51",
+          8
+        ],
+        [
+          "C51",
+          8
+        ],
+        [
+          "C132",
+          8
+        ],
+        [
+          "C132",
+          8
+        ]
+      ],
+      "record_actual": [
+        [
+          "C50",
+          8
+        ],
+        [
+          "C50",
+          8
+        ],
+        [
+          "C51",
+          8
+        ],
+        [
+          "C51",
+          8
+        ],
+        [
+          "C132",
+          8
+        ],
+        [
+          "C132",
+          8
+        ]
+      ],
+      "match": true,
+      "source_locator": "p14 printed table headings and numbered ranges",
+      "method": "Original PDF 2x full page render, visual heading/numbered row range comparison; p1 embedded text dot-leader extraction in addition",
+      "limit": "p16 retained turbo column only; REX-I excluded. Heading/count only."
+    },
+    {
+      "printed_page": 14,
+      "pdf_page": 16,
+      "source_revision": "TP3904202-P014-R15",
+      "source_blob": "4866272d4e8a97e0e4d126317dd391cbe4e4328c",
+      "unit": "numbered connector rows",
+      "original_expected": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "record_actual": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "match": true,
+      "source_locator": "p14 C50 table NA_EZK",
+      "method": "Original PDF 2x full page render, visual heading/numbered row range comparison; p1 embedded text dot-leader extraction in addition",
+      "limit": "Numbered rows only; detailed function/color qualifications not revalidated here."
+    },
+    {
+      "printed_page": 14,
+      "pdf_page": 16,
+      "source_revision": "TP3904202-P014-R15",
+      "source_blob": "4866272d4e8a97e0e4d126317dd391cbe4e4328c",
+      "unit": "numbered connector rows",
+      "original_expected": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "record_actual": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "match": true,
+      "source_locator": "p14 C50 table TURBO",
+      "method": "Original PDF 2x full page render, visual heading/numbered row range comparison; p1 embedded text dot-leader extraction in addition",
+      "limit": "Numbered rows only; detailed function/color qualifications not revalidated here."
+    },
+    {
+      "printed_page": 14,
+      "pdf_page": 16,
+      "source_revision": "TP3904202-P014-R15",
+      "source_blob": "4866272d4e8a97e0e4d126317dd391cbe4e4328c",
+      "unit": "numbered connector rows",
+      "original_expected": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "record_actual": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "match": true,
+      "source_locator": "p14 C51 table NA_EZK",
+      "method": "Original PDF 2x full page render, visual heading/numbered row range comparison; p1 embedded text dot-leader extraction in addition",
+      "limit": "Numbered rows only; detailed function/color qualifications not revalidated here."
+    },
+    {
+      "printed_page": 14,
+      "pdf_page": 16,
+      "source_revision": "TP3904202-P014-R15",
+      "source_blob": "4866272d4e8a97e0e4d126317dd391cbe4e4328c",
+      "unit": "numbered connector rows",
+      "original_expected": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "record_actual": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "match": true,
+      "source_locator": "p14 C51 table TURBO",
+      "method": "Original PDF 2x full page render, visual heading/numbered row range comparison; p1 embedded text dot-leader extraction in addition",
+      "limit": "Numbered rows only; detailed function/color qualifications not revalidated here."
+    },
+    {
+      "printed_page": 14,
+      "pdf_page": 16,
+      "source_revision": "TP3904202-P014-R15",
+      "source_blob": "4866272d4e8a97e0e4d126317dd391cbe4e4328c",
+      "unit": "numbered connector rows",
+      "original_expected": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "record_actual": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "match": true,
+      "source_locator": "p14 C132 table NA_EZK",
+      "method": "Original PDF 2x full page render, visual heading/numbered row range comparison; p1 embedded text dot-leader extraction in addition",
+      "limit": "Numbered rows only; detailed function/color qualifications not revalidated here."
+    },
+    {
+      "printed_page": 14,
+      "pdf_page": 16,
+      "source_revision": "TP3904202-P014-R15",
+      "source_blob": "4866272d4e8a97e0e4d126317dd391cbe4e4328c",
+      "unit": "numbered connector rows",
+      "original_expected": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "record_actual": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "match": true,
+      "source_locator": "p14 C132 table TURBO",
+      "method": "Original PDF 2x full page render, visual heading/numbered row range comparison; p1 embedded text dot-leader extraction in addition",
+      "limit": "Numbered rows only; detailed function/color qualifications not revalidated here."
+    },
+    {
+      "printed_page": 16,
+      "pdf_page": 18,
+      "source_revision": "TP3904202-P016-R9",
+      "source_blob": "5be7d382aa9b23b972b2134f71cf52681851d545",
+      "unit": "connector table identities and row counts",
+      "original_expected": [
+        [
+          "C54",
+          8
+        ],
+        [
+          "C55",
+          8
+        ],
+        [
+          "C154",
+          3
+        ]
+      ],
+      "record_actual": [
+        [
+          "C54",
+          8
+        ],
+        [
+          "C55",
+          8
+        ],
+        [
+          "C154",
+          3
+        ]
+      ],
+      "match": true,
+      "source_locator": "p16 printed table headings and numbered ranges",
+      "method": "Original PDF 2x full page render, visual heading/numbered row range comparison; p1 embedded text dot-leader extraction in addition",
+      "limit": "p16 retained turbo column only; REX-I excluded. Heading/count only."
+    },
+    {
+      "printed_page": 16,
+      "pdf_page": 18,
+      "source_revision": "TP3904202-P016-R9",
+      "source_blob": "5be7d382aa9b23b972b2134f71cf52681851d545",
+      "unit": "numbered connector rows",
+      "original_expected": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "record_actual": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "match": true,
+      "source_locator": "p16 C54 table",
+      "method": "Original PDF 2x full page render, visual heading/numbered row range comparison; p1 embedded text dot-leader extraction in addition",
+      "limit": "Numbered rows only; detailed function/color qualifications not revalidated here."
+    },
+    {
+      "printed_page": 16,
+      "pdf_page": 18,
+      "source_revision": "TP3904202-P016-R9",
+      "source_blob": "5be7d382aa9b23b972b2134f71cf52681851d545",
+      "unit": "numbered connector rows",
+      "original_expected": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "record_actual": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "match": true,
+      "source_locator": "p16 C55 table",
+      "method": "Original PDF 2x full page render, visual heading/numbered row range comparison; p1 embedded text dot-leader extraction in addition",
+      "limit": "Numbered rows only; detailed function/color qualifications not revalidated here."
+    },
+    {
+      "printed_page": 16,
+      "pdf_page": 18,
+      "source_revision": "TP3904202-P016-R9",
+      "source_blob": "5be7d382aa9b23b972b2134f71cf52681851d545",
+      "unit": "numbered connector rows",
+      "original_expected": [
+        1,
+        2,
+        3
+      ],
+      "record_actual": [
+        1,
+        2,
+        3
+      ],
+      "match": true,
+      "source_locator": "p16 C154 table",
+      "method": "Original PDF 2x full page render, visual heading/numbered row range comparison; p1 embedded text dot-leader extraction in addition",
+      "limit": "Numbered rows only; detailed function/color qualifications not revalidated here."
+    },
+    {
+      "printed_page": 17,
+      "pdf_page": 19,
+      "source_revision": "TP3904202-P017-R9",
+      "source_blob": "54914dbca78672388ec828a40d2690bbe6a3a698",
+      "unit": "connector table identities and row counts",
+      "original_expected": [
+        [
+          "C54",
+          8
+        ],
+        [
+          "C55",
+          8
+        ],
+        [
+          "C137",
+          4
+        ],
+        [
+          "C154",
+          3
+        ]
+      ],
+      "record_actual": [
+        [
+          "C54",
+          8
+        ],
+        [
+          "C55",
+          8
+        ],
+        [
+          "C137",
+          4
+        ],
+        [
+          "C154",
+          3
+        ]
+      ],
+      "match": true,
+      "source_locator": "p17 printed table headings and numbered ranges",
+      "method": "Original PDF 2x full page render, visual heading/numbered row range comparison; p1 embedded text dot-leader extraction in addition",
+      "limit": "p16 retained turbo column only; REX-I excluded. Heading/count only."
+    },
+    {
+      "printed_page": 17,
+      "pdf_page": 19,
+      "source_revision": "TP3904202-P017-R9",
+      "source_blob": "54914dbca78672388ec828a40d2690bbe6a3a698",
+      "unit": "numbered connector rows",
+      "original_expected": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "record_actual": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "match": true,
+      "source_locator": "p17 C54 table",
+      "method": "Original PDF 2x full page render, visual heading/numbered row range comparison; p1 embedded text dot-leader extraction in addition",
+      "limit": "Numbered rows only; detailed function/color qualifications not revalidated here."
+    },
+    {
+      "printed_page": 17,
+      "pdf_page": 19,
+      "source_revision": "TP3904202-P017-R9",
+      "source_blob": "54914dbca78672388ec828a40d2690bbe6a3a698",
+      "unit": "numbered connector rows",
+      "original_expected": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "record_actual": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "match": true,
+      "source_locator": "p17 C55 table",
+      "method": "Original PDF 2x full page render, visual heading/numbered row range comparison; p1 embedded text dot-leader extraction in addition",
+      "limit": "Numbered rows only; detailed function/color qualifications not revalidated here."
+    },
+    {
+      "printed_page": 17,
+      "pdf_page": 19,
+      "source_revision": "TP3904202-P017-R9",
+      "source_blob": "54914dbca78672388ec828a40d2690bbe6a3a698",
+      "unit": "numbered connector rows",
+      "original_expected": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "record_actual": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "match": true,
+      "source_locator": "p17 C137 table",
+      "method": "Original PDF 2x full page render, visual heading/numbered row range comparison; p1 embedded text dot-leader extraction in addition",
+      "limit": "Numbered rows only; detailed function/color qualifications not revalidated here."
+    },
+    {
+      "printed_page": 17,
+      "pdf_page": 19,
+      "source_revision": "TP3904202-P017-R9",
+      "source_blob": "54914dbca78672388ec828a40d2690bbe6a3a698",
+      "unit": "numbered connector rows",
+      "original_expected": [
+        1,
+        2,
+        3
+      ],
+      "record_actual": [
+        1,
+        2,
+        3
+      ],
+      "match": true,
+      "source_locator": "p17 C154 table",
+      "method": "Original PDF 2x full page render, visual heading/numbered row range comparison; p1 embedded text dot-leader extraction in addition",
+      "limit": "Numbered rows only; detailed function/color qualifications not revalidated here."
+    },
+    {
+      "printed_page": 18,
+      "pdf_page": 20,
+      "source_revision": "TP3904202-P018-R20",
+      "source_blob": "b50a54cb9ee204ca926f81bcb79a84c017182215",
+      "unit": "connector table identities and row counts",
+      "original_expected": [
+        [
+          "C143",
+          24
+        ],
+        [
+          "C144",
+          24
+        ],
+        [
+          "C149",
+          11
+        ],
+        [
+          "C150",
+          11
+        ]
+      ],
+      "record_actual": [
+        [
+          "C143",
+          24
+        ],
+        [
+          "C144",
+          24
+        ],
+        [
+          "C149",
+          11
+        ],
+        [
+          "C150",
+          11
+        ]
+      ],
+      "match": true,
+      "source_locator": "p18 printed table headings and numbered ranges",
+      "method": "Original PDF 2x full page render, visual heading/numbered row range comparison; p1 embedded text dot-leader extraction in addition",
+      "limit": "p16 retained turbo column only; REX-I excluded. Heading/count only."
+    },
+    {
+      "printed_page": 18,
+      "pdf_page": 20,
+      "source_revision": "TP3904202-P018-R20",
+      "source_blob": "b50a54cb9ee204ca926f81bcb79a84c017182215",
+      "unit": "numbered connector rows",
+      "original_expected": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "record_actual": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "match": true,
+      "source_locator": "p18 C143 table",
+      "method": "Original PDF 2x full page render, visual heading/numbered row range comparison; p1 embedded text dot-leader extraction in addition",
+      "limit": "Numbered rows only; detailed function/color qualifications not revalidated here."
+    },
+    {
+      "printed_page": 18,
+      "pdf_page": 20,
+      "source_revision": "TP3904202-P018-R20",
+      "source_blob": "b50a54cb9ee204ca926f81bcb79a84c017182215",
+      "unit": "numbered connector rows",
+      "original_expected": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "record_actual": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "match": true,
+      "source_locator": "p18 C144 table",
+      "method": "Original PDF 2x full page render, visual heading/numbered row range comparison; p1 embedded text dot-leader extraction in addition",
+      "limit": "Numbered rows only; detailed function/color qualifications not revalidated here."
+    },
+    {
+      "printed_page": 18,
+      "pdf_page": 20,
+      "source_revision": "TP3904202-P018-R20",
+      "source_blob": "b50a54cb9ee204ca926f81bcb79a84c017182215",
+      "unit": "numbered connector rows",
+      "original_expected": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "record_actual": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "match": true,
+      "source_locator": "p18 C149 table",
+      "method": "Original PDF 2x full page render, visual heading/numbered row range comparison; p1 embedded text dot-leader extraction in addition",
+      "limit": "Numbered rows only; detailed function/color qualifications not revalidated here."
+    },
+    {
+      "printed_page": 18,
+      "pdf_page": 20,
+      "source_revision": "TP3904202-P018-R20",
+      "source_blob": "b50a54cb9ee204ca926f81bcb79a84c017182215",
+      "unit": "numbered connector rows",
+      "original_expected": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "record_actual": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "match": true,
+      "source_locator": "p18 C150 table",
+      "method": "Original PDF 2x full page render, visual heading/numbered row range comparison; p1 embedded text dot-leader extraction in addition",
+      "limit": "Numbered rows only; detailed function/color qualifications not revalidated here."
+    },
+    {
+      "printed_page": 19,
+      "pdf_page": 21,
+      "source_revision": "TP3904202-P019-R37",
+      "source_blob": "6cb695338cef0cada4af54eb6e1384b996c3cf39",
+      "unit": "connector table identities and row counts",
+      "original_expected": [
+        [
+          "C7",
+          8
+        ],
+        [
+          "C9",
+          10
+        ],
+        [
+          "C22",
+          6
+        ]
+      ],
+      "record_actual": [
+        [
+          "C7",
+          8
+        ],
+        [
+          "C9",
+          10
+        ],
+        [
+          "C22",
+          6
+        ]
+      ],
+      "match": true,
+      "source_locator": "p19 printed table headings and numbered ranges",
+      "method": "Original PDF 2x full page render, visual heading/numbered row range comparison; p1 embedded text dot-leader extraction in addition",
+      "limit": "p16 retained turbo column only; REX-I excluded. Heading/count only."
+    },
+    {
+      "printed_page": 19,
+      "pdf_page": 21,
+      "source_revision": "TP3904202-P019-R37",
+      "source_blob": "6cb695338cef0cada4af54eb6e1384b996c3cf39",
+      "unit": "numbered connector rows",
+      "original_expected": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "record_actual": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "match": true,
+      "source_locator": "p19 C7 table",
+      "method": "Original PDF 2x full page render, visual heading/numbered row range comparison; p1 embedded text dot-leader extraction in addition",
+      "limit": "Numbered rows only; detailed function/color qualifications not revalidated here."
+    },
+    {
+      "printed_page": 19,
+      "pdf_page": 21,
+      "source_revision": "TP3904202-P019-R37",
+      "source_blob": "6cb695338cef0cada4af54eb6e1384b996c3cf39",
+      "unit": "numbered connector rows",
+      "original_expected": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "record_actual": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "match": true,
+      "source_locator": "p19 C9 table",
+      "method": "Original PDF 2x full page render, visual heading/numbered row range comparison; p1 embedded text dot-leader extraction in addition",
+      "limit": "Numbered rows only; detailed function/color qualifications not revalidated here."
+    },
+    {
+      "printed_page": 19,
+      "pdf_page": 21,
+      "source_revision": "TP3904202-P019-R37",
+      "source_blob": "6cb695338cef0cada4af54eb6e1384b996c3cf39",
+      "unit": "numbered connector rows",
+      "original_expected": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "record_actual": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "match": true,
+      "source_locator": "p19 C22 table",
+      "method": "Original PDF 2x full page render, visual heading/numbered row range comparison; p1 embedded text dot-leader extraction in addition",
+      "limit": "Numbered rows only; detailed function/color qualifications not revalidated here."
+    },
+    {
+      "printed_page": 20,
+      "pdf_page": 22,
+      "source_revision": "TP3904202-P020-R47",
+      "source_blob": "c3c3ef545ad2d6b2634734380c9f0bc4af782a9e",
+      "unit": "ground point panel IDs",
+      "original_expected": [
+        "31/1",
+        "31/3",
+        "31/4",
+        "31/5",
+        "31/2",
+        "31/6",
+        "31/12",
+        "31/11"
+      ],
+      "record_actual": [
+        "31/1",
+        "31/3",
+        "31/4",
+        "31/5",
+        "31/2",
+        "31/6",
+        "31/12",
+        "31/11"
+      ],
+      "match": true,
+      "source_locator": "p20 eight ground boxes",
+      "method": "Original PDF 2x full page render, visual heading/numbered row range comparison; p1 embedded text dot-leader extraction in addition",
+      "limit": "Point IDs only, not individual function text or shared physical return."
+    },
+    {
+      "printed_page": 21,
+      "pdf_page": 23,
+      "source_revision": "TP3904202-P021-R87",
+      "source_blob": "eca0bae36244869f72459c33d9c018ada3a4c9af",
+      "unit": "ground point panel IDs",
+      "original_expected": [
+        "31/9",
+        "31/13",
+        "31/10"
+      ],
+      "record_actual": [
+        "31/9",
+        "31/13",
+        "31/10"
+      ],
+      "match": true,
+      "source_locator": "p21 three ground boxes",
+      "method": "Original PDF 2x full page render, visual heading/numbered row range comparison; p1 embedded text dot-leader extraction in addition",
+      "limit": "Point IDs only, not individual function text or shared physical return."
+    }
+  ],
+  "legacy_pages": [
+    1,
+    2,
+    3,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+  ],
+  "explicit_open_records": [
+    {
+      "printed_page": 22,
+      "pdf_page": 24,
+      "source_revision": "TP3904202-P022-R26",
+      "source_blob": "55491c7e18fe7fdc18a78fb0e84970ed886dd25a",
+      "kind": "schematic",
+      "units": [
+        {
+          "id": "N01",
+          "trace_count": 8
+        },
+        {
+          "id": "N02",
+          "trace_count": 8
+        },
+        {
+          "id": "N03",
+          "trace_count": 7
+        },
+        {
+          "id": "N04",
+          "trace_count": 3
+        },
+        {
+          "id": "N05",
+          "trace_count": 11
+        },
+        {
+          "id": "N06",
+          "trace_count": 2
+        },
+        {
+          "id": "N07",
+          "trace_count": 4
+        },
+        {
+          "id": "N08",
+          "trace_count": 6
+        },
+        {
+          "id": "N09",
+          "trace_count": 3
+        },
+        {
+          "id": "N10",
+          "trace_count": 4
+        },
+        {
+          "id": "N11",
+          "trace_count": 7
+        },
+        {
+          "id": "N12",
+          "trace_count": 7
+        },
+        {
+          "id": "N13",
+          "trace_count": 2
+        },
+        {
+          "id": "N14",
+          "trace_count": 8
+        },
+        {
+          "id": "N15",
+          "trace_count": 4
+        },
+        {
+          "id": "N16",
+          "trace_count": 5
+        },
+        {
+          "id": "N17",
+          "trace_count": 4
+        }
+      ],
+      "existing_targeted_evidence": [
+        {
+          "batch": "S00-B03",
+          "path": "post_audit/s00_core_capture_review.json",
+          "blob": "76fc6ffbe067f5f0a9a30ea53949ca686da48e1e"
+        }
+      ],
+      "known_unresolved": [
+        "Independent segment-by-segment proof not performed; paths represented as chains, not executable edge list.",
+        "C300 sensor-side variants and BN/GN connection, C105/C123 AUTO bridge state, 11/12–13 physical terminals, D1 exact pin and equipment variant.",
+        "Exact relay/fuse pin numbering, polarity, timing, dynamic behavior and safe probing remain unverified.",
+        "23-page title conflict; corroboration only."
+      ],
+      "origin_ledger_items": [
+        {
+          "id": "P022-D01",
+          "status": "OPEN",
+          "issue": "Independent exhaustive visual segment inventory and canonical executable edge model; p22 R0 is functional chains only",
+          "requirement": "Verify against in-scope original evidence, preserve conflicts and block runtime use until separately approved.",
+          "external_triggers": [
+            "FINAL_TOPOLOGY"
+          ]
+        },
+        {
+          "id": "P022-D02",
+          "status": "PARTIAL",
+          "issue": "C300 oxygen sensor connector exact signal, heater and BN/GN variant branch",
+          "requirement": "Verify against in-scope original evidence, preserve conflicts and block runtime use until separately approved.",
+          "external_triggers": [
+            "SERVICE_SPEC",
+            "BENCH"
+          ]
+        },
+        {
+          "id": "P022-D03",
+          "status": "OPEN",
+          "issue": "C105/C123 AUTO bridge exact terminals and ECU19/29 configuration states",
+          "requirement": "Verify against in-scope original evidence, preserve conflicts and block runtime use until separately approved.",
+          "external_triggers": [
+            "SERVICE_SPEC",
+            "BENCH"
+          ]
+        },
+        {
+          "id": "P022-D04",
+          "status": "PARTIAL",
+          "issue": "F12/F13 ignition supply and F11 numbered terminals; main and primer pump separation",
+          "requirement": "Verify against in-scope original evidence, preserve conflicts and block runtime use until separately approved.",
+          "external_triggers": [
+            "BENCH"
+          ]
+        },
+        {
+          "id": "P022-D05",
+          "status": "PARTIAL",
+          "issue": "D1 variant and LH15 offpage 4/6:23 or 4/40:9",
+          "requirement": "Verify against in-scope original evidence, preserve conflicts and block runtime use until separately approved.",
+          "external_triggers": [
+            "VEHICLE"
+          ]
+        },
+        {
+          "id": "P022-D06",
+          "status": "PARTIAL",
+          "issue": "RSR/FPR coil driver polarity, suppression, current, contact resistance, dynamic timing and fitted part numbers",
+          "requirement": "Verify against in-scope original evidence, preserve conflicts and block runtime use until separately approved.",
+          "external_triggers": [
+            "SERVICE_SPEC",
+            "BENCH",
+            "VEHICLE"
+          ]
+        },
+        {
+          "id": "P022-D07",
+          "status": "PARTIAL",
+          "issue": "Fan pressure/ECU shared command path, actual state, protection and current",
+          "requirement": "Verify against in-scope original evidence, preserve conflicts and block runtime use until separately approved.",
+          "external_triggers": [
+            "BENCH",
+            "VEHICLE"
+          ]
+        },
+        {
+          "id": "P022-D08",
+          "status": "PARTIAL",
+          "issue": "LH/EZK signal semantics and instrument/offpage endpoints; no protocol inferred",
+          "requirement": "Verify against in-scope original evidence, preserve conflicts and block runtime use until separately approved.",
+          "external_triggers": [
+            "SERVICE_SPEC",
+            "BENCH"
+          ]
+        }
+      ],
+      "capture_gap": "Source-local circuit groups exist; independent conductor/branch/terminal enumeration and completeness proof not established. S50/S60 remain separate; do not equate existence or reread with capture closure.",
+      "raw_capture_status": false,
+      "raw_audit_status": false
+    },
+    {
+      "printed_page": 24,
+      "pdf_page": 26,
+      "source_revision": "TP3904202-P024-R8",
+      "source_blob": "0da0e0703b0d2cd74b607e488b4fdd844ad6a229",
+      "kind": "schematic",
+      "units": [
+        {
+          "id": "T01",
+          "trace_count": 6
+        },
+        {
+          "id": "T02",
+          "trace_count": 7
+        },
+        {
+          "id": "T03",
+          "trace_count": 11
+        },
+        {
+          "id": "T04",
+          "trace_count": 9
+        },
+        {
+          "id": "T05",
+          "trace_count": 8
+        },
+        {
+          "id": "T06",
+          "trace_count": 5
+        },
+        {
+          "id": "T07",
+          "trace_count": 4
+        },
+        {
+          "id": "T08",
+          "trace_count": 6
+        },
+        {
+          "id": "T09",
+          "trace_count": 8
+        }
+      ],
+      "existing_targeted_evidence": [
+        {
+          "batch": "S00-B04",
+          "path": "post_audit/s00_turbo_capture_review.json",
+          "blob": "b71dd0510b36ff8fbfaf41b0dfd8a187b2ce6beb"
+        }
+      ],
+      "known_unresolved": [
+        "Exact 2/13 DIN labels and physical timing/coil suppression",
+        "7/47 ground terminal number; 20/15 internal resistor values/terminal geometry",
+        "C300 dashed BN vs GN branch, sensor-side variant; C105/C123 closure states",
+        "Independent segment-to-pixel coverage and canonical netlist not complete",
+        "Installed equipment, safe measurement and all runtime use unapproved"
+      ],
+      "origin_ledger_items": [
+        {
+          "id": "P024-D01",
+          "status": "PARTIAL",
+          "issue": "Independent full segment inventory and canonical turbo executable edge model",
+          "requirement": "Keep turbo and NA profiles separate; validate quantitative/physical claims independently.",
+          "external_triggers": [
+            "FINAL_TOPOLOGY"
+          ]
+        },
+        {
+          "id": "P024-D02",
+          "status": "PARTIAL",
+          "issue": "2/13 six terminal labels, internal contact states, coil suppression and timing",
+          "requirement": "Keep turbo and NA profiles separate; validate quantitative/physical claims independently.",
+          "external_triggers": [
+            "SERVICE_SPEC",
+            "BENCH",
+            "VEHICLE"
+          ]
+        },
+        {
+          "id": "P024-D03",
+          "status": "PARTIAL",
+          "issue": "Turbo RSR pin2 via C2:33 and 20/15 resistor assembly pin mapping, values, currents",
+          "requirement": "Keep turbo and NA profiles separate; validate quantitative/physical claims independently.",
+          "external_triggers": [
+            "SERVICE_SPEC",
+            "BENCH"
+          ]
+        },
+        {
+          "id": "P024-D04",
+          "status": "OPEN",
+          "issue": "Turbo 7/47 heater/resistor exact pin labels and specification",
+          "requirement": "Keep turbo and NA profiles separate; validate quantitative/physical claims independently.",
+          "external_triggers": [
+            "SERVICE_SPEC",
+            "BENCH"
+          ]
+        },
+        {
+          "id": "P024-D05",
+          "status": "OPEN",
+          "issue": "Turbo C300 dashed BN/GN branch, C105/C123 closure state and fuse11 physical terminals",
+          "requirement": "Keep turbo and NA profiles separate; validate quantitative/physical claims independently.",
+          "external_triggers": [
+            "SERVICE_SPEC",
+            "BENCH"
+          ]
+        },
+        {
+          "id": "P024-D06",
+          "status": "PARTIAL",
+          "issue": "B230GT MAF6 and high-output accessory TPS/C55:3 variant fitment",
+          "requirement": "Keep turbo and NA profiles separate; validate quantitative/physical claims independently.",
+          "external_triggers": [
+            "SERVICE_SPEC",
+            "VEHICLE"
+          ]
+        }
+      ],
+      "capture_gap": "Source-local circuit groups exist; independent conductor/branch/terminal enumeration and completeness proof not established. S50/S60 remain separate; do not equate existence or reread with capture closure.",
+      "raw_capture_status": false,
+      "raw_audit_status": false
+    },
+    {
+      "printed_page": 34,
+      "pdf_page": 36,
+      "source_revision": "TP3904202-P034-R6",
+      "source_blob": "44576cbace87ba3a7fbfafd723e1f78146917074",
+      "kind": "schematic",
+      "units": [
+        {
+          "id": "EZ01",
+          "trace_count": 4
+        },
+        {
+          "id": "EZ02",
+          "trace_count": 8
+        },
+        {
+          "id": "EZ03",
+          "trace_count": 4
+        },
+        {
+          "id": "EZ04",
+          "trace_count": 4
+        },
+        {
+          "id": "EZ05",
+          "trace_count": 4
+        },
+        {
+          "id": "EZ06",
+          "trace_count": 3
+        },
+        {
+          "id": "EZ07",
+          "trace_count": 3
+        },
+        {
+          "id": "EZ08",
+          "trace_count": 4
+        },
+        {
+          "id": "EZ09",
+          "trace_count": 4
+        },
+        {
+          "id": "EZ10",
+          "trace_count": 4
+        },
+        {
+          "id": "EZ11",
+          "trace_count": 3
+        }
+      ],
+      "existing_targeted_evidence": [
+        {
+          "batch": "S00-B03",
+          "path": "post_audit/s00_core_capture_review.json",
+          "blob": "76fc6ffbe067f5f0a9a30ea53949ca686da48e1e"
+        }
+      ],
+      "known_unresolved": [
+        "Independent segment-by-segment completeness; fuse socket port/bridge exact mapping.",
+        "Actual CPS sensor type and detailed electrical specification, polarity, shielding termination and unpowered loading.",
+        "Amplifier physical housing cavity count, pin6/7 function if present, shielding/ground impedance, coil primary transient magnitude and safe acquisition.",
+        "Signal semantics of EZK3/4/8/17 and LH counterpart, frequency/direction under conditions, protocol.",
+        "Actual fitted hardware and all bench/vehicle validation."
+      ],
+      "origin_ledger_items": [
+        {
+          "id": "P034-D01",
+          "status": "PARTIAL",
+          "issue": "CPS 7/25 C156:1 R→EZK10, :2 BL→EZK23, :3 SB→EZK11; physical polarity, sensor type, waveform, shield and input-loading limits",
+          "requirement": "Use variant-specific source and independent physical evidence; no runtime or live connection approval.",
+          "external_triggers": [
+            "SERVICE_SPEC",
+            "BENCH",
+            "VEHICLE"
+          ]
+        },
+        {
+          "id": "P034-D02",
+          "status": "PARTIAL",
+          "issue": "4/15 amplifier terminals 1/2/3/4/5, shield vs power ground, physical cavity count, pin6/7 if present and electrical thresholds",
+          "requirement": "Use variant-specific source and independent physical evidence; no runtime or live connection approval.",
+          "external_triggers": [
+            "SERVICE_SPEC",
+            "BENCH",
+            "VEHICLE"
+          ]
+        },
+        {
+          "id": "P034-D03",
+          "status": "PARTIAL",
+          "issue": "Coil 20/1 terminals15 and1, primary transient, tach 5/1A:6 and safe measurement front end",
+          "requirement": "Use variant-specific source and independent physical evidence; no runtime or live connection approval.",
+          "external_triggers": [
+            "SERVICE_SPEC",
+            "BENCH"
+          ]
+        },
+        {
+          "id": "P034-D04",
+          "status": "PARTIAL",
+          "issue": "Knock sensor 7/24 and EZK12/13 internal return, shield termination and actual sensitivity",
+          "requirement": "Use variant-specific source and independent physical evidence; no runtime or live connection approval.",
+          "external_triggers": [
+            "SERVICE_SPEC",
+            "BENCH"
+          ]
+        },
+        {
+          "id": "P034-D05",
+          "status": "PARTIAL",
+          "issue": "EZK3/4/8/17 and LH22/28/25/1 signal semantics, direction, timing and amplitude",
+          "requirement": "Use variant-specific source and independent physical evidence; no runtime or live connection approval.",
+          "external_triggers": [
+            "SERVICE_SPEC",
+            "BENCH"
+          ]
+        },
+        {
+          "id": "P034-D06",
+          "status": "PARTIAL",
+          "issue": "EZK5 permanent and EZK6 switched supply fuse ports, C2:9 alternatives, physical continuity and thresholds",
+          "requirement": "Use variant-specific source and independent physical evidence; no runtime or live connection approval.",
+          "external_triggers": [
+            "BENCH",
+            "VEHICLE"
+          ]
+        },
+        {
+          "id": "P034-D07",
+          "status": "PARTIAL",
+          "issue": "Separate ground nodes 31/32,31/33, sensor returns and amplifier shield; impedance and unpowered behavior",
+          "requirement": "Use variant-specific source and independent physical evidence; no runtime or live connection approval.",
+          "external_triggers": [
+            "BENCH",
+            "VEHICLE"
+          ]
+        },
+        {
+          "id": "P034-D08",
+          "status": "OPEN",
+          "issue": "Independent full source segment coverage and canonical NA EZK graph",
+          "requirement": "Use variant-specific source and independent physical evidence; no runtime or live connection approval.",
+          "external_triggers": [
+            "FINAL_TOPOLOGY"
+          ]
+        }
+      ],
+      "capture_gap": "Source-local circuit groups exist; independent conductor/branch/terminal enumeration and completeness proof not established. S50/S60 remain separate; do not equate existence or reread with capture closure.",
+      "raw_capture_status": false,
+      "raw_audit_status": false
+    },
+    {
+      "printed_page": 36,
+      "pdf_page": 38,
+      "source_revision": "TP3904202-P036-R3",
+      "source_blob": "08e9fbf2c7fcd6d44ade6874b296316ff2c671fa",
+      "kind": "schematic",
+      "units": [
+        {
+          "id": "Z01",
+          "trace_count": 7
+        },
+        {
+          "id": "Z02",
+          "trace_count": 8
+        },
+        {
+          "id": "Z03",
+          "trace_count": 7
+        },
+        {
+          "id": "Z04",
+          "trace_count": 6
+        },
+        {
+          "id": "Z05",
+          "trace_count": 4
+        },
+        {
+          "id": "Z06",
+          "trace_count": 4
+        },
+        {
+          "id": "Z07",
+          "trace_count": 4
+        },
+        {
+          "id": "Z08",
+          "trace_count": 3
+        },
+        {
+          "id": "Z09",
+          "trace_count": 4
+        },
+        {
+          "id": "Z10",
+          "trace_count": 4
+        },
+        {
+          "id": "Z11",
+          "trace_count": 4
+        }
+      ],
+      "existing_targeted_evidence": [
+        {
+          "batch": "S00-B04",
+          "path": "post_audit/s00_turbo_capture_review.json",
+          "blob": "b71dd0510b36ff8fbfaf41b0dfd8a187b2ce6beb"
+        }
+      ],
+      "known_unresolved": [
+        "Independent exhaustive segment-to-image audit; actual fitted connector orientation.",
+        "Fuse contact numbering and physical relay ratings, timing and pin verification.",
+        "CPS and knock waveform, shield and loading specifications; coil primary transient and amplifier command limits.",
+        "EGR fitment, 5/1:A exact terminal, 2/13 external circuits p24 cross-reference not duplicated in p36."
+      ],
+      "origin_ledger_items": [
+        {
+          "id": "P036-D01",
+          "status": "OPEN",
+          "issue": "Independent exhaustive turbo EZK segment inventory and executable canonical graph",
+          "requirement": "Use variant-specific original diagrams, independent electrical/physical evidence and no runtime hookup approval.",
+          "external_triggers": [
+            "FINAL_TOPOLOGY"
+          ]
+        },
+        {
+          "id": "P036-D02",
+          "status": "OPEN",
+          "issue": "Turbo RSR/2/13/coil15 and 20/15 simultaneous supply loss discrimination; actual physical thresholds and timing",
+          "requirement": "Use variant-specific original diagrams, independent electrical/physical evidence and no runtime hookup approval.",
+          "external_triggers": [
+            "SERVICE_SPEC",
+            "BENCH",
+            "VEHICLE"
+          ]
+        },
+        {
+          "id": "P036-D03",
+          "status": "PARTIAL",
+          "issue": "Turbo EZK5 C2:32 vs NA C2:9, F1 printed ports, actual supply and ground measurement",
+          "requirement": "Use variant-specific original diagrams, independent electrical/physical evidence and no runtime hookup approval.",
+          "external_triggers": [
+            "BENCH",
+            "VEHICLE"
+          ]
+        },
+        {
+          "id": "P036-D04",
+          "status": "OPEN",
+          "issue": "Turbo tach branch p36 raw 5/1:A no terminal numeral; dedicated cluster circuit required",
+          "requirement": "Use variant-specific original diagrams, independent electrical/physical evidence and no runtime hookup approval.",
+          "external_triggers": [
+            "BENCH"
+          ]
+        },
+        {
+          "id": "P036-D05",
+          "status": "OPEN",
+          "issue": "Turbo EGR dashed option exact market fitment and C132:3 physical route",
+          "requirement": "Use variant-specific original diagrams, independent electrical/physical evidence and no runtime hookup approval.",
+          "external_triggers": [
+            "VEHICLE",
+            "SERVICE_SPEC"
+          ]
+        }
+      ],
+      "capture_gap": "Source-local circuit groups exist; independent conductor/branch/terminal enumeration and completeness proof not established. S50/S60 remain separate; do not equate existence or reread with capture closure.",
+      "raw_capture_status": false,
+      "raw_audit_status": false
+    },
+    {
+      "printed_page": 46,
+      "pdf_page": 48,
+      "source_revision": "TP3904202-P046-R88",
+      "source_blob": "261f0d04e822c2090413c7f444a297283f250255",
+      "kind": "schematic",
+      "units": [
+        {
+          "id": "L01",
+          "trace_count": 6
+        },
+        {
+          "id": "L02",
+          "trace_count": 3
+        },
+        {
+          "id": "L03",
+          "trace_count": 5
+        },
+        {
+          "id": "L04",
+          "trace_count": 4
+        },
+        {
+          "id": "L05",
+          "trace_count": 5
+        },
+        {
+          "id": "L06",
+          "trace_count": 5
+        },
+        {
+          "id": "L07",
+          "trace_count": 3
+        },
+        {
+          "id": "L08",
+          "trace_count": 6
+        }
+      ],
+      "existing_targeted_evidence": [
+        {
+          "batch": "S00-B05",
+          "path": "post_audit/s00_headlamp_capture_review.json",
+          "blob": "92859ac91939f67a260af5d2081f45e61ca50df7"
+        }
+      ],
+      "known_unresolved": [
+        "Independent segment-to-pixel coverage including compact fuse17/18 and indicator branch; exact F25 orientation and 3/2/3/5 contact matrices.",
+        "Actual relay/lamps ratings, current, voltage drop, bulb monitor sensitivity and installed market variant.",
+        "No physical common return impedance inferred for pressure switches and lighting. No runtime or vehicle approval."
+      ],
+      "origin_ledger_items": [
+        {
+          "id": "P046-D01",
+          "status": "PARTIAL",
+          "issue": "3/2 and 3/5 exact switch state matrix, 16/1:6 and 3/2:5 interconnect, market-specific F25/15I route",
+          "requirement": "Use dedicated original diagrams and independent physical/electrical evidence; no runtime or connection approval.",
+          "external_triggers": [
+            "SERVICE_SPEC",
+            "BENCH",
+            "VEHICLE"
+          ]
+        },
+        {
+          "id": "P046-D02",
+          "status": "PARTIAL",
+          "issue": "High beam F17/18 compact junction, F17 terminal labels and indicator10/85 fused vs feed side; independent pixel trace",
+          "requirement": "Use dedicated original diagrams and independent physical/electrical evidence; no runtime or connection approval.",
+          "external_triggers": [
+            "FINAL_TOPOLOGY"
+          ]
+        },
+        {
+          "id": "P046-D03",
+          "status": "CONFLICT",
+          "issue": "2/37 and 2/50 relay contact/coil rating and timing, actual 87a unused cavity not inferred",
+          "requirement": "Use dedicated original diagrams and independent physical/electrical evidence; no runtime or connection approval.",
+          "external_triggers": [
+            "SERVICE_SPEC",
+            "BENCH"
+          ]
+        },
+        {
+          "id": "P046-D04",
+          "status": "PARTIAL",
+          "issue": "7/75 low-beam sensing winding topology and threshold, fuse/lamps ratings and actual current",
+          "requirement": "Use dedicated original diagrams and independent physical/electrical evidence; no runtime or connection approval.",
+          "external_triggers": [
+            "SERVICE_SPEC",
+            "BENCH"
+          ]
+        },
+        {
+          "id": "P046-D05",
+          "status": "CONFLICT",
+          "issue": "Front and central ground allocation vs shared-conductor impedance and correlated lighting/fan/pump disturbance",
+          "requirement": "Use dedicated original diagrams and independent physical/electrical evidence; no runtime or connection approval.",
+          "external_triggers": [
+            "BENCH",
+            "VEHICLE"
+          ]
+        },
+        {
+          "id": "P046-D06",
+          "status": "OPEN",
+          "issue": "Independent complete visual segment coverage and canonical lighting graph",
+          "requirement": "Use dedicated original diagrams and independent physical/electrical evidence; no runtime or connection approval.",
+          "external_triggers": [
+            "FINAL_TOPOLOGY"
+          ]
+        }
+      ],
+      "capture_gap": "Source-local circuit groups exist; independent conductor/branch/terminal enumeration and completeness proof not established. S50/S60 remain separate; do not equate existence or reread with capture closure.",
+      "raw_capture_status": false,
+      "raw_audit_status": false
+    },
+    {
+      "printed_page": 48,
+      "pdf_page": 50,
+      "source_revision": "TP3904202-P048-R13",
+      "source_blob": "89a843d76f19652158177927c154939e9f54d940",
+      "kind": "schematic",
+      "units": [
+        {
+          "id": "N48-01",
+          "trace_count": 6
+        },
+        {
+          "id": "N48-02",
+          "trace_count": 4
+        },
+        {
+          "id": "N48-03",
+          "trace_count": 7
+        },
+        {
+          "id": "N48-04",
+          "trace_count": 8
+        },
+        {
+          "id": "N48-05",
+          "trace_count": 5
+        },
+        {
+          "id": "N48-06",
+          "trace_count": 3
+        },
+        {
+          "id": "N48-07",
+          "trace_count": 6
+        }
+      ],
+      "existing_targeted_evidence": [
+        {
+          "batch": "S00-B05",
+          "path": "post_audit/s00_headlamp_capture_review.json",
+          "blob": "92859ac91939f67a260af5d2081f45e61ca50df7"
+        }
+      ],
+      "known_unresolved": [
+        "Market fitment of target Korean B230FB; do not infer from engine profile.",
+        "Independent full segment and exact internal 3/2,3/5 and16/1:6 state matrix; conditions outside explicit caption not established.",
+        "F17 terminal 2/3 exact socket alias and physical continuity, F25 actual fitted fuse rating, bulb and relay current/rating, thresholds and loaded voltage drops."
+      ],
+      "origin_ledger_items": [
+        {
+          "id": "P048-D01",
+          "status": "PARTIAL",
+          "issue": "Regional F25:1 same 15I/switch1 node; F25:2 GR-R switch2 automatic low beam; actual market selection and fuse rating",
+          "requirement": "Keep regional scope separate; verify original source and actual fitted hardware before runtime use.",
+          "external_triggers": [
+            "SERVICE_SPEC",
+            "VEHICLE"
+          ]
+        },
+        {
+          "id": "P048-D02",
+          "status": "PARTIAL",
+          "issue": "Exact 3/2 and 3/5 contact matrices outside explicitly described ignition II/light switch0 condition; 16/1:6 internal path",
+          "requirement": "Keep regional scope separate; verify original source and actual fitted hardware before runtime use.",
+          "external_triggers": [
+            "SERVICE_SPEC",
+            "BENCH"
+          ]
+        },
+        {
+          "id": "P048-D03",
+          "status": "PARTIAL",
+          "issue": "F17 lower-side indicator branch established in p46/48 drawings; physical socket alias2/3 and loaded continuity remain unverified",
+          "requirement": "Keep regional scope separate; verify original source and actual fitted hardware before runtime use.",
+          "external_triggers": [
+            "BENCH",
+            "VEHICLE"
+          ]
+        },
+        {
+          "id": "P048-D04",
+          "status": "OPEN",
+          "issue": "Independent exhaustive segment coverage, regional lamp/relay/monitor ratings and fitted ground geometry",
+          "requirement": "Keep regional scope separate; verify original source and actual fitted hardware before runtime use.",
+          "external_triggers": [
+            "FINAL_TOPOLOGY",
+            "BENCH"
+          ]
+        }
+      ],
+      "capture_gap": "Source-local circuit groups exist; independent conductor/branch/terminal enumeration and completeness proof not established. S50/S60 remain separate; do not equate existence or reread with capture closure.",
+      "raw_capture_status": false,
+      "raw_audit_status": false
+    },
+    {
+      "printed_page": 50,
+      "pdf_page": 52,
+      "source_revision": "TP3904202-P050-R4",
+      "source_blob": "c62ef167d3a26f61a8ca3bfdd94bf0027fb55f97",
+      "kind": "schematic",
+      "units": [
+        {
+          "id": "GB01",
+          "trace_count": 8
+        },
+        {
+          "id": "GB02",
+          "trace_count": 4
+        },
+        {
+          "id": "GB03",
+          "trace_count": 5
+        },
+        {
+          "id": "GB04",
+          "trace_count": 4
+        },
+        {
+          "id": "GB05",
+          "trace_count": 5
+        },
+        {
+          "id": "GB06",
+          "trace_count": 6
+        },
+        {
+          "id": "GB07",
+          "trace_count": 3
+        },
+        {
+          "id": "GB08",
+          "trace_count": 6
+        }
+      ],
+      "existing_targeted_evidence": [
+        {
+          "batch": "S00-B06",
+          "path": "post_audit/s00_regional_headlamp_review.json",
+          "blob": "4e15241890b6917b695150ed031088e714cc65f8"
+        }
+      ],
+      "known_unresolved": [
+        "Actual UK market fuse25 role or fitment, not established from physical location label; Korean target selection unverified.",
+        "Exact switch internal contact matrix, relay ratings/timing, lamp current, 7/75 sensing threshold and physical fuse socket orientation.",
+        "Independent complete segment coverage and measured continuity/voltage drop; no runtime approval."
+      ],
+      "origin_ledger_items": [
+        {
+          "id": "P050-D01",
+          "status": "PARTIAL",
+          "issue": "UK 3/2:4→2/37:86 and stalk56b→7/75 direct; full internal contact matrix and actual market fitment",
+          "requirement": "Keep UK profile separate; verify independent source and physical evidence before runtime or vehicle use.",
+          "external_triggers": [
+            "SERVICE_SPEC",
+            "BENCH",
+            "VEHICLE"
+          ]
+        },
+        {
+          "id": "P050-D02",
+          "status": "PARTIAL",
+          "issue": "UK F17 printed lower conductor aliases 2 indicator,3 left lamp; actual socket orientation and continuity",
+          "requirement": "Keep UK profile separate; verify independent source and physical evidence before runtime or vehicle use.",
+          "external_triggers": [
+            "BENCH",
+            "VEHICLE"
+          ]
+        },
+        {
+          "id": "P050-D03",
+          "status": "OPEN",
+          "issue": "UK F25 not shown in schematic; p51 location label only; actual market fuse function and fitment",
+          "requirement": "Keep UK profile separate; verify independent source and physical evidence before runtime or vehicle use.",
+          "external_triggers": [
+            "SERVICE_SPEC",
+            "VEHICLE"
+          ]
+        },
+        {
+          "id": "P050-D04",
+          "status": "OPEN",
+          "issue": "Independent exhaustive UK wiring segment audit and electrical load specifications",
+          "requirement": "Keep UK profile separate; verify independent source and physical evidence before runtime or vehicle use.",
+          "external_triggers": [
+            "FINAL_TOPOLOGY",
+            "BENCH"
+          ]
+        }
+      ],
+      "capture_gap": "Source-local circuit groups exist; independent conductor/branch/terminal enumeration and completeness proof not established. S50/S60 remain separate; do not equate existence or reread with capture closure.",
+      "raw_capture_status": false,
+      "raw_audit_status": false
+    },
+    {
+      "printed_page": 52,
+      "pdf_page": 54,
+      "source_revision": "TP3904202-P052-R2",
+      "source_blob": "408d95e859e07c2b61fcf9668fd33cfbb639549b",
+      "kind": "schematic",
+      "units": [
+        {
+          "id": "DD01",
+          "trace_count": 5
+        },
+        {
+          "id": "DD02",
+          "trace_count": 3
+        },
+        {
+          "id": "DD03",
+          "trace_count": 3
+        },
+        {
+          "id": "DD04",
+          "trace_count": 3
+        },
+        {
+          "id": "DD05",
+          "trace_count": 3
+        }
+      ],
+      "existing_targeted_evidence": [
+        {
+          "batch": "S00-B06",
+          "path": "post_audit/s00_regional_headlamp_review.json",
+          "blob": "4e15241890b6917b695150ed031088e714cc65f8"
+        }
+      ],
+      "known_unresolved": [
+        "UK market DIM-DIP fitment and coexistence with p50; target Korea fitment unverified.",
+        "Full contact matrix, regulator part number, circuit, output duty/voltage/current, reverse-feed behavior and safe measurement.",
+        "Physical fuse/connector orientation, continuity, impedance and independent exhaustive segment audit."
+      ],
+      "origin_ledger_items": [
+        {
+          "id": "P052-D01",
+          "status": "PARTIAL",
+          "issue": "UK DIM-DIP 2/3 regulator actual fitment, coexistence with p50 full UK beam and 3/2 terminal4 color/endpoint distinction",
+          "requirement": "Confirm installed market profile and exact switch/harness revision; preserve p50/p52 separate views, no net merge.",
+          "external_triggers": [
+            "VEHICLE",
+            "PART_NUMBER"
+          ]
+        },
+        {
+          "id": "P052-D02",
+          "status": "OPEN",
+          "issue": "2/3 regulator internal topology, activation thresholds, output intensity/voltage/current/duty, reverse feed and transient behavior",
+          "requirement": "Only activation row 15=1,56=0 documented; no numeric electrical assumptions, no active stimulation.",
+          "external_triggers": [
+            "BENCH",
+            "VEHICLE",
+            "DATASHEET"
+          ]
+        },
+        {
+          "id": "P052-D03",
+          "status": "OPEN",
+          "issue": "Independent exhaustive p52 segment audit and regulator/monitor/fuse/ground physical measurements",
+          "requirement": "Independent segment-to-image check, safe measurement design, measured ground and current; no runtime approval.",
+          "external_triggers": [
+            "FINAL_TOPOLOGY",
+            "BENCH",
+            "VEHICLE"
+          ]
+        }
+      ],
+      "capture_gap": "Source-local circuit groups exist; independent conductor/branch/terminal enumeration and completeness proof not established. S50/S60 remain separate; do not equate existence or reread with capture closure.",
+      "raw_capture_status": false,
+      "raw_audit_status": false
+    },
+    {
+      "printed_page": 53,
+      "pdf_page": 55,
+      "source_revision": "TP3904202-P053-R0",
+      "source_blob": "dd550c30ba9b6e0aad8b1a04a75e867443a73e10",
+      "kind": "physical_illustration",
+      "units": [
+        {
+          "panel": 0,
+          "descriptor": "15/1"
+        },
+        {
+          "panel": 1,
+          "descriptor": "C3"
+        },
+        {
+          "panel": 2,
+          "descriptor": "2/3"
+        },
+        {
+          "panel": 3,
+          "descriptor": "10/66 and 31/1"
+        },
+        {
+          "panel": 4,
+          "descriptor": "3/2"
+        },
+        {
+          "panel": 5,
+          "descriptor": "31/10"
+        },
+        {
+          "panel": 6,
+          "descriptor": "10/70 and 31/2"
+        },
+        {
+          "panel": 7,
+          "descriptor": "C2"
+        },
+        {
+          "panel": 8,
+          "descriptor": "7/75 and distribution"
+        },
+        {
+          "panel": 9,
+          "descriptor": "3/5"
+        },
+        {
+          "panel": 10,
+          "descriptor": "3/1"
+        },
+        {
+          "panel": 11,
+          "descriptor": "vehicle"
+        }
+      ],
+      "existing_targeted_evidence": [
+        {
+          "batch": "S00-B06",
+          "path": "post_audit/s00_regional_headlamp_review.json",
+          "blob": "4e15241890b6917b695150ed031088e714cc65f8"
+        }
+      ],
+      "known_unresolved": [
+        "Exact fitted part numbers, connector viewing direction, terminal continuity, UK DIM-DIP option selection and target market.",
+        "Independent visual coverage and regulator rating/operating behavior."
+      ],
+      "origin_ledger_items": [
+        {
+          "id": "P053-D01",
+          "status": "OPEN",
+          "issue": "DIM-DIP regulator and switch physical connector orientation, actual cavity population, part numbers and routing",
+          "requirement": "Physical diagrams only; verify actual fitment and continuity.",
+          "external_triggers": [
+            "VEHICLE",
+            "PART_NUMBER"
+          ]
+        }
+      ],
+      "capture_gap": "Panel inventory exists; fitted orientation/part and complete independent panel/lead-label coverage not proven. No blank-page finding; retain raw false flag.",
+      "raw_capture_status": false,
+      "raw_audit_status": false
+    },
+    {
+      "printed_page": 54,
+      "pdf_page": 56,
+      "source_revision": "TP3904202-P054-R4",
+      "source_blob": "c2683f6622e5f716eea09d73e2b68a76a0641ba5",
+      "kind": "schematic",
+      "units": [
+        {
+          "id": "US01",
+          "trace_count": 8
+        },
+        {
+          "id": "US02",
+          "trace_count": 4
+        },
+        {
+          "id": "US03",
+          "trace_count": 5
+        },
+        {
+          "id": "US04",
+          "trace_count": 4
+        },
+        {
+          "id": "US05",
+          "trace_count": 6
+        },
+        {
+          "id": "US06",
+          "trace_count": 3
+        },
+        {
+          "id": "US07",
+          "trace_count": 5
+        }
+      ],
+      "existing_targeted_evidence": [
+        {
+          "batch": "S00-B06",
+          "path": "post_audit/s00_regional_headlamp_review.json",
+          "blob": "4e15241890b6917b695150ed031088e714cc65f8"
+        }
+      ],
+      "known_unresolved": [
+        "Actual installed market and connector fitment, exact 3/2 and 3/5 matrices, 16/1:6 and 3/2:5 physical paths.",
+        "Stalk direct-load rating and heating, relay/monitor thresholds and timing, fuse values, independent exhaustive segment audit.",
+        "No electrical threshold or vehicle connection approval."
+      ],
+      "origin_ledger_items": [
+        {
+          "id": "P054-D01",
+          "status": "PARTIAL",
+          "issue": "USA direct 56a BL-W high-beam load feed vs European 2/50 coil command; actual market/stalk rating and installed profile",
+          "requirement": "Never merge direct load feed and coil command; verify actual current, contact rating and temperature/voltage drop.",
+          "external_triggers": [
+            "VEHICLE",
+            "DATASHEET",
+            "BENCH"
+          ]
+        },
+        {
+          "id": "P054-D02",
+          "status": "PARTIAL",
+          "issue": "USA 3/2:5 and 16/1:6 bridge/reference physical continuity and full switch contact matrix",
+          "requirement": "Verify actual internal/external contacts and fitted market; no inferred empty cavity.",
+          "external_triggers": [
+            "VEHICLE",
+            "BENCH"
+          ]
+        },
+        {
+          "id": "P054-D03",
+          "status": "PARTIAL",
+          "issue": "USA lamp three-terminal ground3 vs European ground4, F17 socket taps, monitor thresholds and independent segment audit",
+          "requirement": "Separate connector profiles; independently verify all segments and physical measurements before runtime.",
+          "external_triggers": [
+            "FINAL_TOPOLOGY",
+            "BENCH",
+            "VEHICLE"
+          ]
+        }
+      ],
+      "capture_gap": "Source-local circuit groups exist; independent conductor/branch/terminal enumeration and completeness proof not established. S50/S60 remain separate; do not equate existence or reread with capture closure.",
+      "raw_capture_status": false,
+      "raw_audit_status": false
+    },
+    {
+      "printed_page": 55,
+      "pdf_page": 57,
+      "source_revision": "TP3904202-P055-R1",
+      "source_blob": "d21f47f80e5ccccdf53338552621b708a470bde0",
+      "kind": "physical_illustration",
+      "units": [
+        {
+          "panel": 0,
+          "descriptor": "10/64,10/66 and 31/1"
+        },
+        {
+          "panel": 1,
+          "descriptor": "C3"
+        },
+        {
+          "panel": 2,
+          "descriptor": "31/10"
+        },
+        {
+          "panel": 3,
+          "descriptor": "distribution"
+        },
+        {
+          "panel": 4,
+          "descriptor": "10/68,10/70 and 31/2"
+        },
+        {
+          "panel": 5,
+          "descriptor": "3/1"
+        },
+        {
+          "panel": 6,
+          "descriptor": "3/5"
+        },
+        {
+          "panel": 7,
+          "descriptor": "3/2"
+        },
+        {
+          "panel": 8,
+          "descriptor": "5/1"
+        },
+        {
+          "panel": 9,
+          "descriptor": "C2"
+        },
+        {
+          "panel": 10,
+          "descriptor": "vehicle"
+        }
+      ],
+      "existing_targeted_evidence": [
+        {
+          "batch": "S00-B06",
+          "path": "post_audit/s00_regional_headlamp_review.json",
+          "blob": "4e15241890b6917b695150ed031088e714cc65f8"
+        }
+      ],
+      "known_unresolved": [
+        "Installed hardware, connector orientation, continuity, part numbers, ratings and actual market profile."
+      ],
+      "origin_ledger_items": [
+        {
+          "id": "P055-D01",
+          "status": "OPEN",
+          "issue": "USA fitted lamp, stalk and relay part numbers, physical connector viewing side and harness routing",
+          "requirement": "Illustrations are not actual cavity population, fitment or continuity proof.",
+          "external_triggers": [
+            "VEHICLE",
+            "PART_NUMBER"
+          ]
+        }
+      ],
+      "capture_gap": "Panel inventory exists; fitted orientation/part and complete independent panel/lead-label coverage not proven. No blank-page finding; retain raw false flag.",
+      "raw_capture_status": false,
+      "raw_audit_status": false
+    },
+    {
+      "printed_page": 56,
+      "pdf_page": 58,
+      "source_revision": "TP3904202-P056-R7",
+      "source_blob": "dc2ff83e94735680b910bc8c2151b7c9e8c5c026",
+      "kind": "schematic",
+      "units": [
+        {
+          "id": "CA01",
+          "trace_count": 8
+        },
+        {
+          "id": "CA02",
+          "trace_count": 6
+        },
+        {
+          "id": "CA03",
+          "trace_count": 5
+        },
+        {
+          "id": "CA04",
+          "trace_count": 4
+        },
+        {
+          "id": "CA05",
+          "trace_count": 6
+        },
+        {
+          "id": "CA06",
+          "trace_count": 3
+        },
+        {
+          "id": "CA07",
+          "trace_count": 5
+        }
+      ],
+      "existing_targeted_evidence": [
+        {
+          "batch": "S00-B06",
+          "path": "post_audit/s00_regional_headlamp_review.json",
+          "blob": "4e15241890b6917b695150ed031088e714cc65f8"
+        }
+      ],
+      "known_unresolved": [
+        "Actual Canadian and target market fitment, internal 3/2 and 3/5 state matrix, 16/1:6 bridge and switch5 physical continuity.",
+        "Stalk load current, rating, voltage drop, monitor threshold, fuse ratings, transient safety, independent exhaustive visual coverage.",
+        "No runtime or vehicle connection approval."
+      ],
+      "origin_ledger_items": [
+        {
+          "id": "P056-D01",
+          "status": "OPEN",
+          "issue": "Canadian automatic low-beam ignition II state, 3/2:5 double Y-W and exact internal switch contact matrix; installed market",
+          "requirement": "Separate Canada from USA, Nordic F25 and UK DIM-DIP; verify full contact matrix and continuity; no fuse removal inference.",
+          "external_triggers": [
+            "VEHICLE",
+            "BENCH",
+            "DATASHEET"
+          ]
+        },
+        {
+          "id": "P056-D02",
+          "status": "PARTIAL",
+          "issue": "Canada direct high-beam load path, 2/37 coil state during automatic low beam, stalk rating, fuse/monitor electrical behavior",
+          "requirement": "Do not infer relay energized solely from lamp state; actual current/ratings, timing, threshold and contact drop require evidence.",
+          "external_triggers": [
+            "BENCH",
+            "VEHICLE",
+            "DATASHEET"
+          ]
+        },
+        {
+          "id": "P056-D03",
+          "status": "OPEN",
+          "issue": "Independent complete Canadian segment audit and safe non-invasive input design; physical ground and socket mapping",
+          "requirement": "Independently verify diagram coverage, physical continuity and safe measurement; no runtime enable.",
+          "external_triggers": [
+            "FINAL_TOPOLOGY",
+            "BENCH",
+            "VEHICLE"
+          ]
+        }
+      ],
+      "capture_gap": "Source-local circuit groups exist; independent conductor/branch/terminal enumeration and completeness proof not established. S50/S60 remain separate; do not equate existence or reread with capture closure.",
+      "raw_capture_status": false,
+      "raw_audit_status": false
+    },
+    {
+      "printed_page": 57,
+      "pdf_page": 59,
+      "source_revision": "TP3904202-P057-R1",
+      "source_blob": "996f6314352a3bfda5cf2e818f61816c3aa750a6",
+      "kind": "physical_illustration",
+      "units": [
+        {
+          "panel": 0,
+          "descriptor": "10/64,10/66 and 31/1"
+        },
+        {
+          "panel": 1,
+          "descriptor": "C3"
+        },
+        {
+          "panel": 2,
+          "descriptor": "31/10"
+        },
+        {
+          "panel": 3,
+          "descriptor": "distribution"
+        },
+        {
+          "panel": 4,
+          "descriptor": "10/68,10/70 and 31/2"
+        },
+        {
+          "panel": 5,
+          "descriptor": "3/1"
+        },
+        {
+          "panel": 6,
+          "descriptor": "3/5"
+        },
+        {
+          "panel": 7,
+          "descriptor": "3/2"
+        },
+        {
+          "panel": 8,
+          "descriptor": "5/1"
+        },
+        {
+          "panel": 9,
+          "descriptor": "C2"
+        },
+        {
+          "panel": 10,
+          "descriptor": "vehicle"
+        }
+      ],
+      "existing_targeted_evidence": [
+        {
+          "batch": "S00-B06",
+          "path": "post_audit/s00_regional_headlamp_review.json",
+          "blob": "4e15241890b6917b695150ed031088e714cc65f8"
+        }
+      ],
+      "known_unresolved": [
+        "Actual hardware and orientation, continuity, load/current and Canadian target selection."
+      ],
+      "origin_ledger_items": [
+        {
+          "id": "P057-D01",
+          "status": "OPEN",
+          "issue": "Canada actual switch five labeled positions/six leads, housing orientation, part numbers and harness routing",
+          "requirement": "Do not equate physical illustration with actual cavity population or installed hardware.",
+          "external_triggers": [
+            "VEHICLE",
+            "PART_NUMBER"
+          ]
+        }
+      ],
+      "capture_gap": "Panel inventory exists; fitted orientation/part and complete independent panel/lead-label coverage not proven. No blank-page finding; retain raw false flag.",
+      "raw_capture_status": false,
+      "raw_audit_status": false
+    },
+    {
+      "printed_page": 58,
+      "pdf_page": 60,
+      "source_revision": "TP3904202-P058-R19",
+      "source_blob": "0de41253ef92ff558cb96eeacb4d47a4effe63df",
+      "kind": "schematic",
+      "units": [
+        {
+          "id": "BW01",
+          "trace_count": 5
+        },
+        {
+          "id": "BW02",
+          "trace_count": 5
+        },
+        {
+          "id": "BW03",
+          "trace_count": 6
+        },
+        {
+          "id": "BW04",
+          "trace_count": 6
+        },
+        {
+          "id": "BW05",
+          "trace_count": 7
+        },
+        {
+          "id": "BW06",
+          "trace_count": 4
+        }
+      ],
+      "existing_targeted_evidence": [
+        {
+          "batch": "S00-B07",
+          "path": "post_audit/s00_position_tail_capture_review.json",
+          "blob": "361ab6d3c0be7aa1acb0bb67d648b0636fc9ce6d"
+        }
+      ],
+      "known_unresolved": [
+        "2/37 coil label/physical socket conflict; actual diode/suppression polarity and part number.",
+        "3/59 internal circuit, command range and motor feedback/current/angle characteristics; exact fitted option and ground/splice geometry.",
+        "p76 resolves document illumination endpoints 5/1B:1,5/1A:5,11/21:2 and 3/59:2/4; F25 region/fitment and independent complete segment audit still pending."
+      ],
+      "origin_ledger_items": [
+        {
+          "id": "P058-D01",
+          "status": "CONFLICT",
+          "issue": "2/37 85/86 wire and cavity alias conflict: p58/59 vs p46/47 and other beam drawings",
+          "requirement": "Resolve by exact relay/socket part number and physical continuity, suppression/polarity documentation. Do not silently swap DIN labels or enable runtime.",
+          "external_triggers": [
+            "DATASHEET",
+            "VEHICLE",
+            "BENCH"
+          ]
+        },
+        {
+          "id": "P058-D02",
+          "status": "PARTIAL",
+          "issue": "6/38 and 6/39 motor supply/command, 3/59 internal circuit and dial electrical transfer, installed option",
+          "requirement": "Verify voltage/current/impedance/duty/feedback/angle behavior and actual option. No ECU actuation or guessed thresholds.",
+          "external_triggers": [
+            "VEHICLE",
+            "BENCH",
+            "DATASHEET"
+          ]
+        },
+        {
+          "id": "P058-D03",
+          "status": "PARTIAL",
+          "issue": "3/59 off-page 5/1B:1 BL, 5/1A:5 W, 11/21:2 W, F25 region and independent complete diagram audit",
+          "requirement": "Trace off-page references and compact fuse taps; verify independent segment inventory and safe input design.",
+          "external_triggers": [
+            "FINAL_TOPOLOGY",
+            "BENCH"
+          ]
+        }
+      ],
+      "capture_gap": "Source-local circuit groups exist; independent conductor/branch/terminal enumeration and completeness proof not established. S50/S60 remain separate; do not equate existence or reread with capture closure.",
+      "raw_capture_status": false,
+      "raw_audit_status": false
+    },
+    {
+      "printed_page": 59,
+      "pdf_page": 61,
+      "source_revision": "TP3904202-P059-R0",
+      "source_blob": "6550f0ee21a2fea8dbb2036174d10cd80b34a938",
+      "kind": "physical_illustration",
+      "units": [
+        {
+          "panel": 0,
+          "descriptor": "6/39 and 31/1"
+        },
+        {
+          "panel": 1,
+          "descriptor": "C3"
+        },
+        {
+          "panel": 2,
+          "descriptor": "distribution"
+        },
+        {
+          "panel": 3,
+          "descriptor": "31/10"
+        },
+        {
+          "panel": 4,
+          "descriptor": "6/38 and 31/2"
+        },
+        {
+          "panel": 5,
+          "descriptor": "C2"
+        },
+        {
+          "panel": 6,
+          "descriptor": "3/1"
+        },
+        {
+          "panel": 7,
+          "descriptor": "3/59"
+        },
+        {
+          "panel": 8,
+          "descriptor": "3/2"
+        },
+        {
+          "panel": 9,
+          "descriptor": "vehicle"
+        }
+      ],
+      "existing_targeted_evidence": [
+        {
+          "batch": "S00-B07",
+          "path": "post_audit/s00_position_tail_capture_review.json",
+          "blob": "361ab6d3c0be7aa1acb0bb67d648b0636fc9ce6d"
+        }
+      ],
+      "known_unresolved": [
+        "Actual option/part numbers, connector orientation, coil polarity/suppression and measurement; independent segment audit."
+      ],
+      "origin_ledger_items": [
+        {
+          "id": "P059-D01",
+          "status": "PARTIAL",
+          "issue": "Physical 3/59 and both adjustment motor connector orientation, part numbers, actual splice and target option",
+          "requirement": "Physical illustration is not actual installed hardware, pin view or connector continuity.",
+          "external_triggers": [
+            "VEHICLE",
+            "PART_NUMBER"
+          ]
+        }
+      ],
+      "capture_gap": "Panel inventory exists; fitted orientation/part and complete independent panel/lead-label coverage not proven. No blank-page finding; retain raw false flag.",
+      "raw_capture_status": false,
+      "raw_audit_status": false
+    },
+    {
+      "printed_page": 60,
+      "pdf_page": 62,
+      "source_revision": "TP3904202-P060-R16",
+      "source_blob": "7c06a88cefc2fcacbd6ccd6b66469294bd6e0a4c",
+      "kind": "schematic",
+      "units": [
+        {
+          "id": "PL01",
+          "trace_count": 8
+        },
+        {
+          "id": "PL02",
+          "trace_count": 6
+        },
+        {
+          "id": "PL03",
+          "trace_count": 7
+        },
+        {
+          "id": "PL04",
+          "trace_count": 4
+        },
+        {
+          "id": "PL05",
+          "trace_count": 4
+        },
+        {
+          "id": "PL06",
+          "trace_count": 6
+        },
+        {
+          "id": "PL07",
+          "trace_count": 2
+        },
+        {
+          "id": "PL08",
+          "trace_count": 4
+        }
+      ],
+      "existing_targeted_evidence": [
+        {
+          "batch": "S00-B07",
+          "path": "post_audit/s00_position_tail_capture_review.json",
+          "blob": "361ab6d3c0be7aa1acb0bb67d648b0636fc9ce6d"
+        }
+      ],
+      "known_unresolved": [
+        "Actual 2/37 socket continuity, coil alias conflict and installed part number; documentary pin3/pin5 discrepancy corrected.",
+        "Individual sedan lamp supply endpoint/cross-body path and physical R-W color discrepancy; C9/C139 exact branch path and F21/22 numbered taps.",
+        "F25 regional contact matrix, actual target option, load specifications, monitor electrical behavior and independent exhaustive segment verification."
+      ],
+      "origin_ledger_items": [
+        {
+          "id": "P060-D01",
+          "status": "CONFLICT",
+          "issue": "Sedan tail lamp supply color p60 R/BN-W versus p61 R-W lamp carrier labels; cross-body branches and exact carrier terminals",
+          "requirement": "Preserve raw schematic and physical colors, sedan/estate profiles and exact endpoint uncertainty; verify harness and lamp carrier continuity, no silent merge.",
+          "external_triggers": [
+            "VEHICLE",
+            "BENCH",
+            "PART_NUMBER"
+          ]
+        },
+        {
+          "id": "P060-D02",
+          "status": "PARTIAL",
+          "issue": "Parking lamp relay 2/37 pin3 and pin5 W paths versus p61 3/87 W,W raw entry",
+          "requirement": "Documentary pin3 double-W confirmed in enlarged p60/p62 and p61/p63 lists. Verify actual socket wires, physical continuity and installed part; do not infer vacant cavity5 or resolve coil polarity.",
+          "external_triggers": [
+            "VEHICLE",
+            "DATASHEET",
+            "BENCH"
+          ]
+        },
+        {
+          "id": "P060-D03",
+          "status": "PARTIAL",
+          "issue": "Tail winding 7/75 terminals12–15, F21/F22 numbered taps, left/right front and plate feed and D5 option",
+          "requirement": "Verify physical fuse taps, branch stubs, monitor threshold and exact optional D5 path; no guessed current or continuity.",
+          "external_triggers": [
+            "BENCH",
+            "VEHICLE",
+            "FINAL_TOPOLOGY"
+          ]
+        }
+      ],
+      "capture_gap": "Source-local circuit groups exist; independent conductor/branch/terminal enumeration and completeness proof not established. S50/S60 remain separate; do not equate existence or reread with capture closure.",
+      "raw_capture_status": false,
+      "raw_audit_status": false
+    },
+    {
+      "printed_page": 61,
+      "pdf_page": 63,
+      "source_revision": "TP3904202-P061-R8",
+      "source_blob": "1412333ff974c1ff5779d1e93812f63ca9e3a55f",
+      "kind": "physical_illustration",
+      "units": [
+        {
+          "panel": 0,
+          "descriptor": "10/11 and 31/2"
+        },
+        {
+          "panel": 1,
+          "descriptor": "10/12 and 31/1"
+        },
+        {
+          "panel": 2,
+          "descriptor": "distribution"
+        },
+        {
+          "panel": 3,
+          "descriptor": "C2"
+        },
+        {
+          "panel": 4,
+          "descriptor": "C3"
+        },
+        {
+          "panel": 5,
+          "descriptor": "C1"
+        },
+        {
+          "panel": 6,
+          "descriptor": "10/20,10/21 sedan"
+        },
+        {
+          "panel": 7,
+          "descriptor": "10/44,10/45 sedan"
+        },
+        {
+          "panel": 8,
+          "descriptor": "10/51,10/52 sedan and 31/13"
+        },
+        {
+          "panel": 9,
+          "descriptor": "3/2"
+        },
+        {
+          "panel": 10,
+          "descriptor": "3/1"
+        },
+        {
+          "panel": 11,
+          "descriptor": "31/10"
+        },
+        {
+          "panel": 12,
+          "descriptor": "D5"
+        },
+        {
+          "panel": 13,
+          "descriptor": "C22 estate"
+        },
+        {
+          "panel": 14,
+          "descriptor": "10/51 estate"
+        },
+        {
+          "panel": 15,
+          "descriptor": "10/44 estate"
+        },
+        {
+          "panel": 16,
+          "descriptor": "10/20,10/21 and C25 estate"
+        },
+        {
+          "panel": 17,
+          "descriptor": "vehicle"
+        }
+      ],
+      "existing_targeted_evidence": [
+        {
+          "batch": "S00-B07",
+          "path": "post_audit/s00_position_tail_capture_review.json",
+          "blob": "361ab6d3c0be7aa1acb0bb67d648b0636fc9ce6d"
+        }
+      ],
+      "known_unresolved": [
+        "Actual connector viewing side, body variant and part numbers; sedan R-W color discrepancy; actual fitted lamp carrier and relay socket continuity; separate 85/86 alias conflict remains."
+      ],
+      "origin_ledger_items": [
+        {
+          "id": "P061-D01",
+          "status": "PARTIAL",
+          "issue": "Actual body variant, C1/C22/C25 orientation and rear lamp carrier, plate lamp and ground continuity",
+          "requirement": "Verify installed body/harness and carrier pinouts, keep sedan and estate mutually exclusive; independently review all segments.",
+          "external_triggers": [
+            "VEHICLE",
+            "PART_NUMBER"
+          ]
+        }
+      ],
+      "capture_gap": "Panel inventory exists; fitted orientation/part and complete independent panel/lead-label coverage not proven. No blank-page finding; retain raw false flag.",
+      "raw_capture_status": false,
+      "raw_audit_status": false
+    },
+    {
+      "printed_page": 62,
+      "pdf_page": 64,
+      "source_revision": "TP3904202-P062-R6",
+      "source_blob": "020ac7f45507911b99e841f5901c2934f920055b",
+      "kind": "schematic",
+      "units": [
+        {
+          "id": "NA62-01",
+          "trace_count": 6
+        },
+        {
+          "id": "NA62-02",
+          "trace_count": 6
+        },
+        {
+          "id": "NA62-03",
+          "trace_count": 5
+        },
+        {
+          "id": "NA62-04",
+          "trace_count": 4
+        },
+        {
+          "id": "NA62-05",
+          "trace_count": 2
+        },
+        {
+          "id": "NA62-06",
+          "trace_count": 6
+        },
+        {
+          "id": "NA62-07",
+          "trace_count": 2
+        },
+        {
+          "id": "NA62-08",
+          "trace_count": 4
+        }
+      ],
+      "existing_targeted_evidence": [
+        {
+          "batch": "S00-B07",
+          "path": "post_audit/s00_position_tail_capture_review.json",
+          "blob": "361ab6d3c0be7aa1acb0bb67d648b0636fc9ce6d"
+        }
+      ],
+      "known_unresolved": [
+        "Actual lamp variant, body market fitment, front B230FT grounding hardware, fuse tap physical mapping and rated loads.",
+        "Sedan individual carrier R-W discrepancy and exact cross-body endpoints.",
+        "Independent complete segment audit; no runtime/vehicle approval."
+      ],
+      "origin_ledger_items": [
+        {
+          "id": "P062-D01",
+          "status": "OPEN",
+          "issue": "USA/Canada B230FT front position lamp parenthetical ground terminal2 vs standard3 and actual fitted hardware",
+          "requirement": "Retain explicitly printed B230FT option; do not transfer North American headlamp/front position lamp pinout to Korean B230FB. Verify actual connector orientation and continuity.",
+          "external_triggers": [
+            "VEHICLE",
+            "PART_NUMBER",
+            "BENCH"
+          ]
+        },
+        {
+          "id": "P062-D02",
+          "status": "CONFLICT",
+          "issue": "USA/Canada F25 absence from function drawing, D5/C1:26/27 absent and 3/2 CDN switch inset contact matrix",
+          "requirement": "No inference of empty cavities or absent equipment from omission. Verify market-specific actual wiring and full switch contacts.",
+          "external_triggers": [
+            "VEHICLE",
+            "BENCH"
+          ]
+        },
+        {
+          "id": "P062-D03",
+          "status": "OPEN",
+          "issue": "North American tail/plate independent segment audit, exact sedan cross-body carrier endpoints and fuse/monitor electrical behavior",
+          "requirement": "Preserve sedan/estate mutually exclusive topology and P060-D01 carrier color conflict; verify actual load, protection and safe non-invasive measurement.",
+          "external_triggers": [
+            "FINAL_TOPOLOGY",
+            "BENCH",
+            "VEHICLE"
+          ]
+        }
+      ],
+      "capture_gap": "Source-local circuit groups exist; independent conductor/branch/terminal enumeration and completeness proof not established. S50/S60 remain separate; do not equate existence or reread with capture closure.",
+      "raw_capture_status": false,
+      "raw_audit_status": false
+    },
+    {
+      "printed_page": 63,
+      "pdf_page": 65,
+      "source_revision": "TP3904202-P063-R4",
+      "source_blob": "13cacbfe55d8faa2d4b9d9f462dd555b3f81d40c",
+      "kind": "physical_illustration",
+      "units": [
+        {
+          "panel": 0,
+          "descriptor": "10/11 and 31/2"
+        },
+        {
+          "panel": 1,
+          "descriptor": "10/12 and 31/1"
+        },
+        {
+          "panel": 2,
+          "descriptor": "distribution"
+        },
+        {
+          "panel": 3,
+          "descriptor": "C2"
+        },
+        {
+          "panel": 4,
+          "descriptor": "C3"
+        },
+        {
+          "panel": 5,
+          "descriptor": "C1"
+        },
+        {
+          "panel": 6,
+          "descriptor": "10/20 and 10/21 sedan"
+        },
+        {
+          "panel": 7,
+          "descriptor": "10/44 and 10/45 sedan"
+        },
+        {
+          "panel": 8,
+          "descriptor": "10/51 and 10/52 sedan"
+        },
+        {
+          "panel": 9,
+          "descriptor": "3/2"
+        },
+        {
+          "panel": 10,
+          "descriptor": "3/1"
+        },
+        {
+          "panel": 11,
+          "descriptor": "31/10"
+        },
+        {
+          "panel": 12,
+          "descriptor": "C22 estate"
+        },
+        {
+          "panel": 13,
+          "descriptor": "10/51 estate"
+        },
+        {
+          "panel": 14,
+          "descriptor": "10/44 estate"
+        },
+        {
+          "panel": 15,
+          "descriptor": "C25 estate and plate lamps"
+        },
+        {
+          "panel": 16,
+          "descriptor": "vehicle"
+        }
+      ],
+      "existing_targeted_evidence": [
+        {
+          "batch": "S00-B07",
+          "path": "post_audit/s00_position_tail_capture_review.json",
+          "blob": "361ab6d3c0be7aa1acb0bb67d648b0636fc9ce6d"
+        }
+      ],
+      "known_unresolved": [
+        "Physical orientation, installed equipment, sedan colors, actual current and continuity."
+      ],
+      "origin_ledger_items": [
+        {
+          "id": "P063-D01",
+          "status": "OPEN",
+          "issue": "Physical North American lamp carriers, C1/C22/C25 connectors, orientation, ground and actual body/market fitment",
+          "requirement": "Physical diagrams only; confirm installed hardware and actual continuity.",
+          "external_triggers": [
+            "VEHICLE",
+            "PART_NUMBER"
+          ]
+        }
+      ],
+      "capture_gap": "Panel inventory exists; fitted orientation/part and complete independent panel/lead-label coverage not proven. No blank-page finding; retain raw false flag.",
+      "raw_capture_status": false,
+      "raw_audit_status": false
+    },
+    {
+      "printed_page": 64,
+      "pdf_page": 66,
+      "source_revision": "TP3904202-P064-R17",
+      "source_blob": "b16ee0b1b17f03e0a557b60da5bd0afaf024fafe",
+      "kind": "schematic",
+      "units": [
+        {
+          "id": "BL64-01",
+          "trace_count": 4
+        },
+        {
+          "id": "BL64-02",
+          "trace_count": 4
+        },
+        {
+          "id": "BL64-03",
+          "trace_count": 4
+        },
+        {
+          "id": "BL64-04",
+          "trace_count": 3
+        },
+        {
+          "id": "BL64-05",
+          "trace_count": 4
+        }
+      ],
+      "existing_targeted_evidence": [
+        {
+          "batch": "S00-B08",
+          "path": "post_audit/s00_brake_reverse_capture_review.json",
+          "blob": "ff44600f16c21898853a7371a77fbf17f50bc1ed"
+        }
+      ],
+      "known_unresolved": [
+        "Actual fitted brake monitor variant and additional lamp configuration; pin10 designation p64/p65, exact rated load and monitor threshold.",
+        "Actual brake switch contact timing, resistance, fuse rating, pedal travel, wiring current, safe non-invasive observation; no inference of P-shift or cruise activation from lamp state alone.",
+        "C27/C25 physical connector identity, (Y) condition, D5 installed wiring, independent segment coverage and physical continuity."
+      ],
+      "origin_ledger_items": [
+        {
+          "id": "P064-D01",
+          "status": "CONFLICT",
+          "issue": "Brake lamp component IDs 10/43 and 10/50 on p30 vs dedicated p64/65 circuit; wire/pin identities and left/right mapping",
+          "requirement": "Preserve p30 and p64 raw paths. p9 C1:3 left Y-R, :4 right Y; p64/65 10/50 left,10/43 right. Confirm p66/67 and component list. Do not silently swap identifiers.",
+          "external_triggers": [
+            "VEHICLE",
+            "PART_NUMBER"
+          ]
+        },
+        {
+          "id": "P064-D02",
+          "status": "PARTIAL",
+          "issue": "Brake lamp permanent F4 supply, C7/3/9 switching behavior, upstream cruise and AW brake signal correlation",
+          "requirement": "Document independent signals and actual switch/contact timing, rated current, loaded voltage, pedal thresholds. Do not infer actual P-shift actuation or cruise cancellation solely from lamp state.",
+          "external_triggers": [
+            "VEHICLE",
+            "BENCH",
+            "DATASHEET"
+          ]
+        },
+        {
+          "id": "P064-D03",
+          "status": "PARTIAL",
+          "issue": "Brake monitor 7/75 input9 and outputs10/11, p64 additional brake lamp left-branch vs other monitor variants; D5 input-side optional lead",
+          "requirement": "Preserve raw pin10 designation p64/p65. Verify variant-specific winding topology, actual current thresholds and optional lamp/towing fitment; no independent third winding assumed in p64.",
+          "external_triggers": [
+            "VEHICLE",
+            "BENCH",
+            "FINAL_TOPOLOGY"
+          ]
+        }
+      ],
+      "capture_gap": "Source-local circuit groups exist; independent conductor/branch/terminal enumeration and completeness proof not established. S50/S60 remain separate; do not equate existence or reread with capture closure.",
+      "raw_capture_status": false,
+      "raw_audit_status": false
+    },
+    {
+      "printed_page": 65,
+      "pdf_page": 67,
+      "source_revision": "TP3904202-P065-R9",
+      "source_blob": "b1235ec678067211281591e99a63c8588e15320d",
+      "kind": "physical_illustration",
+      "units": [
+        {
+          "panel": 0,
+          "descriptor": "3/9"
+        },
+        {
+          "panel": 1,
+          "descriptor": "15/1"
+        },
+        {
+          "panel": 2,
+          "descriptor": "distribution"
+        },
+        {
+          "panel": 3,
+          "descriptor": "C1"
+        },
+        {
+          "panel": 4,
+          "descriptor": "C7"
+        },
+        {
+          "panel": 5,
+          "descriptor": "10/50 sedan and 31/13"
+        },
+        {
+          "panel": 6,
+          "descriptor": "10/43 sedan"
+        },
+        {
+          "panel": 7,
+          "descriptor": "10/19"
+        },
+        {
+          "panel": 8,
+          "descriptor": "C24"
+        },
+        {
+          "panel": 9,
+          "descriptor": "D5"
+        },
+        {
+          "panel": 10,
+          "descriptor": "C22 estate"
+        },
+        {
+          "panel": 11,
+          "descriptor": "10/50 estate"
+        },
+        {
+          "panel": 12,
+          "descriptor": "10/43 estate"
+        },
+        {
+          "panel": 13,
+          "descriptor": "C25 and C27 estate"
+        },
+        {
+          "panel": 14,
+          "descriptor": "vehicle"
+        }
+      ],
+      "existing_targeted_evidence": [
+        {
+          "batch": "S00-B08",
+          "path": "post_audit/s00_brake_reverse_capture_review.json",
+          "blob": "ff44600f16c21898853a7371a77fbf17f50bc1ed"
+        }
+      ],
+      "known_unresolved": [
+        "Actual monitor and extra lamp variant, connectors and part numbers, switch timing/rating, physical continuity."
+      ],
+      "origin_ledger_items": [
+        {
+          "id": "P065-D01",
+          "status": "PARTIAL",
+          "issue": "C1/C22/C24/C25/C27 physical body-specific connector mappings, extra brake lamp (Y) variant and independent audit",
+          "requirement": "Confirm actual pin orientation, fitment, optional wires, physical continuity and all segment coverage; no electrical/runtime approval.",
+          "external_triggers": [
+            "VEHICLE",
+            "PART_NUMBER",
+            "FINAL_TOPOLOGY"
+          ]
+        }
+      ],
+      "capture_gap": "Panel inventory exists; fitted orientation/part and complete independent panel/lead-label coverage not proven. No blank-page finding; retain raw false flag.",
+      "raw_capture_status": false,
+      "raw_audit_status": false
+    },
+    {
+      "printed_page": 66,
+      "pdf_page": 68,
+      "source_revision": "TP3904202-P066-R12",
+      "source_blob": "dc265fcaacc0a3034da2845f58df1046a074d157",
+      "kind": "schematic",
+      "units": [
+        {
+          "id": "NA66-01",
+          "trace_count": 4
+        },
+        {
+          "id": "NA66-02",
+          "trace_count": 4
+        },
+        {
+          "id": "NA66-03",
+          "trace_count": 4
+        },
+        {
+          "id": "NA66-04",
+          "trace_count": 2
+        },
+        {
+          "id": "NA66-05",
+          "trace_count": 4
+        }
+      ],
+      "existing_targeted_evidence": [
+        {
+          "batch": "S00-B08",
+          "path": "post_audit/s00_brake_reverse_capture_review.json",
+          "blob": "ff44600f16c21898853a7371a77fbf17f50bc1ed"
+        }
+      ],
+      "known_unresolved": [
+        "Exact fitted brake monitor part number and variant; p104–109 cross-reference, raw 10/54L vs 10/54 label and p30 component-ID conflict.",
+        "Brake switch current/contact behavior, independent winding electrical limits and detection logic, actual towing equipment; independent exhaustive segment audit.",
+        "Physical body/connector orientation, ground impedance and actual P-shift/cruise correlation."
+      ],
+      "origin_ledger_items": [
+        {
+          "id": "P066-D01",
+          "status": "CONFLICT",
+          "issue": "North American three-winding brake monitor 7/75:5/S dedicated extra brake lamp vs p64 two winding; actual Korean variant and monitor ratings",
+          "requirement": "Preserve both circuit variants, confirm exact part number, winding electrical parameters and detection logic. Do not use headlamp style as sole evidence of brake monitor variant; no runtime or vehicle hookup approval.",
+          "external_triggers": [
+            "VEHICLE",
+            "PART_NUMBER",
+            "BENCH"
+          ]
+        },
+        {
+          "id": "P066-D02",
+          "status": "PARTIAL",
+          "issue": "North American brake circuit C1:28/D5 omission, fuse4 supply, actual towing and extra lamp installation, independent circuit audit",
+          "requirement": "Verify actual towing wiring, physical fuse and switch rating, complete segment inventory and non-invasive input safety; no cavity or absence inference from drawing omission.",
+          "external_triggers": [
+            "VEHICLE",
+            "BENCH",
+            "FINAL_TOPOLOGY"
+          ]
+        }
+      ],
+      "capture_gap": "Source-local circuit groups exist; independent conductor/branch/terminal enumeration and completeness proof not established. S50/S60 remain separate; do not equate existence or reread with capture closure.",
+      "raw_capture_status": false,
+      "raw_audit_status": false
+    },
+    {
+      "printed_page": 67,
+      "pdf_page": 69,
+      "source_revision": "TP3904202-P067-R8",
+      "source_blob": "d9270aed4395ebc15b0c16e1abafec6fe44ad564",
+      "kind": "physical_illustration",
+      "units": [
+        {
+          "panel": 0,
+          "descriptor": "3/9"
+        },
+        {
+          "panel": 1,
+          "descriptor": "15/1"
+        },
+        {
+          "panel": 2,
+          "descriptor": "7/75 and distribution"
+        },
+        {
+          "panel": 3,
+          "descriptor": "C1"
+        },
+        {
+          "panel": 4,
+          "descriptor": "C7"
+        },
+        {
+          "panel": 5,
+          "descriptor": "10/50 sedan and 31/13"
+        },
+        {
+          "panel": 6,
+          "descriptor": "10/43 sedan"
+        },
+        {
+          "panel": 7,
+          "descriptor": "10/19"
+        },
+        {
+          "panel": 8,
+          "descriptor": "C24"
+        },
+        {
+          "panel": 9,
+          "descriptor": "C22 estate"
+        },
+        {
+          "panel": 10,
+          "descriptor": "10/50 estate"
+        },
+        {
+          "panel": 11,
+          "descriptor": "10/43 estate"
+        },
+        {
+          "panel": 12,
+          "descriptor": "C25,C27"
+        },
+        {
+          "panel": 13,
+          "descriptor": "vehicle"
+        }
+      ],
+      "existing_targeted_evidence": [
+        {
+          "batch": "S00-B08",
+          "path": "post_audit/s00_brake_reverse_capture_review.json",
+          "blob": "ff44600f16c21898853a7371a77fbf17f50bc1ed"
+        }
+      ],
+      "known_unresolved": [
+        "Installed 7/75 variant and part number, actual extra lamp and towing configuration, body connector orientation/continuity."
+      ],
+      "origin_ledger_items": [
+        {
+          "id": "P067-D01",
+          "status": "PARTIAL",
+          "issue": "Physical North American brake monitor and extra lamp connectors C22/C24/C25/C27, body-specific fitment and raw terminal10 alias",
+          "requirement": "Confirm connector orientation and continuity, actual fitted monitor and lamp hardware, pin10 designation; preserve (Y) condition as unverified.",
+          "external_triggers": [
+            "VEHICLE",
+            "PART_NUMBER"
+          ]
+        }
+      ],
+      "capture_gap": "Panel inventory exists; fitted orientation/part and complete independent panel/lead-label coverage not proven. No blank-page finding; retain raw false flag.",
+      "raw_capture_status": false,
+      "raw_audit_status": false
+    },
+    {
+      "printed_page": 68,
+      "pdf_page": 70,
+      "source_revision": "TP3904202-P068-R28",
+      "source_blob": "296c86b40be9307d8948ff9f6396bfeca24dde85",
+      "kind": "schematic",
+      "units": [
+        {
+          "id": "RV01",
+          "trace_count": 4
+        },
+        {
+          "id": "RV02",
+          "trace_count": 4
+        },
+        {
+          "id": "RV03",
+          "trace_count": 4
+        },
+        {
+          "id": "RV04",
+          "trace_count": 5
+        },
+        {
+          "id": "RV05",
+          "trace_count": 4
+        }
+      ],
+      "existing_targeted_evidence": [
+        {
+          "batch": "S00-B08",
+          "path": "post_audit/s00_brake_reverse_capture_review.json",
+          "blob": "ff44600f16c21898853a7371a77fbf17f50bc1ed"
+        }
+      ],
+      "known_unresolved": [
+        "C15 left/right exact cavity labels, parenthetical wire variants and fitted AW/manual switch part/adjustment; complete selector state matrix and actual continuity.",
+        "Fuse12 rating, 15R behavior during cranking, switch loading, physical ground and D5 fitment, independent atomic visual coverage."
+      ],
+      "origin_ledger_items": [
+        {
+          "id": "P068-D01",
+          "status": "PARTIAL",
+          "issue": "Reversing switch 3/10, C15 dashed connector cavity numerals and parenthetical wire-color variants; actual AW/manual configuration",
+          "requirement": "Confirm exact C15 pin numbers and switch part/selector configuration; retain alternative locations and wire-color labels without assigning transmission variants by inference. Distinguish C166:7/8 reverse from 5/6 starter inhibitor.",
+          "external_triggers": [
+            "VEHICLE",
+            "PART_NUMBER",
+            "BENCH"
+          ]
+        },
+        {
+          "id": "P068-D02",
+          "status": "PARTIAL",
+          "issue": "Reverse lamp feed from F12 15R, SB switched feed vs SB ground; market/body and optional D5:8 branch",
+          "requirement": "Never classify SB wire as ground from color alone. Confirm 15R voltage in all ignition states, F12 rating, switch current/voltage drop, lamp load and exact market/body/towing branch.",
+          "external_triggers": [
+            "VEHICLE",
+            "BENCH",
+            "FINAL_TOPOLOGY"
+          ]
+        },
+        {
+          "id": "P068-D03",
+          "status": "PARTIAL",
+          "issue": "LH30 RUN P/N versus START dual function and false P/N idle-load stall mechanism; exact 935 behavior unverified",
+          "requirement": "Verify target ECU input impedance, source/current/transient limits, state thresholds, timing, IAC response and independently qualified gear/key evidence. No active fault injection or runtime approval.",
+          "external_triggers": [
+            "OEM_935",
+            "BENCH",
+            "VEHICLE",
+            "FINAL_TOPOLOGY"
+          ]
+        },
+        {
+          "id": "P068-D04",
+          "status": "CONFLICT",
+          "issue": "Lookahead p132 C166:5/6 schematic versus p133 C166:3/4 physical alias conflict in shift-lock/start circuit",
+          "requirement": "Reaudit original pages 132/133 at sequential position; preserve both aliases and verify actual fitted connector orientation/part and continuity before mapping.",
+          "external_triggers": [
+            "OEM_935",
+            "BENCH",
+            "VEHICLE",
+            "FINAL_TOPOLOGY"
+          ]
+        },
+        {
+          "id": "P068-D05",
+          "status": "PARTIAL",
+          "issue": "Shared 15R supply and shift-lock coil/start-node loading; contact short/backfeed versus isolated open and mechanical/hydraulic load alternatives",
+          "requirement": "Verify actual shared supply voltage, current and source impedance, protection, temporal ordering and differential causes. No direct causal claim or unsafe vehicle testing.",
+          "external_triggers": [
+            "OEM_935",
+            "BENCH",
+            "VEHICLE",
+            "FINAL_TOPOLOGY"
+          ]
+        }
+      ],
+      "capture_gap": "Source-local circuit groups exist; independent conductor/branch/terminal enumeration and completeness proof not established. S50/S60 remain separate; do not equate existence or reread with capture closure.",
+      "raw_capture_status": false,
+      "raw_audit_status": false
+    },
+    {
+      "printed_page": 69,
+      "pdf_page": 71,
+      "source_revision": "TP3904202-P069-R4",
+      "source_blob": "53b09053429988e8325b9480ba6667e74f64072d",
+      "kind": "physical_illustration",
+      "units": [
+        {
+          "panel": 0,
+          "descriptor": "3/1"
+        },
+        {
+          "panel": 1,
+          "descriptor": "distribution"
+        },
+        {
+          "panel": 2,
+          "descriptor": "C166"
+        },
+        {
+          "panel": 3,
+          "descriptor": "10/48 sedan"
+        },
+        {
+          "panel": 4,
+          "descriptor": "C1"
+        },
+        {
+          "panel": 5,
+          "descriptor": "10/55 sedan"
+        },
+        {
+          "panel": 6,
+          "descriptor": "15/1"
+        },
+        {
+          "panel": 7,
+          "descriptor": "31/13"
+        },
+        {
+          "panel": 8,
+          "descriptor": "3/10 and C15"
+        },
+        {
+          "panel": 9,
+          "descriptor": "D5"
+        },
+        {
+          "panel": 10,
+          "descriptor": "10/55 estate and 31/11"
+        },
+        {
+          "panel": 11,
+          "descriptor": "10/48 estate and 31/12"
+        },
+        {
+          "panel": 12,
+          "descriptor": "vehicle"
+        }
+      ],
+      "existing_targeted_evidence": [
+        {
+          "batch": "S00-B08",
+          "path": "post_audit/s00_brake_reverse_capture_review.json",
+          "blob": "ff44600f16c21898853a7371a77fbf17f50bc1ed"
+        }
+      ],
+      "known_unresolved": [
+        "Actual switch and selector arrangement, C15 pin map, color variant selection, part numbers, actual terminal orientation/continuity."
+      ],
+      "origin_ledger_items": [
+        {
+          "id": "P069-D01",
+          "status": "PARTIAL",
+          "issue": "Physical C166/C15/3/10 and reversing lamp carrier fitment, connector orientation, continuity and full visual audit",
+          "requirement": "Verify actual AW or manual switch assembly and adjustment, terminals, body-specific ground geometry and full segment inventory; no live vehicle connection approval.",
+          "external_triggers": [
+            "VEHICLE",
+            "PART_NUMBER",
+            "FINAL_TOPOLOGY"
+          ]
+        }
+      ],
+      "capture_gap": "Panel inventory exists; fitted orientation/part and complete independent panel/lead-label coverage not proven. No blank-page finding; retain raw false flag.",
+      "raw_capture_status": false,
+      "raw_audit_status": false
+    }
+  ],
+  "summary": {
+    "legacy_pages": 19,
+    "checks": 43,
+    "matched_checks": 43,
+    "mismatches": [],
+    "numbered_connector_rows": 477,
+    "explicit_open": 25,
+    "explicit_by_kind": {
+      "schematic": 16,
+      "physical_illustration": 9
+    }
+  },
+  "limits": [
+    "No historical flag edits or candidate dispositions. Structural coverage is not field-by-field visual transcription proof or S60 independent audit.",
+    "No S00 PASS, no S10 advance; explicit open records have specific capture evidence gaps and physical verification requirements.",
+    "Any mismatch must be reviewed before source record correction. No blanket revision bump."
+  ],
+  "safety": {
+    "topology_approved": false,
+    "vehicle_connection_approved": false,
+    "runtime_changes": false
+  }
+}
