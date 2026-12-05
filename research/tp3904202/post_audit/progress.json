@@ -2,7 +2,7 @@
   "schema_version": 1,
   "stage_id": "S00",
   "status": "BLOCKED",
-  "baseline_sha": "a335184923b6c677daf92f94f7de54f3f568d8c3",
+  "baseline_sha": "47169052fb123058d6e20e939f0cb1431e50e624",
   "evidence_commit": "c00af5eeaad42dc2d2790afb0ef5b89a7ab11b88",
   "source_pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
   "source_pdf": {
@@ -56,9 +56,9 @@
   },
   "input_blob_manifest": {
     "gate_blob": "bd6662a6b9981314161321bb96382b3c562e2af2",
-    "ledger_blob": "f6e832f172ce050a89c6950fdacfa1c4919d9e94",
+    "ledger_blob": "324565a2ae9ce77eb7efece95d99d644505cfb0a",
     "scope_blob": "7b86a1b2f84d9bf50b9533a45c8e001d2d01c355",
-    "source_commit": "a335184923b6c677daf92f94f7de54f3f568d8c3",
+    "source_commit": "47169052fb123058d6e20e939f0cb1431e50e624",
     "page_blobs": {
       "1": "c7d62d99c5510a5645bd326e81da7dac45e0ae77",
       "2": "c0eb5b47a36e671166bbf016b45dc0a7da6787b4",
@@ -81,9 +81,9 @@
       "19": "6cb695338cef0cada4af54eb6e1384b996c3cf39",
       "20": "c3c3ef545ad2d6b2634734380c9f0bc4af782a9e",
       "21": "eca0bae36244869f72459c33d9c018ada3a4c9af",
-      "22": "56dec6fccf36f1a1fa6dc16947a72849519b59d8",
+      "22": "2830ff9a808c8cd6842338a2a7f22e3415a9d3a4",
       "23": "947965fcbd3a5bbd2303194bf81b963f33ce98a7",
-      "24": "217c9898ab226f149cd577e807c261dc2ed2c2fe",
+      "24": "cc74e8c7c3854287f121bb1fd8b644027a07e3c4",
       "25": "d527601ca94aaa89809301c48ccc378364924558",
       "26": "9ec33a0f6e993f1e4d526afdcf2f2f13a491fca2",
       "27": "d55ec28c4cae34ca33ee474ed8c96fd05b777dee",
@@ -93,9 +93,9 @@
       "31": "d92c6d830526f3a7668048c72cbd610e15f36a64",
       "32": "881a3d40195a079cb50083ba049eb71d1fbe35b7",
       "33": "d0c793883215147c6c73c2f81bd3dad8e6157db3",
-      "34": "d7708770e7fc42c4360267e6858176ba19c42395",
+      "34": "a2bc22a0d916506140fadf86cd3962cfdaa6a3d4",
       "35": "7adde3e7b2f460759b0e462d5446cc01beb1c782",
-      "36": "08e9fbf2c7fcd6d44ade6874b296316ff2c671fa",
+      "36": "5c8690031129f758a00b2e79d64e3ccdc69ffc19",
       "37": "c41e7dea2a9d2b27f0aa3a86b9501fed466f52ad",
       "38": "c7584c2a0d1d13988c1460bc8972f71889abbda8",
       "39": "b88701fe7a6fc9a24af5db770b33c522458345d9",
@@ -272,7 +272,8 @@
     "S00-B13-C1 injection power targeted review: four corroborated groups and one stale note flagged; no candidate dispositions.",
     "S00-B13-C1 ignition power/ground/options targeted review: six groups corroborated; no canonical changes or candidate dispositions.",
     "S00-B13-C1-R29: note-only revision refresh; original gate recomputed all 171 pages, exact match 13,131 candidates; 60 revision keys replaced, no dispositions.",
-    "S00-B13-C1: exact reviewed ledger patch applied; 229 candidate dispositions, 3 document resolutions; all 171 pages recomputed; capture remains open."
+    "S00-B13-C1: exact reviewed ledger patch applied; 229 candidate dispositions, 3 document resolutions; all 171 pages recomputed; capture remains open.",
+    "S00-B13-C1: four source-local inventories 491 records; battery negative symbol added in four records; 229 delta reviews retained, full gate recomputed, capture still open."
   ],
   "remaining_batches": [
     "B13 current frozen baseline supersedes B09 as active candidate/source reference; p34 historical R6 and B03 SB label are superseded. Preserve all historical reviews and evaluate stale interpretations in S30.",
@@ -373,13 +374,13 @@
     }
   ],
   "summary": {
-    "head": "a335184923b6c677daf92f94f7de54f3f568d8c3",
+    "head": "47169052fb123058d6e20e939f0cb1431e50e624",
     "files": 208,
     "pages": 171,
     "self_test": "6 synthetic assertions passed",
     "last_gate_exit": 0,
     "entries": 471,
-    "reviews": 13304,
+    "reviews": 13533,
     "states": {
       "RESOLVED_DOCUMENT": 13,
       "PARTIAL": 294,
@@ -645,13 +646,13 @@
     "all_pdf_locators_match": true,
     "locator_exceptions": []
   },
-  "next_action": "Inventory p22/p24 source-local external segments, then reconcile all four inventories with canonical records and apply only supported corrections. Do not repeat completed candidate dispositions; retain capture and safety blockers.",
+  "next_action": "Complete S00 core segment reconciliation against 491 observation records; then move to other S00 blockers without automatic stage transition.",
   "safety": {
     "topology_approved": false,
     "vehicle_connection_approved": false,
     "runtime_changes": false
   },
-  "previous_baseline_sha": "500393ed4307a6fd0d50675f37cd279e267768ee",
+  "previous_baseline_sha": "a335184923b6c677daf92f94f7de54f3f568d8c3",
   "previous_preflight_summary": {
     "head": "bc97cc89d0ef9e739ebb591494a18fe264454252",
     "files": 207,
@@ -1354,23 +1355,23 @@
   },
   "current_frozen_baseline_batch": {
     "stage_id": "S00",
-    "batch_id": "S00-B13-C1-APPLIED",
-    "source_commit": "a335184923b6c677daf92f94f7de54f3f568d8c3",
+    "batch_id": "S00-B13-C1-BATTERY-SYMBOL",
+    "source_commit": "47169052fb123058d6e20e939f0cb1431e50e624",
     "queue_total": 12900,
     "pages_with_pending": 147,
     "ledger_entries": 471,
-    "reviews_preserved": 13304,
+    "reviews_preserved": 13533,
     "representation": "FULL_ORIGINAL_GATE_QUEUE",
     "output_files": [
       {
-        "path": "research/tp3904202/post_audit/s00_frozen_b13_c1_applied/collect_queue.json",
-        "blob": "53c706fdac3d6bfd1b4825fe6b596ed67e3de0cb",
-        "sha256": "7f84bd2ff35e4348ef42876b96bc87452f07f534a2719c5140254a67adafee1d",
+        "path": "research/tp3904202/post_audit/s00_frozen_b13_c1_battery_symbol/collect_queue.json",
+        "blob": "72e5eec69d59e3dffc1429cf6b4a0eca3dd88850",
+        "sha256": "6c238943b254d7b63ad07dd8cd0ff304bd0583fa424315c8cbe9541a8ea0984b",
         "bytes": 5401834
       },
       {
-        "path": "research/tp3904202/post_audit/s00_frozen_b13_c1_applied/application_result.json",
-        "blob": "a92d5ef8cccdc31865ef5c3d37febf14f8a46c01"
+        "path": "research/tp3904202/post_audit/s00_frozen_b13_c1_battery_symbol/application_result.json",
+        "blob": "b722db34778d1927c1a5606a80e79a63dc7a286f"
       }
     ],
     "gate_self_test": "6 synthetic assertions passed",
@@ -1418,23 +1419,24 @@
   },
   "next_task": {
     "schema_version": 1,
-    "batch_id": "S00-B13-C1-LH-SEGMENTS",
+    "batch_id": "S00-B13-C1-SEGMENT-RECONCILIATION",
     "stage_id": "S00",
     "printed_pages": [
       22,
-      24
+      24,
+      34,
+      36
     ],
     "task_kind": "SOURCE_LOCAL_CONDUCTOR_GAP_ASSESSMENT",
-    "baseline_sha": "a335184923b6c677daf92f94f7de54f3f568d8c3",
+    "baseline_sha": "47169052fb123058d6e20e939f0cb1431e50e624",
     "visual_comparison_required": true,
     "visual_comparison_status": "PENDING",
     "source_capture_status": "OPEN_RETAINED",
     "audit_status": "BLOCKED",
     "automatic_stage_transition": false,
     "remaining_scope": [
-      "p22/p24 source-local segment inventory",
-      "Resolve notation/segment coverage discrepancies against all four canonical records, including explicit negative terminal symbol; independent exhaustive closure still open.",
-      "Physical terminal/socket/continuity limitations and final graph remain open."
+      "Audit source-local inventory against diagram and canonical record for missing/duplicated segments and conditional boundaries; do not redo completed inventory or candidate dispositions. Source capture remains open until exhaustive comparison is supported.",
+      "Then address S00 remaining capture blockers; physical fuse, jumper, connector and shield limits remain separate."
     ],
     "baseline_refresh_required": false
   },
@@ -1653,6 +1655,17 @@
       "36": 91
     },
     "capture_closed": false,
-    "canonical_refinement_pending": true
+    "canonical_refinement_pending": false
+  },
+  "s00_core_lh_segment_inventory": {
+    "path": "research/tp3904202/post_audit/s00_core_conductor_gap_c1_lh_segment_inventory.json",
+    "blob": "01e66afd873c307ac7bab09d15feb9729dc59c69",
+    "evidence_commit": "2c7ac0b08e385e5b201b95e26cc81685f0e4dd8d",
+    "segments_by_page": {
+      "22": 158,
+      "24": 161
+    },
+    "capture_closed": false,
+    "canonical_refinement_pending": false
   }
 }
