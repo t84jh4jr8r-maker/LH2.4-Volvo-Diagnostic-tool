@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "scope": "Direct static source comparison of four pinned code paths. No executable candidate selection.",
+  "pins": {
+    "baseline": "878b62c6917529a04513040441d6cdc2c0308338",
+    "driveability": "57938b2efe8dff0149b69db87d9357b5eba9519e",
+    "weak_sag": "4db340c33726b3798509e8f36b4de144df3d8cfd"
+  },
+  "reviews": [
+    {
+      "path": "stall_trace.py",
+      "blobs": [
+        "a224e95656f0d1a2041cddff0028a0425f9e3160",
+        "4cf47975776b81f0200c974d7fefc35e66faf877",
+        "a224e95656f0d1a2041cddff0028a0425f9e3160"
+      ],
+      "finding": "Extracted match_circuit_observations helper in driveability; candidate rule reuse, not independent diagnosis proof.",
+      "next": "Review full helper and caller contracts, existing and combined stall/driveability tests."
+    },
+    {
+      "path": "prototype/component_research.py",
+      "blobs": [
+        "eb9efb2dffb2d3e070d300bb3777ddebb06cbe44",
+        "12beec08f6caba2dc3c7c432b26684044d1194d6",
+        "7e6c34e3e4fdd442732606de726a54870f2bc65a"
+      ],
+      "finding": "Both variants add ect_capture; driveability additionally dispatches tps_snapshot and imports target_profile from specifications rather than local definition.",
+      "next": "Keep code dependency bundle including specifications/__init__.py, component_tps.py, component_sensors.py and test fixtures; do not cherry-pick dispatcher alone."
+    },
+    {
+      "path": "prototype/component_sensors.py",
+      "blobs": [
+        "78f2a86cfcfafc94a8ba275e140c98490d5ca7c8",
+        "2242b41f314d0925a566a36e9373e26ebaac6311",
+        "2242b41f314d0925a566a36e9373e26ebaac6311"
+      ],
+      "finding": "Both research branches share exact newer blob adding saved ECT capture observations with reference-point checks, validity and gap handling.",
+      "next": "Bundle ECT specification additions, wiring_1994 reference and capture_replay dependencies; do not infer temperature from undocumented transfer function."
+    },
+    {
+      "path": "research/rsr/experiment.py",
+      "blobs": [
+        "84037d92b23bc95708e0242d72acecd2a3ce1e37",
+        "85370ef80be689354e8f3623af28fba0a09718f2",
+        "85370ef80be689354e8f3623af28fba0a09718f2"
+      ],
+      "finding": "Both branches share exact newer blob adding separate possible-supply-drop candidate metrics; definite detections remain distinct.",
+      "next": "Bundle matching waveform, inspect/resume, test_research and fixture schema; preserve turbo inference lock and original metric."
+    }
+  ],
+  "runtime_import_approved": false,
+  "engineering_approved": false
+}
