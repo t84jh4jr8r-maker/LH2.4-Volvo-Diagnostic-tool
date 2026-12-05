@@ -1,0 +1,295 @@
+{
+  "schema_version": 1,
+  "stage_id": "S00",
+  "batch_id": "S00-B08",
+  "baseline_sha": "fa3b50aacc6e58130e138400cfb115a4448375a4",
+  "source_pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
+  "source_pdf_physical_pages": 173,
+  "method": "Exact local original PDF hash verified, printed64–69/PDF66–71 full 2.4x page renders; p64/p66 monitor and fuse 7x; p68 C15/C166 12x and F12 7x crops. Compared pinned JSON and relevant existing ledger, p42/43 and p170 source records. Targeted same-session reread, not independent S60.",
+  "inputs": [
+    {
+      "page": 64,
+      "revision": "TP3904202-P064-R16",
+      "blob": "056318633e36695cbdc4cf77dbd2326a40b2798d"
+    },
+    {
+      "page": 65,
+      "revision": "TP3904202-P065-R9",
+      "blob": "b1235ec678067211281591e99a63c8588e15320d"
+    },
+    {
+      "page": 66,
+      "revision": "TP3904202-P066-R12",
+      "blob": "dc265fcaacc0a3034da2845f58df1046a074d157"
+    },
+    {
+      "page": 67,
+      "revision": "TP3904202-P067-R8",
+      "blob": "d9270aed4395ebc15b0c16e1abafec6fe44ad564"
+    },
+    {
+      "page": 68,
+      "revision": "TP3904202-P068-R27",
+      "blob": "6c84eb3f5ac697ff4576af63f85151c3900c5234"
+    },
+    {
+      "page": 69,
+      "revision": "TP3904202-P069-R4",
+      "blob": "53b09053429988e8325b9480ba6667e74f64072d"
+    }
+  ],
+  "findings": [
+    {
+      "id": "S00-BL64-01",
+      "pages": [
+        64,
+        66
+      ],
+      "locators": [
+        {
+          "printed_page": 64,
+          "pdf_page": 66,
+          "bbox_pt": [
+            145,
+            195,
+            265,
+            314
+          ],
+          "scale": 7
+        },
+        {
+          "printed_page": 66,
+          "pdf_page": 68,
+          "bbox_pt": [
+            100,
+            175,
+            230,
+            290
+          ],
+          "scale": 7
+        }
+      ],
+      "finding": "F4 lower feed shares upstream red distribution conductor with F2; F4 upper 2 GN-Y through C7:2 to switch3/9:1, return switched Y-BN through C7:1 to 7/75:9. F2 has no drawn external upper path in these function views. Pedal-pressed insets depict closed switch and illuminated lamps. No second series F2 fuse, numerical contact timing, rated load, cruise or shift-lock actuation inferred.",
+      "disposition": "CORROBORATED_EXISTING",
+      "related_ledger": [
+        "P064-D02",
+        "P066-D02"
+      ]
+    },
+    {
+      "id": "S00-BL64-02",
+      "pages": [
+        64,
+        65,
+        66,
+        67
+      ],
+      "locator": "p64/p66 7/75 winding diagrams, p65/p67 distribution labels",
+      "finding": "P64 and p66 print 54L/10 at Y-R output and 54R/11 at Y output; physical p65/p67 list 10/54 without L. Refine p64 provisional reading to explicit document label, preserve raw p65/p67 and prior historical statements. General p64 two sensing paths with extra lamp branch at C1:3 upper Y-R to C1:18; North America p66 three paths, extra lamp from 7/75:5/S Y-SB. No comparator threshold or actual fitted monitor identification.",
+      "disposition": "DOCUMENT_LABEL_REFINEMENT",
+      "related_ledger": [
+        "P064-D03",
+        "P066-D01",
+        "P067-D01"
+      ]
+    },
+    {
+      "id": "S00-BL64-03",
+      "pages": [
+        64,
+        65,
+        66,
+        67
+      ],
+      "locator": "All main and estate rear lamp diagrams, physical carrier drawings",
+      "finding": "Dedicated brake drawings identify 10/50 left, Y-R C1:3, sedan pin6; 10/43 right Y C1:4, sedan pin6. Both pin5 SB returns plus extra lamp C24:2 join 31/13. Estate alternatives pin1 feeds, 31/11 left and 31/12 right; C22:5 Y-SB to C27:1 then C24:1, return C24:2→C25:2→C22:6→31/11. Retain C27 and C25 distinct and parenthetical Y variant. Existing p30/p106/p108 conflicting IDs not silently overwritten.",
+      "disposition": "CORROBORATED_WITH_OTHER_SOURCE_CONFLICT_RETAINED",
+      "related_ledger": [
+        "P064-D01",
+        "P065-D01",
+        "P067-D01"
+      ]
+    },
+    {
+      "id": "S00-BL64-04",
+      "pages": [
+        64,
+        65,
+        66,
+        67
+      ],
+      "locator": "C1 and D5 upper input branch, physical panels",
+      "finding": "General p64 C1:28 Y-BN to optional D5:6 branches before sensing windings; p66 and p67 no C1:28 or D5 path depicted. Do not infer equipment absence or fitment from omission. Additional lamp drawn dashed p64 and solid p66; separate body/market profiles.",
+      "disposition": "CORROBORATED_PROFILE_LIMIT",
+      "related_ledger": [
+        "P064-D03",
+        "P066-D02"
+      ]
+    },
+    {
+      "id": "S00-RV68-01",
+      "pages": [
+        68,
+        69
+      ],
+      "locators": [
+        {
+          "printed_page": 68,
+          "pdf_page": 70,
+          "bbox_pt": [
+            188,
+            176,
+            260,
+            238
+          ],
+          "scale": 12
+        },
+        {
+          "printed_page": 68,
+          "pdf_page": 70,
+          "bbox_pt": [
+            275,
+            170,
+            381,
+            270
+          ],
+          "scale": 7
+        }
+      ],
+      "finding": "F12 lower contact 1 fed by ignition15R BL-R; upper contact3 BL-R to C166:8. C166:8 switch-side BL-R(GR) through dashed C15 right cavity numeral4, switch3/10, return (W)SB through left dashed C15 cavity to C166:7. Left numeral could resemble 3 but scan remains insufficient to approve. P170 index C15 4-pin does not resolve left numeral; p69 location drawing no pin numbers. Record right printed 4 only; no actual AW/manual assignment or voltage/cranking behavior.",
+      "disposition": "PARTIAL_DOCUMENT_LABEL_REFINEMENT",
+      "related_ledger": [
+        "P068-D01",
+        "P068-D02",
+        "P069-D01"
+      ]
+    },
+    {
+      "id": "S00-RV68-02",
+      "pages": [
+        68,
+        69
+      ],
+      "locator": "Main diagram three body/market branches and p69 physical C1/lamps/D5",
+      "finding": "C166:7 SB to C1:5 switched lamp feed; USA/CDN estate lamp supply pin5 each, EU/OS estate supply unnumbered, D5:8 GR-SB optional branch; sedan supply pin3 SB and return pin5 SB, joined 31/13. Estate left/right returns 31/11 and31/12. Two SB wires cannot be equated by color. Separate profiles; D5 installed equipment not inferred.",
+      "disposition": "CORROBORATED_EXISTING",
+      "related_ledger": [
+        "P068-D02",
+        "P069-D01"
+      ]
+    },
+    {
+      "id": "S00-RV68-03",
+      "pages": [
+        68,
+        69
+      ],
+      "locator": "C166:7/8 vs p42/43 start-inhibit source records and existing P068-D03/04/05",
+      "finding": "Reverse switch3/10 and C166:7/8 are distinct from 3/40 and C166:5/6 starting path on p42/43. Do not infer P/N or gear position solely from reverse-lamp state. Existing p132/p133 shift-lock alias conflict and LH30 RUN behavior remain separately open; no actual loading/backfeed or stall mechanism asserted.",
+      "disposition": "OPEN_RETAINED",
+      "related_ledger": [
+        "P068-D01",
+        "P068-D03",
+        "P068-D04",
+        "P068-D05"
+      ]
+    }
+  ],
+  "corrections": [
+    {
+      "page": 64,
+      "oldRevision": "TP3904202-P064-R16",
+      "newRevision": "TP3904202-P064-R17",
+      "oldBlob": "056318633e36695cbdc4cf77dbd2326a40b2798d",
+      "changes": [
+        {
+          "pointer": "/circuits/1",
+          "before": {
+            "id": "BL64-02",
+            "topic": "Brake lamp monitor and optional output",
+            "traces": [
+              "7/75:9 (54S) Y-BN → common input to two winding symbols",
+              "7/75:10 Y-R → C1:3",
+              "7/75:11 (54R) Y → C1:4",
+              "7/75:9 Y-BN input-side conductor → C1:28 → dashed D5:6"
+            ],
+            "note": "Schematic left designation at10 appears 54L/10; p65 list reads 10/54 Y-R, retain raw physical alias rather than normalize. D5 dashed optional lead from input-side node, not an independently monitored output. Winding symbols no actual electrical thresholds.",
+            "source": {
+              "printed_page": 64,
+              "region": "Brake lamp monitor and optional output"
+            },
+            "runtime_enabled": false
+          },
+          "after": {
+            "id": "BL64-02",
+            "topic": "Brake lamp monitor and optional output",
+            "traces": [
+              "7/75:9 (54S) Y-BN → common input to two winding symbols",
+              "7/75:10 (54L as printed in p64) Y-R → C1:3",
+              "7/75:11 (54R) Y → C1:4",
+              "7/75:9 Y-BN input-side conductor → C1:28 → dashed D5:6"
+            ],
+            "note": "Enlarged p64 original explicitly reads 54L/10 at the Y-R output; p65 raw physical list reads 10/54 Y-R. Preserve the two document-local labels without silently normalizing the physical list. D5 dashed optional lead from input-side node, not an independently monitored output. No actual electrical thresholds established.",
+            "source": {
+              "printed_page": 64,
+              "region": "Brake lamp monitor and optional output"
+            },
+            "runtime_enabled": false
+          }
+        }
+      ]
+    },
+    {
+      "page": 68,
+      "oldRevision": "TP3904202-P068-R27",
+      "newRevision": "TP3904202-P068-R28",
+      "oldBlob": "6c84eb3f5ac697ff4576af63f85151c3900c5234",
+      "changes": [
+        {
+          "pointer": "/circuits/1",
+          "before": {
+            "id": "RV02",
+            "topic": "Reversing switch and transmission alternatives",
+            "traces": [
+              "C166:8 BL-R vehicle side → BL-R (GR) switch side",
+              "BL-R (GR) → dashed C15 right cavity (appears 4; provisional read) → 3/10",
+              "3/10 other terminal → (W) SB → dashed C15 left cavity (numeral not confidently read) → C166:7",
+              "C166:7 vehicle side SB → C1:5"
+            ],
+            "note": "C166:7/8 corroborated by p69. C15 dashed connector and p69 manual gearbox and selector-mounted switch illustrations preserve alternative hardware; exact AW connector selection, C15 pin numerals, parenthetical color-to-transmission mapping, switch terminal numbers and P/N inhibitor relation unverified. SB output is switched lamp feed, NOT ground merely because wire is black.",
+            "source": {
+              "printed_page": 68,
+              "region": "Reversing switch and transmission alternatives"
+            },
+            "runtime_enabled": false
+          },
+          "after": {
+            "id": "RV02",
+            "topic": "Reversing switch and transmission alternatives",
+            "traces": [
+              "C166:8 BL-R vehicle side → BL-R (GR) switch side",
+              "BL-R (GR) → dashed C15:4 (right printed cavity) → 3/10",
+              "3/10 other terminal → (W) SB → dashed C15 left cavity (numeral not confidently read) → C166:7",
+              "C166:7 vehicle side SB → C1:5"
+            ],
+            "note": "P68 12x original crop clearly shows right C15 cavity 4; left numeral remains insufficiently legible (possible 3, not accepted as a pin assignment). P170 index identifies C15 as left A-post 4-pin connector, not proof of individual pin assignment. C166:7/8 corroborated by p69; p42 start-inhibit C166:5/6 is separate. Dashed connector and two switch locations preserve alternative hardware. Actual AW/manual selection, left C15 numeral, parenthetical color mapping, 3/10 terminals and complete selector state matrix unverified. SB output is switched lamp feed, NOT ground.",
+            "source": {
+              "printed_page": 68,
+              "region": "Reversing switch and transmission alternatives"
+            },
+            "runtime_enabled": false
+          }
+        }
+      ]
+    }
+  ],
+  "limits": [
+    "All six pages retain original capture/audit flags. Source refinements limited to p64 schematic 54L/10 and p68 right C15:4 printed labels. No physical pin view, electrical threshold, actual fitment or independent exhaustive segment inventory.",
+    "S00 capture status reconciliation, durable exact manifest/queue and further independent review remain."
+  ],
+  "safety": {
+    "topology_approved": false,
+    "vehicle_connection_approved": false,
+    "runtime_changes": false
+  }
+}
