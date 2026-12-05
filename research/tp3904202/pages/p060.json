@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "record_id": "TP3904202-P060-R15",
+  "record_id": "TP3904202-P060-R16",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -69,9 +69,10 @@
         "15/1 R → 3/1:30 lead B",
         "15/1 R → 2/37:1",
         "15/1 R → 15/2 rail → 3/2:3",
-        "3/1:15I BL-Y → 11/25 region → 3/2:1"
+        "3/1:15I BL-Y → J_15I_25_UPPER → 3/2:1",
+        "J_15I_25_UPPER → 11/25 upper drawn contact (same-side tap; no lower external lead in p60)"
       ],
-      "note": "F25 compact drawing not sufficient for physical socket mapping or exact continuity; regional switch subfigures separate.",
+      "note": "Original enlarged p60 confirms same-side F25 tap, not series connection. Exact physical socket mapping and actual continuity remain unverified; regional switch subfigures separate.",
       "source": {
         "printed_page": 60,
         "region": "Permanent and ignition supply"
@@ -151,13 +152,14 @@
       "id": "PL06",
       "topic": "Sedan rear lamp assembly",
       "traces": [
-        "C1:2 R branches to left rear lamp and right rear lamp assembly as drawn",
-        "C1:1 BN-W branches to left rear lamp and right rear lamp assembly as drawn",
-        "10/51,10/52,10/44,10/45 rear assemblies each show terminal1 supply and terminal5 SB return",
-        "Upper rear return conductor SB → junction → 31/13",
-        "Lower rear return conductor SB → separate junction → 31/13"
+        "C1:2 R → 10/51:1 (left outer drawn carrier)",
+        "C1:2 R → 10/45:1 (right inner drawn carrier)",
+        "C1:1 BN-W → 10/52:1 (left inner drawn carrier)",
+        "C1:1 BN-W → 10/44:1 (right outer drawn carrier)",
+        "10/52:5 SB and 10/45:5 SB → upper rear return junction; sedan plate-lamp connector2 SB joins this junction → 31/13",
+        "10/51:5 SB and 10/44:5 SB → separate lower rear return junction → 31/13"
       ],
-      "note": "Raw p60 drawing shows R and BN-W cross-body branches to both assemblies; don't infer exclusive left/right bulb monitoring from alias alone. p61 sedan physical panels label R-W rather than p60 R/BN-W; unresolved source discrepancy, exact individual lamp component endpoint mapping and bulb carrier orientation need crop and physical confirmation.",
+      "note": "Source p60 rear sedan area reread at 6x: four explicitly drawn supply paths cross the body, and two drawn return junctions are distinct until 31/13. Left/right inner/outer descriptions refer to drawing positions. p61 physical carrier supply labels R-W conflict with schematic R/BN-W; no inferred color transition, installed carrier orientation or continuity. Do not model 58L and 58R as exclusive body-side groups.",
       "source": {
         "printed_page": 60,
         "region": "Sedan rear lamp assembly"
