@@ -90,13 +90,13 @@
     "S00-B08: p64–69 source reread, 7 findings; p64 54L/10 and p68 C15 right4 refined. Original gate and immutable ledger checks passed. True source conflicts and physical uncertainties retained.",
     "S00-B09: exact current packaged scripts executed on pinned bd5535ac; 215 input blobs and SHA-256 values, 171 printed/173 physical page inventory, 13,131 original candidates and 12,069 prior-review references preserved in permanent Git files. Seven excluded pages visually scope-checked; explicit false/missing flags retained. No candidate disposition performed.",
     "S00-B10: 19 legacy records source heading/numbered-row coverage checked; 43/43 structural checks matched, 477 connector rows enumerated. 25 explicit-open records classified 16 schematics/9 physical illustrations with residual capture requirements. All frozen source inputs except expected progress and all four frozen outputs hash-verified; original self-test and last-page gate passed. No PASS.",
-    "S00-B11: original p53,55,57,59,61,63,65,67,69 physical labels inventoried against 121 existing groups; 16 groups supplemented/qualified. All source pointers and frozen hashes validated; no canonical source revision change, no candidate disposition, no PASS."
+    "S00-B11: original p53,55,57,59,61,63,65,67,69 physical labels inventoried against 121 existing groups; 16 groups supplemented/qualified. All source pointers and frozen hashes validated; no canonical source revision change, no candidate disposition, no PASS.",
+    "S00-B12: four LH/EZK terminal columns independently read from original and compared to 120 records; 98 drawn and 22 unshown, no presence or printed wire-code mismatch at ECU pins. 48 existing circuit groups indexed, nine targeted findings, confirmed p34 amplifier pin3 GR not SB; correction required before use. Frozen inputs and outputs validated; no PASS."
   ],
   "remaining_batches": [
-    "Nine explicit capture-open physical illustration pages now have source-local panel-group label evidence. Supplemental raw-label omissions/qualifications not merged into canonical page JSON, original false flags retained. Independent panel/lead completeness, actual fitted hardware and S60 remain unresolved.",
-    "Sixteen explicit capture-open schematic pages require source-local conductor/terminal/branch coverage inventory, separate from S50 integrated graph and S60 independent audit.",
-    "Nineteen legacy flag-absent pages have structural corroboration, not full semantic validation; eighteen capture-closed audit-open and 102 historically closed records require subsequent audits.",
-    "S00 PASS and S10 transition prohibited; candidate dispositions remain pending."
+    "P34 canonical EZ04 4/15:3 SB trace is wrong; original explicit GR label confirmed by B12-34-01. Correction must bump page revision, retain previous frozen snapshot, regenerate current queue and manifest before treating corrected baseline as current. Earlier B03 shield color contrast superseded.",
+    "Remaining 12 explicit capture-open lighting schematics p46,48,50,52,54,56,58,60,62,64,66,68 require source-local terminal/conductor/branch coverage. Four core pages still lack full individual conductor completeness and S60 independent review; no claim of closure.",
+    "Nine physical pages supplemented in B11; 19 legacy records structurally corroborated. Historical flags retained. Later S10–S60 stages unperformed; user prohibits S00 PASS."
   ],
   "blockers": [
     {
@@ -464,7 +464,7 @@
     "all_pdf_locators_match": true,
     "locator_exceptions": []
   },
-  "next_action": "S00 stays BLOCKED. Next: source-local conductor/terminal/branch coverage of 16 explicit capture-open schematics, beginning p22/p24/p34/p36 (LH/EZK core); identify real missing capture units and distinguish printed labels, schematic paths and unknowns. Avoid duplicate targeted review without additional coverage. Keep frozen inputs immutable unless an exact correction requires a new revision and queue refresh.",
+  "next_action": "S00 remains BLOCKED. Next apply exact p34 EZ04 printed GR correction (and any directly conflicting p34 descriptive fields), retaining old evidence and record revision history; regenerate latest original candidate queue/hash manifest without overwriting B09 frozen historical baseline. Then remaining twelve lighting schematics source-local coverage. Do not treat shield color as verified physical continuity. No PASS or S10 advance.",
   "safety": {
     "topology_approved": false,
     "vehicle_connection_approved": false,
@@ -1127,5 +1127,48 @@
     "queue": 13131,
     "source_flags_unchanged": true,
     "scope": "Nine exact original physical pages manually compared against 121 existing panel groups. Sixteen groups supplemented/qualified in separate raw-label evidence; canonical page JSON and frozen queue unchanged. Not an independent exhaustive S60 audit."
+  },
+  "core_terminal_coverage_batch": {
+    "stage_id": "S00",
+    "batch_id": "S00-B12",
+    "source_commit": "2bc1dc6709afb2ec1ce40e6984ccae2279f8b05f",
+    "evidence_commit": "75338bd06d15f162dc74726c3f619b661007c52f",
+    "report_path": "research/tp3904202/post_audit/s00_core_terminal_coverage.json",
+    "report_blob": "dbb828fd9037442f73858c468686b78fff0c6ba8",
+    "workflow_run_id": 47475689858,
+    "job_id": 145534467550,
+    "summary": {
+      "pages": 4,
+      "cavities": 120,
+      "drawn": 98,
+      "presence_mismatches": [],
+      "wire_mismatches": [],
+      "circuit_groups": 48,
+      "findings": 9,
+      "canonical_corrections_required": 1
+    },
+    "counts": {
+      "22": {
+        "cavities": 35,
+        "drawn": 31
+      },
+      "24": {
+        "cavities": 35,
+        "drawn": 29
+      },
+      "34": {
+        "cavities": 25,
+        "drawn": 19
+      },
+      "36": {
+        "cavities": 25,
+        "drawn": 19
+      }
+    },
+    "frozen_inputs": 215,
+    "frozen_outputs": 4,
+    "queue": 13131,
+    "source_flags_unchanged": true,
+    "scope": "Actual original p22/24/34/36 terminal-column coverage and targeted non-ECU branch refinements; 120 cavity rows, 98 drawn. Confirmed p34 4/15:3 GR transcription error explicitly queued for canonical correction; current frozen source remains unchanged. Not full conductor completeness or independent S60."
   }
 }
