@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "stage": "I04_I05_REFERENCE_BASELINE_VERIFIED",
+  "stage": "I05_I06_TYPED_LOOKUP_VERIFIED",
   "source_manifest_commit": "ae6912443da6df8fcc4983dfd25df4ea60226198",
   "verified_workflow_commit": "63b9c09b11635568a3d10e1a14418c12043e17d5",
   "workflow_run_id": 47497498206,
@@ -36,12 +36,13 @@
     "full_regression": "NOT_RUN",
     "I03": "PINNED_TIP_RECONCILIATION_COMPLETE_ENGINEERING_AND_CROSS_PATH_SEMANTIC_REVIEW_OPEN",
     "I04": "PINNED_REFERENCE_BASELINE_VERIFIED",
-    "I05": "DOCUMENTARY_OBSERVATION_ENVELOPE_V1_VERIFIED_TYPED_ELECTRICAL_SCHEMA_OPEN",
-    "I06": "SOURCE_COMMIT_BLOB_SHA256_POINTER_VERIFIED_FOR_12715_OBSERVATIONS"
+    "I05": "DOCUMENTARY_ENVELOPE_AND_TYPED_LOOKUP_VERIFIED_ELECTRICAL_GRAPH_OPEN",
+    "I06": "PROVENANCE_BOUND_LOOKUP_VERIFIED",
+    "I07": "FOUR_FIRMWARE_REFERENCE_ADAPTERS_AND_OFFLINE_CANDIDATE_PARTIAL"
   },
   "next": {
-    "id": "I05_TYPED_AND_I06_QUERY",
-    "action": "Build typed component/connector/circuit/signal records and explicit source-scoped endpoints with ambiguity guards; preserve document observations as raw payload. Add normalized identifier lookup and cross-reference query, validate against original pointers and negative profile-merging cases. Integrate firmware and other research adapters without assigning unverified address/pin semantics. Keep graph traversal approval, S00 and vehicle gates false. Semantic variants, historical-only blobs and new commits remain separate."
+    "id": "I07_REMAINING_ADAPTERS",
+    "action": "Extend explicit endpoint adapters for 57 unparsed drawn-edge observations and other heterogeneous page fields, including OBD socket map and panel terminal labels; preserve ambiguity and profile qualifiers. Add typed circuit/signal/evidence schema and source-linked query display, map documented traces without inferring conductivity or collapsing profiles. Expand scoped independent module references; preserve S00 and vehicle gates. Then I08 integrated regression and I09 snapshot."
   },
   "safety": {
     "vehicle_connection_approved": false,
@@ -332,5 +333,41 @@
     "approved_electrical_edges": 0,
     "approved_runtime_records": 0,
     "scope": "Reference-only snapshot; selected 171 pages from pinned page-audit branch, 16 spec domains from tested offline tree. All source variants referenced. No audit transfer or physical topology approval; firmware and other independent materials indexed by asset only."
+  },
+  "i05_i06_typed_lookup": {
+    "builder_commit": "f23bacbfef73d479fbac6145828b650a4be387d6",
+    "test_commit": "55114692e0af93836fdf8633c41e6c3ab30199d7",
+    "workflow_commit": "9b6cba797ace7df91a7b47b3377f47f561cbda4d",
+    "run_id": 47502645922,
+    "job_id": 145619891200,
+    "conclusion": "success",
+    "artifact_id": 15925118003,
+    "artifact_expires_at": "2027-01-04T09:08:12Z",
+    "artifact_zip_sha256": "5d725cbde2f7420bf31e21a5d4b1906e0b0993f78b17d470e521c9d305479e8c",
+    "index_sha256": "53aafc20c481247c3151be34ec5aafbfa655488b20103ca550c8b32f44098196",
+    "prior_report_hashes_matched": 3,
+    "deterministic_rebuild": "BYTE_IDENTICAL",
+    "unit_tests_passed": 6,
+    "counts": {
+      "identifiers": 587,
+      "component_records": 1984,
+      "terminal_labels": 403,
+      "terminal_occurrences": 557,
+      "drawn_edges": 33,
+      "cross_references": 705,
+      "firmware_references": 4,
+      "approved_electrical_edges": 0
+    },
+    "record_lookup_entries": 12715,
+    "profile_separation_verified": [
+      "4/23:1 pages 22 and 24",
+      "4/10:1 pages 34 and 36"
+    ],
+    "firmware_address_to_pin_approved": false,
+    "scope": "Lexical identifiers and explicit source-scoped pin and edge observations only. 33 of 90 drawn-edge observations admitted by strict endpoint adapter; 57 remain raw. No conductive path traversal. Four firmware JSON files imported losslessly, not independently verified ROM or mapped operands.",
+    "initial_failed_run": {
+      "id": 47502624112,
+      "reason": "Workflow was triggered before the unit test file was committed; zero discovered tests. Corrected by adding test file, subsequent run passed."
+    }
   }
 }
