@@ -1,0 +1,38 @@
+name: Integration pinned object inventory
+on:
+  push:
+    branches:
+      - integration/research-consolidation-20261205
+    paths:
+      - 'integration/tools/scan_pinned_objects.py'
+      - 'integration/tests/test_scan_pinned_objects.py'
+      - 'integration/manifests/I01_I02_remote_snapshot.json'
+      - '.github/workflows/integration-pinned-inventory.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  inventory:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout integration branch and full Git history
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+          lfs: false
+          submodules: false
+      - name: Synthetic regression
+        run: python3 -m unittest discover -s integration/tests -p 'test_scan_pinned_objects.py' -v
+      - name: Inventory pinned objects
+        run: |
+          python3 integration/tools/scan_pinned_objects.py --repo . --manifest integration/manifests/I01_I02_remote_snapshot.json --output inventory-output/pinned_objects.json
+          sha256sum inventory-output/pinned_objects.json
+      - name: Publish read-only inventory artifact
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: pinned-objects-inventory
+          path: inventory-output/pinned_objects.json
+          if-no-files-found: error
+          retention-days: 30
