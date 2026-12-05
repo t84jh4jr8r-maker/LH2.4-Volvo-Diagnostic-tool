@@ -1,0 +1,1451 @@
+{
+  "schema_version": 1,
+  "stage_id": "S00",
+  "batch_id": "S00-B13-C1-EZK-SEGMENTS",
+  "source_commit": "a335184923b6c677daf92f94f7de54f3f568d8c3",
+  "source_pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
+  "source_pdf_pages": 173,
+  "method": "Source-local external conductor inventory authored from original rendered p34/p36 and enlarged fuse/supply crops, including separate connector-side spans and junction branches. Compared with existing canonical circuits. Not an executable graph or independent second-person exhaustive signoff.",
+  "notation": "@ labels identify drawing side only, not physical cavity orientation or continuity. Repeated ground IDs with suffixes are separate drawn occurrences, not new ground IDs. Synthetic junction names are local. SCREEN_DEPICTION and DRAWN_BRIDGE are visual records, not unconditional galvanic edges. No polarity, internal contact state, pin rating, or sensor specification inferred.",
+  "pages": [
+    {
+      "printed_page": 34,
+      "pdf_page": 36,
+      "canonical_blob": "d7708770e7fc42c4360267e6858176ba19c42395",
+      "canonical_revision": "TP3904202-P034-R7",
+      "segment_count": 81,
+      "segments": [
+        {
+          "id": "P34-OBS-001",
+          "from": "1/1:-",
+          "to": "UNNUMBERED_BATTERY_GROUND_SYMBOL",
+          "printed_wire_label": null,
+          "kind": "GROUND_SYMBOL",
+          "source_region": "battery and ignition supply"
+        },
+        {
+          "id": "P34-OBS-002",
+          "from": "1/1:+",
+          "to": "15/1",
+          "printed_wire_label": "R",
+          "kind": "CONDUCTOR",
+          "source_region": "battery and ignition supply"
+        },
+        {
+          "id": "P34-OBS-003",
+          "from": "15/1:drawn lead A",
+          "to": "3/1:30 [left]",
+          "printed_wire_label": "R",
+          "kind": "CONDUCTOR",
+          "source_region": "battery and ignition supply"
+        },
+        {
+          "id": "P34-OBS-004",
+          "from": "15/1:drawn lead B",
+          "to": "3/1:30 [right]",
+          "printed_wire_label": "R",
+          "kind": "CONDUCTOR",
+          "source_region": "battery and ignition supply"
+        },
+        {
+          "id": "P34-OBS-005",
+          "from": "15/1",
+          "to": "11/2:upper region",
+          "printed_wire_label": "R",
+          "kind": "CONDUCTOR",
+          "source_region": "battery and ignition supply"
+        },
+        {
+          "id": "P34-OBS-006",
+          "from": "11/2:upper region",
+          "to": "11/1:upper region",
+          "printed_wire_label": null,
+          "kind": "DRAWN_BRIDGE",
+          "source_region": "battery and ignition supply"
+        },
+        {
+          "id": "P34-OBS-007",
+          "from": "11/1:3",
+          "to": "C2:9@fuse",
+          "printed_wire_label": "BN",
+          "kind": "CONDUCTOR",
+          "source_region": "battery and ignition supply"
+        },
+        {
+          "id": "P34-OBS-008",
+          "from": "C2:9@EZK",
+          "to": "4/10:5",
+          "printed_wire_label": "BN",
+          "kind": "CONDUCTOR",
+          "source_region": "battery and ignition supply"
+        },
+        {
+          "id": "P34-OBS-009",
+          "from": "3/1:15R",
+          "to": "J_SWITCHED_COIL",
+          "printed_wire_label": "BL-R",
+          "kind": "CONDUCTOR",
+          "source_region": "battery and ignition supply"
+        },
+        {
+          "id": "P34-OBS-010",
+          "from": "J_SWITCHED_COIL",
+          "to": "C3:6@switch",
+          "printed_wire_label": "R",
+          "kind": "CONDUCTOR",
+          "source_region": "battery and ignition supply"
+        },
+        {
+          "id": "P34-OBS-011",
+          "from": "C3:6@coil",
+          "to": "20/1:15",
+          "printed_wire_label": "BL",
+          "kind": "CONDUCTOR",
+          "source_region": "battery and ignition supply"
+        },
+        {
+          "id": "P34-OBS-012",
+          "from": "J_SWITCHED_COIL",
+          "to": "11/12:upper region",
+          "printed_wire_label": "BL-R",
+          "kind": "CONDUCTOR",
+          "source_region": "battery and ignition supply"
+        },
+        {
+          "id": "P34-OBS-013",
+          "from": "11/12:upper region",
+          "to": "11/13:upper region",
+          "printed_wire_label": null,
+          "kind": "DRAWN_BRIDGE",
+          "source_region": "battery and ignition supply"
+        },
+        {
+          "id": "P34-OBS-014",
+          "from": "11/13:upper region",
+          "to": "C2:28@fuse",
+          "printed_wire_label": "BL",
+          "kind": "CONDUCTOR",
+          "source_region": "battery and ignition supply"
+        },
+        {
+          "id": "P34-OBS-015",
+          "from": "C2:28@loads",
+          "to": "J_IGN",
+          "printed_wire_label": "BL",
+          "kind": "CONDUCTOR",
+          "source_region": "battery and ignition supply"
+        },
+        {
+          "id": "P34-OBS-016",
+          "from": "J_IGN",
+          "to": "4/10:6",
+          "printed_wire_label": "BL",
+          "kind": "CONDUCTOR",
+          "source_region": "battery and ignition supply"
+        },
+        {
+          "id": "P34-OBS-017",
+          "from": "J_IGN",
+          "to": "4/15:4",
+          "printed_wire_label": "BL",
+          "kind": "CONDUCTOR",
+          "source_region": "battery and ignition supply"
+        },
+        {
+          "id": "P34-OBS-018",
+          "from": "J_IGN",
+          "to": "17/11:A4",
+          "printed_wire_label": "BL",
+          "kind": "CONDUCTOR",
+          "source_region": "battery and ignition supply"
+        },
+        {
+          "id": "P34-OBS-019",
+          "from": "J_IGN",
+          "to": "8/17:2",
+          "printed_wire_label": "BL",
+          "kind": "OPTIONAL",
+          "source_region": "battery and ignition supply"
+        },
+        {
+          "id": "P34-OBS-020",
+          "from": "20/1:1",
+          "to": "C132:1@coil",
+          "printed_wire_label": "R-W",
+          "kind": "CONDUCTOR",
+          "source_region": "coil, tachometer and amplifier"
+        },
+        {
+          "id": "P34-OBS-021",
+          "from": "C132:1@amplifier",
+          "to": "J_COIL_NEG",
+          "printed_wire_label": "R-W",
+          "kind": "CONDUCTOR",
+          "source_region": "coil, tachometer and amplifier"
+        },
+        {
+          "id": "P34-OBS-022",
+          "from": "J_COIL_NEG",
+          "to": "4/15:1",
+          "printed_wire_label": "R-W",
+          "kind": "CONDUCTOR",
+          "source_region": "coil, tachometer and amplifier"
+        },
+        {
+          "id": "P34-OBS-023",
+          "from": "J_COIL_NEG",
+          "to": "C2:27@amplifier",
+          "printed_wire_label": "R-W",
+          "kind": "CONDUCTOR",
+          "source_region": "coil, tachometer and amplifier"
+        },
+        {
+          "id": "P34-OBS-024",
+          "from": "C2:27@cluster",
+          "to": "5/1A:6",
+          "printed_wire_label": "R-W",
+          "kind": "CONDUCTOR",
+          "source_region": "coil, tachometer and amplifier"
+        },
+        {
+          "id": "P34-OBS-025",
+          "from": "20/1:HT",
+          "to": "20/2:HT",
+          "printed_wire_label": null,
+          "kind": "CONDUCTOR",
+          "source_region": "coil, tachometer and amplifier"
+        },
+        {
+          "id": "P34-OBS-026",
+          "from": "20/2:output depicted",
+          "to": "20/3-6",
+          "printed_wire_label": null,
+          "kind": "CONDUCTOR",
+          "source_region": "coil, tachometer and amplifier"
+        },
+        {
+          "id": "P34-OBS-027",
+          "from": "4/10:16",
+          "to": "4/15:5",
+          "printed_wire_label": "GR",
+          "kind": "CONDUCTOR",
+          "source_region": "coil, tachometer and amplifier"
+        },
+        {
+          "id": "P34-OBS-028",
+          "from": "4/15:3",
+          "to": "SCREEN_AMP_COMMAND",
+          "printed_wire_label": "GR",
+          "kind": "SCREEN_DEPICTION",
+          "source_region": "coil, tachometer and amplifier"
+        },
+        {
+          "id": "P34-OBS-029",
+          "from": "4/15:2",
+          "to": "J_AMP_GND",
+          "printed_wire_label": "SB",
+          "kind": "CONDUCTOR",
+          "source_region": "coil, tachometer and amplifier"
+        },
+        {
+          "id": "P34-OBS-030",
+          "from": "4/10:14",
+          "to": "J_AMP_GND",
+          "printed_wire_label": "SB",
+          "kind": "OPTIONAL_DASHED",
+          "source_region": "coil, tachometer and amplifier"
+        },
+        {
+          "id": "P34-OBS-031",
+          "from": "J_AMP_GND",
+          "to": "C132:2@amp",
+          "printed_wire_label": "SB",
+          "kind": "CONDUCTOR",
+          "source_region": "coil, tachometer and amplifier"
+        },
+        {
+          "id": "P34-OBS-032",
+          "from": "C132:2@ground",
+          "to": "31/32 [amp]",
+          "printed_wire_label": "SB",
+          "kind": "CONDUCTOR",
+          "source_region": "coil, tachometer and amplifier"
+        },
+        {
+          "id": "P34-OBS-033",
+          "from": "7/25:upper",
+          "to": "C156:1@sensor",
+          "printed_wire_label": null,
+          "kind": "CONDUCTOR",
+          "source_region": "sensor circuits"
+        },
+        {
+          "id": "P34-OBS-034",
+          "from": "C156:1@ECU",
+          "to": "4/10:10",
+          "printed_wire_label": "R",
+          "kind": "CONDUCTOR",
+          "source_region": "sensor circuits"
+        },
+        {
+          "id": "P34-OBS-035",
+          "from": "7/25:middle",
+          "to": "C156:2@sensor",
+          "printed_wire_label": null,
+          "kind": "CONDUCTOR",
+          "source_region": "sensor circuits"
+        },
+        {
+          "id": "P34-OBS-036",
+          "from": "C156:2@ECU",
+          "to": "4/10:23",
+          "printed_wire_label": "BL",
+          "kind": "CONDUCTOR",
+          "source_region": "sensor circuits"
+        },
+        {
+          "id": "P34-OBS-037",
+          "from": "7/25:lower",
+          "to": "C156:3@sensor",
+          "printed_wire_label": null,
+          "kind": "CONDUCTOR",
+          "source_region": "sensor circuits"
+        },
+        {
+          "id": "P34-OBS-038",
+          "from": "C156:3@ECU",
+          "to": "4/10:11",
+          "printed_wire_label": "SB",
+          "kind": "CONDUCTOR",
+          "source_region": "sensor circuits"
+        },
+        {
+          "id": "P34-OBS-039",
+          "from": "CPS pair sensor side",
+          "to": "SCREEN_CPS_SENSOR",
+          "printed_wire_label": null,
+          "kind": "SCREEN_DEPICTION",
+          "source_region": "sensor circuits"
+        },
+        {
+          "id": "P34-OBS-040",
+          "from": "CPS pair ECU side",
+          "to": "SCREEN_CPS_ECU",
+          "printed_wire_label": null,
+          "kind": "SCREEN_DEPICTION",
+          "source_region": "sensor circuits"
+        },
+        {
+          "id": "P34-OBS-041",
+          "from": "7/24:1",
+          "to": "C132:6@sensor",
+          "printed_wire_label": "GN",
+          "kind": "CONDUCTOR",
+          "source_region": "sensor circuits"
+        },
+        {
+          "id": "P34-OBS-042",
+          "from": "C132:6@ECU",
+          "to": "4/10:13",
+          "printed_wire_label": "GN",
+          "kind": "CONDUCTOR",
+          "source_region": "sensor circuits"
+        },
+        {
+          "id": "P34-OBS-043",
+          "from": "7/24:2",
+          "to": "C132:7@sensor",
+          "printed_wire_label": "SB",
+          "kind": "CONDUCTOR",
+          "source_region": "sensor circuits"
+        },
+        {
+          "id": "P34-OBS-044",
+          "from": "C132:7@ECU",
+          "to": "4/10:12",
+          "printed_wire_label": "SB",
+          "kind": "CONDUCTOR",
+          "source_region": "sensor circuits"
+        },
+        {
+          "id": "P34-OBS-045",
+          "from": "knock pair sensor side",
+          "to": "SCREEN_KNOCK_SENSOR",
+          "printed_wire_label": null,
+          "kind": "SCREEN_DEPICTION",
+          "source_region": "sensor circuits"
+        },
+        {
+          "id": "P34-OBS-046",
+          "from": "knock pair ECU side",
+          "to": "SCREEN_KNOCK_ECU",
+          "printed_wire_label": null,
+          "kind": "SCREEN_DEPICTION",
+          "source_region": "sensor circuits"
+        },
+        {
+          "id": "P34-OBS-047",
+          "from": "7/16:upper",
+          "to": "C54:4@sensor",
+          "printed_wire_label": "GR-W",
+          "kind": "CONDUCTOR",
+          "source_region": "sensor circuits"
+        },
+        {
+          "id": "P34-OBS-048",
+          "from": "C54:4@LH",
+          "to": "4/23:13",
+          "printed_wire_label": "GR-W",
+          "kind": "CONDUCTOR",
+          "source_region": "sensor circuits"
+        },
+        {
+          "id": "P34-OBS-049",
+          "from": "7/16:lower",
+          "to": "C51:7@sensor",
+          "printed_wire_label": "R-SB",
+          "kind": "CONDUCTOR",
+          "source_region": "sensor circuits"
+        },
+        {
+          "id": "P34-OBS-050",
+          "from": "C51:7@EZK",
+          "to": "4/10:2",
+          "printed_wire_label": "R-SB",
+          "kind": "CONDUCTOR",
+          "source_region": "sensor circuits"
+        },
+        {
+          "id": "P34-OBS-051",
+          "from": "3/50:harness1",
+          "to": "J_TPS_IDLE",
+          "printed_wire_label": "OR",
+          "kind": "CONDUCTOR",
+          "source_region": "TPS"
+        },
+        {
+          "id": "P34-OBS-052",
+          "from": "J_TPS_IDLE",
+          "to": "C51:6@TPS",
+          "printed_wire_label": "OR",
+          "kind": "CONDUCTOR",
+          "source_region": "TPS"
+        },
+        {
+          "id": "P34-OBS-053",
+          "from": "C51:6@EZK",
+          "to": "4/10:7",
+          "printed_wire_label": "OR",
+          "kind": "CONDUCTOR",
+          "source_region": "TPS"
+        },
+        {
+          "id": "P34-OBS-054",
+          "from": "J_TPS_IDLE",
+          "to": "C54:8@TPS",
+          "printed_wire_label": "OR",
+          "kind": "CONDUCTOR",
+          "source_region": "TPS"
+        },
+        {
+          "id": "P34-OBS-055",
+          "from": "C54:8@LH",
+          "to": "4/23:2",
+          "printed_wire_label": "OR",
+          "kind": "CONDUCTOR",
+          "source_region": "TPS"
+        },
+        {
+          "id": "P34-OBS-056",
+          "from": "3/50:harness2",
+          "to": "31/32 [TPS]",
+          "printed_wire_label": "SB",
+          "kind": "CONDUCTOR",
+          "source_region": "TPS"
+        },
+        {
+          "id": "P34-OBS-057",
+          "from": "4/23:22",
+          "to": "C3:11@LH",
+          "printed_wire_label": "BN-W",
+          "kind": "CONDUCTOR",
+          "source_region": "intermodule wiring"
+        },
+        {
+          "id": "P34-OBS-058",
+          "from": "C3:11@EZK",
+          "to": "C2:26@LH",
+          "printed_wire_label": "BN-W",
+          "kind": "CONDUCTOR",
+          "source_region": "intermodule wiring"
+        },
+        {
+          "id": "P34-OBS-059",
+          "from": "5/1C:9",
+          "to": "C2:26@LH",
+          "printed_wire_label": "BN-W",
+          "kind": "CONDUCTOR",
+          "source_region": "intermodule wiring"
+        },
+        {
+          "id": "P34-OBS-060",
+          "from": "C2:26@EZK",
+          "to": "4/10:3",
+          "printed_wire_label": "BN-W",
+          "kind": "CONDUCTOR",
+          "source_region": "intermodule wiring"
+        },
+        {
+          "id": "P34-OBS-061",
+          "from": "4/23:28",
+          "to": "C3:19@LH",
+          "printed_wire_label": "GR-R",
+          "kind": "CONDUCTOR",
+          "source_region": "intermodule wiring"
+        },
+        {
+          "id": "P34-OBS-062",
+          "from": "C3:19@EZK",
+          "to": "C2:37@LH",
+          "printed_wire_label": "GR-R",
+          "kind": "CONDUCTOR",
+          "source_region": "intermodule wiring"
+        },
+        {
+          "id": "P34-OBS-063",
+          "from": "C2:37@EZK",
+          "to": "4/10:4",
+          "printed_wire_label": "GR-R",
+          "kind": "CONDUCTOR",
+          "source_region": "intermodule wiring"
+        },
+        {
+          "id": "P34-OBS-064",
+          "from": "4/23:1",
+          "to": "C3:18@LH",
+          "printed_wire_label": "Y-GR",
+          "kind": "CONDUCTOR",
+          "source_region": "intermodule wiring"
+        },
+        {
+          "id": "P34-OBS-065",
+          "from": "C3:18@EZK",
+          "to": "C2:29@LH",
+          "printed_wire_label": "Y-GR",
+          "kind": "CONDUCTOR",
+          "source_region": "intermodule wiring"
+        },
+        {
+          "id": "P34-OBS-066",
+          "from": "C2:29@EZK",
+          "to": "4/10:17",
+          "printed_wire_label": "Y-GR",
+          "kind": "CONDUCTOR",
+          "source_region": "intermodule wiring"
+        },
+        {
+          "id": "P34-OBS-067",
+          "from": "4/23:25",
+          "to": "C55:2@LH",
+          "printed_wire_label": "Y",
+          "kind": "CONDUCTOR",
+          "source_region": "intermodule wiring"
+        },
+        {
+          "id": "P34-OBS-068",
+          "from": "C55:2@EZK",
+          "to": "C50:7@LH",
+          "printed_wire_label": "Y",
+          "kind": "CONDUCTOR",
+          "source_region": "intermodule wiring"
+        },
+        {
+          "id": "P34-OBS-069",
+          "from": "C50:7@EZK",
+          "to": "4/10:8",
+          "printed_wire_label": "Y",
+          "kind": "CONDUCTOR",
+          "source_region": "intermodule wiring"
+        },
+        {
+          "id": "P34-OBS-070",
+          "from": "4/10:20",
+          "to": "C51:3@EZK",
+          "printed_wire_label": "BN (BN-SB)",
+          "kind": "CONDUCTOR",
+          "source_region": "ECU ground, diagnostic and EGR"
+        },
+        {
+          "id": "P34-OBS-071",
+          "from": "C51:3@ground",
+          "to": "31/33 [EZK]",
+          "printed_wire_label": "BN (BN-SB)",
+          "kind": "CONDUCTOR",
+          "source_region": "ECU ground, diagnostic and EGR"
+        },
+        {
+          "id": "P34-OBS-072",
+          "from": "4/10:1",
+          "to": "17/11:A6",
+          "printed_wire_label": "Y-R",
+          "kind": "CONDUCTOR",
+          "source_region": "ECU ground, diagnostic and EGR"
+        },
+        {
+          "id": "P34-OBS-073",
+          "from": "17/11:A8",
+          "to": "31/2 [diagnostic]",
+          "printed_wire_label": "SB",
+          "kind": "CONDUCTOR",
+          "source_region": "ECU ground, diagnostic and EGR"
+        },
+        {
+          "id": "P34-OBS-074",
+          "from": "4/10:15",
+          "to": "8/17:1",
+          "printed_wire_label": "GN-R",
+          "kind": "OPTIONAL",
+          "source_region": "ECU ground, diagnostic and EGR"
+        },
+        {
+          "id": "P34-OBS-075",
+          "from": "4/10:22",
+          "to": "C132:3@EZK",
+          "printed_wire_label": "Y-SB",
+          "kind": "OPTIONAL",
+          "source_region": "ECU ground, diagnostic and EGR"
+        },
+        {
+          "id": "P34-OBS-076",
+          "from": "C132:3@EGR",
+          "to": "EGR_UNNUMBERED_CONNECTOR:1@ECU",
+          "printed_wire_label": "Y-SB",
+          "kind": "OPTIONAL",
+          "source_region": "ECU ground, diagnostic and EGR"
+        },
+        {
+          "id": "P34-OBS-077",
+          "from": "EGR_UNNUMBERED_CONNECTOR:1@sensor",
+          "to": "7/37:lead_A",
+          "printed_wire_label": "SB",
+          "kind": "OPTIONAL",
+          "source_region": "ECU ground, diagnostic and EGR"
+        },
+        {
+          "id": "P34-OBS-078",
+          "from": "7/37:lead_B",
+          "to": "EGR_UNNUMBERED_CONNECTOR:2@sensor",
+          "printed_wire_label": "SB",
+          "kind": "OPTIONAL",
+          "source_region": "ECU ground, diagnostic and EGR"
+        },
+        {
+          "id": "P34-OBS-079",
+          "from": "EGR_UNNUMBERED_CONNECTOR:2@ground",
+          "to": "31/33 [EGR]",
+          "printed_wire_label": "BN",
+          "kind": "OPTIONAL",
+          "source_region": "ECU ground, diagnostic and EGR"
+        },
+        {
+          "id": "P34-OBS-080",
+          "from": "3/50:harness3",
+          "to": "C54:7@TPS",
+          "printed_wire_label": "R-W",
+          "kind": "CONDUCTOR",
+          "source_region": "NA full-load TPS"
+        },
+        {
+          "id": "P34-OBS-081",
+          "from": "C54:7@LH",
+          "to": "4/23:3",
+          "printed_wire_label": "R-W",
+          "kind": "CONDUCTOR",
+          "source_region": "NA full-load TPS"
+        }
+      ],
+      "source_boundary_notes": [
+        "B+ and 15R coil supply cross without junction dot.",
+        "EGR dashed B230FD only.",
+        "4/15:3 GR screen separated from SB pin2.",
+        "Upper F1/F2 and F12/F13 bridge groups separate; socket contact details not established."
+      ]
+    },
+    {
+      "printed_page": 36,
+      "pdf_page": 38,
+      "canonical_blob": "08e9fbf2c7fcd6d44ade6874b296316ff2c671fa",
+      "canonical_revision": "TP3904202-P036-R3",
+      "segment_count": 91,
+      "segments": [
+        {
+          "id": "P36-OBS-001",
+          "from": "1/1:-",
+          "to": "UNNUMBERED_BATTERY_GROUND_SYMBOL",
+          "printed_wire_label": null,
+          "kind": "GROUND_SYMBOL",
+          "source_region": "battery, fuel relay, RSR and ignition supply"
+        },
+        {
+          "id": "P36-OBS-002",
+          "from": "1/1:+",
+          "to": "15/1",
+          "printed_wire_label": "R",
+          "kind": "CONDUCTOR",
+          "source_region": "battery, fuel relay, RSR and ignition supply"
+        },
+        {
+          "id": "P36-OBS-003",
+          "from": "15/1:drawn lead A",
+          "to": "3/1:30 [left]",
+          "printed_wire_label": "R",
+          "kind": "CONDUCTOR",
+          "source_region": "battery, fuel relay, RSR and ignition supply"
+        },
+        {
+          "id": "P36-OBS-004",
+          "from": "15/1:drawn lead B",
+          "to": "3/1:30 [right]",
+          "printed_wire_label": "R",
+          "kind": "CONDUCTOR",
+          "source_region": "battery, fuel relay, RSR and ignition supply"
+        },
+        {
+          "id": "P36-OBS-005",
+          "from": "15/1",
+          "to": "11/2:upper region",
+          "printed_wire_label": "R",
+          "kind": "CONDUCTOR",
+          "source_region": "battery, fuel relay, RSR and ignition supply"
+        },
+        {
+          "id": "P36-OBS-006",
+          "from": "11/2:upper region",
+          "to": "11/1:upper region",
+          "printed_wire_label": null,
+          "kind": "DRAWN_BRIDGE",
+          "source_region": "battery, fuel relay, RSR and ignition supply"
+        },
+        {
+          "id": "P36-OBS-007",
+          "from": "1/1:+",
+          "to": "J_RSR_BAT",
+          "printed_wire_label": "R",
+          "kind": "CONDUCTOR",
+          "source_region": "battery, fuel relay, RSR and ignition supply"
+        },
+        {
+          "id": "P36-OBS-008",
+          "from": "J_RSR_BAT",
+          "to": "2/12:4",
+          "printed_wire_label": "R",
+          "kind": "CONDUCTOR",
+          "source_region": "battery, fuel relay, RSR and ignition supply"
+        },
+        {
+          "id": "P36-OBS-009",
+          "from": "J_RSR_BAT",
+          "to": "C2:10@relay",
+          "printed_wire_label": "BN",
+          "kind": "CONDUCTOR",
+          "source_region": "battery, fuel relay, RSR and ignition supply"
+        },
+        {
+          "id": "P36-OBS-010",
+          "from": "C2:10@fuse",
+          "to": "11/1:upper region",
+          "printed_wire_label": "BN",
+          "kind": "CONDUCTOR",
+          "source_region": "battery, fuel relay, RSR and ignition supply"
+        },
+        {
+          "id": "P36-OBS-011",
+          "from": "11/1:2",
+          "to": "2/13:3",
+          "printed_wire_label": "BN",
+          "kind": "CONDUCTOR",
+          "source_region": "battery, fuel relay, RSR and ignition supply"
+        },
+        {
+          "id": "P36-OBS-012",
+          "from": "11/1:3",
+          "to": "C2:32@fuse",
+          "printed_wire_label": "BN",
+          "kind": "CONDUCTOR",
+          "source_region": "battery, fuel relay, RSR and ignition supply"
+        },
+        {
+          "id": "P36-OBS-013",
+          "from": "C2:32@EZK",
+          "to": "4/10:5",
+          "printed_wire_label": "BN (BN-W)",
+          "kind": "CONDUCTOR",
+          "source_region": "battery, fuel relay, RSR and ignition supply"
+        },
+        {
+          "id": "P36-OBS-014",
+          "from": "4/23:21",
+          "to": "C3:22@LH",
+          "printed_wire_label": "R",
+          "kind": "CONDUCTOR",
+          "source_region": "battery, fuel relay, RSR and ignition supply"
+        },
+        {
+          "id": "P36-OBS-015",
+          "from": "C3:22@relay",
+          "to": "2/13:4",
+          "printed_wire_label": "R",
+          "kind": "CONDUCTOR",
+          "source_region": "battery, fuel relay, RSR and ignition supply"
+        },
+        {
+          "id": "P36-OBS-016",
+          "from": "2/13:1",
+          "to": "2/13:6",
+          "printed_wire_label": "BL-Y",
+          "kind": "CONDUCTOR",
+          "source_region": "battery, fuel relay, RSR and ignition supply"
+        },
+        {
+          "id": "P36-OBS-017",
+          "from": "2/13:6",
+          "to": "C2:33@fuel relay",
+          "printed_wire_label": "BL-Y",
+          "kind": "CONDUCTOR",
+          "source_region": "battery, fuel relay, RSR and ignition supply"
+        },
+        {
+          "id": "P36-OBS-018",
+          "from": "C2:33@RSR",
+          "to": "2/12:2",
+          "printed_wire_label": "BL-Y",
+          "kind": "CONDUCTOR",
+          "source_region": "battery, fuel relay, RSR and ignition supply"
+        },
+        {
+          "id": "P36-OBS-019",
+          "from": "2/12:1",
+          "to": "31/2 [RSR]",
+          "printed_wire_label": "SB",
+          "kind": "CONDUCTOR",
+          "source_region": "battery, fuel relay, RSR and ignition supply"
+        },
+        {
+          "id": "P36-OBS-020",
+          "from": "2/12:3",
+          "to": "J_RSR_OUT",
+          "printed_wire_label": "GR",
+          "kind": "CONDUCTOR",
+          "source_region": "battery, fuel relay, RSR and ignition supply"
+        },
+        {
+          "id": "P36-OBS-021",
+          "from": "J_RSR_OUT",
+          "to": "20/15:2",
+          "printed_wire_label": "GR",
+          "kind": "CONDUCTOR",
+          "source_region": "battery, fuel relay, RSR and ignition supply"
+        },
+        {
+          "id": "P36-OBS-022",
+          "from": "J_RSR_OUT",
+          "to": "C132:5@relay",
+          "printed_wire_label": "BL",
+          "kind": "CONDUCTOR",
+          "source_region": "battery, fuel relay, RSR and ignition supply"
+        },
+        {
+          "id": "P36-OBS-023",
+          "from": "C132:5@coil",
+          "to": "20/1:15",
+          "printed_wire_label": "BL",
+          "kind": "CONDUCTOR",
+          "source_region": "battery, fuel relay, RSR and ignition supply"
+        },
+        {
+          "id": "P36-OBS-024",
+          "from": "3/1:15R",
+          "to": "11/12:upper region",
+          "printed_wire_label": "BL-R",
+          "kind": "CONDUCTOR",
+          "source_region": "battery, fuel relay, RSR and ignition supply"
+        },
+        {
+          "id": "P36-OBS-025",
+          "from": "11/12:upper region",
+          "to": "11/13:upper region",
+          "printed_wire_label": null,
+          "kind": "DRAWN_BRIDGE",
+          "source_region": "battery, fuel relay, RSR and ignition supply"
+        },
+        {
+          "id": "P36-OBS-026",
+          "from": "11/13:upper region",
+          "to": "C2:28@fuse",
+          "printed_wire_label": "BL",
+          "kind": "CONDUCTOR",
+          "source_region": "battery, fuel relay, RSR and ignition supply"
+        },
+        {
+          "id": "P36-OBS-027",
+          "from": "C2:28@loads",
+          "to": "J_IGN",
+          "printed_wire_label": "BL",
+          "kind": "CONDUCTOR",
+          "source_region": "battery, fuel relay, RSR and ignition supply"
+        },
+        {
+          "id": "P36-OBS-028",
+          "from": "J_IGN",
+          "to": "4/10:6",
+          "printed_wire_label": "BL",
+          "kind": "CONDUCTOR",
+          "source_region": "battery, fuel relay, RSR and ignition supply"
+        },
+        {
+          "id": "P36-OBS-029",
+          "from": "J_IGN",
+          "to": "4/15:4",
+          "printed_wire_label": "BL",
+          "kind": "CONDUCTOR",
+          "source_region": "battery, fuel relay, RSR and ignition supply"
+        },
+        {
+          "id": "P36-OBS-030",
+          "from": "J_IGN",
+          "to": "17/11:A4",
+          "printed_wire_label": "BL",
+          "kind": "CONDUCTOR",
+          "source_region": "battery, fuel relay, RSR and ignition supply"
+        },
+        {
+          "id": "P36-OBS-031",
+          "from": "J_IGN",
+          "to": "8/17:2",
+          "printed_wire_label": "BL",
+          "kind": "OPTIONAL",
+          "source_region": "battery, fuel relay, RSR and ignition supply"
+        },
+        {
+          "id": "P36-OBS-032",
+          "from": "20/1:1",
+          "to": "C132:1@coil",
+          "printed_wire_label": "R-W",
+          "kind": "CONDUCTOR",
+          "source_region": "coil, tachometer and amplifier"
+        },
+        {
+          "id": "P36-OBS-033",
+          "from": "C132:1@amplifier",
+          "to": "J_COIL_NEG",
+          "printed_wire_label": "R-W",
+          "kind": "CONDUCTOR",
+          "source_region": "coil, tachometer and amplifier"
+        },
+        {
+          "id": "P36-OBS-034",
+          "from": "J_COIL_NEG",
+          "to": "4/15:1",
+          "printed_wire_label": "R-W",
+          "kind": "CONDUCTOR",
+          "source_region": "coil, tachometer and amplifier"
+        },
+        {
+          "id": "P36-OBS-035",
+          "from": "J_COIL_NEG",
+          "to": "C2:27@amplifier",
+          "printed_wire_label": "R-W",
+          "kind": "CONDUCTOR",
+          "source_region": "coil, tachometer and amplifier"
+        },
+        {
+          "id": "P36-OBS-036",
+          "from": "C2:27@cluster",
+          "to": "5/1:A [terminal not printed]",
+          "printed_wire_label": "R-W",
+          "kind": "CONDUCTOR",
+          "source_region": "coil, tachometer and amplifier"
+        },
+        {
+          "id": "P36-OBS-037",
+          "from": "20/1:HT",
+          "to": "20/2:HT",
+          "printed_wire_label": null,
+          "kind": "CONDUCTOR",
+          "source_region": "coil, tachometer and amplifier"
+        },
+        {
+          "id": "P36-OBS-038",
+          "from": "20/2:output depicted",
+          "to": "20/3-6",
+          "printed_wire_label": null,
+          "kind": "CONDUCTOR",
+          "source_region": "coil, tachometer and amplifier"
+        },
+        {
+          "id": "P36-OBS-039",
+          "from": "4/10:16",
+          "to": "4/15:5",
+          "printed_wire_label": "GR",
+          "kind": "CONDUCTOR",
+          "source_region": "coil, tachometer and amplifier"
+        },
+        {
+          "id": "P36-OBS-040",
+          "from": "4/15:3",
+          "to": "SCREEN_AMP_COMMAND",
+          "printed_wire_label": "GR",
+          "kind": "SCREEN_DEPICTION",
+          "source_region": "coil, tachometer and amplifier"
+        },
+        {
+          "id": "P36-OBS-041",
+          "from": "4/15:2",
+          "to": "J_AMP_GND",
+          "printed_wire_label": "SB",
+          "kind": "CONDUCTOR",
+          "source_region": "coil, tachometer and amplifier"
+        },
+        {
+          "id": "P36-OBS-042",
+          "from": "4/10:14",
+          "to": "J_AMP_GND",
+          "printed_wire_label": "SB",
+          "kind": "OPTIONAL_DASHED",
+          "source_region": "coil, tachometer and amplifier"
+        },
+        {
+          "id": "P36-OBS-043",
+          "from": "J_AMP_GND",
+          "to": "C132:2@amp",
+          "printed_wire_label": "SB",
+          "kind": "CONDUCTOR",
+          "source_region": "coil, tachometer and amplifier"
+        },
+        {
+          "id": "P36-OBS-044",
+          "from": "C132:2@ground",
+          "to": "31/32 [amp]",
+          "printed_wire_label": "SB",
+          "kind": "CONDUCTOR",
+          "source_region": "coil, tachometer and amplifier"
+        },
+        {
+          "id": "P36-OBS-045",
+          "from": "7/25:upper",
+          "to": "C156:1@sensor",
+          "printed_wire_label": null,
+          "kind": "CONDUCTOR",
+          "source_region": "sensor circuits"
+        },
+        {
+          "id": "P36-OBS-046",
+          "from": "C156:1@ECU",
+          "to": "4/10:10",
+          "printed_wire_label": "R",
+          "kind": "CONDUCTOR",
+          "source_region": "sensor circuits"
+        },
+        {
+          "id": "P36-OBS-047",
+          "from": "7/25:middle",
+          "to": "C156:2@sensor",
+          "printed_wire_label": null,
+          "kind": "CONDUCTOR",
+          "source_region": "sensor circuits"
+        },
+        {
+          "id": "P36-OBS-048",
+          "from": "C156:2@ECU",
+          "to": "4/10:23",
+          "printed_wire_label": "BL",
+          "kind": "CONDUCTOR",
+          "source_region": "sensor circuits"
+        },
+        {
+          "id": "P36-OBS-049",
+          "from": "7/25:lower",
+          "to": "C156:3@sensor",
+          "printed_wire_label": null,
+          "kind": "CONDUCTOR",
+          "source_region": "sensor circuits"
+        },
+        {
+          "id": "P36-OBS-050",
+          "from": "C156:3@ECU",
+          "to": "4/10:11",
+          "printed_wire_label": "SB",
+          "kind": "CONDUCTOR",
+          "source_region": "sensor circuits"
+        },
+        {
+          "id": "P36-OBS-051",
+          "from": "CPS pair sensor side",
+          "to": "SCREEN_CPS_SENSOR",
+          "printed_wire_label": null,
+          "kind": "SCREEN_DEPICTION",
+          "source_region": "sensor circuits"
+        },
+        {
+          "id": "P36-OBS-052",
+          "from": "CPS pair ECU side",
+          "to": "SCREEN_CPS_ECU",
+          "printed_wire_label": null,
+          "kind": "SCREEN_DEPICTION",
+          "source_region": "sensor circuits"
+        },
+        {
+          "id": "P36-OBS-053",
+          "from": "7/24:1",
+          "to": "C132:6@sensor",
+          "printed_wire_label": "GN",
+          "kind": "CONDUCTOR",
+          "source_region": "sensor circuits"
+        },
+        {
+          "id": "P36-OBS-054",
+          "from": "C132:6@ECU",
+          "to": "4/10:13",
+          "printed_wire_label": "GN",
+          "kind": "CONDUCTOR",
+          "source_region": "sensor circuits"
+        },
+        {
+          "id": "P36-OBS-055",
+          "from": "7/24:2",
+          "to": "C132:7@sensor",
+          "printed_wire_label": "SB",
+          "kind": "CONDUCTOR",
+          "source_region": "sensor circuits"
+        },
+        {
+          "id": "P36-OBS-056",
+          "from": "C132:7@ECU",
+          "to": "4/10:12",
+          "printed_wire_label": "SB",
+          "kind": "CONDUCTOR",
+          "source_region": "sensor circuits"
+        },
+        {
+          "id": "P36-OBS-057",
+          "from": "knock pair sensor side",
+          "to": "SCREEN_KNOCK_SENSOR",
+          "printed_wire_label": null,
+          "kind": "SCREEN_DEPICTION",
+          "source_region": "sensor circuits"
+        },
+        {
+          "id": "P36-OBS-058",
+          "from": "knock pair ECU side",
+          "to": "SCREEN_KNOCK_ECU",
+          "printed_wire_label": null,
+          "kind": "SCREEN_DEPICTION",
+          "source_region": "sensor circuits"
+        },
+        {
+          "id": "P36-OBS-059",
+          "from": "7/16:upper",
+          "to": "C54:4@sensor",
+          "printed_wire_label": "GR-W",
+          "kind": "CONDUCTOR",
+          "source_region": "sensor circuits"
+        },
+        {
+          "id": "P36-OBS-060",
+          "from": "C54:4@LH",
+          "to": "4/23:13",
+          "printed_wire_label": "GR-W",
+          "kind": "CONDUCTOR",
+          "source_region": "sensor circuits"
+        },
+        {
+          "id": "P36-OBS-061",
+          "from": "7/16:lower",
+          "to": "C51:7@sensor",
+          "printed_wire_label": "R-SB",
+          "kind": "CONDUCTOR",
+          "source_region": "sensor circuits"
+        },
+        {
+          "id": "P36-OBS-062",
+          "from": "C51:7@EZK",
+          "to": "4/10:2",
+          "printed_wire_label": "R-SB",
+          "kind": "CONDUCTOR",
+          "source_region": "sensor circuits"
+        },
+        {
+          "id": "P36-OBS-063",
+          "from": "3/50:harness1",
+          "to": "J_TPS_IDLE",
+          "printed_wire_label": "OR",
+          "kind": "CONDUCTOR",
+          "source_region": "TPS"
+        },
+        {
+          "id": "P36-OBS-064",
+          "from": "J_TPS_IDLE",
+          "to": "C51:6@TPS",
+          "printed_wire_label": "OR",
+          "kind": "CONDUCTOR",
+          "source_region": "TPS"
+        },
+        {
+          "id": "P36-OBS-065",
+          "from": "C51:6@EZK",
+          "to": "4/10:7",
+          "printed_wire_label": "OR",
+          "kind": "CONDUCTOR",
+          "source_region": "TPS"
+        },
+        {
+          "id": "P36-OBS-066",
+          "from": "J_TPS_IDLE",
+          "to": "C54:8@TPS",
+          "printed_wire_label": "OR",
+          "kind": "CONDUCTOR",
+          "source_region": "TPS"
+        },
+        {
+          "id": "P36-OBS-067",
+          "from": "C54:8@LH",
+          "to": "4/23:2",
+          "printed_wire_label": "OR",
+          "kind": "CONDUCTOR",
+          "source_region": "TPS"
+        },
+        {
+          "id": "P36-OBS-068",
+          "from": "3/50:harness2",
+          "to": "31/32 [TPS]",
+          "printed_wire_label": "SB",
+          "kind": "CONDUCTOR",
+          "source_region": "TPS"
+        },
+        {
+          "id": "P36-OBS-069",
+          "from": "4/23:22",
+          "to": "C3:11@LH",
+          "printed_wire_label": "BN-W",
+          "kind": "CONDUCTOR",
+          "source_region": "intermodule wiring"
+        },
+        {
+          "id": "P36-OBS-070",
+          "from": "C3:11@EZK",
+          "to": "C2:26@LH",
+          "printed_wire_label": "BN-W",
+          "kind": "CONDUCTOR",
+          "source_region": "intermodule wiring"
+        },
+        {
+          "id": "P36-OBS-071",
+          "from": "5/1C:9",
+          "to": "C2:26@LH",
+          "printed_wire_label": "BN-W",
+          "kind": "CONDUCTOR",
+          "source_region": "intermodule wiring"
+        },
+        {
+          "id": "P36-OBS-072",
+          "from": "C2:26@EZK",
+          "to": "4/10:3",
+          "printed_wire_label": "BN-W",
+          "kind": "CONDUCTOR",
+          "source_region": "intermodule wiring"
+        },
+        {
+          "id": "P36-OBS-073",
+          "from": "4/23:28",
+          "to": "C3:19@LH",
+          "printed_wire_label": "GR-R",
+          "kind": "CONDUCTOR",
+          "source_region": "intermodule wiring"
+        },
+        {
+          "id": "P36-OBS-074",
+          "from": "C3:19@EZK",
+          "to": "C2:37@LH",
+          "printed_wire_label": "GR-R",
+          "kind": "CONDUCTOR",
+          "source_region": "intermodule wiring"
+        },
+        {
+          "id": "P36-OBS-075",
+          "from": "C2:37@EZK",
+          "to": "4/10:4",
+          "printed_wire_label": "GR-R",
+          "kind": "CONDUCTOR",
+          "source_region": "intermodule wiring"
+        },
+        {
+          "id": "P36-OBS-076",
+          "from": "4/23:1",
+          "to": "C3:18@LH",
+          "printed_wire_label": "Y-GR",
+          "kind": "CONDUCTOR",
+          "source_region": "intermodule wiring"
+        },
+        {
+          "id": "P36-OBS-077",
+          "from": "C3:18@EZK",
+          "to": "C2:29@LH",
+          "printed_wire_label": "Y-GR",
+          "kind": "CONDUCTOR",
+          "source_region": "intermodule wiring"
+        },
+        {
+          "id": "P36-OBS-078",
+          "from": "C2:29@EZK",
+          "to": "4/10:17",
+          "printed_wire_label": "Y-GR",
+          "kind": "CONDUCTOR",
+          "source_region": "intermodule wiring"
+        },
+        {
+          "id": "P36-OBS-079",
+          "from": "4/23:25",
+          "to": "C55:2@LH",
+          "printed_wire_label": "Y",
+          "kind": "CONDUCTOR",
+          "source_region": "intermodule wiring"
+        },
+        {
+          "id": "P36-OBS-080",
+          "from": "C55:2@EZK",
+          "to": "C50:7@LH",
+          "printed_wire_label": "Y",
+          "kind": "CONDUCTOR",
+          "source_region": "intermodule wiring"
+        },
+        {
+          "id": "P36-OBS-081",
+          "from": "C50:7@EZK",
+          "to": "4/10:8",
+          "printed_wire_label": "Y",
+          "kind": "CONDUCTOR",
+          "source_region": "intermodule wiring"
+        },
+        {
+          "id": "P36-OBS-082",
+          "from": "4/10:20",
+          "to": "C51:3@EZK",
+          "printed_wire_label": "BN (BN-SB)",
+          "kind": "CONDUCTOR",
+          "source_region": "ECU ground, diagnostic and EGR"
+        },
+        {
+          "id": "P36-OBS-083",
+          "from": "C51:3@ground",
+          "to": "31/33 [EZK]",
+          "printed_wire_label": "BN (BN-SB)",
+          "kind": "CONDUCTOR",
+          "source_region": "ECU ground, diagnostic and EGR"
+        },
+        {
+          "id": "P36-OBS-084",
+          "from": "4/10:1",
+          "to": "17/11:A6",
+          "printed_wire_label": "Y-R",
+          "kind": "CONDUCTOR",
+          "source_region": "ECU ground, diagnostic and EGR"
+        },
+        {
+          "id": "P36-OBS-085",
+          "from": "17/11:A8",
+          "to": "31/2 [diagnostic]",
+          "printed_wire_label": "SB",
+          "kind": "CONDUCTOR",
+          "source_region": "ECU ground, diagnostic and EGR"
+        },
+        {
+          "id": "P36-OBS-086",
+          "from": "4/10:15",
+          "to": "8/17:1",
+          "printed_wire_label": "GN-R",
+          "kind": "OPTIONAL",
+          "source_region": "ECU ground, diagnostic and EGR"
+        },
+        {
+          "id": "P36-OBS-087",
+          "from": "4/10:22",
+          "to": "C132:3@EZK",
+          "printed_wire_label": "Y-SB",
+          "kind": "OPTIONAL",
+          "source_region": "ECU ground, diagnostic and EGR"
+        },
+        {
+          "id": "P36-OBS-088",
+          "from": "C132:3@EGR",
+          "to": "EGR_UNNUMBERED_CONNECTOR:1@ECU",
+          "printed_wire_label": "Y-SB",
+          "kind": "OPTIONAL",
+          "source_region": "ECU ground, diagnostic and EGR"
+        },
+        {
+          "id": "P36-OBS-089",
+          "from": "EGR_UNNUMBERED_CONNECTOR:1@sensor",
+          "to": "7/37:lead_A",
+          "printed_wire_label": "SB",
+          "kind": "OPTIONAL",
+          "source_region": "ECU ground, diagnostic and EGR"
+        },
+        {
+          "id": "P36-OBS-090",
+          "from": "7/37:lead_B",
+          "to": "EGR_UNNUMBERED_CONNECTOR:2@sensor",
+          "printed_wire_label": "SB",
+          "kind": "OPTIONAL",
+          "source_region": "ECU ground, diagnostic and EGR"
+        },
+        {
+          "id": "P36-OBS-091",
+          "from": "EGR_UNNUMBERED_CONNECTOR:2@ground",
+          "to": "31/33 [EGR]",
+          "printed_wire_label": "BN",
+          "kind": "OPTIONAL",
+          "source_region": "ECU ground, diagnostic and EGR"
+        }
+      ],
+      "source_boundary_notes": [
+        "2/13 terminals 2 and 5 have no external wire on this page; see p24, do not synthesize local edge.",
+        "5/1:A has no terminal numeral.",
+        "Optional EGR market not printed.",
+        "Upper fuse bridge groups separate; no inferred fitted contact closure."
+      ]
+    }
+  ],
+  "actual_gap": {
+    "type": "UNNUMBERED_BATTERY_GROUND_SYMBOL_OMITTED_FROM_CHAIN_LIST",
+    "affected_pages": [
+      22,
+      24,
+      34,
+      36
+    ],
+    "observed": "Battery 1/1 negative terminal is visibly attached to an unnumbered ground symbol in all four pages. Printed wire color and ground identifier are not supplied there. Record as source-local symbol, not as 31/3 or 31/4 assignment.",
+    "disposition": "Supplemental evidence captured on p34/p36; p22/p24 source-local inventory still pending. Bundle canonical refinements after all four inventories are reviewed to avoid gratuitous revision-key churn."
+  },
+  "local_gate": {
+    "ledger_blob": "f6e832f172ce050a89c6950fdacfa1c4919d9e94",
+    "self_test": "6 synthetic assertions passed",
+    "page_pending": {
+      "22": 0,
+      "24": 0,
+      "34": 0,
+      "36": 0
+    }
+  },
+  "canonical_changes": 0,
+  "ledger_changes": 0,
+  "s00_pass": false,
+  "source_capture_closed": false,
+  "topology_approved": false,
+  "vehicle_connection_approved": false,
+  "runtime_changes": false,
+  "remaining": [
+    "p22/p24 source-local segment inventory",
+    "Resolve notation/segment coverage discrepancies against all four canonical records, including explicit negative terminal symbol; independent exhaustive closure still open.",
+    "Physical terminal/socket/continuity limitations and final graph remain open."
+  ]
+}
