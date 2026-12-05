@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "stage": "I01_I02",
+  "stage": "I03_STRUCTURAL_TRIAGE",
   "source_manifest_commit": "ae6912443da6df8fcc4983dfd25df4ea60226198",
   "verified_workflow_commit": "63b9c09b11635568a3d10e1a14418c12043e17d5",
   "workflow_run_id": 47497498206,
@@ -31,14 +31,14 @@
     "I01": "PINNED_TIP_AND_REACHABLE_COMMIT_ID_INVENTORY_COMPLETE",
     "I02": "PINNED_TIP_EXACT_GIT_BLOB_GROUPS_COMPLETE",
     "historical_blob_inventory": "NOT_RUN",
-    "semantic_duplicates": "NOT_REVIEWED",
+    "semantic_duplicates": "STRUCTURAL_SCAN_ONLY_ENGINEERING_REVIEW_OPEN",
     "private_repository": "OUT_OF_SCOPE",
     "full_regression": "NOT_RUN",
-    "I03": "NOT_STARTED"
+    "I03": "STRUCTURAL_TRIAGE_COMPLETE_MANUAL_ADJUDICATION_PARTIAL"
   },
   "next": {
-    "id": "I03",
-    "action": "Use pinned report to classify exact duplicates, path absences and differing blob/mode variants; identify research IDs and distinguish valid historical revisions from semantic conflicts. Recover artifact before expiry or regenerate with pinned manifest. Never treat all path variations as conflicts."
+    "id": "I03_REVIEW",
+    "action": "Review remaining 114 multi-variant paths (4 of 118 sampled); assess 249 absence-only paths for unique asset disposition and cross-path identities outside explicit schemas. Prioritize technical/status changes; field counts are heuristic and pairwise, not verified conflict counts. Preserve all variants and unresolved conditions, then propose I04 baseline candidates. No automatic approval."
   },
   "safety": {
     "vehicle_connection_approved": false,
@@ -46,5 +46,36 @@
     "s00_pass": false,
     "runtime_changes": false,
     "merge_approved": false
+  },
+  "i03": {
+    "workflow_commit": "e42c1a3f602d14a3034a618ee85457f8c5e6d1fc",
+    "run_id": 47498210314,
+    "job_id": 145606038493,
+    "conclusion": "success",
+    "synthetic_tests_passed": 9,
+    "prior_inventory_sha256_match": true,
+    "artifact_id": 15922489693,
+    "artifact_expires_at": "2027-01-04T08:16:21Z",
+    "artifact_zip_sha256": "e6b711fec868ee34bc481a52207c1b2bc4f81740fd69e09772581a977aa36e13",
+    "json_sha256": "df17513adc76d0f0301625f83942d89167e742a6a65ead39c8eb73c665821597",
+    "paths": 367,
+    "absence_only": 249,
+    "multiple_variants": 118,
+    "variant_pair_counts": {
+      "JSON_VALUE_DIFFERENCE": 365,
+      "PYTHON_AST_DIFFERS": 37,
+      "CONTENT_OR_MODE_DIFFERS_REVIEW": 18
+    },
+    "field_categories": {
+      "EVIDENCE_OR_PROVENANCE": 703,
+      "OTHER": 1951,
+      "STATUS_OR_SAFETY": 171,
+      "TECHNICAL_OR_APPLICABILITY": 83
+    },
+    "strong_identity_count": 423,
+    "cross_path_identity_candidates": 0,
+    "manual_case_review_commit": "a1fe5b88d043421f500121befe24d2e901ed4806",
+    "manual_cases_reviewed": 4,
+    "manual_candidates_not_approved": true
   }
 }
