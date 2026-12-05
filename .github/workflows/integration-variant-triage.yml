@@ -1,0 +1,50 @@
+name: Integration I03 structural triage
+on:
+  push:
+    branches:
+      - integration/research-consolidation-20261205
+    paths:
+      - 'integration/tools/triage_variants.py'
+      - 'integration/tests/test_triage_variants.py'
+      - '.github/workflows/integration-variant-triage.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  triage:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+          lfs: false
+          submodules: false
+      - name: Integration synthetic regressions
+        run: python3 -m unittest discover -s integration/tests -p 'test_*.py' -v
+      - name: Recreate and verify pinned I01 I02 report
+        run: |
+          python3 integration/tools/scan_pinned_objects.py --repo . --manifest integration/manifests/I01_I02_remote_snapshot.json --output inventory-output/pinned_objects.json
+          echo '6f02556e29a4d986cd244df488f56d1611099b8b85da659d404f2618dd09ca2d  inventory-output/pinned_objects.json' | sha256sum -c
+      - name: Classify all path variants
+        run: |
+          python3 integration/tools/triage_variants.py --repo . --inventory inventory-output/pinned_objects.json --output triage-output/variants.json
+          sha256sum triage-output/variants.json
+      - name: Summarize high-priority cases
+        run: |
+          python3 - <<'PY'
+          import json
+          r=json.load(open("triage-output/variants.json"))
+          for x in r["path_rows"]:
+              if x["path"] in ("research/tp3904202/pages/p034.json","research/tp3904202/pages/p110.json","specifications/ect.json","research/rsr/test_research.py"):
+                  print("CASE",x["path"],x["status"],[(p["classification"],p["ancestry"],len(p.get("field_differences",[]))) for p in x["pairs"]])
+          assert len(r["path_rows"]) == 367
+          assert not any(r["safety"].values())
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: i03-variant-triage
+          path: triage-output/variants.json
+          if-no-files-found: error
+          retention-days: 30
