@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "stage": "I03_DISPOSITION_CATALOGUE",
+  "stage": "I03_TARGETED_REFERENCE_REVIEW",
   "source_manifest_commit": "ae6912443da6df8fcc4983dfd25df4ea60226198",
   "verified_workflow_commit": "63b9c09b11635568a3d10e1a14418c12043e17d5",
   "workflow_run_id": 47497498206,
@@ -34,11 +34,11 @@
     "semantic_duplicates": "STRUCTURAL_SCAN_ONLY_ENGINEERING_REVIEW_OPEN",
     "private_repository": "OUT_OF_SCOPE",
     "full_regression": "NOT_RUN",
-    "I03": "ALL_PINNED_PATHS_DISPOSITIONED_ENGINEERING_ADJUDICATION_OPEN"
+    "I03": "TARGETED_PACKETS_COMPLETE_ENGINEERING_ADJUDICATION_OPEN"
   },
   "next": {
-    "id": "I03_TARGETED_ADJUDICATION",
-    "action": "Prioritize 47 multi-variant paths with content/schema/code changes and 5 audit-only paths with safety-field differences. 34 and 110 already have scoped manual reviews; retain all source variants. Review 3 additive specifications for record applicability; no automatic canonical selection. Keep baseline and non-baseline assets as research references; historical-only blobs and cross-path semantic identity review remain open."
+    "id": "I03_REVIEW_REMAINING",
+    "action": "55 targeted paths: 13 reference candidates, 42 held (29 distinct, 8 partial/applicability, 5 audit safety). Review additional variants for p022,p046,p056,p060,p062,p064,p068; review AW source applicability; review p108,p110,p111,p112,p113 safety changes. Use code dependency bundle report and exact full diffs for remaining code/docs. No automatic canonical or runtime selection. Original source reinspection and physical verification remain separate."
   },
   "safety": {
     "vehicle_connection_approved": false,
@@ -109,5 +109,29 @@
     },
     "all_pinned_path_occurrences_referenced": 2849,
     "selected_runtime_paths": 0
+  },
+  "i03_targeted": {
+    "workflow_commit": "df0189ec8bcc5d192c3f8b335c900e23e3cad304",
+    "run_id": 47499808919,
+    "job_id": 145611046368,
+    "conclusion": "success",
+    "synthetic_tests_passed": 19,
+    "prior_report_hashes_matched": 3,
+    "artifact_id": 15924426337,
+    "artifact_expires_at": "2027-01-04T08:35:04Z",
+    "artifact_zip_sha256": "161292e9adad518198646ecf06a5ed0af59f59c4414d0601209620ba6fdb7b39",
+    "json_sha256": "28363075f557874c14a566a3d2283a62f6c66c2696f746d1212788dc8b1187ad",
+    "targeted_packets": 55,
+    "registry_paths": 431,
+    "manual_document_review_commit": "8b03bc944755d9cdebbcefd3b777ec887e4cb85d",
+    "manual_document_reviews": 21,
+    "code_dependency_review_commit": "8ac90f660e9c4f07721895ac00f040f782455c08",
+    "code_review_paths": 4,
+    "document_reference_candidates": 10,
+    "additive_reference_candidates": 3,
+    "hold_distinct": 29,
+    "hold_partial_or_applicability": 8,
+    "hold_audit_safety": 5,
+    "runtime_import_approved": 0
   }
 }
