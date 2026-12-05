@@ -1,0 +1,73 @@
+name: Integration I03 core proof and combined offline candidate
+on:
+  push:
+    branches:
+      - integration/research-consolidation-20261205
+    paths:
+      - 'integration/tools/verify_wiring_core_review.py'
+      - 'integration/manifests/I03_wiring_core_review.json'
+      - '.github/workflows/integration-combined-candidate.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  core-proof:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+          lfs: false
+          submodules: false
+      - name: Verify all intermediate core equivalences
+        run: python3 integration/tools/verify_wiring_core_review.py --repo . --manifest integration/manifests/I03_wiring_core_review.json
+  combined:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+          lfs: false
+          submodules: false
+      - name: Compare pinned branch trees without ref changes
+        run: |
+          set -eu
+          mkdir -p combined-output
+          left=57938b2efe8dff0149b69db87d9357b5eba9519e
+          right=10d5a68924fc834fdec9600930eb153e219683ab
+          git merge-base "$left" "$right" | tee combined-output/merge-base.txt
+          rc=0
+          git merge-tree --write-tree --messages "$left" "$right" > combined-output/merge-tree.txt || rc=$?
+          cat combined-output/merge-tree.txt
+          printf '%s\n' "$rc" > combined-output/merge-exit.txt
+          if [ "$rc" -gt 1 ]; then exit "$rc"; fi
+          if [ "$rc" -eq 0 ]; then
+            tree="$(head -n1 combined-output/merge-tree.txt)"
+            git cat-file -t "$tree"
+            git diff --name-status "$left" "$tree" | tee combined-output/combined-paths.txt
+          fi
+      - name: Offline regression for clean candidate only
+        run: |
+          set -eu
+          if [ "$(cat combined-output/merge-exit.txt)" != 0 ]; then
+            echo "BLOCKED: exact merge conflicts, no candidate tests"
+            exit 0
+          fi
+          tree="$(head -n1 combined-output/merge-tree.txt)"
+          d="$(mktemp -d)"
+          git archive "$tree" | tar -x -C "$d"
+          python3 -m venv "$RUNNER_TEMP/combined-venv"
+          "$RUNNER_TEMP/combined-venv/bin/python" -m pip install 'pytest==8.4.2'
+          (cd "$d" && "$RUNNER_TEMP/combined-venv/bin/python" -m pytest -q tests && "$RUNNER_TEMP/combined-venv/bin/python" -m unittest discover -s prototype -p 'test_*.py')
+          rm -rf "$d"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: i03-combined-offline-comparison
+          path: combined-output/
+          if-no-files-found: error
+          retention-days: 30
