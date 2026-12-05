@@ -1,0 +1,154 @@
+name: S00 apply reviewed battery symbol correction once
+on:
+  push:
+    branches: [research/tp3904202-page-audit]
+    paths: [.github/workflows/tp3904202-s00-battery-symbol-once.yml]
+permissions:
+  contents: read
+jobs:
+  apply:
+    if: github.ref == 'refs/heads/research/tp3904202-page-audit'
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 2
+      - name: Replay narrowly scoped documentary corrections and revalidate
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          test "$(git rev-parse HEAD^)" = "2c7ac0b08e385e5b201b95e26cc81685f0e4dd8d"
+          test "$(git diff --name-only HEAD^ HEAD)" = ".github/workflows/tp3904202-s00-battery-symbol-once.yml"
+          test -z "$(git status --porcelain)"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python - <<'PY'
+          import collections, copy, hashlib, json, pathlib, subprocess, sys
+          root=pathlib.Path("research/tp3904202")
+          post=root/"post_audit"
+          def blob(raw):
+              return hashlib.sha1(f"blob {len(raw)}\0".encode()+raw).hexdigest()
+          def sha(raw):
+              return hashlib.sha256(raw).hexdigest()
+          def check(p,expected):
+              raw=p.read_bytes()
+              assert blob(raw)==expected, f"base mismatch {p}"
+              return raw
+          def enc(d):
+              return (json.dumps(d,ensure_ascii=False,indent=2)+"\n").encode()
+          def git(*args):
+              return subprocess.check_output(["git",*args],text=True).strip()
+          pr=post/"progress.json"
+          progress=json.loads(check(pr,"fe66a213a927a09ca38da3ba268274731bccd644"))
+          assert progress["stage_id"]=="S00" and progress["status"]=="BLOCKED"
+          assert all(progress["safety"].get(k) is False for k in ("topology_approved","vehicle_connection_approved","runtime_changes"))
+          gate_sha="bd6662a6b9981314161321bb96382b3c562e2af2"
+          scope_sha="7b86a1b2f84d9bf50b9533a45c8e001d2d01c355"
+          check(root/"review_gate.py",gate_sha); check(root/"scope.json",scope_sha)
+          lhpath=post/"s00_core_conductor_gap_c1_lh_segment_inventory.json"
+          ezkpath=post/"s00_core_conductor_gap_c1_ezk_segment_inventory.json"
+          lh=json.loads(check(lhpath,"01e66afd873c307ac7bab09d15feb9729dc59c69"))
+          ezk=json.loads(check(ezkpath,"0767449e76e4a1335034f212653d00d9351dde7f"))
+          evidence="2c7ac0b08e385e5b201b95e26cc81685f0e4dd8d"
+          lp=root/"deferred_review.json"
+          old=json.loads(check(lp,"f6e832f172ce050a89c6950fdacfa1c4919d9e94"))
+          ledger=copy.deepcopy(old)
+          entries={e["id"]:e for e in ledger["entries"]}
+          sys.path.insert(0,str(root))
+          import review_gate as gate
+          gate.self_test()
+          blank={**old,"entries":[{**e,"reviews":[]} for e in old["entries"]]}
+          specs={
+              22:("56dec6fccf36f1a1fa6dc16947a72849519b59d8","2830ff9a808c8cd6842338a2a7f22e3415a9d3a4",60),
+              24:("217c9898ab226f149cd577e807c261dc2ed2c2fe","cc74e8c7c3854287f121bb1fd8b644027a07e3c4",63),
+              34:("d7708770e7fc42c4360267e6858176ba19c42395","a2bc22a0d916506140fadf86cd3962cfdaa6a3d4",48),
+              36:("08e9fbf2c7fcd6d44ade6874b296316ff2c671fa","5c8690031129f758a00b2e79d64e3ccdc69ffc19",58),
+          }
+          seen=collections.Counter()
+          pages_changes=[]
+          changed_files=[]
+          for n,(before,after,expected_count) in specs.items():
+              f=root/"pages"/f"p{n:03}.json"
+              p0=json.loads(check(f,before)); p=copy.deepcopy(p0)
+              oldrev=p["record_id"]
+              p["record_id"]=oldrev.rsplit("R",1)[0]+"R"+str(int(oldrev.rsplit("R",1)[1])+1)
+              p["circuits"][0]["traces"].append("1/1 negative terminal → unnumbered ground symbol (wire color and ground identifier not printed)")
+              raw=enc(p)
+              assert blob(raw)==after
+              assert p["status"]==p0["status"] and p["status"]["page_capture_closed"] is False
+              assert gate.queue(old,p0,n)==[]
+              q0=gate.queue(blank,p0,n)
+              q=gate.queue(ledger,p,n)
+              assert len(q)==expected_count
+              assert [(c["id"],c["reasons"]) for c in q]==[(c["id"],c["reasons"]) for c in q0]
+              for c in q:
+                  e=entries[c["id"]]
+                  r0=[r for r in e["reviews"] if r.get("source_page")==n and r.get("source_revision")==oldrev and r.get("outcome") in gate.OUTCOMES and r.get("evidence_locator") and r.get("rationale") and (r["outcome"]=="NO_NEW_EVIDENCE" or r.get("origin_review_commit"))][-1]
+                  assert r0["outcome"] in ("PARTIAL_EVIDENCE","NO_NEW_EVIDENCE","CONFLICT")
+                  # Only the unnumbered battery symbol changed. It supplies no shield, C1:24,
+                  # specific ECU ground, physical continuity, rating, option or circuit state evidence.
+                  # Retain existing disposition rather than assert new resolution.
+                  r=copy.deepcopy(r0)
+                  r["source_revision"]=p["record_id"]
+                  r["evidence_locator"]+="; battery 1/1 negative symbol, printed p"+str(n)+"; source-local segment inventory"
+                  r["rationale"]+=" Revision delta review: the sole added observation is an unnumbered battery negative ground symbol; it does not identify a ground point, conductor color, installed continuity, equipment or electrical behavior. The previous disposition for this target remains applicable; no closure inferred."
+                  if e["id"] in ("P002-D03","P009-D05","P014-D02"):
+                      r["rationale"]+=" This symbol does not establish shield termination, C1 pin 24, or ECU/amp/knock ground equivalence."
+                  r["prior_revision_review"]={"source_revision":oldrev,"origin_review_commit":r0.get("origin_review_commit"),"outcome":r0["outcome"]}
+                  r["origin_review_commit"]=evidence
+                  e["reviews"].append(r)
+                  seen[r["outcome"]]+=1
+              assert gate.queue(ledger,p,n)==[]
+              f.write_bytes(raw);changed_files.append(str(f))
+              pages_changes.append({"page":n,"before_revision":oldrev,"revision":p["record_id"],"before_blob":before,"blob":after,"delta_reviews":len(q),"pending":0})
+          assert dict(seen)=={"PARTIAL_EVIDENCE":130,"NO_NEW_EVIDENCE":94,"CONFLICT":5}
+          states=dict(collections.Counter(e["status"] for e in ledger["entries"]))
+          assert states=={"RESOLVED_DOCUMENT":13,"PARTIAL":294,"OPEN":64,"CONFLICT":100}
+          for a,b in zip(old["entries"],ledger["entries"]):
+              assert a["id"]==b["id"] and a["status"]==b["status"] and a["reviews"]==b["reviews"][:len(a["reviews"])]
+          reviews=sum(len(e["reviews"]) for e in ledger["entries"])
+          assert reviews==13533
+          raw=enc(ledger);lp.write_bytes(raw);changed_files.append(str(lp))
+          pages=[];candidates=[]
+          for n in range(1,172):
+              f=root/"pages"/f"p{n:03}.json"; b=f.read_bytes(); p=json.loads(b); s=blob(b)
+              if n not in specs: assert s==git("rev-parse","HEAD:"+str(f))
+              assert p["document"]["printed_page"]==n and p["document"]["pdf_page_1_based"]==n+2
+              assert p["document"]["pdf_sha256"]==progress["source_pdf_sha256"]
+              assert p["vehicle_connection_approved"] is False and p["runtime_changes"] is False
+              q=gate.queue(ledger,p,n)
+              pages.append({"page":n,"revision":p["record_id"],"blob":s,"status":p.get("status",{}),"pending":len(q)})
+              candidates.extend(dict(c,source_blob=s) for c in q)
+          assert len(candidates)==12900 and sum(x["pending"]>0 for x in pages)==147
+          assert all(pages[n-1]["pending"]==0 for n in specs)
+          assert {str(p["page"]):p["pending"] for p in pages}==progress["summary"]["pending_by_page"]
+          assert set(git("diff","--name-only").splitlines())==set(changed_files)
+          for n in specs: subprocess.run([sys.executable,str(root/"review_gate.py"),str(n),"--check"],check=True)
+          git("add",*changed_files)
+          git("commit","-m","S00: document battery negative symbol in four core pages and reattest unchanged dispositions")
+          source=git("rev-parse","HEAD")
+          out=post/"s00_frozen_b13_c1_battery_symbol";out.mkdir(exist_ok=False)
+          queue={"head":source,"gate_blob":gate_sha,"ledger_blob":blob(raw),"scope_blob":scope_sha,"self_test":"6 synthetic assertions passed","range":[1,171],"missing_pages":[],"entries":471,"reviews":reviews,"status_counts":states,"pending_total":len(candidates),"pages_with_pending":147,"pages":pages,"candidates":candidates,"check_each_requested":False,"warning":"Candidate collection only. No independent source verification, backward review, topology or vehicle approval."}
+          qf=out/"collect_queue.json";qr=(json.dumps(queue,ensure_ascii=False,separators=(",",":"))+"\n").encode();qf.write_bytes(qr)
+          result={"stage_id":"S00","status":"BLOCKED","source_commit":source,"source_pdf_sha256":progress["source_pdf_sha256"],"ledger_blob":blob(raw),"queue_blob":blob(qr),"queue_sha256":sha(qr),"page_changes":pages_changes,"segment_inventory_counts":{"22":158,"24":161,"34":81,"36":91},"delta_review_outcomes":dict(seen),"reviews":reviews,"states":states,"pending_total":12900,"pages_with_pending":147,"all_171_pages_recomputed":True,"new_document_resolutions":0,"capture_closed":False,"s00_pass":False,"topology_approved":False,"vehicle_connection_approved":False,"runtime_changes":False}
+          rf=out/"application_result.json";rf.write_bytes(enc(result))
+          progress["previous_baseline_sha"]=progress.get("baseline_sha");progress["baseline_sha"]=source
+          progress["input_blob_manifest"].update({"ledger_blob":blob(raw),"source_commit":source,"page_blobs":{str(p["page"]):p["blob"] for p in pages}})
+          progress["summary"].update({"head":source,"reviews":reviews,"states":states,"pending_total":12900,"pages_with_pending":147})
+          progress["current_frozen_baseline_batch"]={"stage_id":"S00","batch_id":"S00-B13-C1-BATTERY-SYMBOL","source_commit":source,"queue_total":12900,"pages_with_pending":147,"ledger_entries":471,"reviews_preserved":reviews,"representation":"FULL_ORIGINAL_GATE_QUEUE","output_files":[{"path":str(qf),"blob":blob(qr),"sha256":sha(qr),"bytes":len(qr)},{"path":str(rf),"blob":blob(rf.read_bytes())}],"gate_self_test":"6 synthetic assertions passed","full_171_page_queue_recomputed":True}
+          progress["s00_core_lh_segment_inventory"]={"path":str(lhpath),"blob":"01e66afd873c307ac7bab09d15feb9729dc59c69","evidence_commit":evidence,"segments_by_page":{"22":158,"24":161},"capture_closed":False,"canonical_refinement_pending":False}
+          progress["s00_core_ezk_segment_inventory"]["canonical_refinement_pending"]=False
+          progress["completed_batches"].append("S00-B13-C1: four source-local inventories 491 records; battery negative symbol added in four records; 229 delta reviews retained, full gate recomputed, capture still open.")
+          progress["next_task"].update({"batch_id":"S00-B13-C1-SEGMENT-RECONCILIATION","printed_pages":[22,24,34,36],"baseline_sha":source,"baseline_refresh_required":False,"visual_comparison_status":"PENDING","remaining_scope":["Audit source-local inventory against diagram and canonical record for missing/duplicated segments and conditional boundaries; do not redo completed inventory or candidate dispositions. Source capture remains open until exhaustive comparison is supported.","Then address S00 remaining capture blockers; physical fuse, jumper, connector and shield limits remain separate."]})
+          progress["next_action"]="Complete S00 core segment reconciliation against 491 observation records; then move to other S00 blockers without automatic stage transition."
+          pr.write_bytes(enc(progress));git("add",str(qf),str(rf),str(pr));git("commit","-m","S00: freeze corrected baseline and resume source segment reconciliation")
+          assert not git("status","--porcelain");print(json.dumps(result,indent=2))
+          PY
+          test "$(git ls-remote origin refs/heads/research/tp3904202-page-audit | cut -f1)" = "$GITHUB_SHA"
+          git push origin HEAD:refs/heads/research/tp3904202-page-audit
+          test "$(git ls-remote origin refs/heads/research/tp3904202-page-audit | cut -f1)" = "$(git rev-parse HEAD)"
