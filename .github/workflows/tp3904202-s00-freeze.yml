@@ -1,0 +1,171 @@
+name: TP3904202 S00 durable baseline inventory
+on:
+  push:
+    branches: ["research/tp3904202-page-audit"]
+    paths: [".github/workflows/tp3904202-s00-freeze.yml"]
+permissions:
+  contents: write
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: bd5535ac7ec01f04fad08d1dfb529760e85cedae
+          fetch-depth: 0
+      - name: Verify and execute original ZIP scripts
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/s00/scripts /tmp/s00/results
+          printf '%s' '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' | base64 -d | gzip -d >/tmp/s00/scripts/preflight.py
+          printf '%s' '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' | base64 -d | gzip -d >/tmp/s00/scripts/collect_queue.py
+          cd /tmp/s00/scripts
+          printf '%s\n' 'c0a6cd6f6eb4c1b17702d82946c6ddc2854256449dd423adc947101baa09d2f1  preflight.py' 'd5b90642fc90a827da8a185cc4d1b3a7cc41f90be4ca7950f880224c173a622f  collect_queue.py' | sha256sum -c -
+          cd "$GITHUB_WORKSPACE"
+          python /tmp/s00/scripts/preflight.py . 171 --expected-head bd5535ac7ec01f04fad08d1dfb529760e85cedae >/tmp/s00/results/preflight.json
+          python /tmp/s00/scripts/collect_queue.py . --expected-head bd5535ac7ec01f04fad08d1dfb529760e85cedae >/tmp/s00/results/collect_queue.json
+          python - <<'PY'
+          import json,pathlib,subprocess,hashlib,collections,re
+          r=pathlib.Path('research/tp3904202')
+          tmp=pathlib.Path('/tmp/s00/results')
+          base='bd5535ac7ec01f04fad08d1dfb529760e85cedae'
+          def git(*a): return subprocess.check_output(['git',*a])
+          def sha(b): return hashlib.sha256(b).hexdigest()
+          def write(name,obj):
+              p=tmp/name
+              p.write_text(json.dumps(obj,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+          a=json.loads((tmp/'preflight.json').read_text())
+          q=json.loads((tmp/'collect_queue.json').read_text())
+          ledger=json.loads((r/'deferred_review.json').read_text())
+          progress=json.loads((r/'post_audit/progress.json').read_text())
+          old_status=json.loads((r/'post_audit/s00_status_inventory.json').read_text())
+          assert a['head']==q['head']==base
+          assert a['highest_contiguous_record']==a['highest_record']==171
+          assert q['missing_pages']==[]
+          assert q['gate_blob']=='bd6662a6b9981314161321bb96382b3c562e2af2'
+          assert q['ledger_blob']=='ea6b8487891a526a6add8861b7fe81ff995f5c6a'
+          assert q['scope_blob']=='7b86a1b2f84d9bf50b9533a45c8e001d2d01c355'
+          assert a['last_contiguous_gate']['exit_code']==0
+          assert q['pending_total']==len(q['candidates'])==a['regression']['pending_total']
+          assert q['entries']==len(ledger['entries']) and q['reviews']==sum(len(e['reviews']) for e in ledger['entries'])
+          assert q['pending_total']==progress['summary']['pending_total']
+          keys=[(c['id'],c['source_page'],c['source_revision']) for c in q['candidates']]
+          assert len(set(keys))==len(keys)
+          for f in a['files']:
+              raw=(r/f['path']).read_bytes()
+              assert len(raw)==f['bytes']
+              f['sha256']=sha(raw)
+          lindex={e['id']:(i,e) for i,e in enumerate(ledger['entries'])}
+          assert len(lindex)==len(ledger['entries'])
+          by_page=collections.defaultdict(list)
+          review_refs=[]
+          for c in q['candidates']:
+              i,e=lindex[c['id']]
+              assert c['origin_page']==e['origin_page']
+              n=c['source_page']; p=q['pages'][n-1]
+              assert c['source_revision']==p['revision'] and c['source_blob']==p['blob']
+              by_page[n].append(c)
+              prior=[dict(pointer=f'/entries/{i}/reviews/{j}',source_revision=v.get('source_revision'),outcome=v.get('outcome'),origin_review_commit=v.get('origin_review_commit'),evidence_locator=v.get('evidence_locator')) for j,v in enumerate(e['reviews']) if v.get('source_page')==n]
+              review_refs.append(dict(id=c['id'],source_page=n,source_revision=c['source_revision'],ledger_pointer=f'/entries/{i}',prior_same_page_reviews=prior))
+          assert len(review_refs)==len(q['candidates'])
+          batches={
+              'S00-B02':([4,15,132,133],'s00_status_inventory.json'),
+              'S00-B03':([22,23,34,35],'s00_core_capture_review.json'),
+              'S00-B04':([24,25,36,37],'s00_turbo_capture_review.json'),
+              'S00-B05':(list(range(46,50)),'s00_headlamp_capture_review.json'),
+              'S00-B06':(list(range(50,58)),'s00_regional_headlamp_review.json'),
+              'S00-B07':(list(range(58,64)),'s00_position_tail_capture_review.json'),
+              'S00-B08':(list(range(64,70)),'s00_brake_reverse_capture_review.json')
+          }
+          batch_refs=collections.defaultdict(list)
+          for bid,(nums,name) in batches.items():
+              rel='post_audit/'+name
+              evidence=next(f for f in a['files'] if f['path']==rel)
+              for n in nums: batch_refs[n].append(dict(batch=bid,path=rel,blob=evidence['git_blob_sha']))
+          old_rows={x['page']:x for x in old_status['rows']}
+          exclusions={15:'REX-I/diesel-specific connector table',26:'Regina B230F',27:'Regina companion physical illustrations',38:'REX-I B230F ignition',39:'REX-I companion physical illustrations',44:'D24TIC diesel preheating/overload protection/EGR',45:'D24TIC companion physical illustrations'}
+          pdfhash='82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6'
+          rows=[]; locator_exceptions=[]; next_exceptions=[]; coverage_exceptions=[]
+          for n in range(1,172):
+              pp=r/'pages'/f'p{n:03d}.json';p=json.loads(pp.read_text());d=p['document'];s=p.get('status',{})
+              if d.get('pdf_sha256')!=pdfhash or d.get('printed_page')!=n or d.get('pdf_page_1_based')!=n+2: locator_exceptions.append(n)
+              if not re.fullmatch(rf'TP3904202-P{n:03d}-R\d+',p['record_id']): coverage_exceptions.append(dict(page=n,reason='unexpected record_id',value=p['record_id']))
+              capture=s.get('page_capture_closed');audit=s.get('page_audit_complete')
+              nx=p.get('next');nextn=nx.get('printed_page') if isinstance(nx,dict) else None
+              if n<171 and nextn!=n+1: next_exceptions.append(dict(page=n,next=nx))
+              if n in exclusions:
+                  cat='INTENTIONAL_EXCLUSION'
+                  pending_stage='S60 exclusion scope verification only'
+                  reason=exclusions[n]
+              elif capture is False:
+                  cat='EXPLICIT_CAPTURE_OPEN_TARGETED_REREAD' if batch_refs[n] else 'EXPLICIT_CAPTURE_OPEN_UNREVIEWED'
+                  pending_stage='S00 capture closure not established; independent segment/source verification S50/S60 and candidate review S30'
+                  reason='Historical false flag retained; targeted reread does not prove complete source capture.'
+              elif capture is None:
+                  cat='LEGACY_CAPTURE_FLAG_ABSENT'
+                  pending_stage='S00 legacy capture proof unresolved; S60 source coverage'
+                  reason='Missing capture field is not true.'
+              elif audit is False:
+                  cat='CAPTURE_CLOSED_AUDIT_OPEN'
+                  pending_stage='S30/S40/S50/S60 evidence review; source capture closed only per existing record'
+                  reason='Historical capture true; audit false.'
+              elif audit is True and capture is True:
+                  cat='RECORD_FLAGS_CLOSED_NOT_INDEPENDENTLY_VERIFIED'
+                  pending_stage='S30/S40/S50/S60 as applicable'
+                  reason='Recorded flags only; not proof of independent full source audit.'
+              else:
+                  cat='OTHER_STATUS_UNRESOLVED'
+                  pending_stage='S00 status interpretation'
+                  reason='Nonstandard status combination.'
+              origins=[dict(id=e['id'],status=e['status'],issue=e['issue'],requirement=e.get('requirement'),external_triggers=e.get('external_triggers')) for e in ledger['entries'] if e['origin_page']==n]
+              assert len(by_page[n])==q['pages'][n-1]['pending']
+              rows.append(dict(printed_page=n,pdf_page=n+2,revision=p['record_id'],source_blob=q['pages'][n-1]['blob'],topic=p.get('topic'),raw_status=s,next=nx,classification=cat,reason=reason,pending_stage=pending_stage,targeted_review_evidence=batch_refs[n],prior_status_inventory=old_rows.get(n),origin_ledger_items=origins,unresolved_items=p.get('unresolved_items',[]),source_conflicts=p.get('source_conflicts',[]),pending_forward_candidates=len(by_page[n]),pending_candidate_keys=[[c['id'],n,c['source_revision']] for c in by_page[n]],source_record_keys=list(p),physical_verification=False))
+          assert not locator_exceptions
+          counts=dict(collections.Counter(x['classification'] for x in rows))
+          assert len(rows)==171 and sum(counts.values())==171
+          assert sum(len(x['origin_ledger_items']) for x in rows)==q['entries']
+          assert sum(x['pending_forward_candidates'] for x in rows)==q['pending_total']
+          physical=[dict(pdf_page=1,printed_page=None,kind='cover',classification='NON_NUMBERED_SOURCE_PAGE'),dict(pdf_page=2,printed_page=None,kind='SRS warnings and applicability',classification='LITERATURE_ONLY')]
+          for x in rows:
+              n=x['printed_page']
+              kind='contents' if n==1 else 'diagram instructions' if n in (2,3) else 'component index' if 168<=n<=170 else 'alphabetical circuit index' if n==171 else 'circuit/table/illustration'
+              physical.append(dict(pdf_page=n+2,printed_page=n,kind=kind,revision=x['revision'],source_blob=x['source_blob'],classification=x['classification']))
+          assert [x['pdf_page'] for x in physical]==list(range(1,174))
+          write('s00_reconciled_status.json',dict(schema_version=1,stage_id='S00',status='BLOCKED',baseline_sha=base,source_pdf_sha256=pdfhash,physical_pages=physical,classification_counts=counts,page_rows=rows,locator_exceptions=locator_exceptions,next_exceptions=next_exceptions,record_id_exceptions=coverage_exceptions,exclusion_scope_check=dict(method='Original PDF visual scope screening at 1.2x rendered montage in current session; not independent segment audit',pages=exclusions),limits=['S00 is explicitly not passed by owner instruction. Historical flags not altered. No candidate dispositions or waived reviews.','Previous B01–B08 targeted rereads establish specific evidence, not proof of complete independent source capture.','Full backward review, ledger re-evaluation, graph and independent page audit remain separate S20/S30/S40/S50/S60 tasks.'],safety=dict(topology_approved=False,vehicle_connection_approved=False,runtime_changes=False)))
+          write('regression_candidates.json',dict(schema_version=1,stage_id='S00',baseline_sha=base,original_gate_blob=q['gate_blob'],ledger_blob=q['ledger_blob'],queue_sha256=sha((tmp/'collect_queue.json').read_bytes()),original_collector_report=q,review_references=review_refs,limits=['Forward original gate candidates only, not confirmed electrical errors.','References are pointers into immutable pinned ledger; prior review validity not independently established.','No status closure, backward candidate pass or electrical approval.']))
+          write('s00_baseline_manifest.json',dict(schema_version=1,stage_id='S00',status='BLOCKED',baseline_sha=base,source_pdf=dict(sha256=pdfhash,bytes=33042916,physical_pages=173,printed_offset=2,verification='Exact PDF verified locally in current session; prior montage and current seven exclusions scope screening, not S60.'),original_preflight=a,packaged_script_sha256={'preflight.py':'c0a6cd6f6eb4c1b17702d82946c6ddc2854256449dd423adc947101baa09d2f1','collect_queue.py':'d5b90642fc90a827da8a185cc4d1b3a7cc41f90be4ca7950f880224c173a622f'},outputs={name:dict(bytes=(tmp/name).stat().st_size,sha256=sha((tmp/name).read_bytes())) for name in ['collect_queue.json','regression_candidates.json','s00_reconciled_status.json']},limits=['Manifest describes exact pinned inputs, excludes newly generated outputs by design.','Original --self-test, p171 --check and all-page queue executed; not all-page CLI --check (S30/S70).','No PASS, no vehicle/runtime approval.']))
+          print('S00_FREEZE_RESULT '+json.dumps(dict(head=base,files=len(a['files']),pages=len(rows),physical_pages=len(physical),counts=counts,next_exceptions=next_exceptions,record_id_exceptions=coverage_exceptions,entries=q['entries'],reviews=q['reviews'],pending=q['pending_total'],pages_with_pending=q['pages_with_pending'],prior_review_refs=sum(len(x['prior_same_page_reviews']) for x in review_refs),states=q['status_counts'],self_test=q['self_test'],last_gate=a['last_contiguous_gate']['exit_code'],outputs={name:dict(bytes=(tmp/name).stat().st_size,sha256=sha((tmp/name).read_bytes())) for name in ['collect_queue.json','regression_candidates.json','s00_reconciled_status.json','s00_baseline_manifest.json']}),ensure_ascii=False))
+          PY
+      - name: Commit only frozen evidence to verified branch
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = 'bd5535ac7ec01f04fad08d1dfb529760e85cedae'
+          test -z "$(git status --porcelain)"
+          git fetch origin refs/heads/research/tp3904202-page-audit
+          test "$(git rev-parse FETCH_HEAD)" = "$GITHUB_SHA"
+          test "$(git diff --name-only 'bd5535ac7ec01f04fad08d1dfb529760e85cedae' "$GITHUB_SHA")" = '.github/workflows/tp3904202-s00-freeze.yml'
+          git switch --detach "$GITHUB_SHA"
+          dest=research/tp3904202/post_audit/s00_frozen
+          test ! -e "$dest"
+          mkdir -p "$dest"
+          cp /tmp/s00/results/{collect_queue,regression_candidates,s00_reconciled_status,s00_baseline_manifest}.json "$dest/"
+          git add -- "$dest/"
+          test "$(git diff --cached --name-only | wc -l)" = 4
+          test -z "$(git diff --cached --name-only | grep -v "^$dest/" || true)"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Freeze S00 original queue, pinned manifest and status reconciliation; retain BLOCKED"
+          git push origin HEAD:refs/heads/research/tp3904202-page-audit
+          git fetch origin refs/heads/research/tp3904202-page-audit
+          test "$(git rev-parse HEAD)" = "$(git rev-parse FETCH_HEAD)"
+          for f in "$dest/"*.json; do
+            test "$(git hash-object "$f")" = "$(git rev-parse "FETCH_HEAD:$f")"
+            echo "S00_FROZEN_BLOB $(git hash-object "$f") $f"
+          done
+          echo "S00_FROZEN_HEAD $(git rev-parse HEAD)"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: s00-frozen-bd5535ac
+          path: /tmp/s00/results/
