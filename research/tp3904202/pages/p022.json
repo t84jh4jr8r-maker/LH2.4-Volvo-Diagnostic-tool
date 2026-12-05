@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "record_id": "TP3904202-P022-R26",
+  "record_id": "TP3904202-P022-R27",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -776,13 +776,14 @@
         "4/23:17 SB C54:6 SB 31/32",
         "4/23:5 BN C55:5 BN J_31_33",
         "C55:8 BN C105:lower",
+        "C55:8 BN J_31_33",
         "C105:upper SB 4/23:19",
         "C105:lower BN C123:upper",
         "C123:lower BN-SB 4/23:29",
         "J_31_33 BN 31/33",
         "C300:2 SB 31/1"
       ],
-      "note": "C105 18/1 and C123 18/2 bridge symbols, AUTO label retained; exact closure and C300 BN branch require re-trace.",
+      "note": "C105 18/1 and C123 18/2 bridge symbols, AUTO label retained; exact closure and C300 BN branch require re-trace. The BN wire at C55:8 on the ground side joins the same drawn J_31_33 as C55:5; this is a documentary connection, not a fitted jumper-state assertion.",
       "status": "PARTIAL_DOCUMENT_TRACE",
       "runtime_enabled": false,
       "source": {
@@ -795,11 +796,12 @@
       "name": "Ignition and fuse 12/13 branch",
       "traces": [
         "3/1:15R BL-R 11/12:upper region",
+        "11/12:upper region drawn bridge 11/13:upper region",
         "4/23:35 BL C3:10 J_IGN_BL",
         "J_IGN_BL BL 11/13:upper region",
         "11/13:lower BL-BN C2:50"
       ],
-      "note": "Exact 11/12 vs 11/13 bridge and numbered-port assignments pending; do not treat as validated netlist.",
+      "note": "Upper-region bridge between 11/12 and 11/13 is drawn, with BL output from the 11/13 upper region and separate BL-BN lower branch. Numbered physical port assignments and fuse internal/socket construction remain unresolved; do not treat as validated netlist.",
       "status": "PARTIAL_DOCUMENT_TRACE",
       "runtime_enabled": false,
       "source": {
