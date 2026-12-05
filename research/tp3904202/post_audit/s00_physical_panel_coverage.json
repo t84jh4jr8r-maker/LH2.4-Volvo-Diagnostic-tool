@@ -1,0 +1,1241 @@
+{
+  "schema_version": 1,
+  "stage_id": "S00",
+  "batch_id": "S00-B11",
+  "status": "BLOCKED",
+  "baseline_sha": "f5f45e1a925f964de69a3aeb4c9c02c3299cda37",
+  "source_pdf": {
+    "sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
+    "physical_pages": 173,
+    "bytes": 33042916
+  },
+  "method": "Verified exact local PDF bytes and rendered all nine pages 2.6x. Manually read each existing panel group against the original physical drawings; targeted 6x crops p61 and p63 sedan carrier panels [430,290,580,565] pt; C24 p65 [330,370,405,505] and p67 [330,370,410,505] pt. Existing group index is the unit of review, not a count of individual wires or separate red boxes. No OCR or actual vehicle inference.",
+  "pages": [
+    {
+      "printed_page": 53,
+      "pdf_page": 55,
+      "record_id": "TP3904202-P053-R0",
+      "record_blob": "dd550c30ba9b6e0aad8b1a04a75e867443a73e10",
+      "raw_status": {
+        "image": "CONFIRMED",
+        "scope": "GREAT_BRITAIN_DIM_DIP_COMPARISON_ONLY",
+        "page_capture_closed": false,
+        "page_audit_complete": false,
+        "topology_approved": false,
+        "target": "UNVERIFIED_MARKET_FITMENT"
+      },
+      "groups": [
+        {
+          "pointer": "/panels/0",
+          "existing_id": "15/1",
+          "existing_finding": "Three R leads illustrated; routing location near front inner wing; not exhaustive branch count.",
+          "original_visual_labels": "15/1 three leads R,R,R; duplicate 15/1 callout below car with dashed leader",
+          "disposition": "SUPPLEMENT_REPEAT_LOCATION",
+          "source_locator": "Printed p53, panel 15/1; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/1",
+          "existing_id": "C3",
+          "existing_finding": "Pin 2 GN-W; connector illustration only.",
+          "original_visual_labels": "C3:2 GN-W, single depicted side",
+          "disposition": "CORROBORATED_GROUP",
+          "source_locator": "Printed p53, panel C3; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/2",
+          "existing_id": "2/3",
+          "existing_finding": "Pin 1 SB, 3 BL, 6 Y, 7 Y-W; four leads shown, no actual cavity population inference.",
+          "original_visual_labels": "2/3:1 SB;3 BL;6 Y;7 Y-W",
+          "disposition": "CORROBORATED_GROUP",
+          "source_locator": "Printed p53, panel 2/3; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/3",
+          "existing_id": "10/66 and 31/1",
+          "existing_finding": "Right lamp2 GN-W,4 SB to 31/1.",
+          "original_visual_labels": "10/66:2 GN-W;4 SB;31/1 ground symbol/attachment",
+          "disposition": "CORROBORATED_GROUP",
+          "source_locator": "Printed p53, panel 10/66 and 31/1; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/4",
+          "existing_id": "3/2",
+          "existing_finding": "Pin 1 BL-Y,2 BL,4 Y; selector 0 illustrated.",
+          "original_visual_labels": "3/2:1 BL-Y;2 BL;4 Y; selector graphic at 0",
+          "disposition": "CORROBORATED_GROUP",
+          "source_locator": "Printed p53, panel 3/2; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/5",
+          "existing_id": "31/10",
+          "existing_finding": "Ground attachment illustrated.",
+          "original_visual_labels": "31/10 central attachment",
+          "disposition": "CORROBORATED_GROUP",
+          "source_locator": "Printed p53, panel 31/10; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/6",
+          "existing_id": "10/70 and 31/2",
+          "existing_finding": "Left lamp2 GN,4 SB to 31/2.",
+          "original_visual_labels": "10/70:2 GN;4 SB;31/2 ground symbol/attachment",
+          "disposition": "CORROBORATED_GROUP",
+          "source_locator": "Printed p53, panel 10/70 and 31/2; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/7",
+          "existing_id": "C2",
+          "existing_finding": "Pin 3 GN; connector illustration only.",
+          "original_visual_labels": "C2:3 GN, single depicted side",
+          "disposition": "CORROBORATED_GROUP",
+          "source_locator": "Printed p53, panel C2; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/8",
+          "existing_id": "7/75 and distribution",
+          "existing_finding": "56BL/2 GN,56B/6 Y-W,56BR/7 GN-W; red highlighted 11/19 and 11/20.",
+          "original_visual_labels": "7/75 list 56BL/2 GN;56B/6 Y-W;56BR/7 GN-W; fuse callouts11/19,11/20",
+          "disposition": "CORROBORATED_GROUP",
+          "source_locator": "Printed p53, panel 7/75 and distribution; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/9",
+          "existing_id": "3/5",
+          "existing_finding": "56b/1 two Y-W leads; not two independent terminals.",
+          "original_visual_labels": "3/5:56b/1 two Y-W leads",
+          "disposition": "CORROBORATED_GROUP",
+          "source_locator": "Printed p53, panel 3/5; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/10",
+          "existing_id": "3/1",
+          "existing_finding": "30 R twice,15I BL-Y.",
+          "original_visual_labels": "3/1:30 R,30 R,15I BL-Y",
+          "disposition": "CORROBORATED_GROUP",
+          "source_locator": "Printed p53, panel 3/1; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/11",
+          "existing_id": "vehicle",
+          "existing_finding": "Routing callouts in red and front lamp highlighting; physical routing/fitment not established.",
+          "original_visual_labels": "Vehicle routing graphic, both headlamps red; repeated 15/1 location leader, no electrical path from red routing alone",
+          "disposition": "SUPPLEMENT_REPEAT_LOCATION",
+          "source_locator": "Printed p53, panel vehicle; full page 2.6x original render"
+        }
+      ]
+    },
+    {
+      "printed_page": 55,
+      "pdf_page": 57,
+      "record_id": "TP3904202-P055-R1",
+      "record_blob": "d21f47f80e5ccccdf53338552621b708a470bde0",
+      "raw_status": {
+        "image": "CONFIRMED",
+        "scope": "USA_COMPARISON_ONLY",
+        "page_capture_closed": false,
+        "page_audit_complete": false,
+        "topology_approved": false,
+        "target": "UNVERIFIED_MARKET_FITMENT"
+      },
+      "groups": [
+        {
+          "pointer": "/panels/0",
+          "existing_id": "10/64,10/66 and 31/1",
+          "existing_finding": "Right lamp two rear-view drawings; 1 R-W,2 GN-W,3 SB to 31/1.",
+          "original_visual_labels": "10/64,10/66 headings; two alternative drawings each 1 R-W,2 GN-W,3 SB;31/1 attachment",
+          "disposition": "CORROBORATED_GROUP",
+          "source_locator": "Printed p55, panel 10/64,10/66 and 31/1; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/1",
+          "existing_id": "C3",
+          "existing_finding": "1 R-W,2 GN-W both sides.",
+          "original_visual_labels": "C3 upper and lower 1 R-W,2 GN-W",
+          "disposition": "CORROBORATED_GROUP",
+          "source_locator": "Printed p55, panel C3; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/2",
+          "existing_id": "31/10",
+          "existing_finding": "Ground attachment shown.",
+          "original_visual_labels": "31/10 central attachment",
+          "disposition": "CORROBORATED_GROUP",
+          "source_locator": "Printed p55, panel 31/10; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/3",
+          "existing_id": "distribution",
+          "existing_finding": "7/75,2/37,11/2,11/17–20; underside 31/31 and 15/2. 2/50 not called out.",
+          "original_visual_labels": "7/75 56BL/2 GN;56B/6 Y-W;56BR/7 GN-W;2/37 30/1 R,86/2 Y-W,87/3 W,85/4 SB,87b/5 Y; fuses11/2,17,18,19,20; underside31/31 and15/2",
+          "disposition": "CORROBORATED_GROUP",
+          "source_locator": "Printed p55, panel distribution; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/4",
+          "existing_id": "10/68,10/70 and 31/2",
+          "existing_finding": "Left lamp two rear-view drawings; 1 BL-W,2 GN,3 SB to 31/2.",
+          "original_visual_labels": "10/68,10/70 headings; two alternative drawings each 1 BL-W,2 GN,3 SB;31/2 attachment",
+          "disposition": "CORROBORATED_GROUP",
+          "source_locator": "Printed p55, panel 10/68,10/70 and 31/2; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/5",
+          "existing_id": "3/1",
+          "existing_finding": "30 R twice,15I BL-Y.",
+          "original_visual_labels": "3/1:30 R twice,15I BL-Y",
+          "disposition": "CORROBORATED_GROUP",
+          "source_locator": "Printed p55, panel 3/1; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/6",
+          "existing_id": "3/5",
+          "existing_finding": "56a/2 BL-W,56b/1 Y-W,30/6 R,56/7 Y.",
+          "original_visual_labels": "3/5 56a/2 BL-W,56b/1 Y-W,30/6 R,56/7 Y",
+          "disposition": "CORROBORATED_GROUP",
+          "source_locator": "Printed p55, panel 3/5; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/7",
+          "existing_id": "3/2",
+          "existing_finding": "4 Y-W,3 R,1 BL-Y,7 W; external reference5 not labeled here.",
+          "original_visual_labels": "3/2 4 Y-W,3 R,1 BL-Y,7 W; selector graphic",
+          "disposition": "CORROBORATED_GROUP",
+          "source_locator": "Printed p55, panel 3/2; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/8",
+          "existing_id": "5/1",
+          "existing_finding": "D:3 BN, C:18 BL-W,10/85.",
+          "original_visual_labels": "5/1 D:3 BN,C:18 BL-W;10/85 high beam symbol",
+          "disposition": "CORROBORATED_GROUP",
+          "source_locator": "Printed p55, panel 5/1; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/9",
+          "existing_id": "C2",
+          "existing_finding": "2 BL-W,3 GN both sides.",
+          "original_visual_labels": "C2 upper and lower 2 BL-W,3 GN",
+          "disposition": "CORROBORATED_GROUP",
+          "source_locator": "Printed p55, panel C2; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/10",
+          "existing_id": "vehicle",
+          "existing_finding": "Red routing callouts and both lamps; no physical continuity or actual routing guarantee.",
+          "original_visual_labels": "Vehicle routing graphic, both headlamps red",
+          "disposition": "CORROBORATED_GROUP",
+          "source_locator": "Printed p55, panel vehicle; full page 2.6x original render"
+        }
+      ]
+    },
+    {
+      "printed_page": 57,
+      "pdf_page": 59,
+      "record_id": "TP3904202-P057-R1",
+      "record_blob": "996f6314352a3bfda5cf2e818f61816c3aa750a6",
+      "raw_status": {
+        "image": "CONFIRMED",
+        "scope": "CANADA_COMPARISON_ONLY",
+        "page_capture_closed": false,
+        "page_audit_complete": false,
+        "topology_approved": false,
+        "target": "UNVERIFIED_MARKET_FITMENT"
+      },
+      "groups": [
+        {
+          "pointer": "/panels/0",
+          "existing_id": "10/64,10/66 and 31/1",
+          "existing_finding": "Two right rear lamp illustrations: 1 R-W,2 GN-W,3 SB; attachment 31/1.",
+          "original_visual_labels": "10/64,10/66 headings; two alternative drawings each 1 R-W,2 GN-W,3 SB;31/1 attachment",
+          "disposition": "CORROBORATED_GROUP",
+          "source_locator": "Printed p57, panel 10/64,10/66 and 31/1; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/1",
+          "existing_id": "C3",
+          "existing_finding": "1 R-W,2 GN-W both sides.",
+          "original_visual_labels": "C3 upper and lower 1 R-W,2 GN-W",
+          "disposition": "CORROBORATED_GROUP",
+          "source_locator": "Printed p57, panel C3; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/2",
+          "existing_id": "31/10",
+          "existing_finding": "Ground attachment drawn.",
+          "original_visual_labels": "31/10 central attachment",
+          "disposition": "CORROBORATED_GROUP",
+          "source_locator": "Printed p57, panel 31/10; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/3",
+          "existing_id": "distribution",
+          "existing_finding": "7/75,2/37,11/2,11/17–20; underside 31/31 and 15/2; 2/50 not called out.",
+          "original_visual_labels": "7/75 56BL/2 GN;56B/6 Y-W;56BR/7 GN-W;2/37 30/1 R,86/2 Y-W,87/3 W,85/4 SB,87b/5 Y; fuses11/2,17,18,19,20; underside31/31 and15/2",
+          "disposition": "CORROBORATED_GROUP",
+          "source_locator": "Printed p57, panel distribution; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/4",
+          "existing_id": "10/68,10/70 and 31/2",
+          "existing_finding": "Two left rear lamp illustrations: 1 BL-W,2 GN,3 SB; attachment 31/2.",
+          "original_visual_labels": "10/68,10/70 headings; two alternative drawings each 1 BL-W,2 GN,3 SB;31/2 attachment",
+          "disposition": "CORROBORATED_GROUP",
+          "source_locator": "Printed p57, panel 10/68,10/70 and 31/2; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/5",
+          "existing_id": "3/1",
+          "existing_finding": "30 R twice,15I BL-Y.",
+          "original_visual_labels": "3/1:30 R twice,15I BL-Y",
+          "disposition": "CORROBORATED_GROUP",
+          "source_locator": "Printed p57, panel 3/1; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/6",
+          "existing_id": "3/5",
+          "existing_finding": "56a/2 BL-W,56b/1 Y-W,30/6 R,56/7 Y.",
+          "original_visual_labels": "3/5 56a/2 BL-W,56b/1 Y-W,30/6 R,56/7 Y",
+          "disposition": "CORROBORATED_GROUP",
+          "source_locator": "Printed p57, panel 3/5; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/7",
+          "existing_id": "3/2",
+          "existing_finding": "4 Y-W,5 Y-W twice,3 R,1 BL-Y,7 W. Five labeled positions, six wires; no label2 in this panel. Not proof of unused physical cavity.",
+          "original_visual_labels": "3/2 4 Y-W,5 Y-W,Y-W,3 R,1 BL-Y,7 W; selector graphic",
+          "disposition": "CORROBORATED_GROUP",
+          "source_locator": "Printed p57, panel 3/2; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/8",
+          "existing_id": "5/1",
+          "existing_finding": "D:3 BN,C:18 BL-W,10/85.",
+          "original_visual_labels": "5/1 D:3 BN,C:18 BL-W;10/85 high beam symbol",
+          "disposition": "CORROBORATED_GROUP",
+          "source_locator": "Printed p57, panel 5/1; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/9",
+          "existing_id": "C2",
+          "existing_finding": "2 BL-W,3 GN both sides.",
+          "original_visual_labels": "C2 upper and lower 2 BL-W,3 GN",
+          "disposition": "CORROBORATED_GROUP",
+          "source_locator": "Printed p57, panel C2; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/10",
+          "existing_id": "vehicle",
+          "existing_finding": "Red routing callouts and both lamps; actual geometry not established.",
+          "original_visual_labels": "Vehicle routing graphic, both headlamps red",
+          "disposition": "CORROBORATED_GROUP",
+          "source_locator": "Printed p57, panel vehicle; full page 2.6x original render"
+        }
+      ]
+    },
+    {
+      "printed_page": 59,
+      "pdf_page": 61,
+      "record_id": "TP3904202-P059-R0",
+      "record_blob": "6550f0ee21a2fea8dbb2036174d10cd80b34a938",
+      "raw_status": {
+        "image": "CONFIRMED",
+        "scope": "EUROPEAN_OPTION_GERMANY_DOCUMENT_ASSOCIATION",
+        "page_capture_closed": false,
+        "page_audit_complete": false,
+        "topology_approved": false,
+        "target": "OWNER_EUROPEAN_GLASS_HEADLAMP_BASELINE_OPTION_UNVERIFIED"
+      },
+      "groups": [
+        {
+          "pointer": "/panels/0",
+          "existing_id": "6/39 and 31/1",
+          "existing_finding": "Right adjuster 1 GN-BN,2 GR,3 BN (BN-SB), ground attachment31/1.",
+          "original_visual_labels": "6/39:1 GN-BN,2 GR,3 BN (BN-SB);31/1 attachment",
+          "disposition": "CORROBORATED_GROUP",
+          "source_locator": "Printed p59, panel 6/39 and 31/1; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/1",
+          "existing_id": "C3",
+          "existing_finding": "Instrument side2 GN-W,16 GR; wheel side2 GN-W and GN-BN two leads. Exact splice and viewing direction not verified.",
+          "original_visual_labels": "C3 upper 2 GN-W,16 GR; lower 2 GN-W and 2 GN-BN",
+          "disposition": "CORROBORATED_GROUP",
+          "source_locator": "Printed p59, panel C3; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/2",
+          "existing_id": "distribution",
+          "existing_finding": "7/75,2/37,F19/F20; 31/31 and 15/2 underside. Raw 2/37 coil alias discrepancy preserved.",
+          "original_visual_labels": "7/75 56BL/2 GN;56B/6 Y-W;56BR/7 GN-W;2/37 30/1 R,86/2 SB,87/3 W,85/4 Y-W,87b/5 Y;11/19,11/20; underside31/31,15/2",
+          "disposition": "CORROBORATED_GROUP",
+          "source_locator": "Printed p59, panel distribution; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/3",
+          "existing_id": "31/10",
+          "existing_finding": "Central ground attachment.",
+          "original_visual_labels": "31/10 central attachment",
+          "disposition": "CORROBORATED_GROUP",
+          "source_locator": "Printed p59, panel 31/10; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/4",
+          "existing_id": "6/38 and 31/2",
+          "existing_finding": "Left adjuster 1 GN-BN,2 GR,3 BN, ground attachment31/2.",
+          "original_visual_labels": "6/38:1 GN-BN,2 GR,3 BN;31/2 attachment",
+          "disposition": "CORROBORATED_GROUP",
+          "source_locator": "Printed p59, panel 6/38 and 31/2; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/5",
+          "existing_id": "C2",
+          "existing_finding": "Instrument side3 GN,15 GR; wheel side3 GN and GN-BN two leads.",
+          "original_visual_labels": "C2 upper 3 GN,15 GR; lower 3 GN and 3 GN-BN",
+          "disposition": "CORROBORATED_GROUP",
+          "source_locator": "Printed p59, panel C2; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/6",
+          "existing_id": "3/1",
+          "existing_finding": "30 R twice,15I BL-Y.",
+          "original_visual_labels": "3/1:30 R twice,15I BL-Y",
+          "disposition": "CORROBORATED_GROUP",
+          "source_locator": "Printed p59, panel 3/1; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/7",
+          "existing_id": "3/59",
+          "existing_finding": "1 two GR leads,2 BL,3 SB,4 W; dial 0–5 illustrated; no internal electrical values.",
+          "original_visual_labels": "3/59:1 GR,GR;2 BL;3 SB;4 W; headlamp icon and 0–5 dial",
+          "disposition": "CORROBORATED_GROUP",
+          "source_locator": "Printed p59, panel 3/59; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/8",
+          "existing_id": "3/2",
+          "existing_finding": "4 Y-W,3 R,1 BL-Y,7 W.",
+          "original_visual_labels": "3/2:4 Y-W,3 R,1 BL-Y,7 W; selector graphic",
+          "disposition": "CORROBORATED_GROUP",
+          "source_locator": "Printed p59, panel 3/2; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/9",
+          "existing_id": "vehicle",
+          "existing_finding": "Red routing callouts and highlighted headlamps; actual fitted equipment not proven.",
+          "original_visual_labels": "Vehicle routing graphic, both headlamps red",
+          "disposition": "CORROBORATED_GROUP",
+          "source_locator": "Printed p59, panel vehicle; full page 2.6x original render"
+        }
+      ]
+    },
+    {
+      "printed_page": 61,
+      "pdf_page": 63,
+      "record_id": "TP3904202-P061-R8",
+      "record_blob": "1412333ff974c1ff5779d1e93812f63ca9e3a55f",
+      "raw_status": {
+        "image": "CONFIRMED",
+        "scope": "EUROPEAN_GENERAL_WITH_REGIONAL_AND_BODY_VARIANTS",
+        "page_capture_closed": false,
+        "page_audit_complete": false,
+        "topology_approved": false,
+        "target": "OWNER_EUROPEAN_GLASS_HEADLAMP_BASELINE_EXACT_OPTION_UNVERIFIED"
+      },
+      "groups": [
+        {
+          "pointer": "/panels/0",
+          "existing_id": "10/11 and 31/2",
+          "existing_finding": "Left front lamp 1 W,3 SB; ground31/2.",
+          "original_visual_labels": "10/11:1 W,3 SB;31/2 attachment",
+          "disposition": "CORROBORATED_GROUP",
+          "source_locator": "Printed p61, panel 10/11 and 31/2; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/1",
+          "existing_id": "10/12 and 31/1",
+          "existing_finding": "Right front lamp 1 GR,3 SB; ground31/1.",
+          "original_visual_labels": "10/12:1 GR,3 SB;31/1 attachment",
+          "disposition": "CORROBORATED_GROUP",
+          "source_locator": "Printed p61, panel 10/12 and 31/1; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/2",
+          "existing_id": "distribution",
+          "existing_finding": "7/75,2/37,11/25,11/21,11/22; underside15/2 and31/31. Raw alias list below.",
+          "original_visual_labels": "7/75 12/58R BN-W,13/58L R,14/57R GR,15/57L W;2/37 1/30 R,2/86 Y-W,3/87 W,W,4/85 SB;11/21:1 W,2 W,3 W;11/22:2 GR,3 GR;11/25 location;15/2,31/31 underside",
+          "disposition": "CORROBORATED_GROUP",
+          "source_locator": "Printed p61, panel distribution; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/3",
+          "existing_id": "C2",
+          "existing_finding": "14 W.",
+          "original_visual_labels": "C2:14 W",
+          "disposition": "CORROBORATED_GROUP",
+          "source_locator": "Printed p61, panel C2; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/4",
+          "existing_id": "C3",
+          "existing_finding": "4 GR.",
+          "original_visual_labels": "C3:4 GR",
+          "disposition": "CORROBORATED_GROUP",
+          "source_locator": "Printed p61, panel C3; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/5",
+          "existing_id": "C1",
+          "existing_finding": "1 BN-W,2 R,6 W,26 W,27 GR.",
+          "original_visual_labels": "C1:1 BN-W,2 R,6 W,26 W,27 GR",
+          "disposition": "CORROBORATED_GROUP",
+          "source_locator": "Printed p61, panel C1; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/6",
+          "existing_id": "10/20,10/21 sedan",
+          "existing_finding": "Number plate lamps on trim strip; connector1 W,2 SB.",
+          "original_visual_labels": "Sedan 10/20,10/21; connector1 W,2 SB; connector ID not printed",
+          "disposition": "CORROBORATED_GROUP",
+          "source_locator": "Printed p61, panel 10/20,10/21 sedan; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/7",
+          "existing_id": "10/44,10/45 sedan",
+          "existing_finding": "Two bulb carriers illustrated; supply labels R-W and ground5 SB. Compare p60 schematic R/BN-W; physical color inconsistency unresolved.",
+          "original_visual_labels": "Sedan 10/44 and10/45 each pin1 R-W,5 SB; upper lamp highlighted; carrier positions as drawn",
+          "disposition": "OMITTED_PRINTED_PIN_1",
+          "source_locator": "Printed p61, panel 10/44,10/45 sedan; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/8",
+          "existing_id": "10/51,10/52 sedan and 31/13",
+          "existing_finding": "Two bulb carriers illustrated; R-W supply labels,5 SB returns; rear ground31/13.",
+          "original_visual_labels": "Sedan 10/51 and10/52 each pin1 R-W,5 SB; upper lamp highlighted;31/13 attachment",
+          "disposition": "OMITTED_PRINTED_PIN_1",
+          "source_locator": "Printed p61, panel 10/51,10/52 sedan and 31/13; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/9",
+          "existing_id": "3/2",
+          "existing_finding": "4 Y-W,3 R,1 BL-Y,7 W.",
+          "original_visual_labels": "3/2:4 Y-W,3 R,1 BL-Y,7 W; selector graphic",
+          "disposition": "CORROBORATED_GROUP",
+          "source_locator": "Printed p61, panel 3/2; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/10",
+          "existing_id": "3/1",
+          "existing_finding": "30 R twice,15I BL-Y.",
+          "original_visual_labels": "3/1:30 R twice,15I BL-Y",
+          "disposition": "CORROBORATED_GROUP",
+          "source_locator": "Printed p61, panel 3/1; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/11",
+          "existing_id": "31/10",
+          "existing_finding": "Central ground attachment illustrated.",
+          "original_visual_labels": "31/10 central attachment",
+          "disposition": "CORROBORATED_GROUP",
+          "source_locator": "Printed p61, panel 31/10; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/12",
+          "existing_id": "D5",
+          "existing_finding": "5 GR,7 W.",
+          "original_visual_labels": "D5:5 GR,7 W",
+          "disposition": "CORROBORATED_GROUP",
+          "source_locator": "Printed p61, panel D5; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/13",
+          "existing_id": "C22 estate",
+          "existing_finding": "2 W,6 SB.",
+          "original_visual_labels": "C22:2 W,6 SB",
+          "disposition": "CORROBORATED_GROUP",
+          "source_locator": "Printed p61, panel C22 estate; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/14",
+          "existing_id": "10/51 estate",
+          "existing_finding": "R feed and SB ground.",
+          "original_visual_labels": "Estate 10/51 R and SB;31/11 printed attachment, no numbered carrier pin",
+          "disposition": "OMITTED_PRINTED_GROUND_ID",
+          "source_locator": "Printed p61, panel 10/51 estate; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/15",
+          "existing_id": "10/44 estate",
+          "existing_finding": "BN-W feed and SB ground.",
+          "original_visual_labels": "Estate 10/44 BN-W and SB;31/12 printed attachment, no numbered carrier pin",
+          "disposition": "OMITTED_PRINTED_GROUND_ID",
+          "source_locator": "Printed p61, panel 10/44 estate; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/16",
+          "existing_id": "10/20,10/21 and C25 estate",
+          "existing_finding": "Connector1 W,2 SB, two number plate bulbs.",
+          "original_visual_labels": "Estate 10/20,10/21 and C25:1 W,2 SB; trim/lamp-side W and SB labels",
+          "disposition": "SUPPLEMENT_LAMP_SIDE_LABELS",
+          "source_locator": "Printed p61, panel 10/20,10/21 and C25 estate; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/17",
+          "existing_id": "vehicle",
+          "existing_finding": "Separate sedan and estate body routing drawings; actual geometry and option not established.",
+          "original_visual_labels": "Two body routing graphics, sedan and estate",
+          "disposition": "CORROBORATED_GROUP",
+          "source_locator": "Printed p61, panel vehicle; full page 2.6x original render"
+        }
+      ]
+    },
+    {
+      "printed_page": 63,
+      "pdf_page": 65,
+      "record_id": "TP3904202-P063-R4",
+      "record_blob": "13cacbfe55d8faa2d4b9d9f462dd555b3f81d40c",
+      "raw_status": {
+        "image": "CONFIRMED",
+        "scope": "USA_CANADA_COMPARISON_ONLY",
+        "page_capture_closed": false,
+        "page_audit_complete": false,
+        "topology_approved": false,
+        "target": "KOREAN_OFFICIAL_IMPORT_MARKET_ELECTRICAL_FITMENT_UNVERIFIED"
+      },
+      "groups": [
+        {
+          "pointer": "/panels/0",
+          "existing_id": "10/11 and 31/2",
+          "existing_finding": "1 W, ground (2)3 SB; parenthetical B230FT. Left ground31/2.",
+          "original_visual_labels": "10/11:1 W,(2)3 SB; ( ) B230FT;31/2 attachment",
+          "disposition": "CORROBORATED_GROUP",
+          "source_locator": "Printed p63, panel 10/11 and 31/2; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/1",
+          "existing_id": "10/12 and 31/1",
+          "existing_finding": "1 GR, ground3(2) SB; parenthetical B230FT. Right ground31/1.",
+          "original_visual_labels": "10/12:1 GR,3(2) SB; ( ) B230FT;31/1 attachment",
+          "disposition": "CORROBORATED_GROUP",
+          "source_locator": "Printed p63, panel 10/12 and 31/1; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/2",
+          "existing_id": "distribution",
+          "existing_finding": "7/75,2/37,11/25,11/21,11/22; underside15/2,31/31. F25 label is position only.",
+          "original_visual_labels": "7/75 12/58R BN-W,13/58L R,14/57R GR,15/57L W;2/37 1/30 R,2/86 Y-W,3/87 W,W,4/85 SB;11/21:1 W,2 W,3 W;11/22:2 GR,3 GR;11/25 location;15/2,31/31 underside",
+          "disposition": "CORROBORATED_GROUP",
+          "source_locator": "Printed p63, panel distribution; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/3",
+          "existing_id": "C2",
+          "existing_finding": "14 W.",
+          "original_visual_labels": "C2:14 W",
+          "disposition": "CORROBORATED_GROUP",
+          "source_locator": "Printed p63, panel C2; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/4",
+          "existing_id": "C3",
+          "existing_finding": "4 GR.",
+          "original_visual_labels": "C3:4 GR",
+          "disposition": "CORROBORATED_GROUP",
+          "source_locator": "Printed p63, panel C3; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/5",
+          "existing_id": "C1",
+          "existing_finding": "1 BN-W,2 R,6 W; no 26/27 labels.",
+          "original_visual_labels": "C1:1 BN-W,2 R,6 W",
+          "disposition": "CORROBORATED_GROUP",
+          "source_locator": "Printed p63, panel C1; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/6",
+          "existing_id": "10/20 and 10/21 sedan",
+          "existing_finding": "Connector1 W,2 SB, both plate lamps.",
+          "original_visual_labels": "Sedan 10/20,10/21; connector1 W,2 SB; connector ID not printed",
+          "disposition": "CORROBORATED_GROUP",
+          "source_locator": "Printed p63, panel 10/20 and 10/21 sedan; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/7",
+          "existing_id": "10/44 and 10/45 sedan",
+          "existing_finding": "R-W supply callouts and return5 SB; discrepancy vs p62 remains.",
+          "original_visual_labels": "Sedan 10/44 and10/45 each pin1 R-W,5 SB; upper lamp highlighted",
+          "disposition": "OMITTED_PRINTED_PIN_1",
+          "source_locator": "Printed p63, panel 10/44 and 10/45 sedan; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/8",
+          "existing_id": "10/51 and 10/52 sedan",
+          "existing_finding": "R-W supply callouts and return5 SB; ground31/13.",
+          "original_visual_labels": "Sedan 10/51 and10/52 each pin1 R-W,5 SB; upper lamp highlighted;31/13 attachment",
+          "disposition": "OMITTED_PRINTED_PIN_1",
+          "source_locator": "Printed p63, panel 10/51 and 10/52 sedan; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/9",
+          "existing_id": "3/2",
+          "existing_finding": "4 Y-W,3 R,1 BL-Y,7 W; no full matrix.",
+          "original_visual_labels": "3/2:4 Y-W,3 R,1 BL-Y,7 W; selector graphic",
+          "disposition": "CORROBORATED_GROUP",
+          "source_locator": "Printed p63, panel 3/2; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/10",
+          "existing_id": "3/1",
+          "existing_finding": "30 R twice,15I BL-Y.",
+          "original_visual_labels": "3/1:30 R twice,15I BL-Y",
+          "disposition": "CORROBORATED_GROUP",
+          "source_locator": "Printed p63, panel 3/1; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/11",
+          "existing_id": "31/10",
+          "existing_finding": "Central ground attachment.",
+          "original_visual_labels": "31/10 central attachment",
+          "disposition": "CORROBORATED_GROUP",
+          "source_locator": "Printed p63, panel 31/10; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/12",
+          "existing_id": "C22 estate",
+          "existing_finding": "2 W,6 SB.",
+          "original_visual_labels": "C22:2 W,6 SB",
+          "disposition": "CORROBORATED_GROUP",
+          "source_locator": "Printed p63, panel C22 estate; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/13",
+          "existing_id": "10/51 estate",
+          "existing_finding": "R feed, SB return31/11.",
+          "original_visual_labels": "Estate 10/51 R and SB;31/11 attachment",
+          "disposition": "CORROBORATED_GROUP",
+          "source_locator": "Printed p63, panel 10/51 estate; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/14",
+          "existing_id": "10/44 estate",
+          "existing_finding": "BN-W feed, SB return31/12.",
+          "original_visual_labels": "Estate 10/44 BN-W and SB;31/12 attachment",
+          "disposition": "CORROBORATED_GROUP",
+          "source_locator": "Printed p63, panel 10/44 estate; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/15",
+          "existing_id": "C25 estate and plate lamps",
+          "existing_finding": "1 W,2 SB; parallel bulbs.",
+          "original_visual_labels": "Estate 10/20,10/21 and C25:1 W,2 SB; trim/lamp-side W and SB labels",
+          "disposition": "SUPPLEMENT_LAMP_SIDE_LABELS",
+          "source_locator": "Printed p63, panel C25 estate and plate lamps; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/16",
+          "existing_id": "vehicle",
+          "existing_finding": "Separate sedan and estate illustrations; highlighted routing only.",
+          "original_visual_labels": "Two body routing graphics, sedan and estate",
+          "disposition": "CORROBORATED_GROUP",
+          "source_locator": "Printed p63, panel vehicle; full page 2.6x original render"
+        }
+      ]
+    },
+    {
+      "printed_page": 65,
+      "pdf_page": 67,
+      "record_id": "TP3904202-P065-R9",
+      "record_blob": "b1235ec678067211281591e99a63c8588e15320d",
+      "raw_status": {
+        "image": "CONFIRMED",
+        "scope": "GENERAL_BRAKE_LIGHTS_BODY_VARIANTS",
+        "page_capture_closed": false,
+        "page_audit_complete": false,
+        "topology_approved": false,
+        "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED"
+      },
+      "groups": [
+        {
+          "pointer": "/panels/0",
+          "existing_id": "3/9",
+          "existing_finding": "Brake switch GN-Y and Y-BN leads, physical diagram not contact timing.",
+          "original_visual_labels": "3/9 switch GN-Y,Y-BN; no terminal numbers on this picture",
+          "disposition": "CORROBORATED_GROUP",
+          "source_locator": "Printed p65, panel 3/9; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/1",
+          "existing_id": "15/1",
+          "existing_finding": "Two R leads illustrated.",
+          "original_visual_labels": "15/1 R,R",
+          "disposition": "CORROBORATED_GROUP",
+          "source_locator": "Printed p65, panel 15/1; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/2",
+          "existing_id": "distribution",
+          "existing_finding": "7/75; fuse11/2 and11/4 highlighted. Raw 9/54S Y-BN,10/54 Y-R,11/54R Y.",
+          "original_visual_labels": "7/75 9/54S Y-BN,10/54 Y-R,11/54R Y;11/2,11/4 highlighted",
+          "disposition": "CORROBORATED_GROUP",
+          "source_locator": "Printed p65, panel distribution; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/3",
+          "existing_id": "C1",
+          "existing_finding": "3 Y-R,4 Y,18 Y-SB,28 Y-BN.",
+          "original_visual_labels": "C1:3 Y-R,4 Y,18 Y-SB,28 Y-BN",
+          "disposition": "CORROBORATED_GROUP",
+          "source_locator": "Printed p65, panel C1; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/4",
+          "existing_id": "C7",
+          "existing_finding": "1 Y-BN,2 GN-Y.",
+          "original_visual_labels": "C7:1 Y-BN,2 GN-Y",
+          "disposition": "CORROBORATED_GROUP",
+          "source_locator": "Printed p65, panel C7; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/5",
+          "existing_id": "10/50 sedan and 31/13",
+          "existing_finding": "6 Y-R,5 SB, rear lamp attachment.",
+          "original_visual_labels": "Sedan 10/50:6 Y-R,5 SB;31/13 attachment",
+          "disposition": "CORROBORATED_GROUP",
+          "source_locator": "Printed p65, panel 10/50 sedan and 31/13; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/6",
+          "existing_id": "10/43 sedan",
+          "existing_finding": "6 Y,5 SB.",
+          "original_visual_labels": "Sedan 10/43:6 Y,5 SB",
+          "disposition": "CORROBORATED_GROUP",
+          "source_locator": "Printed p65, panel 10/43 sedan; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/7",
+          "existing_id": "10/19",
+          "existing_finding": "Y-SB and SB leads.",
+          "original_visual_labels": "10/19 Y-SB,SB; dashed location leader from sedan illustration",
+          "disposition": "SUPPLEMENT_DASHED_LOCATION_LEADER",
+          "source_locator": "Printed p65, panel 10/19; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/8",
+          "existing_id": "C24",
+          "existing_finding": "1 Y-SB (Y) upper and Y-SB lower; 2 SB both sides.",
+          "original_visual_labels": "C24 upper:1 Y-SB (Y),2 SB; lower Y-SB,SB only, no lower numerals printed",
+          "disposition": "QUALIFY_PRINTED_VS_INFERRED_PIN_LABEL",
+          "source_locator": "Printed p65, panel C24; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/9",
+          "existing_id": "D5",
+          "existing_finding": "6 Y-BN.",
+          "original_visual_labels": "D5:6 Y-BN",
+          "disposition": "CORROBORATED_GROUP",
+          "source_locator": "Printed p65, panel D5; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/10",
+          "existing_id": "C22 estate",
+          "existing_finding": "5 Y-SB,6 SB.",
+          "original_visual_labels": "C22:5 Y-SB,6 SB",
+          "disposition": "CORROBORATED_GROUP",
+          "source_locator": "Printed p65, panel C22 estate; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/11",
+          "existing_id": "10/50 estate",
+          "existing_finding": "Y-R supply, SB return31/11.",
+          "original_visual_labels": "Estate 10/50 Y-R,SB;31/11 attachment",
+          "disposition": "CORROBORATED_GROUP",
+          "source_locator": "Printed p65, panel 10/50 estate; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/12",
+          "existing_id": "10/43 estate",
+          "existing_finding": "Y supply, SB return31/12.",
+          "original_visual_labels": "Estate 10/43 Y;31/12 attachment; no printed SB color callout on right estate ground line",
+          "disposition": "QUALIFY_PRINTED_VS_INFERRED_COLOR",
+          "source_locator": "Printed p65, panel 10/43 estate; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/13",
+          "existing_id": "C25 and C27 estate",
+          "existing_finding": "Routing callouts only, no terminal drawing here.",
+          "original_visual_labels": "C25 and C27 separate free location callouts, no pin labels",
+          "disposition": "CORROBORATED_GROUP",
+          "source_locator": "Printed p65, panel C25 and C27 estate; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/14",
+          "existing_id": "vehicle",
+          "existing_finding": "Sedan/estate separate routing, rear lamps and additional lamp shown.",
+          "original_visual_labels": "Sedan and estate routing graphics",
+          "disposition": "CORROBORATED_GROUP",
+          "source_locator": "Printed p65, panel vehicle; full page 2.6x original render"
+        }
+      ]
+    },
+    {
+      "printed_page": 67,
+      "pdf_page": 69,
+      "record_id": "TP3904202-P067-R8",
+      "record_blob": "d9270aed4395ebc15b0c16e1abafec6fe44ad564",
+      "raw_status": {
+        "image": "CONFIRMED",
+        "scope": "USA_CANADA_BRAKE_COMPARISON_ONLY",
+        "page_capture_closed": false,
+        "page_audit_complete": false,
+        "topology_approved": false,
+        "target": "ACTUAL_KOREAN_BRAKE_MONITOR_VARIANT_UNVERIFIED"
+      },
+      "groups": [
+        {
+          "pointer": "/panels/0",
+          "existing_id": "3/9",
+          "existing_finding": "GN-Y and Y-BN leads on brake switch.",
+          "original_visual_labels": "3/9 switch GN-Y,Y-BN; no terminal numbers on this picture",
+          "disposition": "CORROBORATED_GROUP",
+          "source_locator": "Printed p67, panel 3/9; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/1",
+          "existing_id": "15/1",
+          "existing_finding": "Two R leads shown.",
+          "original_visual_labels": "15/1 R,R",
+          "disposition": "CORROBORATED_GROUP",
+          "source_locator": "Printed p67, panel 15/1; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/2",
+          "existing_id": "7/75 and distribution",
+          "existing_finding": "5/S Y-SB,9/54S Y-BN,10/54 Y-R,11/54R Y. F2 and F4 highlighted; no fitted amperage or internal rating.",
+          "original_visual_labels": "7/75 5/S Y-SB,9/54S Y-BN,10/54 Y-R,11/54R Y;11/2,11/4 highlighted",
+          "disposition": "CORROBORATED_GROUP",
+          "source_locator": "Printed p67, panel 7/75 and distribution; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/3",
+          "existing_id": "C1",
+          "existing_finding": "3 Y-R,4 Y,18 Y-SB; no 28 shown.",
+          "original_visual_labels": "C1:3 Y-R,4 Y,18 Y-SB",
+          "disposition": "CORROBORATED_GROUP",
+          "source_locator": "Printed p67, panel C1; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/4",
+          "existing_id": "C7",
+          "existing_finding": "1 Y-BN,2 GN-Y.",
+          "original_visual_labels": "C7:1 Y-BN,2 GN-Y",
+          "disposition": "CORROBORATED_GROUP",
+          "source_locator": "Printed p67, panel C7; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/5",
+          "existing_id": "10/50 sedan and 31/13",
+          "existing_finding": "Left lamp 6 Y-R,5 SB; ground31/13 shown.",
+          "original_visual_labels": "Sedan 10/50:6 Y-R,5 SB;31/13 attachment",
+          "disposition": "CORROBORATED_GROUP",
+          "source_locator": "Printed p67, panel 10/50 sedan and 31/13; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/6",
+          "existing_id": "10/43 sedan",
+          "existing_finding": "Right lamp 6 Y,5 SB.",
+          "original_visual_labels": "Sedan 10/43:6 Y,5 SB",
+          "disposition": "CORROBORATED_GROUP",
+          "source_locator": "Printed p67, panel 10/43 sedan; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/7",
+          "existing_id": "10/19",
+          "existing_finding": "Y-SB and SB leads.",
+          "original_visual_labels": "10/19 Y-SB,SB; dashed location leader from sedan illustration",
+          "disposition": "SUPPLEMENT_DASHED_LOCATION_LEADER",
+          "source_locator": "Printed p67, panel 10/19; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/8",
+          "existing_id": "C24",
+          "existing_finding": "1 Y-SB (Y) upper/Y-SB lower,2 SB on both sides.",
+          "original_visual_labels": "C24 upper:1 Y-SB (Y),2 SB; lower Y-SB,SB only, no lower numerals printed",
+          "disposition": "QUALIFY_PRINTED_VS_INFERRED_PIN_LABEL",
+          "source_locator": "Printed p67, panel C24; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/9",
+          "existing_id": "C22 estate",
+          "existing_finding": "5 Y-SB,6 SB.",
+          "original_visual_labels": "C22:5 Y-SB,6 SB",
+          "disposition": "CORROBORATED_GROUP",
+          "source_locator": "Printed p67, panel C22 estate; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/10",
+          "existing_id": "10/50 estate",
+          "existing_finding": "Left Y-R feed,SB to31/11.",
+          "original_visual_labels": "Estate 10/50 Y-R,SB;31/11 attachment",
+          "disposition": "CORROBORATED_GROUP",
+          "source_locator": "Printed p67, panel 10/50 estate; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/11",
+          "existing_id": "10/43 estate",
+          "existing_finding": "Right Y feed,SB to31/12.",
+          "original_visual_labels": "Estate 10/43 Y;31/12 attachment; no printed SB color callout on right estate ground line",
+          "disposition": "QUALIFY_PRINTED_VS_INFERRED_COLOR",
+          "source_locator": "Printed p67, panel 10/43 estate; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/12",
+          "existing_id": "C25,C27",
+          "existing_finding": "Separate estate routing callouts, no individual connector pin drawing.",
+          "original_visual_labels": "C25,C27 separate free location callouts, no pin labels",
+          "disposition": "CORROBORATED_GROUP",
+          "source_locator": "Printed p67, panel C25,C27; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/13",
+          "existing_id": "vehicle",
+          "existing_finding": "Sedan and estate routing alternatives, three brake lamps indicated.",
+          "original_visual_labels": "Sedan and estate routing graphics",
+          "disposition": "CORROBORATED_GROUP",
+          "source_locator": "Printed p67, panel vehicle; full page 2.6x original render"
+        }
+      ]
+    },
+    {
+      "printed_page": 69,
+      "pdf_page": 71,
+      "record_id": "TP3904202-P069-R4",
+      "record_blob": "53b09053429988e8325b9480ba6667e74f64072d",
+      "raw_status": {
+        "image": "CONFIRMED",
+        "scope": "GENERAL_REVERSE_LIGHTS_BODY_AND_MARKET_VARIANTS",
+        "page_capture_closed": false,
+        "page_audit_complete": false,
+        "topology_approved": false,
+        "target": "DOCUMENT_PROFILE_CANDIDATE_ACTUAL_FITMENT_UNVERIFIED"
+      },
+      "groups": [
+        {
+          "pointer": "/panels/0",
+          "existing_id": "3/1",
+          "existing_finding": "30 R twice,15R BL-R.",
+          "original_visual_labels": "3/1:30 R twice,15R BL-R",
+          "disposition": "CORROBORATED_GROUP",
+          "source_locator": "Printed p69, panel 3/1; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/1",
+          "existing_id": "distribution",
+          "existing_finding": "11/12 position highlighted.",
+          "original_visual_labels": "11/12 highlighted position",
+          "disposition": "CORROBORATED_GROUP",
+          "source_locator": "Printed p69, panel distribution; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/2",
+          "existing_id": "C166",
+          "existing_finding": "7 SB (W),8 BL-R (GR) near center console.",
+          "original_visual_labels": "C166:8 (GR) BL-R,7 SB (W); center console graphic",
+          "disposition": "CORROBORATED_GROUP",
+          "source_locator": "Printed p69, panel C166; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/3",
+          "existing_id": "10/48 sedan",
+          "existing_finding": "3 SB and5 SB, lamp highlighted; terminal3 feed and5 return from p68.",
+          "original_visual_labels": "Sedan 10/48:3 SB,5 SB; highlighted upper lamp",
+          "disposition": "CORROBORATED_GROUP",
+          "source_locator": "Printed p69, panel 10/48 sedan; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/4",
+          "existing_id": "C1",
+          "existing_finding": "5 SB.",
+          "original_visual_labels": "C1:5 SB",
+          "disposition": "CORROBORATED_GROUP",
+          "source_locator": "Printed p69, panel C1; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/5",
+          "existing_id": "10/55 sedan",
+          "existing_finding": "3 SB and5 SB; same color does not equate nodes.",
+          "original_visual_labels": "Sedan 10/55:3 SB,5 SB; highlighted upper lamp",
+          "disposition": "CORROBORATED_GROUP",
+          "source_locator": "Printed p69, panel 10/55 sedan; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/6",
+          "existing_id": "15/1",
+          "existing_finding": "Three R leads illustrated.",
+          "original_visual_labels": "15/1 R,R,R",
+          "disposition": "CORROBORATED_GROUP",
+          "source_locator": "Printed p69, panel 15/1; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/7",
+          "existing_id": "31/13",
+          "existing_finding": "Sedan rear ground attachment.",
+          "original_visual_labels": "31/13 attachment",
+          "disposition": "CORROBORATED_GROUP",
+          "source_locator": "Printed p69, panel 31/13; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/8",
+          "existing_id": "3/10 and C15",
+          "existing_finding": "Two alternative switch locations illustrated, gearbox-mounted switch and gear-selector-area switch. No terminal-number or exact fitted transmission identification in this panel.",
+          "original_visual_labels": "C15 location leader and 3/10 two switch illustrations; no C15 pin numerals",
+          "disposition": "CORROBORATED_GROUP",
+          "source_locator": "Printed p69, panel 3/10 and C15; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/9",
+          "existing_id": "D5",
+          "existing_finding": "8 GR-SB.",
+          "original_visual_labels": "D5:8 GR-SB",
+          "disposition": "CORROBORATED_GROUP",
+          "source_locator": "Printed p69, panel D5; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/10",
+          "existing_id": "10/55 estate and 31/11",
+          "existing_finding": "Two SB leads and left rear ground shown.",
+          "original_visual_labels": "Estate 10/55 two SB lead callouts;31/11 attachment; no pin numbers",
+          "disposition": "CORROBORATED_GROUP",
+          "source_locator": "Printed p69, panel 10/55 estate and 31/11; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/11",
+          "existing_id": "10/48 estate and 31/12",
+          "existing_finding": "SB lead and right rear ground shown.",
+          "original_visual_labels": "Estate 10/48 one SB lead callout;31/12 attachment; no pin numbers",
+          "disposition": "CORROBORATED_GROUP",
+          "source_locator": "Printed p69, panel 10/48 estate and 31/12; full page 2.6x original render"
+        },
+        {
+          "pointer": "/panels/12",
+          "existing_id": "vehicle",
+          "existing_finding": "Separate sedan/estate routing and highlighted lamps.",
+          "original_visual_labels": "Sedan and estate routing graphics",
+          "disposition": "CORROBORATED_GROUP",
+          "source_locator": "Printed p69, panel vehicle; full page 2.6x original render"
+        }
+      ]
+    }
+  ],
+  "gaps": [
+    {
+      "page": 53,
+      "pointer": "/panels/0",
+      "id": "15/1",
+      "disposition": "SUPPLEMENT_REPEAT_LOCATION"
+    },
+    {
+      "page": 53,
+      "pointer": "/panels/11",
+      "id": "vehicle",
+      "disposition": "SUPPLEMENT_REPEAT_LOCATION"
+    },
+    {
+      "page": 61,
+      "pointer": "/panels/7",
+      "id": "10/44,10/45 sedan",
+      "disposition": "OMITTED_PRINTED_PIN_1"
+    },
+    {
+      "page": 61,
+      "pointer": "/panels/8",
+      "id": "10/51,10/52 sedan and 31/13",
+      "disposition": "OMITTED_PRINTED_PIN_1"
+    },
+    {
+      "page": 61,
+      "pointer": "/panels/14",
+      "id": "10/51 estate",
+      "disposition": "OMITTED_PRINTED_GROUND_ID"
+    },
+    {
+      "page": 61,
+      "pointer": "/panels/15",
+      "id": "10/44 estate",
+      "disposition": "OMITTED_PRINTED_GROUND_ID"
+    },
+    {
+      "page": 61,
+      "pointer": "/panels/16",
+      "id": "10/20,10/21 and C25 estate",
+      "disposition": "SUPPLEMENT_LAMP_SIDE_LABELS"
+    },
+    {
+      "page": 63,
+      "pointer": "/panels/7",
+      "id": "10/44 and 10/45 sedan",
+      "disposition": "OMITTED_PRINTED_PIN_1"
+    },
+    {
+      "page": 63,
+      "pointer": "/panels/8",
+      "id": "10/51 and 10/52 sedan",
+      "disposition": "OMITTED_PRINTED_PIN_1"
+    },
+    {
+      "page": 63,
+      "pointer": "/panels/15",
+      "id": "C25 estate and plate lamps",
+      "disposition": "SUPPLEMENT_LAMP_SIDE_LABELS"
+    },
+    {
+      "page": 65,
+      "pointer": "/panels/7",
+      "id": "10/19",
+      "disposition": "SUPPLEMENT_DASHED_LOCATION_LEADER"
+    },
+    {
+      "page": 65,
+      "pointer": "/panels/8",
+      "id": "C24",
+      "disposition": "QUALIFY_PRINTED_VS_INFERRED_PIN_LABEL"
+    },
+    {
+      "page": 65,
+      "pointer": "/panels/12",
+      "id": "10/43 estate",
+      "disposition": "QUALIFY_PRINTED_VS_INFERRED_COLOR"
+    },
+    {
+      "page": 67,
+      "pointer": "/panels/7",
+      "id": "10/19",
+      "disposition": "SUPPLEMENT_DASHED_LOCATION_LEADER"
+    },
+    {
+      "page": 67,
+      "pointer": "/panels/8",
+      "id": "C24",
+      "disposition": "QUALIFY_PRINTED_VS_INFERRED_PIN_LABEL"
+    },
+    {
+      "page": 67,
+      "pointer": "/panels/11",
+      "id": "10/43 estate",
+      "disposition": "QUALIFY_PRINTED_VS_INFERRED_COLOR"
+    }
+  ],
+  "summary": {
+    "pages": 9,
+    "panel_groups": 121,
+    "supplement_or_qualification_groups": 16,
+    "unmapped_existing_groups": 0
+  },
+  "limits": [
+    "Supplemental source-local inventory. Exact current page JSON and frozen candidate inputs remain unchanged; later review must use the explicit raw-label qualifications, not conflate schematic inference with a printed physical label.",
+    "p61 and p63 sedan carrier pin1 R-W confirmed in source images; p61 31/11 and 31/12 IDs added here; schematic R/BN-W conflict remains P060-D01. P65/67 C24 lower lead colors only; right estate ground symbol 31/12 drawn but no printed SB label on those right estate pictures. Does not invalidate corresponding schematic-derived ground/color paths.",
+    "No source flag edits, no exhaustive independent S60 sign-off, no physical or runtime approval. Source inventory covers these existing panel groups only; independent conductor and terminal counts remain separate."
+  ],
+  "safety": {
+    "topology_approved": false,
+    "vehicle_connection_approved": false,
+    "runtime_changes": false
+  }
+}
