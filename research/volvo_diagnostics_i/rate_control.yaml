@@ -1,0 +1,49 @@
+research_id: VOLVO_DIAG_I_RATE_CONTROL
+research_date: "2026-12-05"
+integration_status: RESEARCH_ONLY
+
+reference_profile:
+  vehicle: Volvo_940
+  model_year: 1992
+  engine: B230FT
+  subsystem: ABS
+  protocol_family: Volvo_Diagnostics_I
+  verification_status: UNVERIFIED
+  evidence_origin: previous_research_report
+
+rate_control:
+  diagnostic_test_mode: 4
+  commands:
+    "311":
+      speed_multiplier: 1
+    "312":
+      speed_multiplier: 2
+    "313":
+      speed_multiplier: 10
+      tester_required: true
+
+  digit_timeout_ms: 4000
+  wait_for_led_ready: true
+  reset_on_ignition_off: true
+
+electrical_parameters:
+  pulse_on_ms: null
+  pulse_off_ms: null
+  inter_digit_gap_ms: null
+  voltage_high: null
+  voltage_low: null
+  baud_rate: null
+  input_impedance_ohm: null
+
+target_ecus:
+  LH_0280000935:
+    applicability: UNVERIFIED
+  EZK_0227400175:
+    applicability: UNVERIFIED
+
+implementation:
+  passive_decoder_allowed: true
+  synthetic_test_allowed: true
+  active_transmission_allowed: false
+  vehicle_connection_approved: false
+  automatic_protocol_assumption: false
