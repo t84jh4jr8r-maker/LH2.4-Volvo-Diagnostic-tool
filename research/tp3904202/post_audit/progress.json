@@ -89,14 +89,14 @@
     "S00-B07: p58–63 source reread, 7 findings; p58/p60 same-side F25 tap and p60/p62 four sedan carrier endpoints plus separate return junctions refined. Original gate and immutable ledger checks passed; true source conflicts retained.",
     "S00-B08: p64–69 source reread, 7 findings; p64 54L/10 and p68 C15 right4 refined. Original gate and immutable ledger checks passed. True source conflicts and physical uncertainties retained.",
     "S00-B09: exact current packaged scripts executed on pinned bd5535ac; 215 input blobs and SHA-256 values, 171 printed/173 physical page inventory, 13,131 original candidates and 12,069 prior-review references preserved in permanent Git files. Seven excluded pages visually scope-checked; explicit false/missing flags retained. No candidate disposition performed.",
-    "S00-B10: 19 legacy records source heading/numbered-row coverage checked; 43/43 structural checks matched, 477 connector rows enumerated. 25 explicit-open records classified 16 schematics/9 physical illustrations with residual capture requirements. All frozen source inputs except expected progress and all four frozen outputs hash-verified; original self-test and last-page gate passed. No PASS."
+    "S00-B10: 19 legacy records source heading/numbered-row coverage checked; 43/43 structural checks matched, 477 connector rows enumerated. 25 explicit-open records classified 16 schematics/9 physical illustrations with residual capture requirements. All frozen source inputs except expected progress and all four frozen outputs hash-verified; original self-test and last-page gate passed. No PASS.",
+    "S00-B11: original p53,55,57,59,61,63,65,67,69 physical labels inventoried against 121 existing groups; 16 groups supplemented/qualified. All source pointers and frozen hashes validated; no canonical source revision change, no candidate disposition, no PASS."
   ],
   "remaining_batches": [
-    "19 legacy records have source-count structural corroboration; absent capture flags retained, not treated as full row-by-row semantic verification.",
-    "25 explicit capture-open records have specific functional-group/panel inventory and targeted original review evidence. Independent completeness of segment/lead-label capture is not proven; retain false flags.",
-    "18 capture-closed audit-open and 102 historically flag-closed records require the later evidence/audit procedures; not independent S60 verified.",
-    "No unregistered printed-page record; p4 historical next skips already registered p5–8. S00 PASS and S10 transition remain prohibited by user.",
-    "S10/S20/S30/S40/S50/S60 remain unperformed; do not conflate with S00 structural counts."
+    "Nine explicit capture-open physical illustration pages now have source-local panel-group label evidence. Supplemental raw-label omissions/qualifications not merged into canonical page JSON, original false flags retained. Independent panel/lead completeness, actual fitted hardware and S60 remain unresolved.",
+    "Sixteen explicit capture-open schematic pages require source-local conductor/terminal/branch coverage inventory, separate from S50 integrated graph and S60 independent audit.",
+    "Nineteen legacy flag-absent pages have structural corroboration, not full semantic validation; eighteen capture-closed audit-open and 102 historically closed records require subsequent audits.",
+    "S00 PASS and S10 transition prohibited; candidate dispositions remain pending."
   ],
   "blockers": [
     {
@@ -464,7 +464,7 @@
     "all_pdf_locators_match": true,
     "locator_exceptions": []
   },
-  "next_action": "S00 stays BLOCKED. No duplicate source-count or targeted reread batches without changed evidence. Next substantive work: explicit capture-open 9 physical illustration pages (53,55,57,59,61,63,65,67,69) panel-by-panel source-local label coverage inventory, then 16 schematic pages (22,24,34,36,46,48,50,52,54,56,58,60,62,64,66,68) source-local conductor/terminal/branch completeness gaps, distinct from later integrated graph and independent S60. Retain original flags and all candidates unless exact evidence justifies revision. Do not pass S00.",
+  "next_action": "S00 stays BLOCKED. Next: source-local conductor/terminal/branch coverage of 16 explicit capture-open schematics, beginning p22/p24/p34/p36 (LH/EZK core); identify real missing capture units and distinguish printed labels, schematic paths and unknowns. Avoid duplicate targeted review without additional coverage. Keep frozen inputs immutable unless an exact correction requires a new revision and queue refresh.",
   "safety": {
     "topology_approved": false,
     "vehicle_connection_approved": false,
@@ -1096,5 +1096,36 @@
       "queue_reason": "Exact gate, ledger and page inputs unchanged from actual B09 collector; no new full queue execution necessary for unchanged inputs."
     },
     "scope": "Original source numbered structure check for all 19 legacy flag-absent records; exact 477 connector rows checked for sequence, all 43 structural checks matched. Classified 25 explicit-open records and preserved exact unit inventories, existing evidence and remaining gaps. No historical flag, ledger or gate changes."
+  },
+  "physical_panel_coverage_batch": {
+    "stage_id": "S00",
+    "batch_id": "S00-B11",
+    "source_commit": "f5f45e1a925f964de69a3aeb4c9c02c3299cda37",
+    "evidence_commit": "17b24df27d3d43ce1a7943c7b7db779e31febe92",
+    "report_path": "research/tp3904202/post_audit/s00_physical_panel_coverage.json",
+    "report_blob": "ca7851b5e5c9f200978bbcc623c7c4494857526c",
+    "workflow_run_id": 47475105658,
+    "job_id": 145532571790,
+    "summary": {
+      "pages": 9,
+      "panel_groups": 121,
+      "supplement_or_qualification_groups": 16,
+      "unmapped_existing_groups": 0
+    },
+    "dispositions": {
+      "SUPPLEMENT_REPEAT_LOCATION": 2,
+      "CORROBORATED_GROUP": 105,
+      "OMITTED_PRINTED_PIN_1": 4,
+      "OMITTED_PRINTED_GROUND_ID": 2,
+      "SUPPLEMENT_LAMP_SIDE_LABELS": 2,
+      "SUPPLEMENT_DASHED_LOCATION_LEADER": 2,
+      "QUALIFY_PRINTED_VS_INFERRED_PIN_LABEL": 2,
+      "QUALIFY_PRINTED_VS_INFERRED_COLOR": 2
+    },
+    "frozen_inputs": 215,
+    "frozen_outputs": 4,
+    "queue": 13131,
+    "source_flags_unchanged": true,
+    "scope": "Nine exact original physical pages manually compared against 121 existing panel groups. Sixteen groups supplemented/qualified in separate raw-label evidence; canonical page JSON and frozen queue unchanged. Not an independent exhaustive S60 audit."
   }
 }
