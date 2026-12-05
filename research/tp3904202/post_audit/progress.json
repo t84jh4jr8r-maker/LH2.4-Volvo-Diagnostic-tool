@@ -85,7 +85,8 @@
     "S00-B03: p22/p23/p34/p35 source reread, 11 documented findings, p22 RSR state inference correction; original gate and historical integrity assertions passed.",
     "S00-B04: turbo p24/p25/p36/p37 targeted source reread; 11 findings, profile segregation reaffirmed; exact diff proves no source page, gate or ledger changes.",
     "S00-B05: p46–49 source reread, 7 findings; p46/p47/p49 56a physical alias corrected 5 to 2; original gate and immutable history checks passed.",
-    "S00-B06: p50–57 source reread, 8 findings; p51/p54/p55/p56/p57 56a alias corrected 5 to 2, two historical review alerts; original gate and non-destructive diff assertions passed."
+    "S00-B06: p50–57 source reread, 8 findings; p51/p54/p55/p56/p57 56a alias corrected 5 to 2, two historical review alerts; original gate and non-destructive diff assertions passed.",
+    "S00-B07: p58–63 source reread, 7 findings; p58/p60 same-side F25 tap and p60/p62 four sedan carrier endpoints plus separate return junctions refined. Original gate and immutable ledger checks passed; true source conflicts retained."
   ],
   "remaining_batches": [
     "Audit explicitly open capture pages against source and existing record; distinguish documented deferred verification from genuinely missing source capture",
@@ -200,7 +201,7 @@
       "RESOLVED_DOCUMENT": 10,
       "CONFLICT": 100
     },
-    "pending_total": 13130,
+    "pending_total": 13131,
     "pages_with_pending": 151,
     "incomplete": [
       4,
@@ -341,7 +342,7 @@
       "55": 51,
       "56": 58,
       "57": 55,
-      "58": 64,
+      "58": 65,
       "59": 0,
       "60": 78,
       "61": 75,
@@ -459,7 +460,7 @@
     "all_pdf_locators_match": true,
     "locator_exceptions": []
   },
-  "next_action": "Continue S00 p58–63 beam width control and parking/tail/number plate circuits, separate EU/common and USA/Canada profiles. Preserve exact queue and manifest durably; no premature closure.",
+  "next_action": "Continue S00 p64–69 brake light and reversing light circuits plus physical illustrations; compare market/body distinctions, retain all actual fitment and source conflicts. Then reconcile capture status, explicit exclusions and durable complete current queue/manifest, without claiming independent S60 audit.",
   "safety": {
     "topology_approved": false,
     "vehicle_connection_approved": false,
@@ -895,5 +896,55 @@
       }
     ],
     "historical_review_policy": "Retain original review text immutably; explicitly superseded alias claims to be re-evaluated in S30."
+  },
+  "position_tail_capture_batch": {
+    "stage_id": "S00",
+    "batch_id": "S00-B07",
+    "record_path": "research/tp3904202/post_audit/s00_position_tail_capture_review.json",
+    "evidence_commit": "e1f2cebcf38e3d42dcc3dfa2073358019b608cb6",
+    "source_commit": "3a58b1e361c10671e2cbf4963726e617f7924940",
+    "workflow_run_id": 47468801711,
+    "job_id": 145512083459,
+    "findings": 7,
+    "checks": {
+      "58": {
+        "exit_code": 1,
+        "pending": 65,
+        "revision": "TP3904202-P058-R19"
+      },
+      "59": {
+        "exit_code": 0,
+        "pending": 0,
+        "revision": "TP3904202-P059-R0"
+      },
+      "60": {
+        "exit_code": 1,
+        "pending": 78,
+        "revision": "TP3904202-P060-R16"
+      },
+      "61": {
+        "exit_code": 1,
+        "pending": 75,
+        "revision": "TP3904202-P061-R8"
+      },
+      "62": {
+        "exit_code": 1,
+        "pending": 80,
+        "revision": "TP3904202-P062-R6"
+      },
+      "63": {
+        "exit_code": 1,
+        "pending": 74,
+        "revision": "TP3904202-P063-R4"
+      },
+      "171": {
+        "exit_code": 0,
+        "pending": 0,
+        "revision": "TP3904202-P171-R0"
+      }
+    },
+    "queue_total": 13131,
+    "queue_delta": 1,
+    "scope": "Targeted p58–63 source reread; same-side F25 taps and per-carrier cross-body documentary endpoints refined. No independent exhaustive segment proof."
   }
 }
