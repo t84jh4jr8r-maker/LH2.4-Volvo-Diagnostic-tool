@@ -1,0 +1,110 @@
+name: TP3904202 S00 corrected baseline refresh
+on:
+  push:
+    branches: ["research/tp3904202-page-audit"]
+    paths: [".github/workflows/tp3904202-s00-refresh.yml"]
+permissions:
+  contents: write
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 11934af2abbd63ffc20d5e09abbecf22b30ee35e
+          fetch-depth: 0
+      - name: Verify and execute original ZIP scripts
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/s00/scripts /tmp/s00/results
+          printf '%s' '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' | base64 -d | gzip -d >/tmp/s00/scripts/preflight.py
+          printf '%s' 'H4sIAAAAAAAC/7VXW2/bOBZ+z69gug+UNrIcO7OZqVotUHQ6mAvQBtOd3QfXEGiJtrmlSYWkEnuC/Pc951DypevuDhbYAEmkQ/Lcv+9Qf7ocd96NF8qMpXlg7S6srbm5ePHixa9SNCNr9I7VwjSqEUGy2mot62Bdzt7UoROaWadWysDDHZ1kK9iWMWMDE8x3Cx9U6ILML37zYiWLXv+gp7rvZCfzdsd+fXf3gY1GctuCWDajNRhnH398w2ajkQ/CBTbBZdOwybeTOUrrtaw/j6So1/OLO6dM8Oznjx/ev2KNlZ4c2NhGLXfMydZ6BT7vwFlWa6E2IHtQ8hHc2LRaBmVNjhFfqE1rwZRwq1Y4D3H0fsIGn7G18GutFhmL2+Ax74LSGfuntyZjrQhx2cFBCL11tpYezvmdv4DfvLEmVI9OBVktdkHWtpGsZH9znby4aOSSbYQySVpcMPhpy8GJ/I1bdRtpwh2+uaSRvnaqRZ/KqmpsXVVpPJKLpqlEvzvhGDfPwq6VZe9afgf/z2/+IvU8c/K+U042Jfr3tTNUmd4GVCCDKESnQzn5qhHTHLZ/bdOhsjwTlPySe6ifrAL4wuMxUbY55QeP+iQKnbWhFDlGDn+81Q8ySV9BQXQJ6fBSuHo9Du3Ny+tvptdTDr1S4pExbKDzWIWVCsmfUWdawMHQOXNUzJx8q2wX2i4kMw6becZHb3nmg0tQV5rR4Xl0CHNZokYw/zAif2H/j+/efM/TvKEWSNIczqq2D0Et6dAlhDFUpEIBOCOUl+zjzge5ebdFnaiHbZTfiAC52p8ne1Ca0Hl0bgTNWktoe0NvnQlO1J+h0EulpS+F1iTHkuu9L+fMfa9cQDjFPLLg5FAMzJsDJxNQgb3WNzGVF17LJX+ClefxU7/+zPfrTjzGBPm1feQZ7MRon4unuC/db4TAKMFjMpCjOYIR1P6yBC1nPF7yf1j3WZkVw1D3mSrYvyn3a1H28M7heZIs+ELbBeNXWFctTQIW0jSXJpbsasE/XfMrFOZruW3USvqQHPT1jQPrGagjMRHjCg1RpnikoArFQIBH1YMtlyVfNLe3t1Nxu3j58rvJzeSbye3kZjpZLF7e3nw3XdzUf7mdyqlYTvm5Sn0YSBm1M4qkXguzktBGD9IhK4oOiNip3wXiC/LjfOh90LJZSVeh7/rgLpRYOuCDKvqdI+dxwFbcXeJrrq1ofHI4H/X52rYy8wdVJOgVxB3Q5+UpqeYoq5bObiqsXaVtTZ4mfBg4lDmeNePzmQTy/1IliDpQRUpRfYJ/IAT8R75LB5gDs3FjAv+iLmiyUB6RgOtMMkNGx91dEAstCf9nfEFkeamXI9TB51ktWugM2TMIkWsW5LZ/InY5ZlxoUx/hof2IAAcKHeHViI2k8cwzRAyi94oDOKATT7il1QpSYOTAkabb+NJDXmSTAAknm3zlbNcmkzRlSxiQW6ZMNEyQ2xRQtXzZaU3YAYTnMIBEKxHr6ZXrTY7b5FPzdPOcfoqFzbZpum9pHMZo9lyrvrcMFQBiausa31cP5gQSIIx7ON4/xKH+3hrJpAYtG7FNUOuJmclrOEdj6XUJp16XcF04Z/Yn8yC0amAFUDG0odTEt6WXIaGFpNeVgaorSNAr5BAPhDIkcDgywiPkDI0bCqWczV8drk74SlYwxwZz/IWKHIohYT7QwOt1Fcc0mS32EFryPulPpri+aZ73aETxMRb3IMSf+xI6OqcrVw/SDPdn5pi3yPVctC2EnDyRHV6YjBrbg2e8QNGMx52VaqCpiSt5gf5lw+ChbflKHo2ip2eAA+qFBPICSfU+fT7YPqQKcBXQfKPqkGwzbzsYYBUaKdHGUZ/en8wH0Y9nvDocUkdxdeZ/BTDKDeGYlP83DKendmM+Z6PJfHZgrl5R+cQlNGOFSOUF+JTHsYHvmEfgIxfl8fn5RHVwu4IJuoSfVDxuB9/S2ZDsnrM9n59okNtatoElfxe6k++csy77Re7oIT07TU/HSgwfqhCRBL14PFGHkpCDl+U93r1PQ7zEO2CysFZDH/wRg42Cm69shal3x9aGG88fuGFdlvRdAa78v+5Ib7G0kJlh3rKmc3gBAcocph3eTl2A4tNFuyDy5hhgFWG0Ihj1UzSKdEQWzs1e4qMEJktFk6XAv33hB/8AtMRuxeyIxgCtPYdVcVYU/WvG4frtFEoQmtH+bC+cpxkf2qjw3YYuRcQDfWtFVEpE5bmzMdfQ65Bb0EDQPvq6yt/iAnzegMq+LPP/pPDAJFWwQejo9IFCcB3Dqx5VWFd70kHH3R4XfP7XazLi0EiP1eEkIC8KMn5Qy4vDM8j3bFPh5xJUQEJBj1ko44/CGTLN3375FY0XLxzgOQw1cKCR6BaEyCLhxZuaiveejC2gIUFZ03+7ZizY1mq7oq/aB7lWNVxxgbedBTzmPJJFix/GCdFD021aoAdqPmgEjwwmfK1U+YOAcZopsl1O06FL6Qa7h2jfJSlaS45DZBAWoy1H2QclAMuqwktKVZUlryr8uq2qc9fV+N2bXvwL/2wRvosQAAA=' | base64 -d | gzip -d >/tmp/s00/scripts/collect_queue.py
+          cd /tmp/s00/scripts
+          printf '%s\n' 'c0a6cd6f6eb4c1b17702d82946c6ddc2854256449dd423adc947101baa09d2f1  preflight.py' 'd5b90642fc90a827da8a185cc4d1b3a7cc41f90be4ca7950f880224c173a622f  collect_queue.py' | sha256sum -c -
+          cd "$GITHUB_WORKSPACE"
+          python /tmp/s00/scripts/preflight.py . 171 --expected-head 11934af2abbd63ffc20d5e09abbecf22b30ee35e >/tmp/s00/results/preflight.json
+          python /tmp/s00/scripts/collect_queue.py . --expected-head 11934af2abbd63ffc20d5e09abbecf22b30ee35e >/tmp/s00/results/collect_queue.json
+          python - <<'PY'
+          import json,pathlib,subprocess,hashlib,collections
+          r=pathlib.Path('research/tp3904202')
+          tmp=pathlib.Path('/tmp/s00/results')
+          base='11934af2abbd63ffc20d5e09abbecf22b30ee35e'
+          prev='0b4d79623dc724043e5aae38c0f2533173c596f3'
+          def git(*a): return subprocess.check_output(['git',*a],text=True).strip()
+          def read(p): return json.loads(p.read_text())
+          def sha(p): return hashlib.sha256(p.read_bytes()).hexdigest()
+          def write(name,obj): (tmp/name).write_text(json.dumps(obj,ensure_ascii=False,indent=2)+'\n')
+          old=r/'post_audit/s00_frozen'
+          oldq=read(old/'collect_queue.json'); oldm=read(old/'s00_baseline_manifest.json')
+          progress=read(r/'post_audit/progress.json')
+          for f in progress['frozen_baseline_batch']['output_files']:
+              assert sha(pathlib.Path(f['path']))==f['sha256'] and git('hash-object',f['path'])==f['blob']
+          assert git('diff','--name-only',prev,base)==str(r/'pages/p034.json')
+          before=json.loads(git('show',prev+':'+str(r/'pages/p034.json')))
+          after=read(r/'pages/p034.json')
+          assert before['record_id']=='TP3904202-P034-R6' and after['record_id']=='TP3904202-P034-R7'
+          assert before['circuits'][3]['traces'][1]=='4/15:3 thick SB shield lead → shield depiction around GR'
+          assert after['circuits'][3]['traces'][1]=='4/15:3 thick shield-related conductor labeled GR → shield depiction around GR'
+          before['record_id']=after['record_id'];before['circuits'][3]['traces'][1]=after['circuits'][3]['traces'][1];before['circuits'][3]['note']=after['circuits'][3]['note']
+          assert before==after
+          assert after['status']['page_capture_closed']==after['status']['page_audit_complete']==after['vehicle_connection_approved']==after['runtime_changes']==False
+          a=read(tmp/'preflight.json'); q=read(tmp/'collect_queue.json')
+          assert a['head']==q['head']==base and a['highest_contiguous_record']==a['highest_record']==171
+          assert q['missing_pages']==[] and q['pending_total']==len(q['candidates'])==a['regression']['pending_total']
+          assert q['gate_blob']==oldq['gate_blob']=='bd6662a6b9981314161321bb96382b3c562e2af2'
+          assert q['ledger_blob']==oldq['ledger_blob']=='ea6b8487891a526a6add8861b7fe81ff995f5c6a'
+          assert q['scope_blob']==oldq['scope_blob']=='7b86a1b2f84d9bf50b9533a45c8e001d2d01c355'
+          assert q['entries']==oldq['entries']==471 and q['reviews']==oldq['reviews']==13072
+          assert a['last_contiguous_gate']['exit_code']==0
+          assert all(x==y for x,y in zip(oldq['pages'],q['pages']) if x['page']!=34)
+          def key(c): return(c['id'],c['source_page'],c['source_revision'])
+          oldmap={key(c):c for c in oldq['candidates']};newmap={key(c):c for c in q['candidates']}
+          assert len(oldmap)==oldq['pending_total'] and len(newmap)==q['pending_total']
+          removed=[oldmap[k] for k in sorted(oldmap.keys()-newmap.keys())]
+          added=[newmap[k] for k in sorted(newmap.keys()-oldmap.keys())]
+          assert all(c['source_page']==34 for c in added+removed)
+          assert all(oldmap[k]==newmap[k] for k in oldmap.keys()&newmap.keys())
+          l=read(r/'deferred_review.json'); li={e['id']:(i,e) for i,e in enumerate(l['entries'])}
+          refs=[]
+          for c in added:
+              i,e=li[c['id']]
+              refs.append(dict(id=c['id'],source_page=34,source_revision=c['source_revision'],ledger_pointer=f'/entries/{i}',prior_same_page_reviews=[dict(pointer=f'/entries/{i}/reviews/{j}',source_revision=v.get('source_revision'),outcome=v.get('outcome'),origin_review_commit=v.get('origin_review_commit'),evidence_locator=v.get('evidence_locator')) for j,v in enumerate(e['reviews']) if v.get('source_page')==34]))
+          write('regression_candidate_delta.json',dict(schema_version=1,stage_id='S00',status='BLOCKED',baseline_sha=base,previous_baseline_sha=oldq['head'],previous_queue_sha256=sha(old/'collect_queue.json'),current_queue_sha256=sha(tmp/'collect_queue.json'),removed_old_revision_candidates=removed,added_current_revision_candidates=added,added_review_references=refs,unchanged_candidate_count=len(oldmap.keys()&newmap.keys()),historical_reference_file=str(old/'regression_candidates.json'),historical_reference_blob=git('hash-object',str(old/'regression_candidates.json')),limits=['Removed keys are superseded source revisions, not completed or waived reviews. Unchanged candidate reference records remain in B09 file; changed keys have explicit replacement references here.','No candidate dispositions or physical validation.']))
+          inv=read(old/'s00_reconciled_status.json')
+          row=next(x for x in inv['page_rows'] if x['printed_page']==34)
+          current=q['pages'][33]
+          patch=dict(schema_version=1,stage_id='S00',status='BLOCKED',baseline_sha=base,previous_status_file=str(old/'s00_reconciled_status.json'),previous_status_blob=git('hash-object',str(old/'s00_reconciled_status.json')),page=34,previous_revision=row['revision'],current_revision=current['revision'],previous_blob=row['source_blob'],current_blob=current['blob'],raw_status=current['status'],classification=row['classification'],pending_forward_candidates=current['pending'],pending_candidate_keys=[list(key(c)) for c in added],source_correction_evidence='post_audit/s00_core_terminal_coverage.json B12-34-01',limits=['Only p34 input revision changed. Other page status records remain historical B09 observations. No flags changed.'])
+          write('s00_status_delta.json',patch)
+          for f in a['files']:
+              raw=r/f['path'];assert raw.stat().st_size==f['bytes'];f['sha256']=sha(raw)
+          names=['collect_queue.json','regression_candidate_delta.json','s00_status_delta.json']
+          write('s00_baseline_manifest.json',dict(schema_version=1,stage_id='S00',status='BLOCKED',baseline_sha=base,previous_baseline_sha=oldq['head'],source_pdf=oldm['source_pdf'],original_preflight=a,packaged_script_sha256=oldm['packaged_script_sha256'],outputs={n:dict(bytes=(tmp/n).stat().st_size,sha256=sha(tmp/n)) for n in names},limits=['B09 files immutable historical baseline. Current queue is exact full original collector output; supplemental reference delta replaces only p34 keys.','Original self-test and last-page check plus all-page queue; not all-page CLI check. No PASS or S10 transition.']))
+          print('S00_B13_RESULT '+json.dumps(dict(head=base,files=len(a['files']),entries=q['entries'],reviews=q['reviews'],pending=q['pending_total'],pages_with_pending=q['pages_with_pending'],pending_by_page=a['regression']['pending_by_page'],removed=len(removed),added=len(added),unchanged=len(oldmap.keys()&newmap.keys()),old_p34=oldq['pages'][33]['pending'],new_p34=current['pending'],self_test=q['self_test'],last_gate=a['last_contiguous_gate']['exit_code'],outputs={n:dict(bytes=(tmp/n).stat().st_size,sha256=sha(tmp/n)) for n in names+['s00_baseline_manifest.json']})))
+          assert not git('status','--porcelain')
+          PY
+      - name: Commit refreshed evidence only
+        run: |
+          set -euo pipefail
+          git fetch origin refs/heads/research/tp3904202-page-audit
+          test "$(git rev-parse FETCH_HEAD)" = "$GITHUB_SHA"
+          test "$(git diff --name-only '11934af2abbd63ffc20d5e09abbecf22b30ee35e' "$GITHUB_SHA")" = '.github/workflows/tp3904202-s00-refresh.yml'
+          git switch --detach "$GITHUB_SHA"
+          dest=research/tp3904202/post_audit/s00_frozen_b13
+          test ! -e "$dest"
+          mkdir -p "$dest"
+          cp /tmp/s00/results/{collect_queue,regression_candidate_delta,s00_status_delta,s00_baseline_manifest}.json "$dest/"
+          git add -- "$dest"
+          test "$(git diff --cached --name-only | wc -l)" = 4
+          test -z "$(git diff --cached --name-only | grep -v "^$dest/" || true)"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Freeze corrected p34 queue and manifest with exact historical reference delta"
+          git push origin HEAD:refs/heads/research/tp3904202-page-audit
+          git fetch origin refs/heads/research/tp3904202-page-audit
+          test "$(git rev-parse HEAD)" = "$(git rev-parse FETCH_HEAD)"
+          for f in "$dest/"*.json; do
+            test "$(git hash-object "$f")" = "$(git rev-parse "FETCH_HEAD:$f")"
+            echo "S00_B13_BLOB $(git hash-object "$f") $f"
+          done
+          echo "S00_B13_HEAD $(git rev-parse HEAD)"
