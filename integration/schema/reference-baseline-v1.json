@@ -1,0 +1,325 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/t84jh4jr8r-maker/LH2.4-Volvo-Diagnostic-tool/integration/schema/reference-baseline-v1.json",
+  "title": "Reference-only observation baseline",
+  "description": "Documentary evidence envelope. Payload is the exact source value, not normalized electrical topology. Integration target status never promotes source evidence.",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "scope",
+    "target_profile",
+    "source_pins",
+    "wiring_source_commit",
+    "document_sha256",
+    "software_candidate",
+    "pages",
+    "specifications",
+    "all_asset_references",
+    "sources",
+    "records",
+    "safety",
+    "summary"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "scope": {
+      "type": "string"
+    },
+    "target_profile": {
+      "type": "object"
+    },
+    "source_pins": {
+      "type": "array",
+      "minItems": 16,
+      "maxItems": 16,
+      "items": {
+        "type": "array",
+        "prefixItems": [
+          {
+            "type": "string"
+          },
+          {
+            "type": "string",
+            "pattern": "^[a-f0-9]{40}$"
+          }
+        ],
+        "minItems": 2,
+        "maxItems": 2
+      }
+    },
+    "wiring_source_commit": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{40}$"
+    },
+    "document_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "software_candidate": {
+      "type": "object"
+    },
+    "pages": {
+      "type": "array",
+      "minItems": 171,
+      "maxItems": 171,
+      "items": {
+        "type": "object",
+        "required": [
+          "printed_page",
+          "pdf_page",
+          "source_id",
+          "selection",
+          "variants",
+          "audit_selection_approved",
+          "target_status"
+        ],
+        "properties": {
+          "printed_page": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 171
+          },
+          "pdf_page": {
+            "type": "integer",
+            "minimum": 3,
+            "maximum": 173
+          },
+          "source_id": {
+            "type": "string",
+            "pattern": "^src:[a-f0-9]{64}$"
+          },
+          "selection": {
+            "enum": [
+              "SINGLE_PINNED_PAGE_SOURCE",
+              "COMMON_TOC_REFERENCE",
+              "REVIEWED_CORE_REFERENCE_CANDIDATE",
+              "REVIEWED_DOCUMENT_REFERENCE_CANDIDATE",
+              "COMMON_CORE_REFERENCE",
+              "UNRESOLVED_VARIANTS_SNAPSHOT_ONLY"
+            ]
+          },
+          "variants": {
+            "type": "array",
+            "minItems": 1
+          },
+          "audit_selection_approved": {
+            "const": false
+          },
+          "target_status": {
+            "const": "UNVERIFIED"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "specifications": {
+      "type": "array",
+      "minItems": 16,
+      "maxItems": 16,
+      "items": {
+        "type": "object",
+        "required": [
+          "domain",
+          "source_id",
+          "records",
+          "variants",
+          "selection"
+        ],
+        "properties": {
+          "domain": {
+            "type": "string"
+          },
+          "source_id": {
+            "type": "string",
+            "pattern": "^src:[a-f0-9]{64}$"
+          },
+          "records": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "variants": {
+            "type": "array",
+            "minItems": 1
+          },
+          "selection": {
+            "const": "TESTED_OFFLINE_REFERENCE_ONLY"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "all_asset_references": {
+      "type": "array",
+      "minItems": 431,
+      "maxItems": 431
+    },
+    "sources": {
+      "type": "object",
+      "propertyNames": {
+        "type": "string",
+        "pattern": "^src:[a-f0-9]{64}$"
+      },
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "path": {
+            "type": "string",
+            "minLength": 1
+          },
+          "commit": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{40}$"
+          },
+          "blob": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{40}$"
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "scope": {},
+          "revision": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "reference_only": {
+            "const": true
+          }
+        },
+        "required": [
+          "path",
+          "commit",
+          "blob",
+          "sha256",
+          "scope",
+          "revision",
+          "reference_only"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "records": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^obs:[a-f0-9]{64}$"
+          },
+          "kind": {
+            "enum": [
+              "component_identity",
+              "component_observation",
+              "fuse_observation",
+              "ground_observation",
+              "terminal_observation",
+              "connector_or_table_observation",
+              "connector_illustration",
+              "circuit_observation",
+              "drawn_edge_observation",
+              "connection_observation",
+              "signal_observation",
+              "topic_index",
+              "source_conflict",
+              "unresolved_item",
+              "audit_history",
+              "cross_reference",
+              "diagnostic_observation",
+              "variant_observation",
+              "excluded_endpoint",
+              "operating_illustration",
+              "document_observation",
+              "source_field",
+              "specification_record"
+            ]
+          },
+          "source_id": {
+            "type": "string",
+            "pattern": "^src:[a-f0-9]{64}$"
+          },
+          "pointer": {
+            "type": "string",
+            "pattern": "^/"
+          },
+          "local_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "parent_local_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "payload": {},
+          "integration_target_status": {
+            "const": "UNVERIFIED"
+          },
+          "reference_only": {
+            "const": true
+          },
+          "runtime_import_approved": {
+            "const": false
+          },
+          "electrical_edge_approved": {
+            "const": false
+          }
+        },
+        "required": [
+          "id",
+          "kind",
+          "source_id",
+          "pointer",
+          "local_id",
+          "parent_local_id",
+          "payload",
+          "integration_target_status",
+          "reference_only",
+          "runtime_import_approved",
+          "electrical_edge_approved"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "safety": {
+      "type": "object",
+      "properties": {
+        "vehicle_connection_approved": {
+          "const": false
+        },
+        "topology_approved": {
+          "const": false
+        },
+        "s00_pass": {
+          "const": false
+        },
+        "runtime_changes": {
+          "const": false
+        },
+        "merge_approved": {
+          "const": false
+        }
+      },
+      "required": [
+        "vehicle_connection_approved",
+        "topology_approved",
+        "s00_pass",
+        "runtime_changes",
+        "merge_approved"
+      ],
+      "additionalProperties": false
+    },
+    "summary": {
+      "type": "object"
+    }
+  },
+  "additionalProperties": false
+}
