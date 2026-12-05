@@ -1,0 +1,143 @@
+{
+  "schema_version": 1,
+  "scope": "Core reference only; no complete page blob or audit-status selection, no engineering approval",
+  "evidence": {
+    "workflow_run": 47500174134,
+    "job": 145612066752,
+    "report_sha256": "ed6afd9754f5724acd0e230ceab3c10ce104ae717c74a85187700e13b4367121"
+  },
+  "additional_core_candidates": [
+    {
+      "page": "p022",
+      "candidate_core_source_oid": "56dec6fccf36f1a1fa6dc16947a72849519b59d8",
+      "previous_core_variant_oids": [
+        "0544d0c76e38d729f32ad736ee96f26db3661db3",
+        "625e5674ee1c281bc0695463625a5a5e841bfd98",
+        "baa7c63fbbbcb076ec71cd9d9b1b070df8cd0029"
+      ],
+      "disposition": "REFERENCE_CORE_CANDIDATE_PENDING_FULL_HASH_ASSERTION",
+      "audit_variants": "retain all",
+      "runtime_import_approved": false
+    },
+    {
+      "page": "p046",
+      "candidate_core_source_oid": "261f0d04e822c2090413c7f444a297283f250255",
+      "previous_core_variant_oids": [
+        "06604d08f1c83103b620696d23e0dd70beea26df",
+        "92ca6de778427658a18ffb0d6da22d5f2ac86c6c",
+        "d9818192808928fa898562188a2300fa2a44243d",
+        "ff7005dac68bd22d7962ca696eb3b9556a890485"
+      ],
+      "disposition": "REFERENCE_CORE_CANDIDATE_PENDING_FULL_HASH_ASSERTION",
+      "audit_variants": "retain all",
+      "runtime_import_approved": false
+    },
+    {
+      "page": "p056",
+      "candidate_core_source_oid": "dc2ff83e94735680b910bc8c2151b7c9e8c5c026",
+      "previous_core_variant_oids": [
+        "1927afccabf6260824922f15d72825ed741341c7",
+        "55b4c4a9777b27d72dd949a3c4637f9bf30aabf9",
+        "9bc647b0db96a9ed271714fdfedbc4bcb57df0e8",
+        "f7f2dfcaf06cc71d3f20deaeb34712c7866a6c74"
+      ],
+      "disposition": "REFERENCE_CORE_CANDIDATE_PENDING_FULL_HASH_ASSERTION",
+      "audit_variants": "retain all",
+      "runtime_import_approved": false
+    },
+    {
+      "page": "p060",
+      "candidate_core_source_oid": "7c06a88cefc2fcacbd6ccd6b66469294bd6e0a4c",
+      "previous_core_variant_oids": [
+        "55a6875c03fab85a15fa85108c1fe21920b9a520",
+        "b6f43382bc02974686d58ec58792b06439d1d1c3",
+        "ebedea031b48d88d90f97a7ef0094ecafbc155c1",
+        "f3573260986b358e1e289ad1f3f42502686dbc1e"
+      ],
+      "disposition": "REFERENCE_CORE_CANDIDATE_PENDING_FULL_HASH_ASSERTION",
+      "audit_variants": "retain all",
+      "runtime_import_approved": false
+    },
+    {
+      "page": "p062",
+      "candidate_core_source_oid": "020ac7f45507911b99e841f5901c2934f920055b",
+      "previous_core_variant_oids": [
+        "05da6bc1d30ae7904fe75d61acbc31776e947937",
+        "52425cf76cf26e2d280ab5db7a0099d07cdc545d"
+      ],
+      "disposition": "REFERENCE_CORE_CANDIDATE_PENDING_FULL_HASH_ASSERTION",
+      "audit_variants": "retain all",
+      "runtime_import_approved": false
+    },
+    {
+      "page": "p064",
+      "candidate_core_source_oid": "b16ee0b1b17f03e0a557b60da5bd0afaf024fafe",
+      "previous_core_variant_oids": [
+        "24909aed3ae21e0e2df03474055a4c68fae63b85",
+        "826a846e10c0f86d6064bd7bfb9e8e7842972839",
+        "b7db4d15bd6b4c8183f8dead605c80aa941b4f28",
+        "bdb883dd57e052e8cd73854a2acea437833eac80"
+      ],
+      "disposition": "REFERENCE_CORE_CANDIDATE_PENDING_FULL_HASH_ASSERTION",
+      "audit_variants": "retain all",
+      "runtime_import_approved": false
+    },
+    {
+      "page": "p068",
+      "candidate_core_source_oid": "296c86b40be9307d8948ff9f6396bfeca24dde85",
+      "previous_core_variant_oids": [
+        "1813559976e54ebb62ab15b9d6e2d53f11ee8809",
+        "1abcaea5dd274d46e38d6a4e0a71c98b0b86d7e6",
+        "3c6297b964dc86189b79f1440e69b1479707cc06",
+        "7a88fee9579a0e48f8eece3f4495818b63"
+      ],
+      "disposition": "REFERENCE_CORE_CANDIDATE_PENDING_FULL_HASH_ASSERTION",
+      "audit_variants": "retain all",
+      "runtime_import_approved": false
+    }
+  ],
+  "toc": {
+    "page": "p001",
+    "oids": [
+      "0a160d61a70075098eed1fc8a2703c0dbd2da8cc",
+      "7a2382c9cea63625ed4bdf90e7c29d286433dd69",
+      "c7d62d99c5510a5645bd326e81da7dac45e0ae77",
+      "f04448e686e5e361fd104eadb6ce9c66ab5b88c0"
+    ],
+    "finding": "All four directly compared; only record_id and deferred_reaudit differ. TOC schema v1 not circuit schema. Shared index reference; preserve all audit histories."
+  },
+  "audit_safety": [
+    {
+      "page": 108,
+      "finding": "page_audit_complete varies",
+      "disposition": "Common core reference; exact snapshot audit gates remain historical, no transfer to newer revision or S00."
+    },
+    {
+      "page": 110,
+      "finding": "page_audit_complete varies",
+      "disposition": "Common core reference; exact snapshot audit gates remain historical, no transfer to newer revision or S00."
+    },
+    {
+      "page": 111,
+      "finding": "page_audit_complete varies",
+      "disposition": "Common core reference; exact snapshot audit gates remain historical, no transfer to newer revision or S00."
+    },
+    {
+      "page": 112,
+      "finding": "page_audit_complete varies",
+      "disposition": "Common core reference; exact snapshot audit gates remain historical, no transfer to newer revision or S00."
+    },
+    {
+      "page": 113,
+      "finding": "page_audit_complete and page_capture_closed vary",
+      "disposition": "Common core reference; exact snapshot audit gates remain historical, no transfer to newer revision or S00."
+    }
+  ],
+  "safety": {
+    "vehicle_connection_approved": false,
+    "topology_approved": false,
+    "s00_pass": false,
+    "runtime_changes": false,
+    "merge_approved": false
+  }
+}
