@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "record_id": "TP3904202-P024-R9",
+  "record_id": "TP3904202-P024-R10",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -60,7 +60,7 @@
     {
       "pin": 5,
       "wire": "BN",
-      "trace": "C55:8 31/33; C105/C123 and C300 alternate branch",
+      "trace": "C55:8 31/33; C105/C123; BN screen lead toward LH5, physical termination unverified",
       "status": "DOCUMENT_OBSERVATION",
       "source": {
         "printed_page": 24,
@@ -250,7 +250,7 @@
     {
       "pin": 24,
       "wire": "GN",
-      "trace": "C300:4; dashed BN variant to ground branch",
+      "trace": "C300:4 GN harness / SB sensor-side signal; BN screen separate",
       "status": "DOCUMENT_OBSERVATION",
       "source": {
         "printed_page": 24,
@@ -439,7 +439,7 @@
         "MAF4 BL-W LH8",
         "MAF5 BL-Y J_LH9",
         "MAF6 Y-W LH23 B230GT only dashed",
-        "J_LH9 BL-Y 7/47:1; 7/47:2 SB 31/1",
+        "J_LH9 BL-Y 7/47:1; 7/47 ground-side terminal (number UNVERIFIED) SB 31/1",
         "J_LH9 BL-Y C54:3 IAC1",
         "IAC2 R-SB C54:1 LH33"
       ],
@@ -461,9 +461,14 @@
         "C93:4 SB 31/13 or 31/11",
         "2/13:5 second P branch C3:8 C300:1",
         "C300:2 SB 31/1",
-        "C300:4 GN LH24; dashed BN variant ground junction"
+        "C300:4 GN LH24",
+        "7/15 sensor-side W C300:1 (harness P)",
+        "7/15 sensor-side W C300:2 (harness SB)",
+        "7/15 sensor-side SB C300:4 (harness GN)",
+        "7/15 body ground symbol; physical ground point not identified",
+        "C300 GN conductor screen depiction BN toward LH5 (not GN conductor junction)"
       ],
-      "note": "Turbo heater branch drawn before F11, unlike p22 NA lower port3. C300 internal sensor-side mapping not inferred.",
+      "note": "Turbo heater branch drawn before F11, unlike p22 NA lower port3. p25 C300 illustration corroborates both sides of cavities 1, 2 and 4. p2 explicitly identifies the dashed oval around a conductor as screened wire. On this drawing BN leaves the screen symbol toward LH5, separate from the GN signal conductor; physical screen termination, connector cavity and installed continuity remain unverified.",
       "runtime_enabled": false,
       "source": {
         "printed_page": 24,
@@ -539,7 +544,7 @@
         "LH19 SB C105:upper",
         "LH29 BN-SB C123:lower"
       ],
-      "note": "A4 ignition branch; physical OBD positions and bridge states not approved. No start-rotation inference. The C105 lower BN branch joins on the ECU side of C55:8 in p24, unlike p22 where the C105 branch uses its own C55:8 and LH5 uses C55:5. The C300 screened/dashed branch remains unresolved.",
+      "note": "A4 ignition branch; physical OBD positions and bridge states not approved. No start-rotation inference. The C105 lower BN branch joins on the ECU side of C55:8 in p24, unlike p22 where the C105 branch uses its own C55:8 and LH5 uses C55:5. C300 screen depiction addressed in T05; physical termination remains unresolved.",
       "runtime_enabled": false,
       "source": {
         "printed_page": 24,
@@ -576,7 +581,7 @@
   "unresolved_items": [
     "Exact 2/13 DIN labels and physical timing/coil suppression",
     "7/47 ground terminal number; 20/15 internal resistor values/terminal geometry",
-    "C300 dashed BN vs GN branch, sensor-side variant; C105/C123 closure states",
+    "C300 installed screen termination and continuity; C105/C123 closure states",
     "Independent segment-to-pixel coverage and canonical netlist not complete",
     "Installed equipment, safe measurement and all runtime use unapproved"
   ],
