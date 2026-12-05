@@ -473,7 +473,7 @@
     "all_pdf_locators_match": true,
     "locator_exceptions": []
   },
-  "next_action": "Proceed to independent segment coverage and candidate-specific dispositions on current R29/R10/R7/R3. Baseline refreshed and full original gate recomputation matches; do not repeat baseline work absent input changes.",
+  "next_action": "S00 only: apply verified pending ledger patch if available and base blobs match, rerun original gate, then review remaining p22/p24 candidate dispositions and independent segment completeness. Do not repeat p34/p36 candidate reviews already in patch. Preserve remote counts until ledger application; no stage transition.",
   "safety": {
     "topology_approved": false,
     "vehicle_connection_approved": false,
@@ -1362,5 +1362,43 @@
     "previous_blob": "4a6075c239047dd89a8601cec92cde76382be5ce",
     "change": "N04 note only; N16 documentary mapping acknowledged; physical limitations retained",
     "gate_status": "EXECUTED_LOCAL_BLOCKED"
+  },
+  "s00_pending_ledger_patch": {
+    "stage_id": "S00",
+    "status": "LOCAL_VERIFIED_REMOTE_WRITE_BLOCKED",
+    "base_commit": "3bac074785750604dc9e50ddafc0346f004f1d38",
+    "base_ledger_blob": "ea6b8487891a526a6add8861b7fe81ff995f5c6a",
+    "expected_new_ledger_blob": "f05acdeb9dc7ff7cf112e9b5e36f42371688997d",
+    "patch_sha256": "950b02dbb453c3857d92aef6dc1193b106a831bdcc4413820fcc17c6f7186fbc",
+    "replacement_sha256": "4c698ab8881d5d83a99ad80a0d4866adb45165bd98ce8c2016f70c6613c04f88",
+    "local_delivery_filename": "S00_ledger_patch_20261205.zip",
+    "local_delivery_is_not_repository_file": true,
+    "source_pages": {
+      "34": {
+        "before": 48,
+        "after": 0
+      },
+      "36": {
+        "before": 58,
+        "after": 0
+      }
+    },
+    "candidate_dispositions": 106,
+    "additional_queue_removals": 2,
+    "document_resolutions": [
+      "P001-D01",
+      "P003-D02",
+      "P007-D06"
+    ],
+    "local_projected_ledger_states": {
+      "OPEN": 64,
+      "PARTIAL": 294,
+      "CONFLICT": 100,
+      "RESOLVED_DOCUMENT": 13
+    },
+    "remote_counts_unchanged": true,
+    "gate_self_test": "6 synthetic assertions passed",
+    "remote_ci_confirmed": false,
+    "limits": "Two remote full ledger writes failed with connection body error; patch and replacement delivered locally. Verify all base blobs before application. No official ledger or queue reduction until applied and recomputed. No topology, runtime or physical approval."
   }
 }
