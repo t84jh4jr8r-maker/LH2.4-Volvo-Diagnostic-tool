@@ -75,7 +75,7 @@ jobs:
           PY
       - name: Query fuse, ECU and connector references
         run: |
-          for item in '11/1' '4/23' 'C55' '17/11'; do
+          for item in '11/1' '11/26' '4/23' 'C55' '17/11'; do
             name="$(printf '%s' "$item" | tr / _)"
             python3 integration/tools/document_path_catalogue.py query --baseline baseline-output/reference.json --typed typed-output/index.json --catalogue path-output/catalogue.json --output "path-output/query-$name.json" "$item"
           done
@@ -84,7 +84,10 @@ jobs:
           from pathlib import Path
           for f in Path("path-output").glob("query-*.json"):
               q=json.loads(f.read_text())
-              assert q["official_names"] and q["observations"]
+              assert (q["official_names"] or q["official_range_references"]) and q["observations"]
+              if q["identifier"] in ("11/1","11/26"):
+                  assert any(x["payload"]["id"]=="11/1-26" for x in q["official_range_references"])
+                  assert all(x["payload"]["id"]==q["identifier"] for x in q["official_names"])
               assert not q["conductive_graph_available"] and not q["vehicle_connection_approved"]
           print("RELATED_RECORD_QUERIES_PASS")
           PY
