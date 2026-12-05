@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "record_id": "TP3904202-P022-R27",
+  "record_id": "TP3904202-P022-R28",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -89,7 +89,7 @@
         "J_31_33",
         "31/33"
       ],
-      "description": "ground path; separate C300 branch needs trace",
+      "description": "ground path; BN screen lead depicted toward LH5; physical termination unverified",
       "status": "PARTIAL_DOCUMENT_TRACE",
       "source": {
         "printed_page": 22,
@@ -375,7 +375,7 @@
         "4/23:24",
         "C300:4"
       ],
-      "description": "oxygen sensor signal; color transition/branch BN unresolved",
+      "description": "oxygen sensor signal; C300:4 GN harness and SB sensor side; screen separate from signal conductor",
       "status": "PARTIAL_DOCUMENT_TRACE",
       "source": {
         "printed_page": 22,
@@ -783,7 +783,7 @@
         "J_31_33 BN 31/33",
         "C300:2 SB 31/1"
       ],
-      "note": "C105 18/1 and C123 18/2 bridge symbols, AUTO label retained; exact closure and C300 BN branch require re-trace. The BN wire at C55:8 on the ground side joins the same drawn J_31_33 as C55:5; this is a documentary connection, not a fitted jumper-state assertion.",
+      "note": "C105 18/1 and C123 18/2 bridge symbols, AUTO label retained; exact bridge closure remains unresolved; C300 screen depiction addressed in N16. The BN wire at C55:8 on the ground side joins the same drawn J_31_33 as C55:5; this is a documentary connection, not a fitted jumper-state assertion.",
       "status": "PARTIAL_DOCUMENT_TRACE",
       "runtime_enabled": false,
       "source": {
@@ -813,13 +813,16 @@
       "id": "N16",
       "name": "Oxygen sensor",
       "traces": [
-        "7/15 sensor-side W heater leads toward C300:1/2",
+        "7/15 sensor-side W C300:1 (harness P)",
+        "7/15 sensor-side W C300:2 (harness SB)",
+        "7/15 sensor-side SB C300:4 (harness GN)",
+        "7/15 body ground symbol; physical ground point not identified",
         "C300:1 P C3:8 P fuse11",
         "C300:2 SB 31/1",
         "C300:4 GN 4/23:24",
-        "C300 BN branch to 4/23:5 region"
+        "C300 GN conductor screen depiction BN toward 4/23:5 (not GN conductor junction)"
       ],
-      "note": "p23 physical figure shows sensor-side W/W/SB vs harness-side P/SB/GN and BN marking. Exact C300 signal/ground variant and pin labels require independent trace. p22 specifies B200F/B230F/FB/FD; dashed alternatives preserved.",
+      "note": "p22 applies to B200F/B230F/FB/FD. p23 C300 illustration corroborates both sides of cavities 1, 2 and 4; p23 heading conflict retained. p2 explicitly identifies the dashed oval around a conductor as screened wire. On this drawing BN leaves the screen symbol toward LH5, separate from the GN signal conductor; physical screen termination, connector cavity and installed continuity remain unverified.",
       "status": "PARTIAL_DOCUMENT_TRACE",
       "runtime_enabled": false,
       "source": {
@@ -936,7 +939,7 @@
   ],
   "unresolved_items": [
     "Independent segment-by-segment proof not performed; paths represented as chains, not executable edge list.",
-    "C300 sensor-side variants and BN/GN connection, C105/C123 AUTO bridge state, 11/12–13 physical terminals, D1 exact pin and equipment variant.",
+    "C300 installed screen termination and continuity, C105/C123 AUTO bridge state, 11/12–13 physical terminals, D1 exact pin and equipment variant.",
     "Exact relay/fuse pin numbering, polarity, timing, dynamic behavior and safe probing remain unverified.",
     "23-page title conflict; corroboration only."
   ],
