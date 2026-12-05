@@ -1,0 +1,276 @@
+{
+  "schema_version": 1,
+  "stage_id": "S00",
+  "batch_id": "S00-B13-C1",
+  "status": "BLOCKED",
+  "baseline_sha": "2612c3ec88d7e5eee16b74c36adadabf0f9c0221",
+  "previous_baseline_sha": "11934af2abbd63ffc20d5e09abbecf22b30ee35e",
+  "source_pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
+  "representation": "IMMUTABLE_B13_FULL_QUEUE_PLUS_EXPLICIT_REPLACEMENT_DELTA",
+  "base_queue": {
+    "path": "research/tp3904202/post_audit/s00_frozen_b13/collect_queue.json",
+    "blob": "cc4ebe8c64b30bc2bb255b58592237daa08c4a94",
+    "bytes": 7433838,
+    "sha256": "3a6f300eea224c774be984fb7d0f0d8ec01c5cd62517da1fc8e0362dd97cc84b"
+  },
+  "gate_blob": "bd6662a6b9981314161321bb96382b3c562e2af2",
+  "ledger_blob": "ea6b8487891a526a6add8861b7fe81ff995f5c6a",
+  "scope_blob": "7b86a1b2f84d9bf50b9533a45c8e001d2d01c355",
+  "remote_comparison": "Only p022.json and p024.json changed among gate inputs from B13 source to new source; local changed blobs match remote reread.",
+  "page_replacements": [
+    {
+      "page": 22,
+      "previous_revision": "TP3904202-P022-R26",
+      "revision": "TP3904202-P022-R28",
+      "previous_blob": "55491c7e18fe7fdc18a78fb0e84970ed886dd25a",
+      "blob": "4a6075c239047dd89a8601cec92cde76382be5ce",
+      "pending": 60,
+      "ids": [
+        "P001-D02",
+        "P002-D01",
+        "P002-D03",
+        "P003-D03",
+        "P004-D03",
+        "P004-D04",
+        "P004-D05",
+        "P005-D01",
+        "P005-D02",
+        "P005-D03",
+        "P006-D01",
+        "P006-D02",
+        "P006-D03",
+        "P007-D01",
+        "P007-D02",
+        "P007-D05",
+        "P007-D06",
+        "P008-D01",
+        "P008-D02",
+        "P009-D01",
+        "P009-D02",
+        "P009-D03",
+        "P009-D04",
+        "P009-D05",
+        "P009-D06",
+        "P009-D07",
+        "P009-D08",
+        "P010-D01",
+        "P004-D06",
+        "P011-D01",
+        "P011-D02",
+        "P011-D03",
+        "P011-D04",
+        "P011-D05",
+        "P011-D06",
+        "P012-D01",
+        "P012-D02",
+        "P012-D03",
+        "P012-D04",
+        "P012-D05",
+        "P014-D01",
+        "P014-D02",
+        "P014-D03",
+        "P014-D04",
+        "P014-D05",
+        "P014-D06",
+        "P016-D01",
+        "P016-D02",
+        "P017-D01",
+        "P017-D02",
+        "P017-D03",
+        "P019-D03",
+        "P020-D01",
+        "P020-D04",
+        "P021-D01",
+        "P021-D03",
+        "P075-A-D01",
+        "P075-C-D01",
+        "P075-C-D02",
+        "P075-C-D03"
+      ],
+      "reason_overrides": {
+        "P002-D03": [
+          "scheduled_cross_reference",
+          "identifier_or_keyword:screened",
+          "identifier_or_keyword:ground"
+        ]
+      },
+      "status": {
+        "image": "CONFIRMED",
+        "page_capture_closed": false,
+        "page_audit_complete": false,
+        "topology_approved": false,
+        "target": "UNVERIFIED",
+        "scope": "All visible functional regions and 35 ECU cavity records inventoried; traces are document observations, not release netlist."
+      }
+    },
+    {
+      "page": 24,
+      "previous_revision": "TP3904202-P024-R8",
+      "revision": "TP3904202-P024-R10",
+      "previous_blob": "0da0e0703b0d2cd74b607e488b4fdd844ad6a229",
+      "blob": "217c9898ab226f149cd577e807c261dc2ed2c2fe",
+      "pending": 63,
+      "ids": [
+        "P001-D02",
+        "P002-D03",
+        "P003-D03",
+        "P005-D01",
+        "P005-D02",
+        "P006-D01",
+        "P006-D02",
+        "P006-D03",
+        "P007-D01",
+        "P007-D02",
+        "P007-D05",
+        "P008-D01",
+        "P008-D02",
+        "P009-D01",
+        "P009-D02",
+        "P009-D03",
+        "P009-D04",
+        "P009-D05",
+        "P009-D06",
+        "P009-D07",
+        "P009-D08",
+        "P010-D01",
+        "P004-D06",
+        "P011-D01",
+        "P011-D02",
+        "P011-D03",
+        "P011-D04",
+        "P011-D05",
+        "P011-D06",
+        "P012-D01",
+        "P012-D02",
+        "P012-D03",
+        "P012-D04",
+        "P012-D05",
+        "P014-D01",
+        "P014-D02",
+        "P014-D03",
+        "P014-D04",
+        "P014-D05",
+        "P014-D06",
+        "P016-D01",
+        "P016-D02",
+        "P017-D01",
+        "P017-D02",
+        "P017-D03",
+        "P020-D01",
+        "P020-D04",
+        "P021-D01",
+        "P021-D03",
+        "P022-D01",
+        "P022-D02",
+        "P022-D03",
+        "P022-D04",
+        "P022-D05",
+        "P022-D06",
+        "P022-D07",
+        "P022-D08",
+        "P023-D01",
+        "P023-D02",
+        "P075-A-D01",
+        "P075-C-D01",
+        "P075-C-D02",
+        "P075-C-D03"
+      ],
+      "reason_overrides": {
+        "P002-D03": [
+          "identifier_or_keyword:screened",
+          "identifier_or_keyword:ground"
+        ],
+        "P008-D01": [
+          "identifier_or_keyword:harness",
+          "identifier_or_keyword:body"
+        ],
+        "P022-D02": [
+          "scheduled_cross_reference",
+          "identifier_or_keyword:C300",
+          "identifier_or_keyword:7/15"
+        ]
+      },
+      "status": {
+        "image": "CONFIRMED",
+        "page_audit_complete": false,
+        "page_capture_closed": false,
+        "topology_approved": false,
+        "target": "TURBO_COMPARISON_ONLY",
+        "scope": "Manual functional chains and ECU cavity inventory; not independent exhaustive edge proof"
+      }
+    }
+  ],
+  "application_rules": [
+    "Verify base queue blob and SHA-256; retain all historical files.",
+    "Replace head with baseline_sha; replace page revision, blob, status, pending for the two listed pages.",
+    "For each listed candidate id on its page, replace source_revision and source_blob and apply explicit reason_overrides. Retain all other candidate attributes and order. Assert exact old ID list and count.",
+    "No removals/additions of logical candidate IDs or ledger dispositions. The 123 superseded revision keys are replaced, not resolved. For current review references use existing ledger entry IDs and new source_revision; B09/B13 references remain historical."
+  ],
+  "gate": {
+    "self_test": "6 synthetic assertions passed",
+    "execution": "Original queue() executed locally on byte-identical current p22/p24/p34/p36; other pages retained via unchanged inputs and B13 queue. No new remote CI result claimed.",
+    "per_page": {
+      "22": 60,
+      "24": 63,
+      "34": 48,
+      "36": 58
+    },
+    "core_pending": 229,
+    "all_pages": 171,
+    "queue_total": 13131,
+    "pages_with_pending": 151,
+    "unchanged_candidate_count": 13008,
+    "removed_superseded_revision_keys": 123,
+    "added_current_revision_keys": 123,
+    "reason_changes": 4,
+    "ledger_entries": 471,
+    "reviews_preserved": 13072,
+    "candidate_dispositions": 0
+  },
+  "effective_queue_serialization": {
+    "format": "UTF-8 Python json.dumps(ensure_ascii=False,separators=(',',':')) plus LF; preserve original object key insertion order, with changed candidates in original gate queue field order followed by source_blob",
+    "sha256": "b2fd9bcdf9f244fa71f68c707a4af72900515e1f6182c5624f089fc4c5c099a3"
+  },
+  "visual_evidence": [
+    {
+      "pages": [
+        2,
+        22,
+        24
+      ],
+      "locator": "p2 legend screened wire; p22/p24 lower-left 7/15/C300/LH5 region",
+      "finding": "Dashed oval is screened-wire symbol; BN lead toward LH5 is screen depiction separate from GN signal. Do not model a signal-to-ground galvanic edge."
+    },
+    {
+      "pages": [
+        22,
+        23,
+        24,
+        25
+      ],
+      "locator": "7/15 and C300 circuit plus physical connector callouts",
+      "finding": "Both sides of C300 labeled cavities 1 P/W, 2 SB/W, 4 GN/SB; sensor body ground symbol separately shown. p23 heading conflict retained, corroboration only. Installed configuration and screen endpoint unverified."
+    },
+    {
+      "pages": [
+        24,
+        25
+      ],
+      "locator": "7/47 p24 top and p25 physical callout",
+      "finding": "BL-Y feed and SB ground visible; ground-side numeral not independently legible, and physical drawing lacks numbers. Replaced affirmative :2 in trace with number UNVERIFIED; candidate retained in note."
+    }
+  ],
+  "canonical_commits": [
+    "a7e34a11c3787298703f914ff9280a001d7eb485",
+    "2612c3ec88d7e5eee16b74c36adadabf0f9c0221"
+  ],
+  "limits": [
+    "This is a logical refreshed baseline, not a new standalone full collector output.",
+    "Targeted document observations only; full conductor coverage remains open.",
+    "No physical screen termination, PTC terminal number, fuse socket mapping, jumper state, topology or vehicle approval."
+  ],
+  "s00_pass": false,
+  "topology_approved": false,
+  "vehicle_connection_approved": false,
+  "runtime_changes": false
+}
