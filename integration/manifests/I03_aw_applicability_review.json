@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "scope": "Cross-check of existing pinned documentary records; comparative service sources not independently reopened.",
+  "sources": [
+    {
+      "commit": "3bac074785750604dc9e50ddafc0346f004f1d38",
+      "path": "research/tp3904202/aw70_aw71_inhibitor_stall_audit.json",
+      "blob": "bc05379576e01bfc8c0737bd65a3c767a73eb2ac"
+    },
+    {
+      "commit": "3bac074785750604dc9e50ddafc0346f004f1d38",
+      "path": "research/tp3904202/pages/p022.json",
+      "blob": "56dec6fccf36f1a1fa6dc16947a72849519b59d8"
+    },
+    {
+      "commit": "3bac074785750604dc9e50ddafc0346f004f1d38",
+      "path": "research/tp3904202/pages/p042.json",
+      "blob": "d67a548d296548d878a7fd7c973a46e0261ec75e"
+    },
+    {
+      "commit": "3bac074785750604dc9e50ddafc0346f004f1d38",
+      "path": "research/tp3904202/pages/p132.json",
+      "blob": "f7b967f699dc943cef4536bbdb7bbc565168a21e"
+    },
+    {
+      "commit": "57938b2efe8dff0149b69db87d9357b5eba9519e",
+      "path": "specifications/aw_transmission.json",
+      "blob": "647b700727b3cd3ba5432286412281c5a279f133"
+    },
+    {
+      "commit": "878b62c6917529a04513040441d6cdc2c0308338",
+      "path": "specifications/aw_transmission.json",
+      "blob": "cfda926601510900be18061f353a497af79e4ee8"
+    }
+  ],
+  "findings": [
+    {
+      "id": "AW-LH30",
+      "finding": "The newer specification is consistent with p022 and p042 diagnostic notes and the standalone AW documentary audit: LH30 is a shared START/RUN P-N node, not a pure crank indicator.",
+      "reference_disposition": "NEWER_DOCUMENTARY_SEMANTICS_CANDIDATE",
+      "target_status": "UNVERIFIED"
+    },
+    {
+      "id": "AW-RUN-SUPPLY",
+      "finding": "Documentary audit separates ordinary 3/40 contact opening from interruption of 15R engine run feeds. Do not infer a direct driving stall from isolated inhibitor failure.",
+      "reference_disposition": "CONDITIONAL_DOCUMENTARY_REFERENCE",
+      "target_status": "UNVERIFIED"
+    },
+    {
+      "id": "AW-SHIFT-LOCK",
+      "finding": "P132 records unresolved C166:5/6 versus p133 3/4 alias, shared node loading and idle-stall mechanism. Do not normalize cavity aliases or treat shift lock as equivalent to starter inhibitor.",
+      "reference_disposition": "HOLD_PHYSICAL_APPLICABILITY",
+      "target_status": "UNVERIFIED"
+    }
+  ],
+  "remaining": [
+    "Exact fitted connector cavities and switch matrix",
+    "Actual powered LH30 voltage, impedance, transient and unpowered behavior",
+    "1994 B230FB 935 response, observed idle-load response and DTM2 applicability",
+    "Independent source inspection and measured target data"
+  ],
+  "runtime_import_approved": false,
+  "vehicle_connection_approved": false
+}
