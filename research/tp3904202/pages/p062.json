@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "record_id": "TP3904202-P062-R5",
+  "record_id": "TP3904202-P062-R6",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -144,12 +144,14 @@
       "id": "NA62-06",
       "topic": "Sedan rear lamps",
       "traces": [
-        "C1:2 R → branches toward both left and right rear assemblies as drawn",
-        "C1:1 BN-W → branches toward both left and right rear assemblies as drawn",
-        "10/51,10/52,10/44,10/45 supply terminal1 and return5 SB shown",
-        "Two separate SB return junctions → 31/13"
+        "C1:2 R → 10/51:1 (left outer drawn carrier)",
+        "C1:2 R → 10/45:1 (right inner drawn carrier)",
+        "C1:1 BN-W → 10/52:1 (left inner drawn carrier)",
+        "C1:1 BN-W → 10/44:1 (right outer drawn carrier)",
+        "10/52:5 SB and 10/45:5 SB → upper rear return junction; sedan plate-lamp connector2 SB joins this junction → 31/13",
+        "10/51:5 SB and 10/44:5 SB → separate lower rear return junction → 31/13"
       ],
-      "note": "Cross-body R/BN-W branches apparent; precise carrier-endpoint association remains unverified. p63 physical carrier callouts R-W conflict with schematic R/BN-W; do not normalize.",
+      "note": "Source p62 rear sedan area reread independently at 6x: four depicted supply paths and two return junctions agree with p60 schematic. p63 R-W carrier color discrepancy retained. Position labels refer to drawing, not physical mating orientation. No inferred color transition or fitted continuity; do not merge profiles.",
       "source": {
         "printed_page": 62,
         "region": "Sedan rear lamps"
