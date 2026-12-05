@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "record_id": "TP3904202-P024-R8",
+  "record_id": "TP3904202-P024-R9",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -532,9 +532,14 @@
         "17/11:A8 SB 31/2",
         "17/11:A4 BL J_IGN",
         "J_IGN BL C2:28; 8/17:2,4/15:4,4/10:6",
-        "LH5 BN C55:8 31/33; C105 lower and C123 upper BN; LH19 SB C105 upper, LH29 BN-SB C123 lower"
+        "LH5 BN J_LH5_BN",
+        "J_LH5_BN BN C55:8 BN J_31_33 BN 31/33",
+        "J_LH5_BN BN C105:lower",
+        "C105:lower BN C123:upper",
+        "LH19 SB C105:upper",
+        "LH29 BN-SB C123:lower"
       ],
-      "note": "A4 ignition branch; physical OBD positions and bridge states not approved. No start-rotation inference.",
+      "note": "A4 ignition branch; physical OBD positions and bridge states not approved. No start-rotation inference. The C105 lower BN branch joins on the ECU side of C55:8 in p24, unlike p22 where the C105 branch uses its own C55:8 and LH5 uses C55:5. The C300 screened/dashed branch remains unresolved.",
       "runtime_enabled": false,
       "source": {
         "printed_page": 24,
