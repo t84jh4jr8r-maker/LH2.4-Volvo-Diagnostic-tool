@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "record_id": "TP3904202-P064-R16",
+  "record_id": "TP3904202-P064-R17",
   "document": {
     "id": "TP3904202",
     "pdf_sha256": "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6",
@@ -65,11 +65,11 @@
       "topic": "Brake lamp monitor and optional output",
       "traces": [
         "7/75:9 (54S) Y-BN → common input to two winding symbols",
-        "7/75:10 Y-R → C1:3",
+        "7/75:10 (54L as printed in p64) Y-R → C1:3",
         "7/75:11 (54R) Y → C1:4",
         "7/75:9 Y-BN input-side conductor → C1:28 → dashed D5:6"
       ],
-      "note": "Schematic left designation at10 appears 54L/10; p65 list reads 10/54 Y-R, retain raw physical alias rather than normalize. D5 dashed optional lead from input-side node, not an independently monitored output. Winding symbols no actual electrical thresholds.",
+      "note": "Enlarged p64 original explicitly reads 54L/10 at the Y-R output; p65 raw physical list reads 10/54 Y-R. Preserve the two document-local labels without silently normalizing the physical list. D5 dashed optional lead from input-side node, not an independently monitored output. No actual electrical thresholds established.",
       "source": {
         "printed_page": 64,
         "region": "Brake lamp monitor and optional output"
