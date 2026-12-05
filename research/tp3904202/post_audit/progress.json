@@ -99,7 +99,8 @@
     "S00-B13-C1: p22 R28 and p24 R10 C300 screened-wire interpretation, sensor-side connector labels and unverified PTC terminal correction; baseline refreshed by exact 123-key replacement delta, four reason changes, 13,131 pending retained.",
     "S00-B13-C1 ignition targeted review: six findings on p34/p36; existing canonical traces retained; no candidate dispositions.",
     "S00-B13-C1 injection power targeted review: four corroborated groups and one stale note flagged; no candidate dispositions.",
-    "S00-B13-C1 ignition power/ground/options targeted review: six groups corroborated; no canonical changes or candidate dispositions."
+    "S00-B13-C1 ignition power/ground/options targeted review: six groups corroborated; no canonical changes or candidate dispositions.",
+    "S00-B13-C1-R29: note-only revision refresh; original gate recomputed all 171 pages, exact match 13,131 candidates; 60 revision keys replaced, no dispositions."
   ],
   "remaining_batches": [
     "B13 current frozen baseline supersedes B09 as active candidate/source reference; p34 historical R6 and B03 SB label are superseded. Preserve all historical reviews and evaluate stale interpretations in S30.",
@@ -472,7 +473,7 @@
     "all_pdf_locators_match": true,
     "locator_exceptions": []
   },
-  "next_action": "Run original gate and refresh baseline for p22 R29 before further closure. N04 stale note corrected; no electrical trace change.",
+  "next_action": "Proceed to independent segment coverage and candidate-specific dispositions on current R29/R10/R7/R3. Baseline refreshed and full original gate recomputation matches; do not repeat baseline work absent input changes.",
   "safety": {
     "topology_approved": false,
     "vehicle_connection_approved": false,
@@ -1181,18 +1182,18 @@
   },
   "current_frozen_baseline_batch": {
     "stage_id": "S00",
-    "batch_id": "S00-B13-C1",
-    "source_commit": "2612c3ec88d7e5eee16b74c36adadabf0f9c0221",
-    "evidence_commit": "71c965ef9003d5e38e8d5b6e61a18c288843f94d",
+    "batch_id": "S00-B13-C1-R29",
+    "source_commit": "6c57c55105a922b623c44d9ef8bcf05d3c2637bc",
+    "evidence_commit": "dcdb42e1f159ea69e77875d0be2ebf082ff40806",
     "previous_historical_baseline": "11934af2abbd63ffc20d5e09abbecf22b30ee35e",
-    "representation": "IMMUTABLE_B13_FULL_QUEUE_PLUS_EXPLICIT_REPLACEMENT_DELTA",
+    "representation": "IMMUTABLE_B13_QUEUE_PLUS_C1_DELTA_PLUS_R29_DELTA",
     "queue_total": 13131,
     "pages_with_pending": 151,
     "ledger_entries": 471,
     "reviews_preserved": 13072,
-    "removed_superseded_revision_keys": 123,
-    "added_current_revision_keys": 123,
-    "unchanged_candidate_count": 13008,
+    "removed_superseded_revision_keys": 60,
+    "added_current_revision_keys": 60,
+    "unchanged_candidate_count": 13071,
     "p34_pending": 48,
     "output_files": [
       {
@@ -1204,10 +1205,16 @@
       {
         "path": "research/tp3904202/post_audit/s00_frozen_b13_c1/regression_candidate_delta.json",
         "blob": "d586c3728c54e2cf8ad2c27b6b37b73a8a4c4720"
+      },
+      {
+        "path": "research/tp3904202/post_audit/s00_frozen_b13_c1/r29_candidate_delta.json",
+        "blob": "eda08d1afd060154771612b609789c1f7621024f"
       }
     ],
     "gate_self_test": "6 synthetic assertions passed",
-    "scope": "B09 and B13 retained; latest effective queue is immutable B13 full queue plus C1 explicit replacement delta, not a standalone full collector output."
+    "scope": "Historical B13 plus C1 and R29 deltas; exact full local gate recomputation matched effective queue; no new remote CI claim.",
+    "effective_queue_sha256": "ce5d9bb26c73a0f2a36ff71e7d98d1e8e5e29378a4a8c48d61f581df3df8eed4",
+    "full_171_page_queue_recomputed": true
   },
   "headlamp_path_coverage_l1": {
     "stage_id": "S00",
@@ -1260,17 +1267,17 @@
       36
     ],
     "task_kind": "SOURCE_LOCAL_CONDUCTOR_GAP_ASSESSMENT",
-    "baseline_sha": "2612c3ec88d7e5eee16b74c36adadabf0f9c0221",
+    "baseline_sha": "6c57c55105a922b623c44d9ef8bcf05d3c2637bc",
     "visual_comparison_required": true,
     "visual_comparison_status": "PARTIAL_TARGETED_COMPARISON_RECORDED",
     "source_capture_status": "OPEN_RETAINED",
     "audit_status": "BLOCKED",
     "automatic_stage_transition": false,
     "remaining_scope": [
-      "Refresh original gate candidate baseline for p22 R29; note-only revision, candidate changes not yet measured.",
-      "Complete independent conductor coverage and candidate dispositions; retain physical evidence blockers."
+      "Complete independent conductor-by-conductor coverage of p22/p24/p34/p36 using explicit source segment inventory and discrepancy review, not repeated targeted summaries.",
+      "Record candidate-specific dispositions only when supported by evidence; retain physical evidence blockers."
     ],
-    "baseline_refresh_required": true
+    "baseline_refresh_required": false
   },
   "lighting_path_coverage_l3": {
     "stage_id": "S00",
@@ -1354,6 +1361,6 @@
     "blob": "56dec6fccf36f1a1fa6dc16947a72849519b59d8",
     "previous_blob": "4a6075c239047dd89a8601cec92cde76382be5ce",
     "change": "N04 note only; N16 documentary mapping acknowledged; physical limitations retained",
-    "gate_status": "NOT_RUN"
+    "gate_status": "EXECUTED_LOCAL_BLOCKED"
   }
 }
