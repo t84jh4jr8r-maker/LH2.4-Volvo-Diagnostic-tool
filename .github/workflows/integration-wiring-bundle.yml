@@ -48,6 +48,10 @@ jobs:
           persist-credentials: false
           lfs: false
           submodules: false
+      - name: Prepare isolated test runner
+        run: |
+          python3 -m venv "$RUNNER_TEMP/integration-venv"
+          "$RUNNER_TEMP/integration-venv/bin/python" -m pip install 'pytest==8.4.2'
       - name: Test isolated pinned source bundles
         run: |
           set -eu
@@ -55,6 +59,6 @@ jobs:
             d="$(mktemp -d)"
             git archive "$ref" | tar -x -C "$d"
             echo "BUNDLE $ref"
-            (cd "$d" && python3 -m unittest discover -s tests -p 'test_*.py' && python3 -m unittest discover -s prototype -p 'test_*.py')
+            (cd "$d" && "$RUNNER_TEMP/integration-venv/bin/python" -m pytest -q tests && "$RUNNER_TEMP/integration-venv/bin/python" -m unittest discover -s prototype -p 'test_*.py')
             rm -rf "$d"
           done
