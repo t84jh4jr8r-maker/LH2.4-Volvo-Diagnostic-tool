@@ -9,6 +9,8 @@ from pathlib import Path
 import re
 import subprocess
 import ast
+import os
+from decimal import Decimal
 
 MISSING = object()
 SAFETY = {"vehicle_connection_approved", "topology_approved", "runtime_changes",
@@ -33,11 +35,16 @@ def reject_constant(s):
     raise ValueError("nonstandard JSON constant: " + s)
 
 def parse_json(raw):
-    return json.loads(raw, object_pairs_hook=unique_object, parse_constant=reject_constant)
+    return json.loads(raw, object_pairs_hook=unique_object, parse_constant=reject_constant, parse_float=Decimal)
 
 def canonical(obj):
-    return json.dumps(obj, sort_keys=True, separators=(",", ":"), ensure_ascii=True,
-                      allow_nan=False)
+    if isinstance(obj, Decimal):
+        return str(obj)
+    if isinstance(obj, dict):
+        return "{" + ",".join(canonical(k) + ":" + canonical(v) for k, v in sorted(obj.items())) + "}"
+    if isinstance(obj, (list, tuple)):
+        return "[" + ",".join(canonical(v) for v in obj) + "]"
+    return json.dumps(obj, ensure_ascii=True, allow_nan=False)
 
 def digest(data):
     return hashlib.sha256(data).hexdigest()
@@ -90,7 +97,7 @@ def differences(a, b, parts=()):
         keyed = list_index(a, b)
         if keyed:
             key, aa, bb = keyed
-            if list(aa) != list(bb) and set(aa) == set(bb):
+            if [k for k in aa if k in bb] != [k for k in bb if k in aa]:
                 yield {"pointer": pointer(parts), "kind": "KEYED_ARRAY_REORDER",
                        "category": classify(parts), "before": summary(list(aa)), "after": summary(list(bb))}
             for k in sorted(set(aa) | set(bb)):
@@ -111,7 +118,8 @@ def relations(left, right, pins, ancestry):
 
 def scan(repo, inventory):
     def git(*args):
-        return subprocess.check_output(["git", "-C", str(repo), *args])
+        return subprocess.check_output(["git", "-C", str(repo), *args],
+                                       env=dict(os.environ, GIT_NO_REPLACE_OBJECTS="1", GIT_NO_LAZY_FETCH="1"))
     pins = inventory["branch_pins"]
     ancestry = [set(x["commits"]) for x in inventory["inventories"]]
     cache = {}
