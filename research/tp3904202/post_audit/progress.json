@@ -91,12 +91,13 @@
     "S00-B09: exact current packaged scripts executed on pinned bd5535ac; 215 input blobs and SHA-256 values, 171 printed/173 physical page inventory, 13,131 original candidates and 12,069 prior-review references preserved in permanent Git files. Seven excluded pages visually scope-checked; explicit false/missing flags retained. No candidate disposition performed.",
     "S00-B10: 19 legacy records source heading/numbered-row coverage checked; 43/43 structural checks matched, 477 connector rows enumerated. 25 explicit-open records classified 16 schematics/9 physical illustrations with residual capture requirements. All frozen source inputs except expected progress and all four frozen outputs hash-verified; original self-test and last-page gate passed. No PASS.",
     "S00-B11: original p53,55,57,59,61,63,65,67,69 physical labels inventoried against 121 existing groups; 16 groups supplemented/qualified. All source pointers and frozen hashes validated; no canonical source revision change, no candidate disposition, no PASS.",
-    "S00-B12: four LH/EZK terminal columns independently read from original and compared to 120 records; 98 drawn and 22 unshown, no presence or printed wire-code mismatch at ECU pins. 48 existing circuit groups indexed, nine targeted findings, confirmed p34 amplifier pin3 GR not SB; correction required before use. Frozen inputs and outputs validated; no PASS."
+    "S00-B12: four LH/EZK terminal columns independently read from original and compared to 120 records; 98 drawn and 22 unshown, no presence or printed wire-code mismatch at ECU pins. 48 existing circuit groups indexed, nine targeted findings, confirmed p34 amplifier pin3 GR not SB; correction required before use. Frozen inputs and outputs validated; no PASS.",
+    "S00-B13: p34 R6→R7 exact GR correction; full packaged scripts re-run on pinned 11934af, 222 inputs, 48 superseded p34 candidate keys replaced by 48 current keys, 13083 unchanged. B09 historical files preserved, B13 current full queue/manifest + reference/status deltas stored. B13-L1: p46/48/50/52 28 groups and 72 source observations indexed, two printed F17 alias refinements, actual pointer and hash validation PASS. No S00 PASS."
   ],
   "remaining_batches": [
-    "P34 canonical EZ04 4/15:3 SB trace is wrong; original explicit GR label confirmed by B12-34-01. Correction must bump page revision, retain previous frozen snapshot, regenerate current queue and manifest before treating corrected baseline as current. Earlier B03 shield color contrast superseded.",
-    "Remaining 12 explicit capture-open lighting schematics p46,48,50,52,54,56,58,60,62,64,66,68 require source-local terminal/conductor/branch coverage. Four core pages still lack full individual conductor completeness and S60 independent review; no claim of closure.",
-    "Nine physical pages supplemented in B11; 19 legacy records structurally corroborated. Historical flags retained. Later S10–S60 stages unperformed; user prohibits S00 PASS."
+    "B13 current frozen baseline supersedes B09 as active candidate/source reference; p34 historical R6 and B03 SB label are superseded. Preserve all historical reviews and evaluate stale interpretations in S30.",
+    "Remaining 8 explicit capture-open lighting schematic pages p54,56,58,60,62,64,66,68 require source-local path coverage; p46/48/50/52 now have B13-L1 evidence, p22/24/34/36 B12 terminal evidence. No independent full conductor completeness claim.",
+    "Physical group evidence B11, legacy structural B10, and all existing false/missing status flags remain. S10–S60 unperformed; user prohibits S00 PASS."
   ],
   "blockers": [
     {
@@ -464,7 +465,7 @@
     "all_pdf_locators_match": true,
     "locator_exceptions": []
   },
-  "next_action": "S00 remains BLOCKED. Next apply exact p34 EZ04 printed GR correction (and any directly conflicting p34 descriptive fields), retaining old evidence and record revision history; regenerate latest original candidate queue/hash manifest without overwriting B09 frozen historical baseline. Then remaining twelve lighting schematics source-local coverage. Do not treat shield color as verified physical continuity. No PASS or S10 advance.",
+  "next_action": "S00 stays BLOCKED. Next p54/56/58/60 source-local conductor/terminal/branch group coverage, followed by p62/64/66/68. Use current_frozen_baseline_batch B13 rather than treating historical B09 as current; verify exact hashes except progress. Record raw source labels separately from physical inference. No PASS or S10 transition.",
   "safety": {
     "topology_approved": false,
     "vehicle_connection_approved": false,
@@ -1170,5 +1171,72 @@
     "queue": 13131,
     "source_flags_unchanged": true,
     "scope": "Actual original p22/24/34/36 terminal-column coverage and targeted non-ECU branch refinements; 120 cavity rows, 98 drawn. Confirmed p34 4/15:3 GR transcription error explicitly queued for canonical correction; current frozen source remains unchanged. Not full conductor completeness or independent S60."
+  },
+  "current_frozen_baseline_batch": {
+    "stage_id": "S00",
+    "batch_id": "S00-B13",
+    "source_commit": "11934af2abbd63ffc20d5e09abbecf22b30ee35e",
+    "evidence_commit": "3bd82d12b86f094fbd8a7ea1eaedd2953a43ff18",
+    "previous_historical_baseline": "bd5535ac7ec01f04fad08d1dfb529760e85cedae",
+    "workflow_run_id": 47476102161,
+    "job_id": 145535822391,
+    "source_files": 222,
+    "queue_total": 13131,
+    "pages_with_pending": 151,
+    "ledger_entries": 471,
+    "reviews_preserved": 13072,
+    "removed_superseded_revision_keys": 48,
+    "added_current_revision_keys": 48,
+    "unchanged_candidate_count": 13083,
+    "p34_pending": 48,
+    "output_files": [
+      {
+        "path": "research/tp3904202/post_audit/s00_frozen_b13/collect_queue.json",
+        "blob": "cc4ebe8c64b30bc2bb255b58592237daa08c4a94",
+        "bytes": 7433838,
+        "sha256": "3a6f300eea224c774be984fb7d0f0d8ec01c5cd62517da1fc8e0362dd97cc84b"
+      },
+      {
+        "path": "research/tp3904202/post_audit/s00_frozen_b13/regression_candidate_delta.json",
+        "blob": "04bd81eaee0f37d985a176e15a8bf3a41f912869",
+        "bytes": 68960,
+        "sha256": "51ba7e6e58451396478701149be18034e5f18fe47fcfa3fe2ae8d6a669500ee2"
+      },
+      {
+        "path": "research/tp3904202/post_audit/s00_frozen_b13/s00_baseline_manifest.json",
+        "blob": "e5211146bca37e6789b5e6c032b2563599d0c06f",
+        "bytes": 70551,
+        "sha256": "005d3344d494c390057857d6fbb5eb014921c730eb669c081ea8dd24682d53a9"
+      },
+      {
+        "path": "research/tp3904202/post_audit/s00_frozen_b13/s00_status_delta.json",
+        "blob": "8262dec0964fca5237eececf129ecd36e67b39ba",
+        "bytes": 4417,
+        "sha256": "9123b1fad34abf483baf173c0a501067040bf111b38afc31c4ec3fcb9ff9b31e"
+      }
+    ],
+    "gate_self_test": "6 synthetic assertions passed",
+    "last_gate_exit": 0,
+    "scope": "B09 frozen_baseline_batch is historical. Use B13 full collect_queue and p34 reference/status deltas together with B09 historical reference/status artifacts. No candidate disposition or historical deletion."
+  },
+  "headlamp_path_coverage_l1": {
+    "stage_id": "S00",
+    "batch_id": "S00-B13-L1",
+    "source_commit": "3bd82d12b86f094fbd8a7ea1eaedd2953a43ff18",
+    "evidence_commit": "0c0573cddb3c55d0b0178cae55b33db5947fdc6c",
+    "report_path": "research/tp3904202/post_audit/s00_headlamp_path_coverage_l1.json",
+    "report_blob": "daa7fce23baf9014e1e53df85086d7b8b3bb54f1",
+    "workflow_run_id": 47476457681,
+    "job_id": 145536946084,
+    "summary": {
+      "pages": 4,
+      "groups": 28,
+      "observations": 72,
+      "supplemental_alias_groups": 2
+    },
+    "frozen_inputs": 222,
+    "current_queue": 13131,
+    "source_flags_unchanged": true,
+    "scope": "p46/48/50/52 source-local group/path evidence, not independent complete conductor count. F17 raw alias2 indicator and3 left lamp on p46/p48 supplemental; actual fuse socket unresolved."
   }
 }
