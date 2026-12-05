@@ -32,16 +32,50 @@ jobs:
           test -z "$(git status --porcelain)"
           python research/tp3904202/review_gate.py --self-test
           python - <<'PY'
-          import hashlib, json, os, pathlib, re, subprocess, sys
+          import hashlib, json, os, pathlib, subprocess, sys
           root = pathlib.Path("research/tp3904202")
           progress = json.loads((root/"post_audit/progress.json").read_text())
           assert progress["source_pdf_sha256"] == "82c46a45430103c19fefe90f52b70f850a56af787e3c5bf6d5cf49cf39aa34f6"
           assert all(progress["safety"].get(k) is False for k in ("topology_approved","vehicle_connection_approved","runtime_changes"))
           assert progress["stage_id"] == "S00" and progress["status"] != "PASS"
-          pages = sorted({int(n) for m in re.findall(r"(?i)\bp(\d+(?:/\d+)*)",progress["next_action"]) for n in m.split("/")})
-          if not pages:
-              raise RuntimeError("No explicit page cursor; provide a reviewed page selection before execution.")
-          assert all(1 <= n <= 171 for n in pages)
+          def validate_task(task, progress):
+              if not isinstance(task, dict) or type(task.get("schema_version")) is not int or task["schema_version"] != 1:
+                  raise ValueError("Missing or unsupported structured next_task; no natural-language fallback")
+              if task.get("stage_id") != progress["stage_id"] or task.get("stage_id") != "S00":
+                  raise ValueError("Stage mismatch")
+              if not isinstance(task.get("batch_id"), str) or not task["batch_id"].strip():
+                  raise ValueError("Missing batch ID")
+              if task.get("baseline_sha") != progress["current_frozen_baseline_batch"]["source_commit"]:
+                  raise ValueError("Frozen baseline mismatch")
+              if task.get("automatic_stage_transition") is not False or task.get("audit_status") != "BLOCKED":
+                  raise ValueError("Safety gate mismatch")
+              if task.get("visual_comparison_required") is not True or task.get("visual_comparison_status") != "PENDING":
+                  raise ValueError("Next task must retain pending manual visual review")
+              if task.get("source_capture_status") != "OPEN_RETAINED":
+                  raise ValueError("Capture status must remain open")
+              pages = task.get("printed_pages")
+              if not isinstance(pages, list) or not pages or any(type(n) is not int or not 1 <= n <= 171 for n in pages):
+                  raise ValueError("printed_pages must be a nonempty array of integers 1..171")
+              if len(set(pages)) != len(pages):
+                  raise ValueError("Duplicate printed pages")
+              return pages
+          task = progress.get("next_task")
+          pages = validate_task(task, progress)
+          # Regression tests: invalid cursor must fail closed, even when prose contains page numbers.
+          import copy
+          for invalid in (None, [], [22,22], [0], [172], ["22"], [True], [22.0]):
+              probe = copy.deepcopy(task)
+              if invalid is None:
+                  probe = None
+              else:
+                  probe["printed_pages"] = invalid
+              try:
+                  validate_task(probe, progress)
+              except ValueError:
+                  pass
+              else:
+                  raise AssertionError(f"Invalid structured cursor accepted: {invalid!r}")
+          print("8 structured cursor negative tests passed; no natural-language fallback")
           files = [root/"review_gate.py",root/"deferred_review.json",root/"scope.json",root/"post_audit/progress.json"]+[root/"pages"/f"p{n:03d}.json" for n in pages]
           manifest = {}
           for p in files:
@@ -63,9 +97,9 @@ jobs:
               assert q["page"] == n and isinstance(q["pending_reviews"],list)
               count=len(q["pending_reviews"])
               assert run.returncode == int(bool(count))
-              results.append({"page":n,"record_id":p["record_id"],"pending":count,"exit_code":run.returncode})
+              results.append({"page":n,"record_id":p["record_id"],"pending":count,"exit_code":run.returncode,"original_gate_outcome":"PENDING_REVIEWS" if count else "NO_PENDING_CANDIDATES","source_capture_closed":p.get("status",{}).get("page_capture_closed"),"source_audit_complete":p.get("status",{}).get("page_audit_complete"),"visual_comparison_performed_by_ci":False,"wiring_verified_by_ci":False})
               print(f"p{n}: pending={count}, original_exit={run.returncode}")
-          out={"mode":"PINNED_GITHUB_ACTIONS_CHECKOUT","head":os.environ["GITHUB_SHA"],"stage":"S00","status":"BLOCKED","gate_self_test":"6 synthetic assertions passed","checked_pages":pages,"results":results,"pending_in_checked_pages":sum(x["pending"] for x in results),"manifest":manifest,"all_171_gate_checks_executed":len(pages)==171,"s00_pass":False,"s10_transition":False,"topology_approved":False,"vehicle_connection_approved":False,"runtime_changes":False}
+          out={"result_schema_version":2,"ci_execution_status":"SUCCESS","batch_id":task["batch_id"],"task_source":"progress.json#/next_task/printed_pages","structured_cursor_negative_tests":8,"document_audit_status":"BLOCKED","manual_visual_comparison_status":"NOT_PERFORMED_BY_CI","wiring_verified_by_ci":False,"interpretation":"Successful CI execution is not wiring approval. Zero candidates is not visual or electrical verification.","mode":"PINNED_GITHUB_ACTIONS_CHECKOUT","head":os.environ["GITHUB_SHA"],"stage":"S00","status":"BLOCKED","gate_self_test":"6 synthetic assertions passed","checked_pages":pages,"results":results,"pending_in_checked_pages":sum(x["pending"] for x in results),"manifest":manifest,"all_171_gate_checks_executed":len(pages)==171,"s00_pass":False,"s10_transition":False,"topology_approved":False,"vehicle_connection_approved":False,"runtime_changes":False}
           pathlib.Path("/tmp/tp3904202-gate-result.json").write_text(json.dumps(out,indent=2)+"\n")
           print(json.dumps(out,indent=2))
           PY
