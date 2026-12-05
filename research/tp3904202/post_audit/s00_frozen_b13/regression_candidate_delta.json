@@ -1,0 +1,2280 @@
+{
+  "schema_version": 1,
+  "stage_id": "S00",
+  "status": "BLOCKED",
+  "baseline_sha": "11934af2abbd63ffc20d5e09abbecf22b30ee35e",
+  "previous_baseline_sha": "bd5535ac7ec01f04fad08d1dfb529760e85cedae",
+  "previous_queue_sha256": "2c5a1102b451b0453521820456ecd9817d0257d4657cc5fd30f4ee3b30d97891",
+  "current_queue_sha256": "3a6f300eea224c774be984fb7d0f0d8ec01c5cd62517da1fc8e0362dd97cc84b",
+  "removed_old_revision_candidates": [
+    {
+      "id": "P002-D01",
+      "origin_page": 2,
+      "issue": "Legend does not establish numeric voltage limits",
+      "current_status": "OPEN",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R6",
+      "reasons": [
+        "identifier_or_keyword:voltage"
+      ],
+      "external_evidence_still_required": [
+        "SERVICE_SPEC",
+        "BENCH"
+      ],
+      "source_blob": "44576cbace87ba3a7fbfafd723e1f78146917074"
+    },
+    {
+      "id": "P002-D03",
+      "origin_page": 2,
+      "issue": "Shield terminations and grounding",
+      "current_status": "PARTIAL",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R6",
+      "reasons": [
+        "scheduled_cross_reference",
+        "identifier_or_keyword:shield",
+        "identifier_or_keyword:ground"
+      ],
+      "external_evidence_still_required": [
+        "BENCH"
+      ],
+      "source_blob": "44576cbace87ba3a7fbfafd723e1f78146917074"
+    },
+    {
+      "id": "P003-D03",
+      "origin_page": 3,
+      "issue": "Target harness routing and equipment",
+      "current_status": "PARTIAL",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R6",
+      "reasons": [
+        "identifier_or_keyword:harness"
+      ],
+      "external_evidence_still_required": [
+        "VEHICLE"
+      ],
+      "source_blob": "44576cbace87ba3a7fbfafd723e1f78146917074"
+    },
+    {
+      "id": "P004-D06",
+      "origin_page": 4,
+      "issue": "C2:10 and C3:7 branch selection",
+      "current_status": "RESOLVED_DOCUMENT",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R6",
+      "reasons": [
+        "identifier_or_keyword:C2",
+        "identifier_or_keyword:C3"
+      ],
+      "external_evidence_still_required": [],
+      "source_blob": "44576cbace87ba3a7fbfafd723e1f78146917074"
+    },
+    {
+      "id": "P005-D01",
+      "origin_page": 5,
+      "issue": "Installed fuse values and equipment",
+      "current_status": "PARTIAL",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R6",
+      "reasons": [
+        "identifier_or_keyword:fuse"
+      ],
+      "external_evidence_still_required": [
+        "VEHICLE"
+      ],
+      "source_blob": "44576cbace87ba3a7fbfafd723e1f78146917074"
+    },
+    {
+      "id": "P005-D02",
+      "origin_page": 5,
+      "issue": "Fuse-load association vs paths and current",
+      "current_status": "CONFLICT",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R6",
+      "reasons": [
+        "scheduled_cross_reference",
+        "identifier_or_keyword:fuse"
+      ],
+      "external_evidence_still_required": [
+        "BENCH",
+        "VEHICLE"
+      ],
+      "source_blob": "44576cbace87ba3a7fbfafd723e1f78146917074"
+    },
+    {
+      "id": "P006-D01",
+      "origin_page": 6,
+      "issue": "Switch contact resistance, thresholds and crank transients",
+      "current_status": "CONFLICT",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R6",
+      "reasons": [
+        "identifier_or_keyword:3/1",
+        "identifier_or_keyword:15R"
+      ],
+      "external_evidence_still_required": [
+        "BENCH",
+        "VEHICLE"
+      ],
+      "source_blob": "44576cbace87ba3a7fbfafd723e1f78146917074"
+    },
+    {
+      "id": "P006-D02",
+      "origin_page": 6,
+      "issue": "Engine bay relay pinout, part number and electrical behavior",
+      "current_status": "PARTIAL",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R6",
+      "reasons": [
+        "scheduled_cross_reference"
+      ],
+      "external_evidence_still_required": [
+        "SERVICE_SPEC",
+        "BENCH"
+      ],
+      "source_blob": "44576cbace87ba3a7fbfafd723e1f78146917074"
+    },
+    {
+      "id": "P006-D03",
+      "origin_page": 6,
+      "issue": "Installed equipment and orientation",
+      "current_status": "PARTIAL",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R6",
+      "reasons": [
+        "identifier_or_keyword:orientation"
+      ],
+      "external_evidence_still_required": [
+        "VEHICLE"
+      ],
+      "source_blob": "44576cbace87ba3a7fbfafd723e1f78146917074"
+    },
+    {
+      "id": "P008-D01",
+      "origin_page": 8,
+      "issue": "Target body and market harness",
+      "current_status": "PARTIAL",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R6",
+      "reasons": [
+        "identifier_or_keyword:harness"
+      ],
+      "external_evidence_still_required": [
+        "VEHICLE"
+      ],
+      "source_blob": "44576cbace87ba3a7fbfafd723e1f78146917074"
+    },
+    {
+      "id": "P008-D02",
+      "origin_page": 8,
+      "issue": "Cable bundle, connectors, wire gauge and shielding",
+      "current_status": "PARTIAL",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R6",
+      "reasons": [
+        "identifier_or_keyword:connector",
+        "identifier_or_keyword:harness",
+        "identifier_or_keyword:shield"
+      ],
+      "external_evidence_still_required": [
+        "SERVICE_SPEC",
+        "VEHICLE"
+      ],
+      "source_blob": "44576cbace87ba3a7fbfafd723e1f78146917074"
+    },
+    {
+      "id": "P009-D05",
+      "origin_page": 9,
+      "issue": "C1 pin 24 ground",
+      "current_status": "PARTIAL",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R6",
+      "reasons": [
+        "identifier_or_keyword:ground"
+      ],
+      "external_evidence_still_required": [
+        "BENCH"
+      ],
+      "source_blob": "44576cbace87ba3a7fbfafd723e1f78146917074"
+    },
+    {
+      "id": "P010-D01",
+      "origin_page": 10,
+      "issue": "C2 profile separation and connector viewing orientation",
+      "current_status": "CONFLICT",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R6",
+      "reasons": [
+        "identifier_or_keyword:C2"
+      ],
+      "external_evidence_still_required": [
+        "VEHICLE"
+      ],
+      "source_blob": "44576cbace87ba3a7fbfafd723e1f78146917074"
+    },
+    {
+      "id": "P011-D01",
+      "origin_page": 11,
+      "issue": "EZK C2 pin 9 second BN marking and pin 25 color variants",
+      "current_status": "CONFLICT",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R6",
+      "reasons": [
+        "scheduled_cross_reference",
+        "identifier_or_keyword:C2"
+      ],
+      "external_evidence_still_required": [
+        "VEHICLE"
+      ],
+      "source_blob": "44576cbace87ba3a7fbfafd723e1f78146917074"
+    },
+    {
+      "id": "P011-D02",
+      "origin_page": 11,
+      "issue": "C2 pins 20/21 temperature sensor identity",
+      "current_status": "PARTIAL",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R6",
+      "reasons": [
+        "scheduled_cross_reference",
+        "identifier_or_keyword:ECT",
+        "identifier_or_keyword:C2"
+      ],
+      "external_evidence_still_required": [
+        "SERVICE_SPEC",
+        "BENCH"
+      ],
+      "source_blob": "44576cbace87ba3a7fbfafd723e1f78146917074"
+    },
+    {
+      "id": "P011-D03",
+      "origin_page": 11,
+      "issue": "C2 starter, generator D+ and power amplifier routes",
+      "current_status": "PARTIAL",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R6",
+      "reasons": [
+        "scheduled_cross_reference",
+        "identifier_or_keyword:C2"
+      ],
+      "external_evidence_still_required": [
+        "BENCH"
+      ],
+      "source_blob": "44576cbace87ba3a7fbfafd723e1f78146917074"
+    },
+    {
+      "id": "P011-D04",
+      "origin_page": 11,
+      "issue": "C2 OBD A/B and ICM links",
+      "current_status": "CONFLICT",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R6",
+      "reasons": [
+        "scheduled_cross_reference",
+        "identifier_or_keyword:C2",
+        "identifier_or_keyword:OBD"
+      ],
+      "external_evidence_still_required": [
+        "BENCH"
+      ],
+      "source_blob": "44576cbace87ba3a7fbfafd723e1f78146917074"
+    },
+    {
+      "id": "P011-D05",
+      "origin_page": 11,
+      "issue": "C2 pins 32/33 turbo/other branch and fitted options",
+      "current_status": "PARTIAL",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R6",
+      "reasons": [
+        "scheduled_cross_reference",
+        "identifier_or_keyword:C2"
+      ],
+      "external_evidence_still_required": [
+        "VEHICLE"
+      ],
+      "source_blob": "44576cbace87ba3a7fbfafd723e1f78146917074"
+    },
+    {
+      "id": "P011-D06",
+      "origin_page": 11,
+      "issue": "C2 viewing side and installed continuity",
+      "current_status": "CONFLICT",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R6",
+      "reasons": [
+        "identifier_or_keyword:C2"
+      ],
+      "external_evidence_still_required": [
+        "VEHICLE",
+        "BENCH"
+      ],
+      "source_blob": "44576cbace87ba3a7fbfafd723e1f78146917074"
+    },
+    {
+      "id": "P012-D01",
+      "origin_page": 12,
+      "issue": "C3:7 and C3:9 apparent RSR terminal 2 overlap; identify target topology",
+      "current_status": "CONFLICT",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R6",
+      "reasons": [
+        "identifier_or_keyword:C3"
+      ],
+      "external_evidence_still_required": [
+        "BENCH"
+      ],
+      "source_blob": "44576cbace87ba3a7fbfafd723e1f78146917074"
+    },
+    {
+      "id": "P012-D02",
+      "origin_page": 12,
+      "issue": "C3:6 and C3:24 LH12 diagnostic path vs coil15; C3:5/7 LH30 engine variant",
+      "current_status": "RESOLVED_DOCUMENT",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R6",
+      "reasons": [
+        "scheduled_cross_reference",
+        "identifier_or_keyword:C3",
+        "identifier_or_keyword:OBD"
+      ],
+      "external_evidence_still_required": [],
+      "source_blob": "44576cbace87ba3a7fbfafd723e1f78146917074"
+    },
+    {
+      "id": "P012-D03",
+      "origin_page": 12,
+      "issue": "C3 pins 12 and 30 multiple wire color labels; national/engine conditions at 15/17",
+      "current_status": "PARTIAL",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R6",
+      "reasons": [
+        "identifier_or_keyword:C3"
+      ],
+      "external_evidence_still_required": [
+        "VEHICLE"
+      ],
+      "source_blob": "44576cbace87ba3a7fbfafd723e1f78146917074"
+    },
+    {
+      "id": "P012-D04",
+      "origin_page": 12,
+      "issue": "C3 physical orientation, fitment, continuity and safe electrical limits",
+      "current_status": "CONFLICT",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R6",
+      "reasons": [
+        "identifier_or_keyword:C3"
+      ],
+      "external_evidence_still_required": [
+        "VEHICLE",
+        "BENCH"
+      ],
+      "source_blob": "44576cbace87ba3a7fbfafd723e1f78146917074"
+    },
+    {
+      "id": "P012-D05",
+      "origin_page": 12,
+      "issue": "C3 LH endpoints, IAC, MAF and HO2S heater shared context",
+      "current_status": "PARTIAL",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R6",
+      "reasons": [
+        "scheduled_cross_reference",
+        "identifier_or_keyword:C3",
+        "identifier_or_keyword:MAF"
+      ],
+      "external_evidence_still_required": [
+        "BENCH"
+      ],
+      "source_blob": "44576cbace87ba3a7fbfafd723e1f78146917074"
+    },
+    {
+      "id": "P014-D01",
+      "origin_page": 14,
+      "issue": "C51 ECT :1/:8 versus fuel/ignition :7; sensor identity and endpoints",
+      "current_status": "RESOLVED_DOCUMENT",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R6",
+      "reasons": [
+        "scheduled_cross_reference",
+        "identifier_or_keyword:C51",
+        "identifier_or_keyword:ECT"
+      ],
+      "external_evidence_still_required": [
+        "BENCH"
+      ],
+      "source_blob": "44576cbace87ba3a7fbfafd723e1f78146917074"
+    },
+    {
+      "id": "P014-D02",
+      "origin_page": 14,
+      "issue": "C51 EZK20 ground and C132 amplifier/knock sensor ground/shield distinctions",
+      "current_status": "PARTIAL",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R6",
+      "reasons": [
+        "scheduled_cross_reference",
+        "identifier_or_keyword:C51",
+        "identifier_or_keyword:C132",
+        "identifier_or_keyword:ground",
+        "identifier_or_keyword:Knock sensor"
+      ],
+      "external_evidence_still_required": [
+        "BENCH"
+      ],
+      "source_blob": "44576cbace87ba3a7fbfafd723e1f78146917074"
+    },
+    {
+      "id": "P014-D03",
+      "origin_page": 14,
+      "issue": "C50:6 C55 4-pin as printed; reconcile actual connector profile",
+      "current_status": "CONFLICT",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R6",
+      "reasons": [
+        "identifier_or_keyword:C50",
+        "identifier_or_keyword:C55"
+      ],
+      "external_evidence_still_required": [],
+      "source_blob": "44576cbace87ba3a7fbfafd723e1f78146917074"
+    },
+    {
+      "id": "P014-D04",
+      "origin_page": 14,
+      "issue": "C132 EGR row 3/4 condition ambiguity and FD/California fitment",
+      "current_status": "PARTIAL",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R6",
+      "reasons": [
+        "scheduled_cross_reference",
+        "identifier_or_keyword:C132",
+        "identifier_or_keyword:EGR"
+      ],
+      "external_evidence_still_required": [
+        "VEHICLE"
+      ],
+      "source_blob": "44576cbace87ba3a7fbfafd723e1f78146917074"
+    },
+    {
+      "id": "P014-D05",
+      "origin_page": 14,
+      "issue": "C50 NA C137 mapping vs turbo injector routes, C132 NA MAF vs turbo coil15",
+      "current_status": "CONFLICT",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R6",
+      "reasons": [
+        "scheduled_cross_reference",
+        "identifier_or_keyword:C50",
+        "identifier_or_keyword:C132"
+      ],
+      "external_evidence_still_required": [
+        "VEHICLE"
+      ],
+      "source_blob": "44576cbace87ba3a7fbfafd723e1f78146917074"
+    },
+    {
+      "id": "P014-D06",
+      "origin_page": 14,
+      "issue": "Connector orientation, actual electrical levels and continuity",
+      "current_status": "OPEN",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R6",
+      "reasons": [
+        "identifier_or_keyword:C50",
+        "identifier_or_keyword:C51",
+        "identifier_or_keyword:C132"
+      ],
+      "external_evidence_still_required": [
+        "BENCH",
+        "VEHICLE"
+      ],
+      "source_blob": "44576cbace87ba3a7fbfafd723e1f78146917074"
+    },
+    {
+      "id": "P016-D01",
+      "origin_page": 16,
+      "issue": "Turbo C54/55 IAC, TPS and high-power accessory paths",
+      "current_status": "PARTIAL",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R6",
+      "reasons": [
+        "identifier_or_keyword:C54",
+        "identifier_or_keyword:C55"
+      ],
+      "external_evidence_still_required": [
+        "VEHICLE",
+        "BENCH"
+      ],
+      "source_blob": "44576cbace87ba3a7fbfafd723e1f78146917074"
+    },
+    {
+      "id": "P017-D01",
+      "origin_page": 17,
+      "issue": "NA C54/C55/C137 endpoint paths and C55:3/4 optional configurations",
+      "current_status": "CONFLICT",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R6",
+      "reasons": [
+        "scheduled_cross_reference",
+        "identifier_or_keyword:C54",
+        "identifier_or_keyword:C55"
+      ],
+      "external_evidence_still_required": [
+        "VEHICLE",
+        "BENCH"
+      ],
+      "source_blob": "44576cbace87ba3a7fbfafd723e1f78146917074"
+    },
+    {
+      "id": "P017-D03",
+      "origin_page": 17,
+      "issue": "Connector orientation, fitted options and physical continuity",
+      "current_status": "OPEN",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R6",
+      "reasons": [
+        "identifier_or_keyword:C54",
+        "identifier_or_keyword:C55"
+      ],
+      "external_evidence_still_required": [
+        "BENCH",
+        "VEHICLE"
+      ],
+      "source_blob": "44576cbace87ba3a7fbfafd723e1f78146917074"
+    },
+    {
+      "id": "P020-D01",
+      "origin_page": 20,
+      "issue": "31/1 and 31/2 parenthetical RSR/fan/ABS ground variants",
+      "current_status": "PARTIAL",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R6",
+      "reasons": [
+        "identifier_or_keyword:31/2"
+      ],
+      "external_evidence_still_required": [
+        "VEHICLE",
+        "BENCH"
+      ],
+      "source_blob": "44576cbace87ba3a7fbfafd723e1f78146917074"
+    },
+    {
+      "id": "P022-D01",
+      "origin_page": 22,
+      "issue": "Independent exhaustive visual segment inventory and canonical executable edge model; p22 R0 is functional chains only",
+      "current_status": "OPEN",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R6",
+      "reasons": [
+        "identifier_or_keyword:4/23"
+      ],
+      "external_evidence_still_required": [
+        "FINAL_TOPOLOGY"
+      ],
+      "source_blob": "44576cbace87ba3a7fbfafd723e1f78146917074"
+    },
+    {
+      "id": "P022-D04",
+      "origin_page": 22,
+      "issue": "F12/F13 ignition supply and F11 numbered terminals; main and primer pump separation",
+      "current_status": "PARTIAL",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R6",
+      "reasons": [
+        "identifier_or_keyword:11/12",
+        "identifier_or_keyword:11/13"
+      ],
+      "external_evidence_still_required": [
+        "BENCH"
+      ],
+      "source_blob": "44576cbace87ba3a7fbfafd723e1f78146917074"
+    },
+    {
+      "id": "P022-D06",
+      "origin_page": 22,
+      "issue": "RSR/FPR coil driver polarity, suppression, current, contact resistance, dynamic timing and fitted part numbers",
+      "current_status": "PARTIAL",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R6",
+      "reasons": [
+        "scheduled_cross_reference"
+      ],
+      "external_evidence_still_required": [
+        "SERVICE_SPEC",
+        "BENCH",
+        "VEHICLE"
+      ],
+      "source_blob": "44576cbace87ba3a7fbfafd723e1f78146917074"
+    },
+    {
+      "id": "P022-D08",
+      "origin_page": 22,
+      "issue": "LH/EZK signal semantics and instrument/offpage endpoints; no protocol inferred",
+      "current_status": "PARTIAL",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R6",
+      "reasons": [
+        "scheduled_cross_reference",
+        "identifier_or_keyword:4/10",
+        "identifier_or_keyword:4/23",
+        "identifier_or_keyword:17/11"
+      ],
+      "external_evidence_still_required": [
+        "SERVICE_SPEC",
+        "BENCH"
+      ],
+      "source_blob": "44576cbace87ba3a7fbfafd723e1f78146917074"
+    },
+    {
+      "id": "P023-D01",
+      "origin_page": 23,
+      "issue": "Printed heading Regina vs LH component illustration conflict; alternate edition/source index needed",
+      "current_status": "OPEN",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R6",
+      "reasons": [
+        "identifier_or_keyword:4/23"
+      ],
+      "external_evidence_still_required": [
+        "SERVICE_SPEC",
+        "FINAL_DOCUMENT"
+      ],
+      "source_blob": "44576cbace87ba3a7fbfafd723e1f78146917074"
+    },
+    {
+      "id": "P023-D02",
+      "origin_page": 23,
+      "issue": "Physical illustration does not establish mating-side orientation or installed connector pin map",
+      "current_status": "OPEN",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R6",
+      "reasons": [
+        "identifier_or_keyword:C132"
+      ],
+      "external_evidence_still_required": [
+        "BENCH",
+        "VEHICLE"
+      ],
+      "source_blob": "44576cbace87ba3a7fbfafd723e1f78146917074"
+    },
+    {
+      "id": "P024-D01",
+      "origin_page": 24,
+      "issue": "Independent full segment inventory and canonical turbo executable edge model",
+      "current_status": "PARTIAL",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R6",
+      "reasons": [
+        "identifier_or_keyword:4/23"
+      ],
+      "external_evidence_still_required": [
+        "FINAL_TOPOLOGY"
+      ],
+      "source_blob": "44576cbace87ba3a7fbfafd723e1f78146917074"
+    },
+    {
+      "id": "P024-D06",
+      "origin_page": 24,
+      "issue": "B230GT MAF6 and high-output accessory TPS/C55:3 variant fitment",
+      "current_status": "PARTIAL",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R6",
+      "reasons": [
+        "identifier_or_keyword:C55",
+        "identifier_or_keyword:C54"
+      ],
+      "external_evidence_still_required": [
+        "SERVICE_SPEC",
+        "VEHICLE"
+      ],
+      "source_blob": "44576cbace87ba3a7fbfafd723e1f78146917074"
+    },
+    {
+      "id": "P025-D01",
+      "origin_page": 25,
+      "issue": "Turbo connector physical orientation, fuse label and actual fitment",
+      "current_status": "OPEN",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R6",
+      "reasons": [
+        "identifier_or_keyword:C50",
+        "identifier_or_keyword:C132"
+      ],
+      "external_evidence_still_required": [
+        "VEHICLE",
+        "BENCH"
+      ],
+      "source_blob": "44576cbace87ba3a7fbfafd723e1f78146917074"
+    },
+    {
+      "id": "P030-D03",
+      "origin_page": 30,
+      "issue": "Cruise 4/3:14 diagnostic socket B2 Y and protocol",
+      "current_status": "OPEN",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R6",
+      "reasons": [
+        "identifier_or_keyword:17/11"
+      ],
+      "external_evidence_still_required": [
+        "SERVICE_SPEC",
+        "BENCH"
+      ],
+      "source_blob": "44576cbace87ba3a7fbfafd723e1f78146917074"
+    },
+    {
+      "id": "P030-D04",
+      "origin_page": 30,
+      "issue": "Stalk switch live terminals, exact connector identity, actuator and circuit completeness",
+      "current_status": "OPEN",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R6",
+      "reasons": [
+        "identifier_or_keyword:3/4"
+      ],
+      "external_evidence_still_required": [
+        "SERVICE_SPEC",
+        "BENCH",
+        "FINAL_TOPOLOGY"
+      ],
+      "source_blob": "44576cbace87ba3a7fbfafd723e1f78146917074"
+    },
+    {
+      "id": "P075-C-D01",
+      "origin_page": 11,
+      "issue": "OBD C2:25 turbo wire color p98 GN-GR vs p99 GN-R; NA GN-W remains separately shown",
+      "current_status": "CONFLICT",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R6",
+      "reasons": [
+        "identifier_or_keyword:17/11"
+      ],
+      "external_evidence_still_required": [
+        "VEHICLE",
+        "FINAL_TOPOLOGY"
+      ],
+      "source_blob": "44576cbace87ba3a7fbfafd723e1f78146917074"
+    },
+    {
+      "id": "P075-C-D02",
+      "origin_page": 11,
+      "issue": "OBD A/B actual fitted sockets, line voltage, waveform, loading and diagnostic protocol",
+      "current_status": "OPEN",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R6",
+      "reasons": [
+        "identifier_or_keyword:17/11",
+        "identifier_or_keyword:OBD"
+      ],
+      "external_evidence_still_required": [
+        "OEM_SPEC",
+        "BENCH",
+        "VEHICLE"
+      ],
+      "source_blob": "44576cbace87ba3a7fbfafd723e1f78146917074"
+    },
+    {
+      "id": "P075-C-D03",
+      "origin_page": 14,
+      "issue": "Engine-management ECT 7/16 dual element characteristics and distinct cluster ECT7/7 electrical validation",
+      "current_status": "OPEN",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R6",
+      "reasons": [
+        "identifier_or_keyword:7/16",
+        "identifier_or_keyword:ECT"
+      ],
+      "external_evidence_still_required": [
+        "OEM_SPEC",
+        "BENCH",
+        "VEHICLE"
+      ],
+      "source_blob": "44576cbace87ba3a7fbfafd723e1f78146917074"
+    }
+  ],
+  "added_current_revision_candidates": [
+    {
+      "id": "P002-D01",
+      "origin_page": 2,
+      "issue": "Legend does not establish numeric voltage limits",
+      "current_status": "OPEN",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R7",
+      "reasons": [
+        "identifier_or_keyword:voltage"
+      ],
+      "external_evidence_still_required": [
+        "SERVICE_SPEC",
+        "BENCH"
+      ],
+      "source_blob": "d7708770e7fc42c4360267e6858176ba19c42395"
+    },
+    {
+      "id": "P002-D03",
+      "origin_page": 2,
+      "issue": "Shield terminations and grounding",
+      "current_status": "PARTIAL",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R7",
+      "reasons": [
+        "scheduled_cross_reference",
+        "identifier_or_keyword:shield",
+        "identifier_or_keyword:ground"
+      ],
+      "external_evidence_still_required": [
+        "BENCH"
+      ],
+      "source_blob": "d7708770e7fc42c4360267e6858176ba19c42395"
+    },
+    {
+      "id": "P003-D03",
+      "origin_page": 3,
+      "issue": "Target harness routing and equipment",
+      "current_status": "PARTIAL",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R7",
+      "reasons": [
+        "identifier_or_keyword:harness"
+      ],
+      "external_evidence_still_required": [
+        "VEHICLE"
+      ],
+      "source_blob": "d7708770e7fc42c4360267e6858176ba19c42395"
+    },
+    {
+      "id": "P004-D06",
+      "origin_page": 4,
+      "issue": "C2:10 and C3:7 branch selection",
+      "current_status": "RESOLVED_DOCUMENT",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R7",
+      "reasons": [
+        "identifier_or_keyword:C2",
+        "identifier_or_keyword:C3"
+      ],
+      "external_evidence_still_required": [],
+      "source_blob": "d7708770e7fc42c4360267e6858176ba19c42395"
+    },
+    {
+      "id": "P005-D01",
+      "origin_page": 5,
+      "issue": "Installed fuse values and equipment",
+      "current_status": "PARTIAL",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R7",
+      "reasons": [
+        "identifier_or_keyword:fuse"
+      ],
+      "external_evidence_still_required": [
+        "VEHICLE"
+      ],
+      "source_blob": "d7708770e7fc42c4360267e6858176ba19c42395"
+    },
+    {
+      "id": "P005-D02",
+      "origin_page": 5,
+      "issue": "Fuse-load association vs paths and current",
+      "current_status": "CONFLICT",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R7",
+      "reasons": [
+        "scheduled_cross_reference",
+        "identifier_or_keyword:fuse"
+      ],
+      "external_evidence_still_required": [
+        "BENCH",
+        "VEHICLE"
+      ],
+      "source_blob": "d7708770e7fc42c4360267e6858176ba19c42395"
+    },
+    {
+      "id": "P006-D01",
+      "origin_page": 6,
+      "issue": "Switch contact resistance, thresholds and crank transients",
+      "current_status": "CONFLICT",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R7",
+      "reasons": [
+        "identifier_or_keyword:3/1",
+        "identifier_or_keyword:15R"
+      ],
+      "external_evidence_still_required": [
+        "BENCH",
+        "VEHICLE"
+      ],
+      "source_blob": "d7708770e7fc42c4360267e6858176ba19c42395"
+    },
+    {
+      "id": "P006-D02",
+      "origin_page": 6,
+      "issue": "Engine bay relay pinout, part number and electrical behavior",
+      "current_status": "PARTIAL",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R7",
+      "reasons": [
+        "scheduled_cross_reference"
+      ],
+      "external_evidence_still_required": [
+        "SERVICE_SPEC",
+        "BENCH"
+      ],
+      "source_blob": "d7708770e7fc42c4360267e6858176ba19c42395"
+    },
+    {
+      "id": "P006-D03",
+      "origin_page": 6,
+      "issue": "Installed equipment and orientation",
+      "current_status": "PARTIAL",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R7",
+      "reasons": [
+        "identifier_or_keyword:orientation"
+      ],
+      "external_evidence_still_required": [
+        "VEHICLE"
+      ],
+      "source_blob": "d7708770e7fc42c4360267e6858176ba19c42395"
+    },
+    {
+      "id": "P008-D01",
+      "origin_page": 8,
+      "issue": "Target body and market harness",
+      "current_status": "PARTIAL",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R7",
+      "reasons": [
+        "identifier_or_keyword:harness"
+      ],
+      "external_evidence_still_required": [
+        "VEHICLE"
+      ],
+      "source_blob": "d7708770e7fc42c4360267e6858176ba19c42395"
+    },
+    {
+      "id": "P008-D02",
+      "origin_page": 8,
+      "issue": "Cable bundle, connectors, wire gauge and shielding",
+      "current_status": "PARTIAL",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R7",
+      "reasons": [
+        "identifier_or_keyword:connector",
+        "identifier_or_keyword:harness",
+        "identifier_or_keyword:shield"
+      ],
+      "external_evidence_still_required": [
+        "SERVICE_SPEC",
+        "VEHICLE"
+      ],
+      "source_blob": "d7708770e7fc42c4360267e6858176ba19c42395"
+    },
+    {
+      "id": "P009-D05",
+      "origin_page": 9,
+      "issue": "C1 pin 24 ground",
+      "current_status": "PARTIAL",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R7",
+      "reasons": [
+        "identifier_or_keyword:ground"
+      ],
+      "external_evidence_still_required": [
+        "BENCH"
+      ],
+      "source_blob": "d7708770e7fc42c4360267e6858176ba19c42395"
+    },
+    {
+      "id": "P010-D01",
+      "origin_page": 10,
+      "issue": "C2 profile separation and connector viewing orientation",
+      "current_status": "CONFLICT",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R7",
+      "reasons": [
+        "identifier_or_keyword:C2"
+      ],
+      "external_evidence_still_required": [
+        "VEHICLE"
+      ],
+      "source_blob": "d7708770e7fc42c4360267e6858176ba19c42395"
+    },
+    {
+      "id": "P011-D01",
+      "origin_page": 11,
+      "issue": "EZK C2 pin 9 second BN marking and pin 25 color variants",
+      "current_status": "CONFLICT",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R7",
+      "reasons": [
+        "scheduled_cross_reference",
+        "identifier_or_keyword:C2"
+      ],
+      "external_evidence_still_required": [
+        "VEHICLE"
+      ],
+      "source_blob": "d7708770e7fc42c4360267e6858176ba19c42395"
+    },
+    {
+      "id": "P011-D02",
+      "origin_page": 11,
+      "issue": "C2 pins 20/21 temperature sensor identity",
+      "current_status": "PARTIAL",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R7",
+      "reasons": [
+        "scheduled_cross_reference",
+        "identifier_or_keyword:ECT",
+        "identifier_or_keyword:C2"
+      ],
+      "external_evidence_still_required": [
+        "SERVICE_SPEC",
+        "BENCH"
+      ],
+      "source_blob": "d7708770e7fc42c4360267e6858176ba19c42395"
+    },
+    {
+      "id": "P011-D03",
+      "origin_page": 11,
+      "issue": "C2 starter, generator D+ and power amplifier routes",
+      "current_status": "PARTIAL",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R7",
+      "reasons": [
+        "scheduled_cross_reference",
+        "identifier_or_keyword:C2"
+      ],
+      "external_evidence_still_required": [
+        "BENCH"
+      ],
+      "source_blob": "d7708770e7fc42c4360267e6858176ba19c42395"
+    },
+    {
+      "id": "P011-D04",
+      "origin_page": 11,
+      "issue": "C2 OBD A/B and ICM links",
+      "current_status": "CONFLICT",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R7",
+      "reasons": [
+        "scheduled_cross_reference",
+        "identifier_or_keyword:C2",
+        "identifier_or_keyword:OBD"
+      ],
+      "external_evidence_still_required": [
+        "BENCH"
+      ],
+      "source_blob": "d7708770e7fc42c4360267e6858176ba19c42395"
+    },
+    {
+      "id": "P011-D05",
+      "origin_page": 11,
+      "issue": "C2 pins 32/33 turbo/other branch and fitted options",
+      "current_status": "PARTIAL",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R7",
+      "reasons": [
+        "scheduled_cross_reference",
+        "identifier_or_keyword:C2"
+      ],
+      "external_evidence_still_required": [
+        "VEHICLE"
+      ],
+      "source_blob": "d7708770e7fc42c4360267e6858176ba19c42395"
+    },
+    {
+      "id": "P011-D06",
+      "origin_page": 11,
+      "issue": "C2 viewing side and installed continuity",
+      "current_status": "CONFLICT",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R7",
+      "reasons": [
+        "identifier_or_keyword:C2"
+      ],
+      "external_evidence_still_required": [
+        "VEHICLE",
+        "BENCH"
+      ],
+      "source_blob": "d7708770e7fc42c4360267e6858176ba19c42395"
+    },
+    {
+      "id": "P012-D01",
+      "origin_page": 12,
+      "issue": "C3:7 and C3:9 apparent RSR terminal 2 overlap; identify target topology",
+      "current_status": "CONFLICT",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R7",
+      "reasons": [
+        "identifier_or_keyword:C3"
+      ],
+      "external_evidence_still_required": [
+        "BENCH"
+      ],
+      "source_blob": "d7708770e7fc42c4360267e6858176ba19c42395"
+    },
+    {
+      "id": "P012-D02",
+      "origin_page": 12,
+      "issue": "C3:6 and C3:24 LH12 diagnostic path vs coil15; C3:5/7 LH30 engine variant",
+      "current_status": "RESOLVED_DOCUMENT",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R7",
+      "reasons": [
+        "scheduled_cross_reference",
+        "identifier_or_keyword:C3",
+        "identifier_or_keyword:OBD"
+      ],
+      "external_evidence_still_required": [],
+      "source_blob": "d7708770e7fc42c4360267e6858176ba19c42395"
+    },
+    {
+      "id": "P012-D03",
+      "origin_page": 12,
+      "issue": "C3 pins 12 and 30 multiple wire color labels; national/engine conditions at 15/17",
+      "current_status": "PARTIAL",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R7",
+      "reasons": [
+        "identifier_or_keyword:C3"
+      ],
+      "external_evidence_still_required": [
+        "VEHICLE"
+      ],
+      "source_blob": "d7708770e7fc42c4360267e6858176ba19c42395"
+    },
+    {
+      "id": "P012-D04",
+      "origin_page": 12,
+      "issue": "C3 physical orientation, fitment, continuity and safe electrical limits",
+      "current_status": "CONFLICT",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R7",
+      "reasons": [
+        "identifier_or_keyword:C3"
+      ],
+      "external_evidence_still_required": [
+        "VEHICLE",
+        "BENCH"
+      ],
+      "source_blob": "d7708770e7fc42c4360267e6858176ba19c42395"
+    },
+    {
+      "id": "P012-D05",
+      "origin_page": 12,
+      "issue": "C3 LH endpoints, IAC, MAF and HO2S heater shared context",
+      "current_status": "PARTIAL",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R7",
+      "reasons": [
+        "scheduled_cross_reference",
+        "identifier_or_keyword:C3",
+        "identifier_or_keyword:MAF"
+      ],
+      "external_evidence_still_required": [
+        "BENCH"
+      ],
+      "source_blob": "d7708770e7fc42c4360267e6858176ba19c42395"
+    },
+    {
+      "id": "P014-D01",
+      "origin_page": 14,
+      "issue": "C51 ECT :1/:8 versus fuel/ignition :7; sensor identity and endpoints",
+      "current_status": "RESOLVED_DOCUMENT",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R7",
+      "reasons": [
+        "scheduled_cross_reference",
+        "identifier_or_keyword:C51",
+        "identifier_or_keyword:ECT"
+      ],
+      "external_evidence_still_required": [
+        "BENCH"
+      ],
+      "source_blob": "d7708770e7fc42c4360267e6858176ba19c42395"
+    },
+    {
+      "id": "P014-D02",
+      "origin_page": 14,
+      "issue": "C51 EZK20 ground and C132 amplifier/knock sensor ground/shield distinctions",
+      "current_status": "PARTIAL",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R7",
+      "reasons": [
+        "scheduled_cross_reference",
+        "identifier_or_keyword:C51",
+        "identifier_or_keyword:C132",
+        "identifier_or_keyword:ground",
+        "identifier_or_keyword:Knock sensor"
+      ],
+      "external_evidence_still_required": [
+        "BENCH"
+      ],
+      "source_blob": "d7708770e7fc42c4360267e6858176ba19c42395"
+    },
+    {
+      "id": "P014-D03",
+      "origin_page": 14,
+      "issue": "C50:6 C55 4-pin as printed; reconcile actual connector profile",
+      "current_status": "CONFLICT",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R7",
+      "reasons": [
+        "identifier_or_keyword:C50",
+        "identifier_or_keyword:C55"
+      ],
+      "external_evidence_still_required": [],
+      "source_blob": "d7708770e7fc42c4360267e6858176ba19c42395"
+    },
+    {
+      "id": "P014-D04",
+      "origin_page": 14,
+      "issue": "C132 EGR row 3/4 condition ambiguity and FD/California fitment",
+      "current_status": "PARTIAL",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R7",
+      "reasons": [
+        "scheduled_cross_reference",
+        "identifier_or_keyword:C132",
+        "identifier_or_keyword:EGR"
+      ],
+      "external_evidence_still_required": [
+        "VEHICLE"
+      ],
+      "source_blob": "d7708770e7fc42c4360267e6858176ba19c42395"
+    },
+    {
+      "id": "P014-D05",
+      "origin_page": 14,
+      "issue": "C50 NA C137 mapping vs turbo injector routes, C132 NA MAF vs turbo coil15",
+      "current_status": "CONFLICT",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R7",
+      "reasons": [
+        "scheduled_cross_reference",
+        "identifier_or_keyword:C50",
+        "identifier_or_keyword:C132"
+      ],
+      "external_evidence_still_required": [
+        "VEHICLE"
+      ],
+      "source_blob": "d7708770e7fc42c4360267e6858176ba19c42395"
+    },
+    {
+      "id": "P014-D06",
+      "origin_page": 14,
+      "issue": "Connector orientation, actual electrical levels and continuity",
+      "current_status": "OPEN",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R7",
+      "reasons": [
+        "identifier_or_keyword:C50",
+        "identifier_or_keyword:C51",
+        "identifier_or_keyword:C132"
+      ],
+      "external_evidence_still_required": [
+        "BENCH",
+        "VEHICLE"
+      ],
+      "source_blob": "d7708770e7fc42c4360267e6858176ba19c42395"
+    },
+    {
+      "id": "P016-D01",
+      "origin_page": 16,
+      "issue": "Turbo C54/55 IAC, TPS and high-power accessory paths",
+      "current_status": "PARTIAL",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R7",
+      "reasons": [
+        "identifier_or_keyword:C54",
+        "identifier_or_keyword:C55"
+      ],
+      "external_evidence_still_required": [
+        "VEHICLE",
+        "BENCH"
+      ],
+      "source_blob": "d7708770e7fc42c4360267e6858176ba19c42395"
+    },
+    {
+      "id": "P017-D01",
+      "origin_page": 17,
+      "issue": "NA C54/C55/C137 endpoint paths and C55:3/4 optional configurations",
+      "current_status": "CONFLICT",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R7",
+      "reasons": [
+        "scheduled_cross_reference",
+        "identifier_or_keyword:C54",
+        "identifier_or_keyword:C55"
+      ],
+      "external_evidence_still_required": [
+        "VEHICLE",
+        "BENCH"
+      ],
+      "source_blob": "d7708770e7fc42c4360267e6858176ba19c42395"
+    },
+    {
+      "id": "P017-D03",
+      "origin_page": 17,
+      "issue": "Connector orientation, fitted options and physical continuity",
+      "current_status": "OPEN",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R7",
+      "reasons": [
+        "identifier_or_keyword:C54",
+        "identifier_or_keyword:C55"
+      ],
+      "external_evidence_still_required": [
+        "BENCH",
+        "VEHICLE"
+      ],
+      "source_blob": "d7708770e7fc42c4360267e6858176ba19c42395"
+    },
+    {
+      "id": "P020-D01",
+      "origin_page": 20,
+      "issue": "31/1 and 31/2 parenthetical RSR/fan/ABS ground variants",
+      "current_status": "PARTIAL",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R7",
+      "reasons": [
+        "identifier_or_keyword:31/2"
+      ],
+      "external_evidence_still_required": [
+        "VEHICLE",
+        "BENCH"
+      ],
+      "source_blob": "d7708770e7fc42c4360267e6858176ba19c42395"
+    },
+    {
+      "id": "P022-D01",
+      "origin_page": 22,
+      "issue": "Independent exhaustive visual segment inventory and canonical executable edge model; p22 R0 is functional chains only",
+      "current_status": "OPEN",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R7",
+      "reasons": [
+        "identifier_or_keyword:4/23"
+      ],
+      "external_evidence_still_required": [
+        "FINAL_TOPOLOGY"
+      ],
+      "source_blob": "d7708770e7fc42c4360267e6858176ba19c42395"
+    },
+    {
+      "id": "P022-D04",
+      "origin_page": 22,
+      "issue": "F12/F13 ignition supply and F11 numbered terminals; main and primer pump separation",
+      "current_status": "PARTIAL",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R7",
+      "reasons": [
+        "identifier_or_keyword:11/12",
+        "identifier_or_keyword:11/13"
+      ],
+      "external_evidence_still_required": [
+        "BENCH"
+      ],
+      "source_blob": "d7708770e7fc42c4360267e6858176ba19c42395"
+    },
+    {
+      "id": "P022-D06",
+      "origin_page": 22,
+      "issue": "RSR/FPR coil driver polarity, suppression, current, contact resistance, dynamic timing and fitted part numbers",
+      "current_status": "PARTIAL",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R7",
+      "reasons": [
+        "scheduled_cross_reference"
+      ],
+      "external_evidence_still_required": [
+        "SERVICE_SPEC",
+        "BENCH",
+        "VEHICLE"
+      ],
+      "source_blob": "d7708770e7fc42c4360267e6858176ba19c42395"
+    },
+    {
+      "id": "P022-D08",
+      "origin_page": 22,
+      "issue": "LH/EZK signal semantics and instrument/offpage endpoints; no protocol inferred",
+      "current_status": "PARTIAL",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R7",
+      "reasons": [
+        "scheduled_cross_reference",
+        "identifier_or_keyword:4/10",
+        "identifier_or_keyword:4/23",
+        "identifier_or_keyword:17/11"
+      ],
+      "external_evidence_still_required": [
+        "SERVICE_SPEC",
+        "BENCH"
+      ],
+      "source_blob": "d7708770e7fc42c4360267e6858176ba19c42395"
+    },
+    {
+      "id": "P023-D01",
+      "origin_page": 23,
+      "issue": "Printed heading Regina vs LH component illustration conflict; alternate edition/source index needed",
+      "current_status": "OPEN",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R7",
+      "reasons": [
+        "identifier_or_keyword:4/23"
+      ],
+      "external_evidence_still_required": [
+        "SERVICE_SPEC",
+        "FINAL_DOCUMENT"
+      ],
+      "source_blob": "d7708770e7fc42c4360267e6858176ba19c42395"
+    },
+    {
+      "id": "P023-D02",
+      "origin_page": 23,
+      "issue": "Physical illustration does not establish mating-side orientation or installed connector pin map",
+      "current_status": "OPEN",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R7",
+      "reasons": [
+        "identifier_or_keyword:C132"
+      ],
+      "external_evidence_still_required": [
+        "BENCH",
+        "VEHICLE"
+      ],
+      "source_blob": "d7708770e7fc42c4360267e6858176ba19c42395"
+    },
+    {
+      "id": "P024-D01",
+      "origin_page": 24,
+      "issue": "Independent full segment inventory and canonical turbo executable edge model",
+      "current_status": "PARTIAL",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R7",
+      "reasons": [
+        "identifier_or_keyword:4/23"
+      ],
+      "external_evidence_still_required": [
+        "FINAL_TOPOLOGY"
+      ],
+      "source_blob": "d7708770e7fc42c4360267e6858176ba19c42395"
+    },
+    {
+      "id": "P024-D06",
+      "origin_page": 24,
+      "issue": "B230GT MAF6 and high-output accessory TPS/C55:3 variant fitment",
+      "current_status": "PARTIAL",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R7",
+      "reasons": [
+        "identifier_or_keyword:C55",
+        "identifier_or_keyword:C54"
+      ],
+      "external_evidence_still_required": [
+        "SERVICE_SPEC",
+        "VEHICLE"
+      ],
+      "source_blob": "d7708770e7fc42c4360267e6858176ba19c42395"
+    },
+    {
+      "id": "P025-D01",
+      "origin_page": 25,
+      "issue": "Turbo connector physical orientation, fuse label and actual fitment",
+      "current_status": "OPEN",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R7",
+      "reasons": [
+        "identifier_or_keyword:C50",
+        "identifier_or_keyword:C132"
+      ],
+      "external_evidence_still_required": [
+        "VEHICLE",
+        "BENCH"
+      ],
+      "source_blob": "d7708770e7fc42c4360267e6858176ba19c42395"
+    },
+    {
+      "id": "P030-D03",
+      "origin_page": 30,
+      "issue": "Cruise 4/3:14 diagnostic socket B2 Y and protocol",
+      "current_status": "OPEN",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R7",
+      "reasons": [
+        "identifier_or_keyword:17/11"
+      ],
+      "external_evidence_still_required": [
+        "SERVICE_SPEC",
+        "BENCH"
+      ],
+      "source_blob": "d7708770e7fc42c4360267e6858176ba19c42395"
+    },
+    {
+      "id": "P030-D04",
+      "origin_page": 30,
+      "issue": "Stalk switch live terminals, exact connector identity, actuator and circuit completeness",
+      "current_status": "OPEN",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R7",
+      "reasons": [
+        "identifier_or_keyword:3/4"
+      ],
+      "external_evidence_still_required": [
+        "SERVICE_SPEC",
+        "BENCH",
+        "FINAL_TOPOLOGY"
+      ],
+      "source_blob": "d7708770e7fc42c4360267e6858176ba19c42395"
+    },
+    {
+      "id": "P075-C-D01",
+      "origin_page": 11,
+      "issue": "OBD C2:25 turbo wire color p98 GN-GR vs p99 GN-R; NA GN-W remains separately shown",
+      "current_status": "CONFLICT",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R7",
+      "reasons": [
+        "identifier_or_keyword:17/11"
+      ],
+      "external_evidence_still_required": [
+        "VEHICLE",
+        "FINAL_TOPOLOGY"
+      ],
+      "source_blob": "d7708770e7fc42c4360267e6858176ba19c42395"
+    },
+    {
+      "id": "P075-C-D02",
+      "origin_page": 11,
+      "issue": "OBD A/B actual fitted sockets, line voltage, waveform, loading and diagnostic protocol",
+      "current_status": "OPEN",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R7",
+      "reasons": [
+        "identifier_or_keyword:17/11",
+        "identifier_or_keyword:OBD"
+      ],
+      "external_evidence_still_required": [
+        "OEM_SPEC",
+        "BENCH",
+        "VEHICLE"
+      ],
+      "source_blob": "d7708770e7fc42c4360267e6858176ba19c42395"
+    },
+    {
+      "id": "P075-C-D03",
+      "origin_page": 14,
+      "issue": "Engine-management ECT 7/16 dual element characteristics and distinct cluster ECT7/7 electrical validation",
+      "current_status": "OPEN",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R7",
+      "reasons": [
+        "identifier_or_keyword:7/16",
+        "identifier_or_keyword:ECT"
+      ],
+      "external_evidence_still_required": [
+        "OEM_SPEC",
+        "BENCH",
+        "VEHICLE"
+      ],
+      "source_blob": "d7708770e7fc42c4360267e6858176ba19c42395"
+    }
+  ],
+  "added_review_references": [
+    {
+      "id": "P002-D01",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R7",
+      "ledger_pointer": "/entries/3",
+      "prior_same_page_reviews": []
+    },
+    {
+      "id": "P002-D03",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R7",
+      "ledger_pointer": "/entries/5",
+      "prior_same_page_reviews": [
+        {
+          "pointer": "/entries/5/reviews/15",
+          "source_revision": "TP3904202-P034-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "origin_review_commit": "2b0984ebc3501765050a4fb59ca80fe18224669e",
+          "evidence_locator": "EZ04–EZ06,EZ10"
+        }
+      ]
+    },
+    {
+      "id": "P003-D03",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R7",
+      "ledger_pointer": "/entries/8",
+      "prior_same_page_reviews": [
+        {
+          "pointer": "/entries/8/reviews/7",
+          "source_revision": "TP3904202-P034-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "origin_review_commit": null,
+          "evidence_locator": "printed p34 NA EZK schematic"
+        }
+      ]
+    },
+    {
+      "id": "P004-D06",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R7",
+      "ledger_pointer": "/entries/41",
+      "prior_same_page_reviews": [
+        {
+          "pointer": "/entries/41/reviews/9",
+          "source_revision": "TP3904202-P034-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "origin_review_commit": null,
+          "evidence_locator": "printed p34 NA EZK schematic"
+        }
+      ]
+    },
+    {
+      "id": "P005-D01",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R7",
+      "ledger_pointer": "/entries/14",
+      "prior_same_page_reviews": [
+        {
+          "pointer": "/entries/14/reviews/3",
+          "source_revision": "TP3904202-P034-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "origin_review_commit": null,
+          "evidence_locator": "printed p34 NA EZK schematic"
+        }
+      ]
+    },
+    {
+      "id": "P005-D02",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R7",
+      "ledger_pointer": "/entries/15",
+      "prior_same_page_reviews": [
+        {
+          "pointer": "/entries/15/reviews/4",
+          "source_revision": "TP3904202-P034-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "origin_review_commit": "89a506c1483523dd97d45b856582d706f9692a2b",
+          "evidence_locator": "EZ01,EZ02"
+        }
+      ]
+    },
+    {
+      "id": "P006-D01",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R7",
+      "ledger_pointer": "/entries/17",
+      "prior_same_page_reviews": [
+        {
+          "pointer": "/entries/17/reviews/12",
+          "source_revision": "TP3904202-P034-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "origin_review_commit": null,
+          "evidence_locator": "printed p34 NA EZK schematic"
+        }
+      ]
+    },
+    {
+      "id": "P006-D02",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R7",
+      "ledger_pointer": "/entries/18",
+      "prior_same_page_reviews": [
+        {
+          "pointer": "/entries/18/reviews/6",
+          "source_revision": "TP3904202-P034-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "origin_review_commit": "35a01a5a99c9b396041da2dc5997e9eeae633181",
+          "evidence_locator": "EZ03,EZ04"
+        }
+      ]
+    },
+    {
+      "id": "P006-D03",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R7",
+      "ledger_pointer": "/entries/19",
+      "prior_same_page_reviews": [
+        {
+          "pointer": "/entries/19/reviews/12",
+          "source_revision": "TP3904202-P034-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "origin_review_commit": null,
+          "evidence_locator": "printed p34 NA EZK schematic"
+        }
+      ]
+    },
+    {
+      "id": "P008-D01",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R7",
+      "ledger_pointer": "/entries/28",
+      "prior_same_page_reviews": [
+        {
+          "pointer": "/entries/28/reviews/10",
+          "source_revision": "TP3904202-P034-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "origin_review_commit": null,
+          "evidence_locator": "printed p34 NA EZK schematic"
+        }
+      ]
+    },
+    {
+      "id": "P008-D02",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R7",
+      "ledger_pointer": "/entries/29",
+      "prior_same_page_reviews": [
+        {
+          "pointer": "/entries/29/reviews/20",
+          "source_revision": "TP3904202-P034-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "origin_review_commit": null,
+          "evidence_locator": "printed p34 NA EZK schematic"
+        }
+      ]
+    },
+    {
+      "id": "P009-D05",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R7",
+      "ledger_pointer": "/entries/36",
+      "prior_same_page_reviews": [
+        {
+          "pointer": "/entries/36/reviews/16",
+          "source_revision": "TP3904202-P034-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "origin_review_commit": null,
+          "evidence_locator": "printed p34 NA EZK schematic"
+        }
+      ]
+    },
+    {
+      "id": "P010-D01",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R7",
+      "ledger_pointer": "/entries/40",
+      "prior_same_page_reviews": [
+        {
+          "pointer": "/entries/40/reviews/9",
+          "source_revision": "TP3904202-P034-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "origin_review_commit": null,
+          "evidence_locator": "printed p34 NA EZK schematic"
+        }
+      ]
+    },
+    {
+      "id": "P011-D01",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R7",
+      "ledger_pointer": "/entries/42",
+      "prior_same_page_reviews": [
+        {
+          "pointer": "/entries/42/reviews/6",
+          "source_revision": "TP3904202-P034-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "origin_review_commit": "e116fcd80d6a9d3990edbf4603aa811e5a3b1bec",
+          "evidence_locator": "EZ01"
+        }
+      ]
+    },
+    {
+      "id": "P011-D02",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R7",
+      "ledger_pointer": "/entries/43",
+      "prior_same_page_reviews": [
+        {
+          "pointer": "/entries/43/reviews/9",
+          "source_revision": "TP3904202-P034-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "origin_review_commit": null,
+          "evidence_locator": "printed p34 NA EZK schematic"
+        }
+      ]
+    },
+    {
+      "id": "P011-D03",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R7",
+      "ledger_pointer": "/entries/44",
+      "prior_same_page_reviews": [
+        {
+          "pointer": "/entries/44/reviews/7",
+          "source_revision": "TP3904202-P034-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "origin_review_commit": "e116fcd80d6a9d3990edbf4603aa811e5a3b1bec",
+          "evidence_locator": "EZ02–EZ04"
+        }
+      ]
+    },
+    {
+      "id": "P011-D04",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R7",
+      "ledger_pointer": "/entries/45",
+      "prior_same_page_reviews": [
+        {
+          "pointer": "/entries/45/reviews/7",
+          "source_revision": "TP3904202-P034-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "origin_review_commit": "e116fcd80d6a9d3990edbf4603aa811e5a3b1bec",
+          "evidence_locator": "EZ10"
+        }
+      ]
+    },
+    {
+      "id": "P011-D05",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R7",
+      "ledger_pointer": "/entries/46",
+      "prior_same_page_reviews": [
+        {
+          "pointer": "/entries/46/reviews/6",
+          "source_revision": "TP3904202-P034-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "origin_review_commit": null,
+          "evidence_locator": "printed p34 NA EZK schematic"
+        }
+      ]
+    },
+    {
+      "id": "P011-D06",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R7",
+      "ledger_pointer": "/entries/47",
+      "prior_same_page_reviews": [
+        {
+          "pointer": "/entries/47/reviews/6",
+          "source_revision": "TP3904202-P034-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "origin_review_commit": null,
+          "evidence_locator": "printed p34 NA EZK schematic"
+        }
+      ]
+    },
+    {
+      "id": "P012-D01",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R7",
+      "ledger_pointer": "/entries/48",
+      "prior_same_page_reviews": [
+        {
+          "pointer": "/entries/48/reviews/8",
+          "source_revision": "TP3904202-P034-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "origin_review_commit": null,
+          "evidence_locator": "printed p34 NA EZK schematic"
+        }
+      ]
+    },
+    {
+      "id": "P012-D02",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R7",
+      "ledger_pointer": "/entries/49",
+      "prior_same_page_reviews": [
+        {
+          "pointer": "/entries/49/reviews/6",
+          "source_revision": "TP3904202-P034-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "origin_review_commit": "f510aed8a16dbb9272ca39ce1cd75227f5b9bf79",
+          "evidence_locator": "EZ02"
+        }
+      ]
+    },
+    {
+      "id": "P012-D03",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R7",
+      "ledger_pointer": "/entries/50",
+      "prior_same_page_reviews": [
+        {
+          "pointer": "/entries/50/reviews/7",
+          "source_revision": "TP3904202-P034-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "origin_review_commit": null,
+          "evidence_locator": "printed p34 NA EZK schematic"
+        }
+      ]
+    },
+    {
+      "id": "P012-D04",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R7",
+      "ledger_pointer": "/entries/51",
+      "prior_same_page_reviews": [
+        {
+          "pointer": "/entries/51/reviews/5",
+          "source_revision": "TP3904202-P034-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "origin_review_commit": null,
+          "evidence_locator": "printed p34 NA EZK schematic"
+        }
+      ]
+    },
+    {
+      "id": "P012-D05",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R7",
+      "ledger_pointer": "/entries/52",
+      "prior_same_page_reviews": [
+        {
+          "pointer": "/entries/52/reviews/11",
+          "source_revision": "TP3904202-P034-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "origin_review_commit": null,
+          "evidence_locator": "printed p34 NA EZK schematic"
+        }
+      ]
+    },
+    {
+      "id": "P014-D01",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R7",
+      "ledger_pointer": "/entries/53",
+      "prior_same_page_reviews": [
+        {
+          "pointer": "/entries/53/reviews/8",
+          "source_revision": "TP3904202-P034-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "origin_review_commit": "c1bdfab3b429aedcdc302d83d7cd523cf62a5f0d",
+          "evidence_locator": "EZ07"
+        }
+      ]
+    },
+    {
+      "id": "P014-D02",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R7",
+      "ledger_pointer": "/entries/54",
+      "prior_same_page_reviews": [
+        {
+          "pointer": "/entries/54/reviews/14",
+          "source_revision": "TP3904202-P034-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "origin_review_commit": "c1bdfab3b429aedcdc302d83d7cd523cf62a5f0d",
+          "evidence_locator": "EZ04–EZ06,EZ10"
+        }
+      ]
+    },
+    {
+      "id": "P014-D03",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R7",
+      "ledger_pointer": "/entries/55",
+      "prior_same_page_reviews": [
+        {
+          "pointer": "/entries/55/reviews/6",
+          "source_revision": "TP3904202-P034-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "origin_review_commit": null,
+          "evidence_locator": "printed p34 NA EZK schematic"
+        }
+      ]
+    },
+    {
+      "id": "P014-D04",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R7",
+      "ledger_pointer": "/entries/56",
+      "prior_same_page_reviews": [
+        {
+          "pointer": "/entries/56/reviews/4",
+          "source_revision": "TP3904202-P034-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "origin_review_commit": "c1bdfab3b429aedcdc302d83d7cd523cf62a5f0d",
+          "evidence_locator": "EZ11"
+        }
+      ]
+    },
+    {
+      "id": "P014-D05",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R7",
+      "ledger_pointer": "/entries/57",
+      "prior_same_page_reviews": [
+        {
+          "pointer": "/entries/57/reviews/6",
+          "source_revision": "TP3904202-P034-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "origin_review_commit": null,
+          "evidence_locator": "printed p34 NA EZK schematic"
+        }
+      ]
+    },
+    {
+      "id": "P014-D06",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R7",
+      "ledger_pointer": "/entries/58",
+      "prior_same_page_reviews": [
+        {
+          "pointer": "/entries/58/reviews/8",
+          "source_revision": "TP3904202-P034-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "origin_review_commit": null,
+          "evidence_locator": "printed p34 NA EZK schematic"
+        }
+      ]
+    },
+    {
+      "id": "P016-D01",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R7",
+      "ledger_pointer": "/entries/59",
+      "prior_same_page_reviews": [
+        {
+          "pointer": "/entries/59/reviews/4",
+          "source_revision": "TP3904202-P034-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "origin_review_commit": null,
+          "evidence_locator": "printed p34 NA EZK schematic"
+        }
+      ]
+    },
+    {
+      "id": "P017-D01",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R7",
+      "ledger_pointer": "/entries/61",
+      "prior_same_page_reviews": [
+        {
+          "pointer": "/entries/61/reviews/4",
+          "source_revision": "TP3904202-P034-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "origin_review_commit": "21116690c3d02587bd678bc2db39954e00f046d7",
+          "evidence_locator": "EZ07–EZ09"
+        }
+      ]
+    },
+    {
+      "id": "P017-D03",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R7",
+      "ledger_pointer": "/entries/63",
+      "prior_same_page_reviews": [
+        {
+          "pointer": "/entries/63/reviews/6",
+          "source_revision": "TP3904202-P034-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "origin_review_commit": null,
+          "evidence_locator": "printed p34 NA EZK schematic"
+        }
+      ]
+    },
+    {
+      "id": "P020-D01",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R7",
+      "ledger_pointer": "/entries/69",
+      "prior_same_page_reviews": [
+        {
+          "pointer": "/entries/69/reviews/6",
+          "source_revision": "TP3904202-P034-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "origin_review_commit": null,
+          "evidence_locator": "printed p34 NA EZK schematic"
+        }
+      ]
+    },
+    {
+      "id": "P022-D01",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R7",
+      "ledger_pointer": "/entries/76",
+      "prior_same_page_reviews": [
+        {
+          "pointer": "/entries/76/reviews/4",
+          "source_revision": "TP3904202-P034-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "origin_review_commit": null,
+          "evidence_locator": "printed p34 NA EZK schematic"
+        }
+      ]
+    },
+    {
+      "id": "P022-D04",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R7",
+      "ledger_pointer": "/entries/79",
+      "prior_same_page_reviews": [
+        {
+          "pointer": "/entries/79/reviews/3",
+          "source_revision": "TP3904202-P034-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "origin_review_commit": null,
+          "evidence_locator": "printed p34 NA EZK schematic"
+        }
+      ]
+    },
+    {
+      "id": "P022-D06",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R7",
+      "ledger_pointer": "/entries/81",
+      "prior_same_page_reviews": [
+        {
+          "pointer": "/entries/81/reviews/4",
+          "source_revision": "TP3904202-P034-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "origin_review_commit": null,
+          "evidence_locator": "printed p34 NA EZK schematic"
+        }
+      ]
+    },
+    {
+      "id": "P022-D08",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R7",
+      "ledger_pointer": "/entries/83",
+      "prior_same_page_reviews": [
+        {
+          "pointer": "/entries/83/reviews/6",
+          "source_revision": "TP3904202-P034-R0",
+          "outcome": "PARTIAL_EVIDENCE",
+          "origin_review_commit": "6a918ea9f7c3062e107d2711a47a10cc4ad20a5e",
+          "evidence_locator": "EZ09,EZ10"
+        }
+      ]
+    },
+    {
+      "id": "P023-D01",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R7",
+      "ledger_pointer": "/entries/84",
+      "prior_same_page_reviews": [
+        {
+          "pointer": "/entries/84/reviews/6",
+          "source_revision": "TP3904202-P034-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "origin_review_commit": null,
+          "evidence_locator": "printed p34 NA EZK schematic"
+        }
+      ]
+    },
+    {
+      "id": "P023-D02",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R7",
+      "ledger_pointer": "/entries/85",
+      "prior_same_page_reviews": [
+        {
+          "pointer": "/entries/85/reviews/2",
+          "source_revision": "TP3904202-P034-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "origin_review_commit": null,
+          "evidence_locator": "printed p34 NA EZK schematic"
+        }
+      ]
+    },
+    {
+      "id": "P024-D01",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R7",
+      "ledger_pointer": "/entries/86",
+      "prior_same_page_reviews": [
+        {
+          "pointer": "/entries/86/reviews/2",
+          "source_revision": "TP3904202-P034-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "origin_review_commit": null,
+          "evidence_locator": "printed p34 NA EZK schematic"
+        }
+      ]
+    },
+    {
+      "id": "P024-D06",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R7",
+      "ledger_pointer": "/entries/91",
+      "prior_same_page_reviews": [
+        {
+          "pointer": "/entries/91/reviews/1",
+          "source_revision": "TP3904202-P034-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "origin_review_commit": null,
+          "evidence_locator": "printed p34 NA EZK schematic"
+        }
+      ]
+    },
+    {
+      "id": "P025-D01",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R7",
+      "ledger_pointer": "/entries/92",
+      "prior_same_page_reviews": [
+        {
+          "pointer": "/entries/92/reviews/0",
+          "source_revision": "TP3904202-P034-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "origin_review_commit": null,
+          "evidence_locator": "printed p34 NA EZK schematic"
+        }
+      ]
+    },
+    {
+      "id": "P030-D03",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R7",
+      "ledger_pointer": "/entries/104",
+      "prior_same_page_reviews": [
+        {
+          "pointer": "/entries/104/reviews/1",
+          "source_revision": "TP3904202-P034-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "origin_review_commit": null,
+          "evidence_locator": "printed p34 NA EZK schematic"
+        }
+      ]
+    },
+    {
+      "id": "P030-D04",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R7",
+      "ledger_pointer": "/entries/105",
+      "prior_same_page_reviews": [
+        {
+          "pointer": "/entries/105/reviews/3",
+          "source_revision": "TP3904202-P034-R0",
+          "outcome": "NO_NEW_EVIDENCE",
+          "origin_review_commit": null,
+          "evidence_locator": "printed p34 NA EZK schematic"
+        }
+      ]
+    },
+    {
+      "id": "P075-C-D01",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R7",
+      "ledger_pointer": "/entries/207",
+      "prior_same_page_reviews": []
+    },
+    {
+      "id": "P075-C-D02",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R7",
+      "ledger_pointer": "/entries/208",
+      "prior_same_page_reviews": []
+    },
+    {
+      "id": "P075-C-D03",
+      "source_page": 34,
+      "source_revision": "TP3904202-P034-R7",
+      "ledger_pointer": "/entries/209",
+      "prior_same_page_reviews": []
+    }
+  ],
+  "unchanged_candidate_count": 13083,
+  "historical_reference_file": "research/tp3904202/post_audit/s00_frozen/regression_candidates.json",
+  "historical_reference_blob": "181b25497e451cf533c70006e95d25939545c661",
+  "limits": [
+    "Removed keys are superseded source revisions, not completed or waived reviews. Unchanged candidate reference records remain in B09 file; changed keys have explicit replacement references here.",
+    "No candidate dispositions or physical validation."
+  ]
+}
