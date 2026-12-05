@@ -1,0 +1,54 @@
+name: TP3904202 S00 headlamp path evidence L1
+on:
+  push:
+    branches: ["research/tp3904202-page-audit"]
+    paths: [".github/workflows/tp3904202-s00-headlamp-path-l1.yml"]
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 0c0573cddb3c55d0b0178cae55b33db5947fdc6c
+          fetch-depth: 0
+      - name: Validate four schematic evidence mappings and refreshed baseline
+        run: |
+          set -euo pipefail
+          export PYTHONDONTWRITEBYTECODE=1
+          python - <<'PY'
+          import json,pathlib,hashlib,subprocess
+          r=pathlib.Path('research/tp3904202')
+          def read(p):return json.loads(p.read_text())
+          def git(*a):return subprocess.check_output(['git',*a],text=True).strip()
+          def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
+          report=r/'post_audit/s00_headlamp_path_coverage_l1.json'; b=read(report)
+          d=r/'post_audit/s00_frozen_b13'; m=read(d/'s00_baseline_manifest.json')
+          assert git('rev-parse','HEAD')=='0c0573cddb3c55d0b0178cae55b33db5947fdc6c'
+          assert b['status']==m['status']=='BLOCKED'
+          for f in m['original_preflight']['files']:
+              p=r/f['path']
+              assert sha(p)==f['sha256'] and git('hash-object',str(p))==f['git_blob_sha']
+          for name,f in m['outputs'].items():
+              assert sha(d/name)==f['sha256']
+          assert [x['page'] for x in b['rows']]==[46,48,50,52]
+          ledger=read(r/'deferred_review.json');ids={e['id'] for e in ledger['entries']}
+          groups=[];obs=[];aliases=[]
+          for row in b['rows']:
+              n=row['page'];p=r/'pages'/f'p{n:03d}.json';a=read(p)
+              assert row['pdf_page']==n+2 and row['record_id']==a['record_id'] and git('hash-object',str(p))==row['source_blob']
+              assert row['raw_status']==a['status'] and a['status']['page_capture_closed']==a['status']['page_audit_complete']==False
+              assert len(row['groups'])==len(a['circuits'])
+              for i,g in enumerate(row['groups']):
+                  assert g['pointer']==f'/circuits/{i}' and g['id']==a['circuits'][i]['id'] and g['existing_traces']==a['circuits'][i]['traces']
+                  assert g['source_observations'] and g['locator']['page']==n
+                  groups.append(g);obs.extend(g['source_observations'])
+                  if g['disposition']=='SUPPLEMENT_PRINTED_F17_ALIASES':aliases.append((n,g['id']))
+          assert aliases==[(46,'L06'),(48,'N48-05')]
+          assert len(groups)==28 and len(obs)==72
+          assert all(i in ids for f in b['findings'] for i in f.get('related_ledger',[]))
+          assert read(d/'collect_queue.json')['pending_total']==13131
+          print('S00_L1_RESULT '+json.dumps(dict(summary=b['summary'],report_blob=git('hash-object',str(report)),frozen_inputs=len(m['original_preflight']['files']),current_queue=13131,source_flags_unchanged=True)))
+          assert not git('status','--porcelain')
+          PY
