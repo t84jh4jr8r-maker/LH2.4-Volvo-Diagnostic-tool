@@ -1,0 +1,69 @@
+name: Integration I04 I05 reference baseline
+on:
+  push:
+    branches:
+      - integration/research-consolidation-20261205
+    paths:
+      - 'integration/tools/build_reference_baseline.py'
+      - 'integration/schema/reference-baseline-v1.json'
+      - '.github/workflows/integration-reference-baseline.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  baseline:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+          lfs: false
+          submodules: false
+      - name: Reproduce previous evidence
+        run: |
+          python3 integration/tools/scan_pinned_objects.py --repo . --manifest integration/manifests/I01_I02_remote_snapshot.json --output inventory-output/pinned_objects.json
+          echo '6f02556e29a4d986cd244df488f56d1611099b8b85da659d404f2618dd09ca2d  inventory-output/pinned_objects.json' | sha256sum -c
+          python3 integration/tools/reconcile_candidate.py --repo . --inventory inventory-output/pinned_objects.json --checkpoint integration/manifests/checkpoint.json --resolution integration/candidates/rsr_test_research.py --output coverage-output/coverage.json
+          echo '6ab0a076d21a1a579bbe7e1d74b61584f1ce3de790ea4ef123bd1be7bbdb6d39  coverage-output/coverage.json' | sha256sum -c
+      - name: Build reference baseline
+        run: |
+          python3 integration/tools/build_reference_baseline.py --repo . --inventory inventory-output/pinned_objects.json --coverage coverage-output/coverage.json --checkpoint integration/manifests/checkpoint.json --manual integration/manifests/I03_targeted_document_review.json --core integration/manifests/I03_wiring_core_review.json --output baseline-output/reference.json
+          sha256sum baseline-output/reference.json
+      - name: Validate schema and reject unsafe mutations
+        run: |
+          python3 -m venv "$RUNNER_TEMP/schema-venv"
+          "$RUNNER_TEMP/schema-venv/bin/python" -m pip install 'jsonschema==4.25.1'
+          "$RUNNER_TEMP/schema-venv/bin/python" - <<'PY'
+          import json, copy
+          from jsonschema import Draft202012Validator
+          s=json.load(open("integration/schema/reference-baseline-v1.json"))
+          r=json.load(open("baseline-output/reference.json"))
+          Draft202012Validator.check_schema(s)
+          v=Draft202012Validator(s)
+          v.validate(r)
+          assert [p["printed_page"] for p in r["pages"]]==list(range(1,172))
+          assert len({x["domain"] for x in r["specifications"]})==16
+          assert all(x["source_id"] in r["sources"] for x in r["records"])
+          assert len(r["all_asset_references"])==431
+          assert sum(len(x["sources"]) for x in r["all_asset_references"])==2849
+          for key in ("electrical_edge_approved","runtime_import_approved"):
+              m=copy.deepcopy(r["records"][0]); m[key]=True
+              record_validator=Draft202012Validator(s["properties"]["records"]["items"])
+              assert not record_validator.is_valid(m)
+          m=copy.deepcopy(r["records"][0]); m["integration_target_status"]="VEHICLE_VERIFIED"
+          assert not record_validator.is_valid(m)
+          print("SCHEMA_AND_NEGATIVE_CHECKS_PASS")
+          PY
+      - name: Verify deterministic rebuild
+        run: |
+          python3 integration/tools/build_reference_baseline.py --repo . --inventory inventory-output/pinned_objects.json --coverage coverage-output/coverage.json --checkpoint integration/manifests/checkpoint.json --manual integration/manifests/I03_targeted_document_review.json --core integration/manifests/I03_wiring_core_review.json --output "$RUNNER_TEMP/reference-repeat.json"
+          cmp baseline-output/reference.json "$RUNNER_TEMP/reference-repeat.json"
+          echo 'DETERMINISTIC_REBUILD_PASS'
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: i04-i05-reference-baseline
+          path: baseline-output/reference.json
+          if-no-files-found: error
+          retention-days: 30
