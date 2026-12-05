@@ -1,0 +1,78 @@
+{
+  "stage_id": "S00",
+  "batch_id": "S00-B13-C1-COMBINED-DISPOSITIONS",
+  "status": "LOCAL_VERIFIED_REMOTE_LEDGER_NOT_APPLIED",
+  "base_commit": "4b6d7ac03ff763d2d3bae9182be122394d177395",
+  "base_ledger_blob": "ea6b8487891a526a6add8861b7fe81ff995f5c6a",
+  "new_ledger_blob": "f6e832f172ce050a89c6950fdacfa1c4919d9e94",
+  "ledger_sha256": "b6f830d852fb702fde9f90395e7dca823dcf08510a867ff0068abd958f96d312",
+  "patch_sha256": "989820425f2028a738495ed90b1fcd2a7df919fd9a3de3e723774803795133e6",
+  "prior_patch_blob": "f05acdeb9dc7ff7cf112e9b5e36f42371688997d",
+  "delivery_filename": "S00_combined_ledger_patch_20261205.zip",
+  "delivery_is_not_repository_file": true,
+  "original_gate_blob": "bd6662a6b9981314161321bb96382b3c562e2af2",
+  "scope_blob": "7b86a1b2f84d9bf50b9533a45c8e001d2d01c355",
+  "affected_pages": {
+    "22": [
+      60,
+      0
+    ],
+    "24": [
+      63,
+      0
+    ],
+    "34": [
+      48,
+      0
+    ],
+    "36": [
+      58,
+      0
+    ],
+    "131": [
+      117,
+      116
+    ],
+    "170": [
+      341,
+      340
+    ],
+    "171": [
+      0,
+      0
+    ]
+  },
+  "new_candidate_dispositions": 123,
+  "new_outcomes": {
+    "PARTIAL_EVIDENCE": 77,
+    "NO_NEW_EVIDENCE": 41,
+    "CONFLICT": 5
+  },
+  "combined_candidate_dispositions": 229,
+  "prior_document_resolutions": 3,
+  "new_document_resolutions": 0,
+  "prior_document_resolutions_ids": [
+    "P001-D01",
+    "P003-D02",
+    "P007-D06"
+  ],
+  "local_projected_states": {
+    "RESOLVED_DOCUMENT": 13,
+    "PARTIAL": 294,
+    "OPEN": 64,
+    "CONFLICT": 100
+  },
+  "local_review_count": 13304,
+  "remote_queue_baseline": 13131,
+  "projected_queue_after_combined_patch": 12900,
+  "full_171_page_recomputed": false,
+  "original_gate_self_test": "6 synthetic assertions passed",
+  "exact_replay_verified": true,
+  "existing_reviews_preserved": true,
+  "remote_ledger_applied": false,
+  "limits": "The full remote write previously failed with a connection body error; this session retains verified combined local replacement and does not claim a new remote ledger write. Full 171-page recomputation attempted but timed out; seven affected pages checked, total is projected by unchanged candidate filters. No independent exhaustive segment closure or physical approval.",
+  "s00_pass": false,
+  "topology_approved": false,
+  "vehicle_connection_approved": false,
+  "runtime_changes": false
+}
