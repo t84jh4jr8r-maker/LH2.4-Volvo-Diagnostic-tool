@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "scope": "Manual comparison of four pinned source paths; integration candidates, not source or engineering approval",
+  "cases": [
+    {
+      "path": "research/tp3904202/pages/p034.json",
+      "sources": [
+        {
+          "revision": "R3",
+          "commit": "fa985295db3a051c2c2724013adc55f00bb4dc58",
+          "blob": "674e04a9a720cd209fd6217b2d30a5e59a846e19"
+        },
+        {
+          "revision": "R7",
+          "commit": "3bac074785750604dc9e50ddafc0346f004f1d38",
+          "blob": "d7708770e7fc42c4360267e6858176ba19c42395"
+        }
+      ],
+      "classification": "DOCUMENT_CORRECTION_CANDIDATE",
+      "finding": "EZ04 trace for 4/15:3 changed SB to GR, 4/15:2 SB unchanged; R7 cites B12-34-01; deferred entries 10 to 16; original PDF not independently inspected in I03.",
+      "disposition": "Preserve both; R7 candidate for I04 subject to source evidence. Physical shield termination unresolved."
+    },
+    {
+      "path": "research/tp3904202/pages/p110.json",
+      "sources": [
+        {
+          "revision": "R0",
+          "commit": "d9406b6adf54ddd594a3a67dfb1991d511e24733",
+          "blob": "38845b201958c31a9602628b5737c482dee7db17"
+        },
+        {
+          "revision": "R5",
+          "commit": "fa985295db3a051c2c2724013adc55f00bb4dc58",
+          "blob": "f9c0454fe41aace3b5d7a1f1369f06b6573c63a1"
+        },
+        {
+          "revision": "R20",
+          "commit": "3bac074785750604dc9e50ddafc0346f004f1d38",
+          "blob": "42fc13f625c2e3fc62e54968fcd94b42282e6294"
+        }
+      ],
+      "classification": "AUDIT_HISTORY_EVOLUTION_CANDIDATE",
+      "finding": "All seven nets, terminal labels, cross references, unresolved items exactly equal across three parsed versions. R5 deferred entries 15, R20 30; R0 no deferred array. Topology false in all.",
+      "disposition": "R20 candidate; preserve R0/R5 evidence and avoid promoting page audit to electrical approval."
+    },
+    {
+      "path": "specifications/ect.json",
+      "sources": [
+        {
+          "commit": "878b62c6917529a04513040441d6cdc2c0308338",
+          "blob": "96be9f31b9a8c6eb3d6d0e7e478550dea5694412"
+        },
+        {
+          "commit": "57938b2efe8dff0149b69db87d9357b5eba9519e",
+          "blob": "5271db2c58b578edbac2af9d0cc90663a02e6a0a"
+        },
+        {
+          "commit": "4db340c33726b3798509e8f36b4de144df3d8cfd",
+          "blob": "5271db2c58b578edbac2af9d0cc90663a02e6a0a"
+        }
+      ],
+      "classification": "ADDITIVE_RESEARCH_CANDIDATE",
+      "finding": "14 original records unchanged by ID, none removed, five added; all five target_status UNVERIFIED.",
+      "added_ids": [
+        "ect_ezk_unplugged_harness_reference",
+        "ect_ecu_voltage_reference_points",
+        "ect_historical_dtm1",
+        "ect_cluster_sender_candidates",
+        "ect_r12_firmware_research"
+      ],
+      "disposition": "Preserve new scoped reference records; no target promotion."
+    },
+    {
+      "path": "research/rsr/test_research.py",
+      "sources": [
+        {
+          "commit": "878b62c6917529a04513040441d6cdc2c0308338",
+          "blob": "c7a8496ce6d15bf00ad7b75d7236c5774a47d347"
+        },
+        {
+          "commit": "10d5a68924fc834fdec9600930eb153e219683ab",
+          "blob": "f069944b5c15a096ed368002e02bc076944181ba"
+        },
+        {
+          "commit": "57938b2efe8dff0149b69db87d9357b5eba9519e",
+          "blob": "2309bb824fb60368bc9f986b989ca56866c87771"
+        },
+        {
+          "commit": "4db340c33726b3798509e8f36b4de144df3d8cfd",
+          "blob": "2309bb824fb60368bc9f986b989ca56866c87771"
+        }
+      ],
+      "classification": "COMPLEMENTARY_TEST_VARIANTS_REVIEW_REQUIRED",
+      "finding": "Driveability/weak-sag same blob; two candidate tests added and turbo-lock test strengthened. Offline test-plan has same twelve test function texts as baseline but differing file blob; non-function changes and combined compatibility still require review.",
+      "disposition": "Retain both variants; do not select solely by number of tests."
+    }
+  ],
+  "safety": {
+    "vehicle_connection_approved": false,
+    "topology_approved": false,
+    "s00_pass": false,
+    "runtime_changes": false,
+    "merge_approved": false
+  }
+}
